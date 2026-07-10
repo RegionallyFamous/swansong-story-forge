@@ -1,6 +1,6 @@
 ---
 name: build-wonderswan-vn
-description: Create, edit, convert, build, run, and visually polish WonderSwan Color visual novels using maskofsin/Visual-Novel-Creator-for-Wonderswan, .wscvn.json project files, Wonderful Toolchain, image-generated WSC-safe assets, and Mesen or Mednafen. Use when the user asks to make an original WonderSwan/WSC visual novel, generate or modify a .wscvn.json project, create better VN sprites/backgrounds, validate neutral/talk/blink character families, install or verify Wonderful Toolchain for VN builds, compile a .wsc ROM, or open a generated WonderSwan VN in an emulator.
+description: Create, edit, convert, build, run, score, and visually polish WonderSwan Color visual novels using maskofsin/Visual-Novel-Creator-for-Wonderswan, .wscvn.json project files, Wonderful Toolchain, image-generated WSC-safe assets, tracker music, and Mesen or Mednafen. Use when the user asks to make an original WonderSwan/WSC visual novel, generate or modify a .wscvn.json project, create better VN sprites/backgrounds, compose or integrate music, validate neutral/talk/blink character families, install or verify Wonderful Toolchain for VN builds, compile a .wsc ROM, or open a generated WonderSwan VN in an emulator.
 ---
 
 # Build WonderSwan VN
@@ -22,6 +22,10 @@ visual-audit work, also read `references/graphics-quality.md`. That reference
 is the reusable art-quality contract; the build path is secondary once the ROM
 pipeline is known-good.
 
+Before composing, wiring, auditioning, or validating music, read
+`references/audio-quality.md`. It documents the proven legacy tracker limits,
+story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
+
 ## Workflow
 
 1. Confirm the user wants a homebrew/original VN project, a build of an
@@ -41,23 +45,48 @@ pipeline is known-good.
    Generate one excellent master per pose, quantize it once, and derive talk
    and blink locally from that locked master; do not ask imagegen to redraw
    animation frames independently.
-6. Convert with the upstream `runtime/tools/convert_json.py` through
+6. Give a release candidate a small authored score instead of one placeholder
+   loop. Reuse a motif across title, investigation, reveal, quiet aftermath,
+   and branch-specific endings; audition every tracker cue as WAV before ROM
+   integration, then record at least one cue from the compiled ROM.
+7. Convert with the upstream `runtime/tools/convert_json.py` through
    `make convert`, then build with `make NAME=<slug>`.
-7. Launch the resulting `.wsc` in Mesen or Mednafen. Verify that the emulator
+8. Launch the resulting `.wsc` in Mesen or Mednafen. Verify that the emulator
    detected the WonderSwan module and that recorded and real checksums match
    when using Mednafen.
-8. For system health, prefer the lab doctor over ad hoc checks:
+9. For system health, prefer the lab doctor over ad hoc checks:
    `doctor_wscvn_lab.py` for quick confidence, and
    `doctor_wscvn_lab.py --build-games` before sharing game builds.
-9. For `games/<slug>` builds, expect `game-readiness-report.json` to pass
+10. For `games/<slug>` builds, expect `game-readiness-report.json` to pass
    before compile; it is the portable starter-quality gate between raw assets
    and a ROM.
-10. For shareable `games/<slug>` builds, prefer `ship_wscvn_game.py`, which
+11. For shareable `games/<slug>` builds, prefer `ship_wscvn_game.py`, which
     rebuilds, packages, and verifies the fresh zip against the current game
     tree. If running steps manually, use `package_wscvn_game.py` followed by
     `verify_wscvn_game_release.py`; the zip manifest must bind the ROM,
     editable project, assets/previews, source art, review sheets, and reports
     by hash.
+
+## Audio Quality Gates
+
+- The proven legacy backend is a 32-step, 16th-note grid with up to four
+  wavetable channels per track. Use `square`, `triangle`, `sawtooth`, or
+  `sine`; the current runtime maps editor `noise` to square rather than true
+  hardware noise.
+- Change music at narrative pivots, not every node. Title, search, discovery,
+  home/aftermath, and materially different endings are useful cue boundaries.
+- Keep a shared melodic or harmonic motif across cues. Variation sounds like a
+  score; unrelated loops sound like an asset pack.
+- Run `scripts/render_wscvn_music_preview.py` and listen through two loops of
+  every cue. Reject silence, clipped mixes, ugly loop seams, accidental minor
+  seconds, and high square-wave parts that fight the dialogue.
+- Compile and confirm `NUM_TRACKS` plus scene `musicTrack` wiring. Then record
+  at least one cue from the real ROM with Mednafen `-soundrecord` and validate
+  it with `scripts/check_wscvn_audio_proof.py`.
+- Use `scripts/mesen_capture_wscvn.lua` through Mesen's headless `--testRunner`
+  for clean console-frame evidence. Pass that screenshot to
+  `ship_wscvn_game.py --screenshot` so the one-command release retains visual
+  proof instead of replacing it with an unbound smoke report.
 
 ## Visual Quality Gates
 

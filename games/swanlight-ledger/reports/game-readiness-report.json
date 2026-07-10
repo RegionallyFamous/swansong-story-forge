@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-10T19:18:01.672906+00:00",
+  "generated_at_utc": "2026-07-10T20:35:17.213431+00:00",
   "readiness_scope": "Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.",
   "errors": [],
   "warnings": [],
@@ -48,14 +48,14 @@
     },
     "project_file": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json",
-      "bytes": 325923,
-      "sha256": "ab7ec4e1d96d0f4826ac00dbe609a1a72a5db2eb3226d25be76cda4792eb879c"
+      "bytes": 352004,
+      "sha256": "1b1ff31bdf658ec4a173da1d96d02f3d3b415a7197a544fe8001144b25ec385f"
     },
     "project_counts": {
       "name": "Swanlight Ledger",
       "nodes": 25,
       "flags": 0,
-      "tracks": 1,
+      "tracks": 7,
       "backgrounds": 13,
       "characters": 12,
       "sfx": 0
@@ -337,7 +337,7 @@
       {
         "id": "bg_title",
         "orig_name": "title.png",
-        "embedded_sha256": "aace3376d9971f11a002c9b4ee2ad2c91eefc5e596f2005a84930ebeb50e09c4",
+        "embedded_sha256": "4ed714b9dfbb0ded38eb1b30ca6e1abe1dd032ad185e7214c05c2f0ec50bb284",
         "size": [
           224,
           144
@@ -348,7 +348,7 @@
         "rgb444_snapped": true,
         "alpha_coverage": 1.0,
         "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/title.png",
-        "local_sha256": "aace3376d9971f11a002c9b4ee2ad2c91eefc5e596f2005a84930ebeb50e09c4"
+        "local_sha256": "4ed714b9dfbb0ded38eb1b30ca6e1abe1dd032ad185e7214c05c2f0ec50bb284"
       }
     ],
     "characters": [
@@ -1206,8 +1206,8 @@
     "contact_sheet": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/contact_sheet.png",
       "exists": true,
-      "bytes": 196393,
-      "sha256": "ad1ad0eed796a95f106cf2f52f0caab9391160564123b4c54e5af3cb64021d73",
+      "bytes": 196278,
+      "sha256": "f99fd0e1c56f9e08f8ad9a614e9b60352a2f0f89a3f7c0e8f8f07a249f42e385",
       "size": [
         712,
         1182
@@ -1218,34 +1218,34 @@
       "scene_preview_sheet": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/scene_preview_sheet.png",
         "exists": true,
-        "bytes": 252262,
-        "sha256": "f4ff9458b609cbdc4fb8ac252d4750be9321d7112f0a2c465e0cff71189c230d",
+        "bytes": 252060,
+        "sha256": "0f674d6cbf4899b7067523068986aa2f087e6ace5a1a5ea20858fdb8faeb0894",
         "size": [
           712,
           1370
         ],
         "mode": "RGB",
         "unique_colors": 340,
-        "luma_stddev": 53.133
+        "luma_stddev": 53.125
       },
       "storyboard_sheet": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/storyboard_sheet.png",
         "exists": true,
-        "bytes": 98224,
-        "sha256": "c18e791035f09208f2ed04a439bcdbf125365435a6bb4f27c7ed475999abae63",
+        "bytes": 98205,
+        "sha256": "55f15339294d7347d516b4b1b2482d5ee03f1450ac0f743dd1238c23febf3fca",
         "size": [
           488,
           584
         ],
         "mode": "RGB",
         "unique_colors": 340,
-        "luma_stddev": 50.71
+        "luma_stddev": 50.704
       },
       "report": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/review-sheets-report.json",
         "exists": true,
         "bytes": 14301,
-        "sha256": "10dc3892af73df2743d17164ba8d6e0ede6e8bcadc2f03b620223d30c70882c8",
+        "sha256": "7512359f40ad6ff4824cae6901d1f1009626a863014a1df7a48f5f7dbdd4ccd8",
         "ok": true,
         "review_sheet_schema_version": 2,
         "font": {
@@ -1257,8 +1257,8 @@
         "project_file": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json",
           "exists": true,
-          "bytes": 325923,
-          "sha256": "ab7ec4e1d96d0f4826ac00dbe609a1a72a5db2eb3226d25be76cda4792eb879c"
+          "bytes": 352004,
+          "sha256": "1b1ff31bdf658ec4a173da1d96d02f3d3b415a7197a544fe8001144b25ec385f"
         },
         "nodes_rendered": 24,
         "preview_node_ids": [

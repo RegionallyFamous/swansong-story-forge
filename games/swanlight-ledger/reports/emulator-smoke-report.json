@@ -5,9 +5,9 @@
     "mednafen_version": "1.32.1",
     "module": "wswan(WonderSwan)",
     "rom_size_reported": "8192KiB",
-    "rom_md5": "0xb4f6bc3b24f16a5d4369778fe27f38ca",
-    "recorded_checksum": "0x64ce",
-    "real_checksum": "0x64ce"
+    "rom_md5": "0xdee28e9dedb759cad9a0847b50b06de5",
+    "recorded_checksum": "0xd180",
+    "real_checksum": "0xd180"
   },
   "verification": {
     "boot": {
@@ -24,14 +24,19 @@
     "visual": {
       "performed": false,
       "passed": null,
-      "status": "not-performed",
+      "status": "screenshot-proof-bound",
       "pixels_observed": false,
-      "proof_bound": false,
-      "screenshot": null
+      "proof_bound": true,
+      "screenshot": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/emulator-scene-proof-v3.png",
+        "bytes": 9196,
+        "sha256": "5c103935bcc21e7819a5d34f81f6e1ab2b5d44eb16eb5829273c5a69895bc2d8",
+        "media_type": "image/png"
+      }
     }
   },
   "result_scope": "boot-and-checksum",
   "exit_mode": "metadata-timeout-terminated",
   "rom": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local/swanlight-ledger.wsc",
-  "output_excerpt": "Starting Mednafen 1.32.1\n  Using module: wswan(WonderSwan)\n   ROM:       8192KiB\n   ROM MD5:   0xb4f6bc3b24f16a5d4369778fe27f38ca\n   Recorded Checksum:  0x64ce\n   Real Checksum:      0x64ce"
+  "output_excerpt": "Starting Mednafen 1.32.1\n  Using module: wswan(WonderSwan)\n   ROM:       8192KiB\n   ROM MD5:   0xdee28e9dedb759cad9a0847b50b06de5\n   Recorded Checksum:  0xd180\n   Real Checksum:      0xd180"
 }

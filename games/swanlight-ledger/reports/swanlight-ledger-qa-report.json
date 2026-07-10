@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-10T19:18:00.985743+00:00",
+  "generated_at_utc": "2026-07-10T20:35:16.434580+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
@@ -241,10 +241,95 @@
       "blocks": 46,
       "max_pause_block_chars": 72
     },
+    "soundtrack": {
+      "track_count": 7,
+      "tracks": [
+        {
+          "id": "track_rain_on_glass",
+          "name": "Rain on Glass",
+          "bpm": 78,
+          "channels": 4,
+          "events": 20
+        },
+        {
+          "id": "track_silver_index",
+          "name": "Silver Index",
+          "bpm": 102,
+          "channels": 4,
+          "events": 28
+        },
+        {
+          "id": "track_blue_wake",
+          "name": "Blue Wake",
+          "bpm": 92,
+          "channels": 4,
+          "events": 27
+        },
+        {
+          "id": "track_lamp_at_home",
+          "name": "Lamp at Home",
+          "bpm": 84,
+          "channels": 4,
+          "events": 24
+        },
+        {
+          "id": "track_blue_sleeve",
+          "name": "Blue Sleeve",
+          "bpm": 70,
+          "channels": 4,
+          "events": 15
+        },
+        {
+          "id": "track_tiny_tide",
+          "name": "Tiny Tide",
+          "bpm": 116,
+          "channels": 4,
+          "events": 32
+        },
+        {
+          "id": "track_open_shelf",
+          "name": "Open Shelf",
+          "bpm": 88,
+          "channels": 4,
+          "events": 20
+        }
+      ],
+      "cues": [
+        {
+          "node": "title",
+          "track": "track_rain_on_glass"
+        },
+        {
+          "node": "sale_opens",
+          "track": "track_silver_index"
+        },
+        {
+          "node": "test_table",
+          "track": "track_blue_wake"
+        },
+        {
+          "node": "home_arrival",
+          "track": "track_lamp_at_home"
+        },
+        {
+          "node": "preserve_page",
+          "track": "track_blue_sleeve"
+        },
+        {
+          "node": "play_first",
+          "track": "track_tiny_tide"
+        },
+        {
+          "node": "share_note",
+          "track": "track_open_shelf"
+        }
+      ]
+    },
     "art_direction": [
       "Final backgrounds are individually composed at 224x144 and quantized to 16 RGB444 colors.",
       "Final character families share one 96x128 master palette and alpha mask; talk and blink edits stay local.",
       "Textbox readability comes from the runtime's opaque panel instead of baked darkness in scene art.",
+      "The score uses one shared motif across title, investigation, discovery, home, and three branch-specific endings.",
       "All game/cart names are fictional; no commercial ROM contents or assets are used."
     ]
   }

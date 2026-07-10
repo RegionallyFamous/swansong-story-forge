@@ -34,6 +34,14 @@ CHAR_H = 128
 CHAR_SOURCE_SCALE = 4
 KEY = (0, 255, 0)
 
+TRACK_RAIN = "track_rain_on_glass"
+TRACK_INDEX = "track_silver_index"
+TRACK_WAKE = "track_blue_wake"
+TRACK_HOME = "track_lamp_at_home"
+TRACK_ARCHIVE = "track_blue_sleeve"
+TRACK_PLAY = "track_tiny_tide"
+TRACK_SHARE = "track_open_shelf"
+
 BACKGROUND_SPECS = [
     ("bg_title", "Swanlight Ledger Title", "bg_title_source_v2.png"),
     ("bg_library_sale", "Library Sale Table", "bg_library_sale_source_v2.png"),
@@ -548,6 +556,23 @@ def generate_character_source() -> None:
     sheet.save(CHAR_SOURCE)
 
 
+def add_title_plaque(image: Image.Image) -> Image.Image:
+    """Make the title's dark text field read as authored, not lost shadow detail."""
+    out = image.convert("RGB").copy()
+    palette = sorted(set(out.getdata()))
+    panel = nearest_palette_color(palette, (17, 17, 34))
+    border = nearest_palette_color(palette, (34, 51, 85))
+    inner = nearest_palette_color(palette, (17, 34, 51))
+    pin = nearest_palette_color(palette, (85, 85, 102))
+    draw = ImageDraw.Draw(out)
+    draw.rectangle((42, 27, 181, 62), fill=panel, outline=border)
+    draw.line((45, 30, 178, 30), fill=inner)
+    draw.line((45, 59, 178, 59), fill=inner)
+    for point in ((44, 29), (179, 29), (44, 60), (179, 60)):
+        draw.point(point, fill=pin)
+    return out
+
+
 def crop_backgrounds() -> dict[str, Path]:
     source = Image.open(BG_SOURCE).convert("RGB")
     outputs: dict[str, Path] = {}
@@ -557,6 +582,8 @@ def crop_backgrounds() -> dict[str, Path]:
         top = (index // columns) * WSC_H
         crop = source.crop((left, top, left + WSC_W, top + WSC_H))
         final = quantize_rgb(crop, 16)
+        if asset_id == "bg_title":
+            final = add_title_plaque(final)
         path = BG_ROOT / f"{asset_id.removeprefix('bg_')}.png"
         final.save(path)
         outputs[asset_id] = path
@@ -801,25 +828,115 @@ def end_node() -> dict[str, Any]:
     return node
 
 
-def make_track() -> dict[str, Any]:
-    steps = 32
+def tracker_channel(
+    wave: str,
+    volume: int,
+    events: list[tuple[int, str, int]],
+) -> dict[str, Any]:
+    pattern: list[dict[str, Any] | None] = [None] * 32
+    occupied: set[int] = set()
+    for step, note, length in events:
+        if not 0 <= step < 32 or not 1 <= length <= 32 - step:
+            raise ValueError(f"Invalid tracker event: {step=} {note=} {length=}")
+        span = set(range(step, step + length))
+        if occupied & span:
+            raise ValueError(f"Overlapping tracker event: {step=} {note=} {length=}")
+        occupied |= span
+        pattern[step] = {"note": note, "len": length}
+    return {"wave": wave, "vol": volume, "pattern": pattern}
 
-    def channel(wave: str, vol: int) -> dict[str, Any]:
-        return {"wave": wave, "vol": vol, "pattern": [None] * steps}
 
-    ch1 = channel("square", 7)
-    ch2 = channel("triangle", 6)
-    ch3 = channel("sawtooth", 3)
-    ch4 = channel("noise", 2)
-    for step, note in [(0, "E4"), (4, "G4"), (8, "B4"), (12, "G4"), (16, "A4"), (20, "B4"), (24, "D5"), (28, "B4")]:
-        ch1["pattern"][step] = {"note": note, "len": 2}
-    for step, note in [(0, "E3"), (8, "B2"), (16, "A2"), (24, "B2")]:
-        ch2["pattern"][step] = {"note": note, "len": 8}
-    for step, note in [(2, "B3"), (10, "D4"), (18, "C4"), (26, "B3")]:
-        ch3["pattern"][step] = {"note": note, "len": 4}
-    for step in range(0, steps, 8):
-        ch4["pattern"][step] = {"note": "C3", "len": 1}
-    return {"id": "track_swanlight_ledger", "name": "Ledger Lamp", "bpm": 108, "v": 1, "channels": [ch1, ch2, ch3, ch4]}
+def tracker_track(
+    track_id: str,
+    name: str,
+    bpm: int,
+    channels: list[dict[str, Any]],
+) -> dict[str, Any]:
+    return {"id": track_id, "name": name, "bpm": bpm, "v": 1, "channels": channels}
+
+
+def make_tracks() -> list[dict[str, Any]]:
+    # The seven cues share a small E-minor-to-G-major motif so scene changes
+    # feel like variations of one score instead of unrelated tracker loops.
+    return [
+        tracker_track(
+            TRACK_RAIN,
+            "Rain on Glass",
+            78,
+            [
+                tracker_channel("sine", 6, [(0, "E5", 3), (4, "B4", 2), (8, "G4", 3), (12, "B4", 2), (16, "D5", 3), (20, "B4", 2), (24, "A4", 3), (28, "F#4", 2)]),
+                tracker_channel("triangle", 5, [(0, "E3", 8), (8, "C3", 8), (16, "G2", 8), (24, "D3", 8)]),
+                tracker_channel("sine", 3, [(2, "B3", 4), (10, "G3", 4), (18, "B3", 4), (26, "A3", 4)]),
+                tracker_channel("sine", 2, [(7, "E6", 1), (15, "B5", 1), (23, "D6", 1), (31, "A5", 1)]),
+            ],
+        ),
+        tracker_track(
+            TRACK_INDEX,
+            "Silver Index",
+            102,
+            [
+                tracker_channel("square", 5, [(0, "E4", 2), (2, "G4", 2), (4, "B4", 2), (6, "G4", 2), (8, "D4", 2), (10, "F#4", 2), (12, "A4", 2), (14, "F#4", 2), (16, "C4", 2), (18, "E4", 2), (20, "G4", 2), (22, "E4", 2), (24, "B3", 2), (26, "D#4", 2), (28, "F#4", 2), (30, "D#4", 2)]),
+                tracker_channel("triangle", 5, [(0, "E3", 8), (8, "D3", 8), (16, "C3", 8), (24, "B2", 8)]),
+                tracker_channel("sine", 3, [(0, "B3", 8), (8, "A3", 8), (16, "G3", 8), (24, "F#3", 8)]),
+                tracker_channel("square", 1, [(4, "E5", 1), (12, "D5", 1), (20, "C5", 1), (28, "B4", 1)]),
+            ],
+        ),
+        tracker_track(
+            TRACK_WAKE,
+            "Blue Wake",
+            92,
+            [
+                tracker_channel("sine", 7, [(0, "B4", 4), (4, "D5", 2), (6, "E5", 2), (8, "G5", 4), (12, "E5", 4), (16, "D5", 4), (20, "B4", 2), (22, "A4", 2), (24, "B4", 4), (28, "F#4", 2), (30, "G4", 2)]),
+                tracker_channel("triangle", 5, [(0, "E3", 8), (8, "C3", 8), (16, "G2", 8), (24, "B2", 8)]),
+                tracker_channel("square", 3, [(0, "E4", 2), (4, "G4", 2), (8, "C4", 2), (12, "G4", 2), (16, "D4", 2), (20, "G4", 2), (24, "B3", 2), (28, "F#4", 2)]),
+                tracker_channel("sine", 2, [(6, "E6", 1), (14, "G6", 1), (22, "D6", 1), (30, "B5", 1)]),
+            ],
+        ),
+        tracker_track(
+            TRACK_HOME,
+            "Lamp at Home",
+            84,
+            [
+                tracker_channel("sine", 6, [(0, "B4", 4), (4, "D5", 2), (6, "E5", 2), (8, "A4", 4), (12, "F#4", 2), (14, "D4", 2), (16, "G4", 4), (20, "B4", 2), (22, "E5", 2), (24, "G4", 4), (28, "E4", 2), (30, "D4", 2)]),
+                tracker_channel("triangle", 5, [(0, "G2", 8), (8, "D3", 8), (16, "E3", 8), (24, "C3", 8)]),
+                tracker_channel("sine", 3, [(0, "D4", 8), (8, "A3", 8), (16, "B3", 8), (24, "G3", 8)]),
+                tracker_channel("square", 1, [(7, "G5", 1), (15, "A5", 1), (23, "B5", 1), (31, "G5", 1)]),
+            ],
+        ),
+        tracker_track(
+            TRACK_ARCHIVE,
+            "Blue Sleeve",
+            70,
+            [
+                tracker_channel("sine", 6, [(0, "E5", 6), (8, "D5", 4), (12, "B4", 4), (16, "C5", 6), (24, "B4", 4), (28, "F#4", 4)]),
+                tracker_channel("triangle", 5, [(0, "E3", 16), (16, "C3", 8), (24, "B2", 8)]),
+                tracker_channel("sine", 3, [(0, "B3", 8), (8, "G3", 8), (16, "G3", 8), (24, "F#3", 8)]),
+                tracker_channel("sine", 2, [(15, "B5", 1), (31, "E5", 1)]),
+            ],
+        ),
+        tracker_track(
+            TRACK_PLAY,
+            "Tiny Tide",
+            116,
+            [
+                tracker_channel("square", 5, [(0, "G4", 2), (2, "B4", 2), (4, "D5", 2), (6, "B4", 2), (8, "C5", 2), (10, "E5", 2), (12, "G5", 2), (14, "E5", 2), (16, "D5", 2), (18, "F#5", 2), (20, "A5", 2), (22, "F#5", 2), (24, "G4", 2), (26, "B4", 2), (28, "D5", 2), (30, "G5", 2)]),
+                tracker_channel("triangle", 5, [(0, "G2", 8), (8, "C3", 8), (16, "D3", 8), (24, "G2", 8)]),
+                tracker_channel("sine", 4, [(0, "D5", 4), (4, "E5", 4), (8, "G5", 4), (12, "E5", 4), (16, "A5", 4), (20, "F#5", 4), (24, "D5", 4), (28, "B4", 4)]),
+                tracker_channel("sine", 2, [(3, "G6", 1), (11, "C6", 1), (19, "D6", 1), (27, "G6", 1)]),
+            ],
+        ),
+        tracker_track(
+            TRACK_SHARE,
+            "Open Shelf",
+            88,
+            [
+                tracker_channel("sine", 6, [(0, "E5", 4), (4, "G5", 4), (8, "D5", 4), (12, "B4", 4), (16, "E5", 4), (20, "C5", 4), (24, "A4", 4), (28, "G4", 4)]),
+                tracker_channel("triangle", 5, [(0, "C3", 8), (8, "G2", 8), (16, "A2", 8), (24, "F2", 8)]),
+                tracker_channel("sine", 3, [(0, "G3", 8), (8, "D4", 8), (16, "E4", 8), (24, "C4", 8)]),
+                tracker_channel("square", 1, [(6, "C6", 1), (14, "B5", 1), (22, "A5", 1), (30, "G5", 1)]),
+            ],
+        ),
+    ]
 
 
 def make_nodes() -> list[dict[str, Any]]:
@@ -836,7 +953,7 @@ def make_nodes() -> list[dict[str, Any]]:
             "titleMenu": "Begin|Load",
             "speakerColor": "#ffee99",
             "musicAction": "change",
-            "musicTrack": "track_swanlight_ledger",
+            "musicTrack": TRACK_RAIN,
         }
     )
     return [
@@ -851,7 +968,7 @@ def make_nodes() -> list[dict[str, Any]]:
             pos="left",
             particles="rain",
             music_action="change",
-            music_track="track_swanlight_ledger",
+            music_track=TRACK_INDEX,
             transition="fade",
         ),
         scene(
@@ -905,6 +1022,8 @@ def make_nodes() -> list[dict[str, Any]]:
             "bg_test_table",
             pos="right",
             particles="dust",
+            music_action="change",
+            music_track=TRACK_WAKE,
             transition="fade",
         ),
         scene(
@@ -1024,6 +1143,8 @@ def make_nodes() -> list[dict[str, Any]]:
             "bg_home_shelf",
             particles="none",
             screen_fx="none",
+            music_action="change",
+            music_track=TRACK_HOME,
             transition="fade",
             show_character=False,
         ),
@@ -1054,6 +1175,8 @@ def make_nodes() -> list[dict[str, Any]]:
             pos="left",
             particles="stars",
             mood="hope",
+            music_action="change",
+            music_track=TRACK_ARCHIVE,
             transition="fade",
         ),
         scene(
@@ -1065,6 +1188,8 @@ def make_nodes() -> list[dict[str, Any]]:
             "bg_end_play",
             pos="right",
             particles="stars",
+            music_action="change",
+            music_track=TRACK_PLAY,
             transition="fade",
         ),
         scene(
@@ -1077,6 +1202,8 @@ def make_nodes() -> list[dict[str, Any]]:
             pos="left",
             particles="stars",
             mood="warm",
+            music_action="change",
+            music_track=TRACK_SHARE,
             transition="fade",
         ),
         scene(
@@ -1140,7 +1267,7 @@ def make_project(backgrounds: dict[str, Path], characters: dict[str, Path]) -> d
         "startNodeId": "title",
         "nodes": make_nodes(),
         "flags": [],
-        "tracks": [make_track()],
+        "tracks": make_tracks(),
         "assets": {
             "backgrounds": [
                 image_asset(asset_id, bg_names[asset_id], path, "image")
@@ -1188,6 +1315,77 @@ def validate_text(nodes: list[dict[str, Any]], errors: list[str]) -> dict[str, A
         if len(node.get("choices") or []) > 4:
             errors.append(f"{node['id']} has more than 4 choices")
     return {"blocks": blocks, "max_pause_block_chars": max_block}
+
+
+def validate_soundtrack(project: dict[str, Any], errors: list[str]) -> dict[str, Any]:
+    tracks = project.get("tracks") or []
+    track_ids = [str(track.get("id") or "") for track in tracks]
+    if len(track_ids) != len(set(track_ids)):
+        errors.append("Soundtrack track IDs are not unique")
+    if len(tracks) < 4:
+        errors.append("Soundtrack needs distinct title, investigation, discovery, and ending cues")
+
+    track_facts: list[dict[str, Any]] = []
+    for track in tracks:
+        track_id = str(track.get("id") or "")
+        channels = track.get("channels") or []
+        if not track_id:
+            errors.append("Soundtrack track is missing an ID")
+        if not 1 <= len(channels) <= 4:
+            errors.append(f"{track_id or '<missing>'} has {len(channels)} channels, expected 1..4")
+        event_count = 0
+        for channel_index, channel in enumerate(channels):
+            wave = str(channel.get("wave") or "")
+            if wave not in {"square", "triangle", "sawtooth", "sine"}:
+                errors.append(f"{track_id} channel {channel_index + 1} uses unsupported wave {wave!r}")
+            volume = int(channel.get("vol", -1))
+            if not 0 <= volume <= 15:
+                errors.append(f"{track_id} channel {channel_index + 1} volume is outside 0..15")
+            pattern = channel.get("pattern")
+            if not isinstance(pattern, list) or len(pattern) != 32:
+                errors.append(f"{track_id} channel {channel_index + 1} must have exactly 32 steps")
+                continue
+            occupied: set[int] = set()
+            for step, event in enumerate(pattern):
+                if event is None:
+                    continue
+                event_count += 1
+                length = int(event.get("len", 0)) if isinstance(event, dict) else 0
+                note = str(event.get("note") or "") if isinstance(event, dict) else ""
+                if not note or not 1 <= length <= 32 - step:
+                    errors.append(f"{track_id} channel {channel_index + 1} has invalid event at step {step}")
+                    continue
+                span = set(range(step, step + length))
+                if occupied & span:
+                    errors.append(f"{track_id} channel {channel_index + 1} overlaps at step {step}")
+                occupied |= span
+        track_facts.append(
+            {
+                "id": track_id,
+                "name": str(track.get("name") or ""),
+                "bpm": int(track.get("bpm", 0)),
+                "channels": len(channels),
+                "events": event_count,
+            }
+        )
+
+    cues = [
+        {"node": str(node.get("id") or ""), "track": str(node.get("musicTrack") or "")}
+        for node in project.get("nodes") or []
+        if node.get("musicAction") == "change"
+    ]
+    known = set(track_ids)
+    for cue in cues:
+        if cue["track"] not in known:
+            errors.append(f"{cue['node']} references missing soundtrack track {cue['track']!r}")
+    ending_tracks = {
+        cue["track"]
+        for cue in cues
+        if cue["node"] in {"preserve_page", "play_first", "share_note"}
+    }
+    if ending_tracks != {TRACK_ARCHIVE, TRACK_PLAY, TRACK_SHARE}:
+        errors.append("The three endings must each start their own soundtrack cue")
+    return {"track_count": len(tracks), "tracks": track_facts, "cues": cues}
 
 
 def checkerboard(size: tuple[int, int], cell: int = 8) -> Image.Image:
@@ -1260,6 +1458,7 @@ def write_report(project: dict[str, Any], backgrounds: dict[str, Path], characte
         if facts["visible_colors"] > 15:
             errors.append(f"{asset_id} has {facts['visible_colors']} visible colors")
     text_facts = validate_text(project["nodes"], errors)
+    soundtrack_facts = validate_soundtrack(project, errors)
     payload = {
         "ok": not errors,
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
@@ -1273,10 +1472,12 @@ def write_report(project: dict[str, Any], backgrounds: dict[str, Path], characte
             "backgrounds": bg_facts,
             "characters": char_facts,
             "text": text_facts,
+            "soundtrack": soundtrack_facts,
             "art_direction": [
                 "Final backgrounds are individually composed at 224x144 and quantized to 16 RGB444 colors.",
                 "Final character families share one 96x128 master palette and alpha mask; talk and blink edits stay local.",
                 "Textbox readability comes from the runtime's opaque panel instead of baked darkness in scene art.",
+                "The score uses one shared motif across title, investigation, discovery, home, and three branch-specific endings.",
                 "All game/cart names are fictional; no commercial ROM contents or assets are used.",
             ],
         },

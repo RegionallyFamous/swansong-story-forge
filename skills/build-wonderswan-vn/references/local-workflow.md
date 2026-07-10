@@ -722,6 +722,35 @@ Mednafen should report `Using module: wswan(WonderSwan)`, the ROM size, and
 matching recorded/real checksums. Keep the foreground exec session alive while
 the user is testing. Press `F1` in Mednafen for help and `Esc` to quit.
 
+For a clean framebuffer proof from the compiled ROM, use the lab's headless
+Mesen script. It avoids capturing desktop chrome and works around macOS
+Documents-folder prompts:
+
+```bash
+cp games/swanlight-ledger/runtime-local/swanlight-ledger.wsc \
+  /private/tmp/swanlight-ledger.wsc
+env WSCVN_SCREENSHOT=/private/tmp/swanlight-ledger-title.png \
+    WSCVN_CAPTURE_FRAME=120 \
+  /Applications/Mesen.app/Contents/MacOS/Mesen \
+    --testRunner scripts/mesen_capture_wscvn.lua \
+    /private/tmp/swanlight-ledger.wsc \
+    --debug.scriptWindow.allowIoOsAccess=true --timeout=10
+```
+
+The same script accepts `WSCVN_PRESS_A_FRAMES=120,340` to start the game and
+clear a later pause before capture. Bind an approved screenshot through the
+single release command:
+
+```bash
+python3 scripts/ship_wscvn_game.py swanlight-ledger \
+  --screenshot games/swanlight-ledger/assets/emulator-scene-proof-v3.png
+```
+
+For scoring, WAV auditions, and Mednafen `-soundrecord` proof from the compiled
+ROM, follow `audio-quality.md`. `Swanlight Ledger` is the current worked sample:
+seven cues, three branch-specific ending arrangements, clean Mesen title/scene
+captures, and an emulator-recorded title proof under `games/swanlight-ledger`.
+
 ## Project Authoring Notes
 
 Minimal asset-free projects can rely on:

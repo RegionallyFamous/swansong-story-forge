@@ -50,9 +50,16 @@ def report_path(root: Path, slug: str) -> Path:
     return game_root(root, slug) / "reports" / "ship-report.json"
 
 
-def ship_steps(slug: str, python: str = sys.executable) -> list[tuple[str, list[str]]]:
+def ship_steps(
+    slug: str,
+    python: str = sys.executable,
+    screenshot: Path | None = None,
+) -> list[tuple[str, list[str]]]:
+    build = [python, str(BUILD_SCRIPT), slug]
+    if screenshot is not None:
+        build.extend(["--screenshot", str(screenshot)])
     return [
-        ("build", [python, str(BUILD_SCRIPT), slug]),
+        ("build", build),
         ("package", [python, str(PACKAGE_SCRIPT), slug]),
         ("verify", [python, str(VERIFY_SCRIPT), slug]),
     ]
@@ -161,18 +168,31 @@ def validate_final_reports(root: Path, slug: str) -> tuple[list[str], dict[str, 
     }
 
 
-def run_ship(slug: str, *, root: Path = ROOT, report: Path | None = None, runner: Runner = run_command) -> int:
+def run_ship(
+    slug: str,
+    *,
+    root: Path = ROOT,
+    report: Path | None = None,
+    screenshot: Path | None = None,
+    runner: Runner = run_command,
+) -> int:
     slug = validate_slug(slug)
     game = game_root(root, slug)
     report = report or report_path(root, slug)
     commands: list[dict[str, Any]] = []
     errors: list[str] = []
-    facts: dict[str, Any] = {"slug": slug, "game_root": str(game)}
+    facts: dict[str, Any] = {
+        "slug": slug,
+        "game_root": str(game),
+        "emulator_screenshot": str(screenshot) if screenshot is not None else None,
+    }
 
     if not game.exists():
         errors.append(f"Game root not found: {game}")
+    if screenshot is not None and not screenshot.is_file():
+        errors.append(f"Emulator screenshot not found: {screenshot}")
     if not errors:
-        for name, cmd in ship_steps(slug):
+        for name, cmd in ship_steps(slug, screenshot=screenshot):
             result = runner(name, cmd, root)
             commands.append(result)
             if result.get("returncode") != 0:
@@ -209,6 +229,7 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Build, package, and verify a games/<slug> WSC VN release.")
     parser.add_argument("slug")
     parser.add_argument("--report", type=Path)
+    parser.add_argument("--screenshot", type=Path, help="Real-emulator PNG/JPEG to bind through build, package, and verification.")
     return parser.parse_args()
 
 
@@ -216,7 +237,8 @@ def main() -> int:
     args = parse_args()
     try:
         report = args.report.expanduser().resolve() if args.report else None
-        return run_ship(args.slug, report=report)
+        screenshot = args.screenshot.expanduser().resolve() if args.screenshot else None
+        return run_ship(args.slug, report=report, screenshot=screenshot)
     except Exception as exc:
         print(f"[x] {exc}")
         return 2

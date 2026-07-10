@@ -1,7 +1,7 @@
 # Current WonderSwan VN Releases
 
-- Generated UTC: `2026-07-10T19:18:39.366003+00:00`
-- Status fingerprint: `841389f819d65cc4495de2e1b1674c84763c7a722fab35aa25643718a042d46a`
+- Generated UTC: `2026-07-10T20:42:54.455904+00:00`
+- Status fingerprint: `e6f11f64cceb411aaafe34f4bd1115d9d049e98dd8468b306a3f8b8d16ef265d`
 - Overall status: `ok`
 - Games: `8`
 
@@ -121,9 +121,9 @@
 
 - Ship status: `ok`
 - ROM: `games/swanlight-ledger/runtime-local/swanlight-ledger.wsc`
-- Release zip: `games/swanlight-ledger/releases/20260710T191808Z-628715603a3c.zip`
-- Zip SHA-256: `55133be68478186ba580fd39ccb253320658f612261c687bd707ea0e1d3c2857`
-- Mednafen: `wswan(WonderSwan)` checksum `0x64ce`
+- Release zip: `games/swanlight-ledger/releases/20260710T203523Z-9b210f01fc6b.zip`
+- Zip SHA-256: `564dc0a925226c8c7b3e087ddc64b3226bd3b436cd5f314832c691fda7b17815`
+- Mednafen: `wswan(WonderSwan)` checksum `0xd180`
 - Content: `25` nodes, `21` scenes, `13` backgrounds, `12` character frames, `3` endings
 - Visual proof: `27` source sheets, `4` sprite families, talk/blink face delta `1.978`/`7.535`
 - Contact sheet: `games/swanlight-ledger/assets/contact_sheet.png`
