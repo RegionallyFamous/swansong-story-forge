@@ -1,0 +1,2947 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:18:10.406738+00:00",
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "checked_files": 84,
+    "checked_game_source_wrappers": [
+      "games/backlight-bazaar/README.md",
+      "games/backlight-bazaar/build_backlight_bazaar.py",
+      "games/catalog-after-midnight/README.md",
+      "games/catalog-after-midnight/build_catalog_after_midnight.py",
+      "games/last-blue-spine/README.md",
+      "games/last-blue-spine/build_last_blue_spine.py",
+      "games/mono-cart-morning/README.md",
+      "games/mono-cart-morning/build_mono_cart_morning.py",
+      "games/pocket-harbor/README.md",
+      "games/pocket-harbor/build_pocket_harbor.py",
+      "games/soft-click-sunday/README.md",
+      "games/soft-click-sunday/build_soft_click_sunday.py",
+      "games/swan-case-club/README.md",
+      "games/swan-case-club/build_swan_case_club.py",
+      "games/swanlight-ledger/README.md",
+      "games/swanlight-ledger/build_swanlight_ledger.py"
+    ],
+    "files": {
+      ".gitignore": {
+        "bytes": 475,
+        "lines": 16
+      },
+      "AGENTS.md": {
+        "bytes": 1082,
+        "lines": 22
+      },
+      "CURRENT_RELEASES.md": {
+        "bytes": 8034,
+        "lines": 140
+      },
+      "README.md": {
+        "bytes": 30546,
+        "lines": 632
+      },
+      "docs/cross-console-text-tooling-research.md": {
+        "bytes": 4941,
+        "lines": 106
+      },
+      "docs/reusable-wonderswan-sprite-workflow.md": {
+        "bytes": 17088,
+        "lines": 369
+      },
+      "docs/sprite-art-direction.md": {
+        "bytes": 8828,
+        "lines": 174
+      },
+      "games/backlight-bazaar/README.md": {
+        "bytes": 1475,
+        "lines": 42
+      },
+      "games/backlight-bazaar/build_backlight_bazaar.py": {
+        "bytes": 37323,
+        "lines": 978,
+        "python_ast": "ok"
+      },
+      "games/catalog-after-midnight/README.md": {
+        "bytes": 1742,
+        "lines": 46
+      },
+      "games/catalog-after-midnight/build_catalog_after_midnight.py": {
+        "bytes": 43550,
+        "lines": 1127,
+        "python_ast": "ok"
+      },
+      "games/last-blue-spine/README.md": {
+        "bytes": 1593,
+        "lines": 46
+      },
+      "games/last-blue-spine/build_last_blue_spine.py": {
+        "bytes": 25169,
+        "lines": 729,
+        "python_ast": "ok"
+      },
+      "games/mono-cart-morning/README.md": {
+        "bytes": 1713,
+        "lines": 47
+      },
+      "games/mono-cart-morning/build_mono_cart_morning.py": {
+        "bytes": 43182,
+        "lines": 1119,
+        "python_ast": "ok"
+      },
+      "games/pocket-harbor/README.md": {
+        "bytes": 657,
+        "lines": 27
+      },
+      "games/pocket-harbor/build_pocket_harbor.py": {
+        "bytes": 28182,
+        "lines": 824,
+        "python_ast": "ok"
+      },
+      "games/soft-click-sunday/README.md": {
+        "bytes": 1728,
+        "lines": 49
+      },
+      "games/soft-click-sunday/build_soft_click_sunday.py": {
+        "bytes": 27306,
+        "lines": 799,
+        "python_ast": "ok"
+      },
+      "games/swan-case-club/README.md": {
+        "bytes": 1678,
+        "lines": 47
+      },
+      "games/swan-case-club/build_swan_case_club.py": {
+        "bytes": 38248,
+        "lines": 1016,
+        "python_ast": "ok"
+      },
+      "games/swanlight-ledger/README.md": {
+        "bytes": 1748,
+        "lines": 47
+      },
+      "games/swanlight-ledger/build_swanlight_ledger.py": {
+        "bytes": 49262,
+        "lines": 1306,
+        "python_ast": "ok"
+      },
+      "projects/signal-before-dawn-slice.wscvn.json": {
+        "bytes": 305027,
+        "lines": 3023,
+        "json": "ok"
+      },
+      "projects/signal-before-dawn.wscvn.json": {
+        "bytes": 18407,
+        "lines": 737,
+        "json": "ok"
+      },
+      "scripts/approve_wscvn_sprite_audition.py": {
+        "bytes": 7369,
+        "lines": 196,
+        "python_ast": "ok"
+      },
+      "scripts/audit_signal_before_dawn_slice.py": {
+        "bytes": 26704,
+        "lines": 589,
+        "python_ast": "ok"
+      },
+      "scripts/audit_wscvn_releases.py": {
+        "bytes": 32746,
+        "lines": 690,
+        "python_ast": "ok"
+      },
+      "scripts/audition_wscvn_sprite_sheet.py": {
+        "bytes": 41510,
+        "lines": 1068,
+        "python_ast": "ok"
+      },
+      "scripts/build_signal_before_dawn_slice.py": {
+        "bytes": 11844,
+        "lines": 330,
+        "python_ast": "ok"
+      },
+      "scripts/build_wscvn_game.py": {
+        "bytes": 20698,
+        "lines": 490,
+        "python_ast": "ok"
+      },
+      "scripts/check_build_wonderswan_vn_skill.py": {
+        "bytes": 12412,
+        "lines": 346,
+        "python_ast": "ok"
+      },
+      "scripts/check_signal_before_dawn_tree.py": {
+        "bytes": 26146,
+        "lines": 701,
+        "python_ast": "ok"
+      },
+      "scripts/check_wscvn_game_project.py": {
+        "bytes": 15824,
+        "lines": 365,
+        "python_ast": "ok"
+      },
+      "scripts/check_wscvn_game_readiness.py": {
+        "bytes": 63992,
+        "lines": 1542,
+        "python_ast": "ok"
+      },
+      "scripts/check_wscvn_graphics_contract.py": {
+        "bytes": 45134,
+        "lines": 1070,
+        "python_ast": "ok"
+      },
+      "scripts/check_wscvn_light_novel_readiness.py": {
+        "bytes": 19705,
+        "lines": 464,
+        "python_ast": "ok"
+      },
+      "scripts/check_wscvn_text_contract.py": {
+        "bytes": 22111,
+        "lines": 541,
+        "python_ast": "ok"
+      },
+      "scripts/check_wscvn_visual_contract.py": {
+        "bytes": 30864,
+        "lines": 717,
+        "python_ast": "ok"
+      },
+      "scripts/doctor_signal_before_dawn_slice.py": {
+        "bytes": 16143,
+        "lines": 344,
+        "python_ast": "ok"
+      },
+      "scripts/doctor_wscvn_lab.py": {
+        "bytes": 25705,
+        "lines": 612,
+        "python_ast": "ok"
+      },
+      "scripts/make_signal_before_dawn_slice.py": {
+        "bytes": 101360,
+        "lines": 2705,
+        "python_ast": "ok"
+      },
+      "scripts/make_wscvn_game_review_sheets.py": {
+        "bytes": 24350,
+        "lines": 674,
+        "python_ast": "ok"
+      },
+      "scripts/package_signal_before_dawn_slice.py": {
+        "bytes": 11704,
+        "lines": 292,
+        "python_ast": "ok"
+      },
+      "scripts/package_wscvn_game.py": {
+        "bytes": 26701,
+        "lines": 582,
+        "python_ast": "ok"
+      },
+      "scripts/repro_signal_before_dawn_slice.py": {
+        "bytes": 6702,
+        "lines": 183,
+        "python_ast": "ok"
+      },
+      "scripts/review_signal_before_dawn_visuals.py": {
+        "bytes": 30545,
+        "lines": 701,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_build_wonderswan_vn_skill.py": {
+        "bytes": 9221,
+        "lines": 258,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_signal_before_dawn_audit_guards.py": {
+        "bytes": 18787,
+        "lines": 541,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_signal_before_dawn_guards.py": {
+        "bytes": 33610,
+        "lines": 699,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_signal_before_dawn_tree_guards.py": {
+        "bytes": 13738,
+        "lines": 394,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_signal_before_dawn_visual_review_guards.py": {
+        "bytes": 18486,
+        "lines": 465,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_signal_ship_gate.py": {
+        "bytes": 12557,
+        "lines": 307,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_wscvn_game_audit.py": {
+        "bytes": 10454,
+        "lines": 310,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_wscvn_game_builder.py": {
+        "bytes": 21600,
+        "lines": 567,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_wscvn_game_readiness.py": {
+        "bytes": 36392,
+        "lines": 858,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_wscvn_game_release.py": {
+        "bytes": 64260,
+        "lines": 1446,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_wscvn_game_review_sheets_runtime.py": {
+        "bytes": 7276,
+        "lines": 187,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_wscvn_game_ship.py": {
+        "bytes": 8516,
+        "lines": 241,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_wscvn_graphics_contract.py": {
+        "bytes": 23537,
+        "lines": 535,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_wscvn_lab_status.py": {
+        "bytes": 44320,
+        "lines": 986,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_wscvn_light_novel_readiness.py": {
+        "bytes": 12707,
+        "lines": 329,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_wscvn_release_inventory.py": {
+        "bytes": 30591,
+        "lines": 747,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_wscvn_rom_smoke.py": {
+        "bytes": 7137,
+        "lines": 197,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_wscvn_sprite_approval.py": {
+        "bytes": 5844,
+        "lines": 145,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_wscvn_sprite_approval_guards.py": {
+        "bytes": 11569,
+        "lines": 329,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_wscvn_sprite_audition.py": {
+        "bytes": 6079,
+        "lines": 162,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_wscvn_sprite_family.py": {
+        "bytes": 4638,
+        "lines": 117,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_wscvn_text_contract.py": {
+        "bytes": 6650,
+        "lines": 194,
+        "python_ast": "ok"
+      },
+      "scripts/selftest_wscvn_visual_contract.py": {
+        "bytes": 12202,
+        "lines": 302,
+        "python_ast": "ok"
+      },
+      "scripts/ship_signal_before_dawn_slice.py": {
+        "bytes": 19123,
+        "lines": 446,
+        "python_ast": "ok"
+      },
+      "scripts/ship_wscvn_game.py": {
+        "bytes": 8222,
+        "lines": 226,
+        "python_ast": "ok"
+      },
+      "scripts/smoke_signal_before_dawn_rom.py": {
+        "bytes": 513,
+        "lines": 21,
+        "python_ast": "ok"
+      },
+      "scripts/smoke_wscvn_rom.py": {
+        "bytes": 8907,
+        "lines": 263,
+        "python_ast": "ok"
+      },
+      "scripts/status_wscvn_lab.py": {
+        "bytes": 57649,
+        "lines": 1237,
+        "python_ast": "ok"
+      },
+      "scripts/validate_signal_before_dawn_slice.py": {
+        "bytes": 47446,
+        "lines": 1077,
+        "python_ast": "ok"
+      },
+      "scripts/verify_release_signal_before_dawn_slice.py": {
+        "bytes": 28339,
+        "lines": 618,
+        "python_ast": "ok"
+      },
+      "scripts/verify_wscvn_game_release.py": {
+        "bytes": 56667,
+        "lines": 1331,
+        "python_ast": "ok"
+      },
+      "scripts/wscvn_release_evidence.py": {
+        "bytes": 7501,
+        "lines": 190,
+        "python_ast": "ok"
+      },
+      "scripts/wscvn_sprite_family.py": {
+        "bytes": 3724,
+        "lines": 111,
+        "python_ast": "ok"
+      },
+      "skills/build-wonderswan-vn/SKILL.md": {
+        "bytes": 11025,
+        "lines": 171
+      },
+      "skills/build-wonderswan-vn/references/graphics-quality.md": {
+        "bytes": 12393,
+        "lines": 222
+      },
+      "skills/build-wonderswan-vn/references/local-workflow.md": {
+        "bytes": 41070,
+        "lines": 800
+      },
+      "skills/build-wonderswan-vn/references/visual-contract-template.json": {
+        "bytes": 1257,
+        "lines": 68,
+        "json": "ok"
+      }
+    },
+    "gitignore": {
+      "exists": true,
+      "required_rules_present": true,
+      "forbidden_rules_absent": true
+    },
+    "game_source_wrappers": {
+      "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games",
+      "games": {
+        "backlight-bazaar": {
+          "readme": {
+            "path": "games/backlight-bazaar/README.md",
+            "exists": true
+          },
+          "builders": [
+            {
+              "path": "games/backlight-bazaar/build_backlight_bazaar.py",
+              "exists": true
+            }
+          ],
+          "ignored": []
+        },
+        "catalog-after-midnight": {
+          "readme": {
+            "path": "games/catalog-after-midnight/README.md",
+            "exists": true
+          },
+          "builders": [
+            {
+              "path": "games/catalog-after-midnight/build_catalog_after_midnight.py",
+              "exists": true
+            }
+          ],
+          "ignored": []
+        },
+        "last-blue-spine": {
+          "readme": {
+            "path": "games/last-blue-spine/README.md",
+            "exists": true
+          },
+          "builders": [
+            {
+              "path": "games/last-blue-spine/build_last_blue_spine.py",
+              "exists": true
+            }
+          ],
+          "ignored": []
+        },
+        "mono-cart-morning": {
+          "readme": {
+            "path": "games/mono-cart-morning/README.md",
+            "exists": true
+          },
+          "builders": [
+            {
+              "path": "games/mono-cart-morning/build_mono_cart_morning.py",
+              "exists": true
+            }
+          ],
+          "ignored": []
+        },
+        "pocket-harbor": {
+          "readme": {
+            "path": "games/pocket-harbor/README.md",
+            "exists": true
+          },
+          "builders": [
+            {
+              "path": "games/pocket-harbor/build_pocket_harbor.py",
+              "exists": true
+            }
+          ],
+          "ignored": []
+        },
+        "soft-click-sunday": {
+          "readme": {
+            "path": "games/soft-click-sunday/README.md",
+            "exists": true
+          },
+          "builders": [
+            {
+              "path": "games/soft-click-sunday/build_soft_click_sunday.py",
+              "exists": true
+            }
+          ],
+          "ignored": []
+        },
+        "swan-case-club": {
+          "readme": {
+            "path": "games/swan-case-club/README.md",
+            "exists": true
+          },
+          "builders": [
+            {
+              "path": "games/swan-case-club/build_swan_case_club.py",
+              "exists": true
+            }
+          ],
+          "ignored": []
+        },
+        "swanlight-ledger": {
+          "readme": {
+            "path": "games/swanlight-ledger/README.md",
+            "exists": true
+          },
+          "builders": [
+            {
+              "path": "games/swanlight-ledger/build_swanlight_ledger.py",
+              "exists": true
+            }
+          ],
+          "ignored": []
+        }
+      }
+    },
+    "game_builder_determinism": {
+      "games/backlight-bazaar/build_backlight_bazaar.py": {
+        "checked": true,
+        "has_project_timestamps": true,
+        "has_make_project": true,
+        "dynamic_timestamp_calls": [
+          {
+            "line": 88,
+            "function": "project_timestamps"
+          },
+          {
+            "line": 938,
+            "function": "write_report"
+          }
+        ],
+        "project_metadata_values": {
+          "created": "created",
+          "modified": "modified"
+        }
+      },
+      "games/catalog-after-midnight/build_catalog_after_midnight.py": {
+        "checked": true,
+        "has_project_timestamps": true,
+        "has_make_project": true,
+        "dynamic_timestamp_calls": [
+          {
+            "line": 86,
+            "function": "project_timestamps"
+          },
+          {
+            "line": 1083,
+            "function": "write_report"
+          }
+        ],
+        "project_metadata_values": {
+          "created": "created",
+          "modified": "modified"
+        }
+      },
+      "games/last-blue-spine/build_last_blue_spine.py": {
+        "checked": true,
+        "has_project_timestamps": true,
+        "has_make_project": true,
+        "dynamic_timestamp_calls": [
+          {
+            "line": 58,
+            "function": "project_timestamps"
+          },
+          {
+            "line": 687,
+            "function": "write_report"
+          }
+        ],
+        "project_metadata_values": {
+          "created": "created",
+          "modified": "modified"
+        }
+      },
+      "games/mono-cart-morning/build_mono_cart_morning.py": {
+        "checked": true,
+        "has_project_timestamps": true,
+        "has_make_project": true,
+        "dynamic_timestamp_calls": [
+          {
+            "line": 88,
+            "function": "project_timestamps"
+          },
+          {
+            "line": 1075,
+            "function": "write_report"
+          }
+        ],
+        "project_metadata_values": {
+          "created": "created",
+          "modified": "modified"
+        }
+      },
+      "games/pocket-harbor/build_pocket_harbor.py": {
+        "checked": true,
+        "has_project_timestamps": true,
+        "has_make_project": true,
+        "dynamic_timestamp_calls": [
+          {
+            "line": 58,
+            "function": "project_timestamps"
+          },
+          {
+            "line": 782,
+            "function": "write_report"
+          }
+        ],
+        "project_metadata_values": {
+          "created": "created",
+          "modified": "modified"
+        }
+      },
+      "games/soft-click-sunday/build_soft_click_sunday.py": {
+        "checked": true,
+        "has_project_timestamps": true,
+        "has_make_project": true,
+        "dynamic_timestamp_calls": [
+          {
+            "line": 59,
+            "function": "project_timestamps"
+          },
+          {
+            "line": 758,
+            "function": "write_report"
+          }
+        ],
+        "project_metadata_values": {
+          "created": "created",
+          "modified": "modified"
+        }
+      },
+      "games/swan-case-club/build_swan_case_club.py": {
+        "checked": true,
+        "has_project_timestamps": true,
+        "has_make_project": true,
+        "dynamic_timestamp_calls": [
+          {
+            "line": 88,
+            "function": "project_timestamps"
+          },
+          {
+            "line": 976,
+            "function": "write_report"
+          }
+        ],
+        "project_metadata_values": {
+          "created": "created",
+          "modified": "modified"
+        }
+      },
+      "games/swanlight-ledger/build_swanlight_ledger.py": {
+        "checked": true,
+        "has_project_timestamps": true,
+        "has_make_project": true,
+        "dynamic_timestamp_calls": [
+          {
+            "line": 154,
+            "function": "project_timestamps"
+          },
+          {
+            "line": 1265,
+            "function": "write_report"
+          }
+        ],
+        "project_metadata_values": {
+          "created": "created",
+          "modified": "modified"
+        }
+      }
+    },
+    "expected_visual_assets": {
+      "asset-provenance.json": {
+        "exists": true,
+        "bytes": 78225
+      },
+      "visual-contract.json": {
+        "exists": true,
+        "bytes": 1248
+      },
+      "auditions/lune_base_approval.json": {
+        "exists": true,
+        "bytes": 2577
+      },
+      "auditions/lune_base_audition.json": {
+        "exists": true,
+        "bytes": 5385
+      },
+      "auditions/lune_base_audition.png": {
+        "exists": true,
+        "bytes": 27957
+      },
+      "auditions/lune_expression_approval.json": {
+        "exists": true,
+        "bytes": 3712
+      },
+      "auditions/lune_expression_audition.json": {
+        "exists": true,
+        "bytes": 13605
+      },
+      "auditions/lune_expression_audition.png": {
+        "exists": true,
+        "bytes": 77620
+      },
+      "auditions/mira_base_approval.json": {
+        "exists": true,
+        "bytes": 2577
+      },
+      "auditions/mira_base_audition.json": {
+        "exists": true,
+        "bytes": 5399
+      },
+      "auditions/mira_base_audition.png": {
+        "exists": true,
+        "bytes": 26841
+      },
+      "auditions/mira_expression_approval.json": {
+        "exists": true,
+        "bytes": 3724
+      },
+      "auditions/mira_expression_audition.json": {
+        "exists": true,
+        "bytes": 13673
+      },
+      "auditions/mira_expression_audition.png": {
+        "exists": true,
+        "bytes": 74323
+      },
+      "backgrounds/cabin_radio.png": {
+        "exists": true,
+        "bytes": 13696
+      },
+      "backgrounds/deck_night.png": {
+        "exists": true,
+        "bytes": 18288
+      },
+      "backgrounds/lighthouse_dawn.png": {
+        "exists": true,
+        "bytes": 13494
+      },
+      "characters/lune_alert_blink.png": {
+        "exists": true,
+        "bytes": 3429
+      },
+      "characters/lune_alert_neutral.png": {
+        "exists": true,
+        "bytes": 3443
+      },
+      "characters/lune_alert_talk.png": {
+        "exists": true,
+        "bytes": 3474
+      },
+      "characters/lune_blink.png": {
+        "exists": true,
+        "bytes": 3226
+      },
+      "characters/lune_neutral.png": {
+        "exists": true,
+        "bytes": 3251
+      },
+      "characters/lune_resolved_blink.png": {
+        "exists": true,
+        "bytes": 3568
+      },
+      "characters/lune_resolved_neutral.png": {
+        "exists": true,
+        "bytes": 3561
+      },
+      "characters/lune_resolved_talk.png": {
+        "exists": true,
+        "bytes": 3596
+      },
+      "characters/lune_talk.png": {
+        "exists": true,
+        "bytes": 3269
+      },
+      "characters/lune_warm_blink.png": {
+        "exists": true,
+        "bytes": 3401
+      },
+      "characters/lune_warm_neutral.png": {
+        "exists": true,
+        "bytes": 3440
+      },
+      "characters/lune_warm_talk.png": {
+        "exists": true,
+        "bytes": 3447
+      },
+      "characters/mira_blink.png": {
+        "exists": true,
+        "bytes": 2963
+      },
+      "characters/mira_neutral.png": {
+        "exists": true,
+        "bytes": 2952
+      },
+      "characters/mira_resolved_blink.png": {
+        "exists": true,
+        "bytes": 3210
+      },
+      "characters/mira_resolved_neutral.png": {
+        "exists": true,
+        "bytes": 3212
+      },
+      "characters/mira_resolved_talk.png": {
+        "exists": true,
+        "bytes": 3230
+      },
+      "characters/mira_smile_blink.png": {
+        "exists": true,
+        "bytes": 3158
+      },
+      "characters/mira_smile_neutral.png": {
+        "exists": true,
+        "bytes": 3153
+      },
+      "characters/mira_smile_talk.png": {
+        "exists": true,
+        "bytes": 3171
+      },
+      "characters/mira_talk.png": {
+        "exists": true,
+        "bytes": 2986
+      },
+      "characters/mira_worried_blink.png": {
+        "exists": true,
+        "bytes": 3191
+      },
+      "characters/mira_worried_neutral.png": {
+        "exists": true,
+        "bytes": 3210
+      },
+      "characters/mira_worried_talk.png": {
+        "exists": true,
+        "bytes": 3213
+      },
+      "contact_sheet.png": {
+        "exists": true,
+        "bytes": 138885
+      },
+      "expression_audition_sheet.png": {
+        "exists": true,
+        "bytes": 87559
+      },
+      "font-proof-sheet.png": {
+        "exists": true,
+        "bytes": 23499
+      },
+      "scene_preview_sheet.png": {
+        "exists": true,
+        "bytes": 70275
+      },
+      "storyboard_sheet.png": {
+        "exists": true,
+        "bytes": 731765
+      },
+      "text-preview-sheet.png": {
+        "exists": true,
+        "bytes": 33988
+      },
+      "sources/cabin_imagegen_source.png": {
+        "exists": true,
+        "bytes": 1686668
+      },
+      "sources/cabin_imagegen_source_v2.png": {
+        "exists": true,
+        "bytes": 1487375
+      },
+      "sources/deck_imagegen_source.png": {
+        "exists": true,
+        "bytes": 1319259
+      },
+      "sources/deck_imagegen_source_v2.png": {
+        "exists": true,
+        "bytes": 1483063
+      },
+      "sources/latest_imagegen_contact.png": {
+        "exists": true,
+        "bytes": 496099
+      },
+      "sources/lighthouse_imagegen_source.png": {
+        "exists": true,
+        "bytes": 1804016
+      },
+      "sources/lighthouse_imagegen_source_v2.png": {
+        "exists": true,
+        "bytes": 1471201
+      },
+      "sources/lune_expression_sheet_source_v5.png": {
+        "exists": true,
+        "bytes": 1517205
+      },
+      "sources/lune_imagegen_source.png": {
+        "exists": true,
+        "bytes": 1501347
+      },
+      "sources/lune_sheet_source.png": {
+        "exists": true,
+        "bytes": 1437854
+      },
+      "sources/lune_sheet_source_v2.png": {
+        "exists": true,
+        "bytes": 1363994
+      },
+      "sources/lune_sheet_source_v3.png": {
+        "exists": true,
+        "bytes": 1470819
+      },
+      "sources/lune_sheet_source_v4.png": {
+        "exists": true,
+        "bytes": 1390384
+      },
+      "sources/mira_expression_sheet_source_v5.png": {
+        "exists": true,
+        "bytes": 1472626
+      },
+      "sources/mira_expression_sheet_source_v6.png": {
+        "exists": true,
+        "bytes": 1345009
+      },
+      "sources/mira_imagegen_source.png": {
+        "exists": true,
+        "bytes": 1301459
+      },
+      "sources/mira_sheet_source.png": {
+        "exists": true,
+        "bytes": 1402555
+      },
+      "sources/mira_sheet_source_v2.png": {
+        "exists": true,
+        "bytes": 1293448
+      },
+      "sources/mira_sheet_source_v3.png": {
+        "exists": true,
+        "bytes": 1342664
+      },
+      "sources/mira_sheet_source_v4.png": {
+        "exists": true,
+        "bytes": 1306974
+      },
+      "sfx/beacon_pulse.wav": {
+        "exists": true,
+        "bytes": 5444
+      },
+      "sfx/dialogue_blip.wav": {
+        "exists": true,
+        "bytes": 224
+      },
+      "sfx/gull_call.wav": {
+        "exists": true,
+        "bytes": 4644
+      },
+      "sfx/hatch_click.wav": {
+        "exists": true,
+        "bytes": 3044
+      },
+      "sfx/radio_chirp.wav": {
+        "exists": true,
+        "bytes": 4444
+      },
+      "sfx/reply_tap.wav": {
+        "exists": true,
+        "bytes": 5044
+      },
+      "sfx/room_hum.wav": {
+        "exists": true,
+        "bytes": 6444
+      },
+      "sfx/wind_soft.wav": {
+        "exists": true,
+        "bytes": 16044
+      }
+    },
+    "git_pollution": {
+      "cmd": [
+        "git",
+        "status",
+        "--porcelain=v1",
+        "--untracked-files=all",
+        "--ignored=matching",
+        "--",
+        "."
+      ],
+      "returncode": 0,
+      "allowed_untracked_files": 177,
+      "ignored_generated_paths": [
+        "**/__pycache__/",
+        "assets/signal-before-dawn-slice/latest-build.log",
+        "games/*/assets/latest-build.log",
+        "games/*/releases/",
+        "games/*/reports/latest-build.log",
+        "games/*/reports/runtime-stale/",
+        "games/*/runtime-local/",
+        "releases/",
+        "runtime-local/"
+      ],
+      "entries": [
+        {
+          "status": "A ",
+          "path": ".gitignore"
+        },
+        {
+          "status": "A ",
+          "path": "AGENTS.md"
+        },
+        {
+          "status": "AM",
+          "path": "CURRENT_RELEASES.md"
+        },
+        {
+          "status": "A ",
+          "path": "README.md"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/asset-provenance.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/audit-guard-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/auditions/lune_base_approval.json"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/auditions/lune_base_audition.json"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/auditions/lune_base_audition.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/auditions/lune_expression_approval.json"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/auditions/lune_expression_audition.json"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/auditions/lune_expression_audition.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/auditions/mira_base_approval.json"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/auditions/mira_base_audition.json"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/auditions/mira_base_audition.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/auditions/mira_expression_approval.json"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/auditions/mira_expression_audition.json"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/auditions/mira_expression_audition.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/backgrounds/cabin_radio.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/backgrounds/deck_night.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/backgrounds/lighthouse_dawn.png"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/build-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/lune_alert_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/lune_alert_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/lune_alert_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/lune_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/lune_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/lune_resolved_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/lune_resolved_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/lune_resolved_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/lune_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/lune_warm_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/lune_warm_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/lune_warm_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/mira_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/mira_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/mira_resolved_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/mira_resolved_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/mira_resolved_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/mira_smile_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/mira_smile_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/mira_smile_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/mira_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/mira_worried_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/mira_worried_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/characters/mira_worried_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/contact_sheet.png"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/doctor-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/emulator-smoke-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/expression_audition_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/font-proof-sheet.png"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/game-audit-guard-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/game-builder-guard-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/game-readiness-guard-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/game-release-guard-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/game-ship-guard-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/graphics-contract-guard-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/graphics-contract-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/guard-selftest-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/lab-doctor-build-games-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/lab-doctor-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/light-novel-readiness-guard-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/light-novel-readiness-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/polish-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/qa-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/release-inventory-guard-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/release-inventory-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/release-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/release-verify-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/repro-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/rom-smoke-guard-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/scene_preview_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sfx/beacon_pulse.wav"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sfx/dialogue_blip.wav"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sfx/gull_call.wav"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sfx/hatch_click.wav"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sfx/radio_chirp.wav"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sfx/reply_tap.wav"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sfx/room_hum.wav"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sfx/wind_soft.wav"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/ship-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/signal-ship-gate-guard-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/skill-mirror-guard-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/skill-mirror-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/source-tree-guard-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/source-tree-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sources/cabin_imagegen_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sources/cabin_imagegen_source_v2.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sources/deck_imagegen_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sources/deck_imagegen_source_v2.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sources/latest_imagegen_contact.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sources/lighthouse_imagegen_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sources/lighthouse_imagegen_source_v2.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sources/lune_expression_sheet_source_v5.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sources/lune_imagegen_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sources/lune_sheet_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sources/lune_sheet_source_v2.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sources/lune_sheet_source_v3.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sources/lune_sheet_source_v4.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sources/mira_expression_sheet_source_v5.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sources/mira_expression_sheet_source_v6.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sources/mira_imagegen_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sources/mira_sheet_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sources/mira_sheet_source_v2.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sources/mira_sheet_source_v3.png"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/sources/mira_sheet_source_v4.png"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/sprite-approval-guard-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/sprite-family-guard-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/storyboard_sheet.png"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/system-audit-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/text-contract-guard-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/text-contract-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/text-preview-sheet.png"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/visual-contract-guard-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/visual-contract-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "assets/signal-before-dawn-slice/visual-contract.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/visual-review-guard-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "assets/signal-before-dawn-slice/visual-review-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "docs/cross-console-text-tooling-research.md"
+        },
+        {
+          "status": "A ",
+          "path": "docs/reusable-wonderswan-sprite-workflow.md"
+        },
+        {
+          "status": "A ",
+          "path": "docs/sprite-art-direction.md"
+        },
+        {
+          "status": "A ",
+          "path": "games/backlight-bazaar/README.md"
+        },
+        {
+          "status": "A ",
+          "path": "games/backlight-bazaar/assets/backgrounds/market_stall.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/backlight-bazaar/assets/backgrounds/rooftop_swap.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/backlight-bazaar/assets/backgrounds/tram_shelf.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/backlight-bazaar/assets/characters/mina_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/backlight-bazaar/assets/characters/mina_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/backlight-bazaar/assets/characters/mina_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/backlight-bazaar/assets/characters/ren_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/backlight-bazaar/assets/characters/ren_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/backlight-bazaar/assets/characters/ren_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/backlight-bazaar/assets/contact_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/backlight-bazaar/assets/scene_preview_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/backlight-bazaar/assets/sources/backgrounds_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/backlight-bazaar/assets/sources/characters_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/backlight-bazaar/assets/storyboard_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/backlight-bazaar/build_backlight_bazaar.py"
+        },
+        {
+          "status": "A ",
+          "path": "games/backlight-bazaar/projects/backlight-bazaar.wscvn.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/backlight-bazaar/reports/backlight-bazaar-qa-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/backlight-bazaar/reports/build-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "games/backlight-bazaar/reports/emulator-smoke-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/backlight-bazaar/reports/game-audit-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/backlight-bazaar/reports/game-readiness-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/backlight-bazaar/reports/graphics-contract-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/backlight-bazaar/reports/release-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/backlight-bazaar/reports/release-summary.md"
+        },
+        {
+          "status": "AM",
+          "path": "games/backlight-bazaar/reports/release-verify-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/backlight-bazaar/reports/review-sheets-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/backlight-bazaar/reports/ship-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "games/catalog-after-midnight/README.md"
+        },
+        {
+          "status": "A ",
+          "path": "games/catalog-after-midnight/assets/backgrounds/back_shelf.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/catalog-after-midnight/assets/backgrounds/last_train.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/catalog-after-midnight/assets/backgrounds/repair_counter.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/catalog-after-midnight/assets/characters/miki_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/catalog-after-midnight/assets/characters/miki_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/catalog-after-midnight/assets/characters/miki_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/catalog-after-midnight/assets/characters/nao_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/catalog-after-midnight/assets/characters/nao_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/catalog-after-midnight/assets/characters/nao_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/catalog-after-midnight/assets/contact_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/catalog-after-midnight/assets/scene_preview_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/catalog-after-midnight/assets/sources/backgrounds_imagegen_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/catalog-after-midnight/assets/sources/characters_imagegen_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/catalog-after-midnight/assets/storyboard_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/catalog-after-midnight/build_catalog_after_midnight.py"
+        },
+        {
+          "status": "A ",
+          "path": "games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/catalog-after-midnight/reports/build-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/catalog-after-midnight/reports/catalog-after-midnight-qa-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "games/catalog-after-midnight/reports/emulator-smoke-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/catalog-after-midnight/reports/game-audit-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/catalog-after-midnight/reports/game-readiness-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/catalog-after-midnight/reports/graphics-contract-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/catalog-after-midnight/reports/release-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/catalog-after-midnight/reports/release-summary.md"
+        },
+        {
+          "status": "AM",
+          "path": "games/catalog-after-midnight/reports/release-verify-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/catalog-after-midnight/reports/review-sheets-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/catalog-after-midnight/reports/ship-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "games/last-blue-spine/README.md"
+        },
+        {
+          "status": "A ",
+          "path": "games/last-blue-spine/assets/backgrounds/shelf_room.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/last-blue-spine/assets/backgrounds/station_swap.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/last-blue-spine/assets/backgrounds/test_counter.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/last-blue-spine/assets/characters/aya_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/last-blue-spine/assets/characters/aya_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/last-blue-spine/assets/characters/aya_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/last-blue-spine/assets/characters/ren_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/last-blue-spine/assets/characters/ren_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/last-blue-spine/assets/characters/ren_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/last-blue-spine/assets/contact_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/last-blue-spine/assets/scene_preview_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/last-blue-spine/assets/sources/backgrounds_imagegen_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/last-blue-spine/assets/sources/characters_imagegen_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/last-blue-spine/assets/storyboard_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/last-blue-spine/build_last_blue_spine.py"
+        },
+        {
+          "status": "A ",
+          "path": "games/last-blue-spine/projects/last-blue-spine.wscvn.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/last-blue-spine/reports/build-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "games/last-blue-spine/reports/emulator-smoke-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/last-blue-spine/reports/game-audit-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/last-blue-spine/reports/game-readiness-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/last-blue-spine/reports/graphics-contract-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/last-blue-spine/reports/last-blue-spine-qa-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/last-blue-spine/reports/release-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/last-blue-spine/reports/release-summary.md"
+        },
+        {
+          "status": "AM",
+          "path": "games/last-blue-spine/reports/release-verify-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/last-blue-spine/reports/review-sheets-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/last-blue-spine/reports/ship-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "games/mono-cart-morning/README.md"
+        },
+        {
+          "status": "A ",
+          "path": "games/mono-cart-morning/assets/backgrounds/glass_case.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/mono-cart-morning/assets/backgrounds/market_aisle.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/mono-cart-morning/assets/backgrounds/platform_trade.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/mono-cart-morning/assets/characters/jun_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/mono-cart-morning/assets/characters/jun_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/mono-cart-morning/assets/characters/jun_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/mono-cart-morning/assets/characters/sora_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/mono-cart-morning/assets/characters/sora_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/mono-cart-morning/assets/characters/sora_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/mono-cart-morning/assets/contact_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/mono-cart-morning/assets/scene_preview_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/mono-cart-morning/assets/sources/backgrounds_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/mono-cart-morning/assets/sources/characters_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/mono-cart-morning/assets/storyboard_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/mono-cart-morning/build_mono_cart_morning.py"
+        },
+        {
+          "status": "A ",
+          "path": "games/mono-cart-morning/projects/mono-cart-morning.wscvn.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/mono-cart-morning/reports/build-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "games/mono-cart-morning/reports/emulator-smoke-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/mono-cart-morning/reports/game-audit-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/mono-cart-morning/reports/game-readiness-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/mono-cart-morning/reports/graphics-contract-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/mono-cart-morning/reports/mono-cart-morning-qa-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/mono-cart-morning/reports/release-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/mono-cart-morning/reports/release-summary.md"
+        },
+        {
+          "status": "AM",
+          "path": "games/mono-cart-morning/reports/release-verify-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/mono-cart-morning/reports/review-sheets-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/mono-cart-morning/reports/ship-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "games/pocket-harbor/README.md"
+        },
+        {
+          "status": "A ",
+          "path": "games/pocket-harbor/assets/backgrounds/rain_counter.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/pocket-harbor/assets/backgrounds/shelf_room.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/pocket-harbor/assets/backgrounds/swap_table.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/pocket-harbor/assets/characters/mina_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/pocket-harbor/assets/characters/mina_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/pocket-harbor/assets/characters/mina_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/pocket-harbor/assets/characters/ren_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/pocket-harbor/assets/characters/ren_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/pocket-harbor/assets/characters/ren_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/pocket-harbor/assets/contact_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/pocket-harbor/assets/scene_preview_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/pocket-harbor/assets/sources/backgrounds_imagegen_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/pocket-harbor/assets/sources/characters_imagegen_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/pocket-harbor/assets/storyboard_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/pocket-harbor/build_pocket_harbor.py"
+        },
+        {
+          "status": "A ",
+          "path": "games/pocket-harbor/projects/pocket-harbor.wscvn.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/pocket-harbor/reports/build-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "games/pocket-harbor/reports/emulator-smoke-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/pocket-harbor/reports/game-audit-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/pocket-harbor/reports/game-readiness-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/pocket-harbor/reports/graphics-contract-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/pocket-harbor/reports/pocket-harbor-qa-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/pocket-harbor/reports/release-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/pocket-harbor/reports/release-summary.md"
+        },
+        {
+          "status": "AM",
+          "path": "games/pocket-harbor/reports/release-verify-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/pocket-harbor/reports/review-sheets-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/pocket-harbor/reports/ship-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "games/soft-click-sunday/README.md"
+        },
+        {
+          "status": "A ",
+          "path": "games/soft-click-sunday/assets/backgrounds/game_room.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/soft-click-sunday/assets/backgrounds/shop_counter.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/soft-click-sunday/assets/backgrounds/swap_platform.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/soft-click-sunday/assets/characters/mina_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/soft-click-sunday/assets/characters/mina_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/soft-click-sunday/assets/characters/mina_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/soft-click-sunday/assets/characters/niko_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/soft-click-sunday/assets/characters/niko_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/soft-click-sunday/assets/characters/niko_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/soft-click-sunday/assets/contact_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/soft-click-sunday/assets/scene_preview_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/soft-click-sunday/assets/sources/backgrounds_imagegen_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/soft-click-sunday/assets/sources/characters_imagegen_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/soft-click-sunday/assets/storyboard_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/soft-click-sunday/build_soft_click_sunday.py"
+        },
+        {
+          "status": "A ",
+          "path": "games/soft-click-sunday/projects/soft-click-sunday.wscvn.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/soft-click-sunday/reports/build-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "games/soft-click-sunday/reports/emulator-smoke-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/soft-click-sunday/reports/game-audit-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/soft-click-sunday/reports/game-readiness-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/soft-click-sunday/reports/graphics-contract-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/soft-click-sunday/reports/release-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/soft-click-sunday/reports/release-summary.md"
+        },
+        {
+          "status": "AM",
+          "path": "games/soft-click-sunday/reports/release-verify-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/soft-click-sunday/reports/review-sheets-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/soft-click-sunday/reports/ship-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/soft-click-sunday/reports/soft-click-sunday-qa-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "games/swan-case-club/README.md"
+        },
+        {
+          "status": "A ",
+          "path": "games/swan-case-club/assets/backgrounds/market_stall.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swan-case-club/assets/backgrounds/rooftop_swap.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swan-case-club/assets/backgrounds/tram_shelf.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swan-case-club/assets/characters/mina_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swan-case-club/assets/characters/mina_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swan-case-club/assets/characters/mina_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swan-case-club/assets/characters/ren_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swan-case-club/assets/characters/ren_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swan-case-club/assets/characters/ren_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swan-case-club/assets/contact_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swan-case-club/assets/scene_preview_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swan-case-club/assets/sources/backgrounds_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swan-case-club/assets/sources/characters_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swan-case-club/assets/storyboard_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swan-case-club/build_swan_case_club.py"
+        },
+        {
+          "status": "A ",
+          "path": "games/swan-case-club/projects/swan-case-club.wscvn.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/swan-case-club/reports/build-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "games/swan-case-club/reports/emulator-smoke-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/swan-case-club/reports/game-audit-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/swan-case-club/reports/game-readiness-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/swan-case-club/reports/graphics-contract-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/swan-case-club/reports/release-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/swan-case-club/reports/release-summary.md"
+        },
+        {
+          "status": "AM",
+          "path": "games/swan-case-club/reports/release-verify-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/swan-case-club/reports/review-sheets-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/swan-case-club/reports/ship-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/swan-case-club/reports/swan-case-club-qa-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/README.md"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/backgrounds/book_cart.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/backgrounds/end_archive.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/backgrounds/end_play.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/backgrounds/end_share.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/backgrounds/found_map.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/backgrounds/home_shelf.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/backgrounds/library_sale.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/backgrounds/library_sort.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/backgrounds/lost_box.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/backgrounds/staff_desk.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/backgrounds/test_blue.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/backgrounds/test_table.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/backgrounds/title.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/characters/emi_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/characters/emi_hope_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/characters/emi_hope_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/characters/emi_hope_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/characters/emi_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/characters/emi_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/characters/kai_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/characters/kai_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/characters/kai_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/characters/kai_warm_blink.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/characters/kai_warm_neutral.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/characters/kai_warm_talk.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/contact_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/emulator-scene-proof-v2.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/emulator-title-screen-v2.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/emulator-title-screen.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/scene_preview_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/backgrounds_concept_v1.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/backgrounds_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/bg_book_cart_source_v3.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/bg_end_archive_source_v2.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/bg_end_archive_source_v3.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/bg_end_play_source_v2.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/bg_end_play_source_v3.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/bg_end_share_source_v2.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/bg_end_share_source_v3.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/bg_found_map_source_v2.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/bg_home_shelf_source_v2.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/bg_library_sale_source_v2.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/bg_library_sort_source_v3.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/bg_lost_box_source_v3.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/bg_staff_desk_source_v3.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/bg_test_blue_source_v2.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/bg_test_table_source_v2.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/bg_title_source_v2.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/characters_concept_v1.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/characters_source.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/emi_base_master_source_v2.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/emi_hope_master_keyed_source_v2.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/emi_hope_master_source_v2.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/kai_base_master_source_v2.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/kai_warm_master_keyed_source_v2.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/kai_warm_master_source_v2.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/sources/references/wonderswan-color-blue-reference-public-domain.jpg"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/assets/storyboard_sheet.png"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/build_swanlight_ledger.py"
+        },
+        {
+          "status": "A ",
+          "path": "games/swanlight-ledger/projects/swanlight-ledger.wscvn.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/swanlight-ledger/reports/build-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/swanlight-ledger/reports/emulator-smoke-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/swanlight-ledger/reports/game-audit-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/swanlight-ledger/reports/game-readiness-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/swanlight-ledger/reports/graphics-contract-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/swanlight-ledger/reports/release-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/swanlight-ledger/reports/release-summary.md"
+        },
+        {
+          "status": "AM",
+          "path": "games/swanlight-ledger/reports/release-verify-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/swanlight-ledger/reports/review-sheets-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/swanlight-ledger/reports/ship-report.json"
+        },
+        {
+          "status": "AM",
+          "path": "games/swanlight-ledger/reports/swanlight-ledger-qa-report.json"
+        },
+        {
+          "status": "A ",
+          "path": "projects/signal-before-dawn-slice.wscvn.json"
+        },
+        {
+          "status": "A ",
+          "path": "projects/signal-before-dawn.wscvn.json"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/approve_wscvn_sprite_audition.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/audit_signal_before_dawn_slice.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/audit_wscvn_releases.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/audition_wscvn_sprite_sheet.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/build_signal_before_dawn_slice.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/build_wscvn_game.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/check_build_wonderswan_vn_skill.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/check_signal_before_dawn_tree.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/check_wscvn_game_project.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/check_wscvn_game_readiness.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/check_wscvn_graphics_contract.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/check_wscvn_light_novel_readiness.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/check_wscvn_text_contract.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/check_wscvn_visual_contract.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/doctor_signal_before_dawn_slice.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/doctor_wscvn_lab.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/make_signal_before_dawn_slice.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/make_wscvn_game_review_sheets.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/package_signal_before_dawn_slice.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/package_wscvn_game.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/repro_signal_before_dawn_slice.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/review_signal_before_dawn_visuals.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_build_wonderswan_vn_skill.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_signal_before_dawn_audit_guards.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_signal_before_dawn_guards.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_signal_before_dawn_tree_guards.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_signal_before_dawn_visual_review_guards.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_signal_ship_gate.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_wscvn_game_audit.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_wscvn_game_builder.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_wscvn_game_readiness.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_wscvn_game_release.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_wscvn_game_review_sheets_runtime.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_wscvn_game_ship.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_wscvn_graphics_contract.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_wscvn_lab_status.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_wscvn_light_novel_readiness.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_wscvn_release_inventory.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_wscvn_rom_smoke.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_wscvn_sprite_approval.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_wscvn_sprite_approval_guards.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_wscvn_sprite_audition.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_wscvn_sprite_family.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_wscvn_text_contract.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/selftest_wscvn_visual_contract.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/ship_signal_before_dawn_slice.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/ship_wscvn_game.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/smoke_signal_before_dawn_rom.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/smoke_wscvn_rom.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/status_wscvn_lab.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/validate_signal_before_dawn_slice.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/verify_release_signal_before_dawn_slice.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/verify_wscvn_game_release.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/wscvn_release_evidence.py"
+        },
+        {
+          "status": "A ",
+          "path": "scripts/wscvn_sprite_family.py"
+        },
+        {
+          "status": "A ",
+          "path": "skills/build-wonderswan-vn/SKILL.md"
+        },
+        {
+          "status": "A ",
+          "path": "skills/build-wonderswan-vn/agents/openai.yaml"
+        },
+        {
+          "status": "A ",
+          "path": "skills/build-wonderswan-vn/references/graphics-quality.md"
+        },
+        {
+          "status": "A ",
+          "path": "skills/build-wonderswan-vn/references/local-workflow.md"
+        },
+        {
+          "status": "A ",
+          "path": "skills/build-wonderswan-vn/references/visual-contract-template.json"
+        },
+        {
+          "status": "!!",
+          "path": "assets/signal-before-dawn-slice/latest-build.log"
+        },
+        {
+          "status": "!!",
+          "path": "games/backlight-bazaar/releases/"
+        },
+        {
+          "status": "!!",
+          "path": "games/backlight-bazaar/reports/runtime-stale/"
+        },
+        {
+          "status": "!!",
+          "path": "games/backlight-bazaar/runtime-local/"
+        },
+        {
+          "status": "!!",
+          "path": "games/catalog-after-midnight/releases/"
+        },
+        {
+          "status": "!!",
+          "path": "games/catalog-after-midnight/reports/runtime-stale/"
+        },
+        {
+          "status": "!!",
+          "path": "games/catalog-after-midnight/runtime-local/"
+        },
+        {
+          "status": "!!",
+          "path": "games/last-blue-spine/releases/"
+        },
+        {
+          "status": "!!",
+          "path": "games/last-blue-spine/reports/runtime-stale/"
+        },
+        {
+          "status": "!!",
+          "path": "games/last-blue-spine/runtime-local/"
+        },
+        {
+          "status": "!!",
+          "path": "games/mono-cart-morning/releases/"
+        },
+        {
+          "status": "!!",
+          "path": "games/mono-cart-morning/reports/runtime-stale/"
+        },
+        {
+          "status": "!!",
+          "path": "games/mono-cart-morning/runtime-local/"
+        },
+        {
+          "status": "!!",
+          "path": "games/pocket-harbor/releases/"
+        },
+        {
+          "status": "!!",
+          "path": "games/pocket-harbor/reports/runtime-stale/"
+        },
+        {
+          "status": "!!",
+          "path": "games/pocket-harbor/runtime-local/"
+        },
+        {
+          "status": "!!",
+          "path": "games/soft-click-sunday/releases/"
+        },
+        {
+          "status": "!!",
+          "path": "games/soft-click-sunday/reports/runtime-stale/"
+        },
+        {
+          "status": "!!",
+          "path": "games/soft-click-sunday/runtime-local/"
+        },
+        {
+          "status": "!!",
+          "path": "games/swan-case-club/releases/"
+        },
+        {
+          "status": "!!",
+          "path": "games/swan-case-club/reports/runtime-stale/"
+        },
+        {
+          "status": "!!",
+          "path": "games/swan-case-club/runtime-local/"
+        },
+        {
+          "status": "!!",
+          "path": "games/swanlight-ledger/releases/"
+        },
+        {
+          "status": "!!",
+          "path": "games/swanlight-ledger/reports/runtime-stale/"
+        },
+        {
+          "status": "!!",
+          "path": "games/swanlight-ledger/runtime-local/"
+        },
+        {
+          "status": "!!",
+          "path": "releases/"
+        },
+        {
+          "status": "!!",
+          "path": "runtime-local/"
+        },
+        {
+          "status": "!!",
+          "path": "scripts/__pycache__/"
+        }
+      ],
+      "unexpected_untracked": [],
+      "unignored_generated_junk": [],
+      "unexpected_ignored": []
+    },
+    "delete_policy": "Only __pycache__ cleanup is allowed; generated images are preserved."
+  }
+}

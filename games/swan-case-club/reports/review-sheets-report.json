@@ -1,0 +1,490 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:17:53.295575+00:00",
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "review_sheet_schema_version": 2,
+    "slug": "swan-case-club",
+    "project": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/projects/swan-case-club.wscvn.json",
+    "project_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/projects/swan-case-club.wscvn.json",
+      "exists": true,
+      "bytes": 52287,
+      "sha256": "5b0e681c5bbb816be432a9cb069571ec04c3818fc70804a7e38b0dc74a06c667"
+    },
+    "asset_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets",
+    "font": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h",
+      "exists": true,
+      "bytes": 5470,
+      "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+    },
+    "nodes_rendered": 19,
+    "preview_node_ids": [
+      "title",
+      "case_opens",
+      "club_rule",
+      "grail_card",
+      "grail_price",
+      "choice_inspect",
+      "inspect_contacts",
+      "check_price",
+      "ask_story",
+      "catalog_card",
+      "tram_test",
+      "save_file",
+      "choice_save",
+      "preserve_save",
+      "trade_double",
+      "copy_notes",
+      "rooftop_archive",
+      "rooftop_trade",
+      "rooftop_notes"
+    ],
+    "scene_preview_sheet": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/scene_preview_sheet.png",
+      "exists": true,
+      "bytes": 52603,
+      "sha256": "804370e54e7661d480d834786dc772e10acd7973faa8800ac8236809d6708bc7",
+      "size": [
+        712,
+        1200
+      ],
+      "mode": "RGB"
+    },
+    "storyboard_sheet": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/storyboard_sheet.png",
+      "exists": true,
+      "bytes": 26485,
+      "sha256": "e209f63484feb9d1d70fc8fd6fbfe81f799798c31d2c3f321efa17324f280d68",
+      "size": [
+        488,
+        488
+      ],
+      "mode": "RGB"
+    },
+    "scene_preview_cells": [
+      {
+        "index": 0,
+        "node_id": "title",
+        "rect": [
+          10,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "870180eb1e2f713cafe3cd296237e5b68dc61ce449e02f7453ecae06e969c761"
+      },
+      {
+        "index": 1,
+        "node_id": "case_opens",
+        "rect": [
+          244,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "8f388766ef3c601bb33295dfd5617b7fa34cfe311e8bf86808b1c9433cb8238f"
+      },
+      {
+        "index": 2,
+        "node_id": "club_rule",
+        "rect": [
+          478,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "40333f2dd1bfdb2c97a4356d41b887a8fc98ac4d948c5d76ad6254d8bcdf236e"
+      },
+      {
+        "index": 3,
+        "node_id": "grail_card",
+        "rect": [
+          10,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "94ad707ffd270b6675f885094ac3c1c724ea1259ee73f0b1110e6fc0297b13ad"
+      },
+      {
+        "index": 4,
+        "node_id": "grail_price",
+        "rect": [
+          244,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "d428770d92a13a6695ada449e3738591930b2863bbec450e27855dd69272530a"
+      },
+      {
+        "index": 5,
+        "node_id": "choice_inspect",
+        "rect": [
+          478,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "c594f60bef8623d79566f8b96bb5803081282f9860c7c81898959f2bd67813d5"
+      },
+      {
+        "index": 6,
+        "node_id": "inspect_contacts",
+        "rect": [
+          10,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "4db2c49ab35a870d4634a3ea8885b13dcc272c0d8f88821c85c54c4c7f072787"
+      },
+      {
+        "index": 7,
+        "node_id": "check_price",
+        "rect": [
+          244,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "7dbba38a1ee25bc08b2058cb89cd1cb2c0183f8870ed441ca209ef9c5840ed64"
+      },
+      {
+        "index": 8,
+        "node_id": "ask_story",
+        "rect": [
+          478,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "87c6afa5087e75bd3a5efe9eb5f601e3990cb1469e876fab5e1d234e8a329537"
+      },
+      {
+        "index": 9,
+        "node_id": "catalog_card",
+        "rect": [
+          10,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "fcdd7b9f4fdc1f703c76818c59c4bf9049f15306bfe974bbc34238fece6c14e3"
+      },
+      {
+        "index": 10,
+        "node_id": "tram_test",
+        "rect": [
+          244,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "1c4471f323615f6b7cc70137106931b424f8b17132425d59f115137b6ddce4c9"
+      },
+      {
+        "index": 11,
+        "node_id": "save_file",
+        "rect": [
+          478,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "baaf282b0fd6c9078a89a34621ac8049150db157a93fd252326359280f1ed5ac"
+      },
+      {
+        "index": 12,
+        "node_id": "choice_save",
+        "rect": [
+          10,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "5270c5fbd63e7d5a8c35624f25108d352907710534b0e7859e0747e89b5d157b"
+      },
+      {
+        "index": 13,
+        "node_id": "preserve_save",
+        "rect": [
+          244,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "1042a78968100590929d419e2d5887d6bc498504786e6ab31361b54894ce1927"
+      },
+      {
+        "index": 14,
+        "node_id": "trade_double",
+        "rect": [
+          478,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "8902235b42512b1b209153ddc86239c611346a7032ed2a124211c4c468be1308"
+      },
+      {
+        "index": 15,
+        "node_id": "copy_notes",
+        "rect": [
+          10,
+          876,
+          224,
+          144
+        ],
+        "image_sha256": "5349d822a3605762336be3e32a441cd4e8075af124bcb63d0e4b19ebd83fbc1c"
+      },
+      {
+        "index": 16,
+        "node_id": "rooftop_archive",
+        "rect": [
+          244,
+          876,
+          224,
+          144
+        ],
+        "image_sha256": "07947602643883fa57ace1201ab93f30220dd64f2b8e1ea1a058c648918c8290"
+      },
+      {
+        "index": 17,
+        "node_id": "rooftop_trade",
+        "rect": [
+          478,
+          876,
+          224,
+          144
+        ],
+        "image_sha256": "6c38e0b2ebc7d2399aae4a2ab787171fdf3d1c8f2c75915c0c4cc336e95de5cc"
+      },
+      {
+        "index": 18,
+        "node_id": "rooftop_notes",
+        "rect": [
+          10,
+          1046,
+          224,
+          144
+        ],
+        "image_sha256": "b4991ff69f35ba0203ba5e878ff023b2b1bcb17802605bf016f2d948d9055d3e"
+      }
+    ],
+    "storyboard_cells": [
+      {
+        "index": 0,
+        "node_id": "title",
+        "rect": [
+          8,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "ea4b4dab6c775d0252253bcda05fbe890c76833b2931dfee877c8b66074dcc4f"
+      },
+      {
+        "index": 1,
+        "node_id": "case_opens",
+        "rect": [
+          128,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "133cb961331a85c676bb4e99debfe26b5beb7352823688ccafab2539f122145f"
+      },
+      {
+        "index": 2,
+        "node_id": "club_rule",
+        "rect": [
+          248,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "0066de98c2cd7034d222a84dc1e5659545dd9a2606bf266efd1cb79c501c6f6a"
+      },
+      {
+        "index": 3,
+        "node_id": "grail_card",
+        "rect": [
+          368,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "0bef9fa43712db43a1da17ad66ecf67194568ce560e4f04d5be71e1b82d3fe2c"
+      },
+      {
+        "index": 4,
+        "node_id": "grail_price",
+        "rect": [
+          8,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "dee9eb785678631ce5ed07eca8ff573ac921956cfecf29f293f2746cb347affb"
+      },
+      {
+        "index": 5,
+        "node_id": "choice_inspect",
+        "rect": [
+          128,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "8cdbe4000f9ce280f20000a492055178796bab2158c2a24fce7f8736fc785dd9"
+      },
+      {
+        "index": 6,
+        "node_id": "inspect_contacts",
+        "rect": [
+          248,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "ec9158b6431e1a64e051311cdaf2e65341ec280078d09e2a89ab07d6b0a3ad6f"
+      },
+      {
+        "index": 7,
+        "node_id": "check_price",
+        "rect": [
+          368,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "cd640c4937558393cbf7e2081a27e883e68b6de639c1923305b71e9355275260"
+      },
+      {
+        "index": 8,
+        "node_id": "ask_story",
+        "rect": [
+          8,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "b3c90a29a6cb30d142304a1ff91df217cd669a9d15f0f6cbd370eef217f85aaf"
+      },
+      {
+        "index": 9,
+        "node_id": "catalog_card",
+        "rect": [
+          128,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "364685005b098d7be9b6b74254b4d4ce42d3cce21c65d081dae40b3c7acf531b"
+      },
+      {
+        "index": 10,
+        "node_id": "tram_test",
+        "rect": [
+          248,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "6ec9fb509dc8a493124293e1873e4e43cdf0b79150e359a03820482d40e661eb"
+      },
+      {
+        "index": 11,
+        "node_id": "save_file",
+        "rect": [
+          368,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "de69217cfea7fea0a4a9f59f5ebbc4752a41698fe7ad2a7c6b48b4f638a40b72"
+      },
+      {
+        "index": 12,
+        "node_id": "choice_save",
+        "rect": [
+          8,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "a5ddb892488158b5e9d790294850ff1ffcdafff27c50b657dcd6367c39766d36"
+      },
+      {
+        "index": 13,
+        "node_id": "preserve_save",
+        "rect": [
+          128,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "d2fc2dbdba2013f3a06da48e13883fccf620b9bfa1dccdffabfc988914fb83a1"
+      },
+      {
+        "index": 14,
+        "node_id": "trade_double",
+        "rect": [
+          248,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "cbaa094b287a5470b3178bf823d4c3ac1449e60f4c79f79f347c6319409547c3"
+      },
+      {
+        "index": 15,
+        "node_id": "copy_notes",
+        "rect": [
+          368,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "0b383cc6f92fcb710d026b871b7e9374ea51273fb3ceaaf195f79f312fdcf67c"
+      },
+      {
+        "index": 16,
+        "node_id": "rooftop_archive",
+        "rect": [
+          8,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "aa28fa0dd10c8a3760406cffb2cf1c6378581d9fba836aa4a8955d89e9243cc4"
+      },
+      {
+        "index": 17,
+        "node_id": "rooftop_trade",
+        "rect": [
+          128,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "39e702c2489b80d6b049a04381f8de11b94ff05b8cbe959c0135b22fdbacd94d"
+      },
+      {
+        "index": 18,
+        "node_id": "rooftop_notes",
+        "rect": [
+          248,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "351de3ab1564c2e14f028d8f3b469dfdac49e7f8f64ddfeaa583100163cc425f"
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:18:18.445772+00:00",
+  "errors": [],
+  "cases": [
+    {
+      "name": "slug-validation",
+      "passed": true,
+      "rejected": [
+        "Sample",
+        "../bad",
+        "bad/path",
+        "-bad",
+        "bad_",
+        ""
+      ]
+    },
+    {
+      "name": "happy-path-runs-build-package-verify",
+      "passed": true,
+      "calls": [
+        "build",
+        "package",
+        "verify"
+      ],
+      "payload_ok": true
+    },
+    {
+      "name": "package-failure-skips-verify",
+      "passed": true,
+      "calls": [
+        "build",
+        "package"
+      ],
+      "errors": [
+        "Game ship command failed: package"
+      ]
+    },
+    {
+      "name": "release-verify-sha-mismatch-fails",
+      "passed": true,
+      "errors": [
+        "release verify zip sha256 does not match actual zip",
+        "release verify zip sha256 does not match release report"
+      ]
+    },
+    {
+      "name": "missing-actual-zip-fails",
+      "passed": true,
+      "errors": [
+        "release zip is missing: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-6zkp7ldk/missing-zip/games/sample-game/releases/20260710T000000Z-abc123.zip"
+      ]
+    },
+    {
+      "name": "stale-actual-zip-fails",
+      "passed": true,
+      "errors": [
+        "release report zip sha256 does not match actual zip",
+        "release verify zip sha256 does not match actual zip"
+      ]
+    }
+  ]
+}

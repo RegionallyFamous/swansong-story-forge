@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "approval_type": "wscvn_sprite_audition_approval",
+  "approved_at": "2026-07-10T19:12:18+00:00",
+  "reviewer": "codex",
+  "notes": "Reapproved after standalone GitHub relocation; current expression audition passes.",
+  "character": "lune",
+  "sheet_kind": "expression",
+  "labels": [
+    "alert",
+    "warm",
+    "resolved"
+  ],
+  "tool_provenance": [
+    {
+      "path": "scripts/audition_wscvn_sprite_sheet.py",
+      "sha256": "679622b784497723d71fa93a4115dcdbb4df1e342ed38bd3249e478d8b762576"
+    },
+    {
+      "path": "scripts/make_signal_before_dawn_slice.py",
+      "sha256": "9abc41e601e837b1a44105a7c3c6c9a922ac1f5d54333353bb04d70cb98d35e2"
+    }
+  ],
+  "quality": {
+    "status": "pass",
+    "error_count": 0,
+    "warning_count": 0,
+    "info_count": 1,
+    "thresholds": {
+      "max_visible_colors": 15,
+      "min_talk_face_delta": 18,
+      "min_blink_face_delta": 18,
+      "min_alpha_coverage": 0.2,
+      "max_alpha_coverage": 0.75,
+      "max_animation_alpha_changed": 0,
+      "min_visible_above_textbox": 0.52,
+      "max_visible_above_textbox": 0.92,
+      "max_animation_bbox_area": 1200,
+      "max_source_center_drift": 0.09,
+      "max_source_scale_drift": 0.18,
+      "max_sprite_center_drift": 0.04,
+      "max_sprite_scale_drift": 0.08,
+      "max_tiny_color_pixels": 10,
+      "max_green_fringe_pixels": 0,
+      "max_alpha_components": 8,
+      "min_largest_alpha_component_share": 0.96
+    }
+  },
+  "audition_report": {
+    "path": "assets/signal-before-dawn-slice/auditions/lune_expression_audition.json",
+    "sha256": "508a176d99a70c7f8f6a3aea06d570376c15b04092b31ec86e33e446dadd5591"
+  },
+  "audition_png": {
+    "path": "assets/signal-before-dawn-slice/auditions/lune_expression_audition.png",
+    "sha256": "809f4a1e9a5001bafd09c88a9b7401c323b56fdc88351a552fd3697c039277b3"
+  },
+  "sources": [
+    {
+      "label": "expression",
+      "path": "assets/signal-before-dawn-slice/sources/lune_expression_sheet_source_v5.png",
+      "sha256": "ddd7ccb679da1ca55ad5eb32a43fdd108c8fa53b2bae0d5b1adfa7e805532466"
+    }
+  ],
+  "covered_outputs": [
+    {
+      "path": "assets/signal-before-dawn-slice/characters/lune_alert_neutral.png",
+      "sha256": "622644adedf6dd50eeaec5cf9b2f1f5ae3e88ec73c3acf7010d0ce744b769aa3"
+    },
+    {
+      "path": "assets/signal-before-dawn-slice/characters/lune_alert_talk.png",
+      "sha256": "239c5945051316290e9daee7ccf0b6826339db5bb64ce6ec6151fd654085abcc"
+    },
+    {
+      "path": "assets/signal-before-dawn-slice/characters/lune_alert_blink.png",
+      "sha256": "f95698d27d79c05d296265911001d6cb6400cc3207f3a13437f199c3182c508e"
+    },
+    {
+      "path": "assets/signal-before-dawn-slice/characters/lune_warm_neutral.png",
+      "sha256": "61dffc4f8cadc549d625350abfe00a43c79d4f911efd38f3fff0a8d43de53319"
+    },
+    {
+      "path": "assets/signal-before-dawn-slice/characters/lune_warm_talk.png",
+      "sha256": "e1b4a94e4a41f241b1bbbc53e1f6e78a0c9d94c0f1ee9fc772f5e9235f4b7093"
+    },
+    {
+      "path": "assets/signal-before-dawn-slice/characters/lune_warm_blink.png",
+      "sha256": "ce5bd01e8d307b24eb14f5cf505e231b288445f5abaad1b898a7b589ad09e75e"
+    },
+    {
+      "path": "assets/signal-before-dawn-slice/characters/lune_resolved_neutral.png",
+      "sha256": "2a971ae5c8bf012b00bed383afdf959eb53cb53e528aeb1003140af63211fbec"
+    },
+    {
+      "path": "assets/signal-before-dawn-slice/characters/lune_resolved_talk.png",
+      "sha256": "4dedd6bf1d05ba1cabf4b83239ba4b5334b2475b869846beff680d4052eaeb36"
+    },
+    {
+      "path": "assets/signal-before-dawn-slice/characters/lune_resolved_blink.png",
+      "sha256": "d9cc0c4eb80fadc317aef3186e538d42cba279f9db42d235b55137c24fb30ab5"
+    }
+  ]
+}

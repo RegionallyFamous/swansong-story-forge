@@ -1,0 +1,260 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:18:19.092130+00:00",
+  "errors": [],
+  "cases": [
+    {
+      "name": "unique-command-names",
+      "passed": true,
+      "errors": [],
+      "facts": {
+        "command_count": 34,
+        "duplicate_names": []
+      }
+    },
+    {
+      "name": "required-scripts-in-py-syntax-list",
+      "passed": true,
+      "errors": [],
+      "facts": {
+        "missing_scripts": []
+      }
+    },
+    {
+      "name": "script-names-match-source-tree-contract",
+      "passed": true,
+      "errors": [],
+      "facts": {
+        "missing_source_tree_scripts": [],
+        "extra_ship_scripts": [],
+        "source_tree_script_count": 54,
+        "ship_script_count": 54
+      }
+    },
+    {
+      "name": "required-reports-in-evidence-list",
+      "passed": true,
+      "errors": [],
+      "facts": {
+        "missing_reports": []
+      }
+    },
+    {
+      "name": "critical-ship-gate-order",
+      "passed": true,
+      "errors": [],
+      "facts": {
+        "critical_order": [
+          "signal-ship-gate-guard",
+          "doctor-prepackage",
+          "source-tree-check",
+          "source-tree-guard",
+          "package",
+          "verify-release",
+          "guard-selftest",
+          "doctor-release",
+          "lab-doctor-build-games",
+          "lab-doctor",
+          "release-inventory",
+          "lab-status",
+          "py-syntax",
+          "git-diff-check"
+        ],
+        "positions": {
+          "signal-ship-gate-guard": 20,
+          "doctor-prepackage": 21,
+          "source-tree-check": 22,
+          "source-tree-guard": 23,
+          "package": 24,
+          "verify-release": 25,
+          "guard-selftest": 26,
+          "doctor-release": 27,
+          "lab-doctor-build-games": 28,
+          "lab-doctor": 29,
+          "release-inventory": 30,
+          "lab-status": 31,
+          "py-syntax": 32,
+          "git-diff-check": 33
+        }
+      }
+    },
+    {
+      "name": "signal-doctor-release-mode",
+      "passed": true,
+      "errors": [],
+      "facts": {
+        "doctor_prepackage": [
+          "/opt/homebrew/opt/python@3.14/bin/python3.14",
+          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/doctor_signal_before_dawn_slice.py",
+          "--skip-release"
+        ],
+        "doctor_release": [
+          "/opt/homebrew/opt/python@3.14/bin/python3.14",
+          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/doctor_signal_before_dawn_slice.py"
+        ]
+      }
+    },
+    {
+      "name": "lab-build-games-command-shape",
+      "passed": true,
+      "errors": [],
+      "facts": {
+        "lab_doctor_build_games": [
+          "/opt/homebrew/opt/python@3.14/bin/python3.14",
+          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/doctor_wscvn_lab.py",
+          "--build-games",
+          "--skip-signal",
+          "--report",
+          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/lab-doctor-build-games-report.json"
+        ]
+      }
+    },
+    {
+      "name": "release-zip-facts-bind-report-verifier-and-actual-zip",
+      "passed": true,
+      "errors": [],
+      "facts": {
+        "zip_facts": {
+          "release_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-bc7isfni/20260710T000000Z-signal.zip",
+          "release_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc",
+          "actual_zip": {
+            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-bc7isfni/20260710T000000Z-signal.zip",
+            "exists": true,
+            "bytes": 14,
+            "sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
+          },
+          "verified_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-bc7isfni/20260710T000000Z-signal.zip",
+          "verified_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
+        },
+        "stale_errors": [
+          "release verify zip sha256 does not match actual zip",
+          "release verify zip sha256 does not match release report"
+        ]
+      }
+    },
+    {
+      "name": "release-verified-bridge-report-is-status-readable",
+      "passed": true,
+      "errors": [],
+      "facts": {
+        "bridge_facts": {
+          "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
+          "build_mode": "full",
+          "release_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-64n8e7dr/20260710T000000Z-signal.zip",
+          "release_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc",
+          "actual_zip": {
+            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-64n8e7dr/20260710T000000Z-signal.zip",
+            "exists": true,
+            "bytes": 14,
+            "sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
+          },
+          "verified_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-64n8e7dr/20260710T000000Z-signal.zip",
+          "verified_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
+        }
+      }
+    },
+    {
+      "name": "py-syntax-covers-source-tree-scripts",
+      "passed": true,
+      "errors": [],
+      "facts": {
+        "checked_scripts": [
+          "approve_wscvn_sprite_audition.py",
+          "audit_signal_before_dawn_slice.py",
+          "audit_wscvn_releases.py",
+          "audition_wscvn_sprite_sheet.py",
+          "build_signal_before_dawn_slice.py",
+          "build_wscvn_game.py",
+          "check_build_wonderswan_vn_skill.py",
+          "check_signal_before_dawn_tree.py",
+          "check_wscvn_game_project.py",
+          "check_wscvn_game_readiness.py",
+          "check_wscvn_graphics_contract.py",
+          "check_wscvn_light_novel_readiness.py",
+          "check_wscvn_text_contract.py",
+          "check_wscvn_visual_contract.py",
+          "doctor_signal_before_dawn_slice.py",
+          "doctor_wscvn_lab.py",
+          "make_signal_before_dawn_slice.py",
+          "make_wscvn_game_review_sheets.py",
+          "package_signal_before_dawn_slice.py",
+          "package_wscvn_game.py",
+          "repro_signal_before_dawn_slice.py",
+          "review_signal_before_dawn_visuals.py",
+          "selftest_build_wonderswan_vn_skill.py",
+          "selftest_signal_before_dawn_audit_guards.py",
+          "selftest_signal_before_dawn_guards.py",
+          "selftest_signal_before_dawn_tree_guards.py",
+          "selftest_signal_before_dawn_visual_review_guards.py",
+          "selftest_signal_ship_gate.py",
+          "selftest_wscvn_game_audit.py",
+          "selftest_wscvn_game_builder.py",
+          "selftest_wscvn_game_readiness.py",
+          "selftest_wscvn_game_release.py",
+          "selftest_wscvn_game_ship.py",
+          "selftest_wscvn_graphics_contract.py",
+          "selftest_wscvn_lab_status.py",
+          "selftest_wscvn_light_novel_readiness.py",
+          "selftest_wscvn_release_inventory.py",
+          "selftest_wscvn_rom_smoke.py",
+          "selftest_wscvn_sprite_approval.py",
+          "selftest_wscvn_sprite_approval_guards.py",
+          "selftest_wscvn_sprite_audition.py",
+          "selftest_wscvn_sprite_family.py",
+          "selftest_wscvn_text_contract.py",
+          "selftest_wscvn_visual_contract.py",
+          "ship_signal_before_dawn_slice.py",
+          "ship_wscvn_game.py",
+          "smoke_signal_before_dawn_rom.py",
+          "smoke_wscvn_rom.py",
+          "status_wscvn_lab.py",
+          "validate_signal_before_dawn_slice.py",
+          "verify_release_signal_before_dawn_slice.py",
+          "verify_wscvn_game_release.py",
+          "wscvn_release_evidence.py",
+          "wscvn_sprite_family.py"
+        ]
+      }
+    }
+  ],
+  "facts": {
+    "ship_script": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/ship_signal_before_dawn_slice.py",
+    "command_names": [
+      "pre-source-tree-check",
+      "skill-mirror-check",
+      "skill-mirror-guard",
+      "full-build",
+      "repro",
+      "audit-guard",
+      "graphics-contract-guard",
+      "text-contract-guard",
+      "visual-contract-guard",
+      "light-novel-readiness-guard",
+      "sprite-approval-guard",
+      "sprite-family-guard",
+      "rom-smoke-guard",
+      "game-builder-guard",
+      "game-readiness-guard",
+      "game-release-guard",
+      "game-ship-guard",
+      "release-inventory-guard",
+      "game-audit-guard",
+      "lab-status-guard",
+      "signal-ship-gate-guard",
+      "doctor-prepackage",
+      "source-tree-check",
+      "source-tree-guard",
+      "package",
+      "verify-release",
+      "guard-selftest",
+      "doctor-release",
+      "lab-doctor-build-games",
+      "lab-doctor",
+      "release-inventory",
+      "lab-status",
+      "py-syntax",
+      "git-diff-check"
+    ],
+    "command_count": 34
+  }
+}

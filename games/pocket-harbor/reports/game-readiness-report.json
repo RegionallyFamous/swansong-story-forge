@@ -1,0 +1,591 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:17:39.799167+00:00",
+  "readiness_scope": "Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.",
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "slug": "pocket-harbor",
+    "game_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor",
+    "project": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/projects/pocket-harbor.wscvn.json",
+    "asset_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets",
+    "thresholds": {
+      "min_nodes": 8,
+      "min_scene_nodes": 5,
+      "min_staged_scenes": 4,
+      "min_backgrounds_used": 1,
+      "min_speakers": 1,
+      "min_sources": 1,
+      "require_source_categories": true,
+      "min_background_source_width": 224,
+      "min_background_source_height": 144,
+      "min_character_source_width": 288,
+      "min_character_source_height": 128,
+      "min_contact_sheet_width": 448,
+      "min_contact_sheet_height": 288,
+      "min_scene_preview_sheet_width": 448,
+      "min_scene_preview_sheet_height": 288,
+      "min_storyboard_sheet_width": 448,
+      "min_storyboard_sheet_height": 144,
+      "min_review_sheet_colors": 16,
+      "min_review_sheet_luma_stddev": 8.0,
+      "min_animated_staged_share": 0.5,
+      "max_pause_block_chars": 100,
+      "max_choices": 4,
+      "max_choice_label_chars": 24,
+      "max_choice_prompt_chars": 26,
+      "max_dialogue_page_lines": 4,
+      "max_dialogue_word_chars": 26,
+      "max_title_chars": 26,
+      "max_title_menu_label_chars": 18,
+      "min_talk_face_delta": 1.5,
+      "min_blink_face_delta": 7.0,
+      "max_family_alpha_delta": 0.16,
+      "max_animation_changed_region_share": 0.1,
+      "max_animation_global_changed_share": 0.08,
+      "max_animation_outside_face_changed_share": 0.01,
+      "max_route_states": 5000
+    },
+    "project_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/projects/pocket-harbor.wscvn.json",
+      "bytes": 144836,
+      "sha256": "030317635dd49c0ca6aa191cd4a099eabff50f5015593cb4ea86a2c3b5817603"
+    },
+    "project_counts": {
+      "name": "Pocket Harbor",
+      "nodes": 25,
+      "flags": 9,
+      "tracks": 1,
+      "backgrounds": 3,
+      "characters": 6,
+      "sfx": 0
+    },
+    "story": {
+      "nodes": 25,
+      "scene_nodes": 19,
+      "staged_scenes": 19,
+      "animated_staged_scenes": 19,
+      "animated_staged_share": 1.0,
+      "speakers": [
+        "Mina",
+        "Ren"
+      ],
+      "backgrounds_used": [
+        "bg_rain_counter",
+        "bg_shelf_room",
+        "bg_swap_table"
+      ],
+      "ending_scenes": [
+        "end_first_cart",
+        "end_archive",
+        "end_market_runner"
+      ],
+      "reachable_nodes": 25,
+      "start_node": "title"
+    },
+    "routes": {
+      "initial_flags": {
+        "archived": 0,
+        "bold": 0,
+        "booted": 0,
+        "careful": 0,
+        "kept": 0,
+        "kind": 0,
+        "shelved": 0,
+        "story": 0,
+        "traded": 0
+      },
+      "states_explored": 179,
+      "truncated": false,
+      "route_reachable_nodes": 25,
+      "route_reachable_ending_scenes": [
+        "end_archive",
+        "end_first_cart",
+        "end_market_runner"
+      ],
+      "route_unreachable_ending_scenes": [],
+      "choice_targets": [
+        "ask_price",
+        "boot_now",
+        "help_buyer",
+        "inspect_pins",
+        "keep_cart",
+        "note_card",
+        "read_manual",
+        "sleeve_home",
+        "trade_cart"
+      ],
+      "selectable_choice_targets": [
+        "ask_price",
+        "boot_now",
+        "help_buyer",
+        "inspect_pins",
+        "keep_cart",
+        "note_card",
+        "read_manual",
+        "sleeve_home",
+        "trade_cart"
+      ],
+      "unselectable_choice_targets": [],
+      "branch_targets_taken": [
+        "end_archive",
+        "end_first_cart",
+        "end_market_runner"
+      ]
+    },
+    "text": {
+      "blocks": 40,
+      "max_pause_block_chars": 55,
+      "choice_labels": 9,
+      "max_choice_label_chars": 18,
+      "max_choice_prompt_chars": 22,
+      "max_dialogue_page_lines": 3,
+      "max_dialogue_word_chars": 10,
+      "title_nodes": 1,
+      "title_menu_items": 2,
+      "max_title_chars": 21,
+      "max_title_menu_label_chars": 5,
+      "text_issue_count": 0,
+      "supported_char_range": [
+        32,
+        126
+      ]
+    },
+    "backgrounds": [
+      {
+        "id": "bg_rain_counter",
+        "orig_name": "rain_counter.png",
+        "embedded_sha256": "c6365aeabe325126f517d2b68ed60ada2fb0e85c5222c067bec021ab1fdd753e",
+        "size": [
+          224,
+          144
+        ],
+        "visible_colors": 14,
+        "has_alpha": false,
+        "binary_alpha": true,
+        "rgb444_snapped": true,
+        "alpha_coverage": 1.0,
+        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/backgrounds/rain_counter.png",
+        "local_sha256": "c6365aeabe325126f517d2b68ed60ada2fb0e85c5222c067bec021ab1fdd753e"
+      },
+      {
+        "id": "bg_shelf_room",
+        "orig_name": "shelf_room.png",
+        "embedded_sha256": "aa137feea6b056d8652e149cd70bb947290d4fa245459de6aadead8035d259d4",
+        "size": [
+          224,
+          144
+        ],
+        "visible_colors": 13,
+        "has_alpha": false,
+        "binary_alpha": true,
+        "rgb444_snapped": true,
+        "alpha_coverage": 1.0,
+        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/backgrounds/shelf_room.png",
+        "local_sha256": "aa137feea6b056d8652e149cd70bb947290d4fa245459de6aadead8035d259d4"
+      },
+      {
+        "id": "bg_swap_table",
+        "orig_name": "swap_table.png",
+        "embedded_sha256": "c8024a42763d81d9fabf003b4397b0c3a836ecbd50bdc233f3d7bbcb9dbcf54b",
+        "size": [
+          224,
+          144
+        ],
+        "visible_colors": 15,
+        "has_alpha": false,
+        "binary_alpha": true,
+        "rgb444_snapped": true,
+        "alpha_coverage": 1.0,
+        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/backgrounds/swap_table.png",
+        "local_sha256": "c8024a42763d81d9fabf003b4397b0c3a836ecbd50bdc233f3d7bbcb9dbcf54b"
+      }
+    ],
+    "characters": [
+      {
+        "id": "char_mina_blink",
+        "orig_name": "mina_blink.png",
+        "embedded_sha256": "95c1e8d0532691d3bd2c9cc2b80c44803ef2a80417522a8d0891a07bf8c89549",
+        "size": [
+          96,
+          128
+        ],
+        "visible_colors": 14,
+        "has_alpha": true,
+        "binary_alpha": true,
+        "rgb444_snapped": true,
+        "alpha_coverage": 0.5506,
+        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/characters/mina_blink.png",
+        "local_sha256": "95c1e8d0532691d3bd2c9cc2b80c44803ef2a80417522a8d0891a07bf8c89549"
+      },
+      {
+        "id": "char_mina_neutral",
+        "orig_name": "mina_neutral.png",
+        "embedded_sha256": "dfca0f7a742e9e718bc435e263167d731d7964634aad733659ae360e4209f5e1",
+        "size": [
+          96,
+          128
+        ],
+        "visible_colors": 14,
+        "has_alpha": true,
+        "binary_alpha": true,
+        "rgb444_snapped": true,
+        "alpha_coverage": 0.5506,
+        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/characters/mina_neutral.png",
+        "local_sha256": "dfca0f7a742e9e718bc435e263167d731d7964634aad733659ae360e4209f5e1"
+      },
+      {
+        "id": "char_mina_talk",
+        "orig_name": "mina_talk.png",
+        "embedded_sha256": "2a067219297652288d2a0efba00d96bddaa0bb285bc3f5ac48034134e9591638",
+        "size": [
+          96,
+          128
+        ],
+        "visible_colors": 14,
+        "has_alpha": true,
+        "binary_alpha": true,
+        "rgb444_snapped": true,
+        "alpha_coverage": 0.5506,
+        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/characters/mina_talk.png",
+        "local_sha256": "2a067219297652288d2a0efba00d96bddaa0bb285bc3f5ac48034134e9591638"
+      },
+      {
+        "id": "char_ren_blink",
+        "orig_name": "ren_blink.png",
+        "embedded_sha256": "217a04d86ec8b2f6997e542e2b2738b639afe0b2b71c8afa6d7a7e466de4584c",
+        "size": [
+          96,
+          128
+        ],
+        "visible_colors": 14,
+        "has_alpha": true,
+        "binary_alpha": true,
+        "rgb444_snapped": true,
+        "alpha_coverage": 0.5413,
+        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/characters/ren_blink.png",
+        "local_sha256": "217a04d86ec8b2f6997e542e2b2738b639afe0b2b71c8afa6d7a7e466de4584c"
+      },
+      {
+        "id": "char_ren_neutral",
+        "orig_name": "ren_neutral.png",
+        "embedded_sha256": "4bdb5053c0a0aa6bf137c3b26fce0337bf1caa22b0af40c644413c26ac06b783",
+        "size": [
+          96,
+          128
+        ],
+        "visible_colors": 14,
+        "has_alpha": true,
+        "binary_alpha": true,
+        "rgb444_snapped": true,
+        "alpha_coverage": 0.5413,
+        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/characters/ren_neutral.png",
+        "local_sha256": "4bdb5053c0a0aa6bf137c3b26fce0337bf1caa22b0af40c644413c26ac06b783"
+      },
+      {
+        "id": "char_ren_talk",
+        "orig_name": "ren_talk.png",
+        "embedded_sha256": "d6015da912bce9606139d4789c3386ecacb058ba2682dd9637cf5289886346f7",
+        "size": [
+          96,
+          128
+        ],
+        "visible_colors": 14,
+        "has_alpha": true,
+        "binary_alpha": true,
+        "rgb444_snapped": true,
+        "alpha_coverage": 0.5413,
+        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/characters/ren_talk.png",
+        "local_sha256": "d6015da912bce9606139d4789c3386ecacb058ba2682dd9637cf5289886346f7"
+      }
+    ],
+    "sfx": [],
+    "background_readability": {
+      "textbox_zone": [
+        0,
+        104,
+        224,
+        144
+      ],
+      "speaker_row": [
+        0,
+        96,
+        224,
+        104
+      ],
+      "runtime_textbox_opaque": true,
+      "luma_limits_enforced": false,
+      "technical_note": "Textbox-zone background pixels are fully covered by the opaque runtime textbox; their luma is reported for evidence but is not a technical readiness requirement.",
+      "backgrounds": [
+        {
+          "id": "bg_rain_counter",
+          "textbox_mean_luma": 34.866,
+          "textbox_luma_stddev": 23.715,
+          "luma_limits_enforced": false
+        },
+        {
+          "id": "bg_shelf_room",
+          "textbox_mean_luma": 27.0,
+          "textbox_luma_stddev": 14.731,
+          "luma_limits_enforced": false
+        },
+        {
+          "id": "bg_swap_table",
+          "textbox_mean_luma": 47.154,
+          "textbox_luma_stddev": 25.578,
+          "luma_limits_enforced": false
+        }
+      ]
+    },
+    "sprite_families": {
+      "face_box": [
+        24,
+        32,
+        72,
+        76
+      ],
+      "animated_nodes_checked": 19,
+      "families": [
+        {
+          "neutral": "char_mina_neutral",
+          "talk": "char_mina_talk",
+          "blink": "char_mina_blink",
+          "talk_face_delta": 13.561,
+          "blink_face_delta": 13.374,
+          "talk_alpha_delta": 0.0,
+          "blink_alpha_delta": 0.0,
+          "talk_animation_change": {
+            "size": [
+              96,
+              128
+            ],
+            "changed_pixels": 272,
+            "changed_bbox": [
+              38,
+              56,
+              59,
+              72
+            ],
+            "changed_bbox_area": 336,
+            "changed_region_share": 0.027344,
+            "global_changed_share": 0.022135,
+            "face_changed_pixels": 272,
+            "face_changed_share": 0.128788,
+            "outside_face_pixels": 10176,
+            "outside_face_changed_pixels": 0,
+            "outside_face_changed_share": 0.0
+          },
+          "blink_animation_change": {
+            "size": [
+              96,
+              128
+            ],
+            "changed_pixels": 241,
+            "changed_bbox": [
+              28,
+              38,
+              45,
+              53
+            ],
+            "changed_bbox_area": 255,
+            "changed_region_share": 0.020752,
+            "global_changed_share": 0.019613,
+            "face_changed_pixels": 241,
+            "face_changed_share": 0.11411,
+            "outside_face_pixels": 10176,
+            "outside_face_changed_pixels": 0,
+            "outside_face_changed_share": 0.0
+          }
+        },
+        {
+          "neutral": "char_ren_neutral",
+          "talk": "char_ren_talk",
+          "blink": "char_ren_blink",
+          "talk_face_delta": 13.138,
+          "blink_face_delta": 10.38,
+          "talk_alpha_delta": 0.0,
+          "blink_alpha_delta": 0.0,
+          "talk_animation_change": {
+            "size": [
+              96,
+              128
+            ],
+            "changed_pixels": 306,
+            "changed_bbox": [
+              38,
+              56,
+              59,
+              72
+            ],
+            "changed_bbox_area": 336,
+            "changed_region_share": 0.027344,
+            "global_changed_share": 0.024902,
+            "face_changed_pixels": 306,
+            "face_changed_share": 0.144886,
+            "outside_face_pixels": 10176,
+            "outside_face_changed_pixels": 0,
+            "outside_face_changed_share": 0.0
+          },
+          "blink_animation_change": {
+            "size": [
+              96,
+              128
+            ],
+            "changed_pixels": 171,
+            "changed_bbox": [
+              28,
+              38,
+              45,
+              53
+            ],
+            "changed_bbox_area": 255,
+            "changed_region_share": 0.020752,
+            "global_changed_share": 0.013916,
+            "face_changed_pixels": 171,
+            "face_changed_share": 0.080966,
+            "outside_face_pixels": 10176,
+            "outside_face_changed_pixels": 0,
+            "outside_face_changed_share": 0.0
+          }
+        }
+      ]
+    },
+    "sources": {
+      "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/sources",
+      "count": 2,
+      "background_source_count": 1,
+      "character_source_count": 1,
+      "files": [
+        {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/sources/backgrounds_imagegen_source.png",
+          "bytes": 1697619,
+          "sha256": "ff9e97d2d37e456a3aca2f3826f36cdb9a0d66ac01dc0a18bdf646508cc45c51",
+          "categories": [
+            "background"
+          ],
+          "size": [
+            2172,
+            724
+          ],
+          "mode": "RGB"
+        },
+        {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/sources/characters_imagegen_source.png",
+          "bytes": 1770293,
+          "sha256": "02260a9f6aabde1c91d99e1c9a4c8ebb04c0dae94bb0527c3362e2f0a60a2779",
+          "categories": [
+            "character"
+          ],
+          "size": [
+            1536,
+            1024
+          ],
+          "mode": "RGB"
+        }
+      ]
+    },
+    "contact_sheet": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/contact_sheet.png",
+      "exists": true,
+      "bytes": 67029,
+      "sha256": "a308c8ec736ef2d1d76736ac15da0a30dfd6ae0cecb6c32d1094e4c01a278c3e",
+      "size": [
+        712,
+        486
+      ],
+      "mode": "RGB"
+    },
+    "review_sheets": {
+      "scene_preview_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/scene_preview_sheet.png",
+        "exists": true,
+        "bytes": 212669,
+        "sha256": "ce562c64a549a28a96310e763a1f612221502a83d337a94265c8145bc0d71847",
+        "size": [
+          712,
+          1370
+        ],
+        "mode": "RGB",
+        "unique_colors": 279,
+        "luma_stddev": 49.64
+      },
+      "storyboard_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/storyboard_sheet.png",
+        "exists": true,
+        "bytes": 71068,
+        "sha256": "97a1aa799795de02fb2305d4a4569e5f731e4cd4dc86341fcaa7ca4bfadd72c3",
+        "size": [
+          488,
+          584
+        ],
+        "mode": "RGB",
+        "unique_colors": 279,
+        "luma_stddev": 47.016
+      },
+      "report": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/review-sheets-report.json",
+        "exists": true,
+        "bytes": 13679,
+        "sha256": "3c3e3490e2a6c9c22fce567da70472c3153a5f882c0a43bd6b0ca1096a0f7ddf",
+        "ok": true,
+        "review_sheet_schema_version": 2,
+        "font": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h",
+          "exists": true,
+          "bytes": 5470,
+          "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+        },
+        "project_file": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/projects/pocket-harbor.wscvn.json",
+          "exists": true,
+          "bytes": 144836,
+          "sha256": "030317635dd49c0ca6aa191cd4a099eabff50f5015593cb4ea86a2c3b5817603"
+        },
+        "nodes_rendered": 23,
+        "preview_node_ids": [
+          "title",
+          "market_open",
+          "mina_rule",
+          "booth_glass",
+          "first_choice",
+          "inspect_pins",
+          "ask_price",
+          "read_manual",
+          "seller_trade",
+          "duplicate_cart",
+          "trade_choice",
+          "trade_cart",
+          "keep_cart",
+          "help_buyer",
+          "last_call",
+          "care_choice",
+          "boot_now",
+          "note_card",
+          "sleeve_home",
+          "shelf_home",
+          "end_first_cart",
+          "end_archive",
+          "end_market_runner"
+        ],
+        "rendered_cells": {
+          "schema_version": 2,
+          "scene_preview_cells": {
+            "reported": 23,
+            "expected": 23
+          },
+          "storyboard_cells": {
+            "reported": 23,
+            "expected": 23
+          }
+        }
+      }
+    },
+    "qa_report": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/pocket-harbor-qa-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0
+    }
+  }
+}

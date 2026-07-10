@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:17:38.855628+00:00",
+  "errors": [],
+  "facts": {
+    "slug": "mono-cart-morning",
+    "game_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning",
+    "project": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json",
+    "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local",
+    "rom": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
+    "header": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local/src/game_data.h",
+    "build_report": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/build-report.json",
+    "smoke_report": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/emulator-smoke-report.json",
+    "readiness_report": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/game-readiness-report.json",
+    "qa_report": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/mono-cart-morning-qa-report.json",
+    "project_counts": {
+      "name": "Mono Cart Morning",
+      "nodes": 25,
+      "flags": 9,
+      "tracks": 1,
+      "backgrounds": 3,
+      "characters": 6,
+      "sfx": 0
+    },
+    "header_counts": {
+      "NUM_NODES": 25,
+      "NUM_FLAGS": 9,
+      "NUM_CYG_SONGS": 0,
+      "NUM_CYG_SFX": 0,
+      "NUM_TRACKS": 1,
+      "NUM_SFX": 0,
+      "NUM_BG_ASSETS": 3,
+      "NUM_FG_ASSETS": 0,
+      "NUM_FG_ANIM_PATCHES": 1,
+      "NUM_CHAR_ASSETS": 6
+    },
+    "project_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json",
+      "bytes": 65337,
+      "sha256": "16ec8a1916bfaa06c34b003080504a44911e8c926504bbd6f7a389754d26b770"
+    },
+    "rom_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
+      "bytes": 8388608,
+      "sha256": "30d54d816521fe7738e37ce5c3f7e8e9b40ef44e357373136acb606b7e1a253d"
+    },
+    "smoke_report_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/emulator-smoke-report.json",
+      "bytes": 1187,
+      "sha256": "74dd7561e19f4f10eb3048ad72706b52d13cb9344ced2332f47260e3357f06ad"
+    },
+    "readiness_report_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/game-readiness-report.json",
+      "bytes": 18756,
+      "sha256": "c5649f41e919e268a8400b759e158b0922b9e903bf8e5102350acb5fdd03e43f"
+    },
+    "qa_report_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/mono-cart-morning-qa-report.json",
+      "bytes": 2811,
+      "sha256": "6a266b3974ba453caa3f7c72aac0400cd6c4554fec82f9bd39fd78b4e0bbb61a"
+    }
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "ok": true,
+  "errors": [],
+  "facts": {
+    "mode": "normal",
+    "zip": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260710T191745Z-079293d7dbba.zip",
+      "bytes": 3984295,
+      "sha256": "7c1f0ef3249a5fc5217ac1457b73002cc40ac1b2757cfae75648af3d8a454e2e"
+    },
+    "entries": 32,
+    "members": 32,
+    "duplicate_members": [],
+    "unsafe_members": [],
+    "manifest": {
+      "schema_version": 1,
+      "slug": "pocket-harbor",
+      "title": "Pocket Harbor",
+      "files": 31,
+      "runtime_inputs": 6,
+      "emulator_screenshot": false
+    },
+    "package_sources": {
+      "readme": {
+        "member": "docs/README.md",
+        "exists": true,
+        "bytes": 657,
+        "sha256": "67b0980819071b7999fb1c1a621104acf94357fcde5ab3f841afe5da30b781ed"
+      },
+      "asset_builder": {
+        "member": "source/build_pocket_harbor.py",
+        "exists": true,
+        "bytes": 28182,
+        "sha256": "366ff37cd335c412494a3338c6ffbd1df09e2fb686eafb827be67385deb1d67c"
+      },
+      "qa_report": {
+        "member": "reports/pocket-harbor-qa-report.json",
+        "exists": true,
+        "bytes": 2568,
+        "sha256": "e484e3bf822706e55a4f8e997baeddb69bd67f6f1fe99d63199056fb34dcb65d"
+      }
+    },
+    "runtime_inputs": {
+      "present": true,
+      "expected_count": 6,
+      "files": [
+        {
+          "member": "runtime/src/main.c",
+          "exists": true,
+          "bytes": 87870,
+          "sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a",
+          "manifest_bytes": 87870,
+          "manifest_sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a"
+        },
+        {
+          "member": "runtime/src/game_types.h",
+          "exists": true,
+          "bytes": 6635,
+          "sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b",
+          "manifest_bytes": 6635,
+          "manifest_sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b"
+        },
+        {
+          "member": "runtime/src/font.h",
+          "exists": true,
+          "bytes": 5470,
+          "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
+          "manifest_bytes": 5470,
+          "manifest_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+        },
+        {
+          "member": "runtime/tools/convert_json.py",
+          "exists": true,
+          "bytes": 88024,
+          "sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb",
+          "manifest_bytes": 88024,
+          "manifest_sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb"
+        },
+        {
+          "member": "runtime/Makefile",
+          "exists": true,
+          "bytes": 3590,
+          "sha256": "e0f41fd8922c00e79ef5ba123fb44cb423060cb80f0bed1c0d11c72068ee6fcd",
+          "manifest_bytes": 3590,
+          "manifest_sha256": "e0f41fd8922c00e79ef5ba123fb44cb423060cb80f0bed1c0d11c72068ee6fcd"
+        },
+        {
+          "member": "runtime/wfconfig.toml",
+          "exists": true,
+          "bytes": 169,
+          "sha256": "c0aaecc791cee419c8141f203f50a712fc3021bc869f77fa818218b78a175c78",
+          "manifest_bytes": 169,
+          "manifest_sha256": "c0aaecc791cee419c8141f203f50a712fc3021bc869f77fa818218b78a175c78"
+        }
+      ],
+      "count": 6,
+      "missing": [],
+      "extra": [],
+      "duplicates": []
+    },
+    "current_workspace": {
+      "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor",
+      "checked": 31,
+      "missing": [],
+      "mismatches": [],
+      "stable_report_diffs": [],
+      "unmapped": [],
+      "extra_current": []
+    },
+    "reports": {
+      "build": true,
+      "smoke": true,
+      "readiness": true,
+      "audit": true,
+      "review_sheets": true
+    },
+    "smoke_verification": {
+      "result_scope": "boot-and-checksum",
+      "boot": {
+        "performed": true,
+        "passed": true,
+        "method": "headless-mednafen-startup-metadata",
+        "pixels_observed": false
+      },
+      "checksum": {
+        "performed": true,
+        "passed": true,
+        "method": "mednafen-recorded-vs-real-checksum"
+      },
+      "visual": {
+        "performed": false,
+        "passed": null,
+        "status": "not-performed",
+        "pixels_observed": false,
+        "proof_bound": false,
+        "screenshot": null
+      },
+      "proof_bound": false
+    },
+    "readiness_assets": {
+      "contact_sheet": {
+        "member": "preview/contact_sheet.png",
+        "expected_sha256": "a308c8ec736ef2d1d76736ac15da0a30dfd6ae0cecb6c32d1094e4c01a278c3e",
+        "exists": true,
+        "sha256": "a308c8ec736ef2d1d76736ac15da0a30dfd6ae0cecb6c32d1094e4c01a278c3e"
+      },
+      "review_sheets": {
+        "scene_preview_sheet": {
+          "member": "preview/scene_preview_sheet.png",
+          "expected_sha256": "ce562c64a549a28a96310e763a1f612221502a83d337a94265c8145bc0d71847",
+          "exists": true,
+          "sha256": "ce562c64a549a28a96310e763a1f612221502a83d337a94265c8145bc0d71847"
+        },
+        "storyboard_sheet": {
+          "member": "preview/storyboard_sheet.png",
+          "expected_sha256": "97a1aa799795de02fb2305d4a4569e5f731e4cd4dc86341fcaa7ca4bfadd72c3",
+          "exists": true,
+          "sha256": "97a1aa799795de02fb2305d4a4569e5f731e4cd4dc86341fcaa7ca4bfadd72c3"
+        }
+      },
+      "sources": [
+        {
+          "member": "assets/sources/backgrounds_imagegen_source.png",
+          "expected_sha256": "ff9e97d2d37e456a3aca2f3826f36cdb9a0d66ac01dc0a18bdf646508cc45c51",
+          "exists": true,
+          "sha256": "ff9e97d2d37e456a3aca2f3826f36cdb9a0d66ac01dc0a18bdf646508cc45c51"
+        },
+        {
+          "member": "assets/sources/characters_imagegen_source.png",
+          "expected_sha256": "02260a9f6aabde1c91d99e1c9a4c8ebb04c0dae94bb0527c3362e2f0a60a2779",
+          "exists": true,
+          "sha256": "02260a9f6aabde1c91d99e1c9a4c8ebb04c0dae94bb0527c3362e2f0a60a2779"
+        }
+      ],
+      "extra_sources": [],
+      "review_sheets_report": {
+        "member": "reports/review-sheets-report.json",
+        "expected_sha256": "3c3e3490e2a6c9c22fce567da70472c3153a5f882c0a43bd6b0ca1096a0f7ddf",
+        "exists": true,
+        "sha256": "3c3e3490e2a6c9c22fce567da70472c3153a5f882c0a43bd6b0ca1096a0f7ddf"
+      },
+      "packaged_source_count": 2,
+      "backgrounds": {
+        "count": 3,
+        "files": [
+          {
+            "member": "assets/backgrounds/rain_counter.png",
+            "expected_sha256": "c6365aeabe325126f517d2b68ed60ada2fb0e85c5222c067bec021ab1fdd753e",
+            "exists": true,
+            "sha256": "c6365aeabe325126f517d2b68ed60ada2fb0e85c5222c067bec021ab1fdd753e"
+          },
+          {
+            "member": "assets/backgrounds/shelf_room.png",
+            "expected_sha256": "aa137feea6b056d8652e149cd70bb947290d4fa245459de6aadead8035d259d4",
+            "exists": true,
+            "sha256": "aa137feea6b056d8652e149cd70bb947290d4fa245459de6aadead8035d259d4"
+          },
+          {
+            "member": "assets/backgrounds/swap_table.png",
+            "expected_sha256": "c8024a42763d81d9fabf003b4397b0c3a836ecbd50bdc233f3d7bbcb9dbcf54b",
+            "exists": true,
+            "sha256": "c8024a42763d81d9fabf003b4397b0c3a836ecbd50bdc233f3d7bbcb9dbcf54b"
+          }
+        ],
+        "packaged_count": 3,
+        "extra_members": []
+      },
+      "characters": {
+        "count": 6,
+        "files": [
+          {
+            "member": "assets/characters/mina_blink.png",
+            "expected_sha256": "95c1e8d0532691d3bd2c9cc2b80c44803ef2a80417522a8d0891a07bf8c89549",
+            "exists": true,
+            "sha256": "95c1e8d0532691d3bd2c9cc2b80c44803ef2a80417522a8d0891a07bf8c89549"
+          },
+          {
+            "member": "assets/characters/mina_neutral.png",
+            "expected_sha256": "dfca0f7a742e9e718bc435e263167d731d7964634aad733659ae360e4209f5e1",
+            "exists": true,
+            "sha256": "dfca0f7a742e9e718bc435e263167d731d7964634aad733659ae360e4209f5e1"
+          },
+          {
+            "member": "assets/characters/mina_talk.png",
+            "expected_sha256": "2a067219297652288d2a0efba00d96bddaa0bb285bc3f5ac48034134e9591638",
+            "exists": true,
+            "sha256": "2a067219297652288d2a0efba00d96bddaa0bb285bc3f5ac48034134e9591638"
+          },
+          {
+            "member": "assets/characters/ren_blink.png",
+            "expected_sha256": "217a04d86ec8b2f6997e542e2b2738b639afe0b2b71c8afa6d7a7e466de4584c",
+            "exists": true,
+            "sha256": "217a04d86ec8b2f6997e542e2b2738b639afe0b2b71c8afa6d7a7e466de4584c"
+          },
+          {
+            "member": "assets/characters/ren_neutral.png",
+            "expected_sha256": "4bdb5053c0a0aa6bf137c3b26fce0337bf1caa22b0af40c644413c26ac06b783",
+            "exists": true,
+            "sha256": "4bdb5053c0a0aa6bf137c3b26fce0337bf1caa22b0af40c644413c26ac06b783"
+          },
+          {
+            "member": "assets/characters/ren_talk.png",
+            "expected_sha256": "d6015da912bce9606139d4789c3386ecacb058ba2682dd9637cf5289886346f7",
+            "exists": true,
+            "sha256": "d6015da912bce9606139d4789c3386ecacb058ba2682dd9637cf5289886346f7"
+          }
+        ],
+        "packaged_count": 6,
+        "extra_members": []
+      },
+      "sfx": {
+        "count": 0,
+        "files": [],
+        "packaged_count": 0,
+        "extra_members": []
+      }
+    },
+    "project": {
+      "member": "project/pocket-harbor.wscvn.json",
+      "bytes": 144836,
+      "sha256": "030317635dd49c0ca6aa191cd4a099eabff50f5015593cb4ea86a2c3b5817603"
+    },
+    "rom": {
+      "member": "rom/pocket-harbor.wsc",
+      "bytes": 8388608,
+      "sha256": "079293d7dbba5d9d42085141f0c9323e5e11added72be0d8bec224195a3efeb3",
+      "md5": "0xbbdd43e4df39e7901e91c1035bf838e4"
+    },
+    "review_sheets_report": {
+      "present": true,
+      "member": "reports/review-sheets-report.json",
+      "project_file": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/projects/pocket-harbor.wscvn.json",
+        "bytes": 144836,
+        "sha256": "030317635dd49c0ca6aa191cd4a099eabff50f5015593cb4ea86a2c3b5817603"
+      },
+      "nodes_rendered": 23,
+      "preview_node_ids": [
+        "title",
+        "market_open",
+        "mina_rule",
+        "booth_glass",
+        "first_choice",
+        "inspect_pins",
+        "ask_price",
+        "read_manual",
+        "seller_trade",
+        "duplicate_cart",
+        "trade_choice",
+        "trade_cart",
+        "keep_cart",
+        "help_buyer",
+        "last_call",
+        "care_choice",
+        "boot_now",
+        "note_card",
+        "sleeve_home",
+        "shelf_home",
+        "end_first_cart",
+        "end_archive",
+        "end_market_runner"
+      ],
+      "font": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h",
+        "bytes": 5470,
+        "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
+        "member": "runtime/src/font.h",
+        "packaged_bytes": 5470,
+        "packaged_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+      },
+      "scene_preview_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/scene_preview_sheet.png",
+        "bytes": 212669,
+        "sha256": "ce562c64a549a28a96310e763a1f612221502a83d337a94265c8145bc0d71847",
+        "member": "preview/scene_preview_sheet.png",
+        "packaged_bytes": 212669,
+        "packaged_sha256": "ce562c64a549a28a96310e763a1f612221502a83d337a94265c8145bc0d71847"
+      },
+      "storyboard_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/storyboard_sheet.png",
+        "bytes": 71068,
+        "sha256": "97a1aa799795de02fb2305d4a4569e5f731e4cd4dc86341fcaa7ca4bfadd72c3",
+        "member": "preview/storyboard_sheet.png",
+        "packaged_bytes": 71068,
+        "packaged_sha256": "97a1aa799795de02fb2305d4a4569e5f731e4cd4dc86341fcaa7ca4bfadd72c3"
+      }
+    },
+    "project_report_bindings": {
+      "readiness": {
+        "present": true,
+        "member": "project/pocket-harbor.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/projects/pocket-harbor.wscvn.json",
+        "bytes": 144836,
+        "sha256": "030317635dd49c0ca6aa191cd4a099eabff50f5015593cb4ea86a2c3b5817603"
+      },
+      "audit": {
+        "present": true,
+        "member": "project/pocket-harbor.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/projects/pocket-harbor.wscvn.json",
+        "bytes": 144836,
+        "sha256": "030317635dd49c0ca6aa191cd4a099eabff50f5015593cb4ea86a2c3b5817603"
+      }
+    },
+    "audit_rom_binding": {
+      "present": true,
+      "member": "rom/pocket-harbor.wsc",
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/runtime-local/pocket-harbor.wsc",
+      "bytes": 8388608,
+      "sha256": "079293d7dbba5d9d42085141f0c9323e5e11added72be0d8bec224195a3efeb3"
+    },
+    "manifest_artifacts": {
+      "project": {
+        "present": true,
+        "member": "project/pocket-harbor.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/projects/pocket-harbor.wscvn.json",
+        "bytes": 144836,
+        "sha256": "030317635dd49c0ca6aa191cd4a099eabff50f5015593cb4ea86a2c3b5817603"
+      },
+      "rom": {
+        "present": true,
+        "member": "rom/pocket-harbor.wsc",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/runtime-local/pocket-harbor.wsc",
+        "sha256": "079293d7dbba5d9d42085141f0c9323e5e11added72be0d8bec224195a3efeb3",
+        "md5": "0xbbdd43e4df39e7901e91c1035bf838e4",
+        "checksum": "0x6d04"
+      }
+    },
+    "release_summary": {
+      "lines": 43,
+      "expected_lines": 34,
+      "visual_evidence_lines": 8,
+      "has_visual_evidence": true,
+      "missing_expected_lines": []
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "project": {
+      "bytes": 305027,
+      "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+    },
+    "build_mode": "full",
+    "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
+    "rom": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn-slice.wsc",
+      "size_bytes": 8388608,
+      "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10"
+    },
+    "generated_header_counts": {
+      "NUM_NODES": 46,
+      "NUM_FLAGS": 3,
+      "NUM_CYG_SONGS": 0,
+      "NUM_CYG_SFX": 0,
+      "NUM_TRACKS": 1,
+      "NUM_SFX": 8,
+      "NUM_BG_ASSETS": 3,
+      "NUM_FG_ASSETS": 0,
+      "NUM_FG_ANIM_PATCHES": 1,
+      "NUM_CHAR_ASSETS": 24
+    },
+    "toolchain": {
+      "wonderful_toolchain": "/opt/wonderful",
+      "python_version": "3.14.5",
+      "pillow_version": "12.3.0"
+    },
+    "emulator_smoke": {
+      "mednafen_version": "1.32.1",
+      "module": "wswan(WonderSwan)",
+      "rom_size_reported": "8192KiB",
+      "rom_md5": "0xc82fabab8f613016cb398f032819d95d",
+      "recorded_checksum": "0x0216",
+      "real_checksum": "0x0216"
+    },
+    "contact_sheet": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/contact_sheet.png",
+      "width": 1000,
+      "height": 2112,
+      "sha256": "795c504d2bceff1d6e6335e5ca5f5ca62cf7d7f743d888b3763cdb1d6161ac99"
+    },
+    "expression_audition_sheet": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/expression_audition_sheet.png",
+      "width": 900,
+      "height": 1408,
+      "sha256": "bb89ef230548907e4c1f32b902dce6e4672571c92f243c2c9db408f7b9892242"
+    },
+    "scene_preview_sheet": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/scene_preview_sheet.png",
+      "width": 472,
+      "height": 966,
+      "sha256": "8bfabd0248a0b0043fa72101d07e33e00429495f64e595ea1140019b715114f4"
+    },
+    "storyboard_sheet": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/storyboard_sheet.png",
+      "width": 934,
+      "height": 5770,
+      "sha256": "459ea8ce7eecfee878649e2b479ddddba1b25a1d519020b4f92bd157b63afe77"
+    },
+    "font_proof_sheet": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/font-proof-sheet.png",
+      "width": 732,
+      "height": 304,
+      "sha256": "bc5f9b6ca90acc63cb66977ec6fb0c4af519a6e7459a7e56fbe737a1882c0c30"
+    },
+    "text_preview_sheet": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/text-preview-sheet.png",
+      "width": 930,
+      "height": 1910,
+      "sha256": "7aaa59d5378886beabc32d56e4a8813229acef0264dd9d06a0a4d16cc2ed4c31"
+    },
+    "text_contract_images": {
+      "font_proof_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/font-proof-sheet.png",
+        "width": 732,
+        "height": 304,
+        "sha256": "bc5f9b6ca90acc63cb66977ec6fb0c4af519a6e7459a7e56fbe737a1882c0c30"
+      },
+      "text_preview_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/text-preview-sheet.png",
+        "width": 930,
+        "height": 1910,
+        "sha256": "7aaa59d5378886beabc32d56e4a8813229acef0264dd9d06a0a4d16cc2ed4c31"
+      }
+    },
+    "visual_contract_source": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-contract.json",
+      "sha256": "dd3e7d3fb535d5aa048dc85eaff764a74867bd4f2403602c6d19daa400202f3d",
+      "schema_version": 1
+    },
+    "polish": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/polish-report.json",
+      "sha256": "0d0945698683799e0e3fe974d2f74acb3d3a77dd9244b93b3a8c779703f15917",
+      "backgrounds": 3,
+      "characters": 24,
+      "constraints": {
+        "screen": [
+          224,
+          144
+        ],
+        "color_channel_step": 17,
+        "background_visible_colors_max": 16,
+        "character_visible_colors_max": 15,
+        "runtime_textbox_px": [
+          0,
+          104,
+          224,
+          40
+        ],
+        "runtime_speaker_y_px": 96,
+        "sprite_outline": [
+          0,
+          0,
+          17
+        ]
+      }
+    },
+    "runtime_visual_layout": {
+      "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
+      "main_c": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/main.c",
+      "defines": {
+        "SCREEN_W": 28,
+        "SCREEN_H": 18,
+        "TBOX_Y": 13,
+        "TBOX_H": 5
+      },
+      "tile_px": 8,
+      "screen_px": [
+        224,
+        144
+      ],
+      "textbox_px": [
+        0,
+        104,
+        224,
+        40
+      ],
+      "speaker_y_px": 96,
+      "preview_scale": 2,
+      "preview_scene_count": 3,
+      "preview_sheet_px": [
+        472,
+        966
+      ],
+      "storyboard_cols": 2,
+      "storyboard_scene_count": 35,
+      "storyboard_sheet_px": [
+        934,
+        5770
+      ]
+    }
+  }
+}

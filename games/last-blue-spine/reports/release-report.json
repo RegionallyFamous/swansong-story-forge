@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:17:32.266813+00:00",
+  "errors": [],
+  "release_id": "20260710T191732Z-18fbc53916e3",
+  "release_dir": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260710T191732Z-18fbc53916e3",
+  "zip": {
+    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260710T191732Z-18fbc53916e3.zip",
+    "bytes": 4472090,
+    "sha256": "6ba3625f6546932e7f457446cdab54762c6d3c3c89bba3972e6a9bffb08b82c7"
+  },
+  "manifest": {
+    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260710T191732Z-18fbc53916e3/manifest.json",
+    "sha256": "c7db34ce578710d73df6436e050def242c88d57fbcc08d497559a8c0c582736b",
+    "files": 31
+  },
+  "rom_sha256": "18fbc53916e3a2885f6593e187b215743d743c9e20634f9474bc4540fe048c4a",
+  "audit": {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py",
+      "last-blue-spine",
+      "--no-write"
+    ],
+    "returncode": 0,
+    "output": "Game audit check: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/game-audit-report.json\nGame audit passed"
+  }
+}

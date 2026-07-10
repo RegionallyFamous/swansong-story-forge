@@ -1,0 +1,582 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:17:39.636425+00:00",
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "review_sheet_schema_version": 2,
+    "slug": "pocket-harbor",
+    "project": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/projects/pocket-harbor.wscvn.json",
+    "project_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/projects/pocket-harbor.wscvn.json",
+      "exists": true,
+      "bytes": 144836,
+      "sha256": "030317635dd49c0ca6aa191cd4a099eabff50f5015593cb4ea86a2c3b5817603"
+    },
+    "asset_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets",
+    "font": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h",
+      "exists": true,
+      "bytes": 5470,
+      "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+    },
+    "nodes_rendered": 23,
+    "preview_node_ids": [
+      "title",
+      "market_open",
+      "mina_rule",
+      "booth_glass",
+      "first_choice",
+      "inspect_pins",
+      "ask_price",
+      "read_manual",
+      "seller_trade",
+      "duplicate_cart",
+      "trade_choice",
+      "trade_cart",
+      "keep_cart",
+      "help_buyer",
+      "last_call",
+      "care_choice",
+      "boot_now",
+      "note_card",
+      "sleeve_home",
+      "shelf_home",
+      "end_first_cart",
+      "end_archive",
+      "end_market_runner"
+    ],
+    "scene_preview_sheet": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/scene_preview_sheet.png",
+      "exists": true,
+      "bytes": 212669,
+      "sha256": "ce562c64a549a28a96310e763a1f612221502a83d337a94265c8145bc0d71847",
+      "size": [
+        712,
+        1370
+      ],
+      "mode": "RGB"
+    },
+    "storyboard_sheet": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/storyboard_sheet.png",
+      "exists": true,
+      "bytes": 71068,
+      "sha256": "97a1aa799795de02fb2305d4a4569e5f731e4cd4dc86341fcaa7ca4bfadd72c3",
+      "size": [
+        488,
+        584
+      ],
+      "mode": "RGB"
+    },
+    "scene_preview_cells": [
+      {
+        "index": 0,
+        "node_id": "title",
+        "rect": [
+          10,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "0e59598d79561c6cd1026a93a12b4a93e764323f1399404873e39f9c4b5acd88"
+      },
+      {
+        "index": 1,
+        "node_id": "market_open",
+        "rect": [
+          244,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "b65fe51f573b76283a7ccfad92977c7ed38f011c24a4aa4ffbd60dfb5bfefb38"
+      },
+      {
+        "index": 2,
+        "node_id": "mina_rule",
+        "rect": [
+          478,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "a9be4ecc159e60bd7f975bd8d7723f182d1869fdb861d0f177791c93c204127c"
+      },
+      {
+        "index": 3,
+        "node_id": "booth_glass",
+        "rect": [
+          10,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "1bc93142ba3ba84737917594c827e73d449184b26f4332ffe5ff1ebcabf90881"
+      },
+      {
+        "index": 4,
+        "node_id": "first_choice",
+        "rect": [
+          244,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "b117cfcd397ed895786a262cc0d4d65c1538736586ff37123c06f98a890dd175"
+      },
+      {
+        "index": 5,
+        "node_id": "inspect_pins",
+        "rect": [
+          478,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "170db622884674c9ead87ff5740bd736c7606dbd0b7429ce77787c0c196d9864"
+      },
+      {
+        "index": 6,
+        "node_id": "ask_price",
+        "rect": [
+          10,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "c772389e2e0d8c49f299b41a14e500837e62ab72d463086f3c79a33b0e5dc8e6"
+      },
+      {
+        "index": 7,
+        "node_id": "read_manual",
+        "rect": [
+          244,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "d2d34062e8e8a148093bfa6995c1d8a0e6c2af82e5163f109389472100d250f2"
+      },
+      {
+        "index": 8,
+        "node_id": "seller_trade",
+        "rect": [
+          478,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "43bdb56e0abc4829b98aeb1d329841cfbbe7eb8980ff73a0cc8a135d96b80441"
+      },
+      {
+        "index": 9,
+        "node_id": "duplicate_cart",
+        "rect": [
+          10,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "869200c9574e5694bf9746783c13b2dbe0dec1628ac56cad83dbf44ef3eb57e8"
+      },
+      {
+        "index": 10,
+        "node_id": "trade_choice",
+        "rect": [
+          244,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "a44157318ed458a87b4f173c2006cad3bdb4fa2134343f1fbf081966a34bdf35"
+      },
+      {
+        "index": 11,
+        "node_id": "trade_cart",
+        "rect": [
+          478,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "d41092f4109e99f13584fefae89ddf2bb7bbe49a53a15eddeaef3dc1be72ca7b"
+      },
+      {
+        "index": 12,
+        "node_id": "keep_cart",
+        "rect": [
+          10,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "74e890883cba3e050210347c9d18ebad7d06dd16f854024ffc2bf018724048f5"
+      },
+      {
+        "index": 13,
+        "node_id": "help_buyer",
+        "rect": [
+          244,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "af0839e2cf66ada0955b7d14991002fa8041d8510ba21c098de544a93909a6da"
+      },
+      {
+        "index": 14,
+        "node_id": "last_call",
+        "rect": [
+          478,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "8dd7c20409768595462593cdfcd1250df749f38954f789e2141f76bfa514da4c"
+      },
+      {
+        "index": 15,
+        "node_id": "care_choice",
+        "rect": [
+          10,
+          876,
+          224,
+          144
+        ],
+        "image_sha256": "370039f769dd36824dc3905f0b380c521aff3aaf03dd151d05462232bb5ffecd"
+      },
+      {
+        "index": 16,
+        "node_id": "boot_now",
+        "rect": [
+          244,
+          876,
+          224,
+          144
+        ],
+        "image_sha256": "6aba1da49b3d4cee784fca47b8bfc97dfb2b936ada69afcb63a4e3a4fb7104f1"
+      },
+      {
+        "index": 17,
+        "node_id": "note_card",
+        "rect": [
+          478,
+          876,
+          224,
+          144
+        ],
+        "image_sha256": "a8ddcb3bbbc1da5f483f528eb704cc0f6e0fdebacc9c426654219624689b3dbf"
+      },
+      {
+        "index": 18,
+        "node_id": "sleeve_home",
+        "rect": [
+          10,
+          1046,
+          224,
+          144
+        ],
+        "image_sha256": "18973fdfff92f39e987bce8438d57f67d9ebe1236c0b8d05c7693bf83216cf65"
+      },
+      {
+        "index": 19,
+        "node_id": "shelf_home",
+        "rect": [
+          244,
+          1046,
+          224,
+          144
+        ],
+        "image_sha256": "0eeeb4393f11e0bfadcb76a7fc0cee91c900e7c14f0f8f225c9e422c0bbdba79"
+      },
+      {
+        "index": 20,
+        "node_id": "end_first_cart",
+        "rect": [
+          478,
+          1046,
+          224,
+          144
+        ],
+        "image_sha256": "a49f4f19481abd190bfa5abb7f731d8bfe58725bb1d3ddae860063346ffc7373"
+      },
+      {
+        "index": 21,
+        "node_id": "end_archive",
+        "rect": [
+          10,
+          1216,
+          224,
+          144
+        ],
+        "image_sha256": "3d86bfc3c963c2f2d43ee68f3dff1e7cae942b5268ea5686dd71aa498d5f7121"
+      },
+      {
+        "index": 22,
+        "node_id": "end_market_runner",
+        "rect": [
+          244,
+          1216,
+          224,
+          144
+        ],
+        "image_sha256": "e1baff67e660f6c90357117310792e8a280d9c684c1723ac87f6286a6f727119"
+      }
+    ],
+    "storyboard_cells": [
+      {
+        "index": 0,
+        "node_id": "title",
+        "rect": [
+          8,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "36f9150d155a5f8a9a3e560f93269b2fe65a612814afb4c43ad9db61721c93ab"
+      },
+      {
+        "index": 1,
+        "node_id": "market_open",
+        "rect": [
+          128,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "88459bb6810b6868a6dac6a5db8a02aa0b602ff6d82b8ed7234ea928888e6a6d"
+      },
+      {
+        "index": 2,
+        "node_id": "mina_rule",
+        "rect": [
+          248,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "bbabe37fba6ed0b3d100c4012ec194a261e1284ee46f0869698d41f7aac6c96e"
+      },
+      {
+        "index": 3,
+        "node_id": "booth_glass",
+        "rect": [
+          368,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "5e0865a635ae4ab7908bb8211b3c2db4e680d8784cb57eadd58708c7f37b90ac"
+      },
+      {
+        "index": 4,
+        "node_id": "first_choice",
+        "rect": [
+          8,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "c5cebc871763f79f22704c033f5b53dec2b3637db6a4543426cae88f60c3aeb8"
+      },
+      {
+        "index": 5,
+        "node_id": "inspect_pins",
+        "rect": [
+          128,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "9f028f0bb9c1b43759cc764925108b294f2f0d3fa50154910ed33e89d1782f16"
+      },
+      {
+        "index": 6,
+        "node_id": "ask_price",
+        "rect": [
+          248,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "573da22cb83e835b4ada9a053866c50741535849aa9ea1283abdfedbcb337816"
+      },
+      {
+        "index": 7,
+        "node_id": "read_manual",
+        "rect": [
+          368,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "d3dc24645d307ad54fb79d4069adf9021c7ddd78d9869e9ca3f0d4029a170c67"
+      },
+      {
+        "index": 8,
+        "node_id": "seller_trade",
+        "rect": [
+          8,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "332fdb1cc80e2f2b94d5dad198149e6190919ce85972d3c8949b730e16e7b07c"
+      },
+      {
+        "index": 9,
+        "node_id": "duplicate_cart",
+        "rect": [
+          128,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "563c112fdb16ca12d53fc8dae58d40921145d386effe4937874cefc7c5959cf1"
+      },
+      {
+        "index": 10,
+        "node_id": "trade_choice",
+        "rect": [
+          248,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "0419f8d8466bf224fb73edff3aa953008ab7b786d6ac6f5118be8aabfa3d09b6"
+      },
+      {
+        "index": 11,
+        "node_id": "trade_cart",
+        "rect": [
+          368,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "fed46d234d1502f59b6e0d0e283b9187dd4708c0380aeeb3bf91598ae4437a9c"
+      },
+      {
+        "index": 12,
+        "node_id": "keep_cart",
+        "rect": [
+          8,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "26c6b659c0840ddca4f4b2b4358845f3f4809e6912661808e019765c55f506b1"
+      },
+      {
+        "index": 13,
+        "node_id": "help_buyer",
+        "rect": [
+          128,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "5d59cc77cbf7be613bb45136e6ba14042583bb3d05995b605c44dca98ed75a32"
+      },
+      {
+        "index": 14,
+        "node_id": "last_call",
+        "rect": [
+          248,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "2ec2091db74204f93443c0224308b5454f58ad99dcbb857a02be2aa2618e050f"
+      },
+      {
+        "index": 15,
+        "node_id": "care_choice",
+        "rect": [
+          368,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "73b1cf49f5dcfc34c83f7a4566eddbe849747975bff62bc7d214001c9054d11e"
+      },
+      {
+        "index": 16,
+        "node_id": "boot_now",
+        "rect": [
+          8,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "56e73adf6e6e5bdc12d9feac5176de367c3b3d55841dd6207b5796bb1535eed9"
+      },
+      {
+        "index": 17,
+        "node_id": "note_card",
+        "rect": [
+          128,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "5e8d5cf6a1ad098cfb2153f8ad9dad605584dfa8cefbce294e369e0420349d89"
+      },
+      {
+        "index": 18,
+        "node_id": "sleeve_home",
+        "rect": [
+          248,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "0c7b88f6296c132e7d9a1afd7b976f0ffa2499532601d04ceb3192a80321c77b"
+      },
+      {
+        "index": 19,
+        "node_id": "shelf_home",
+        "rect": [
+          368,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "23ddd9ea065f5054f08c4056d3091c2c932e5bc9624214b9e024b2cd0f70f653"
+      },
+      {
+        "index": 20,
+        "node_id": "end_first_cart",
+        "rect": [
+          8,
+          488,
+          112,
+          72
+        ],
+        "image_sha256": "d1c4dc9ba93c2741d7f559b987e2c8c041e9ef99327da052e1ddbc8cd9fa3213"
+      },
+      {
+        "index": 21,
+        "node_id": "end_archive",
+        "rect": [
+          128,
+          488,
+          112,
+          72
+        ],
+        "image_sha256": "21bd5ed0a71b21735f0b7b250d2d4b811514e877c86aa0f2b84410c620e34443"
+      },
+      {
+        "index": 22,
+        "node_id": "end_market_runner",
+        "rect": [
+          248,
+          488,
+          112,
+          72
+        ],
+        "image_sha256": "2cecca368ca1b43b9b76a4956bf7b680e01cf2adb13cf1a6b8ec51da5c68d31c"
+      }
+    ]
+  }
+}

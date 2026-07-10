@@ -1,0 +1,623 @@
+{
+  "ok": true,
+  "errors": [],
+  "facts": {
+    "mode": "normal",
+    "zip": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T191808Z-628715603a3c.zip",
+      "bytes": 41171090,
+      "sha256": "55133be68478186ba580fd39ccb253320658f612261c687bd707ea0e1d3c2857"
+    },
+    "entries": 73,
+    "members": 73,
+    "duplicate_members": [],
+    "unsafe_members": [],
+    "manifest": {
+      "schema_version": 1,
+      "slug": "swanlight-ledger",
+      "title": "Swanlight Ledger",
+      "files": 72,
+      "runtime_inputs": 6,
+      "emulator_screenshot": false
+    },
+    "package_sources": {
+      "readme": {
+        "member": "docs/README.md",
+        "exists": true,
+        "bytes": 1748,
+        "sha256": "2e8a2850cb8ebded880a498a504d50fae17db4315184c93923841e7d18371952"
+      },
+      "asset_builder": {
+        "member": "source/build_swanlight_ledger.py",
+        "exists": true,
+        "bytes": 49262,
+        "sha256": "6e822b62c535f12ac4d6baa6524b896454aee0543c7ed081117294859134e08e"
+      },
+      "qa_report": {
+        "member": "reports/swanlight-ledger-qa-report.json",
+        "exists": true,
+        "bytes": 5460,
+        "sha256": "1579ce46b768f407ea427fa4af28aea20b3dc4530c6f4d5745a15f1772980f02"
+      }
+    },
+    "runtime_inputs": {
+      "present": true,
+      "expected_count": 6,
+      "files": [
+        {
+          "member": "runtime/src/main.c",
+          "exists": true,
+          "bytes": 87870,
+          "sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a",
+          "manifest_bytes": 87870,
+          "manifest_sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a"
+        },
+        {
+          "member": "runtime/src/game_types.h",
+          "exists": true,
+          "bytes": 6635,
+          "sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b",
+          "manifest_bytes": 6635,
+          "manifest_sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b"
+        },
+        {
+          "member": "runtime/src/font.h",
+          "exists": true,
+          "bytes": 5470,
+          "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
+          "manifest_bytes": 5470,
+          "manifest_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+        },
+        {
+          "member": "runtime/tools/convert_json.py",
+          "exists": true,
+          "bytes": 88024,
+          "sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb",
+          "manifest_bytes": 88024,
+          "manifest_sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb"
+        },
+        {
+          "member": "runtime/Makefile",
+          "exists": true,
+          "bytes": 3590,
+          "sha256": "e0f41fd8922c00e79ef5ba123fb44cb423060cb80f0bed1c0d11c72068ee6fcd",
+          "manifest_bytes": 3590,
+          "manifest_sha256": "e0f41fd8922c00e79ef5ba123fb44cb423060cb80f0bed1c0d11c72068ee6fcd"
+        },
+        {
+          "member": "runtime/wfconfig.toml",
+          "exists": true,
+          "bytes": 169,
+          "sha256": "c0aaecc791cee419c8141f203f50a712fc3021bc869f77fa818218b78a175c78",
+          "manifest_bytes": 169,
+          "manifest_sha256": "c0aaecc791cee419c8141f203f50a712fc3021bc869f77fa818218b78a175c78"
+        }
+      ],
+      "count": 6,
+      "missing": [],
+      "extra": [],
+      "duplicates": []
+    },
+    "current_workspace": {
+      "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger",
+      "checked": 72,
+      "missing": [],
+      "mismatches": [],
+      "stable_report_diffs": [],
+      "unmapped": [],
+      "extra_current": []
+    },
+    "reports": {
+      "build": true,
+      "smoke": true,
+      "readiness": true,
+      "audit": true,
+      "review_sheets": true
+    },
+    "smoke_verification": {
+      "result_scope": "boot-and-checksum",
+      "boot": {
+        "performed": true,
+        "passed": true,
+        "method": "headless-mednafen-startup-metadata",
+        "pixels_observed": false
+      },
+      "checksum": {
+        "performed": true,
+        "passed": true,
+        "method": "mednafen-recorded-vs-real-checksum"
+      },
+      "visual": {
+        "performed": false,
+        "passed": null,
+        "status": "not-performed",
+        "pixels_observed": false,
+        "proof_bound": false,
+        "screenshot": null
+      },
+      "proof_bound": false
+    },
+    "readiness_assets": {
+      "contact_sheet": {
+        "member": "preview/contact_sheet.png",
+        "expected_sha256": "ad1ad0eed796a95f106cf2f52f0caab9391160564123b4c54e5af3cb64021d73",
+        "exists": true,
+        "sha256": "ad1ad0eed796a95f106cf2f52f0caab9391160564123b4c54e5af3cb64021d73"
+      },
+      "review_sheets": {
+        "scene_preview_sheet": {
+          "member": "preview/scene_preview_sheet.png",
+          "expected_sha256": "f4ff9458b609cbdc4fb8ac252d4750be9321d7112f0a2c465e0cff71189c230d",
+          "exists": true,
+          "sha256": "f4ff9458b609cbdc4fb8ac252d4750be9321d7112f0a2c465e0cff71189c230d"
+        },
+        "storyboard_sheet": {
+          "member": "preview/storyboard_sheet.png",
+          "expected_sha256": "c18e791035f09208f2ed04a439bcdbf125365435a6bb4f27c7ed475999abae63",
+          "exists": true,
+          "sha256": "c18e791035f09208f2ed04a439bcdbf125365435a6bb4f27c7ed475999abae63"
+        }
+      },
+      "sources": [
+        {
+          "member": "assets/sources/backgrounds_concept_v1.png",
+          "expected_sha256": "6e984d9328ae24d829909d08727c8e75f181009bcfbf7de9db0b18ce3b2d84df",
+          "exists": true,
+          "sha256": "6e984d9328ae24d829909d08727c8e75f181009bcfbf7de9db0b18ce3b2d84df"
+        },
+        {
+          "member": "assets/sources/backgrounds_source.png",
+          "expected_sha256": "073549064ebfd0642cb0379310f7cc84f8ad99bb2baf49bfbbd0e1ef81678937",
+          "exists": true,
+          "sha256": "073549064ebfd0642cb0379310f7cc84f8ad99bb2baf49bfbbd0e1ef81678937"
+        },
+        {
+          "member": "assets/sources/bg_book_cart_source_v3.png",
+          "expected_sha256": "3edf55523bf06a845cfd4ab3143316b24c3dda45c6733ceb1ee62a4150ef137a",
+          "exists": true,
+          "sha256": "3edf55523bf06a845cfd4ab3143316b24c3dda45c6733ceb1ee62a4150ef137a"
+        },
+        {
+          "member": "assets/sources/bg_end_archive_source_v2.png",
+          "expected_sha256": "7534be2a4797061964bd8425342216ad36fc0fa31ee0f3a673c6b29479fe9a34",
+          "exists": true,
+          "sha256": "7534be2a4797061964bd8425342216ad36fc0fa31ee0f3a673c6b29479fe9a34"
+        },
+        {
+          "member": "assets/sources/bg_end_archive_source_v3.png",
+          "expected_sha256": "d92fa5919a06bc01aa25229a810523f6a96a8a21d1d914fef63afb69a52cb760",
+          "exists": true,
+          "sha256": "d92fa5919a06bc01aa25229a810523f6a96a8a21d1d914fef63afb69a52cb760"
+        },
+        {
+          "member": "assets/sources/bg_end_play_source_v2.png",
+          "expected_sha256": "0870b69191666dd0841fa579ceff790b6183ec2f2157b661d2c6ff9f00b6435f",
+          "exists": true,
+          "sha256": "0870b69191666dd0841fa579ceff790b6183ec2f2157b661d2c6ff9f00b6435f"
+        },
+        {
+          "member": "assets/sources/bg_end_play_source_v3.png",
+          "expected_sha256": "d57571ea1ac16375a1cab806296ed455db6bf26bb8369715549dcd4cdb81930d",
+          "exists": true,
+          "sha256": "d57571ea1ac16375a1cab806296ed455db6bf26bb8369715549dcd4cdb81930d"
+        },
+        {
+          "member": "assets/sources/bg_end_share_source_v2.png",
+          "expected_sha256": "4979ff4409ef2110206d82c0e85f5445e1c44c1f411389431fc892a5aea99252",
+          "exists": true,
+          "sha256": "4979ff4409ef2110206d82c0e85f5445e1c44c1f411389431fc892a5aea99252"
+        },
+        {
+          "member": "assets/sources/bg_end_share_source_v3.png",
+          "expected_sha256": "e54a689d763d9b4f416a4dd513354a20d9eede3ed6cb86860775fd990258a039",
+          "exists": true,
+          "sha256": "e54a689d763d9b4f416a4dd513354a20d9eede3ed6cb86860775fd990258a039"
+        },
+        {
+          "member": "assets/sources/bg_found_map_source_v2.png",
+          "expected_sha256": "08df9136d2d0152a81edfaaca522a35b2f84891129b817e2b326d21814126f17",
+          "exists": true,
+          "sha256": "08df9136d2d0152a81edfaaca522a35b2f84891129b817e2b326d21814126f17"
+        },
+        {
+          "member": "assets/sources/bg_home_shelf_source_v2.png",
+          "expected_sha256": "1418cbd8c27f6b063c28617aed609940acee73ccbf310e33ed76bc93b6340447",
+          "exists": true,
+          "sha256": "1418cbd8c27f6b063c28617aed609940acee73ccbf310e33ed76bc93b6340447"
+        },
+        {
+          "member": "assets/sources/bg_library_sale_source_v2.png",
+          "expected_sha256": "82c1a171ef002299c7022f10e878fb6e6c0f87da71f17611594af2e6f29c4209",
+          "exists": true,
+          "sha256": "82c1a171ef002299c7022f10e878fb6e6c0f87da71f17611594af2e6f29c4209"
+        },
+        {
+          "member": "assets/sources/bg_library_sort_source_v3.png",
+          "expected_sha256": "530349855e9b0127b5fb9ffbdb38bf5cb3a452f9748f51d7f790892a1bf3cb6b",
+          "exists": true,
+          "sha256": "530349855e9b0127b5fb9ffbdb38bf5cb3a452f9748f51d7f790892a1bf3cb6b"
+        },
+        {
+          "member": "assets/sources/bg_lost_box_source_v3.png",
+          "expected_sha256": "e81b57b05ab6f9feb99ec9c337a6280b8093e63cd512cebaefc70a31e6432ec5",
+          "exists": true,
+          "sha256": "e81b57b05ab6f9feb99ec9c337a6280b8093e63cd512cebaefc70a31e6432ec5"
+        },
+        {
+          "member": "assets/sources/bg_staff_desk_source_v3.png",
+          "expected_sha256": "0d22eed9c4a8efb1e6b10e46071bf6b6fa4785f25baff2e3b39b4b61913eb3c0",
+          "exists": true,
+          "sha256": "0d22eed9c4a8efb1e6b10e46071bf6b6fa4785f25baff2e3b39b4b61913eb3c0"
+        },
+        {
+          "member": "assets/sources/bg_test_blue_source_v2.png",
+          "expected_sha256": "2dbe583473621ca6dac80c29734c23fce22d953d0ddc9490d25fc384691c24a3",
+          "exists": true,
+          "sha256": "2dbe583473621ca6dac80c29734c23fce22d953d0ddc9490d25fc384691c24a3"
+        },
+        {
+          "member": "assets/sources/bg_test_table_source_v2.png",
+          "expected_sha256": "a74c8ae001d8d9874afa9cd7224965535584395b3c0ae9553dbc7ca496a29a28",
+          "exists": true,
+          "sha256": "a74c8ae001d8d9874afa9cd7224965535584395b3c0ae9553dbc7ca496a29a28"
+        },
+        {
+          "member": "assets/sources/bg_title_source_v2.png",
+          "expected_sha256": "03065108d448fadfde1bf4ef2c786a47408f712c9fc31230f19d595b69825934",
+          "exists": true,
+          "sha256": "03065108d448fadfde1bf4ef2c786a47408f712c9fc31230f19d595b69825934"
+        },
+        {
+          "member": "assets/sources/characters_concept_v1.png",
+          "expected_sha256": "1e77b54f8943607d3aea20f31eb43fc1be0f2068fcc9aba76886cab65047dcc4",
+          "exists": true,
+          "sha256": "1e77b54f8943607d3aea20f31eb43fc1be0f2068fcc9aba76886cab65047dcc4"
+        },
+        {
+          "member": "assets/sources/characters_source.png",
+          "expected_sha256": "e42456a3de6d8e369fb31fe0cf9168366879c94364fa4f5e23a247cb18a76606",
+          "exists": true,
+          "sha256": "e42456a3de6d8e369fb31fe0cf9168366879c94364fa4f5e23a247cb18a76606"
+        },
+        {
+          "member": "assets/sources/emi_base_master_source_v2.png",
+          "expected_sha256": "2ed1e3d3007d1ccdcb44461a15395a0c55bebb6259a53703dd713fde9d641217",
+          "exists": true,
+          "sha256": "2ed1e3d3007d1ccdcb44461a15395a0c55bebb6259a53703dd713fde9d641217"
+        },
+        {
+          "member": "assets/sources/emi_hope_master_keyed_source_v2.png",
+          "expected_sha256": "13e0a10e7841a0f268cd5bd4e41dc278c7da46792953ee7b8d7070c180f0b4d4",
+          "exists": true,
+          "sha256": "13e0a10e7841a0f268cd5bd4e41dc278c7da46792953ee7b8d7070c180f0b4d4"
+        },
+        {
+          "member": "assets/sources/emi_hope_master_source_v2.png",
+          "expected_sha256": "fb3d136fca347338369e1a5c0b5289663a197696b217937930ea4e39116a658a",
+          "exists": true,
+          "sha256": "fb3d136fca347338369e1a5c0b5289663a197696b217937930ea4e39116a658a"
+        },
+        {
+          "member": "assets/sources/kai_base_master_source_v2.png",
+          "expected_sha256": "fc88ce288eee2e71a744c03c7ca774d5db3af8a451a171f6e3360150f7a42446",
+          "exists": true,
+          "sha256": "fc88ce288eee2e71a744c03c7ca774d5db3af8a451a171f6e3360150f7a42446"
+        },
+        {
+          "member": "assets/sources/kai_warm_master_keyed_source_v2.png",
+          "expected_sha256": "df5b563afd8d40c01e276c2039fd4ad04cedb43a3ad51c2c0cea7812d0625bd7",
+          "exists": true,
+          "sha256": "df5b563afd8d40c01e276c2039fd4ad04cedb43a3ad51c2c0cea7812d0625bd7"
+        },
+        {
+          "member": "assets/sources/kai_warm_master_source_v2.png",
+          "expected_sha256": "ee2094852113f6dd26955117c4329e0bd37a7546d5a5e641e9cf598ec8f1e3db",
+          "exists": true,
+          "sha256": "ee2094852113f6dd26955117c4329e0bd37a7546d5a5e641e9cf598ec8f1e3db"
+        },
+        {
+          "member": "assets/sources/references/wonderswan-color-blue-reference-public-domain.jpg",
+          "expected_sha256": "67897be58c4b16c7317c277eaebf348d4bdbab0b1c3a015caee8d6bb15d741bc",
+          "exists": true,
+          "sha256": "67897be58c4b16c7317c277eaebf348d4bdbab0b1c3a015caee8d6bb15d741bc"
+        }
+      ],
+      "extra_sources": [],
+      "review_sheets_report": {
+        "member": "reports/review-sheets-report.json",
+        "expected_sha256": "10dc3892af73df2743d17164ba8d6e0ede6e8bcadc2f03b620223d30c70882c8",
+        "exists": true,
+        "sha256": "10dc3892af73df2743d17164ba8d6e0ede6e8bcadc2f03b620223d30c70882c8"
+      },
+      "packaged_source_count": 27,
+      "backgrounds": {
+        "count": 13,
+        "files": [
+          {
+            "member": "assets/backgrounds/book_cart.png",
+            "expected_sha256": "8b2f8c224cfb96f5e86932b9acd288d6ad964149b4221abc9d5851997c51c7ce",
+            "exists": true,
+            "sha256": "8b2f8c224cfb96f5e86932b9acd288d6ad964149b4221abc9d5851997c51c7ce"
+          },
+          {
+            "member": "assets/backgrounds/end_archive.png",
+            "expected_sha256": "2012b856f7a2b1d73827ed473494c14a2074b8f016a89ea01b01b7b7dce8c9c3",
+            "exists": true,
+            "sha256": "2012b856f7a2b1d73827ed473494c14a2074b8f016a89ea01b01b7b7dce8c9c3"
+          },
+          {
+            "member": "assets/backgrounds/end_play.png",
+            "expected_sha256": "a2c49713613787ee1738e05e427e7336b8f4f301f2ee851a2f4b425fb1c6d668",
+            "exists": true,
+            "sha256": "a2c49713613787ee1738e05e427e7336b8f4f301f2ee851a2f4b425fb1c6d668"
+          },
+          {
+            "member": "assets/backgrounds/end_share.png",
+            "expected_sha256": "00900bb0cd052f8a11b712add1c914cecc99a37fe6276922019c429c65580149",
+            "exists": true,
+            "sha256": "00900bb0cd052f8a11b712add1c914cecc99a37fe6276922019c429c65580149"
+          },
+          {
+            "member": "assets/backgrounds/found_map.png",
+            "expected_sha256": "83eaba95ac6f6ac13b08c8ffe1ac119a547899e09fde5f9e028cf6523f3bda19",
+            "exists": true,
+            "sha256": "83eaba95ac6f6ac13b08c8ffe1ac119a547899e09fde5f9e028cf6523f3bda19"
+          },
+          {
+            "member": "assets/backgrounds/home_shelf.png",
+            "expected_sha256": "7bf129dad9086738530f621c8063561693bcd8df00137ce6357a9012f8fb9e4f",
+            "exists": true,
+            "sha256": "7bf129dad9086738530f621c8063561693bcd8df00137ce6357a9012f8fb9e4f"
+          },
+          {
+            "member": "assets/backgrounds/library_sale.png",
+            "expected_sha256": "84162c0fe9c08850fc08f6d077448c00fea7bdcb7da2dd60b4fd7a6f4192ef99",
+            "exists": true,
+            "sha256": "84162c0fe9c08850fc08f6d077448c00fea7bdcb7da2dd60b4fd7a6f4192ef99"
+          },
+          {
+            "member": "assets/backgrounds/library_sort.png",
+            "expected_sha256": "ff4567b6e2f1d21945c3314154a0771b8012b286849306b447d6361eb606ccc4",
+            "exists": true,
+            "sha256": "ff4567b6e2f1d21945c3314154a0771b8012b286849306b447d6361eb606ccc4"
+          },
+          {
+            "member": "assets/backgrounds/lost_box.png",
+            "expected_sha256": "5e48a16b305114344bca75e0ff058deace601a5c1fe5fae6263d07505efc0019",
+            "exists": true,
+            "sha256": "5e48a16b305114344bca75e0ff058deace601a5c1fe5fae6263d07505efc0019"
+          },
+          {
+            "member": "assets/backgrounds/staff_desk.png",
+            "expected_sha256": "85e36b86d0e3aa79d1322650ef073385f8f40eaa579f30a5e07f9691491ff3f5",
+            "exists": true,
+            "sha256": "85e36b86d0e3aa79d1322650ef073385f8f40eaa579f30a5e07f9691491ff3f5"
+          },
+          {
+            "member": "assets/backgrounds/test_blue.png",
+            "expected_sha256": "af773ebf24f682840b3255d1d4ec62aeb509dfb003f2d5e01e19884ed9486787",
+            "exists": true,
+            "sha256": "af773ebf24f682840b3255d1d4ec62aeb509dfb003f2d5e01e19884ed9486787"
+          },
+          {
+            "member": "assets/backgrounds/test_table.png",
+            "expected_sha256": "274d31fb48f2c60f8bcb8af3dea528b0f2e1092f593185a33160cd8855a3f489",
+            "exists": true,
+            "sha256": "274d31fb48f2c60f8bcb8af3dea528b0f2e1092f593185a33160cd8855a3f489"
+          },
+          {
+            "member": "assets/backgrounds/title.png",
+            "expected_sha256": "aace3376d9971f11a002c9b4ee2ad2c91eefc5e596f2005a84930ebeb50e09c4",
+            "exists": true,
+            "sha256": "aace3376d9971f11a002c9b4ee2ad2c91eefc5e596f2005a84930ebeb50e09c4"
+          }
+        ],
+        "packaged_count": 13,
+        "extra_members": []
+      },
+      "characters": {
+        "count": 12,
+        "files": [
+          {
+            "member": "assets/characters/emi_blink.png",
+            "expected_sha256": "0e4e43522a56806776df5fd335e8f9482d6591ed5a3b5ee7cf6882d874b50db8",
+            "exists": true,
+            "sha256": "0e4e43522a56806776df5fd335e8f9482d6591ed5a3b5ee7cf6882d874b50db8"
+          },
+          {
+            "member": "assets/characters/emi_hope_blink.png",
+            "expected_sha256": "098daea76198d80900192164032dd39f3d0b4d14d78f7f8a878d4e67cb7a87b0",
+            "exists": true,
+            "sha256": "098daea76198d80900192164032dd39f3d0b4d14d78f7f8a878d4e67cb7a87b0"
+          },
+          {
+            "member": "assets/characters/emi_hope_neutral.png",
+            "expected_sha256": "c56a945bc9c6472f41b74cbfbaa57d96b9807c5f0beb9c8ff5ec09ba06604798",
+            "exists": true,
+            "sha256": "c56a945bc9c6472f41b74cbfbaa57d96b9807c5f0beb9c8ff5ec09ba06604798"
+          },
+          {
+            "member": "assets/characters/emi_hope_talk.png",
+            "expected_sha256": "76129975973acf4e60a92101028657c5dd6eb49705560e2953af981df9ae46b4",
+            "exists": true,
+            "sha256": "76129975973acf4e60a92101028657c5dd6eb49705560e2953af981df9ae46b4"
+          },
+          {
+            "member": "assets/characters/emi_neutral.png",
+            "expected_sha256": "3b7a0e2f50dac7c0d1fbfc7ea1eb5aff990e278b59f73f67f66b8a8cea487750",
+            "exists": true,
+            "sha256": "3b7a0e2f50dac7c0d1fbfc7ea1eb5aff990e278b59f73f67f66b8a8cea487750"
+          },
+          {
+            "member": "assets/characters/emi_talk.png",
+            "expected_sha256": "f741c4f28fdea2899552b86824bce7ea47bba79f3392034df76c6f5288037f79",
+            "exists": true,
+            "sha256": "f741c4f28fdea2899552b86824bce7ea47bba79f3392034df76c6f5288037f79"
+          },
+          {
+            "member": "assets/characters/kai_blink.png",
+            "expected_sha256": "ebc751441660a77e74783f1126215a3ff06f6dab0554c5c282d9e22ca29ecb72",
+            "exists": true,
+            "sha256": "ebc751441660a77e74783f1126215a3ff06f6dab0554c5c282d9e22ca29ecb72"
+          },
+          {
+            "member": "assets/characters/kai_neutral.png",
+            "expected_sha256": "1219a11df059c41492c4a681586207af32526e947637e2c13bf85aa89cd4e252",
+            "exists": true,
+            "sha256": "1219a11df059c41492c4a681586207af32526e947637e2c13bf85aa89cd4e252"
+          },
+          {
+            "member": "assets/characters/kai_talk.png",
+            "expected_sha256": "542fe04bba8bcc98ebf087ec7b0983b806608bf5553135f859331a89db91fbf4",
+            "exists": true,
+            "sha256": "542fe04bba8bcc98ebf087ec7b0983b806608bf5553135f859331a89db91fbf4"
+          },
+          {
+            "member": "assets/characters/kai_warm_blink.png",
+            "expected_sha256": "84d6d1a890c8c9d45118efd5add2ef13a53000694cb0a36e814a11ba6c51570e",
+            "exists": true,
+            "sha256": "84d6d1a890c8c9d45118efd5add2ef13a53000694cb0a36e814a11ba6c51570e"
+          },
+          {
+            "member": "assets/characters/kai_warm_neutral.png",
+            "expected_sha256": "10f8336f437590279c8921e9ee5f760ef771a2d88e248482f893bbf11534037f",
+            "exists": true,
+            "sha256": "10f8336f437590279c8921e9ee5f760ef771a2d88e248482f893bbf11534037f"
+          },
+          {
+            "member": "assets/characters/kai_warm_talk.png",
+            "expected_sha256": "c07a9cd5dafdd30177a7ee6187c63a76a96e2ac373ad64f7b5dbbab2b3cff371",
+            "exists": true,
+            "sha256": "c07a9cd5dafdd30177a7ee6187c63a76a96e2ac373ad64f7b5dbbab2b3cff371"
+          }
+        ],
+        "packaged_count": 12,
+        "extra_members": []
+      },
+      "sfx": {
+        "count": 0,
+        "files": [],
+        "packaged_count": 0,
+        "extra_members": []
+      }
+    },
+    "project": {
+      "member": "project/swanlight-ledger.wscvn.json",
+      "bytes": 325923,
+      "sha256": "ab7ec4e1d96d0f4826ac00dbe609a1a72a5db2eb3226d25be76cda4792eb879c"
+    },
+    "rom": {
+      "member": "rom/swanlight-ledger.wsc",
+      "bytes": 8388608,
+      "sha256": "628715603a3c7c32e71c9207339d1188c3c453fafbbf90d84c7b4f2fe5292cba",
+      "md5": "0xb4f6bc3b24f16a5d4369778fe27f38ca"
+    },
+    "review_sheets_report": {
+      "present": true,
+      "member": "reports/review-sheets-report.json",
+      "project_file": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json",
+        "bytes": 325923,
+        "sha256": "ab7ec4e1d96d0f4826ac00dbe609a1a72a5db2eb3226d25be76cda4792eb879c"
+      },
+      "nodes_rendered": 24,
+      "preview_node_ids": [
+        "title",
+        "sale_opens",
+        "book_bin",
+        "first_sort",
+        "manual_shadow",
+        "handwritten_list",
+        "test_table",
+        "blue_boot",
+        "choice_search",
+        "search_book_cart",
+        "found_page_books",
+        "search_lost_box",
+        "found_page_lost",
+        "search_staff_desk",
+        "found_page_clerk",
+        "paper_save",
+        "home_arrival",
+        "choice_care",
+        "preserve_page",
+        "play_first",
+        "share_note",
+        "end_archive",
+        "end_play",
+        "end_share"
+      ],
+      "font": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h",
+        "bytes": 5470,
+        "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
+        "member": "runtime/src/font.h",
+        "packaged_bytes": 5470,
+        "packaged_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+      },
+      "scene_preview_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/scene_preview_sheet.png",
+        "bytes": 252262,
+        "sha256": "f4ff9458b609cbdc4fb8ac252d4750be9321d7112f0a2c465e0cff71189c230d",
+        "member": "preview/scene_preview_sheet.png",
+        "packaged_bytes": 252262,
+        "packaged_sha256": "f4ff9458b609cbdc4fb8ac252d4750be9321d7112f0a2c465e0cff71189c230d"
+      },
+      "storyboard_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/storyboard_sheet.png",
+        "bytes": 98224,
+        "sha256": "c18e791035f09208f2ed04a439bcdbf125365435a6bb4f27c7ed475999abae63",
+        "member": "preview/storyboard_sheet.png",
+        "packaged_bytes": 98224,
+        "packaged_sha256": "c18e791035f09208f2ed04a439bcdbf125365435a6bb4f27c7ed475999abae63"
+      }
+    },
+    "project_report_bindings": {
+      "readiness": {
+        "present": true,
+        "member": "project/swanlight-ledger.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json",
+        "bytes": 325923,
+        "sha256": "ab7ec4e1d96d0f4826ac00dbe609a1a72a5db2eb3226d25be76cda4792eb879c"
+      },
+      "audit": {
+        "present": true,
+        "member": "project/swanlight-ledger.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json",
+        "bytes": 325923,
+        "sha256": "ab7ec4e1d96d0f4826ac00dbe609a1a72a5db2eb3226d25be76cda4792eb879c"
+      }
+    },
+    "audit_rom_binding": {
+      "present": true,
+      "member": "rom/swanlight-ledger.wsc",
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local/swanlight-ledger.wsc",
+      "bytes": 8388608,
+      "sha256": "628715603a3c7c32e71c9207339d1188c3c453fafbbf90d84c7b4f2fe5292cba"
+    },
+    "manifest_artifacts": {
+      "project": {
+        "present": true,
+        "member": "project/swanlight-ledger.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json",
+        "bytes": 325923,
+        "sha256": "ab7ec4e1d96d0f4826ac00dbe609a1a72a5db2eb3226d25be76cda4792eb879c"
+      },
+      "rom": {
+        "present": true,
+        "member": "rom/swanlight-ledger.wsc",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local/swanlight-ledger.wsc",
+        "sha256": "628715603a3c7c32e71c9207339d1188c3c453fafbbf90d84c7b4f2fe5292cba",
+        "md5": "0xb4f6bc3b24f16a5d4369778fe27f38ca",
+        "checksum": "0x64ce"
+      }
+    },
+    "release_summary": {
+      "lines": 43,
+      "expected_lines": 34,
+      "visual_evidence_lines": 8,
+      "has_visual_evidence": true,
+      "missing_expected_lines": []
+    }
+  }
+}

@@ -1,0 +1,711 @@
+{
+  "ok": true,
+  "schema_version": 1,
+  "generated_at_utc": "2026-07-10T19:18:22.243792+00:00",
+  "errors": [],
+  "commands": [
+    {
+      "name": "pre-source-tree-check",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_signal_before_dawn_tree.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Source tree report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/source-tree-report.json\nSource tree check passed"
+    },
+    {
+      "name": "skill-mirror-check",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_build_wonderswan_vn_skill.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Skill mirror report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/skill-mirror-report.json\nSkill mirror check passed"
+    },
+    {
+      "name": "skill-mirror-guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_build_wonderswan_vn_skill.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Skill mirror guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/skill-mirror-guard-report.json\nSkill mirror guard self-tests passed"
+    },
+    {
+      "name": "full-build",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/build_signal_before_dawn_slice.py"
+      ],
+      "returncode": 0,
+      "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/make_signal_before_dawn_slice.py\nWrote /Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json\nWrote assets under /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_graphics_contract.py --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json\nGraphics contract report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/graphics-contract-report.json\nGraphics contract passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_text_contract.py --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json --asset-root /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice --font /Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h --runtime-main /Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/main.c\nText contract report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/text-contract-report.json\nText contract passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_visual_contract.py --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json --asset-root /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice --contract /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-contract.json\nVisual contract report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-contract-report.json\nVisual contract passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/review_signal_before_dawn_visuals.py\nVisual review report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-review-report.json\nVisual review passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/validate_signal_before_dawn_slice.py\nQA report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/qa-report.json\nQA passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_light_novel_readiness.py --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json --asset-root /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice\nLight novel readiness report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/light-novel-readiness-report.json\nLight novel readiness passed\n+ make convert JSON=/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json PY=/opt/homebrew/opt/python@3.14/bin/python3.14\n/opt/homebrew/opt/python@3.14/bin/python3.14 tools/convert_json.py \"/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json\" src/\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/tools/convert_json.py:424: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n[+] Loaded \"Signal Before Dawn: Vertical Slice\" \u2014 46 nodes, 3 flags, 1 tracks, 3 backgrounds, 24 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=signal-before-dawn-slice\nrm -rf build/signal-before-dawn-slice signal-before-dawn-slice.wsc\n+ make NAME=signal-before-dawn-slice\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/signal-before-dawn-slice/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/signal-before-dawn-slice/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/signal-before-dawn-slice/signal-before-dawn-slice_stage1.elf build/signal-before-dawn-slice/src/main.o build/signal-before-dawn-slice/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o signal-before-dawn-slice.wsc --output-elf build/signal-before-dawn-slice/signal-before-dawn-slice.elf build/signal-before-dawn-slice/signal-before-dawn-slice_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 14:13 signal-before-dawn-slice.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/validate_signal_before_dawn_slice.py\nQA report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/qa-report.json\nQA passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_signal_before_dawn_rom.py /Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn-slice.wsc\nEmulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x2737\nVisual verification not performed; no emulator screenshot proof was bound\nBuild report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/build-report.json\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/audit_signal_before_dawn_slice.py\nSystem audit report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/system-audit-report.json\nSystem audit passed\nBuilt ROM: /Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn-slice.wsc"
+    },
+    {
+      "name": "repro",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/repro_signal_before_dawn_slice.py"
+      ],
+      "returncode": 0,
+      "output_tail": "n-vn-lab/scripts/make_signal_before_dawn_slice.py\nWrote /Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json\nWrote assets under /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_graphics_contract.py --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json\nGraphics contract report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/graphics-contract-report.json\nGraphics contract passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_text_contract.py --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json --asset-root /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice --font /Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h --runtime-main /Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/main.c\nText contract report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/text-contract-report.json\nText contract passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_visual_contract.py --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json --asset-root /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice --contract /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-contract.json\nVisual contract report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-contract-report.json\nVisual contract passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/review_signal_before_dawn_visuals.py\nVisual review report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-review-report.json\nVisual review passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/validate_signal_before_dawn_slice.py\nQA report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/qa-report.json\nQA passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_light_novel_readiness.py --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json --asset-root /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice\nLight novel readiness report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/light-novel-readiness-report.json\nLight novel readiness passed\n+ make convert JSON=/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json PY=/opt/homebrew/opt/python@3.14/bin/python3.14\n/opt/homebrew/opt/python@3.14/bin/python3.14 tools/convert_json.py \"/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json\" src/\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/tools/convert_json.py:424: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n[+] Loaded \"Signal Before Dawn: Vertical Slice\" \u2014 46 nodes, 3 flags, 1 tracks, 3 backgrounds, 24 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=signal-before-dawn-slice\nrm -rf build/signal-before-dawn-slice signal-before-dawn-slice.wsc\n+ make NAME=signal-before-dawn-slice\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/signal-before-dawn-slice/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/signal-before-dawn-slice/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/signal-before-dawn-slice/signal-before-dawn-slice_stage1.elf build/signal-before-dawn-slice/src/main.o build/signal-before-dawn-slice/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o signal-before-dawn-slice.wsc --output-elf build/signal-before-dawn-slice/signal-before-dawn-slice.elf build/signal-before-dawn-slice/signal-before-dawn-slice_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 14:14 signal-before-dawn-slice.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/validate_signal_before_dawn_slice.py\nQA report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/qa-report.json\nQA passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_signal_before_dawn_rom.py /Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn-slice.wsc\nEmulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x1f66\nVisual verification not performed; no emulator screenshot proof was bound\nBuild report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/build-report.json\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/audit_signal_before_dawn_slice.py\nSystem audit report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/system-audit-report.json\nSystem audit passed\nBuilt ROM: /Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn-slice.wsc\nRepro report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/repro-report.json\nReproducibility passed"
+    },
+    {
+      "name": "audit-guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_signal_before_dawn_audit_guards.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Audit guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/audit-guard-report.json\nAudit guard self-tests passed"
+    },
+    {
+      "name": "graphics-contract-guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_graphics_contract.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Graphics contract guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/graphics-contract-guard-report.json\nGraphics contract guard self-tests passed"
+    },
+    {
+      "name": "text-contract-guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_text_contract.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Text contract guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/text-contract-guard-report.json\nText contract guard passed"
+    },
+    {
+      "name": "visual-contract-guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_visual_contract.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Visual contract guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-contract-guard-report.json\nVisual contract guard self-tests passed"
+    },
+    {
+      "name": "light-novel-readiness-guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_light_novel_readiness.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Light novel readiness guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/light-novel-readiness-guard-report.json\nLight novel readiness self-tests passed"
+    },
+    {
+      "name": "sprite-approval-guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_sprite_approval_guards.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Sprite approval guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/sprite-approval-guard-report.json\nSprite approval guard self-tests passed"
+    },
+    {
+      "name": "sprite-family-guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_sprite_family.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Sprite family guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/sprite-family-guard-report.json\nSprite family guard self-tests passed"
+    },
+    {
+      "name": "rom-smoke-guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_rom_smoke.py"
+      ],
+      "returncode": 0,
+      "output_tail": "[x] Mednafen not found: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-1jkh30k4/fake-mednafen\n[x] ROM not found: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-1jkh30k4/missing.wsc\nEmulator smoke report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-1jkh30k4/missing-rom-report.json\nEmulator smoke report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-1jkh30k4/explicit-scope.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x1234\nVisual verification not performed; no emulator screenshot proof was bound\nEmulator smoke report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-1jkh30k4/screenshot-proof.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x1234\nEmulator screenshot proof bound; visual content was not reviewed by this smoke helper\nROM smoke guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/rom-smoke-guard-report.json\nROM smoke guard self-tests passed"
+    },
+    {
+      "name": "game-builder-guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_game_builder.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Game build report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-9vqf5x7l/lab/games/fresh-game/reports/build-report.json\nGame build passed: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-9vqf5x7l/lab/games/fresh-game/runtime-local/fresh-game.wsc\n[i] No asset builder found for font-game; using existing project JSON.\nGame build report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-9vqf5x7l/font-lab/games/font-game/reports/build-report.json\nGame build passed: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-9vqf5x7l/font-lab/games/font-game/runtime-local/font-game.wsc\nGame build report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-9vqf5x7l/graphics-lab/games/graphics-game/reports/build-report.json\n[x] strict graphics contract failed\nGame builder guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/game-builder-guard-report.json\nGame builder guard self-tests passed"
+    },
+    {
+      "name": "game-readiness-guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_game_readiness.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Game readiness guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/game-readiness-guard-report.json\nGame readiness guard self-tests passed"
+    },
+    {
+      "name": "game-release-guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_game_release.py"
+      ],
+      "returncode": 0,
+      "output_tail": "/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/zipfile/__init__.py:1722: UserWarning: Duplicate name: 'rom/sample-game.wsc'\n  return self._open_to_write(zinfo, force_zip64=force_zip64)\nGame release guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/game-release-guard-report.json\nGame release guard self-tests passed"
+    },
+    {
+      "name": "game-ship-guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_game_ship.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Game ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-sbqbhj8o/happy/games/sample-game/reports/ship-report.json\nGame ship passed: sample-game\nRelease zip: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-sbqbhj8o/happy/games/sample-game/releases/20260710T000000Z-abc123.zip\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-sbqbhj8o/fail-fast/games/sample-game/reports/ship-fail-report.json\n[x] Game ship command failed: package\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-sbqbhj8o/zip-mismatch/games/sample-game/reports/ship-mismatch-report.json\n[x] release verify zip sha256 does not match actual zip\n[x] release verify zip sha256 does not match release report\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-sbqbhj8o/missing-zip/games/sample-game/reports/ship-missing-zip-report.json\n[x] release zip is missing: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-sbqbhj8o/missing-zip/games/sample-game/releases/20260710T000000Z-abc123.zip\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-sbqbhj8o/stale-zip/games/sample-game/reports/ship-stale-zip-report.json\n[x] release report zip sha256 does not match actual zip\n[x] release verify zip sha256 does not match actual zip\nGame ship guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/game-ship-guard-report.json\nGame ship guard self-tests passed"
+    },
+    {
+      "name": "release-inventory-guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_release_inventory.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Release inventory guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-inventory-guard-report.json\nRelease inventory guard self-tests passed"
+    },
+    {
+      "name": "game-audit-guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_game_audit.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Game audit guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/game-audit-guard-report.json\nGame audit guard self-tests passed"
+    },
+    {
+      "name": "lab-status-guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_lab_status.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Lab status guard report: /private/tmp/wscvn-lab-status-guard-report.json\nLab status guard self-tests passed"
+    },
+    {
+      "name": "signal-ship-gate-guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_signal_ship_gate.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Signal ship gate guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/signal-ship-gate-guard-report.json\nSignal ship gate guard self-tests passed"
+    },
+    {
+      "name": "doctor-prepackage",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/doctor_signal_before_dawn_slice.py",
+        "--skip-release"
+      ],
+      "returncode": 0,
+      "output_tail": "Doctor report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/doctor-report.json\nWarnings: 1\n  [!] Release checks skipped\nDoctor passed"
+    },
+    {
+      "name": "source-tree-check",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_signal_before_dawn_tree.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Source tree report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/source-tree-report.json\nSource tree check passed"
+    },
+    {
+      "name": "source-tree-guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_signal_before_dawn_tree_guards.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Source tree guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/source-tree-guard-report.json\nSource tree guard self-tests passed"
+    },
+    {
+      "name": "package",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_signal_before_dawn_slice.py"
+      ],
+      "returncode": 0,
+      "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/doctor_signal_before_dawn_slice.py --deep --skip-release\nRelease report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-report.json\nRelease package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip\nRelease packaging passed"
+    },
+    {
+      "name": "verify-release",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_release_signal_before_dawn_slice.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Release verify report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-verify-report.json\nRelease verification passed"
+    },
+    {
+      "name": "guard-selftest",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_signal_before_dawn_guards.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Guard self-test report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/guard-selftest-report.json\nGuard self-tests passed"
+    },
+    {
+      "name": "doctor-release",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/doctor_signal_before_dawn_slice.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Doctor report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/doctor-report.json\nDoctor passed"
+    },
+    {
+      "name": "lab-doctor-build-games",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/doctor_wscvn_lab.py",
+        "--build-games",
+        "--skip-signal",
+        "--report",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/lab-doctor-build-games-report.json"
+      ],
+      "returncode": 0,
+      "output_tail": "ocuments/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local/swanlight-ledger.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_wscvn_game.py swanlight-ledger\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py swanlight-ledger --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T191808Z-628715603a3c.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py swanlight-ledger\nGame release verify report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/ship-report.json\nGame ship passed: swanlight-ledger\nRelease zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T191808Z-628715603a3c.zip\n=== release-inventory ===\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/audit_wscvn_releases.py\nRelease inventory report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-inventory-report.json\nRelease inventory passed\n=== lab-status ===\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/status_wscvn_lab.py --report /private/tmp/wscvn-lab-doctor-status-report.json --index /Users/nick/Documents/GitHub/wonderswan-vn-lab/CURRENT_RELEASES.md\nLab status report: /private/tmp/wscvn-lab-doctor-status-report.json\nLab ship index: /Users/nick/Documents/GitHub/wonderswan-vn-lab/CURRENT_RELEASES.md\nWSC VN lab status: ok\nGames: 8\nSignal release: /Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip\nbacklight-bazaar: 20 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 9.244/12.406\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260710T191718Z-fe9766cddc98.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x6868\ncatalog-after-midnight: 26 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 4.265/8.679\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260710T191725Z-b24b54a12373.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x9ffc\nlast-blue-spine: 17 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 4.336/10.22\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260710T191732Z-18fbc53916e3.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0xca1e\nmono-cart-morning: 25 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 4.468/8.278\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260710T191738Z-30d54d816521.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x349f\npocket-harbor: 25 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 13.138/10.38\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260710T191745Z-079293d7dbba.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x6d04\nsoft-click-sunday: 22 nodes, 3 bg, 6 char frames, 4 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 9.215/12.459\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260710T191752Z-dc95468ac60f.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0xca78\nswan-case-club: 20 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 9.244/12.406\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260710T191759Z-6c2dae651cb1.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x4c87\nswanlight-ledger: 25 nodes, 13 bg, 12 char frames, 3 endings\n  visuals: 27 source sheets, 4 sprite families, talk/blink min 1.978/7.535\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T191808Z-628715603a3c.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x64ce\nLab doctor report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/lab-doctor-build-games-report.json\nWarnings: 1\n  [!] Signal doctor skipped\nLab doctor passed"
+    },
+    {
+      "name": "lab-doctor",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/doctor_wscvn_lab.py",
+        "--skip-signal"
+      ],
+      "returncode": 0,
+      "output_tail": "t-report.json\nGame audit passed\n=== game-release-verify:soft-click-sunday ===\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py soft-click-sunday\nGame release verify report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/release-verify-report.json\nGame release verification passed\n=== game-audit:swan-case-club ===\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py swan-case-club --no-write\nGame audit check: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/game-audit-report.json\nGame audit passed\n=== game-release-verify:swan-case-club ===\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py swan-case-club\nGame release verify report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/release-verify-report.json\nGame release verification passed\n=== game-audit:swanlight-ledger ===\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py swanlight-ledger --no-write\nGame audit check: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/game-audit-report.json\nGame audit passed\n=== game-release-verify:swanlight-ledger ===\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py swanlight-ledger\nGame release verify report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/release-verify-report.json\nGame release verification passed\n=== release-inventory ===\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/audit_wscvn_releases.py\nRelease inventory report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-inventory-report.json\nRelease inventory passed\n=== lab-status ===\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/status_wscvn_lab.py --report /private/tmp/wscvn-lab-doctor-status-report.json --index /Users/nick/Documents/GitHub/wonderswan-vn-lab/CURRENT_RELEASES.md\nLab status report: /private/tmp/wscvn-lab-doctor-status-report.json\nLab ship index: /Users/nick/Documents/GitHub/wonderswan-vn-lab/CURRENT_RELEASES.md\nWSC VN lab status: ok\nGames: 8\nSignal release: /Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip\nbacklight-bazaar: 20 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 9.244/12.406\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260710T191718Z-fe9766cddc98.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x6868\ncatalog-after-midnight: 26 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 4.265/8.679\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260710T191725Z-b24b54a12373.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x9ffc\nlast-blue-spine: 17 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 4.336/10.22\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260710T191732Z-18fbc53916e3.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0xca1e\nmono-cart-morning: 25 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 4.468/8.278\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260710T191738Z-30d54d816521.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x349f\npocket-harbor: 25 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 13.138/10.38\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260710T191745Z-079293d7dbba.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x6d04\nsoft-click-sunday: 22 nodes, 3 bg, 6 char frames, 4 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 9.215/12.459\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260710T191752Z-dc95468ac60f.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0xca78\nswan-case-club: 20 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 9.244/12.406\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260710T191759Z-6c2dae651cb1.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x4c87\nswanlight-ledger: 25 nodes, 13 bg, 12 char frames, 3 endings\n  visuals: 27 source sheets, 4 sprite families, talk/blink min 1.978/7.535\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T191808Z-628715603a3c.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x64ce\nLab doctor report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/lab-doctor-report.json\nWarnings: 1\n  [!] Signal doctor skipped\nLab doctor passed"
+    },
+    {
+      "name": "release-inventory",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/audit_wscvn_releases.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Release inventory report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-inventory-report.json\nRelease inventory passed"
+    },
+    {
+      "name": "lab-status",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/status_wscvn_lab.py",
+        "--report",
+        "/private/tmp/wscvn-lab-status-report.json"
+      ],
+      "returncode": 0,
+      "output_tail": "Lab status report: /private/tmp/wscvn-lab-status-report.json\nWSC VN lab status: ok\nGames: 8\nSignal release: /Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip\nbacklight-bazaar: 20 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 9.244/12.406\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260710T191718Z-fe9766cddc98.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x6868\ncatalog-after-midnight: 26 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 4.265/8.679\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260710T191725Z-b24b54a12373.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x9ffc\nlast-blue-spine: 17 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 4.336/10.22\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260710T191732Z-18fbc53916e3.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0xca1e\nmono-cart-morning: 25 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 4.468/8.278\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260710T191738Z-30d54d816521.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x349f\npocket-harbor: 25 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 13.138/10.38\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260710T191745Z-079293d7dbba.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x6d04\nsoft-click-sunday: 22 nodes, 3 bg, 6 char frames, 4 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 9.215/12.459\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260710T191752Z-dc95468ac60f.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0xca78\nswan-case-club: 20 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 9.244/12.406\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260710T191759Z-6c2dae651cb1.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x4c87\nswanlight-ledger: 25 nodes, 13 bg, 12 char frames, 3 endings\n  visuals: 27 source sheets, 4 sprite families, talk/blink min 1.978/7.535\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T191808Z-628715603a3c.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x64ce"
+    },
+    {
+      "name": "py-syntax",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "-c",
+        "from pathlib import Path\nimport sys\nfor path in sys.argv[1:]:\n    compile(Path(path).read_text(encoding='utf-8'), path, 'exec')",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/make_signal_before_dawn_slice.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_graphics_contract.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_text_contract.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_visual_contract.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_light_novel_readiness.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_signal_before_dawn_tree.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_build_wonderswan_vn_skill.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/validate_signal_before_dawn_slice.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/approve_wscvn_sprite_audition.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/audition_wscvn_sprite_sheet.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/build_signal_before_dawn_slice.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/build_wscvn_game.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_readiness.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_wscvn_game.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/ship_wscvn_game.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/audit_wscvn_releases.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_signal_before_dawn_rom.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_wscvn_rom.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/audit_signal_before_dawn_slice.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/repro_signal_before_dawn_slice.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/doctor_signal_before_dawn_slice.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/doctor_wscvn_lab.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_signal_before_dawn_slice.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/make_wscvn_game_review_sheets.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/review_signal_before_dawn_visuals.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_release_signal_before_dawn_slice.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_signal_before_dawn_guards.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_signal_before_dawn_audit_guards.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_signal_before_dawn_tree_guards.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_build_wonderswan_vn_skill.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_signal_before_dawn_visual_review_guards.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_game_builder.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_game_audit.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_game_readiness.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_game_release.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_game_ship.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_lab_status.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_release_inventory.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_signal_ship_gate.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_graphics_contract.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_text_contract.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_visual_contract.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_light_novel_readiness.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_sprite_approval.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_sprite_approval_guards.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_sprite_audition.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_sprite_family.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_rom_smoke.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/ship_signal_before_dawn_slice.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/status_wscvn_lab.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/wscvn_release_evidence.py",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/wscvn_sprite_family.py"
+      ],
+      "returncode": 0,
+      "output_tail": ""
+    },
+    {
+      "name": "git-diff-check",
+      "cmd": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "returncode": 0,
+      "output_tail": ""
+    }
+  ],
+  "reports": {
+    "qa-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/qa-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "emulator-smoke-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-smoke-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "build-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/build-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": "full"
+    },
+    "game-audit-guard-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/game-audit-guard-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "game-builder-guard-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/game-builder-guard-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "game-readiness-guard-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/game-readiness-guard-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "game-release-guard-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/game-release-guard-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "game-ship-guard-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/game-ship-guard-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "system-audit-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/system-audit-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": "full"
+    },
+    "audit-guard-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/audit-guard-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "graphics-contract-guard-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/graphics-contract-guard-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "graphics-contract-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/graphics-contract-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "visual-contract-guard-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-contract-guard-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "visual-contract-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-contract-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "text-contract-guard-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/text-contract-guard-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "text-contract-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/text-contract-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "visual-review-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-review-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "visual-review-guard-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-review-guard-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "light-novel-readiness-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/light-novel-readiness-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "light-novel-readiness-guard-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/light-novel-readiness-guard-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "polish-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/polish-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "asset-provenance.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/asset-provenance.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "source-tree-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/source-tree-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "source-tree-guard-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/source-tree-guard-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "sprite-approval-guard-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/sprite-approval-guard-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "sprite-family-guard-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/sprite-family-guard-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "skill-mirror-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/skill-mirror-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "skill-mirror-guard-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/skill-mirror-guard-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "repro-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/repro-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "doctor-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/doctor-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "release-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "release-inventory-guard-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-inventory-guard-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "release-inventory-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-inventory-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "release-verify-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-verify-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "rom-smoke-guard-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/rom-smoke-guard-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "signal-ship-gate-guard-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/signal-ship-gate-guard-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "guard-selftest-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/guard-selftest-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "build_mode": null
+    },
+    "lab-doctor-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/lab-doctor-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 1,
+      "build_mode": null
+    },
+    "lab-doctor-build-games-report.json": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/lab-doctor-build-games-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 1,
+      "build_mode": null
+    }
+  },
+  "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
+  "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip",
+  "facts": {
+    "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
+    "build_mode": "full",
+    "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip",
+    "release_zip_sha256": "44c813f02169225703a7776abd559d33d63747bace3bb748b28a85e12b50ecc8",
+    "actual_zip": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip",
+      "exists": true,
+      "bytes": 1566794,
+      "sha256": "44c813f02169225703a7776abd559d33d63747bace3bb748b28a85e12b50ecc8"
+    },
+    "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip",
+    "verified_zip_sha256": "44c813f02169225703a7776abd559d33d63747bace3bb748b28a85e12b50ecc8",
+    "build_games": true,
+    "game_count": 8
+  }
+}

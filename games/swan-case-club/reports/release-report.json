@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:17:59.413327+00:00",
+  "errors": [],
+  "release_id": "20260710T191759Z-6c2dae651cb1",
+  "release_dir": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260710T191759Z-6c2dae651cb1",
+  "zip": {
+    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260710T191759Z-6c2dae651cb1.zip",
+    "bytes": 241212,
+    "sha256": "bfa1778053ac5c19e961281934618747f61ebbf272d7acb67b34a62add5420e8"
+  },
+  "manifest": {
+    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260710T191759Z-6c2dae651cb1/manifest.json",
+    "sha256": "cad744ea1b6a013cfa48f87ff48c8d919d77618b90049e14ed55a525ee0a59ce",
+    "files": 31
+  },
+  "rom_sha256": "6c2dae651cb122ead961393223203becd11d6b421143cd39f5529b25fd0b7979",
+  "audit": {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py",
+      "swan-case-club",
+      "--no-write"
+    ],
+    "returncode": 0,
+    "output": "Game audit check: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/game-audit-report.json\nGame audit passed"
+  }
+}

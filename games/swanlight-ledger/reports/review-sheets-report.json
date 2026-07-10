@@ -1,0 +1,605 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:18:01.151302+00:00",
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "review_sheet_schema_version": 2,
+    "slug": "swanlight-ledger",
+    "project": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json",
+    "project_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json",
+      "exists": true,
+      "bytes": 325923,
+      "sha256": "ab7ec4e1d96d0f4826ac00dbe609a1a72a5db2eb3226d25be76cda4792eb879c"
+    },
+    "asset_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets",
+    "font": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h",
+      "exists": true,
+      "bytes": 5470,
+      "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+    },
+    "nodes_rendered": 24,
+    "preview_node_ids": [
+      "title",
+      "sale_opens",
+      "book_bin",
+      "first_sort",
+      "manual_shadow",
+      "handwritten_list",
+      "test_table",
+      "blue_boot",
+      "choice_search",
+      "search_book_cart",
+      "found_page_books",
+      "search_lost_box",
+      "found_page_lost",
+      "search_staff_desk",
+      "found_page_clerk",
+      "paper_save",
+      "home_arrival",
+      "choice_care",
+      "preserve_page",
+      "play_first",
+      "share_note",
+      "end_archive",
+      "end_play",
+      "end_share"
+    ],
+    "scene_preview_sheet": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/scene_preview_sheet.png",
+      "exists": true,
+      "bytes": 252262,
+      "sha256": "f4ff9458b609cbdc4fb8ac252d4750be9321d7112f0a2c465e0cff71189c230d",
+      "size": [
+        712,
+        1370
+      ],
+      "mode": "RGB"
+    },
+    "storyboard_sheet": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/storyboard_sheet.png",
+      "exists": true,
+      "bytes": 98224,
+      "sha256": "c18e791035f09208f2ed04a439bcdbf125365435a6bb4f27c7ed475999abae63",
+      "size": [
+        488,
+        584
+      ],
+      "mode": "RGB"
+    },
+    "scene_preview_cells": [
+      {
+        "index": 0,
+        "node_id": "title",
+        "rect": [
+          10,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "f274ebde7f2c7568ca6d49051a0cd6217e5eb0b77c8639f506ecdd6147a55717"
+      },
+      {
+        "index": 1,
+        "node_id": "sale_opens",
+        "rect": [
+          244,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "ee6c4f7d615a980613523066d4fb5d00dc9ce4a2c721229f3879fc27c251e2e1"
+      },
+      {
+        "index": 2,
+        "node_id": "book_bin",
+        "rect": [
+          478,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "9427e83590f35ef72c1931d1f96a04801abfa8c1552098b80397b9de7c45b3c1"
+      },
+      {
+        "index": 3,
+        "node_id": "first_sort",
+        "rect": [
+          10,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "6d92dd3ee78cc60fa93af32ad7e682a6dcee3f7821bdcbe6283927ba72913120"
+      },
+      {
+        "index": 4,
+        "node_id": "manual_shadow",
+        "rect": [
+          244,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "65103957c5d454af4e8ef1b42bc2e7c3c52595d40dd8dbc5fd995367b1d591b8"
+      },
+      {
+        "index": 5,
+        "node_id": "handwritten_list",
+        "rect": [
+          478,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "3e90e00bececaab70d000a479f3ddeed0a095de7d21d662cefd4842be9ec41d4"
+      },
+      {
+        "index": 6,
+        "node_id": "test_table",
+        "rect": [
+          10,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "1ce3c16b67e90e99faaa633a24ea1f6ed45f99047c9f6e04f4669be439a99337"
+      },
+      {
+        "index": 7,
+        "node_id": "blue_boot",
+        "rect": [
+          244,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "95b797041418e0fa738ba8d16f573573de83e8a82232b1cecee04b3d2431e901"
+      },
+      {
+        "index": 8,
+        "node_id": "choice_search",
+        "rect": [
+          478,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "455e1345ee177919ce7e1026c76d09f63b5bdd7b50d7ee735f8668f62bda95ac"
+      },
+      {
+        "index": 9,
+        "node_id": "search_book_cart",
+        "rect": [
+          10,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "4dbd5d85efade0a427fd0968fefe7a2ea69608d02f9ead91e5bfab7eae66e2ec"
+      },
+      {
+        "index": 10,
+        "node_id": "found_page_books",
+        "rect": [
+          244,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "def1efd88912f3b393ded4dbdd9ce0e0c1d9ea58a955bed838860970fffc29cb"
+      },
+      {
+        "index": 11,
+        "node_id": "search_lost_box",
+        "rect": [
+          478,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "cac0b1b11fd6c7d2f4efd317fa8016164cc683ca24ecdfffb4de487691f9c81b"
+      },
+      {
+        "index": 12,
+        "node_id": "found_page_lost",
+        "rect": [
+          10,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "168d9c93dff59db52a86bbab58d4030bfa683962ec2c2b7e3a09802c43aac0ec"
+      },
+      {
+        "index": 13,
+        "node_id": "search_staff_desk",
+        "rect": [
+          244,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "356f4afa1e297a55ec66787fb6d0de8b1fca521a0a33414e114cf70b7397f88e"
+      },
+      {
+        "index": 14,
+        "node_id": "found_page_clerk",
+        "rect": [
+          478,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "302c7a473e21bf8f062f63b7d35bf7ea3a02069cf1bef52c812b71d90974c70e"
+      },
+      {
+        "index": 15,
+        "node_id": "paper_save",
+        "rect": [
+          10,
+          876,
+          224,
+          144
+        ],
+        "image_sha256": "e8ea5bfcea470e36bd18f68c3d13edc2689b2f1fd0a0691e75685fa6e14241e1"
+      },
+      {
+        "index": 16,
+        "node_id": "home_arrival",
+        "rect": [
+          244,
+          876,
+          224,
+          144
+        ],
+        "image_sha256": "6121105f5be129b070fcd3114497985ed8a555c56e8904b4e57f370bd305fe44"
+      },
+      {
+        "index": 17,
+        "node_id": "choice_care",
+        "rect": [
+          478,
+          876,
+          224,
+          144
+        ],
+        "image_sha256": "4cd9becabfa5f6a4f1e1e69f7adfaee432170e4fbed0128efea39132e261ccfa"
+      },
+      {
+        "index": 18,
+        "node_id": "preserve_page",
+        "rect": [
+          10,
+          1046,
+          224,
+          144
+        ],
+        "image_sha256": "fd6a4ae6fe94c566f3eef1506202c0896efeffe9ba9e49f5d80cd9a8cf9b2604"
+      },
+      {
+        "index": 19,
+        "node_id": "play_first",
+        "rect": [
+          244,
+          1046,
+          224,
+          144
+        ],
+        "image_sha256": "ada652cf959d1bd171b9596556dd51a41774d5bf132b9d37a9a0f9f2a9d4bf8e"
+      },
+      {
+        "index": 20,
+        "node_id": "share_note",
+        "rect": [
+          478,
+          1046,
+          224,
+          144
+        ],
+        "image_sha256": "98a28b0e2d8164de49013cfc2985dfb39439e6ea89aaf4af436b280c862b262a"
+      },
+      {
+        "index": 21,
+        "node_id": "end_archive",
+        "rect": [
+          10,
+          1216,
+          224,
+          144
+        ],
+        "image_sha256": "f14739063d1a6b1029eae6ed0bef4c7361e56de62c7f81936a56476f89c2f6f3"
+      },
+      {
+        "index": 22,
+        "node_id": "end_play",
+        "rect": [
+          244,
+          1216,
+          224,
+          144
+        ],
+        "image_sha256": "414b91e0ffd9737cbdb72f3b01bddc07a8777acbd238a7f17b19dfd6819c1c3c"
+      },
+      {
+        "index": 23,
+        "node_id": "end_share",
+        "rect": [
+          478,
+          1216,
+          224,
+          144
+        ],
+        "image_sha256": "3695877bc941a7531954c372dd8c4b0b884cd94356409c07fb264b78c50fa5ea"
+      }
+    ],
+    "storyboard_cells": [
+      {
+        "index": 0,
+        "node_id": "title",
+        "rect": [
+          8,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "6dd302c8dc7629b1556640950ef1910c1daefd566f32c5a33422caeefda41cb9"
+      },
+      {
+        "index": 1,
+        "node_id": "sale_opens",
+        "rect": [
+          128,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "cdd74b4cbb2abe6694f15763f7b037f65e47bd2991fbb4027e77d9223294b9d0"
+      },
+      {
+        "index": 2,
+        "node_id": "book_bin",
+        "rect": [
+          248,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "25075e2d54c8c86807cd074a7b27a7cce2d53e5eb3708941cd0ee59c009806c5"
+      },
+      {
+        "index": 3,
+        "node_id": "first_sort",
+        "rect": [
+          368,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "4da0dc5a56c8f2ec104cdb4a2a009c467f4dcc60087ac7d1f6ef7e7619c9f63a"
+      },
+      {
+        "index": 4,
+        "node_id": "manual_shadow",
+        "rect": [
+          8,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "af8bc80c96bee921dd43601777dabd7b16c07a3d118400c76e0049451be90b0e"
+      },
+      {
+        "index": 5,
+        "node_id": "handwritten_list",
+        "rect": [
+          128,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "2018729a3ca3920af3e1bb3e03b0233e2476a39b77da039a1451c97b66a0fd10"
+      },
+      {
+        "index": 6,
+        "node_id": "test_table",
+        "rect": [
+          248,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "f6a979b66165671a3957774eb8e8ac3529b7a4cbee288ac457c19234bc7f7464"
+      },
+      {
+        "index": 7,
+        "node_id": "blue_boot",
+        "rect": [
+          368,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "65d3a3badf3f4c236733ecf7469bc66ef9567990400d7100878b8b052bee5e3a"
+      },
+      {
+        "index": 8,
+        "node_id": "choice_search",
+        "rect": [
+          8,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "b51c376d8e3a288dff8b76672e831b697b47685f3cde8492346d972cf2fb628e"
+      },
+      {
+        "index": 9,
+        "node_id": "search_book_cart",
+        "rect": [
+          128,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "cc90132523d48922b19f750cf0762a441146f26709d69d4578642695ec486023"
+      },
+      {
+        "index": 10,
+        "node_id": "found_page_books",
+        "rect": [
+          248,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "b1a7ef8f962430976701a92974d61bd612abf2725c02a4ee70b9b311e853d962"
+      },
+      {
+        "index": 11,
+        "node_id": "search_lost_box",
+        "rect": [
+          368,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "48050335b9bbf1cf4d1fad87ff37e092eea5ce14e722c37a9d8bc99af5c86774"
+      },
+      {
+        "index": 12,
+        "node_id": "found_page_lost",
+        "rect": [
+          8,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "86d0f0e966bebe161e9dad717d9ba5fb4b8398f3ad8025801f7d64d9d4d05d91"
+      },
+      {
+        "index": 13,
+        "node_id": "search_staff_desk",
+        "rect": [
+          128,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "edf3542bb0998f6798857b58f53b691614bb139627462e9b601b2712e2a14f9a"
+      },
+      {
+        "index": 14,
+        "node_id": "found_page_clerk",
+        "rect": [
+          248,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "52405cfa397b7dc887b2674426d16da9bcd894c3c237abd029bf771e5c3778e7"
+      },
+      {
+        "index": 15,
+        "node_id": "paper_save",
+        "rect": [
+          368,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "51eae06bc50d77c8988c44ced9eebc9d421b17f6a5f0c28f2fc7890f1d62aa3d"
+      },
+      {
+        "index": 16,
+        "node_id": "home_arrival",
+        "rect": [
+          8,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "cca1b9efed1e9587ceee849496ba984aa94497753bb08b3134f28e9366cfbf9f"
+      },
+      {
+        "index": 17,
+        "node_id": "choice_care",
+        "rect": [
+          128,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "92d3a2721623c763c633ccb94da9cb4b2a49dd28a07762d632f9a0ad6a523a1f"
+      },
+      {
+        "index": 18,
+        "node_id": "preserve_page",
+        "rect": [
+          248,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "824f5c058ed05372305e69184f91f564651150e99b63863f16cb07beac2a27bb"
+      },
+      {
+        "index": 19,
+        "node_id": "play_first",
+        "rect": [
+          368,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "6a58dc34e782d17eec843c97e2c515707b823822db83b27a05c4a251ac3e1cbe"
+      },
+      {
+        "index": 20,
+        "node_id": "share_note",
+        "rect": [
+          8,
+          488,
+          112,
+          72
+        ],
+        "image_sha256": "a23b1cacb7479239992568139d1a9396e15666fb9cd340bfe8af7f04c2ae6453"
+      },
+      {
+        "index": 21,
+        "node_id": "end_archive",
+        "rect": [
+          128,
+          488,
+          112,
+          72
+        ],
+        "image_sha256": "0a2b4dea3143b3cc9ace11fd8ce5f9e54159bcdedba9480908d5c4b551f3b511"
+      },
+      {
+        "index": 22,
+        "node_id": "end_play",
+        "rect": [
+          248,
+          488,
+          112,
+          72
+        ],
+        "image_sha256": "4ab9d0c39314771e6689708d7a75c98b342b7493b795914926d37aac4676b208"
+      },
+      {
+        "index": 23,
+        "node_id": "end_share",
+        "rect": [
+          368,
+          488,
+          112,
+          72
+        ],
+        "image_sha256": "8a45a3a2677b36e6191cbd43b3512085a77a26c493196a3e988b7ed7c0afac3d"
+      }
+    ]
+  }
+}

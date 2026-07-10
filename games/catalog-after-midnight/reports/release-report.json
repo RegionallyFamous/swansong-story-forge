@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:17:25.415641+00:00",
+  "errors": [],
+  "release_id": "20260710T191725Z-b24b54a12373",
+  "release_dir": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260710T191725Z-b24b54a12373",
+  "zip": {
+    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260710T191725Z-b24b54a12373.zip",
+    "bytes": 284035,
+    "sha256": "97dcdc8c2c2242abb3d6e202eddd3c7f2a04048256870f25266077c4bd10670f"
+  },
+  "manifest": {
+    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260710T191725Z-b24b54a12373/manifest.json",
+    "sha256": "5f778b7c0e172d119abb355d87601172afdc86a1a66a09de2a06d00c4addb6ab",
+    "files": 31
+  },
+  "rom_sha256": "b24b54a12373d8f51ae825f30153780321ed04940924db91ba167b13997e8bd4",
+  "audit": {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py",
+      "catalog-after-midnight",
+      "--no-write"
+    ],
+    "returncode": 0,
+    "output": "Game audit check: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/game-audit-report.json\nGame audit passed"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:18:08.685140+00:00",
+  "errors": [],
+  "release_id": "20260710T191808Z-628715603a3c",
+  "release_dir": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T191808Z-628715603a3c",
+  "zip": {
+    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T191808Z-628715603a3c.zip",
+    "bytes": 41171090,
+    "sha256": "55133be68478186ba580fd39ccb253320658f612261c687bd707ea0e1d3c2857"
+  },
+  "manifest": {
+    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T191808Z-628715603a3c/manifest.json",
+    "sha256": "40700f42b8a0993668924e006620383e628af65b654e208bcb65e9cc5767132e",
+    "files": 72
+  },
+  "rom_sha256": "628715603a3c7c32e71c9207339d1188c3c453fafbbf90d84c7b4f2fe5292cba",
+  "audit": {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py",
+      "swanlight-ledger",
+      "--no-write"
+    ],
+    "returncode": 0,
+    "output": "Game audit check: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/game-audit-report.json\nGame audit passed"
+  }
+}

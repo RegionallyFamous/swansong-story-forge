@@ -1,0 +1,372 @@
+{
+  "ok": true,
+  "errors": [],
+  "facts": {
+    "mode": "normal",
+    "zip": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260710T191718Z-fe9766cddc98.zip",
+      "bytes": 239769,
+      "sha256": "95d51294b031e5ab0d8f11fae18731582c2560d8130ba2360f0221e876aee5d7"
+    },
+    "entries": 32,
+    "members": 32,
+    "duplicate_members": [],
+    "unsafe_members": [],
+    "manifest": {
+      "schema_version": 1,
+      "slug": "backlight-bazaar",
+      "title": "Backlight Bazaar",
+      "files": 31,
+      "runtime_inputs": 6,
+      "emulator_screenshot": false
+    },
+    "package_sources": {
+      "readme": {
+        "member": "docs/README.md",
+        "exists": true,
+        "bytes": 1475,
+        "sha256": "bc3a8254853d12f79ae66839258bd431361b30ebabd17e426bd7d27a927b857c"
+      },
+      "asset_builder": {
+        "member": "source/build_backlight_bazaar.py",
+        "exists": true,
+        "bytes": 37323,
+        "sha256": "95d20db3865ee89c01367bbf0b91a660c87740cfd30ad53300536627d832b01f"
+      },
+      "qa_report": {
+        "member": "reports/backlight-bazaar-qa-report.json",
+        "exists": true,
+        "bytes": 2477,
+        "sha256": "278911185d4269d5373932fc2eef904470b71465539b421e36a1c6de329a2a9d"
+      }
+    },
+    "runtime_inputs": {
+      "present": true,
+      "expected_count": 6,
+      "files": [
+        {
+          "member": "runtime/src/main.c",
+          "exists": true,
+          "bytes": 87870,
+          "sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a",
+          "manifest_bytes": 87870,
+          "manifest_sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a"
+        },
+        {
+          "member": "runtime/src/game_types.h",
+          "exists": true,
+          "bytes": 6635,
+          "sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b",
+          "manifest_bytes": 6635,
+          "manifest_sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b"
+        },
+        {
+          "member": "runtime/src/font.h",
+          "exists": true,
+          "bytes": 5470,
+          "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
+          "manifest_bytes": 5470,
+          "manifest_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+        },
+        {
+          "member": "runtime/tools/convert_json.py",
+          "exists": true,
+          "bytes": 88024,
+          "sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb",
+          "manifest_bytes": 88024,
+          "manifest_sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb"
+        },
+        {
+          "member": "runtime/Makefile",
+          "exists": true,
+          "bytes": 3590,
+          "sha256": "e0f41fd8922c00e79ef5ba123fb44cb423060cb80f0bed1c0d11c72068ee6fcd",
+          "manifest_bytes": 3590,
+          "manifest_sha256": "e0f41fd8922c00e79ef5ba123fb44cb423060cb80f0bed1c0d11c72068ee6fcd"
+        },
+        {
+          "member": "runtime/wfconfig.toml",
+          "exists": true,
+          "bytes": 169,
+          "sha256": "c0aaecc791cee419c8141f203f50a712fc3021bc869f77fa818218b78a175c78",
+          "manifest_bytes": 169,
+          "manifest_sha256": "c0aaecc791cee419c8141f203f50a712fc3021bc869f77fa818218b78a175c78"
+        }
+      ],
+      "count": 6,
+      "missing": [],
+      "extra": [],
+      "duplicates": []
+    },
+    "current_workspace": {
+      "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar",
+      "checked": 31,
+      "missing": [],
+      "mismatches": [],
+      "stable_report_diffs": [],
+      "unmapped": [],
+      "extra_current": []
+    },
+    "reports": {
+      "build": true,
+      "smoke": true,
+      "readiness": true,
+      "audit": true,
+      "review_sheets": true
+    },
+    "smoke_verification": {
+      "result_scope": "boot-and-checksum",
+      "boot": {
+        "performed": true,
+        "passed": true,
+        "method": "headless-mednafen-startup-metadata",
+        "pixels_observed": false
+      },
+      "checksum": {
+        "performed": true,
+        "passed": true,
+        "method": "mednafen-recorded-vs-real-checksum"
+      },
+      "visual": {
+        "performed": false,
+        "passed": null,
+        "status": "not-performed",
+        "pixels_observed": false,
+        "proof_bound": false,
+        "screenshot": null
+      },
+      "proof_bound": false
+    },
+    "readiness_assets": {
+      "contact_sheet": {
+        "member": "preview/contact_sheet.png",
+        "expected_sha256": "e551094ca9b412e867e79ebd24eccb176959f5d3c5de704b93757ed38706a66e",
+        "exists": true,
+        "sha256": "e551094ca9b412e867e79ebd24eccb176959f5d3c5de704b93757ed38706a66e"
+      },
+      "review_sheets": {
+        "scene_preview_sheet": {
+          "member": "preview/scene_preview_sheet.png",
+          "expected_sha256": "87f4cdaf456ac0d0600f54b09c0dfc9f1760650cbd57b4d82a070716d264ff11",
+          "exists": true,
+          "sha256": "87f4cdaf456ac0d0600f54b09c0dfc9f1760650cbd57b4d82a070716d264ff11"
+        },
+        "storyboard_sheet": {
+          "member": "preview/storyboard_sheet.png",
+          "expected_sha256": "1471dfab7adaac6c5034854d8400e5475bb117455cff681d54fbbbaaebcb7747",
+          "exists": true,
+          "sha256": "1471dfab7adaac6c5034854d8400e5475bb117455cff681d54fbbbaaebcb7747"
+        }
+      },
+      "sources": [
+        {
+          "member": "assets/sources/backgrounds_source.png",
+          "expected_sha256": "8618cf6a70c0fe2a330e66b16ee0ab4c16a5d14d87e55a87f25dcf915eb86852",
+          "exists": true,
+          "sha256": "8618cf6a70c0fe2a330e66b16ee0ab4c16a5d14d87e55a87f25dcf915eb86852"
+        },
+        {
+          "member": "assets/sources/characters_source.png",
+          "expected_sha256": "4e0a10e5debbbb742601f6004c0b63dfe33df34eafb89597f2e9ddf9ad029957",
+          "exists": true,
+          "sha256": "4e0a10e5debbbb742601f6004c0b63dfe33df34eafb89597f2e9ddf9ad029957"
+        }
+      ],
+      "extra_sources": [],
+      "review_sheets_report": {
+        "member": "reports/review-sheets-report.json",
+        "expected_sha256": "9f461680c6e1a4e8a8c6a057be980f8d84e5ef6ea2bd867e8968f05628723fea",
+        "exists": true,
+        "sha256": "9f461680c6e1a4e8a8c6a057be980f8d84e5ef6ea2bd867e8968f05628723fea"
+      },
+      "packaged_source_count": 2,
+      "backgrounds": {
+        "count": 3,
+        "files": [
+          {
+            "member": "assets/backgrounds/market_stall.png",
+            "expected_sha256": "ef03ae2001b8a059abe7f5857d5ef1a47ccb87785bd79a8498328e5ec714b66c",
+            "exists": true,
+            "sha256": "ef03ae2001b8a059abe7f5857d5ef1a47ccb87785bd79a8498328e5ec714b66c"
+          },
+          {
+            "member": "assets/backgrounds/rooftop_swap.png",
+            "expected_sha256": "b916eb8c8891619c5bdd892cc1980561f3db2052fb757cc7d2a305d106994b94",
+            "exists": true,
+            "sha256": "b916eb8c8891619c5bdd892cc1980561f3db2052fb757cc7d2a305d106994b94"
+          },
+          {
+            "member": "assets/backgrounds/tram_shelf.png",
+            "expected_sha256": "95622ce2751389c2d6b4c76219952a320cd6a262f6f5776b69028997e782a08d",
+            "exists": true,
+            "sha256": "95622ce2751389c2d6b4c76219952a320cd6a262f6f5776b69028997e782a08d"
+          }
+        ],
+        "packaged_count": 3,
+        "extra_members": []
+      },
+      "characters": {
+        "count": 6,
+        "files": [
+          {
+            "member": "assets/characters/mina_blink.png",
+            "expected_sha256": "e59ab3b830464da47f9e4c5afcbc455fb5e91c8458e157e758cd0ff9fe85d990",
+            "exists": true,
+            "sha256": "e59ab3b830464da47f9e4c5afcbc455fb5e91c8458e157e758cd0ff9fe85d990"
+          },
+          {
+            "member": "assets/characters/mina_neutral.png",
+            "expected_sha256": "99d4ea98c57b1d400d23c885b5eaef94e7dcfa79019c1f5486405a01d461f849",
+            "exists": true,
+            "sha256": "99d4ea98c57b1d400d23c885b5eaef94e7dcfa79019c1f5486405a01d461f849"
+          },
+          {
+            "member": "assets/characters/mina_talk.png",
+            "expected_sha256": "326f89c16834040e41741022a79e43a018203daad99dbbbaadd320d231bcc4e2",
+            "exists": true,
+            "sha256": "326f89c16834040e41741022a79e43a018203daad99dbbbaadd320d231bcc4e2"
+          },
+          {
+            "member": "assets/characters/ren_blink.png",
+            "expected_sha256": "bf2924da9b5739519f4b0e2419bdc70377e1bee08823ce5fe5574cf7cb9cb88a",
+            "exists": true,
+            "sha256": "bf2924da9b5739519f4b0e2419bdc70377e1bee08823ce5fe5574cf7cb9cb88a"
+          },
+          {
+            "member": "assets/characters/ren_neutral.png",
+            "expected_sha256": "59916d7778fc52565a693737fcbc76937dff5977306f3a4d414b991a03f85299",
+            "exists": true,
+            "sha256": "59916d7778fc52565a693737fcbc76937dff5977306f3a4d414b991a03f85299"
+          },
+          {
+            "member": "assets/characters/ren_talk.png",
+            "expected_sha256": "b0c39f97cace55e947f8ea502ecd1c0eb6a0c967efaa0f37884e5577bcbb3a2d",
+            "exists": true,
+            "sha256": "b0c39f97cace55e947f8ea502ecd1c0eb6a0c967efaa0f37884e5577bcbb3a2d"
+          }
+        ],
+        "packaged_count": 6,
+        "extra_members": []
+      },
+      "sfx": {
+        "count": 0,
+        "files": [],
+        "packaged_count": 0,
+        "extra_members": []
+      }
+    },
+    "project": {
+      "member": "project/backlight-bazaar.wscvn.json",
+      "bytes": 52125,
+      "sha256": "75e0e274f656d459fbe2240883d4c42e43c4400fef67fa92b67967da75a7b0bb"
+    },
+    "rom": {
+      "member": "rom/backlight-bazaar.wsc",
+      "bytes": 8388608,
+      "sha256": "fe9766cddc989870b9fff7b1d3d5a278e8d3bcd18fd2a75487def3b990c97df9",
+      "md5": "0xc7c4655b9f7af6f42b52db447b4079fb"
+    },
+    "review_sheets_report": {
+      "present": true,
+      "member": "reports/review-sheets-report.json",
+      "project_file": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/projects/backlight-bazaar.wscvn.json",
+        "bytes": 52125,
+        "sha256": "75e0e274f656d459fbe2240883d4c42e43c4400fef67fa92b67967da75a7b0bb"
+      },
+      "nodes_rendered": 19,
+      "preview_node_ids": [
+        "title",
+        "stall_arrival",
+        "glass_case",
+        "shared_list",
+        "odd_cart_found",
+        "choice_inspect",
+        "inspect_contacts",
+        "ask_owner",
+        "look_manual",
+        "title_reveal",
+        "tram_test",
+        "save_file",
+        "choice_save",
+        "preserve_save",
+        "new_file",
+        "copy_notes",
+        "rooftop_preserve",
+        "rooftop_new",
+        "rooftop_notes"
+      ],
+      "font": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h",
+        "bytes": 5470,
+        "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
+        "member": "runtime/src/font.h",
+        "packaged_bytes": 5470,
+        "packaged_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+      },
+      "scene_preview_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/scene_preview_sheet.png",
+        "bytes": 51799,
+        "sha256": "87f4cdaf456ac0d0600f54b09c0dfc9f1760650cbd57b4d82a070716d264ff11",
+        "member": "preview/scene_preview_sheet.png",
+        "packaged_bytes": 51799,
+        "packaged_sha256": "87f4cdaf456ac0d0600f54b09c0dfc9f1760650cbd57b4d82a070716d264ff11"
+      },
+      "storyboard_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/storyboard_sheet.png",
+        "bytes": 25864,
+        "sha256": "1471dfab7adaac6c5034854d8400e5475bb117455cff681d54fbbbaaebcb7747",
+        "member": "preview/storyboard_sheet.png",
+        "packaged_bytes": 25864,
+        "packaged_sha256": "1471dfab7adaac6c5034854d8400e5475bb117455cff681d54fbbbaaebcb7747"
+      }
+    },
+    "project_report_bindings": {
+      "readiness": {
+        "present": true,
+        "member": "project/backlight-bazaar.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/projects/backlight-bazaar.wscvn.json",
+        "bytes": 52125,
+        "sha256": "75e0e274f656d459fbe2240883d4c42e43c4400fef67fa92b67967da75a7b0bb"
+      },
+      "audit": {
+        "present": true,
+        "member": "project/backlight-bazaar.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/projects/backlight-bazaar.wscvn.json",
+        "bytes": 52125,
+        "sha256": "75e0e274f656d459fbe2240883d4c42e43c4400fef67fa92b67967da75a7b0bb"
+      }
+    },
+    "audit_rom_binding": {
+      "present": true,
+      "member": "rom/backlight-bazaar.wsc",
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc",
+      "bytes": 8388608,
+      "sha256": "fe9766cddc989870b9fff7b1d3d5a278e8d3bcd18fd2a75487def3b990c97df9"
+    },
+    "manifest_artifacts": {
+      "project": {
+        "present": true,
+        "member": "project/backlight-bazaar.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/projects/backlight-bazaar.wscvn.json",
+        "bytes": 52125,
+        "sha256": "75e0e274f656d459fbe2240883d4c42e43c4400fef67fa92b67967da75a7b0bb"
+      },
+      "rom": {
+        "present": true,
+        "member": "rom/backlight-bazaar.wsc",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc",
+        "sha256": "fe9766cddc989870b9fff7b1d3d5a278e8d3bcd18fd2a75487def3b990c97df9",
+        "md5": "0xc7c4655b9f7af6f42b52db447b4079fb",
+        "checksum": "0x6868"
+      }
+    },
+    "release_summary": {
+      "lines": 43,
+      "expected_lines": 34,
+      "visual_evidence_lines": 8,
+      "has_visual_evidence": true,
+      "missing_expected_lines": []
+    }
+  }
+}

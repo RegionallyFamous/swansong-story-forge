@@ -1,0 +1,605 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:17:19.254027+00:00",
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "review_sheet_schema_version": 2,
+    "slug": "catalog-after-midnight",
+    "project": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json",
+    "project_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json",
+      "exists": true,
+      "bytes": 65380,
+      "sha256": "ec49ab473b663b9f193394d551fb6776df924f7dd88c57a53b75ade1d5275039"
+    },
+    "asset_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets",
+    "font": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h",
+      "exists": true,
+      "bytes": 5470,
+      "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+    },
+    "nodes_rendered": 24,
+    "preview_node_ids": [
+      "title",
+      "closing_light",
+      "forgotten_box",
+      "first_boot",
+      "sort_choice",
+      "sort_labels",
+      "sort_boots",
+      "sort_names",
+      "child_name",
+      "sealed_case",
+      "case_choice",
+      "keep_sealed",
+      "open_test",
+      "photo_first",
+      "missing_line",
+      "last_search",
+      "last_train",
+      "future_choice",
+      "make_shelf",
+      "make_log",
+      "make_lending",
+      "end_shelf",
+      "end_log",
+      "end_lending"
+    ],
+    "scene_preview_sheet": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/scene_preview_sheet.png",
+      "exists": true,
+      "bytes": 66397,
+      "sha256": "05f9c6a46ed84b578a83aa5255e3c56f2e8ba86998735cf9f62bec5cad602608",
+      "size": [
+        712,
+        1370
+      ],
+      "mode": "RGB"
+    },
+    "storyboard_sheet": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/storyboard_sheet.png",
+      "exists": true,
+      "bytes": 33657,
+      "sha256": "9e524614935241c08f4c930b11ac10fb07a178b58f5e47bcf31180953c03813d",
+      "size": [
+        488,
+        584
+      ],
+      "mode": "RGB"
+    },
+    "scene_preview_cells": [
+      {
+        "index": 0,
+        "node_id": "title",
+        "rect": [
+          10,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "bcffa3d5e6238cd014915f5027bcfee51fa37fb7fa6221d5f3403f8aae4f836f"
+      },
+      {
+        "index": 1,
+        "node_id": "closing_light",
+        "rect": [
+          244,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "df08e71aab84a1736667a1f236a8ec867b7c3f740680f408cc3f2586ef3b28d8"
+      },
+      {
+        "index": 2,
+        "node_id": "forgotten_box",
+        "rect": [
+          478,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "a5e0c103d3350348c44896132d16fd428efe29ae3ae0ace3d1a70eea078588de"
+      },
+      {
+        "index": 3,
+        "node_id": "first_boot",
+        "rect": [
+          10,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "a7fd25a09a3d0f80530183e6f31cceef685b9bfe753cd77a567fba2c60d9016c"
+      },
+      {
+        "index": 4,
+        "node_id": "sort_choice",
+        "rect": [
+          244,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "e5aaa7f65d76972e768d66b84068506b3da63bd076ed45910db758567cb06a0f"
+      },
+      {
+        "index": 5,
+        "node_id": "sort_labels",
+        "rect": [
+          478,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "b458b4dd4156f6d3fbb05613852be227ff84a5a56bf063548fd1d1d621044f90"
+      },
+      {
+        "index": 6,
+        "node_id": "sort_boots",
+        "rect": [
+          10,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "1aeeac4a21540de8d9d76ec942a99e40a6eba0d3a890d834965bdb213c1473cb"
+      },
+      {
+        "index": 7,
+        "node_id": "sort_names",
+        "rect": [
+          244,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "3397203d70539db32fff78d5e57971178f20ef98552854c212b9d78d1c8c4675"
+      },
+      {
+        "index": 8,
+        "node_id": "child_name",
+        "rect": [
+          478,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "e8b64fe90df04a1835f15a0043527efa2024f8614512bcf96df830ae10e493dc"
+      },
+      {
+        "index": 9,
+        "node_id": "sealed_case",
+        "rect": [
+          10,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "5275057a1e75060d7e68fd524166b70214a755222e91987219e3bbbc0fdf0cb8"
+      },
+      {
+        "index": 10,
+        "node_id": "case_choice",
+        "rect": [
+          244,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "ddb75fde67367dc96f06f6e7135b8e65efe3108efd6d2e588c61a756bb06c71b"
+      },
+      {
+        "index": 11,
+        "node_id": "keep_sealed",
+        "rect": [
+          478,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "dfeff60776d2ce94b19a116b5e26f53072fb4815565d76815619091a5d9e2e81"
+      },
+      {
+        "index": 12,
+        "node_id": "open_test",
+        "rect": [
+          10,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "5533eb1eda9c2ff757793936a01596a3ee6c6d6aedc95a31ba2ca99703961d7f"
+      },
+      {
+        "index": 13,
+        "node_id": "photo_first",
+        "rect": [
+          244,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "ce93ccfc6f190bd262dbbf1d9ff565f83d594f6edc1608c487ecd3039d1f955a"
+      },
+      {
+        "index": 14,
+        "node_id": "missing_line",
+        "rect": [
+          478,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "266898f00efa1e3fd49b21240d8cd6f603ac0986e36c1b22f93f845774c927e9"
+      },
+      {
+        "index": 15,
+        "node_id": "last_search",
+        "rect": [
+          10,
+          876,
+          224,
+          144
+        ],
+        "image_sha256": "01d144767c52f9a521267bedf848525c17a1d2807d5930be5f6d99e0ed716cf1"
+      },
+      {
+        "index": 16,
+        "node_id": "last_train",
+        "rect": [
+          244,
+          876,
+          224,
+          144
+        ],
+        "image_sha256": "ca3827e6c2877757dde92a400cc1b44976fa14b5c6dcccf97579e5932346cffe"
+      },
+      {
+        "index": 17,
+        "node_id": "future_choice",
+        "rect": [
+          478,
+          876,
+          224,
+          144
+        ],
+        "image_sha256": "1a46f234a3bd8e37e02b45dfe587c05dfb63585716e13884c5a4c703aa01d1be"
+      },
+      {
+        "index": 18,
+        "node_id": "make_shelf",
+        "rect": [
+          10,
+          1046,
+          224,
+          144
+        ],
+        "image_sha256": "6bebf2e4e05ac58d9f03aeac3b3ea8285f61a5cba779f903f19c71f1e2400a9a"
+      },
+      {
+        "index": 19,
+        "node_id": "make_log",
+        "rect": [
+          244,
+          1046,
+          224,
+          144
+        ],
+        "image_sha256": "c0a0b4002e122dd984b9d6aa7e504e2d338c55902efb4f3c6389298039d865bd"
+      },
+      {
+        "index": 20,
+        "node_id": "make_lending",
+        "rect": [
+          478,
+          1046,
+          224,
+          144
+        ],
+        "image_sha256": "903915d11213e6b5a0af6771e0466a33a127ba9a0a7588a7c75eae4b946393b4"
+      },
+      {
+        "index": 21,
+        "node_id": "end_shelf",
+        "rect": [
+          10,
+          1216,
+          224,
+          144
+        ],
+        "image_sha256": "7572f1516af3fb6c38a47a2c4996bc40a8bdba35d3ef5f3e38a1f0ccd4805f87"
+      },
+      {
+        "index": 22,
+        "node_id": "end_log",
+        "rect": [
+          244,
+          1216,
+          224,
+          144
+        ],
+        "image_sha256": "7362dad75e4c90fc39d6c960f3b857694efa761a7261a084e0e89ac2891193de"
+      },
+      {
+        "index": 23,
+        "node_id": "end_lending",
+        "rect": [
+          478,
+          1216,
+          224,
+          144
+        ],
+        "image_sha256": "30254e7d693e0b7a514e732c85f2219b41e1a6c05e2c1b4657c33762563a71ed"
+      }
+    ],
+    "storyboard_cells": [
+      {
+        "index": 0,
+        "node_id": "title",
+        "rect": [
+          8,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "742b3523e9ab8f3bf766ec6f04fc05eeac97a5d202a6d89430edc20f23c2bb29"
+      },
+      {
+        "index": 1,
+        "node_id": "closing_light",
+        "rect": [
+          128,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "3ed4df92ce18b9bea900166e4bbf5c4a532bc6fc22edc280575b9d6471276bd4"
+      },
+      {
+        "index": 2,
+        "node_id": "forgotten_box",
+        "rect": [
+          248,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "35fe4b64f4a7fd7f7c4cfddf86f82da41fa4da5f72a3676aeae8e79499e4d54e"
+      },
+      {
+        "index": 3,
+        "node_id": "first_boot",
+        "rect": [
+          368,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "67bb02b1ad98decddd328c8153d701cd4ff357a401355420be7ed3d609c95d97"
+      },
+      {
+        "index": 4,
+        "node_id": "sort_choice",
+        "rect": [
+          8,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "11a723577e29b21d0273f1c5f8ab512e9f30a033dc317b8f96eef2804813044a"
+      },
+      {
+        "index": 5,
+        "node_id": "sort_labels",
+        "rect": [
+          128,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "85802c25efce68dd1e178a1c2e3699a19540a891ed1970c505d8e96b7aebe37d"
+      },
+      {
+        "index": 6,
+        "node_id": "sort_boots",
+        "rect": [
+          248,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "642257234bc137ad781bb7763fd32efff96616dc40be4d915ab6ef778396ca11"
+      },
+      {
+        "index": 7,
+        "node_id": "sort_names",
+        "rect": [
+          368,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "b6c19c499b29ac192dc6fc3e0a3eec2cd56247d3fc9178b16f02b352fd4b7032"
+      },
+      {
+        "index": 8,
+        "node_id": "child_name",
+        "rect": [
+          8,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "9f62faa177ee886f1766144df6dd5b486d4140be5810845290f8efe80327d4eb"
+      },
+      {
+        "index": 9,
+        "node_id": "sealed_case",
+        "rect": [
+          128,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "a340b99896a01eedc8794e0c31c7ab3e80236463addd9abe14f0dc600b541329"
+      },
+      {
+        "index": 10,
+        "node_id": "case_choice",
+        "rect": [
+          248,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "ab921d8423bba0beb971385b0dcb1c8d082016bd3f856635fe540920e97ff620"
+      },
+      {
+        "index": 11,
+        "node_id": "keep_sealed",
+        "rect": [
+          368,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "f36db0ecdf4fc7e1d100a258b9b7824da56149c3ac9d6841385f44652b288284"
+      },
+      {
+        "index": 12,
+        "node_id": "open_test",
+        "rect": [
+          8,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "608269212e188dc6bcc38f9ddcf2ced1c05cf07611d429c06ddb5087c80ac9f8"
+      },
+      {
+        "index": 13,
+        "node_id": "photo_first",
+        "rect": [
+          128,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "99d0993e682cda890c5f1bee15ebaf6d8b3444e0def2c51f3355e8f2ed83eae6"
+      },
+      {
+        "index": 14,
+        "node_id": "missing_line",
+        "rect": [
+          248,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "b0989ad3526936c510c870a0ef455474a1b3b87ad5257ffa3886c1ce9a685c36"
+      },
+      {
+        "index": 15,
+        "node_id": "last_search",
+        "rect": [
+          368,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "a0a6db2272ecd270e829687b8cd741d7623d4dece30d2b40ecb9b631bd1dfdd7"
+      },
+      {
+        "index": 16,
+        "node_id": "last_train",
+        "rect": [
+          8,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "b3befd9d81c82ab8b0b44715e80c1f36eae53ca03a133b273e4c633cf2e27fc7"
+      },
+      {
+        "index": 17,
+        "node_id": "future_choice",
+        "rect": [
+          128,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "9c7fc0a0bb6dea96afce98a836eba7b4fd4723cc064c5e9c23ea54c0b788f51a"
+      },
+      {
+        "index": 18,
+        "node_id": "make_shelf",
+        "rect": [
+          248,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "187ad03d82c9c6382d39e953ecdb78276f3c160979290485b88e7aec153096bc"
+      },
+      {
+        "index": 19,
+        "node_id": "make_log",
+        "rect": [
+          368,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "71b221bf49f380e19731b34cc01b8a5b26a943ed8b65f06bec30084eab01b287"
+      },
+      {
+        "index": 20,
+        "node_id": "make_lending",
+        "rect": [
+          8,
+          488,
+          112,
+          72
+        ],
+        "image_sha256": "f6ceff019334e44cf33a4aad5554c50b2939e7bf3f50d76d88c836fe64034acd"
+      },
+      {
+        "index": 21,
+        "node_id": "end_shelf",
+        "rect": [
+          128,
+          488,
+          112,
+          72
+        ],
+        "image_sha256": "fa593cda5cc1a994fd28fb1fa3e019c2e425001559fea4424500487b4820de98"
+      },
+      {
+        "index": 22,
+        "node_id": "end_log",
+        "rect": [
+          248,
+          488,
+          112,
+          72
+        ],
+        "image_sha256": "c6adba1599da2798a4705f0bfe011b906ea9b3d4bc772e8584dcaab9dd9e0dce"
+      },
+      {
+        "index": 23,
+        "node_id": "end_lending",
+        "rect": [
+          368,
+          488,
+          112,
+          72
+        ],
+        "image_sha256": "851bcdea8a0e3b724eb42ad247f59003e6be7e404e3ea4e565b2e2deeeb466cd"
+      }
+    ]
+  }
+}

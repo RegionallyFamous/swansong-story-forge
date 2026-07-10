@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:17:18.756655+00:00",
+  "errors": [],
+  "release_id": "20260710T191718Z-fe9766cddc98",
+  "release_dir": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260710T191718Z-fe9766cddc98",
+  "zip": {
+    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260710T191718Z-fe9766cddc98.zip",
+    "bytes": 239769,
+    "sha256": "95d51294b031e5ab0d8f11fae18731582c2560d8130ba2360f0221e876aee5d7"
+  },
+  "manifest": {
+    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260710T191718Z-fe9766cddc98/manifest.json",
+    "sha256": "0bfd365a42ef821695bacb17be091654ab043e1cff68b6ef3b20485de98a99f6",
+    "files": 31
+  },
+  "rom_sha256": "fe9766cddc989870b9fff7b1d3d5a278e8d3bcd18fd2a75487def3b990c97df9",
+  "audit": {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py",
+      "backlight-bazaar",
+      "--no-write"
+    ],
+    "returncode": 0,
+    "output": "Game audit check: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/game-audit-report.json\nGame audit passed"
+  }
+}

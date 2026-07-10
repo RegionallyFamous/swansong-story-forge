@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:17:32.026011+00:00",
+  "errors": [],
+  "facts": {
+    "slug": "last-blue-spine",
+    "game_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine",
+    "project": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/projects/last-blue-spine.wscvn.json",
+    "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local",
+    "rom": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local/last-blue-spine.wsc",
+    "header": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local/src/game_data.h",
+    "build_report": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/build-report.json",
+    "smoke_report": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/emulator-smoke-report.json",
+    "readiness_report": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/game-readiness-report.json",
+    "qa_report": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/last-blue-spine-qa-report.json",
+    "project_counts": {
+      "name": "The Last Blue Spine",
+      "nodes": 17,
+      "flags": 6,
+      "tracks": 1,
+      "backgrounds": 3,
+      "characters": 6,
+      "sfx": 0
+    },
+    "header_counts": {
+      "NUM_NODES": 17,
+      "NUM_FLAGS": 6,
+      "NUM_CYG_SONGS": 0,
+      "NUM_CYG_SFX": 0,
+      "NUM_TRACKS": 1,
+      "NUM_SFX": 0,
+      "NUM_BG_ASSETS": 3,
+      "NUM_FG_ASSETS": 0,
+      "NUM_FG_ANIM_PATCHES": 1,
+      "NUM_CHAR_ASSETS": 6
+    },
+    "project_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/projects/last-blue-spine.wscvn.json",
+      "bytes": 128684,
+      "sha256": "f8191212d79e663dd6b3dd5ca42ebd3db0d20cc8081f07732426f8d4a3aea390"
+    },
+    "rom_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local/last-blue-spine.wsc",
+      "bytes": 8388608,
+      "sha256": "18fbc53916e3a2885f6593e187b215743d743c9e20634f9474bc4540fe048c4a"
+    },
+    "smoke_report_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/emulator-smoke-report.json",
+      "bytes": 1183,
+      "sha256": "d42504b8a3905de4c97520d053d8d9b91a55613004afa03d9c30d78095108c21"
+    },
+    "readiness_report_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/game-readiness-report.json",
+      "bytes": 18365,
+      "sha256": "2e92743f2759cde6e8217fa2782cc6c8ef1c968903a60b42fcc68c6c617689bb"
+    },
+    "qa_report_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/last-blue-spine-qa-report.json",
+      "bytes": 2532,
+      "sha256": "c8c79b21d599dfdc726efc2e385e38f2035d35c7dc4d90fe9411b623a5aa9e38"
+    }
+  }
+}

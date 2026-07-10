@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:17:59.273094+00:00",
+  "errors": [],
+  "facts": {
+    "slug": "swan-case-club",
+    "game_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club",
+    "project": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/projects/swan-case-club.wscvn.json",
+    "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local",
+    "rom": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local/swan-case-club.wsc",
+    "header": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local/src/game_data.h",
+    "build_report": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/build-report.json",
+    "smoke_report": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/emulator-smoke-report.json",
+    "readiness_report": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/game-readiness-report.json",
+    "qa_report": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/swan-case-club-qa-report.json",
+    "project_counts": {
+      "name": "Swan Case Club",
+      "nodes": 20,
+      "flags": 6,
+      "tracks": 1,
+      "backgrounds": 3,
+      "characters": 6,
+      "sfx": 0
+    },
+    "header_counts": {
+      "NUM_NODES": 20,
+      "NUM_FLAGS": 6,
+      "NUM_CYG_SONGS": 0,
+      "NUM_CYG_SFX": 0,
+      "NUM_TRACKS": 1,
+      "NUM_SFX": 0,
+      "NUM_BG_ASSETS": 3,
+      "NUM_FG_ASSETS": 0,
+      "NUM_FG_ANIM_PATCHES": 1,
+      "NUM_CHAR_ASSETS": 6
+    },
+    "project_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/projects/swan-case-club.wscvn.json",
+      "bytes": 52287,
+      "sha256": "5b0e681c5bbb816be432a9cb069571ec04c3818fc70804a7e38b0dc74a06c667"
+    },
+    "rom_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local/swan-case-club.wsc",
+      "bytes": 8388608,
+      "sha256": "6c2dae651cb122ead961393223203becd11d6b421143cd39f5529b25fd0b7979"
+    },
+    "smoke_report_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/emulator-smoke-report.json",
+      "bytes": 1181,
+      "sha256": "56b9df968241de701a571677c0f6adbc7550b5c5d9fd3537419d4ef839df2f0f"
+    },
+    "readiness_report_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/game-readiness-report.json",
+      "bytes": 18360,
+      "sha256": "54791c0404590aa5b8d629e3b195f8f31fa51c22fe9f0e3b103d98be72e85ed6"
+    },
+    "qa_report_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/swan-case-club-qa-report.json",
+      "bytes": 2471,
+      "sha256": "ba852df052d723b2acd6cf3ca4a9a8c7112ff60a0d2200039ab7ae331b8ba180"
+    }
+  }
+}

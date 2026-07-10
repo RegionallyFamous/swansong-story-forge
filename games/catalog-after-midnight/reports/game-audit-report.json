@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:17:25.276456+00:00",
+  "errors": [],
+  "facts": {
+    "slug": "catalog-after-midnight",
+    "game_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight",
+    "project": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json",
+    "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/runtime-local",
+    "rom": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
+    "header": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/runtime-local/src/game_data.h",
+    "build_report": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/build-report.json",
+    "smoke_report": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/emulator-smoke-report.json",
+    "readiness_report": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/game-readiness-report.json",
+    "qa_report": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/catalog-after-midnight-qa-report.json",
+    "project_counts": {
+      "name": "Catalog After Midnight",
+      "nodes": 26,
+      "flags": 9,
+      "tracks": 1,
+      "backgrounds": 3,
+      "characters": 6,
+      "sfx": 0
+    },
+    "header_counts": {
+      "NUM_NODES": 26,
+      "NUM_FLAGS": 9,
+      "NUM_CYG_SONGS": 0,
+      "NUM_CYG_SFX": 0,
+      "NUM_TRACKS": 1,
+      "NUM_SFX": 0,
+      "NUM_BG_ASSETS": 3,
+      "NUM_FG_ASSETS": 0,
+      "NUM_FG_ANIM_PATCHES": 1,
+      "NUM_CHAR_ASSETS": 6
+    },
+    "project_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json",
+      "bytes": 65380,
+      "sha256": "ec49ab473b663b9f193394d551fb6776df924f7dd88c57a53b75ade1d5275039"
+    },
+    "rom_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
+      "bytes": 8388608,
+      "sha256": "b24b54a12373d8f51ae825f30153780321ed04940924db91ba167b13997e8bd4"
+    },
+    "smoke_report_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/emulator-smoke-report.json",
+      "bytes": 1197,
+      "sha256": "ab35647bd39c8c5ebf3751ce900db338f8dc7aa235edabd791265a66adceb525"
+    },
+    "readiness_report_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/game-readiness-report.json",
+      "bytes": 18929,
+      "sha256": "572cfba01201a23c957d03b46c733ae79d23c65622f3984718c28447d23ad8bd"
+    },
+    "qa_report_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/catalog-after-midnight-qa-report.json",
+      "bytes": 2880,
+      "sha256": "330f24a5ff7f2527a375d5aca5a5ed0f129ba6a6ba76dfc62d8cfb64a2942441"
+    }
+  }
+}

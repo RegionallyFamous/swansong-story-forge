@@ -1,0 +1,373 @@
+{
+  "ok": true,
+  "errors": [],
+  "facts": {
+    "mode": "normal",
+    "zip": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260710T191752Z-dc95468ac60f.zip",
+      "bytes": 4436111,
+      "sha256": "080810d88ff2e03bfa1c06021cd5061b43ae258191340fce68063d141f26ee32"
+    },
+    "entries": 32,
+    "members": 32,
+    "duplicate_members": [],
+    "unsafe_members": [],
+    "manifest": {
+      "schema_version": 1,
+      "slug": "soft-click-sunday",
+      "title": "Soft Click Sunday",
+      "files": 31,
+      "runtime_inputs": 6,
+      "emulator_screenshot": false
+    },
+    "package_sources": {
+      "readme": {
+        "member": "docs/README.md",
+        "exists": true,
+        "bytes": 1728,
+        "sha256": "e5e50aa8f6953298b2f9230154956a611be088760af5cb32f15e7b5a6b0b88b3"
+      },
+      "asset_builder": {
+        "member": "source/build_soft_click_sunday.py",
+        "exists": true,
+        "bytes": 27306,
+        "sha256": "9193f513cc9d0b6cb3426830fffec8c93f3e98e7c9239a6cad75f71e7bea51d4"
+      },
+      "qa_report": {
+        "member": "reports/soft-click-sunday-qa-report.json",
+        "exists": true,
+        "bytes": 2173,
+        "sha256": "91aa77f10ce4b2939b7b6b824a88f263376226facdfdf238f1de396f8bebda4e"
+      }
+    },
+    "runtime_inputs": {
+      "present": true,
+      "expected_count": 6,
+      "files": [
+        {
+          "member": "runtime/src/main.c",
+          "exists": true,
+          "bytes": 87870,
+          "sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a",
+          "manifest_bytes": 87870,
+          "manifest_sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a"
+        },
+        {
+          "member": "runtime/src/game_types.h",
+          "exists": true,
+          "bytes": 6635,
+          "sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b",
+          "manifest_bytes": 6635,
+          "manifest_sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b"
+        },
+        {
+          "member": "runtime/src/font.h",
+          "exists": true,
+          "bytes": 5470,
+          "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
+          "manifest_bytes": 5470,
+          "manifest_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+        },
+        {
+          "member": "runtime/tools/convert_json.py",
+          "exists": true,
+          "bytes": 88024,
+          "sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb",
+          "manifest_bytes": 88024,
+          "manifest_sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb"
+        },
+        {
+          "member": "runtime/Makefile",
+          "exists": true,
+          "bytes": 3590,
+          "sha256": "e0f41fd8922c00e79ef5ba123fb44cb423060cb80f0bed1c0d11c72068ee6fcd",
+          "manifest_bytes": 3590,
+          "manifest_sha256": "e0f41fd8922c00e79ef5ba123fb44cb423060cb80f0bed1c0d11c72068ee6fcd"
+        },
+        {
+          "member": "runtime/wfconfig.toml",
+          "exists": true,
+          "bytes": 169,
+          "sha256": "c0aaecc791cee419c8141f203f50a712fc3021bc869f77fa818218b78a175c78",
+          "manifest_bytes": 169,
+          "manifest_sha256": "c0aaecc791cee419c8141f203f50a712fc3021bc869f77fa818218b78a175c78"
+        }
+      ],
+      "count": 6,
+      "missing": [],
+      "extra": [],
+      "duplicates": []
+    },
+    "current_workspace": {
+      "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday",
+      "checked": 31,
+      "missing": [],
+      "mismatches": [],
+      "stable_report_diffs": [],
+      "unmapped": [],
+      "extra_current": []
+    },
+    "reports": {
+      "build": true,
+      "smoke": true,
+      "readiness": true,
+      "audit": true,
+      "review_sheets": true
+    },
+    "smoke_verification": {
+      "result_scope": "boot-and-checksum",
+      "boot": {
+        "performed": true,
+        "passed": true,
+        "method": "headless-mednafen-startup-metadata",
+        "pixels_observed": false
+      },
+      "checksum": {
+        "performed": true,
+        "passed": true,
+        "method": "mednafen-recorded-vs-real-checksum"
+      },
+      "visual": {
+        "performed": false,
+        "passed": null,
+        "status": "not-performed",
+        "pixels_observed": false,
+        "proof_bound": false,
+        "screenshot": null
+      },
+      "proof_bound": false
+    },
+    "readiness_assets": {
+      "contact_sheet": {
+        "member": "preview/contact_sheet.png",
+        "expected_sha256": "7674fc70e2872e86c0a7520b2ed107211bf265278aff3a94f74820fadf3e3d05",
+        "exists": true,
+        "sha256": "7674fc70e2872e86c0a7520b2ed107211bf265278aff3a94f74820fadf3e3d05"
+      },
+      "review_sheets": {
+        "scene_preview_sheet": {
+          "member": "preview/scene_preview_sheet.png",
+          "expected_sha256": "75b4ef0cd5c262cc3367a8f28ce3d8f1d333b05262918e67b259b9ee03996e14",
+          "exists": true,
+          "sha256": "75b4ef0cd5c262cc3367a8f28ce3d8f1d333b05262918e67b259b9ee03996e14"
+        },
+        "storyboard_sheet": {
+          "member": "preview/storyboard_sheet.png",
+          "expected_sha256": "6d5f8db304885d4bffc060a98ae8cc3b56ac4e162e3b2c8fe9790f9d65ad916c",
+          "exists": true,
+          "sha256": "6d5f8db304885d4bffc060a98ae8cc3b56ac4e162e3b2c8fe9790f9d65ad916c"
+        }
+      },
+      "sources": [
+        {
+          "member": "assets/sources/backgrounds_imagegen_source.png",
+          "expected_sha256": "9861681d9f81c74edcde6d3caace0e166ba6338ec4925c60b13a2cddb8828d8e",
+          "exists": true,
+          "sha256": "9861681d9f81c74edcde6d3caace0e166ba6338ec4925c60b13a2cddb8828d8e"
+        },
+        {
+          "member": "assets/sources/characters_imagegen_source.png",
+          "expected_sha256": "b6423ede1c88a4085adb53e3b14540cfd2a44c6c080b7c9b3d73de2c0ff19a6b",
+          "exists": true,
+          "sha256": "b6423ede1c88a4085adb53e3b14540cfd2a44c6c080b7c9b3d73de2c0ff19a6b"
+        }
+      ],
+      "extra_sources": [],
+      "review_sheets_report": {
+        "member": "reports/review-sheets-report.json",
+        "expected_sha256": "238f8ce60a95d7e300f5a1ebfcc3ce2d43073956eb284e2f6a48bcd614c2362a",
+        "exists": true,
+        "sha256": "238f8ce60a95d7e300f5a1ebfcc3ce2d43073956eb284e2f6a48bcd614c2362a"
+      },
+      "packaged_source_count": 2,
+      "backgrounds": {
+        "count": 3,
+        "files": [
+          {
+            "member": "assets/backgrounds/game_room.png",
+            "expected_sha256": "7479212a4c19643aa268305c07a856d93de5353e8b7a86ef21a1d3d8354072b5",
+            "exists": true,
+            "sha256": "7479212a4c19643aa268305c07a856d93de5353e8b7a86ef21a1d3d8354072b5"
+          },
+          {
+            "member": "assets/backgrounds/shop_counter.png",
+            "expected_sha256": "92199e0eebb51880ace798c7445fb509eaa04bacbab860f3fcdde4bfedc07d86",
+            "exists": true,
+            "sha256": "92199e0eebb51880ace798c7445fb509eaa04bacbab860f3fcdde4bfedc07d86"
+          },
+          {
+            "member": "assets/backgrounds/swap_platform.png",
+            "expected_sha256": "1b54328ef2b0a6979656fd9f2e35f1fb0b33de3f0b92e1302d447bf76f724ca4",
+            "exists": true,
+            "sha256": "1b54328ef2b0a6979656fd9f2e35f1fb0b33de3f0b92e1302d447bf76f724ca4"
+          }
+        ],
+        "packaged_count": 3,
+        "extra_members": []
+      },
+      "characters": {
+        "count": 6,
+        "files": [
+          {
+            "member": "assets/characters/mina_blink.png",
+            "expected_sha256": "bb7a9151b79649b9dbb8e1c1b7b7df2da5635adc6ef593eac9c07481fe257b82",
+            "exists": true,
+            "sha256": "bb7a9151b79649b9dbb8e1c1b7b7df2da5635adc6ef593eac9c07481fe257b82"
+          },
+          {
+            "member": "assets/characters/mina_neutral.png",
+            "expected_sha256": "c6fdb10122134fd02db17c5ff22a6b951276c77ed9d300c3ff2e1f9ab7aadd6f",
+            "exists": true,
+            "sha256": "c6fdb10122134fd02db17c5ff22a6b951276c77ed9d300c3ff2e1f9ab7aadd6f"
+          },
+          {
+            "member": "assets/characters/mina_talk.png",
+            "expected_sha256": "a1e792c3ea6cf69dd3c017d551a0241cbd3adb1c5fc748066ba9848024f1a15d",
+            "exists": true,
+            "sha256": "a1e792c3ea6cf69dd3c017d551a0241cbd3adb1c5fc748066ba9848024f1a15d"
+          },
+          {
+            "member": "assets/characters/niko_blink.png",
+            "expected_sha256": "b1f5fbf6cb52da5752cee794303ced1d5916fba07da6d02062532785b78cde57",
+            "exists": true,
+            "sha256": "b1f5fbf6cb52da5752cee794303ced1d5916fba07da6d02062532785b78cde57"
+          },
+          {
+            "member": "assets/characters/niko_neutral.png",
+            "expected_sha256": "82ef0562ea8edfecb32f48f15c5e04ef3d9f72a2d5ff5681c9a3223ce62c5015",
+            "exists": true,
+            "sha256": "82ef0562ea8edfecb32f48f15c5e04ef3d9f72a2d5ff5681c9a3223ce62c5015"
+          },
+          {
+            "member": "assets/characters/niko_talk.png",
+            "expected_sha256": "5d338ddebaafad5d1aab96482d125dab3672c0f776977af1c8ddc37fc17d89b1",
+            "exists": true,
+            "sha256": "5d338ddebaafad5d1aab96482d125dab3672c0f776977af1c8ddc37fc17d89b1"
+          }
+        ],
+        "packaged_count": 6,
+        "extra_members": []
+      },
+      "sfx": {
+        "count": 0,
+        "files": [],
+        "packaged_count": 0,
+        "extra_members": []
+      }
+    },
+    "project": {
+      "member": "project/soft-click-sunday.wscvn.json",
+      "bytes": 146050,
+      "sha256": "08d9ab6055254285adbc390ab8f6489b48153200ec10e1617d076a0c4a55e59e"
+    },
+    "rom": {
+      "member": "rom/soft-click-sunday.wsc",
+      "bytes": 8388608,
+      "sha256": "dc95468ac60f88b33d4728ea6e980e05e3c724b509551e505616ccb73005ec07",
+      "md5": "0x823ae6a618fd728eb102f7931afc1382"
+    },
+    "review_sheets_report": {
+      "present": true,
+      "member": "reports/review-sheets-report.json",
+      "project_file": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json",
+        "bytes": 146050,
+        "sha256": "08d9ab6055254285adbc390ab8f6489b48153200ec10e1617d076a0c4a55e59e"
+      },
+      "nodes_rendered": 20,
+      "preview_node_ids": [
+        "title",
+        "shop_open",
+        "first_choice",
+        "loose_bin",
+        "paper_list",
+        "glass_case",
+        "pick_or_test",
+        "buy_moonmilk",
+        "buy_petal",
+        "test_starpantry",
+        "rain_walk",
+        "after_counter_choice",
+        "play_cart",
+        "clean_cart",
+        "note_story",
+        "shelf_home",
+        "end_archive",
+        "end_shelf_song",
+        "end_caretaker",
+        "end_next_rain"
+      ],
+      "font": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h",
+        "bytes": 5470,
+        "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
+        "member": "runtime/src/font.h",
+        "packaged_bytes": 5470,
+        "packaged_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+      },
+      "scene_preview_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/scene_preview_sheet.png",
+        "bytes": 195253,
+        "sha256": "75b4ef0cd5c262cc3367a8f28ce3d8f1d333b05262918e67b259b9ee03996e14",
+        "member": "preview/scene_preview_sheet.png",
+        "packaged_bytes": 195253,
+        "packaged_sha256": "75b4ef0cd5c262cc3367a8f28ce3d8f1d333b05262918e67b259b9ee03996e14"
+      },
+      "storyboard_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/storyboard_sheet.png",
+        "bytes": 69734,
+        "sha256": "6d5f8db304885d4bffc060a98ae8cc3b56ac4e162e3b2c8fe9790f9d65ad916c",
+        "member": "preview/storyboard_sheet.png",
+        "packaged_bytes": 69734,
+        "packaged_sha256": "6d5f8db304885d4bffc060a98ae8cc3b56ac4e162e3b2c8fe9790f9d65ad916c"
+      }
+    },
+    "project_report_bindings": {
+      "readiness": {
+        "present": true,
+        "member": "project/soft-click-sunday.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json",
+        "bytes": 146050,
+        "sha256": "08d9ab6055254285adbc390ab8f6489b48153200ec10e1617d076a0c4a55e59e"
+      },
+      "audit": {
+        "present": true,
+        "member": "project/soft-click-sunday.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json",
+        "bytes": 146050,
+        "sha256": "08d9ab6055254285adbc390ab8f6489b48153200ec10e1617d076a0c4a55e59e"
+      }
+    },
+    "audit_rom_binding": {
+      "present": true,
+      "member": "rom/soft-click-sunday.wsc",
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local/soft-click-sunday.wsc",
+      "bytes": 8388608,
+      "sha256": "dc95468ac60f88b33d4728ea6e980e05e3c724b509551e505616ccb73005ec07"
+    },
+    "manifest_artifacts": {
+      "project": {
+        "present": true,
+        "member": "project/soft-click-sunday.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json",
+        "bytes": 146050,
+        "sha256": "08d9ab6055254285adbc390ab8f6489b48153200ec10e1617d076a0c4a55e59e"
+      },
+      "rom": {
+        "present": true,
+        "member": "rom/soft-click-sunday.wsc",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local/soft-click-sunday.wsc",
+        "sha256": "dc95468ac60f88b33d4728ea6e980e05e3c724b509551e505616ccb73005ec07",
+        "md5": "0x823ae6a618fd728eb102f7931afc1382",
+        "checksum": "0xca78"
+      }
+    },
+    "release_summary": {
+      "lines": 43,
+      "expected_lines": 34,
+      "visual_evidence_lines": 8,
+      "has_visual_evidence": true,
+      "missing_expected_lines": []
+    }
+  }
+}

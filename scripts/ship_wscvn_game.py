@@ -1,0 +1,226 @@
+#!/usr/bin/env python3
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import re
+import subprocess
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Callable
+
+
+ROOT = Path(__file__).resolve().parents[1]
+BUILD_SCRIPT = ROOT / "scripts" / "build_wscvn_game.py"
+PACKAGE_SCRIPT = ROOT / "scripts" / "package_wscvn_game.py"
+VERIFY_SCRIPT = ROOT / "scripts" / "verify_wscvn_game_release.py"
+SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
+
+Runner = Callable[[str, list[str], Path], dict[str, Any]]
+
+
+def validate_slug(slug: str) -> str:
+    if not SLUG_RE.fullmatch(slug) or ".." in slug or "/" in slug:
+        raise ValueError(f"Invalid game slug {slug!r}; use lowercase letters, digits, and hyphens")
+    return slug
+
+
+def game_root(root: Path, slug: str) -> Path:
+    return root / "games" / validate_slug(slug)
+
+
+def read_json(path: Path) -> dict[str, Any] | None:
+    if not path.exists():
+        return None
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def sha256(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def write_json(path: Path, payload: dict[str, Any]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+
+
+def report_path(root: Path, slug: str) -> Path:
+    return game_root(root, slug) / "reports" / "ship-report.json"
+
+
+def ship_steps(slug: str, python: str = sys.executable) -> list[tuple[str, list[str]]]:
+    return [
+        ("build", [python, str(BUILD_SCRIPT), slug]),
+        ("package", [python, str(PACKAGE_SCRIPT), slug]),
+        ("verify", [python, str(VERIFY_SCRIPT), slug]),
+    ]
+
+
+def run_command(name: str, cmd: list[str], cwd: Path) -> dict[str, Any]:
+    print("+ " + " ".join(cmd), flush=True)
+    result = subprocess.run(
+        cmd,
+        cwd=str(cwd),
+        text=True,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
+        check=False,
+    )
+    output = result.stdout.strip()
+    if output:
+        print(output[-8000:], flush=True)
+    return {
+        "name": name,
+        "cmd": cmd,
+        "cwd": str(cwd),
+        "returncode": result.returncode,
+        "output_tail": output[-8000:],
+    }
+
+
+def summarize_report(path: Path) -> dict[str, Any]:
+    data = read_json(path)
+    if data is None:
+        return {"path": str(path), "exists": False, "ok": False}
+    return {
+        "path": str(path),
+        "exists": True,
+        "ok": data.get("ok"),
+        "errors": len(data.get("errors") or []),
+        "warnings": len(data.get("warnings") or []),
+    }
+
+
+def collect_report_summaries(root: Path, slug: str) -> dict[str, Any]:
+    reports = game_root(root, slug) / "reports"
+    return {
+        "build": summarize_report(reports / "build-report.json"),
+        "readiness": summarize_report(reports / "game-readiness-report.json"),
+        "smoke": summarize_report(reports / "emulator-smoke-report.json"),
+        "audit": summarize_report(reports / "game-audit-report.json"),
+        "release": summarize_report(reports / "release-report.json"),
+        "release_verify": summarize_report(reports / "release-verify-report.json"),
+    }
+
+
+def zip_info_from_verify(verify: dict[str, Any]) -> dict[str, Any]:
+    facts = verify.get("facts") or {}
+    zip_info = facts.get("zip") or {}
+    if isinstance(zip_info, str):
+        return {"path": zip_info}
+    return zip_info if isinstance(zip_info, dict) else {}
+
+
+def validate_final_reports(root: Path, slug: str) -> tuple[list[str], dict[str, Any]]:
+    errors: list[str] = []
+    game = game_root(root, slug)
+    reports = collect_report_summaries(root, slug)
+    for label, summary in reports.items():
+        if summary.get("ok") is not True:
+            errors.append(f"{label} report is not ok: {summary.get('path')}")
+        if summary.get("errors"):
+            errors.append(f"{label} report has errors: {summary.get('path')}")
+        if summary.get("warnings"):
+            errors.append(f"{label} report has warnings: {summary.get('path')}")
+
+    release = read_json(game / "reports" / "release-report.json") or {}
+    verify = read_json(game / "reports" / "release-verify-report.json") or {}
+    release_zip = (release.get("zip") or {}) if isinstance(release.get("zip"), dict) else {}
+    verify_zip = zip_info_from_verify(verify)
+    release_zip_path = Path(str(release_zip["path"])).expanduser() if release_zip.get("path") else None
+    actual_zip: dict[str, Any] = {
+        "path": str(release_zip_path) if release_zip_path else None,
+        "exists": release_zip_path.exists() if release_zip_path else False,
+        "bytes": release_zip_path.stat().st_size if release_zip_path and release_zip_path.exists() else None,
+        "sha256": sha256(release_zip_path) if release_zip_path and release_zip_path.exists() else None,
+    }
+    if release_zip_path is None:
+        errors.append("release report does not record a zip path")
+    elif not release_zip_path.exists():
+        errors.append(f"release zip is missing: {release_zip_path}")
+    if actual_zip.get("sha256"):
+        if release_zip.get("sha256") != actual_zip["sha256"]:
+            errors.append("release report zip sha256 does not match actual zip")
+        if verify_zip.get("sha256") != actual_zip["sha256"]:
+            errors.append("release verify zip sha256 does not match actual zip")
+    if release_zip.get("path") and verify_zip.get("path"):
+        if Path(str(release_zip["path"])) != Path(str(verify_zip["path"])):
+            errors.append("release verify report does not point at the packaged zip")
+    if release_zip.get("sha256") and verify_zip.get("sha256"):
+        if release_zip["sha256"] != verify_zip["sha256"]:
+            errors.append("release verify zip sha256 does not match release report")
+    return errors, {
+        "reports": reports,
+        "release_zip": release_zip.get("path"),
+        "release_zip_sha256": release_zip.get("sha256"),
+        "actual_zip": actual_zip,
+        "verified_zip": verify_zip.get("path"),
+        "verified_zip_sha256": verify_zip.get("sha256"),
+    }
+
+
+def run_ship(slug: str, *, root: Path = ROOT, report: Path | None = None, runner: Runner = run_command) -> int:
+    slug = validate_slug(slug)
+    game = game_root(root, slug)
+    report = report or report_path(root, slug)
+    commands: list[dict[str, Any]] = []
+    errors: list[str] = []
+    facts: dict[str, Any] = {"slug": slug, "game_root": str(game)}
+
+    if not game.exists():
+        errors.append(f"Game root not found: {game}")
+    if not errors:
+        for name, cmd in ship_steps(slug):
+            result = runner(name, cmd, root)
+            commands.append(result)
+            if result.get("returncode") != 0:
+                errors.append(f"Game ship command failed: {name}")
+                break
+    if not errors:
+        final_errors, final_facts = validate_final_reports(root, slug)
+        errors.extend(final_errors)
+        facts.update(final_facts)
+    else:
+        facts["reports"] = collect_report_summaries(root, slug) if game.exists() else {}
+
+    payload = {
+        "ok": not errors,
+        "schema_version": 1,
+        "generated_at_utc": datetime.now(timezone.utc).isoformat(),
+        "errors": errors,
+        "commands": commands,
+        "facts": facts,
+    }
+    write_json(report, payload)
+    print(f"Game ship report: {report}")
+    if errors:
+        for error in errors:
+            print(f"[x] {error}")
+        return 1
+    print(f"Game ship passed: {slug}")
+    if facts.get("release_zip"):
+        print(f"Release zip: {facts['release_zip']}")
+    return 0
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Build, package, and verify a games/<slug> WSC VN release.")
+    parser.add_argument("slug")
+    parser.add_argument("--report", type=Path)
+    return parser.parse_args()
+
+
+def main() -> int:
+    args = parse_args()
+    try:
+        report = args.report.expanduser().resolve() if args.report else None
+        return run_ship(args.slug, report=report)
+    except Exception as exc:
+        print(f"[x] {exc}")
+        return 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

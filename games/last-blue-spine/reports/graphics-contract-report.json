@@ -1,0 +1,937 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:17:26.331947+00:00",
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "asset_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets",
+    "thresholds": {
+      "screen": [
+        224,
+        144
+      ],
+      "character_max": [
+        96,
+        128
+      ],
+      "background_visible_colors_max": 16,
+      "character_visible_colors_max": 15,
+      "character_visible_colors_min": 6,
+      "character_tiles_max": 192,
+      "background_tiles_max": 511,
+      "alpha_coverage": [
+        0.2,
+        0.75
+      ],
+      "visible_above_textbox": [
+        0.52,
+        0.92
+      ],
+      "character_luma_stddev_min": 24.0,
+      "face_detail_box": [
+        28,
+        36,
+        68,
+        72
+      ],
+      "face_visible_colors_min": 4,
+      "face_luma_stddev_min": 18.0,
+      "animation_frames": [
+        "neutral",
+        "talk",
+        "blink"
+      ],
+      "hardware_char_anims": [
+        "blink",
+        "talking",
+        "talk-blink"
+      ],
+      "min_talk_frame_pixel_delta": 18,
+      "min_blink_frame_pixel_delta": 18,
+      "min_talk_face_pixel_delta": 18,
+      "min_blink_face_pixel_delta": 18,
+      "max_animation_alpha_changed": 0,
+      "max_animation_bbox_area": 1200,
+      "max_frame_center_drift": 0.04,
+      "max_frame_scale_drift": 0.08,
+      "min_scene_sprite_bg_luma_delta": 50.0,
+      "max_scene_bg_detail_under_sprite": 62.0
+    },
+    "backgrounds": {
+      "backgrounds/shelf_room.png": {
+        "kind": "background",
+        "size": [
+          224,
+          144
+        ],
+        "tiles": 504,
+        "visible_colors": 13,
+        "wsc_12bit_snapped": true,
+        "textbox_zone_luma": 35.57,
+        "sha256": "4a4bff8055d094da4ddc85c18fef02a1b1f11d1c0e32ccb5df7d842b67fb4638"
+      },
+      "backgrounds/station_swap.png": {
+        "kind": "background",
+        "size": [
+          224,
+          144
+        ],
+        "tiles": 504,
+        "visible_colors": 14,
+        "wsc_12bit_snapped": true,
+        "textbox_zone_luma": 24.87,
+        "sha256": "823e97c51ad7df1297650b21d075077a4282f7e5462ef33d165745abac8894d8"
+      },
+      "backgrounds/test_counter.png": {
+        "kind": "background",
+        "size": [
+          224,
+          144
+        ],
+        "tiles": 504,
+        "visible_colors": 13,
+        "wsc_12bit_snapped": true,
+        "textbox_zone_luma": 22.5,
+        "sha256": "10c1cf64d4f480886bf0496ea9b334ed1bed55e31bdd496226a1d0d55645b600"
+      }
+    },
+    "characters": {
+      "characters/aya_blink.png": {
+        "kind": "character",
+        "size": [
+          96,
+          128
+        ],
+        "tiles": 192,
+        "visible_colors": 13,
+        "wsc_12bit_snapped": true,
+        "bbox": [
+          8,
+          7,
+          88,
+          128
+        ],
+        "alpha_coverage": 0.5688,
+        "binary_alpha": true,
+        "visible_above_runtime_textbox": 0.616,
+        "darkest_visible_luma": 0.0,
+        "visible_luma_stddev": 67.75,
+        "face_detail": {
+          "box": [
+            28,
+            36,
+            68,
+            72
+          ],
+          "visible_colors": 13,
+          "luma_stddev": 85.24
+        },
+        "green_fringe_pixels": 0,
+        "alpha_components": {
+          "component_count": 4,
+          "largest_component_pixels": 6946,
+          "largest_component_share": 0.9937,
+          "tiny_component_count": 2
+        },
+        "sha256": "15253561d5c397b7dc6061e06cc08e7fba270ad800f911de617e4bc0c8de8fa3"
+      },
+      "characters/aya_neutral.png": {
+        "kind": "character",
+        "size": [
+          96,
+          128
+        ],
+        "tiles": 192,
+        "visible_colors": 13,
+        "wsc_12bit_snapped": true,
+        "bbox": [
+          8,
+          7,
+          88,
+          128
+        ],
+        "alpha_coverage": 0.5688,
+        "binary_alpha": true,
+        "visible_above_runtime_textbox": 0.616,
+        "darkest_visible_luma": 0.0,
+        "visible_luma_stddev": 67.03,
+        "face_detail": {
+          "box": [
+            28,
+            36,
+            68,
+            72
+          ],
+          "visible_colors": 13,
+          "luma_stddev": 83.12
+        },
+        "green_fringe_pixels": 0,
+        "alpha_components": {
+          "component_count": 4,
+          "largest_component_pixels": 6946,
+          "largest_component_share": 0.9937,
+          "tiny_component_count": 2
+        },
+        "sha256": "45c5ff2e9e6ac1514eb12e09408b7e78970a29bb0bcb398979fa82f96dd5d6bc"
+      },
+      "characters/aya_talk.png": {
+        "kind": "character",
+        "size": [
+          96,
+          128
+        ],
+        "tiles": 192,
+        "visible_colors": 13,
+        "wsc_12bit_snapped": true,
+        "bbox": [
+          8,
+          7,
+          88,
+          128
+        ],
+        "alpha_coverage": 0.5688,
+        "binary_alpha": true,
+        "visible_above_runtime_textbox": 0.616,
+        "darkest_visible_luma": 0.0,
+        "visible_luma_stddev": 66.46,
+        "face_detail": {
+          "box": [
+            28,
+            36,
+            68,
+            72
+          ],
+          "visible_colors": 13,
+          "luma_stddev": 83.21
+        },
+        "green_fringe_pixels": 0,
+        "alpha_components": {
+          "component_count": 4,
+          "largest_component_pixels": 6946,
+          "largest_component_share": 0.9937,
+          "tiny_component_count": 2
+        },
+        "sha256": "4041586d2a1d83e4f164024e539be867b8bd05911b5e52d384341653b40c645e"
+      },
+      "characters/ren_blink.png": {
+        "kind": "character",
+        "size": [
+          96,
+          128
+        ],
+        "tiles": 192,
+        "visible_colors": 14,
+        "wsc_12bit_snapped": true,
+        "bbox": [
+          7,
+          6,
+          89,
+          125
+        ],
+        "alpha_coverage": 0.5888,
+        "binary_alpha": true,
+        "visible_above_runtime_textbox": 0.6289,
+        "darkest_visible_luma": 0.0,
+        "visible_luma_stddev": 63.53,
+        "face_detail": {
+          "box": [
+            28,
+            36,
+            68,
+            72
+          ],
+          "visible_colors": 14,
+          "luma_stddev": 58.24
+        },
+        "green_fringe_pixels": 0,
+        "alpha_components": {
+          "component_count": 1,
+          "largest_component_pixels": 7235,
+          "largest_component_share": 1.0,
+          "tiny_component_count": 0
+        },
+        "sha256": "dd275c6ff3777b182cf488d3951453b30e4edeffb36cacf7d91b6c549034d040"
+      },
+      "characters/ren_neutral.png": {
+        "kind": "character",
+        "size": [
+          96,
+          128
+        ],
+        "tiles": 192,
+        "visible_colors": 14,
+        "wsc_12bit_snapped": true,
+        "bbox": [
+          7,
+          6,
+          89,
+          125
+        ],
+        "alpha_coverage": 0.5888,
+        "binary_alpha": true,
+        "visible_above_runtime_textbox": 0.6289,
+        "darkest_visible_luma": 0.0,
+        "visible_luma_stddev": 63.25,
+        "face_detail": {
+          "box": [
+            28,
+            36,
+            68,
+            72
+          ],
+          "visible_colors": 14,
+          "luma_stddev": 57.15
+        },
+        "green_fringe_pixels": 0,
+        "alpha_components": {
+          "component_count": 1,
+          "largest_component_pixels": 7235,
+          "largest_component_share": 1.0,
+          "tiny_component_count": 0
+        },
+        "sha256": "72d3787fee90caabf5a9d15dc71101e2cf0ad7131522a78c3dc2b9879c11d987"
+      },
+      "characters/ren_talk.png": {
+        "kind": "character",
+        "size": [
+          96,
+          128
+        ],
+        "tiles": 192,
+        "visible_colors": 14,
+        "wsc_12bit_snapped": true,
+        "bbox": [
+          7,
+          6,
+          89,
+          125
+        ],
+        "alpha_coverage": 0.5888,
+        "binary_alpha": true,
+        "visible_above_runtime_textbox": 0.6289,
+        "darkest_visible_luma": 0.0,
+        "visible_luma_stddev": 63.46,
+        "face_detail": {
+          "box": [
+            28,
+            36,
+            68,
+            72
+          ],
+          "visible_colors": 14,
+          "luma_stddev": 58.07
+        },
+        "green_fringe_pixels": 0,
+        "alpha_components": {
+          "component_count": 1,
+          "largest_component_pixels": 7235,
+          "largest_component_share": 1.0,
+          "tiny_component_count": 0
+        },
+        "sha256": "4ce1e91e31b79da21e319bc71c0dae2dc78c68f343306fe783a4855f7ceaeaae"
+      }
+    },
+    "sprite_families": {
+      "aya": {
+        "body": "aya",
+        "frames_present": [
+          "blink",
+          "neutral",
+          "talk"
+        ],
+        "missing_frames": [],
+        "unexpected_frames": [],
+        "frames": {
+          "neutral": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/characters/aya_neutral.png",
+            "alpha_bbox": {
+              "bbox": [
+                8,
+                7,
+                88,
+                128
+              ],
+              "bbox_center_norm": [
+                0.5,
+                0.5273
+              ],
+              "bbox_size_norm": [
+                0.8333,
+                0.9453
+              ],
+              "bbox_area_ratio": 0.7878
+            }
+          },
+          "talk": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/characters/aya_talk.png",
+            "alpha_bbox": {
+              "bbox": [
+                8,
+                7,
+                88,
+                128
+              ],
+              "bbox_center_norm": [
+                0.5,
+                0.5273
+              ],
+              "bbox_size_norm": [
+                0.8333,
+                0.9453
+              ],
+              "bbox_area_ratio": 0.7878
+            },
+            "alpha_center_drift": 0.0,
+            "alpha_scale_drift": 0.0,
+            "delta_from_neutral": {
+              "changed_pixels": 308,
+              "alpha_changed_pixels": 0,
+              "changed_bbox": [
+                38,
+                56,
+                59,
+                72
+              ],
+              "changed_bbox_area": 336
+            },
+            "face_delta_from_neutral": {
+              "changed_pixels": 308,
+              "alpha_changed_pixels": 0,
+              "changed_bbox": [
+                10,
+                20,
+                31,
+                36
+              ],
+              "changed_bbox_area": 336
+            }
+          },
+          "blink": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/characters/aya_blink.png",
+            "alpha_bbox": {
+              "bbox": [
+                8,
+                7,
+                88,
+                128
+              ],
+              "bbox_center_norm": [
+                0.5,
+                0.5273
+              ],
+              "bbox_size_norm": [
+                0.8333,
+                0.9453
+              ],
+              "bbox_area_ratio": 0.7878
+            },
+            "alpha_center_drift": 0.0,
+            "alpha_scale_drift": 0.0,
+            "delta_from_neutral": {
+              "changed_pixels": 322,
+              "alpha_changed_pixels": 0,
+              "changed_bbox": [
+                28,
+                38,
+                61,
+                53
+              ],
+              "changed_bbox_area": 495
+            },
+            "face_delta_from_neutral": {
+              "changed_pixels": 322,
+              "alpha_changed_pixels": 0,
+              "changed_bbox": [
+                0,
+                2,
+                33,
+                17
+              ],
+              "changed_bbox_area": 495
+            }
+          }
+        }
+      },
+      "ren": {
+        "body": "ren",
+        "frames_present": [
+          "blink",
+          "neutral",
+          "talk"
+        ],
+        "missing_frames": [],
+        "unexpected_frames": [],
+        "frames": {
+          "neutral": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/characters/ren_neutral.png",
+            "alpha_bbox": {
+              "bbox": [
+                7,
+                6,
+                89,
+                125
+              ],
+              "bbox_center_norm": [
+                0.5,
+                0.5117
+              ],
+              "bbox_size_norm": [
+                0.8542,
+                0.9297
+              ],
+              "bbox_area_ratio": 0.7941
+            }
+          },
+          "talk": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/characters/ren_talk.png",
+            "alpha_bbox": {
+              "bbox": [
+                7,
+                6,
+                89,
+                125
+              ],
+              "bbox_center_norm": [
+                0.5,
+                0.5117
+              ],
+              "bbox_size_norm": [
+                0.8542,
+                0.9297
+              ],
+              "bbox_area_ratio": 0.7941
+            },
+            "alpha_center_drift": 0.0,
+            "alpha_scale_drift": 0.0,
+            "delta_from_neutral": {
+              "changed_pixels": 216,
+              "alpha_changed_pixels": 0,
+              "changed_bbox": [
+                38,
+                56,
+                59,
+                72
+              ],
+              "changed_bbox_area": 336
+            },
+            "face_delta_from_neutral": {
+              "changed_pixels": 216,
+              "alpha_changed_pixels": 0,
+              "changed_bbox": [
+                10,
+                20,
+                31,
+                36
+              ],
+              "changed_bbox_area": 336
+            }
+          },
+          "blink": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/characters/ren_blink.png",
+            "alpha_bbox": {
+              "bbox": [
+                7,
+                6,
+                89,
+                125
+              ],
+              "bbox_center_norm": [
+                0.5,
+                0.5117
+              ],
+              "bbox_size_norm": [
+                0.8542,
+                0.9297
+              ],
+              "bbox_area_ratio": 0.7941
+            },
+            "alpha_center_drift": 0.0,
+            "alpha_scale_drift": 0.0,
+            "delta_from_neutral": {
+              "changed_pixels": 193,
+              "alpha_changed_pixels": 0,
+              "changed_bbox": [
+                28,
+                38,
+                45,
+                53
+              ],
+              "changed_bbox_area": 255
+            },
+            "face_delta_from_neutral": {
+              "changed_pixels": 193,
+              "alpha_changed_pixels": 0,
+              "changed_bbox": [
+                0,
+                2,
+                17,
+                17
+              ],
+              "changed_bbox_area": 255
+            }
+          }
+        }
+      }
+    },
+    "sprite_approvals": {
+      "audition_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/auditions",
+      "approval_count": 0,
+      "covered_output_count": 0,
+      "covered_outputs": {},
+      "missing_outputs": [],
+      "skipped": true,
+      "skip_reason": "auditions directory is missing and missing provenance is allowed"
+    },
+    "project": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/projects/last-blue-spine.wscvn.json",
+      "ok": true,
+      "assets": {
+        "background_asset_count": 3,
+        "character_asset_count": 6,
+        "backgrounds": {
+          "bg_shelf_room": {
+            "origName": "shelf_room.png",
+            "rel_path": "backgrounds/shelf_room.png",
+            "exists": true
+          },
+          "bg_station_swap": {
+            "origName": "station_swap.png",
+            "rel_path": "backgrounds/station_swap.png",
+            "exists": true
+          },
+          "bg_test_counter": {
+            "origName": "test_counter.png",
+            "rel_path": "backgrounds/test_counter.png",
+            "exists": true
+          }
+        },
+        "characters": {
+          "char_aya_blink": {
+            "origName": "aya_blink.png",
+            "rel_path": "characters/aya_blink.png",
+            "exists": true
+          },
+          "char_aya_neutral": {
+            "origName": "aya_neutral.png",
+            "rel_path": "characters/aya_neutral.png",
+            "exists": true
+          },
+          "char_aya_talk": {
+            "origName": "aya_talk.png",
+            "rel_path": "characters/aya_talk.png",
+            "exists": true
+          },
+          "char_ren_blink": {
+            "origName": "ren_blink.png",
+            "rel_path": "characters/ren_blink.png",
+            "exists": true
+          },
+          "char_ren_neutral": {
+            "origName": "ren_neutral.png",
+            "rel_path": "characters/ren_neutral.png",
+            "exists": true
+          },
+          "char_ren_talk": {
+            "origName": "ren_talk.png",
+            "rel_path": "characters/ren_talk.png",
+            "exists": true
+          }
+        }
+      },
+      "scene_wiring": {
+        "scene_count": 12,
+        "animated_scene_count": 12,
+        "character_reference_count": 36,
+        "background_reference_count": 12,
+        "scene_visual_count": 12,
+        "scenes": [
+          {
+            "id": "market_open",
+            "bgImageId": "bg_station_swap",
+            "charId": "char_ren_neutral",
+            "char2Id": "char_ren_talk",
+            "char3Id": "char_ren_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "ren",
+            "expected_char2Id": "char_ren_talk",
+            "expected_char3Id": "char_ren_blink",
+            "position": "left",
+            "sampled_visible_pixels": 4550,
+            "sprite_bg_luma_delta": 80.36,
+            "background_detail_under_sprite": 31.39
+          },
+          {
+            "id": "faded_loose",
+            "bgImageId": "bg_station_swap",
+            "charId": "char_aya_neutral",
+            "char2Id": "char_aya_talk",
+            "char3Id": "char_aya_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "aya",
+            "expected_char2Id": "char_aya_talk",
+            "expected_char3Id": "char_aya_blink",
+            "position": "right",
+            "sampled_visible_pixels": 4306,
+            "sprite_bg_luma_delta": 75.7,
+            "background_detail_under_sprite": 39.71
+          },
+          {
+            "id": "near_mint_box",
+            "bgImageId": "bg_station_swap",
+            "charId": "char_ren_neutral",
+            "char2Id": "char_ren_talk",
+            "char3Id": "char_ren_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "ren",
+            "expected_char2Id": "char_ren_talk",
+            "expected_char3Id": "char_ren_blink",
+            "position": "left",
+            "sampled_visible_pixels": 4550,
+            "sprite_bg_luma_delta": 80.36,
+            "background_detail_under_sprite": 31.39
+          },
+          {
+            "id": "manual_pouch",
+            "bgImageId": "bg_station_swap",
+            "charId": "char_aya_neutral",
+            "char2Id": "char_aya_talk",
+            "char3Id": "char_aya_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "aya",
+            "expected_char2Id": "char_aya_talk",
+            "expected_char3Id": "char_aya_blink",
+            "position": "right",
+            "sampled_visible_pixels": 4306,
+            "sprite_bg_luma_delta": 75.7,
+            "background_detail_under_sprite": 39.71
+          },
+          {
+            "id": "test_counter",
+            "bgImageId": "bg_test_counter",
+            "charId": "char_ren_neutral",
+            "char2Id": "char_ren_talk",
+            "char3Id": "char_ren_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "ren",
+            "expected_char2Id": "char_ren_talk",
+            "expected_char3Id": "char_ren_blink",
+            "position": "left",
+            "sampled_visible_pixels": 4550,
+            "sprite_bg_luma_delta": 84.39,
+            "background_detail_under_sprite": 25.74
+          },
+          {
+            "id": "clean_boot",
+            "bgImageId": "bg_test_counter",
+            "charId": "char_aya_neutral",
+            "char2Id": "char_aya_talk",
+            "char3Id": "char_aya_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "aya",
+            "expected_char2Id": "char_aya_talk",
+            "expected_char3Id": "char_aya_blink",
+            "position": "right",
+            "sampled_visible_pixels": 4306,
+            "sprite_bg_luma_delta": 67.48,
+            "background_detail_under_sprite": 15.93
+          },
+          {
+            "id": "owner_save",
+            "bgImageId": "bg_test_counter",
+            "charId": "char_ren_neutral",
+            "char2Id": "char_ren_talk",
+            "char3Id": "char_ren_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "ren",
+            "expected_char2Id": "char_ren_talk",
+            "expected_char3Id": "char_ren_blink",
+            "position": "left",
+            "sampled_visible_pixels": 4550,
+            "sprite_bg_luma_delta": 84.39,
+            "background_detail_under_sprite": 25.74
+          },
+          {
+            "id": "fair_trade",
+            "bgImageId": "bg_test_counter",
+            "charId": "char_aya_neutral",
+            "char2Id": "char_aya_talk",
+            "char3Id": "char_aya_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "aya",
+            "expected_char2Id": "char_aya_talk",
+            "expected_char3Id": "char_aya_blink",
+            "position": "right",
+            "sampled_visible_pixels": 4306,
+            "sprite_bg_luma_delta": 67.48,
+            "background_detail_under_sprite": 15.93
+          },
+          {
+            "id": "shelf_home",
+            "bgImageId": "bg_shelf_room",
+            "charId": "char_aya_neutral",
+            "char2Id": "char_aya_talk",
+            "char3Id": "char_aya_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "aya",
+            "expected_char2Id": "char_aya_talk",
+            "expected_char3Id": "char_aya_blink",
+            "position": "right",
+            "sampled_visible_pixels": 4306,
+            "sprite_bg_luma_delta": 63.92,
+            "background_detail_under_sprite": 16.86
+          },
+          {
+            "id": "end_next_owner",
+            "bgImageId": "bg_shelf_room",
+            "charId": "char_aya_neutral",
+            "char2Id": "char_aya_talk",
+            "char3Id": "char_aya_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "aya",
+            "expected_char2Id": "char_aya_talk",
+            "expected_char3Id": "char_aya_blink",
+            "position": "right",
+            "sampled_visible_pixels": 4306,
+            "sprite_bg_luma_delta": 63.92,
+            "background_detail_under_sprite": 16.86
+          },
+          {
+            "id": "end_fair_shelf",
+            "bgImageId": "bg_shelf_room",
+            "charId": "char_ren_neutral",
+            "char2Id": "char_ren_talk",
+            "char3Id": "char_ren_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "ren",
+            "expected_char2Id": "char_ren_talk",
+            "expected_char3Id": "char_ren_blink",
+            "position": "left",
+            "sampled_visible_pixels": 4550,
+            "sprite_bg_luma_delta": 83.06,
+            "background_detail_under_sprite": 26.07
+          },
+          {
+            "id": "end_blue_chime",
+            "bgImageId": "bg_shelf_room",
+            "charId": "char_ren_neutral",
+            "char2Id": "char_ren_talk",
+            "char3Id": "char_ren_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "ren",
+            "expected_char2Id": "char_ren_talk",
+            "expected_char3Id": "char_ren_blink",
+            "position": "left",
+            "sampled_visible_pixels": 4550,
+            "sprite_bg_luma_delta": 83.06,
+            "background_detail_under_sprite": 26.07
+          }
+        ],
+        "lowest_sprite_bg_contrast": [
+          {
+            "id": "end_next_owner",
+            "background": "bg_shelf_room",
+            "character": "char_aya_neutral",
+            "position": "right",
+            "sprite_bg_luma_delta": 63.92
+          },
+          {
+            "id": "shelf_home",
+            "background": "bg_shelf_room",
+            "character": "char_aya_neutral",
+            "position": "right",
+            "sprite_bg_luma_delta": 63.92
+          },
+          {
+            "id": "clean_boot",
+            "background": "bg_test_counter",
+            "character": "char_aya_neutral",
+            "position": "right",
+            "sprite_bg_luma_delta": 67.48
+          },
+          {
+            "id": "fair_trade",
+            "background": "bg_test_counter",
+            "character": "char_aya_neutral",
+            "position": "right",
+            "sprite_bg_luma_delta": 67.48
+          },
+          {
+            "id": "faded_loose",
+            "background": "bg_station_swap",
+            "character": "char_aya_neutral",
+            "position": "right",
+            "sprite_bg_luma_delta": 75.7
+          }
+        ],
+        "busiest_sprite_lanes": [
+          {
+            "id": "faded_loose",
+            "background": "bg_station_swap",
+            "character": "char_aya_neutral",
+            "position": "right",
+            "background_detail_under_sprite": 39.71
+          },
+          {
+            "id": "manual_pouch",
+            "background": "bg_station_swap",
+            "character": "char_aya_neutral",
+            "position": "right",
+            "background_detail_under_sprite": 39.71
+          },
+          {
+            "id": "market_open",
+            "background": "bg_station_swap",
+            "character": "char_ren_neutral",
+            "position": "left",
+            "background_detail_under_sprite": 31.39
+          },
+          {
+            "id": "near_mint_box",
+            "background": "bg_station_swap",
+            "character": "char_ren_neutral",
+            "position": "left",
+            "background_detail_under_sprite": 31.39
+          },
+          {
+            "id": "end_blue_chime",
+            "background": "bg_shelf_room",
+            "character": "char_ren_neutral",
+            "position": "left",
+            "background_detail_under_sprite": 26.07
+          }
+        ]
+      }
+    },
+    "counts": {
+      "backgrounds": 3,
+      "characters": 6,
+      "sprite_families": 2,
+      "sprite_approval_outputs": 0,
+      "provenance_outputs": 0
+    }
+  }
+}

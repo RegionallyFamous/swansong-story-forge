@@ -1,0 +1,372 @@
+{
+  "ok": true,
+  "errors": [],
+  "facts": {
+    "mode": "normal",
+    "zip": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260710T191759Z-6c2dae651cb1.zip",
+      "bytes": 241212,
+      "sha256": "bfa1778053ac5c19e961281934618747f61ebbf272d7acb67b34a62add5420e8"
+    },
+    "entries": 32,
+    "members": 32,
+    "duplicate_members": [],
+    "unsafe_members": [],
+    "manifest": {
+      "schema_version": 1,
+      "slug": "swan-case-club",
+      "title": "Swan Case Club",
+      "files": 31,
+      "runtime_inputs": 6,
+      "emulator_screenshot": false
+    },
+    "package_sources": {
+      "readme": {
+        "member": "docs/README.md",
+        "exists": true,
+        "bytes": 1678,
+        "sha256": "25d06e2d23089635bbe8a0fa0f66045beb5f705907ff38d786a29ccdf8f2ea04"
+      },
+      "asset_builder": {
+        "member": "source/build_swan_case_club.py",
+        "exists": true,
+        "bytes": 38248,
+        "sha256": "66e76fbf50fc6be711623798fd5d3ca9bd5adee7a2263d7328ec084530af36d3"
+      },
+      "qa_report": {
+        "member": "reports/swan-case-club-qa-report.json",
+        "exists": true,
+        "bytes": 2471,
+        "sha256": "ba852df052d723b2acd6cf3ca4a9a8c7112ff60a0d2200039ab7ae331b8ba180"
+      }
+    },
+    "runtime_inputs": {
+      "present": true,
+      "expected_count": 6,
+      "files": [
+        {
+          "member": "runtime/src/main.c",
+          "exists": true,
+          "bytes": 87870,
+          "sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a",
+          "manifest_bytes": 87870,
+          "manifest_sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a"
+        },
+        {
+          "member": "runtime/src/game_types.h",
+          "exists": true,
+          "bytes": 6635,
+          "sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b",
+          "manifest_bytes": 6635,
+          "manifest_sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b"
+        },
+        {
+          "member": "runtime/src/font.h",
+          "exists": true,
+          "bytes": 5470,
+          "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
+          "manifest_bytes": 5470,
+          "manifest_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+        },
+        {
+          "member": "runtime/tools/convert_json.py",
+          "exists": true,
+          "bytes": 88024,
+          "sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb",
+          "manifest_bytes": 88024,
+          "manifest_sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb"
+        },
+        {
+          "member": "runtime/Makefile",
+          "exists": true,
+          "bytes": 3590,
+          "sha256": "e0f41fd8922c00e79ef5ba123fb44cb423060cb80f0bed1c0d11c72068ee6fcd",
+          "manifest_bytes": 3590,
+          "manifest_sha256": "e0f41fd8922c00e79ef5ba123fb44cb423060cb80f0bed1c0d11c72068ee6fcd"
+        },
+        {
+          "member": "runtime/wfconfig.toml",
+          "exists": true,
+          "bytes": 169,
+          "sha256": "c0aaecc791cee419c8141f203f50a712fc3021bc869f77fa818218b78a175c78",
+          "manifest_bytes": 169,
+          "manifest_sha256": "c0aaecc791cee419c8141f203f50a712fc3021bc869f77fa818218b78a175c78"
+        }
+      ],
+      "count": 6,
+      "missing": [],
+      "extra": [],
+      "duplicates": []
+    },
+    "current_workspace": {
+      "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club",
+      "checked": 31,
+      "missing": [],
+      "mismatches": [],
+      "stable_report_diffs": [],
+      "unmapped": [],
+      "extra_current": []
+    },
+    "reports": {
+      "build": true,
+      "smoke": true,
+      "readiness": true,
+      "audit": true,
+      "review_sheets": true
+    },
+    "smoke_verification": {
+      "result_scope": "boot-and-checksum",
+      "boot": {
+        "performed": true,
+        "passed": true,
+        "method": "headless-mednafen-startup-metadata",
+        "pixels_observed": false
+      },
+      "checksum": {
+        "performed": true,
+        "passed": true,
+        "method": "mednafen-recorded-vs-real-checksum"
+      },
+      "visual": {
+        "performed": false,
+        "passed": null,
+        "status": "not-performed",
+        "pixels_observed": false,
+        "proof_bound": false,
+        "screenshot": null
+      },
+      "proof_bound": false
+    },
+    "readiness_assets": {
+      "contact_sheet": {
+        "member": "preview/contact_sheet.png",
+        "expected_sha256": "e551094ca9b412e867e79ebd24eccb176959f5d3c5de704b93757ed38706a66e",
+        "exists": true,
+        "sha256": "e551094ca9b412e867e79ebd24eccb176959f5d3c5de704b93757ed38706a66e"
+      },
+      "review_sheets": {
+        "scene_preview_sheet": {
+          "member": "preview/scene_preview_sheet.png",
+          "expected_sha256": "804370e54e7661d480d834786dc772e10acd7973faa8800ac8236809d6708bc7",
+          "exists": true,
+          "sha256": "804370e54e7661d480d834786dc772e10acd7973faa8800ac8236809d6708bc7"
+        },
+        "storyboard_sheet": {
+          "member": "preview/storyboard_sheet.png",
+          "expected_sha256": "e209f63484feb9d1d70fc8fd6fbfe81f799798c31d2c3f321efa17324f280d68",
+          "exists": true,
+          "sha256": "e209f63484feb9d1d70fc8fd6fbfe81f799798c31d2c3f321efa17324f280d68"
+        }
+      },
+      "sources": [
+        {
+          "member": "assets/sources/backgrounds_source.png",
+          "expected_sha256": "8618cf6a70c0fe2a330e66b16ee0ab4c16a5d14d87e55a87f25dcf915eb86852",
+          "exists": true,
+          "sha256": "8618cf6a70c0fe2a330e66b16ee0ab4c16a5d14d87e55a87f25dcf915eb86852"
+        },
+        {
+          "member": "assets/sources/characters_source.png",
+          "expected_sha256": "4e0a10e5debbbb742601f6004c0b63dfe33df34eafb89597f2e9ddf9ad029957",
+          "exists": true,
+          "sha256": "4e0a10e5debbbb742601f6004c0b63dfe33df34eafb89597f2e9ddf9ad029957"
+        }
+      ],
+      "extra_sources": [],
+      "review_sheets_report": {
+        "member": "reports/review-sheets-report.json",
+        "expected_sha256": "034ce3fa2d9f402986f105bf20c0ebf7c03fda291edbcc0de2ffc542549cd76e",
+        "exists": true,
+        "sha256": "034ce3fa2d9f402986f105bf20c0ebf7c03fda291edbcc0de2ffc542549cd76e"
+      },
+      "packaged_source_count": 2,
+      "backgrounds": {
+        "count": 3,
+        "files": [
+          {
+            "member": "assets/backgrounds/market_stall.png",
+            "expected_sha256": "ef03ae2001b8a059abe7f5857d5ef1a47ccb87785bd79a8498328e5ec714b66c",
+            "exists": true,
+            "sha256": "ef03ae2001b8a059abe7f5857d5ef1a47ccb87785bd79a8498328e5ec714b66c"
+          },
+          {
+            "member": "assets/backgrounds/rooftop_swap.png",
+            "expected_sha256": "b916eb8c8891619c5bdd892cc1980561f3db2052fb757cc7d2a305d106994b94",
+            "exists": true,
+            "sha256": "b916eb8c8891619c5bdd892cc1980561f3db2052fb757cc7d2a305d106994b94"
+          },
+          {
+            "member": "assets/backgrounds/tram_shelf.png",
+            "expected_sha256": "95622ce2751389c2d6b4c76219952a320cd6a262f6f5776b69028997e782a08d",
+            "exists": true,
+            "sha256": "95622ce2751389c2d6b4c76219952a320cd6a262f6f5776b69028997e782a08d"
+          }
+        ],
+        "packaged_count": 3,
+        "extra_members": []
+      },
+      "characters": {
+        "count": 6,
+        "files": [
+          {
+            "member": "assets/characters/mina_blink.png",
+            "expected_sha256": "e59ab3b830464da47f9e4c5afcbc455fb5e91c8458e157e758cd0ff9fe85d990",
+            "exists": true,
+            "sha256": "e59ab3b830464da47f9e4c5afcbc455fb5e91c8458e157e758cd0ff9fe85d990"
+          },
+          {
+            "member": "assets/characters/mina_neutral.png",
+            "expected_sha256": "99d4ea98c57b1d400d23c885b5eaef94e7dcfa79019c1f5486405a01d461f849",
+            "exists": true,
+            "sha256": "99d4ea98c57b1d400d23c885b5eaef94e7dcfa79019c1f5486405a01d461f849"
+          },
+          {
+            "member": "assets/characters/mina_talk.png",
+            "expected_sha256": "326f89c16834040e41741022a79e43a018203daad99dbbbaadd320d231bcc4e2",
+            "exists": true,
+            "sha256": "326f89c16834040e41741022a79e43a018203daad99dbbbaadd320d231bcc4e2"
+          },
+          {
+            "member": "assets/characters/ren_blink.png",
+            "expected_sha256": "bf2924da9b5739519f4b0e2419bdc70377e1bee08823ce5fe5574cf7cb9cb88a",
+            "exists": true,
+            "sha256": "bf2924da9b5739519f4b0e2419bdc70377e1bee08823ce5fe5574cf7cb9cb88a"
+          },
+          {
+            "member": "assets/characters/ren_neutral.png",
+            "expected_sha256": "59916d7778fc52565a693737fcbc76937dff5977306f3a4d414b991a03f85299",
+            "exists": true,
+            "sha256": "59916d7778fc52565a693737fcbc76937dff5977306f3a4d414b991a03f85299"
+          },
+          {
+            "member": "assets/characters/ren_talk.png",
+            "expected_sha256": "b0c39f97cace55e947f8ea502ecd1c0eb6a0c967efaa0f37884e5577bcbb3a2d",
+            "exists": true,
+            "sha256": "b0c39f97cace55e947f8ea502ecd1c0eb6a0c967efaa0f37884e5577bcbb3a2d"
+          }
+        ],
+        "packaged_count": 6,
+        "extra_members": []
+      },
+      "sfx": {
+        "count": 0,
+        "files": [],
+        "packaged_count": 0,
+        "extra_members": []
+      }
+    },
+    "project": {
+      "member": "project/swan-case-club.wscvn.json",
+      "bytes": 52287,
+      "sha256": "5b0e681c5bbb816be432a9cb069571ec04c3818fc70804a7e38b0dc74a06c667"
+    },
+    "rom": {
+      "member": "rom/swan-case-club.wsc",
+      "bytes": 8388608,
+      "sha256": "6c2dae651cb122ead961393223203becd11d6b421143cd39f5529b25fd0b7979",
+      "md5": "0x74c3b5b543b3a04e271504c1e4ca50af"
+    },
+    "review_sheets_report": {
+      "present": true,
+      "member": "reports/review-sheets-report.json",
+      "project_file": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/projects/swan-case-club.wscvn.json",
+        "bytes": 52287,
+        "sha256": "5b0e681c5bbb816be432a9cb069571ec04c3818fc70804a7e38b0dc74a06c667"
+      },
+      "nodes_rendered": 19,
+      "preview_node_ids": [
+        "title",
+        "case_opens",
+        "club_rule",
+        "grail_card",
+        "grail_price",
+        "choice_inspect",
+        "inspect_contacts",
+        "check_price",
+        "ask_story",
+        "catalog_card",
+        "tram_test",
+        "save_file",
+        "choice_save",
+        "preserve_save",
+        "trade_double",
+        "copy_notes",
+        "rooftop_archive",
+        "rooftop_trade",
+        "rooftop_notes"
+      ],
+      "font": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h",
+        "bytes": 5470,
+        "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
+        "member": "runtime/src/font.h",
+        "packaged_bytes": 5470,
+        "packaged_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+      },
+      "scene_preview_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/scene_preview_sheet.png",
+        "bytes": 52603,
+        "sha256": "804370e54e7661d480d834786dc772e10acd7973faa8800ac8236809d6708bc7",
+        "member": "preview/scene_preview_sheet.png",
+        "packaged_bytes": 52603,
+        "packaged_sha256": "804370e54e7661d480d834786dc772e10acd7973faa8800ac8236809d6708bc7"
+      },
+      "storyboard_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/storyboard_sheet.png",
+        "bytes": 26485,
+        "sha256": "e209f63484feb9d1d70fc8fd6fbfe81f799798c31d2c3f321efa17324f280d68",
+        "member": "preview/storyboard_sheet.png",
+        "packaged_bytes": 26485,
+        "packaged_sha256": "e209f63484feb9d1d70fc8fd6fbfe81f799798c31d2c3f321efa17324f280d68"
+      }
+    },
+    "project_report_bindings": {
+      "readiness": {
+        "present": true,
+        "member": "project/swan-case-club.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/projects/swan-case-club.wscvn.json",
+        "bytes": 52287,
+        "sha256": "5b0e681c5bbb816be432a9cb069571ec04c3818fc70804a7e38b0dc74a06c667"
+      },
+      "audit": {
+        "present": true,
+        "member": "project/swan-case-club.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/projects/swan-case-club.wscvn.json",
+        "bytes": 52287,
+        "sha256": "5b0e681c5bbb816be432a9cb069571ec04c3818fc70804a7e38b0dc74a06c667"
+      }
+    },
+    "audit_rom_binding": {
+      "present": true,
+      "member": "rom/swan-case-club.wsc",
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local/swan-case-club.wsc",
+      "bytes": 8388608,
+      "sha256": "6c2dae651cb122ead961393223203becd11d6b421143cd39f5529b25fd0b7979"
+    },
+    "manifest_artifacts": {
+      "project": {
+        "present": true,
+        "member": "project/swan-case-club.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/projects/swan-case-club.wscvn.json",
+        "bytes": 52287,
+        "sha256": "5b0e681c5bbb816be432a9cb069571ec04c3818fc70804a7e38b0dc74a06c667"
+      },
+      "rom": {
+        "present": true,
+        "member": "rom/swan-case-club.wsc",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local/swan-case-club.wsc",
+        "sha256": "6c2dae651cb122ead961393223203becd11d6b421143cd39f5529b25fd0b7979",
+        "md5": "0x74c3b5b543b3a04e271504c1e4ca50af",
+        "checksum": "0x4c87"
+      }
+    },
+    "release_summary": {
+      "lines": 43,
+      "expected_lines": 34,
+      "visual_evidence_lines": 8,
+      "has_visual_evidence": true,
+      "missing_expected_lines": []
+    }
+  }
+}

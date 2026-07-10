@@ -1,0 +1,171 @@
+---
+name: build-wonderswan-vn
+description: Create, edit, convert, build, run, and visually polish WonderSwan Color visual novels using maskofsin/Visual-Novel-Creator-for-Wonderswan, .wscvn.json project files, Wonderful Toolchain, image-generated WSC-safe assets, and Mesen or Mednafen. Use when the user asks to make an original WonderSwan/WSC visual novel, generate or modify a .wscvn.json project, create better VN sprites/backgrounds, validate neutral/talk/blink character families, install or verify Wonderful Toolchain for VN builds, compile a .wsc ROM, or open a generated WonderSwan VN in an emulator.
+---
+
+# Build WonderSwan VN
+
+## Overview
+
+Use the upstream WSC VN Studio format and runtime to create original
+WonderSwan Color visual novels, convert `.wscvn.json` projects into generated
+C data, build `.wsc` ROMs with Wonderful Toolchain, and launch them in an
+emulator for testing.
+
+For exact local paths, visual-polish commands, install checks, command
+snippets, and the proven `Signal Before Dawn` sample workflow, read
+`references/local-workflow.md` before running visual, install, build, or
+emulator actions.
+
+Before imagegen/source-art, sprite, background, font, text-preview, or
+visual-audit work, also read `references/graphics-quality.md`. That reference
+is the reusable art-quality contract; the build path is secondary once the ROM
+pipeline is known-good.
+
+## Workflow
+
+1. Confirm the user wants a homebrew/original VN project, a build of an
+   existing `.wscvn.json`, or emulator testing of an existing `.wsc`.
+2. For new original VNs, prioritize good-looking content over toolchain
+   tinkering once the build path is known. Start with one excellent character
+   family and one polished background before expanding the story.
+3. Keep dialogue blocks under the runtime limit: each text block split by
+   `{pause}` must be 100 characters or fewer. Choices are limited to 4. For
+   polished scenes, prove that dialogue wraps to three lines or fewer using the
+   reusable text/font contract.
+4. Use flags, choice `flagOps`, branch nodes, and conditional choices for
+   small branching stories. Keep node IDs stable and descriptive.
+5. Generate or polish assets as source art first, then convert them into
+   WSC-safe backgrounds and neutral/talk/blink sprite families. Validate the
+   pixels, font proof, text preview, and project wiring before compiling.
+   Generate one excellent master per pose, quantize it once, and derive talk
+   and blink locally from that locked master; do not ask imagegen to redraw
+   animation frames independently.
+6. Convert with the upstream `runtime/tools/convert_json.py` through
+   `make convert`, then build with `make NAME=<slug>`.
+7. Launch the resulting `.wsc` in Mesen or Mednafen. Verify that the emulator
+   detected the WonderSwan module and that recorded and real checksums match
+   when using Mednafen.
+8. For system health, prefer the lab doctor over ad hoc checks:
+   `doctor_wscvn_lab.py` for quick confidence, and
+   `doctor_wscvn_lab.py --build-games` before sharing game builds.
+9. For `games/<slug>` builds, expect `game-readiness-report.json` to pass
+   before compile; it is the portable starter-quality gate between raw assets
+   and a ROM.
+10. For shareable `games/<slug>` builds, prefer `ship_wscvn_game.py`, which
+    rebuilds, packages, and verifies the fresh zip against the current game
+    tree. If running steps manually, use `package_wscvn_game.py` followed by
+    `verify_wscvn_game_release.py`; the zip manifest must bind the ROM,
+    editable project, assets/previews, source art, review sheets, and reports
+    by hash.
+
+## Visual Quality Gates
+
+- Treat the target as a tiny readable VN, not a generic downscaled anime image:
+  `224x144` screen, `96x128` character sprites, WSC 12-bit color, tile limits,
+  hard palette ceilings, and textbox-safe framing.
+- Ground art choices in the official Wonderful/WSdev hardware model: two
+  32x32 tile screens, up to 128 8x8 sprites with 32 per scanline, screen
+  palettes separate from sprite palettes, and WSC 4bpp transparency rules. A
+  pretty source image that ignores those facts is still unfinished VN art.
+- Prefer imagegen/source sheets for art exploration, but make final runtime
+  assets deterministic: chroma-key, crop, quantize, snap channels, and write
+  transparent PNGs under the asset tree.
+- Compose major backgrounds independently at the final 14:9 shape. Do not
+  center-crop scene rows from one panoramic concept sheet, and do not bake a
+  lower-third darkness treatment when the runtime textbox is already opaque.
+- Make branching visible. Use branch-specific object inserts, empty
+  establishing frames, and reaction shots to break repeated alternating
+  portraits. Keep discovery and ending focal props in the upper 224x88 stage
+  so the opaque textbox cannot hide the payoff.
+- Require complete `*_neutral.png`, `*_talk.png`, and `*_blink.png` families.
+  Quantize one 96x128 master once, lock its palette and binary alpha, then edit
+  only the mouth or eye band with existing palette colors. Talk and blink must
+  read at 1x without redrawing the face, hair, clothing, prop, or silhouette.
+  For lab game builders, use `scripts/wscvn_sprite_family.py` to enforce that
+  locked-master conversion instead of quantizing expression cells separately.
+- When validating a project JSON, pass both `--asset-root` and `--project` to
+  the reusable graphics contract. It should catch missing references, wrong
+  same-family talk/blink wiring, non-hidden alternate-frame slots, and
+  `charAnim` modes that would prevent the intended animation from playing. It
+  should also catch actual staged scenes where the sprite lacks enough luma
+  contrast against the background or sits on a too-busy background lane.
+- For strict real asset roots, require every shipped character PNG to be
+  covered by current `auditions/*_approval.json` records. Approvals should bind
+  the audition PNG/report, source art hash, and each generated runtime sprite
+  hash so a future game cannot skip art review by only passing pixel metrics.
+- Add a reusable `visual-contract.json` for polished projects and run
+  `check_wscvn_visual_contract.py`. This is the story-level art-direction gate:
+  required moods, speaker-to-character mapping, no base placeholder portraits,
+  left/right staging balance, maximum same-side runs, storyboard freshness,
+  expression-audition evidence, all-background lane checks, choice-label
+  pressure, and ranked weakest visual cases. The system audit should bind the
+  current contract source path, SHA-256, and schema version to
+  `visual-contract-report.json`, so reusable art rules cannot drift after the
+  report passes.
+- Add a reusable starter-light-novel readiness pass and run
+  `check_wscvn_light_novel_readiness.py` after graphics/text/visual reports.
+  This gate answers the user's practical question: whether the current content
+  is ready to become a small light novel, not merely whether it can compile.
+  It should require enough scenes, backgrounds, speaking characters, expression
+  bodies, animated staged scenes, valid source PNGs covering both background
+  and character art at practical source dimensions, audition approvals,
+  endings, and fresh contact/storyboard/scene/text proof sheets. Linear
+  kinetic novels are allowed; choices are recorded but not required.
+- For `games/<slug>` projects, refresh `scene_preview_sheet.png` and
+  `storyboard_sheet.png` with `make_wscvn_game_review_sheets.py` before
+  readiness. The renderer must match runtime portrait placement, opaque
+  textbox geometry, title layout, and choice rows; choice nodes need their real
+  background and character state too. These are the fast human graphics review
+  artifacts for current game-local projects, and release verification binds
+  them by hash.
+- Treat font and dialogue layout as visual polish. Run the text contract before
+  packaging: it should parse the runtime font, render proof sheets, reject
+  unsupported glyphs/control tags, cap dialogue pressure, and prove choices fit
+  the handheld textbox. Always pass the same runtime `src/font.h` and
+  `src/main.c` that will compile the ROM, and keep proof-sheet PNG hashes bound
+  to `text-contract-report.json`.
+- Record font provenance instead of inventing a typeface name. The upstream
+  runtime's default `src/font.h` is a fixed 8x8 ASCII bitmap table described by
+  its author as public domain and "derived from a minimal bitmap font"; no more
+  specific source is documented. Preserve its source path and hash in proof
+  reports. New fonts need an explicit source and license.
+- Treat font conversion as renderer-specific. The VN runtime's 1bpp 8x8 table
+  may be repacked for another game, but it is not a drop-in replacement for a
+  12x12, variable-width, planar, or custom-coded translation renderer. Use the
+  WonderSwan ROM translation workflow to prove the target codec in-emulator.
+- Treat the packaged `.wscvn.json` as source evidence. Release verification
+  should bind it to the project hash recorded in `build-report.json`, so the
+  editable project cannot drift from the ROM evidence.
+- Treat the packaged `visual-contract.json` as source evidence too. Release
+  verification should bind it to `visual-contract-report.json` and the embedded
+  build report so visual rules cannot be relaxed after art review.
+- Borrow proven retro text-tooling ideas before inventing new ones: fixed 8x8
+  font first, stable glyph IDs, typed control tags, overflow checks, proof
+  sheets, and real 224x144 textbox previews. Save variable-width text,
+  compression, and dynamic glyph uploads for games that truly need them.
+- Do not spend time hardening build tooling while the graphics are ugly unless
+  the current graphics workflow is blocked. The next useful step is usually a
+  better source sheet, contact sheet, audition, text preview, or in-emulator
+  visual check.
+- Keep boot/checksum proof and visual proof separate. After reviewing a real
+  emulator capture, pass it to the generic builder with `--screenshot`; the
+  smoke report may bind the image while still stating that automated pixel
+  review was not performed.
+- Verify animation semantics, not only file presence: blink-only nodes use the
+  blink frame in `char2Id`; talk-blink nodes use neutral/talk/blink in order;
+  `{pause}` waits should blink instead of freezing the portrait.
+
+## Guardrails
+
+- Work with original/homebrew projects by default. Do not distribute commercial
+  ROM contents.
+- Preserve user-provided assets. Do not delete generated image assets unless
+  the user explicitly asks.
+- Treat upstream generated `runtime/src/game_data.c` and `game_data.h` as build
+  outputs, not hand-authored source.
+- If installing or updating Wonderful Toolchain, verify current official docs
+  first because package/bootstrap commands may change.
+- In the standalone VN lab, keep the canonical skill under
+  `skills/build-wonderswan-vn`, synchronize the installed copy, and follow the
+  repository `AGENTS.md` checks, including `git diff --check`.

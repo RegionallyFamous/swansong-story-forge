@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:18:07.932855+00:00",
+  "errors": [],
+  "facts": {
+    "slug": "swanlight-ledger",
+    "game_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger",
+    "project": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json",
+    "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local",
+    "rom": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local/swanlight-ledger.wsc",
+    "header": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local/src/game_data.h",
+    "build_report": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/build-report.json",
+    "smoke_report": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/emulator-smoke-report.json",
+    "readiness_report": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/game-readiness-report.json",
+    "qa_report": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/swanlight-ledger-qa-report.json",
+    "project_counts": {
+      "name": "Swanlight Ledger",
+      "nodes": 25,
+      "flags": 0,
+      "tracks": 1,
+      "backgrounds": 13,
+      "characters": 12,
+      "sfx": 0
+    },
+    "header_counts": {
+      "NUM_NODES": 25,
+      "NUM_FLAGS": 0,
+      "NUM_CYG_SONGS": 0,
+      "NUM_CYG_SFX": 0,
+      "NUM_TRACKS": 1,
+      "NUM_SFX": 0,
+      "NUM_BG_ASSETS": 13,
+      "NUM_FG_ASSETS": 0,
+      "NUM_FG_ANIM_PATCHES": 1,
+      "NUM_CHAR_ASSETS": 12
+    },
+    "project_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json",
+      "bytes": 325923,
+      "sha256": "ab7ec4e1d96d0f4826ac00dbe609a1a72a5db2eb3226d25be76cda4792eb879c"
+    },
+    "rom_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local/swanlight-ledger.wsc",
+      "bytes": 8388608,
+      "sha256": "628715603a3c7c32e71c9207339d1188c3c453fafbbf90d84c7b4f2fe5292cba"
+    },
+    "smoke_report_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/emulator-smoke-report.json",
+      "bytes": 1185,
+      "sha256": "31adee2767abb81956b4f66a5aa030a3bfe3b65e8a7d2c8eb1bc08fd9f7c0411"
+    },
+    "readiness_report_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/game-readiness-report.json",
+      "bytes": 43693,
+      "sha256": "378ba10cd435acd706db98c2ce4ba627d0b691d8903af37e5153f111ca5c6cdb"
+    },
+    "qa_report_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/swanlight-ledger-qa-report.json",
+      "bytes": 5460,
+      "sha256": "1579ce46b768f407ea427fa4af28aea20b3dc4530c6f4d5745a15f1772980f02"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "errors": [],
+  "release_id": "20260710T191626Z-ebf9c3813aeb",
+  "release_dir": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb",
+  "zip": {
+    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip",
+    "bytes": 1566794,
+    "sha256": "44c813f02169225703a7776abd559d33d63747bace3bb748b28a85e12b50ecc8"
+  },
+  "manifest": {
+    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb/manifest.json",
+    "sha256": "1a95304f103a89433e9497f24f00a44a4fc082d17facf17b7079c846a5f6c83e",
+    "files": 54
+  },
+  "rom_sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
+  "doctor": {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/doctor_signal_before_dawn_slice.py",
+      "--deep",
+      "--skip-release"
+    ],
+    "returncode": 0,
+    "output": "Doctor report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/doctor-report.json\nWarnings: 1\n  [!] Release checks skipped\nDoctor passed",
+    "deep": true
+  }
+}

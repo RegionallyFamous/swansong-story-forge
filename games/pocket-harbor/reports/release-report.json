@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:17:45.902351+00:00",
+  "errors": [],
+  "release_id": "20260710T191745Z-079293d7dbba",
+  "release_dir": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260710T191745Z-079293d7dbba",
+  "zip": {
+    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260710T191745Z-079293d7dbba.zip",
+    "bytes": 3984295,
+    "sha256": "7c1f0ef3249a5fc5217ac1457b73002cc40ac1b2757cfae75648af3d8a454e2e"
+  },
+  "manifest": {
+    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260710T191745Z-079293d7dbba/manifest.json",
+    "sha256": "77436edbf9ac3e92bf56991f2b9407712b07d8759513cf6d36fc07c0c32ad578",
+    "files": 31
+  },
+  "rom_sha256": "079293d7dbba5d9d42085141f0c9323e5e11added72be0d8bec224195a3efeb3",
+  "audit": {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py",
+      "pocket-harbor",
+      "--no-write"
+    ],
+    "returncode": 0,
+    "output": "Game audit check: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/game-audit-report.json\nGame audit passed"
+  }
+}

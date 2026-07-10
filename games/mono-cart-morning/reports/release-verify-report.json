@@ -1,0 +1,376 @@
+{
+  "ok": true,
+  "errors": [],
+  "facts": {
+    "mode": "normal",
+    "zip": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260710T191738Z-30d54d816521.zip",
+      "bytes": 297771,
+      "sha256": "7e546294675073d3f2914e8aacde4fd2c13222f5d60fb1c8e9254aebeb7856a9"
+    },
+    "entries": 32,
+    "members": 32,
+    "duplicate_members": [],
+    "unsafe_members": [],
+    "manifest": {
+      "schema_version": 1,
+      "slug": "mono-cart-morning",
+      "title": "Mono Cart Morning",
+      "files": 31,
+      "runtime_inputs": 6,
+      "emulator_screenshot": false
+    },
+    "package_sources": {
+      "readme": {
+        "member": "docs/README.md",
+        "exists": true,
+        "bytes": 1713,
+        "sha256": "1b4962474364fbc73f591aeae79c16c382a7bd07b2a286324a9c1197b7f1bf73"
+      },
+      "asset_builder": {
+        "member": "source/build_mono_cart_morning.py",
+        "exists": true,
+        "bytes": 43182,
+        "sha256": "c1a19e702f73fa1c0d6320c97c21da5c2a27ef379aafff2681369100d2e253c2"
+      },
+      "qa_report": {
+        "member": "reports/mono-cart-morning-qa-report.json",
+        "exists": true,
+        "bytes": 2811,
+        "sha256": "6a266b3974ba453caa3f7c72aac0400cd6c4554fec82f9bd39fd78b4e0bbb61a"
+      }
+    },
+    "runtime_inputs": {
+      "present": true,
+      "expected_count": 6,
+      "files": [
+        {
+          "member": "runtime/src/main.c",
+          "exists": true,
+          "bytes": 87870,
+          "sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a",
+          "manifest_bytes": 87870,
+          "manifest_sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a"
+        },
+        {
+          "member": "runtime/src/game_types.h",
+          "exists": true,
+          "bytes": 6635,
+          "sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b",
+          "manifest_bytes": 6635,
+          "manifest_sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b"
+        },
+        {
+          "member": "runtime/src/font.h",
+          "exists": true,
+          "bytes": 5470,
+          "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
+          "manifest_bytes": 5470,
+          "manifest_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+        },
+        {
+          "member": "runtime/tools/convert_json.py",
+          "exists": true,
+          "bytes": 88024,
+          "sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb",
+          "manifest_bytes": 88024,
+          "manifest_sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb"
+        },
+        {
+          "member": "runtime/Makefile",
+          "exists": true,
+          "bytes": 3590,
+          "sha256": "e0f41fd8922c00e79ef5ba123fb44cb423060cb80f0bed1c0d11c72068ee6fcd",
+          "manifest_bytes": 3590,
+          "manifest_sha256": "e0f41fd8922c00e79ef5ba123fb44cb423060cb80f0bed1c0d11c72068ee6fcd"
+        },
+        {
+          "member": "runtime/wfconfig.toml",
+          "exists": true,
+          "bytes": 169,
+          "sha256": "c0aaecc791cee419c8141f203f50a712fc3021bc869f77fa818218b78a175c78",
+          "manifest_bytes": 169,
+          "manifest_sha256": "c0aaecc791cee419c8141f203f50a712fc3021bc869f77fa818218b78a175c78"
+        }
+      ],
+      "count": 6,
+      "missing": [],
+      "extra": [],
+      "duplicates": []
+    },
+    "current_workspace": {
+      "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning",
+      "checked": 31,
+      "missing": [],
+      "mismatches": [],
+      "stable_report_diffs": [],
+      "unmapped": [],
+      "extra_current": []
+    },
+    "reports": {
+      "build": true,
+      "smoke": true,
+      "readiness": true,
+      "audit": true,
+      "review_sheets": true
+    },
+    "smoke_verification": {
+      "result_scope": "boot-and-checksum",
+      "boot": {
+        "performed": true,
+        "passed": true,
+        "method": "headless-mednafen-startup-metadata",
+        "pixels_observed": false
+      },
+      "checksum": {
+        "performed": true,
+        "passed": true,
+        "method": "mednafen-recorded-vs-real-checksum"
+      },
+      "visual": {
+        "performed": false,
+        "passed": null,
+        "status": "not-performed",
+        "pixels_observed": false,
+        "proof_bound": false,
+        "screenshot": null
+      },
+      "proof_bound": false
+    },
+    "readiness_assets": {
+      "contact_sheet": {
+        "member": "preview/contact_sheet.png",
+        "expected_sha256": "130ecfdcfbdde83bf6aa95f4d5f2f2da2fcd024b626858cc331fbafe8db0ee8f",
+        "exists": true,
+        "sha256": "130ecfdcfbdde83bf6aa95f4d5f2f2da2fcd024b626858cc331fbafe8db0ee8f"
+      },
+      "review_sheets": {
+        "scene_preview_sheet": {
+          "member": "preview/scene_preview_sheet.png",
+          "expected_sha256": "0c5aa960588c27bebf588abd244d897540b2b1aa57423054e44f59aae7544cff",
+          "exists": true,
+          "sha256": "0c5aa960588c27bebf588abd244d897540b2b1aa57423054e44f59aae7544cff"
+        },
+        "storyboard_sheet": {
+          "member": "preview/storyboard_sheet.png",
+          "expected_sha256": "ea2e400388911884e5dd82aa1f73920de948559ee44706db299418d3127f7ccf",
+          "exists": true,
+          "sha256": "ea2e400388911884e5dd82aa1f73920de948559ee44706db299418d3127f7ccf"
+        }
+      },
+      "sources": [
+        {
+          "member": "assets/sources/backgrounds_source.png",
+          "expected_sha256": "fa07e2ddcdc30d1b0814065da25eaf04df8b18620c2b27b43c912c0ec14d351d",
+          "exists": true,
+          "sha256": "fa07e2ddcdc30d1b0814065da25eaf04df8b18620c2b27b43c912c0ec14d351d"
+        },
+        {
+          "member": "assets/sources/characters_source.png",
+          "expected_sha256": "d2636e1c096d94dad89d222b5a1b0c54b4edced39fd437100012aa5e7c54c35a",
+          "exists": true,
+          "sha256": "d2636e1c096d94dad89d222b5a1b0c54b4edced39fd437100012aa5e7c54c35a"
+        }
+      ],
+      "extra_sources": [],
+      "review_sheets_report": {
+        "member": "reports/review-sheets-report.json",
+        "expected_sha256": "9a366ccfdfc5605ebce62ad5ac4260676840fbd37834c3a8181b519ee21be33f",
+        "exists": true,
+        "sha256": "9a366ccfdfc5605ebce62ad5ac4260676840fbd37834c3a8181b519ee21be33f"
+      },
+      "packaged_source_count": 2,
+      "backgrounds": {
+        "count": 3,
+        "files": [
+          {
+            "member": "assets/backgrounds/glass_case.png",
+            "expected_sha256": "aba48a22d6b161fbf46d49e54113ee69f8b8448f59414b2406f4cac6716677a1",
+            "exists": true,
+            "sha256": "aba48a22d6b161fbf46d49e54113ee69f8b8448f59414b2406f4cac6716677a1"
+          },
+          {
+            "member": "assets/backgrounds/market_aisle.png",
+            "expected_sha256": "32011ae73dc5323b14a97a4d12883fe56cba96ad7e17ebe72553df2137d1d4f5",
+            "exists": true,
+            "sha256": "32011ae73dc5323b14a97a4d12883fe56cba96ad7e17ebe72553df2137d1d4f5"
+          },
+          {
+            "member": "assets/backgrounds/platform_trade.png",
+            "expected_sha256": "20aab921e3c923c8f85673df47bc3aec56da740ac98a20d5e5c9284b3406eea1",
+            "exists": true,
+            "sha256": "20aab921e3c923c8f85673df47bc3aec56da740ac98a20d5e5c9284b3406eea1"
+          }
+        ],
+        "packaged_count": 3,
+        "extra_members": []
+      },
+      "characters": {
+        "count": 6,
+        "files": [
+          {
+            "member": "assets/characters/jun_blink.png",
+            "expected_sha256": "9ef6786af6c00b69ced388517b4c0e6678d4f4f647861d697068640141751a51",
+            "exists": true,
+            "sha256": "9ef6786af6c00b69ced388517b4c0e6678d4f4f647861d697068640141751a51"
+          },
+          {
+            "member": "assets/characters/jun_neutral.png",
+            "expected_sha256": "3b6fed40e724873e1e16f11a771317372c1124e370f9930c0d14ff13f0fb2bc3",
+            "exists": true,
+            "sha256": "3b6fed40e724873e1e16f11a771317372c1124e370f9930c0d14ff13f0fb2bc3"
+          },
+          {
+            "member": "assets/characters/jun_talk.png",
+            "expected_sha256": "8039af674288b8482785804cf9928e2788680a1faa10a047a7623cf2abcee9ca",
+            "exists": true,
+            "sha256": "8039af674288b8482785804cf9928e2788680a1faa10a047a7623cf2abcee9ca"
+          },
+          {
+            "member": "assets/characters/sora_blink.png",
+            "expected_sha256": "0f5594e26b5d92e80528d71e488e60f2d0130b9d1d4152508f5be2014d491f74",
+            "exists": true,
+            "sha256": "0f5594e26b5d92e80528d71e488e60f2d0130b9d1d4152508f5be2014d491f74"
+          },
+          {
+            "member": "assets/characters/sora_neutral.png",
+            "expected_sha256": "eabeeafa51ed5182cdfd838a532ab2686aae6de59a8713bd1dda9df026cd3543",
+            "exists": true,
+            "sha256": "eabeeafa51ed5182cdfd838a532ab2686aae6de59a8713bd1dda9df026cd3543"
+          },
+          {
+            "member": "assets/characters/sora_talk.png",
+            "expected_sha256": "fbfa976508e244f8ba77530d237d6cf4b32e016a7ff99ed13d522a2085ff3fef",
+            "exists": true,
+            "sha256": "fbfa976508e244f8ba77530d237d6cf4b32e016a7ff99ed13d522a2085ff3fef"
+          }
+        ],
+        "packaged_count": 6,
+        "extra_members": []
+      },
+      "sfx": {
+        "count": 0,
+        "files": [],
+        "packaged_count": 0,
+        "extra_members": []
+      }
+    },
+    "project": {
+      "member": "project/mono-cart-morning.wscvn.json",
+      "bytes": 65337,
+      "sha256": "16ec8a1916bfaa06c34b003080504a44911e8c926504bbd6f7a389754d26b770"
+    },
+    "rom": {
+      "member": "rom/mono-cart-morning.wsc",
+      "bytes": 8388608,
+      "sha256": "30d54d816521fe7738e37ce5c3f7e8e9b40ef44e357373136acb606b7e1a253d",
+      "md5": "0x89334d7dd091735abe1bad0af76c6c20"
+    },
+    "review_sheets_report": {
+      "present": true,
+      "member": "reports/review-sheets-report.json",
+      "project_file": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json",
+        "bytes": 65337,
+        "sha256": "16ec8a1916bfaa06c34b003080504a44911e8c926504bbd6f7a389754d26b770"
+      },
+      "nodes_rendered": 23,
+      "preview_node_ids": [
+        "title",
+        "aisle_open",
+        "battery_test",
+        "first_rule",
+        "check_shells",
+        "boot_them",
+        "ask_stories",
+        "glass_signal",
+        "case_look",
+        "budget_choice",
+        "boxed_unit",
+        "loose_lot",
+        "save_trade",
+        "list_inside",
+        "train_signal",
+        "platform_meet",
+        "future_choice",
+        "make_shelf",
+        "make_log",
+        "make_lending",
+        "end_shelf",
+        "end_log",
+        "end_lending"
+      ],
+      "font": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h",
+        "bytes": 5470,
+        "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
+        "member": "runtime/src/font.h",
+        "packaged_bytes": 5470,
+        "packaged_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+      },
+      "scene_preview_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/scene_preview_sheet.png",
+        "bytes": 73301,
+        "sha256": "0c5aa960588c27bebf588abd244d897540b2b1aa57423054e44f59aae7544cff",
+        "member": "preview/scene_preview_sheet.png",
+        "packaged_bytes": 73301,
+        "packaged_sha256": "0c5aa960588c27bebf588abd244d897540b2b1aa57423054e44f59aae7544cff"
+      },
+      "storyboard_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/storyboard_sheet.png",
+        "bytes": 37033,
+        "sha256": "ea2e400388911884e5dd82aa1f73920de948559ee44706db299418d3127f7ccf",
+        "member": "preview/storyboard_sheet.png",
+        "packaged_bytes": 37033,
+        "packaged_sha256": "ea2e400388911884e5dd82aa1f73920de948559ee44706db299418d3127f7ccf"
+      }
+    },
+    "project_report_bindings": {
+      "readiness": {
+        "present": true,
+        "member": "project/mono-cart-morning.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json",
+        "bytes": 65337,
+        "sha256": "16ec8a1916bfaa06c34b003080504a44911e8c926504bbd6f7a389754d26b770"
+      },
+      "audit": {
+        "present": true,
+        "member": "project/mono-cart-morning.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json",
+        "bytes": 65337,
+        "sha256": "16ec8a1916bfaa06c34b003080504a44911e8c926504bbd6f7a389754d26b770"
+      }
+    },
+    "audit_rom_binding": {
+      "present": true,
+      "member": "rom/mono-cart-morning.wsc",
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
+      "bytes": 8388608,
+      "sha256": "30d54d816521fe7738e37ce5c3f7e8e9b40ef44e357373136acb606b7e1a253d"
+    },
+    "manifest_artifacts": {
+      "project": {
+        "present": true,
+        "member": "project/mono-cart-morning.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json",
+        "bytes": 65337,
+        "sha256": "16ec8a1916bfaa06c34b003080504a44911e8c926504bbd6f7a389754d26b770"
+      },
+      "rom": {
+        "present": true,
+        "member": "rom/mono-cart-morning.wsc",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
+        "sha256": "30d54d816521fe7738e37ce5c3f7e8e9b40ef44e357373136acb606b7e1a253d",
+        "md5": "0x89334d7dd091735abe1bad0af76c6c20",
+        "checksum": "0x349f"
+      }
+    },
+    "release_summary": {
+      "lines": 43,
+      "expected_lines": 34,
+      "visual_evidence_lines": 8,
+      "has_visual_evidence": true,
+      "missing_expected_lines": []
+    }
+  }
+}

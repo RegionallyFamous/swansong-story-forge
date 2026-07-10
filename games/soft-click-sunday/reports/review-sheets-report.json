@@ -1,0 +1,513 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:17:46.549372+00:00",
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "review_sheet_schema_version": 2,
+    "slug": "soft-click-sunday",
+    "project": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json",
+    "project_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json",
+      "exists": true,
+      "bytes": 146050,
+      "sha256": "08d9ab6055254285adbc390ab8f6489b48153200ec10e1617d076a0c4a55e59e"
+    },
+    "asset_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets",
+    "font": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h",
+      "exists": true,
+      "bytes": 5470,
+      "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+    },
+    "nodes_rendered": 20,
+    "preview_node_ids": [
+      "title",
+      "shop_open",
+      "first_choice",
+      "loose_bin",
+      "paper_list",
+      "glass_case",
+      "pick_or_test",
+      "buy_moonmilk",
+      "buy_petal",
+      "test_starpantry",
+      "rain_walk",
+      "after_counter_choice",
+      "play_cart",
+      "clean_cart",
+      "note_story",
+      "shelf_home",
+      "end_archive",
+      "end_shelf_song",
+      "end_caretaker",
+      "end_next_rain"
+    ],
+    "scene_preview_sheet": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/scene_preview_sheet.png",
+      "exists": true,
+      "bytes": 195253,
+      "sha256": "75b4ef0cd5c262cc3367a8f28ce3d8f1d333b05262918e67b259b9ee03996e14",
+      "size": [
+        712,
+        1200
+      ],
+      "mode": "RGB"
+    },
+    "storyboard_sheet": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/storyboard_sheet.png",
+      "exists": true,
+      "bytes": 69734,
+      "sha256": "6d5f8db304885d4bffc060a98ae8cc3b56ac4e162e3b2c8fe9790f9d65ad916c",
+      "size": [
+        488,
+        488
+      ],
+      "mode": "RGB"
+    },
+    "scene_preview_cells": [
+      {
+        "index": 0,
+        "node_id": "title",
+        "rect": [
+          10,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "01baca8783bbaeb603579b4058285312e027119bf135e9c59147c6d912d9dd9d"
+      },
+      {
+        "index": 1,
+        "node_id": "shop_open",
+        "rect": [
+          244,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "51b5ddaf03359c34780f7f37ae627b3210cb3dc680b5e91df6d6239fed55ded8"
+      },
+      {
+        "index": 2,
+        "node_id": "first_choice",
+        "rect": [
+          478,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "2f78ac8f5619d6ffcd55a0b8985832e946be29b8c7f86c81506c28dd61af4555"
+      },
+      {
+        "index": 3,
+        "node_id": "loose_bin",
+        "rect": [
+          10,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "32ab18a872359e9ebe08244728445f41d1c529d2c483ab87022bbae63cef84de"
+      },
+      {
+        "index": 4,
+        "node_id": "paper_list",
+        "rect": [
+          244,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "9a926c78d8ed82b5b7ab1955f38c38a171eb7bd1910dfb0ff181af404e341b98"
+      },
+      {
+        "index": 5,
+        "node_id": "glass_case",
+        "rect": [
+          478,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "d5d62d0ca857173f5e59361c62f72775ac20e24b953ea8b221010360f52eaba9"
+      },
+      {
+        "index": 6,
+        "node_id": "pick_or_test",
+        "rect": [
+          10,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "80804be9a46f2093d4d80ffd56679e4cf22f08d4bc43142b0f4b197586441d6d"
+      },
+      {
+        "index": 7,
+        "node_id": "buy_moonmilk",
+        "rect": [
+          244,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "56ba4ce24d80bd537341a41e2637259741a282833fc2e26ca3c8519e24a16792"
+      },
+      {
+        "index": 8,
+        "node_id": "buy_petal",
+        "rect": [
+          478,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "db5c0067e59463ecf03f8864293e978fd5495d87725cf974c693a9238e3578f4"
+      },
+      {
+        "index": 9,
+        "node_id": "test_starpantry",
+        "rect": [
+          10,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "946e5683e9226b5580206907803bae62e967ffcd537866a90d75e18a27fa4d95"
+      },
+      {
+        "index": 10,
+        "node_id": "rain_walk",
+        "rect": [
+          244,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "ab7747cfed918758e2971926d087a02d795e8f89c2eacbd8ed5ea1a689b7f1af"
+      },
+      {
+        "index": 11,
+        "node_id": "after_counter_choice",
+        "rect": [
+          478,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "dde683b80a84be49aeb1a5f9a1eab2e23368fd5e233fa7870a4f887fe8e94a82"
+      },
+      {
+        "index": 12,
+        "node_id": "play_cart",
+        "rect": [
+          10,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "a45ed94c0d31e80215ac048fb6498eb7d1c6294065a13c03a3b8e939a4727d26"
+      },
+      {
+        "index": 13,
+        "node_id": "clean_cart",
+        "rect": [
+          244,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "2b76fa3e03df94c8f2f26ed040e7a83ac6cbb1eff7db8f5098b46ea783aa93f9"
+      },
+      {
+        "index": 14,
+        "node_id": "note_story",
+        "rect": [
+          478,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "075f17bf95fd7ab6ccd22983d955ea24beef772d0bc5d2fd641cd7a79ec28475"
+      },
+      {
+        "index": 15,
+        "node_id": "shelf_home",
+        "rect": [
+          10,
+          876,
+          224,
+          144
+        ],
+        "image_sha256": "82a19a95ad0e8edac9951900cef25a0c83b9897bbda384e2fafae63563281471"
+      },
+      {
+        "index": 16,
+        "node_id": "end_archive",
+        "rect": [
+          244,
+          876,
+          224,
+          144
+        ],
+        "image_sha256": "f437dd837cbd05bac8d638027e29426adabcf2deaca320013695ff5637c51195"
+      },
+      {
+        "index": 17,
+        "node_id": "end_shelf_song",
+        "rect": [
+          478,
+          876,
+          224,
+          144
+        ],
+        "image_sha256": "93255a6a672d82d72dff91d0e32a0b36c88a6961e5e6508b85e94f4dde283d7b"
+      },
+      {
+        "index": 18,
+        "node_id": "end_caretaker",
+        "rect": [
+          10,
+          1046,
+          224,
+          144
+        ],
+        "image_sha256": "843e1ae5b3418327db6ee6fda96817cabec0bf6d45e137429639e6d84c6e5e4a"
+      },
+      {
+        "index": 19,
+        "node_id": "end_next_rain",
+        "rect": [
+          244,
+          1046,
+          224,
+          144
+        ],
+        "image_sha256": "74cbe799b3c8c09ba8c0de3e6e9465d83b9dd85d5b3cd88f3597f9569c1134c9"
+      }
+    ],
+    "storyboard_cells": [
+      {
+        "index": 0,
+        "node_id": "title",
+        "rect": [
+          8,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "b22520d92cd991b0c8842fc3ea1a1bb4a02c478eaf75d57542ba119eb57eb7c7"
+      },
+      {
+        "index": 1,
+        "node_id": "shop_open",
+        "rect": [
+          128,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "ead1acf4a199c63c18ca1693c675e974b6afee754c7ed1054f35abe8413976a0"
+      },
+      {
+        "index": 2,
+        "node_id": "first_choice",
+        "rect": [
+          248,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "3821887b225fe14be4759d41e036364a55967170898d8e498e1dac52e02a9607"
+      },
+      {
+        "index": 3,
+        "node_id": "loose_bin",
+        "rect": [
+          368,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "15d12084150d5d692250ebf791c3bb382f316858ba00f4436944d533293eab12"
+      },
+      {
+        "index": 4,
+        "node_id": "paper_list",
+        "rect": [
+          8,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "40728adb9bbf78dff248c3c5caeb263404f14420e23b79e452ffea4edc847d7c"
+      },
+      {
+        "index": 5,
+        "node_id": "glass_case",
+        "rect": [
+          128,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "978d7ead3080a8f31deda637fa572f39876d8a74eba344046818bd0e8a6520be"
+      },
+      {
+        "index": 6,
+        "node_id": "pick_or_test",
+        "rect": [
+          248,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "9169589d87c6b10c639911c9daafeaba45ff5dec52ed1debe003ef8b2c7de2fb"
+      },
+      {
+        "index": 7,
+        "node_id": "buy_moonmilk",
+        "rect": [
+          368,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "1d9cb443d54cacf952317b12b406060fa0d5134885ff2e4f1c4f2e6d2dccbb31"
+      },
+      {
+        "index": 8,
+        "node_id": "buy_petal",
+        "rect": [
+          8,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "609a546a613deb485ad74462a7bc97140c8b522f149973d80d4be864c13a1ebd"
+      },
+      {
+        "index": 9,
+        "node_id": "test_starpantry",
+        "rect": [
+          128,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "4e45f02cf41d6a7cd0f5eda952ee48feef79114fe03dee3547995958f5b58e48"
+      },
+      {
+        "index": 10,
+        "node_id": "rain_walk",
+        "rect": [
+          248,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "12da82b5af46a63493cd621e46c636beb081435c8c4167d3927cd64e07773f12"
+      },
+      {
+        "index": 11,
+        "node_id": "after_counter_choice",
+        "rect": [
+          368,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "9711fe1eeed9f6ce05fa1f1500c6c6a8922b35f48258024916898a08c0cc5f6e"
+      },
+      {
+        "index": 12,
+        "node_id": "play_cart",
+        "rect": [
+          8,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "a72abb40f3941fb8016e7d5f56cbf664a741ef84e431953db3cafec86906e05d"
+      },
+      {
+        "index": 13,
+        "node_id": "clean_cart",
+        "rect": [
+          128,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "83e3264069bad61e3155935e2e14e527a626649615f3bf87be3e7b2518187bc2"
+      },
+      {
+        "index": 14,
+        "node_id": "note_story",
+        "rect": [
+          248,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "f20b66b8e0d74904055d8b2cbc3022c978be0f3e28be03142e58649421008f5f"
+      },
+      {
+        "index": 15,
+        "node_id": "shelf_home",
+        "rect": [
+          368,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "ec4d0f7c44668a62301039e0b73c416ae403d5e4a103adaf9ab15304d95e7722"
+      },
+      {
+        "index": 16,
+        "node_id": "end_archive",
+        "rect": [
+          8,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "16790cf383354ede10f49dd588080b93784db97becef197c51da397b05890842"
+      },
+      {
+        "index": 17,
+        "node_id": "end_shelf_song",
+        "rect": [
+          128,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "fefe5ef6b00eb5d640dafdea582b003041e9355f0c85ed92265d0a3bb8ee8823"
+      },
+      {
+        "index": 18,
+        "node_id": "end_caretaker",
+        "rect": [
+          248,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "978c3b6efc7bd0c86d158f84bdd0556983574863bae28b348d1f1176a74068c9"
+      },
+      {
+        "index": 19,
+        "node_id": "end_next_rain",
+        "rect": [
+          368,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "ba9de9874322a266bcd469dd3988dc77dc639a255446d36fb1bdf57b8b9ceab3"
+      }
+    ]
+  }
+}

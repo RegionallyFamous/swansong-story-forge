@@ -1,0 +1,582 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:17:32.817122+00:00",
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "review_sheet_schema_version": 2,
+    "slug": "mono-cart-morning",
+    "project": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json",
+    "project_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json",
+      "exists": true,
+      "bytes": 65337,
+      "sha256": "16ec8a1916bfaa06c34b003080504a44911e8c926504bbd6f7a389754d26b770"
+    },
+    "asset_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets",
+    "font": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h",
+      "exists": true,
+      "bytes": 5470,
+      "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+    },
+    "nodes_rendered": 23,
+    "preview_node_ids": [
+      "title",
+      "aisle_open",
+      "battery_test",
+      "first_rule",
+      "check_shells",
+      "boot_them",
+      "ask_stories",
+      "glass_signal",
+      "case_look",
+      "budget_choice",
+      "boxed_unit",
+      "loose_lot",
+      "save_trade",
+      "list_inside",
+      "train_signal",
+      "platform_meet",
+      "future_choice",
+      "make_shelf",
+      "make_log",
+      "make_lending",
+      "end_shelf",
+      "end_log",
+      "end_lending"
+    ],
+    "scene_preview_sheet": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/scene_preview_sheet.png",
+      "exists": true,
+      "bytes": 73301,
+      "sha256": "0c5aa960588c27bebf588abd244d897540b2b1aa57423054e44f59aae7544cff",
+      "size": [
+        712,
+        1370
+      ],
+      "mode": "RGB"
+    },
+    "storyboard_sheet": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/storyboard_sheet.png",
+      "exists": true,
+      "bytes": 37033,
+      "sha256": "ea2e400388911884e5dd82aa1f73920de948559ee44706db299418d3127f7ccf",
+      "size": [
+        488,
+        584
+      ],
+      "mode": "RGB"
+    },
+    "scene_preview_cells": [
+      {
+        "index": 0,
+        "node_id": "title",
+        "rect": [
+          10,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "9b6e94a245ed387814ec272847ceb91a8917e36daa7e283190cb206aea4fd1ba"
+      },
+      {
+        "index": 1,
+        "node_id": "aisle_open",
+        "rect": [
+          244,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "7ace90740b02ca4f4df813b3ede02fef233e8a750cb95f81452168843d6451df"
+      },
+      {
+        "index": 2,
+        "node_id": "battery_test",
+        "rect": [
+          478,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "f21ac84f43318e7b4fc6f03c40523d43d1f44fc0cb53b0d1afe9c131d5ebf18e"
+      },
+      {
+        "index": 3,
+        "node_id": "first_rule",
+        "rect": [
+          10,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "6db410966387856263f8eecafeae19dd010628d89cee53eb43799c38cd775c38"
+      },
+      {
+        "index": 4,
+        "node_id": "check_shells",
+        "rect": [
+          244,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "368aafd89f5d3930866a3023ffe448d670047eb915230eeac9fadc57a15cf8b4"
+      },
+      {
+        "index": 5,
+        "node_id": "boot_them",
+        "rect": [
+          478,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "5a21de762e2250b93b5e66fddb0987f7f143609ba07c4d876f4817a5836c126c"
+      },
+      {
+        "index": 6,
+        "node_id": "ask_stories",
+        "rect": [
+          10,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "372d9c9cac10150d79b68509838687b9ba26f440e334e56e52fbdad9bfcd8c50"
+      },
+      {
+        "index": 7,
+        "node_id": "glass_signal",
+        "rect": [
+          244,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "b1b80c377a38d68e352fbb6f7862d43197ad5bf7b7809fbc4a5fd98b7b2c8b98"
+      },
+      {
+        "index": 8,
+        "node_id": "case_look",
+        "rect": [
+          478,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "086479a29a6c7a9127c4ebc7fba65a115364b33d8cafdf44f0a1749f03abdd7e"
+      },
+      {
+        "index": 9,
+        "node_id": "budget_choice",
+        "rect": [
+          10,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "2b2a8f46eeada084eb2948a7959adff7e8328e743d1463c7c4e3c932bdfcede7"
+      },
+      {
+        "index": 10,
+        "node_id": "boxed_unit",
+        "rect": [
+          244,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "67d9f27f5b6e99e94c4ab67c4591d0807936479a40440eddca5a58aa25ac2e73"
+      },
+      {
+        "index": 11,
+        "node_id": "loose_lot",
+        "rect": [
+          478,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "4868be0adea2c2a43f6e67c5e7b15efb89ec1a12366f5ad0edf4aba75c412ab9"
+      },
+      {
+        "index": 12,
+        "node_id": "save_trade",
+        "rect": [
+          10,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "3c8903b783c0b5539f21eb8db668f7ad9cbbe728700713d7eb0156221f4f61f8"
+      },
+      {
+        "index": 13,
+        "node_id": "list_inside",
+        "rect": [
+          244,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "009ddfaf57136a1e8ab212b8a235b1c5ebe27fd8ca8b1eb54beb730ae33c04af"
+      },
+      {
+        "index": 14,
+        "node_id": "train_signal",
+        "rect": [
+          478,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "1be035c5e466f1d654b71abb95a6ac6621eb314cea1657256c798ae682434355"
+      },
+      {
+        "index": 15,
+        "node_id": "platform_meet",
+        "rect": [
+          10,
+          876,
+          224,
+          144
+        ],
+        "image_sha256": "13854f31540b2c52b13e1a872b17a0fb92e8c9385715fc4f27f3ce491b2bbdd2"
+      },
+      {
+        "index": 16,
+        "node_id": "future_choice",
+        "rect": [
+          244,
+          876,
+          224,
+          144
+        ],
+        "image_sha256": "812901ae7864c48a84b8aef817da442a100dbfd94160380b2dda53077eaaed38"
+      },
+      {
+        "index": 17,
+        "node_id": "make_shelf",
+        "rect": [
+          478,
+          876,
+          224,
+          144
+        ],
+        "image_sha256": "7296b94c4b67d239c86547d624bbdcbe821d6d0ceac923c80b898de2619dc71e"
+      },
+      {
+        "index": 18,
+        "node_id": "make_log",
+        "rect": [
+          10,
+          1046,
+          224,
+          144
+        ],
+        "image_sha256": "bb41e7c52148b41f2969df8565b852f22505d608b5e63a04bc66c9c8f748842e"
+      },
+      {
+        "index": 19,
+        "node_id": "make_lending",
+        "rect": [
+          244,
+          1046,
+          224,
+          144
+        ],
+        "image_sha256": "db518698285bdd9b65c892679e11c0b83ee4b53f761657a31318136c7661b655"
+      },
+      {
+        "index": 20,
+        "node_id": "end_shelf",
+        "rect": [
+          478,
+          1046,
+          224,
+          144
+        ],
+        "image_sha256": "457b38c8d73ccf853fce696ec7595e6c05095763d10f626cd38e7539f55ef567"
+      },
+      {
+        "index": 21,
+        "node_id": "end_log",
+        "rect": [
+          10,
+          1216,
+          224,
+          144
+        ],
+        "image_sha256": "14160a0b20c31fb762e195161b4aa29c24d363fe5e3f1497fcb38c9ab478036c"
+      },
+      {
+        "index": 22,
+        "node_id": "end_lending",
+        "rect": [
+          244,
+          1216,
+          224,
+          144
+        ],
+        "image_sha256": "b417bb47bc80bbc89eb2b4f24c9280232750e69f8412b569232465207ba5969e"
+      }
+    ],
+    "storyboard_cells": [
+      {
+        "index": 0,
+        "node_id": "title",
+        "rect": [
+          8,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "7b353e6288886e147ecd574a23bfca3649afe5ee9234c041eb074de9e2b76f3c"
+      },
+      {
+        "index": 1,
+        "node_id": "aisle_open",
+        "rect": [
+          128,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "7097a0e051f9f73d63fde9e989321b83805288f15c5b3c97c3d98f3c4fa7e6a0"
+      },
+      {
+        "index": 2,
+        "node_id": "battery_test",
+        "rect": [
+          248,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "6dc69035c4bc6d8d2906a50e8e474ac4da326ddfb5804eccd4ae284386fd7e9c"
+      },
+      {
+        "index": 3,
+        "node_id": "first_rule",
+        "rect": [
+          368,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "17dee37f67c0f175a65b5fedf32c19a425455fc4ff288dde05c5c8da3b1d1d3f"
+      },
+      {
+        "index": 4,
+        "node_id": "check_shells",
+        "rect": [
+          8,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "3ab5e7ee8cd1b300402f253932a264608602e0b8729bd127727c7618a3db82ab"
+      },
+      {
+        "index": 5,
+        "node_id": "boot_them",
+        "rect": [
+          128,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "bae2bb1bb52b32f674b3c17f2382daa52651fe6452801fd7eb49c17c86c457b0"
+      },
+      {
+        "index": 6,
+        "node_id": "ask_stories",
+        "rect": [
+          248,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "651a7c26fdfd5ee86f594e95d68827fdaaa93ebf3eaa6756fa09fe4f4b572c39"
+      },
+      {
+        "index": 7,
+        "node_id": "glass_signal",
+        "rect": [
+          368,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "83d949f9d91ce2c6a779f54ca60737270a04ba8e44b756627ca361a51e39a942"
+      },
+      {
+        "index": 8,
+        "node_id": "case_look",
+        "rect": [
+          8,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "abcf08ce76a5cb12d5b597274536e30d28bdfd14fba2c9bcf46a8cfc8ce140f7"
+      },
+      {
+        "index": 9,
+        "node_id": "budget_choice",
+        "rect": [
+          128,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "d6ff1ec36b0daa851b08cef4d056ff3aeb294ae719530081aa5e1ddb31e08398"
+      },
+      {
+        "index": 10,
+        "node_id": "boxed_unit",
+        "rect": [
+          248,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "55a5180fc9a3e693fd2a175221d1f1900c8f24d7d66d755fbadfc176fc8f5fe8"
+      },
+      {
+        "index": 11,
+        "node_id": "loose_lot",
+        "rect": [
+          368,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "9fa6eb2836452110b71c0f2b5f449921dceea70222a9ef8daa71d8710272d0cf"
+      },
+      {
+        "index": 12,
+        "node_id": "save_trade",
+        "rect": [
+          8,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "86b1af462158964b0164118fc6d7699a1df8a90bcf2a0d1475fb9b85db4c0528"
+      },
+      {
+        "index": 13,
+        "node_id": "list_inside",
+        "rect": [
+          128,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "dfbd2a76123ad50ca9ca7d06428a7f0ce12b695875dbaf138e44cc5e19791acc"
+      },
+      {
+        "index": 14,
+        "node_id": "train_signal",
+        "rect": [
+          248,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "b0d1bbf79bce345f65b552dae472818b7f9fc08a360d3a4d29373c7c16f05c80"
+      },
+      {
+        "index": 15,
+        "node_id": "platform_meet",
+        "rect": [
+          368,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "b274cde791226b18aa1815a840bb3bf660042e97dcc0a2b8239fcde58496253e"
+      },
+      {
+        "index": 16,
+        "node_id": "future_choice",
+        "rect": [
+          8,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "f64f9dc96ba80115c054e8c60bd2af60f038428e2888cfa48c3fd3ff00167226"
+      },
+      {
+        "index": 17,
+        "node_id": "make_shelf",
+        "rect": [
+          128,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "08ef397dadd5df450a080daba4a919d1a5d65dd26e446e05de183e04e50ae195"
+      },
+      {
+        "index": 18,
+        "node_id": "make_log",
+        "rect": [
+          248,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "f1415e6f1f9c30e0e8473a887921821a2da964ad2316df4c9674a41eb874feab"
+      },
+      {
+        "index": 19,
+        "node_id": "make_lending",
+        "rect": [
+          368,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "51654c6f93ec257ffa62f5463be1a57b5e9ccf4f7244ca49b84b54d93440106d"
+      },
+      {
+        "index": 20,
+        "node_id": "end_shelf",
+        "rect": [
+          8,
+          488,
+          112,
+          72
+        ],
+        "image_sha256": "2a4bc9a1c43033291ace7b2c27f5038ae39c97f6bb3b327fbff6d6a4133af4ee"
+      },
+      {
+        "index": 21,
+        "node_id": "end_log",
+        "rect": [
+          128,
+          488,
+          112,
+          72
+        ],
+        "image_sha256": "1e877584c7fedf2536030ef1c9825e04c9883a32efd237e31ec263cd2f3ad1bc"
+      },
+      {
+        "index": 22,
+        "node_id": "end_lending",
+        "rect": [
+          248,
+          488,
+          112,
+          72
+        ],
+        "image_sha256": "e7f9b9e12a98ffbc14674c5dad8659d053026d92befd2d374024683ac9525ed7"
+      }
+    ]
+  }
+}

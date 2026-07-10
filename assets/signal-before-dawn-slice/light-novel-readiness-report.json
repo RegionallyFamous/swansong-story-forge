@@ -1,0 +1,597 @@
+{
+  "schema_version": 1,
+  "ok": true,
+  "ready_for_small_light_novel": true,
+  "generated_at_utc": "2026-07-10T19:16:46.812781+00:00",
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "project": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json",
+      "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+    },
+    "asset_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice",
+    "thresholds": {
+      "min_scene_count": 12,
+      "min_staged_scene_count": 8,
+      "min_background_assets": 2,
+      "min_backgrounds_used": 2,
+      "min_speakers": 1,
+      "min_speaking_characters": 1,
+      "min_expression_bodies_total": 2,
+      "min_expression_bodies_per_speaking_character": 2,
+      "min_animated_scene_share": 0.75,
+      "min_source_pngs": 4,
+      "min_audition_approvals": 1,
+      "min_end_nodes": 1,
+      "min_title_nodes": 1
+    },
+    "story": {
+      "node_count": 46,
+      "scene_count": 35,
+      "title_count": 1,
+      "choice_count": 5,
+      "choice_label_count": 20,
+      "branch_count": 4,
+      "end_count": 1,
+      "background_asset_count": 3,
+      "character_asset_count": 24,
+      "backgrounds_used": {
+        "bg_deck_night": 9,
+        "bg_cabin_radio": 12,
+        "bg_lighthouse_dawn": 14
+      },
+      "backgrounds_used_count": 3,
+      "speakers": {
+        "Mira": 16,
+        "Lune": 19
+      },
+      "speaker_count": 2,
+      "positions": {
+        "right": 21,
+        "left": 14
+      },
+      "staged_scene_count": 35,
+      "animated_scene_count": 35,
+      "animated_scene_share": 1.0,
+      "speaking_characters": [
+        "lune",
+        "mira"
+      ],
+      "speaking_character_count": 2,
+      "expression_bodies_by_character": {
+        "lune": [
+          "lune_alert",
+          "lune_resolved",
+          "lune_warm"
+        ],
+        "mira": [
+          "mira_resolved",
+          "mira_smile",
+          "mira_worried"
+        ]
+      },
+      "expression_body_count_total": 6,
+      "moods_by_character": {
+        "lune": [
+          "alert",
+          "resolved",
+          "warm"
+        ],
+        "mira": [
+          "resolved",
+          "smile",
+          "worried"
+        ]
+      },
+      "scene_ids_by_character": {
+        "lune": [
+          "lune_enters",
+          "locker",
+          "wake_lune",
+          "locker_second",
+          "lune_second",
+          "locker_third",
+          "lune_third",
+          "together_answer",
+          "signal_lune_clue",
+          "under_hatch",
+          "key_lune_clue",
+          "shared_clue",
+          "hatch_room_wakes",
+          "lune_reply",
+          "together_coda",
+          "ending_hatch",
+          "hatch_coda",
+          "ending_lune",
+          "lune_coda"
+        ],
+        "mira": [
+          "opening_watch",
+          "deck_open",
+          "radio_tune",
+          "quiet_deck",
+          "radio_second",
+          "radio_third",
+          "lighthouse_signal",
+          "signal_key_clue",
+          "all_clues",
+          "beacon_answer",
+          "sunrise_wait",
+          "ending_signal",
+          "signal_coda",
+          "ending_together",
+          "ending_sunrise",
+          "sunrise_coda"
+        ]
+      },
+      "start_node_id": "title",
+      "start_node_exists": true
+    },
+    "source_evidence": {
+      "source_png_count": 20,
+      "audition_approval_count": 4,
+      "source_pngs": [
+        "cabin_imagegen_source.png",
+        "cabin_imagegen_source_v2.png",
+        "deck_imagegen_source.png",
+        "deck_imagegen_source_v2.png",
+        "latest_imagegen_contact.png",
+        "lighthouse_imagegen_source.png",
+        "lighthouse_imagegen_source_v2.png",
+        "lune_expression_sheet_source_v5.png",
+        "lune_imagegen_source.png",
+        "lune_sheet_source.png",
+        "lune_sheet_source_v2.png",
+        "lune_sheet_source_v3.png",
+        "lune_sheet_source_v4.png",
+        "mira_expression_sheet_source_v5.png",
+        "mira_expression_sheet_source_v6.png",
+        "mira_imagegen_source.png",
+        "mira_sheet_source.png",
+        "mira_sheet_source_v2.png",
+        "mira_sheet_source_v3.png",
+        "mira_sheet_source_v4.png"
+      ],
+      "audition_approvals": [
+        "lune_base_approval.json",
+        "lune_expression_approval.json",
+        "mira_base_approval.json",
+        "mira_expression_approval.json"
+      ]
+    },
+    "preview_images": {
+      "contact_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/contact_sheet.png",
+        "exists": true,
+        "size": [
+          1000,
+          2112
+        ],
+        "bytes": 138885,
+        "sha256": "795c504d2bceff1d6e6335e5ca5f5ca62cf7d7f743d888b3763cdb1d6161ac99"
+      },
+      "expression_audition_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/expression_audition_sheet.png",
+        "exists": true,
+        "size": [
+          900,
+          1408
+        ],
+        "bytes": 87559,
+        "sha256": "bb89ef230548907e4c1f32b902dce6e4672571c92f243c2c9db408f7b9892242"
+      },
+      "scene_preview_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/scene_preview_sheet.png",
+        "exists": true,
+        "size": [
+          472,
+          966
+        ],
+        "bytes": 70275,
+        "sha256": "8bfabd0248a0b0043fa72101d07e33e00429495f64e595ea1140019b715114f4"
+      },
+      "storyboard_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/storyboard_sheet.png",
+        "exists": true,
+        "size": [
+          934,
+          5770
+        ],
+        "bytes": 731765,
+        "sha256": "459ea8ce7eecfee878649e2b479ddddba1b25a1d519020b4f92bd157b63afe77"
+      },
+      "font_proof_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/font-proof-sheet.png",
+        "exists": true,
+        "size": [
+          732,
+          304
+        ],
+        "bytes": 23499,
+        "sha256": "bc5f9b6ca90acc63cb66977ec6fb0c4af519a6e7459a7e56fbe737a1882c0c30"
+      },
+      "text_preview_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/text-preview-sheet.png",
+        "exists": true,
+        "size": [
+          930,
+          1910
+        ],
+        "bytes": 33988,
+        "sha256": "7aaa59d5378886beabc32d56e4a8813229acef0264dd9d06a0a4d16cc2ed4c31"
+      }
+    },
+    "visual_margins": {
+      "minimum_sprite_bg_luma_delta": 55.19,
+      "maximum_background_detail_under_sprite": 58.73,
+      "position_balance": {
+        "staged_scene_count": 35,
+        "counts": {
+          "right": 21,
+          "left": 14
+        },
+        "shares": {
+          "left": 0.4,
+          "right": 0.6
+        },
+        "longest_staging_streak": {
+          "position": "right",
+          "count": 5,
+          "scene_ids": [
+            "lighthouse_signal",
+            "signal_key_clue",
+            "all_clues",
+            "together_answer",
+            "signal_lune_clue"
+          ]
+        },
+        "staging_streaks": [
+          {
+            "position": "right",
+            "count": 3,
+            "scene_ids": [
+              "opening_watch",
+              "deck_open",
+              "lune_enters"
+            ]
+          },
+          {
+            "position": "left",
+            "count": 2,
+            "scene_ids": [
+              "radio_tune",
+              "locker"
+            ]
+          },
+          {
+            "position": "right",
+            "count": 2,
+            "scene_ids": [
+              "wake_lune",
+              "quiet_deck"
+            ]
+          },
+          {
+            "position": "left",
+            "count": 1,
+            "scene_ids": [
+              "radio_second"
+            ]
+          },
+          {
+            "position": "right",
+            "count": 1,
+            "scene_ids": [
+              "locker_second"
+            ]
+          },
+          {
+            "position": "left",
+            "count": 2,
+            "scene_ids": [
+              "lune_second",
+              "radio_third"
+            ]
+          },
+          {
+            "position": "right",
+            "count": 1,
+            "scene_ids": [
+              "locker_third"
+            ]
+          },
+          {
+            "position": "left",
+            "count": 1,
+            "scene_ids": [
+              "lune_third"
+            ]
+          },
+          {
+            "position": "right",
+            "count": 5,
+            "scene_ids": [
+              "lighthouse_signal",
+              "signal_key_clue",
+              "all_clues",
+              "together_answer",
+              "signal_lune_clue"
+            ]
+          },
+          {
+            "position": "left",
+            "count": 3,
+            "scene_ids": [
+              "under_hatch",
+              "key_lune_clue",
+              "shared_clue"
+            ]
+          },
+          {
+            "position": "right",
+            "count": 1,
+            "scene_ids": [
+              "beacon_answer"
+            ]
+          },
+          {
+            "position": "left",
+            "count": 1,
+            "scene_ids": [
+              "hatch_room_wakes"
+            ]
+          },
+          {
+            "position": "right",
+            "count": 5,
+            "scene_ids": [
+              "lune_reply",
+              "sunrise_wait",
+              "ending_signal",
+              "signal_coda",
+              "ending_together"
+            ]
+          },
+          {
+            "position": "left",
+            "count": 3,
+            "scene_ids": [
+              "together_coda",
+              "ending_hatch",
+              "hatch_coda"
+            ]
+          },
+          {
+            "position": "right",
+            "count": 3,
+            "scene_ids": [
+              "ending_lune",
+              "lune_coda",
+              "ending_sunrise"
+            ]
+          },
+          {
+            "position": "left",
+            "count": 1,
+            "scene_ids": [
+              "sunrise_coda"
+            ]
+          }
+        ]
+      },
+      "weakest_expression_deltas": [
+        {
+          "character": "lune",
+          "comparison": "mood_to_mood",
+          "mood": null,
+          "mood_a": "alert",
+          "mood_b": "warm",
+          "face_pixels_changed": 299,
+          "minimum": 28
+        },
+        {
+          "character": "mira",
+          "comparison": "mood_to_mood",
+          "mood": null,
+          "mood_a": "resolved",
+          "mood_b": "smile",
+          "face_pixels_changed": 365,
+          "minimum": 28
+        },
+        {
+          "character": "mira",
+          "comparison": "mood_to_mood",
+          "mood": null,
+          "mood_a": "resolved",
+          "mood_b": "worried",
+          "face_pixels_changed": 406,
+          "minimum": 28
+        },
+        {
+          "character": "mira",
+          "comparison": "mood_to_mood",
+          "mood": null,
+          "mood_a": "smile",
+          "mood_b": "worried",
+          "face_pixels_changed": 456,
+          "minimum": 28
+        },
+        {
+          "character": "lune",
+          "comparison": "mood_to_mood",
+          "mood": null,
+          "mood_a": "alert",
+          "mood_b": "resolved",
+          "face_pixels_changed": 489,
+          "minimum": 28
+        }
+      ],
+      "review_focus": {
+        "lowest_sprite_bg_contrast": [
+          {
+            "id": "lune_second",
+            "speaker": "Lune",
+            "background": "bg_deck_night",
+            "character": "char_lune_warm_neutral",
+            "position": "left",
+            "mood": "warm",
+            "sprite_bg_luma_delta": 55.19
+          },
+          {
+            "id": "lune_third",
+            "speaker": "Lune",
+            "background": "bg_deck_night",
+            "character": "char_lune_warm_neutral",
+            "position": "left",
+            "mood": "warm",
+            "sprite_bg_luma_delta": 55.19
+          },
+          {
+            "id": "shared_clue",
+            "speaker": "Lune",
+            "background": "bg_deck_night",
+            "character": "char_lune_warm_neutral",
+            "position": "left",
+            "mood": "warm",
+            "sprite_bg_luma_delta": 55.19
+          },
+          {
+            "id": "together_coda",
+            "speaker": "Lune",
+            "background": "bg_deck_night",
+            "character": "char_lune_warm_neutral",
+            "position": "left",
+            "mood": "warm",
+            "sprite_bg_luma_delta": 55.19
+          },
+          {
+            "id": "sunrise_coda",
+            "speaker": "Mira",
+            "background": "bg_deck_night",
+            "character": "char_mira_smile_neutral",
+            "position": "left",
+            "mood": "smile",
+            "sprite_bg_luma_delta": 58.21
+          }
+        ],
+        "busiest_sprite_lanes": [
+          {
+            "id": "lune_second",
+            "speaker": "Lune",
+            "background": "bg_deck_night",
+            "character": "char_lune_warm_neutral",
+            "position": "left",
+            "mood": "warm",
+            "background_detail_under_sprite": 58.73
+          },
+          {
+            "id": "lune_third",
+            "speaker": "Lune",
+            "background": "bg_deck_night",
+            "character": "char_lune_warm_neutral",
+            "position": "left",
+            "mood": "warm",
+            "background_detail_under_sprite": 58.73
+          },
+          {
+            "id": "shared_clue",
+            "speaker": "Lune",
+            "background": "bg_deck_night",
+            "character": "char_lune_warm_neutral",
+            "position": "left",
+            "mood": "warm",
+            "background_detail_under_sprite": 58.73
+          },
+          {
+            "id": "together_coda",
+            "speaker": "Lune",
+            "background": "bg_deck_night",
+            "character": "char_lune_warm_neutral",
+            "position": "left",
+            "mood": "warm",
+            "background_detail_under_sprite": 58.73
+          },
+          {
+            "id": "sunrise_coda",
+            "speaker": "Mira",
+            "background": "bg_deck_night",
+            "character": "char_mira_smile_neutral",
+            "position": "left",
+            "mood": "smile",
+            "background_detail_under_sprite": 57.73
+          }
+        ],
+        "most_text_pressure": [
+          {
+            "id": "lighthouse_signal",
+            "speaker": "Mira",
+            "wrapped_lines": 3,
+            "longest_word": 11
+          },
+          {
+            "id": "ending_signal",
+            "speaker": "Mira",
+            "wrapped_lines": 3,
+            "longest_word": 10
+          },
+          {
+            "id": "key_lune_clue",
+            "speaker": "Lune",
+            "wrapped_lines": 3,
+            "longest_word": 10
+          },
+          {
+            "id": "locker_second",
+            "speaker": "Lune",
+            "wrapped_lines": 3,
+            "longest_word": 10
+          },
+          {
+            "id": "radio_second",
+            "speaker": "Mira",
+            "wrapped_lines": 3,
+            "longest_word": 10
+          }
+        ]
+      }
+    },
+    "input_reports": {
+      "qa": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/qa-report.json",
+        "ok": true,
+        "stable_sha256": "712ec8dd1d81508d8f2cb92b170a510f551a8a145d9ce27efa9b409eff43d31b"
+      },
+      "graphics_contract": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/graphics-contract-report.json",
+        "ok": true,
+        "stable_sha256": "47f7ee80b7b5e6c734d48955c9d6bb431132e7593475c3c1745e0238642639de"
+      },
+      "text_contract": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/text-contract-report.json",
+        "ok": true,
+        "stable_sha256": "1c48acc73121ad470c8b7b8d9b0c46e656c1a58e3de56bc19446842b16cd1075"
+      },
+      "visual_contract": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-contract-report.json",
+        "ok": true,
+        "stable_sha256": "0abd0f47c17f5b09d2a89d62bf8142fbd711082eee8becc9d2dfe7329ddd8310"
+      },
+      "visual_review": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-review-report.json",
+        "ok": true,
+        "stable_sha256": "ad10b5ec8a36bb26bfe5bf48e7af0b87712fe22a69159c83716afaa662e96565"
+      },
+      "asset_provenance": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/asset-provenance.json",
+        "ok": true,
+        "stable_sha256": "c1abcff99ccc80ac84def60556a90220dc85c6d61c352f5377af18bbc63f9fe6"
+      }
+    },
+    "notes": [
+      "Ready means the current asset/story set is strong enough to start authoring a small light novel.",
+      "It is not a promise that the game has enough scenes for a full-length release.",
+      "Choices are present, so branching story checks should stay enabled in normal validation."
+    ]
+  }
+}

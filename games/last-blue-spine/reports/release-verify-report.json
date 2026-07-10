@@ -1,0 +1,368 @@
+{
+  "ok": true,
+  "errors": [],
+  "facts": {
+    "mode": "normal",
+    "zip": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260710T191732Z-18fbc53916e3.zip",
+      "bytes": 4472090,
+      "sha256": "6ba3625f6546932e7f457446cdab54762c6d3c3c89bba3972e6a9bffb08b82c7"
+    },
+    "entries": 32,
+    "members": 32,
+    "duplicate_members": [],
+    "unsafe_members": [],
+    "manifest": {
+      "schema_version": 1,
+      "slug": "last-blue-spine",
+      "title": "The Last Blue Spine",
+      "files": 31,
+      "runtime_inputs": 6,
+      "emulator_screenshot": false
+    },
+    "package_sources": {
+      "readme": {
+        "member": "docs/README.md",
+        "exists": true,
+        "bytes": 1593,
+        "sha256": "b583a7694e14d48cc710843b351e31e3d67cd2f69fb9b399d69a900c6454e0e3"
+      },
+      "asset_builder": {
+        "member": "source/build_last_blue_spine.py",
+        "exists": true,
+        "bytes": 25169,
+        "sha256": "dc0c6bd76b76433d73c7ac8dec1cf351447ad1ee2f108e024bd82503e23ffc48"
+      },
+      "qa_report": {
+        "member": "reports/last-blue-spine-qa-report.json",
+        "exists": true,
+        "bytes": 2532,
+        "sha256": "c8c79b21d599dfdc726efc2e385e38f2035d35c7dc4d90fe9411b623a5aa9e38"
+      }
+    },
+    "runtime_inputs": {
+      "present": true,
+      "expected_count": 6,
+      "files": [
+        {
+          "member": "runtime/src/main.c",
+          "exists": true,
+          "bytes": 87870,
+          "sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a",
+          "manifest_bytes": 87870,
+          "manifest_sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a"
+        },
+        {
+          "member": "runtime/src/game_types.h",
+          "exists": true,
+          "bytes": 6635,
+          "sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b",
+          "manifest_bytes": 6635,
+          "manifest_sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b"
+        },
+        {
+          "member": "runtime/src/font.h",
+          "exists": true,
+          "bytes": 5470,
+          "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
+          "manifest_bytes": 5470,
+          "manifest_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+        },
+        {
+          "member": "runtime/tools/convert_json.py",
+          "exists": true,
+          "bytes": 88024,
+          "sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb",
+          "manifest_bytes": 88024,
+          "manifest_sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb"
+        },
+        {
+          "member": "runtime/Makefile",
+          "exists": true,
+          "bytes": 3590,
+          "sha256": "e0f41fd8922c00e79ef5ba123fb44cb423060cb80f0bed1c0d11c72068ee6fcd",
+          "manifest_bytes": 3590,
+          "manifest_sha256": "e0f41fd8922c00e79ef5ba123fb44cb423060cb80f0bed1c0d11c72068ee6fcd"
+        },
+        {
+          "member": "runtime/wfconfig.toml",
+          "exists": true,
+          "bytes": 169,
+          "sha256": "c0aaecc791cee419c8141f203f50a712fc3021bc869f77fa818218b78a175c78",
+          "manifest_bytes": 169,
+          "manifest_sha256": "c0aaecc791cee419c8141f203f50a712fc3021bc869f77fa818218b78a175c78"
+        }
+      ],
+      "count": 6,
+      "missing": [],
+      "extra": [],
+      "duplicates": []
+    },
+    "current_workspace": {
+      "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine",
+      "checked": 31,
+      "missing": [],
+      "mismatches": [],
+      "stable_report_diffs": [],
+      "unmapped": [],
+      "extra_current": []
+    },
+    "reports": {
+      "build": true,
+      "smoke": true,
+      "readiness": true,
+      "audit": true,
+      "review_sheets": true
+    },
+    "smoke_verification": {
+      "result_scope": "boot-and-checksum",
+      "boot": {
+        "performed": true,
+        "passed": true,
+        "method": "headless-mednafen-startup-metadata",
+        "pixels_observed": false
+      },
+      "checksum": {
+        "performed": true,
+        "passed": true,
+        "method": "mednafen-recorded-vs-real-checksum"
+      },
+      "visual": {
+        "performed": false,
+        "passed": null,
+        "status": "not-performed",
+        "pixels_observed": false,
+        "proof_bound": false,
+        "screenshot": null
+      },
+      "proof_bound": false
+    },
+    "readiness_assets": {
+      "contact_sheet": {
+        "member": "preview/contact_sheet.png",
+        "expected_sha256": "0cacf3ed0ddce88290c9cd4a4c841e503c7ba81d5f71a5c6ec255017d4506a33",
+        "exists": true,
+        "sha256": "0cacf3ed0ddce88290c9cd4a4c841e503c7ba81d5f71a5c6ec255017d4506a33"
+      },
+      "review_sheets": {
+        "scene_preview_sheet": {
+          "member": "preview/scene_preview_sheet.png",
+          "expected_sha256": "4940efc632ad58f22473465cb1b33a34c11aa9fe827dcd5e3aec84a0a8b5c34f",
+          "exists": true,
+          "sha256": "4940efc632ad58f22473465cb1b33a34c11aa9fe827dcd5e3aec84a0a8b5c34f"
+        },
+        "storyboard_sheet": {
+          "member": "preview/storyboard_sheet.png",
+          "expected_sha256": "7864f3a475caded37f7cddf9f56bf1aee7ab9f87e9ad8d66051712b1068d67c7",
+          "exists": true,
+          "sha256": "7864f3a475caded37f7cddf9f56bf1aee7ab9f87e9ad8d66051712b1068d67c7"
+        }
+      },
+      "sources": [
+        {
+          "member": "assets/sources/backgrounds_imagegen_source.png",
+          "expected_sha256": "059ca95839b30b8b836956e7fe30868255be4664c5180afb7510e77e591bd511",
+          "exists": true,
+          "sha256": "059ca95839b30b8b836956e7fe30868255be4664c5180afb7510e77e591bd511"
+        },
+        {
+          "member": "assets/sources/characters_imagegen_source.png",
+          "expected_sha256": "985091bf98e7f6331ebf07164f1f10f410be29a5314cf659f3f47806e7d9b4d6",
+          "exists": true,
+          "sha256": "985091bf98e7f6331ebf07164f1f10f410be29a5314cf659f3f47806e7d9b4d6"
+        }
+      ],
+      "extra_sources": [],
+      "review_sheets_report": {
+        "member": "reports/review-sheets-report.json",
+        "expected_sha256": "4af73106461aa45e58b1385d573f9bb1e8a321c0a24472430ebeae01f60d81e0",
+        "exists": true,
+        "sha256": "4af73106461aa45e58b1385d573f9bb1e8a321c0a24472430ebeae01f60d81e0"
+      },
+      "packaged_source_count": 2,
+      "backgrounds": {
+        "count": 3,
+        "files": [
+          {
+            "member": "assets/backgrounds/shelf_room.png",
+            "expected_sha256": "4a4bff8055d094da4ddc85c18fef02a1b1f11d1c0e32ccb5df7d842b67fb4638",
+            "exists": true,
+            "sha256": "4a4bff8055d094da4ddc85c18fef02a1b1f11d1c0e32ccb5df7d842b67fb4638"
+          },
+          {
+            "member": "assets/backgrounds/station_swap.png",
+            "expected_sha256": "823e97c51ad7df1297650b21d075077a4282f7e5462ef33d165745abac8894d8",
+            "exists": true,
+            "sha256": "823e97c51ad7df1297650b21d075077a4282f7e5462ef33d165745abac8894d8"
+          },
+          {
+            "member": "assets/backgrounds/test_counter.png",
+            "expected_sha256": "10c1cf64d4f480886bf0496ea9b334ed1bed55e31bdd496226a1d0d55645b600",
+            "exists": true,
+            "sha256": "10c1cf64d4f480886bf0496ea9b334ed1bed55e31bdd496226a1d0d55645b600"
+          }
+        ],
+        "packaged_count": 3,
+        "extra_members": []
+      },
+      "characters": {
+        "count": 6,
+        "files": [
+          {
+            "member": "assets/characters/aya_blink.png",
+            "expected_sha256": "15253561d5c397b7dc6061e06cc08e7fba270ad800f911de617e4bc0c8de8fa3",
+            "exists": true,
+            "sha256": "15253561d5c397b7dc6061e06cc08e7fba270ad800f911de617e4bc0c8de8fa3"
+          },
+          {
+            "member": "assets/characters/aya_neutral.png",
+            "expected_sha256": "45c5ff2e9e6ac1514eb12e09408b7e78970a29bb0bcb398979fa82f96dd5d6bc",
+            "exists": true,
+            "sha256": "45c5ff2e9e6ac1514eb12e09408b7e78970a29bb0bcb398979fa82f96dd5d6bc"
+          },
+          {
+            "member": "assets/characters/aya_talk.png",
+            "expected_sha256": "4041586d2a1d83e4f164024e539be867b8bd05911b5e52d384341653b40c645e",
+            "exists": true,
+            "sha256": "4041586d2a1d83e4f164024e539be867b8bd05911b5e52d384341653b40c645e"
+          },
+          {
+            "member": "assets/characters/ren_blink.png",
+            "expected_sha256": "dd275c6ff3777b182cf488d3951453b30e4edeffb36cacf7d91b6c549034d040",
+            "exists": true,
+            "sha256": "dd275c6ff3777b182cf488d3951453b30e4edeffb36cacf7d91b6c549034d040"
+          },
+          {
+            "member": "assets/characters/ren_neutral.png",
+            "expected_sha256": "72d3787fee90caabf5a9d15dc71101e2cf0ad7131522a78c3dc2b9879c11d987",
+            "exists": true,
+            "sha256": "72d3787fee90caabf5a9d15dc71101e2cf0ad7131522a78c3dc2b9879c11d987"
+          },
+          {
+            "member": "assets/characters/ren_talk.png",
+            "expected_sha256": "4ce1e91e31b79da21e319bc71c0dae2dc78c68f343306fe783a4855f7ceaeaae",
+            "exists": true,
+            "sha256": "4ce1e91e31b79da21e319bc71c0dae2dc78c68f343306fe783a4855f7ceaeaae"
+          }
+        ],
+        "packaged_count": 6,
+        "extra_members": []
+      },
+      "sfx": {
+        "count": 0,
+        "files": [],
+        "packaged_count": 0,
+        "extra_members": []
+      }
+    },
+    "project": {
+      "member": "project/last-blue-spine.wscvn.json",
+      "bytes": 128684,
+      "sha256": "f8191212d79e663dd6b3dd5ca42ebd3db0d20cc8081f07732426f8d4a3aea390"
+    },
+    "rom": {
+      "member": "rom/last-blue-spine.wsc",
+      "bytes": 8388608,
+      "sha256": "18fbc53916e3a2885f6593e187b215743d743c9e20634f9474bc4540fe048c4a",
+      "md5": "0x8aef395f4cd02ddf7faaa07422377169"
+    },
+    "review_sheets_report": {
+      "present": true,
+      "member": "reports/review-sheets-report.json",
+      "project_file": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/projects/last-blue-spine.wscvn.json",
+        "bytes": 128684,
+        "sha256": "f8191212d79e663dd6b3dd5ca42ebd3db0d20cc8081f07732426f8d4a3aea390"
+      },
+      "nodes_rendered": 15,
+      "preview_node_ids": [
+        "title",
+        "market_open",
+        "first_choice",
+        "faded_loose",
+        "near_mint_box",
+        "manual_pouch",
+        "test_counter",
+        "care_choice",
+        "clean_boot",
+        "owner_save",
+        "fair_trade",
+        "shelf_home",
+        "end_next_owner",
+        "end_fair_shelf",
+        "end_blue_chime"
+      ],
+      "font": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h",
+        "bytes": 5470,
+        "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
+        "member": "runtime/src/font.h",
+        "packaged_bytes": 5470,
+        "packaged_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+      },
+      "scene_preview_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/scene_preview_sheet.png",
+        "bytes": 135373,
+        "sha256": "4940efc632ad58f22473465cb1b33a34c11aa9fe827dcd5e3aec84a0a8b5c34f",
+        "member": "preview/scene_preview_sheet.png",
+        "packaged_bytes": 135373,
+        "packaged_sha256": "4940efc632ad58f22473465cb1b33a34c11aa9fe827dcd5e3aec84a0a8b5c34f"
+      },
+      "storyboard_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/storyboard_sheet.png",
+        "bytes": 52980,
+        "sha256": "7864f3a475caded37f7cddf9f56bf1aee7ab9f87e9ad8d66051712b1068d67c7",
+        "member": "preview/storyboard_sheet.png",
+        "packaged_bytes": 52980,
+        "packaged_sha256": "7864f3a475caded37f7cddf9f56bf1aee7ab9f87e9ad8d66051712b1068d67c7"
+      }
+    },
+    "project_report_bindings": {
+      "readiness": {
+        "present": true,
+        "member": "project/last-blue-spine.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/projects/last-blue-spine.wscvn.json",
+        "bytes": 128684,
+        "sha256": "f8191212d79e663dd6b3dd5ca42ebd3db0d20cc8081f07732426f8d4a3aea390"
+      },
+      "audit": {
+        "present": true,
+        "member": "project/last-blue-spine.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/projects/last-blue-spine.wscvn.json",
+        "bytes": 128684,
+        "sha256": "f8191212d79e663dd6b3dd5ca42ebd3db0d20cc8081f07732426f8d4a3aea390"
+      }
+    },
+    "audit_rom_binding": {
+      "present": true,
+      "member": "rom/last-blue-spine.wsc",
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local/last-blue-spine.wsc",
+      "bytes": 8388608,
+      "sha256": "18fbc53916e3a2885f6593e187b215743d743c9e20634f9474bc4540fe048c4a"
+    },
+    "manifest_artifacts": {
+      "project": {
+        "present": true,
+        "member": "project/last-blue-spine.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/projects/last-blue-spine.wscvn.json",
+        "bytes": 128684,
+        "sha256": "f8191212d79e663dd6b3dd5ca42ebd3db0d20cc8081f07732426f8d4a3aea390"
+      },
+      "rom": {
+        "present": true,
+        "member": "rom/last-blue-spine.wsc",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local/last-blue-spine.wsc",
+        "sha256": "18fbc53916e3a2885f6593e187b215743d743c9e20634f9474bc4540fe048c4a",
+        "md5": "0x8aef395f4cd02ddf7faaa07422377169",
+        "checksum": "0xca1e"
+      }
+    },
+    "release_summary": {
+      "lines": 43,
+      "expected_lines": 34,
+      "visual_evidence_lines": 8,
+      "has_visual_evidence": true,
+      "missing_expected_lines": []
+    }
+  }
+}

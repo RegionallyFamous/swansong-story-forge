@@ -1,0 +1,2806 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:18:21.319954+00:00",
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
+    "soft_keep": 10,
+    "targets": [
+      {
+        "name": "signal-before-dawn-slice",
+        "kind": "signal-slice",
+        "release_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice",
+        "archive_count": 129,
+        "archive_bytes": 149605335,
+        "soft_keep": 10,
+        "older_than_soft_keep": 119,
+        "oldest_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260709T140433Z-05397b7f1f7a.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip",
+        "release_report": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-report.json",
+          "exists": true,
+          "bytes": 1262,
+          "sha256": "9176d004c22d88538e34fda0205fa7407de28a8f5b5ff8ce37f14d7b995aeebe"
+        },
+        "verify_report": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-verify-report.json",
+          "exists": true,
+          "bytes": 2670,
+          "sha256": "20af0360555595adaf5889e9758ff874a5f2dd36e468ee6abe323beb864068bd"
+        },
+        "notes": [
+          "119 older archive(s) exceed the soft keep count; no files were deleted."
+        ],
+        "current_zip": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip",
+          "exists": true,
+          "bytes": 1566794,
+          "sha256": "44c813f02169225703a7776abd559d33d63747bace3bb748b28a85e12b50ecc8"
+        },
+        "current_zip_is_latest_by_name": true,
+        "verified_zip": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip",
+          "sha256": "44c813f02169225703a7776abd559d33d63747bace3bb748b28a85e12b50ecc8"
+        },
+        "current_workspace": {
+          "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
+          "checked": 54,
+          "missing": [],
+          "mismatches": [],
+          "stable_report_diffs": [
+            "reports/audit-guard-report.json",
+            "reports/graphics-contract-guard-report.json",
+            "reports/graphics-contract-report.json",
+            "reports/light-novel-readiness-guard-report.json",
+            "reports/light-novel-readiness-report.json",
+            "reports/signal-ship-gate-guard-report.json",
+            "reports/skill-mirror-guard-report.json",
+            "reports/skill-mirror-report.json",
+            "reports/source-tree-guard-report.json",
+            "reports/source-tree-report.json",
+            "reports/sprite-approval-guard-report.json",
+            "reports/text-contract-guard-report.json",
+            "reports/text-contract-report.json",
+            "reports/visual-contract-guard-report.json",
+            "reports/visual-contract-report.json",
+            "reports/visual-review-guard-report.json",
+            "reports/visual-review-report.json"
+          ],
+          "unmapped": []
+        },
+        "ship_evidence": {
+          "report": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/ship-report.json",
+            "exists": true,
+            "bytes": 32239,
+            "sha256": "e38396407c735fdb4e9887bd9b177dd58410b75689c9633cdf5197713d29f2a8"
+          },
+          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip",
+          "release_zip_sha256": "44c813f02169225703a7776abd559d33d63747bace3bb748b28a85e12b50ecc8",
+          "actual_zip": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip",
+            "exists": true,
+            "bytes": 1566794,
+            "sha256": "44c813f02169225703a7776abd559d33d63747bace3bb748b28a85e12b50ecc8"
+          },
+          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip",
+          "verified_zip_sha256": "44c813f02169225703a7776abd559d33d63747bace3bb748b28a85e12b50ecc8"
+        }
+      },
+      {
+        "name": "backlight-bazaar",
+        "kind": "game",
+        "release_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases",
+        "archive_count": 17,
+        "archive_bytes": 3406899,
+        "soft_keep": 10,
+        "older_than_soft_keep": 7,
+        "oldest_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260710T085529Z-21a1e1e07fa5.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260710T191718Z-fe9766cddc98.zip",
+        "release_report": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/release-report.json",
+          "exists": true,
+          "bytes": 1260,
+          "sha256": "0a82b3910630a481e765b54960ea2d6a5a0c6320e1f8f5020cd0dfb477a322ae"
+        },
+        "verify_report": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/release-verify-report.json",
+          "exists": true,
+          "bytes": 14120,
+          "sha256": "2509b0f671c71c573c48f16398207ab139ea54f756aa27ea74d1b3f1137f8951"
+        },
+        "notes": [
+          "7 older archive(s) exceed the soft keep count; no files were deleted."
+        ],
+        "current_zip": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260710T191718Z-fe9766cddc98.zip",
+          "exists": true,
+          "bytes": 239769,
+          "sha256": "95d51294b031e5ab0d8f11fae18731582c2560d8130ba2360f0221e876aee5d7"
+        },
+        "current_zip_is_latest_by_name": true,
+        "verified_zip": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260710T191718Z-fe9766cddc98.zip",
+          "sha256": "95d51294b031e5ab0d8f11fae18731582c2560d8130ba2360f0221e876aee5d7"
+        },
+        "current_workspace": {
+          "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar",
+          "checked": 31,
+          "missing": [],
+          "mismatches": [],
+          "stable_report_diffs": [],
+          "unmapped": [],
+          "extra_current": []
+        },
+        "game_verify_evidence": {
+          "has_readiness_assets": true,
+          "has_release_summary_visual_evidence": true,
+          "has_review_sheets_report": true,
+          "source_count": 2,
+          "background_asset_count": 3,
+          "character_asset_count": 6,
+          "sfx_asset_count": 0,
+          "expected_source_count": 2,
+          "expected_background_asset_count": 3,
+          "expected_character_asset_count": 6,
+          "expected_sfx_asset_count": 0,
+          "has_contact_sheet": true,
+          "extra_source_count": 0,
+          "live_readiness_assets": {
+            "present": true,
+            "checked": 15,
+            "mismatches": 0,
+            "missing": 0,
+            "unmapped": 0,
+            "extra_current": [],
+            "items": [
+              {
+                "label": "contact sheet",
+                "member": "preview/contact_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/contact_sheet.png",
+                "exists": true,
+                "reported_sha256": "e551094ca9b412e867e79ebd24eccb176959f5d3c5de704b93757ed38706a66e",
+                "current_sha256": "e551094ca9b412e867e79ebd24eccb176959f5d3c5de704b93757ed38706a66e",
+                "matches": true,
+                "bytes": 13933
+              },
+              {
+                "label": "review-sheets report",
+                "member": "reports/review-sheets-report.json",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/review-sheets-report.json",
+                "exists": true,
+                "reported_sha256": "9f461680c6e1a4e8a8c6a057be980f8d84e5ef6ea2bd867e8968f05628723fea",
+                "current_sha256": "9f461680c6e1a4e8a8c6a057be980f8d84e5ef6ea2bd867e8968f05628723fea",
+                "matches": true,
+                "bytes": 11648
+              },
+              {
+                "label": "scene preview sheet",
+                "member": "preview/scene_preview_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/scene_preview_sheet.png",
+                "exists": true,
+                "reported_sha256": "87f4cdaf456ac0d0600f54b09c0dfc9f1760650cbd57b4d82a070716d264ff11",
+                "current_sha256": "87f4cdaf456ac0d0600f54b09c0dfc9f1760650cbd57b4d82a070716d264ff11",
+                "matches": true,
+                "bytes": 51799
+              },
+              {
+                "label": "storyboard sheet",
+                "member": "preview/storyboard_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/storyboard_sheet.png",
+                "exists": true,
+                "reported_sha256": "1471dfab7adaac6c5034854d8400e5475bb117455cff681d54fbbbaaebcb7747",
+                "current_sha256": "1471dfab7adaac6c5034854d8400e5475bb117455cff681d54fbbbaaebcb7747",
+                "matches": true,
+                "bytes": 25864
+              },
+              {
+                "label": "source asset 1",
+                "member": "assets/sources/backgrounds_source.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/sources/backgrounds_source.png",
+                "exists": true,
+                "reported_sha256": "8618cf6a70c0fe2a330e66b16ee0ab4c16a5d14d87e55a87f25dcf915eb86852",
+                "current_sha256": "8618cf6a70c0fe2a330e66b16ee0ab4c16a5d14d87e55a87f25dcf915eb86852",
+                "matches": true,
+                "bytes": 5182
+              },
+              {
+                "label": "source asset 2",
+                "member": "assets/sources/characters_source.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/sources/characters_source.png",
+                "exists": true,
+                "reported_sha256": "4e0a10e5debbbb742601f6004c0b63dfe33df34eafb89597f2e9ddf9ad029957",
+                "current_sha256": "4e0a10e5debbbb742601f6004c0b63dfe33df34eafb89597f2e9ddf9ad029957",
+                "matches": true,
+                "bytes": 19582
+              },
+              {
+                "label": "background asset 1",
+                "member": "assets/backgrounds/market_stall.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/backgrounds/market_stall.png",
+                "exists": true,
+                "reported_sha256": "ef03ae2001b8a059abe7f5857d5ef1a47ccb87785bd79a8498328e5ec714b66c",
+                "current_sha256": "ef03ae2001b8a059abe7f5857d5ef1a47ccb87785bd79a8498328e5ec714b66c",
+                "matches": true,
+                "bytes": 1787
+              },
+              {
+                "label": "background asset 2",
+                "member": "assets/backgrounds/rooftop_swap.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/backgrounds/rooftop_swap.png",
+                "exists": true,
+                "reported_sha256": "b916eb8c8891619c5bdd892cc1980561f3db2052fb757cc7d2a305d106994b94",
+                "current_sha256": "b916eb8c8891619c5bdd892cc1980561f3db2052fb757cc7d2a305d106994b94",
+                "matches": true,
+                "bytes": 1552
+              },
+              {
+                "label": "background asset 3",
+                "member": "assets/backgrounds/tram_shelf.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/backgrounds/tram_shelf.png",
+                "exists": true,
+                "reported_sha256": "95622ce2751389c2d6b4c76219952a320cd6a262f6f5776b69028997e782a08d",
+                "current_sha256": "95622ce2751389c2d6b4c76219952a320cd6a262f6f5776b69028997e782a08d",
+                "matches": true,
+                "bytes": 1227
+              },
+              {
+                "label": "character asset 1",
+                "member": "assets/characters/mina_blink.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/characters/mina_blink.png",
+                "exists": true,
+                "reported_sha256": "e59ab3b830464da47f9e4c5afcbc455fb5e91c8458e157e758cd0ff9fe85d990",
+                "current_sha256": "e59ab3b830464da47f9e4c5afcbc455fb5e91c8458e157e758cd0ff9fe85d990",
+                "matches": true,
+                "bytes": 1517
+              },
+              {
+                "label": "character asset 2",
+                "member": "assets/characters/mina_neutral.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/characters/mina_neutral.png",
+                "exists": true,
+                "reported_sha256": "99d4ea98c57b1d400d23c885b5eaef94e7dcfa79019c1f5486405a01d461f849",
+                "current_sha256": "99d4ea98c57b1d400d23c885b5eaef94e7dcfa79019c1f5486405a01d461f849",
+                "matches": true,
+                "bytes": 1515
+              },
+              {
+                "label": "character asset 3",
+                "member": "assets/characters/mina_talk.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/characters/mina_talk.png",
+                "exists": true,
+                "reported_sha256": "326f89c16834040e41741022a79e43a018203daad99dbbbaadd320d231bcc4e2",
+                "current_sha256": "326f89c16834040e41741022a79e43a018203daad99dbbbaadd320d231bcc4e2",
+                "matches": true,
+                "bytes": 1524
+              },
+              {
+                "label": "character asset 4",
+                "member": "assets/characters/ren_blink.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/characters/ren_blink.png",
+                "exists": true,
+                "reported_sha256": "bf2924da9b5739519f4b0e2419bdc70377e1bee08823ce5fe5574cf7cb9cb88a",
+                "current_sha256": "bf2924da9b5739519f4b0e2419bdc70377e1bee08823ce5fe5574cf7cb9cb88a",
+                "matches": true,
+                "bytes": 1376
+              },
+              {
+                "label": "character asset 5",
+                "member": "assets/characters/ren_neutral.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/characters/ren_neutral.png",
+                "exists": true,
+                "reported_sha256": "59916d7778fc52565a693737fcbc76937dff5977306f3a4d414b991a03f85299",
+                "current_sha256": "59916d7778fc52565a693737fcbc76937dff5977306f3a4d414b991a03f85299",
+                "matches": true,
+                "bytes": 1373
+              },
+              {
+                "label": "character asset 6",
+                "member": "assets/characters/ren_talk.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/characters/ren_talk.png",
+                "exists": true,
+                "reported_sha256": "b0c39f97cace55e947f8ea502ecd1c0eb6a0c967efaa0f37884e5577bcbb3a2d",
+                "current_sha256": "b0c39f97cace55e947f8ea502ecd1c0eb6a0c967efaa0f37884e5577bcbb3a2d",
+                "matches": true,
+                "bytes": 1387
+              }
+            ]
+          },
+          "release_summary": {
+            "lines": 43,
+            "expected_lines": 34,
+            "visual_evidence_lines": 8,
+            "has_visual_evidence": true,
+            "missing_expected_lines": 0
+          }
+        },
+        "game_binding_evidence": {
+          "has_reports": true,
+          "has_project": true,
+          "has_rom": true,
+          "has_manifest": true,
+          "has_manifest_artifacts": true,
+          "has_package_sources": true,
+          "has_workspace": true,
+          "reports": {
+            "build": true,
+            "smoke": true,
+            "readiness": true,
+            "audit": true
+          },
+          "project_sha256": "75e0e274f656d459fbe2240883d4c42e43c4400fef67fa92b67967da75a7b0bb",
+          "rom_sha256": "fe9766cddc989870b9fff7b1d3d5a278e8d3bcd18fd2a75487def3b990c97df9",
+          "rom_md5": "0xc7c4655b9f7af6f42b52db447b4079fb",
+          "has_audit_rom_binding": true,
+          "audit_rom_sha256": "fe9766cddc989870b9fff7b1d3d5a278e8d3bcd18fd2a75487def3b990c97df9",
+          "manifest_files": 31,
+          "manifest_project_sha256": "75e0e274f656d459fbe2240883d4c42e43c4400fef67fa92b67967da75a7b0bb",
+          "manifest_rom_checksum": "0x6868",
+          "package_sources": {
+            "readme": {
+              "exists": true,
+              "sha256": "bc3a8254853d12f79ae66839258bd431361b30ebabd17e426bd7d27a927b857c",
+              "member": "docs/README.md"
+            },
+            "asset_builder": {
+              "exists": true,
+              "sha256": "95d20db3865ee89c01367bbf0b91a660c87740cfd30ad53300536627d832b01f",
+              "member": "source/build_backlight_bazaar.py"
+            },
+            "qa_report": {
+              "exists": true,
+              "sha256": "278911185d4269d5373932fc2eef904470b71465539b421e36a1c6de329a2a9d",
+              "member": "reports/backlight-bazaar-qa-report.json"
+            }
+          },
+          "has_review_sheets_report": true,
+          "workspace_checked": 31
+        },
+        "ship_evidence": {
+          "report": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/ship-report.json",
+            "exists": true,
+            "bytes": 12156,
+            "sha256": "85908e3e814147c51018517528dcf1e1d2f2a8910501fce94b9a403f0c5f6117"
+          },
+          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260710T191718Z-fe9766cddc98.zip",
+          "release_zip_sha256": "95d51294b031e5ab0d8f11fae18731582c2560d8130ba2360f0221e876aee5d7",
+          "actual_zip": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260710T191718Z-fe9766cddc98.zip",
+            "exists": true,
+            "bytes": 239769,
+            "sha256": "95d51294b031e5ab0d8f11fae18731582c2560d8130ba2360f0221e876aee5d7"
+          },
+          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260710T191718Z-fe9766cddc98.zip",
+          "verified_zip_sha256": "95d51294b031e5ab0d8f11fae18731582c2560d8130ba2360f0221e876aee5d7"
+        }
+      },
+      {
+        "name": "catalog-after-midnight",
+        "kind": "game",
+        "release_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases",
+        "archive_count": 44,
+        "archive_bytes": 8033113,
+        "soft_keep": 10,
+        "older_than_soft_keep": 34,
+        "oldest_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260710T052525Z-c14ae147379a.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260710T191725Z-b24b54a12373.zip",
+        "release_report": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/release-report.json",
+          "exists": true,
+          "bytes": 1290,
+          "sha256": "2d4964175372ffa5ce0529f9c945b4e61dd474889e80f0e2a2f731eca359256f"
+        },
+        "verify_report": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/release-verify-report.json",
+          "exists": true,
+          "bytes": 14394,
+          "sha256": "3ea6d0fb726cc4e6bcb9fe9f53786e203f486faeb3fcd096ff0a84cd8126974c"
+        },
+        "notes": [
+          "34 older archive(s) exceed the soft keep count; no files were deleted."
+        ],
+        "current_zip": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260710T191725Z-b24b54a12373.zip",
+          "exists": true,
+          "bytes": 284035,
+          "sha256": "97dcdc8c2c2242abb3d6e202eddd3c7f2a04048256870f25266077c4bd10670f"
+        },
+        "current_zip_is_latest_by_name": true,
+        "verified_zip": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260710T191725Z-b24b54a12373.zip",
+          "sha256": "97dcdc8c2c2242abb3d6e202eddd3c7f2a04048256870f25266077c4bd10670f"
+        },
+        "current_workspace": {
+          "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight",
+          "checked": 31,
+          "missing": [],
+          "mismatches": [],
+          "stable_report_diffs": [],
+          "unmapped": [],
+          "extra_current": []
+        },
+        "game_verify_evidence": {
+          "has_readiness_assets": true,
+          "has_release_summary_visual_evidence": true,
+          "has_review_sheets_report": true,
+          "source_count": 2,
+          "background_asset_count": 3,
+          "character_asset_count": 6,
+          "sfx_asset_count": 0,
+          "expected_source_count": 2,
+          "expected_background_asset_count": 3,
+          "expected_character_asset_count": 6,
+          "expected_sfx_asset_count": 0,
+          "has_contact_sheet": true,
+          "extra_source_count": 0,
+          "live_readiness_assets": {
+            "present": true,
+            "checked": 15,
+            "mismatches": 0,
+            "missing": 0,
+            "unmapped": 0,
+            "extra_current": [],
+            "items": [
+              {
+                "label": "contact sheet",
+                "member": "preview/contact_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/contact_sheet.png",
+                "exists": true,
+                "reported_sha256": "7cf316927feb7ce4855cc79d04623adda96656f2b8745e9062244ddb48d0c973",
+                "current_sha256": "7cf316927feb7ce4855cc79d04623adda96656f2b8745e9062244ddb48d0c973",
+                "matches": true,
+                "bytes": 28913
+              },
+              {
+                "label": "review-sheets report",
+                "member": "reports/review-sheets-report.json",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/review-sheets-report.json",
+                "exists": true,
+                "reported_sha256": "c774e2c1b17195a688e3890dd8383a616e14e8f8c5609764fb02f61f5ce9b07c",
+                "current_sha256": "c774e2c1b17195a688e3890dd8383a616e14e8f8c5609764fb02f61f5ce9b07c",
+                "matches": true,
+                "bytes": 14245
+              },
+              {
+                "label": "scene preview sheet",
+                "member": "preview/scene_preview_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/scene_preview_sheet.png",
+                "exists": true,
+                "reported_sha256": "05f9c6a46ed84b578a83aa5255e3c56f2e8ba86998735cf9f62bec5cad602608",
+                "current_sha256": "05f9c6a46ed84b578a83aa5255e3c56f2e8ba86998735cf9f62bec5cad602608",
+                "matches": true,
+                "bytes": 66397
+              },
+              {
+                "label": "storyboard sheet",
+                "member": "preview/storyboard_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/storyboard_sheet.png",
+                "exists": true,
+                "reported_sha256": "9e524614935241c08f4c930b11ac10fb07a178b58f5e47bcf31180953c03813d",
+                "current_sha256": "9e524614935241c08f4c930b11ac10fb07a178b58f5e47bcf31180953c03813d",
+                "matches": true,
+                "bytes": 33657
+              },
+              {
+                "label": "source asset 1",
+                "member": "assets/sources/backgrounds_imagegen_source.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/sources/backgrounds_imagegen_source.png",
+                "exists": true,
+                "reported_sha256": "4e5f62c84e51e2601d3e87c582ae13c7e40bc5e0d32432309f6173559db5193f",
+                "current_sha256": "4e5f62c84e51e2601d3e87c582ae13c7e40bc5e0d32432309f6173559db5193f",
+                "matches": true,
+                "bytes": 4317
+              },
+              {
+                "label": "source asset 2",
+                "member": "assets/sources/characters_imagegen_source.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/sources/characters_imagegen_source.png",
+                "exists": true,
+                "reported_sha256": "7e78037b339de8a342c1632a4f433520fefba0e482c32b2d6bcfbe320787c4b6",
+                "current_sha256": "7e78037b339de8a342c1632a4f433520fefba0e482c32b2d6bcfbe320787c4b6",
+                "matches": true,
+                "bytes": 20031
+              },
+              {
+                "label": "background asset 1",
+                "member": "assets/backgrounds/back_shelf.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/backgrounds/back_shelf.png",
+                "exists": true,
+                "reported_sha256": "f6b9a862150de0d9c6fe6693296b6ac56a39f537354c2dc5c47aba3e5f8caa61",
+                "current_sha256": "f6b9a862150de0d9c6fe6693296b6ac56a39f537354c2dc5c47aba3e5f8caa61",
+                "matches": true,
+                "bytes": 1127
+              },
+              {
+                "label": "background asset 2",
+                "member": "assets/backgrounds/last_train.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/backgrounds/last_train.png",
+                "exists": true,
+                "reported_sha256": "b5695de8a2edad1e566b1c0f61a3290b41a84b5af82a643801d956d44dd13a6d",
+                "current_sha256": "b5695de8a2edad1e566b1c0f61a3290b41a84b5af82a643801d956d44dd13a6d",
+                "matches": true,
+                "bytes": 1078
+              },
+              {
+                "label": "background asset 3",
+                "member": "assets/backgrounds/repair_counter.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/backgrounds/repair_counter.png",
+                "exists": true,
+                "reported_sha256": "f1082d2fed6135e93813545f5139ae051b7c0dad1ce1d631a4e4682fe876a52b",
+                "current_sha256": "f1082d2fed6135e93813545f5139ae051b7c0dad1ce1d631a4e4682fe876a52b",
+                "matches": true,
+                "bytes": 1407
+              },
+              {
+                "label": "character asset 1",
+                "member": "assets/characters/miki_blink.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/characters/miki_blink.png",
+                "exists": true,
+                "reported_sha256": "560c6d847585e1be2c632db9dc53d913c9afc95ba1485ed5f4d3ba97349846ea",
+                "current_sha256": "560c6d847585e1be2c632db9dc53d913c9afc95ba1485ed5f4d3ba97349846ea",
+                "matches": true,
+                "bytes": 2222
+              },
+              {
+                "label": "character asset 2",
+                "member": "assets/characters/miki_neutral.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/characters/miki_neutral.png",
+                "exists": true,
+                "reported_sha256": "1b8752004bc388a3142b33c3371b62bc90913b82346f87bd6b4845a9f3f44bc6",
+                "current_sha256": "1b8752004bc388a3142b33c3371b62bc90913b82346f87bd6b4845a9f3f44bc6",
+                "matches": true,
+                "bytes": 2122
+              },
+              {
+                "label": "character asset 3",
+                "member": "assets/characters/miki_talk.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/characters/miki_talk.png",
+                "exists": true,
+                "reported_sha256": "89763909d902c3f3729968aed2367644e0a415809becad59f30d650185f94c9f",
+                "current_sha256": "89763909d902c3f3729968aed2367644e0a415809becad59f30d650185f94c9f",
+                "matches": true,
+                "bytes": 2132
+              },
+              {
+                "label": "character asset 4",
+                "member": "assets/characters/nao_blink.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/characters/nao_blink.png",
+                "exists": true,
+                "reported_sha256": "50b3c20057e3b8e02fa69f6671b806ee333c55386b1b8eca9522ce81a3d8a48e",
+                "current_sha256": "50b3c20057e3b8e02fa69f6671b806ee333c55386b1b8eca9522ce81a3d8a48e",
+                "matches": true,
+                "bytes": 1903
+              },
+              {
+                "label": "character asset 5",
+                "member": "assets/characters/nao_neutral.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/characters/nao_neutral.png",
+                "exists": true,
+                "reported_sha256": "7b95aef2bbed6547601b6170c94fef9d2761705cb07ab9725e7a730cbf97db26",
+                "current_sha256": "7b95aef2bbed6547601b6170c94fef9d2761705cb07ab9725e7a730cbf97db26",
+                "matches": true,
+                "bytes": 1891
+              },
+              {
+                "label": "character asset 6",
+                "member": "assets/characters/nao_talk.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/characters/nao_talk.png",
+                "exists": true,
+                "reported_sha256": "f804853c88807d27431f6c1a11334097fd8975f316f3120c8c0c36b6f2d3c024",
+                "current_sha256": "f804853c88807d27431f6c1a11334097fd8975f316f3120c8c0c36b6f2d3c024",
+                "matches": true,
+                "bytes": 1913
+              }
+            ]
+          },
+          "release_summary": {
+            "lines": 43,
+            "expected_lines": 34,
+            "visual_evidence_lines": 8,
+            "has_visual_evidence": true,
+            "missing_expected_lines": 0
+          }
+        },
+        "game_binding_evidence": {
+          "has_reports": true,
+          "has_project": true,
+          "has_rom": true,
+          "has_manifest": true,
+          "has_manifest_artifacts": true,
+          "has_package_sources": true,
+          "has_workspace": true,
+          "reports": {
+            "build": true,
+            "smoke": true,
+            "readiness": true,
+            "audit": true
+          },
+          "project_sha256": "ec49ab473b663b9f193394d551fb6776df924f7dd88c57a53b75ade1d5275039",
+          "rom_sha256": "b24b54a12373d8f51ae825f30153780321ed04940924db91ba167b13997e8bd4",
+          "rom_md5": "0xa5d8191ee6c0fbc83591b102dc3e30e5",
+          "has_audit_rom_binding": true,
+          "audit_rom_sha256": "b24b54a12373d8f51ae825f30153780321ed04940924db91ba167b13997e8bd4",
+          "manifest_files": 31,
+          "manifest_project_sha256": "ec49ab473b663b9f193394d551fb6776df924f7dd88c57a53b75ade1d5275039",
+          "manifest_rom_checksum": "0x9ffc",
+          "package_sources": {
+            "readme": {
+              "exists": true,
+              "sha256": "84ff2b44ff8556264254803b0dea6b5b2a04b8955f414dd1a4c0aec8551cccfb",
+              "member": "docs/README.md"
+            },
+            "asset_builder": {
+              "exists": true,
+              "sha256": "cd57b8dae74e26278fa63a7c43e5493ab0828adbac1d9a76832570df831af4d2",
+              "member": "source/build_catalog_after_midnight.py"
+            },
+            "qa_report": {
+              "exists": true,
+              "sha256": "330f24a5ff7f2527a375d5aca5a5ed0f129ba6a6ba76dfc62d8cfb64a2942441",
+              "member": "reports/catalog-after-midnight-qa-report.json"
+            }
+          },
+          "has_review_sheets_report": true,
+          "workspace_checked": 31
+        },
+        "ship_evidence": {
+          "report": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/ship-report.json",
+            "exists": true,
+            "bytes": 12263,
+            "sha256": "6bd3eec5b99754c0f26547e5b2de034308882c70fcf088b831af3a1f92e0dc77"
+          },
+          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260710T191725Z-b24b54a12373.zip",
+          "release_zip_sha256": "97dcdc8c2c2242abb3d6e202eddd3c7f2a04048256870f25266077c4bd10670f",
+          "actual_zip": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260710T191725Z-b24b54a12373.zip",
+            "exists": true,
+            "bytes": 284035,
+            "sha256": "97dcdc8c2c2242abb3d6e202eddd3c7f2a04048256870f25266077c4bd10670f"
+          },
+          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260710T191725Z-b24b54a12373.zip",
+          "verified_zip_sha256": "97dcdc8c2c2242abb3d6e202eddd3c7f2a04048256870f25266077c4bd10670f"
+        }
+      },
+      {
+        "name": "last-blue-spine",
+        "kind": "game",
+        "release_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases",
+        "archive_count": 59,
+        "archive_bytes": 255683446,
+        "soft_keep": 10,
+        "older_than_soft_keep": 49,
+        "oldest_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260710T032623Z-876d23659a10.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260710T191732Z-18fbc53916e3.zip",
+        "release_report": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/release-report.json",
+          "exists": true,
+          "bytes": 1256,
+          "sha256": "d6e10849ab366087ab6357119ab70400775e42a34e300a78a59ec5c0cc3d8068"
+        },
+        "verify_report": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/release-verify-report.json",
+          "exists": true,
+          "bytes": 14026,
+          "sha256": "c4654847a398f17a3a96d0b49b73cb0f61aa62d7e948b1a77e34baec216f561b"
+        },
+        "notes": [
+          "49 older archive(s) exceed the soft keep count; no files were deleted."
+        ],
+        "current_zip": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260710T191732Z-18fbc53916e3.zip",
+          "exists": true,
+          "bytes": 4472090,
+          "sha256": "6ba3625f6546932e7f457446cdab54762c6d3c3c89bba3972e6a9bffb08b82c7"
+        },
+        "current_zip_is_latest_by_name": true,
+        "verified_zip": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260710T191732Z-18fbc53916e3.zip",
+          "sha256": "6ba3625f6546932e7f457446cdab54762c6d3c3c89bba3972e6a9bffb08b82c7"
+        },
+        "current_workspace": {
+          "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine",
+          "checked": 31,
+          "missing": [],
+          "mismatches": [],
+          "stable_report_diffs": [],
+          "unmapped": [],
+          "extra_current": []
+        },
+        "game_verify_evidence": {
+          "has_readiness_assets": true,
+          "has_release_summary_visual_evidence": true,
+          "has_review_sheets_report": true,
+          "source_count": 2,
+          "background_asset_count": 3,
+          "character_asset_count": 6,
+          "sfx_asset_count": 0,
+          "expected_source_count": 2,
+          "expected_background_asset_count": 3,
+          "expected_character_asset_count": 6,
+          "expected_sfx_asset_count": 0,
+          "has_contact_sheet": true,
+          "extra_source_count": 0,
+          "live_readiness_assets": {
+            "present": true,
+            "checked": 15,
+            "mismatches": 0,
+            "missing": 0,
+            "unmapped": 0,
+            "extra_current": [],
+            "items": [
+              {
+                "label": "contact sheet",
+                "member": "preview/contact_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/contact_sheet.png",
+                "exists": true,
+                "reported_sha256": "0cacf3ed0ddce88290c9cd4a4c841e503c7ba81d5f71a5c6ec255017d4506a33",
+                "current_sha256": "0cacf3ed0ddce88290c9cd4a4c841e503c7ba81d5f71a5c6ec255017d4506a33",
+                "matches": true,
+                "bytes": 62964
+              },
+              {
+                "label": "review-sheets report",
+                "member": "reports/review-sheets-report.json",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/review-sheets-report.json",
+                "exists": true,
+                "reported_sha256": "4af73106461aa45e58b1385d573f9bb1e8a321c0a24472430ebeae01f60d81e0",
+                "current_sha256": "4af73106461aa45e58b1385d573f9bb1e8a321c0a24472430ebeae01f60d81e0",
+                "matches": true,
+                "bytes": 9550
+              },
+              {
+                "label": "scene preview sheet",
+                "member": "preview/scene_preview_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/scene_preview_sheet.png",
+                "exists": true,
+                "reported_sha256": "4940efc632ad58f22473465cb1b33a34c11aa9fe827dcd5e3aec84a0a8b5c34f",
+                "current_sha256": "4940efc632ad58f22473465cb1b33a34c11aa9fe827dcd5e3aec84a0a8b5c34f",
+                "matches": true,
+                "bytes": 135373
+              },
+              {
+                "label": "storyboard sheet",
+                "member": "preview/storyboard_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/storyboard_sheet.png",
+                "exists": true,
+                "reported_sha256": "7864f3a475caded37f7cddf9f56bf1aee7ab9f87e9ad8d66051712b1068d67c7",
+                "current_sha256": "7864f3a475caded37f7cddf9f56bf1aee7ab9f87e9ad8d66051712b1068d67c7",
+                "matches": true,
+                "bytes": 52980
+              },
+              {
+                "label": "source asset 1",
+                "member": "assets/sources/backgrounds_imagegen_source.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/sources/backgrounds_imagegen_source.png",
+                "exists": true,
+                "reported_sha256": "059ca95839b30b8b836956e7fe30868255be4664c5180afb7510e77e591bd511",
+                "current_sha256": "059ca95839b30b8b836956e7fe30868255be4664c5180afb7510e77e591bd511",
+                "matches": true,
+                "bytes": 2135695
+              },
+              {
+                "label": "source asset 2",
+                "member": "assets/sources/characters_imagegen_source.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/sources/characters_imagegen_source.png",
+                "exists": true,
+                "reported_sha256": "985091bf98e7f6331ebf07164f1f10f410be29a5314cf659f3f47806e7d9b4d6",
+                "current_sha256": "985091bf98e7f6331ebf07164f1f10f410be29a5314cf659f3f47806e7d9b4d6",
+                "matches": true,
+                "bytes": 2004935
+              },
+              {
+                "label": "background asset 1",
+                "member": "assets/backgrounds/shelf_room.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/backgrounds/shelf_room.png",
+                "exists": true,
+                "reported_sha256": "4a4bff8055d094da4ddc85c18fef02a1b1f11d1c0e32ccb5df7d842b67fb4638",
+                "current_sha256": "4a4bff8055d094da4ddc85c18fef02a1b1f11d1c0e32ccb5df7d842b67fb4638",
+                "matches": true,
+                "bytes": 11997
+              },
+              {
+                "label": "background asset 2",
+                "member": "assets/backgrounds/station_swap.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/backgrounds/station_swap.png",
+                "exists": true,
+                "reported_sha256": "823e97c51ad7df1297650b21d075077a4282f7e5462ef33d165745abac8894d8",
+                "current_sha256": "823e97c51ad7df1297650b21d075077a4282f7e5462ef33d165745abac8894d8",
+                "matches": true,
+                "bytes": 12311
+              },
+              {
+                "label": "background asset 3",
+                "member": "assets/backgrounds/test_counter.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/backgrounds/test_counter.png",
+                "exists": true,
+                "reported_sha256": "10c1cf64d4f480886bf0496ea9b334ed1bed55e31bdd496226a1d0d55645b600",
+                "current_sha256": "10c1cf64d4f480886bf0496ea9b334ed1bed55e31bdd496226a1d0d55645b600",
+                "matches": true,
+                "bytes": 12688
+              },
+              {
+                "label": "character asset 1",
+                "member": "assets/characters/aya_blink.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/characters/aya_blink.png",
+                "exists": true,
+                "reported_sha256": "15253561d5c397b7dc6061e06cc08e7fba270ad800f911de617e4bc0c8de8fa3",
+                "current_sha256": "15253561d5c397b7dc6061e06cc08e7fba270ad800f911de617e4bc0c8de8fa3",
+                "matches": true,
+                "bytes": 5834
+              },
+              {
+                "label": "character asset 2",
+                "member": "assets/characters/aya_neutral.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/characters/aya_neutral.png",
+                "exists": true,
+                "reported_sha256": "45c5ff2e9e6ac1514eb12e09408b7e78970a29bb0bcb398979fa82f96dd5d6bc",
+                "current_sha256": "45c5ff2e9e6ac1514eb12e09408b7e78970a29bb0bcb398979fa82f96dd5d6bc",
+                "matches": true,
+                "bytes": 5829
+              },
+              {
+                "label": "character asset 3",
+                "member": "assets/characters/aya_talk.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/characters/aya_talk.png",
+                "exists": true,
+                "reported_sha256": "4041586d2a1d83e4f164024e539be867b8bd05911b5e52d384341653b40c645e",
+                "current_sha256": "4041586d2a1d83e4f164024e539be867b8bd05911b5e52d384341653b40c645e",
+                "matches": true,
+                "bytes": 5815
+              },
+              {
+                "label": "character asset 4",
+                "member": "assets/characters/ren_blink.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/characters/ren_blink.png",
+                "exists": true,
+                "reported_sha256": "dd275c6ff3777b182cf488d3951453b30e4edeffb36cacf7d91b6c549034d040",
+                "current_sha256": "dd275c6ff3777b182cf488d3951453b30e4edeffb36cacf7d91b6c549034d040",
+                "matches": true,
+                "bytes": 6322
+              },
+              {
+                "label": "character asset 5",
+                "member": "assets/characters/ren_neutral.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/characters/ren_neutral.png",
+                "exists": true,
+                "reported_sha256": "72d3787fee90caabf5a9d15dc71101e2cf0ad7131522a78c3dc2b9879c11d987",
+                "current_sha256": "72d3787fee90caabf5a9d15dc71101e2cf0ad7131522a78c3dc2b9879c11d987",
+                "matches": true,
+                "bytes": 6158
+              },
+              {
+                "label": "character asset 6",
+                "member": "assets/characters/ren_talk.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/characters/ren_talk.png",
+                "exists": true,
+                "reported_sha256": "4ce1e91e31b79da21e319bc71c0dae2dc78c68f343306fe783a4855f7ceaeaae",
+                "current_sha256": "4ce1e91e31b79da21e319bc71c0dae2dc78c68f343306fe783a4855f7ceaeaae",
+                "matches": true,
+                "bytes": 6229
+              }
+            ]
+          },
+          "release_summary": {
+            "lines": 43,
+            "expected_lines": 34,
+            "visual_evidence_lines": 8,
+            "has_visual_evidence": true,
+            "missing_expected_lines": 0
+          }
+        },
+        "game_binding_evidence": {
+          "has_reports": true,
+          "has_project": true,
+          "has_rom": true,
+          "has_manifest": true,
+          "has_manifest_artifacts": true,
+          "has_package_sources": true,
+          "has_workspace": true,
+          "reports": {
+            "build": true,
+            "smoke": true,
+            "readiness": true,
+            "audit": true
+          },
+          "project_sha256": "f8191212d79e663dd6b3dd5ca42ebd3db0d20cc8081f07732426f8d4a3aea390",
+          "rom_sha256": "18fbc53916e3a2885f6593e187b215743d743c9e20634f9474bc4540fe048c4a",
+          "rom_md5": "0x8aef395f4cd02ddf7faaa07422377169",
+          "has_audit_rom_binding": true,
+          "audit_rom_sha256": "18fbc53916e3a2885f6593e187b215743d743c9e20634f9474bc4540fe048c4a",
+          "manifest_files": 31,
+          "manifest_project_sha256": "f8191212d79e663dd6b3dd5ca42ebd3db0d20cc8081f07732426f8d4a3aea390",
+          "manifest_rom_checksum": "0xca1e",
+          "package_sources": {
+            "readme": {
+              "exists": true,
+              "sha256": "b583a7694e14d48cc710843b351e31e3d67cd2f69fb9b399d69a900c6454e0e3",
+              "member": "docs/README.md"
+            },
+            "asset_builder": {
+              "exists": true,
+              "sha256": "dc0c6bd76b76433d73c7ac8dec1cf351447ad1ee2f108e024bd82503e23ffc48",
+              "member": "source/build_last_blue_spine.py"
+            },
+            "qa_report": {
+              "exists": true,
+              "sha256": "c8c79b21d599dfdc726efc2e385e38f2035d35c7dc4d90fe9411b623a5aa9e38",
+              "member": "reports/last-blue-spine-qa-report.json"
+            }
+          },
+          "has_review_sheets_report": true,
+          "workspace_checked": 31
+        },
+        "ship_evidence": {
+          "report": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/ship-report.json",
+            "exists": true,
+            "bytes": 12140,
+            "sha256": "6287ac2bb6e1cda132b918945d68894504d56b5d5b1e5cc9906f3a2127f87545"
+          },
+          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260710T191732Z-18fbc53916e3.zip",
+          "release_zip_sha256": "6ba3625f6546932e7f457446cdab54762c6d3c3c89bba3972e6a9bffb08b82c7",
+          "actual_zip": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260710T191732Z-18fbc53916e3.zip",
+            "exists": true,
+            "bytes": 4472090,
+            "sha256": "6ba3625f6546932e7f457446cdab54762c6d3c3c89bba3972e6a9bffb08b82c7"
+          },
+          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260710T191732Z-18fbc53916e3.zip",
+          "verified_zip_sha256": "6ba3625f6546932e7f457446cdab54762c6d3c3c89bba3972e6a9bffb08b82c7"
+        }
+      },
+      {
+        "name": "mono-cart-morning",
+        "kind": "game",
+        "release_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases",
+        "archive_count": 4,
+        "archive_bytes": 1092785,
+        "soft_keep": 10,
+        "older_than_soft_keep": 0,
+        "oldest_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260710T111321Z-cee40c59b0cc.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260710T191738Z-30d54d816521.zip",
+        "release_report": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/release-report.json",
+          "exists": true,
+          "bytes": 1265,
+          "sha256": "1c03a014e6b51d6f59fa7b9c465e85a44ad5809e9c2505b443314537ae4d6209"
+        },
+        "verify_report": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/release-verify-report.json",
+          "exists": true,
+          "bytes": 14220,
+          "sha256": "9af4219a61abf603d4b327ca098a7ed00370c111323ae32db8e6af8aa802825a"
+        },
+        "notes": [],
+        "current_zip": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260710T191738Z-30d54d816521.zip",
+          "exists": true,
+          "bytes": 297771,
+          "sha256": "7e546294675073d3f2914e8aacde4fd2c13222f5d60fb1c8e9254aebeb7856a9"
+        },
+        "current_zip_is_latest_by_name": true,
+        "verified_zip": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260710T191738Z-30d54d816521.zip",
+          "sha256": "7e546294675073d3f2914e8aacde4fd2c13222f5d60fb1c8e9254aebeb7856a9"
+        },
+        "current_workspace": {
+          "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning",
+          "checked": 31,
+          "missing": [],
+          "mismatches": [],
+          "stable_report_diffs": [],
+          "unmapped": [],
+          "extra_current": []
+        },
+        "game_verify_evidence": {
+          "has_readiness_assets": true,
+          "has_release_summary_visual_evidence": true,
+          "has_review_sheets_report": true,
+          "source_count": 2,
+          "background_asset_count": 3,
+          "character_asset_count": 6,
+          "sfx_asset_count": 0,
+          "expected_source_count": 2,
+          "expected_background_asset_count": 3,
+          "expected_character_asset_count": 6,
+          "expected_sfx_asset_count": 0,
+          "has_contact_sheet": true,
+          "extra_source_count": 0,
+          "live_readiness_assets": {
+            "present": true,
+            "checked": 15,
+            "mismatches": 0,
+            "missing": 0,
+            "unmapped": 0,
+            "extra_current": [],
+            "items": [
+              {
+                "label": "contact sheet",
+                "member": "preview/contact_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/contact_sheet.png",
+                "exists": true,
+                "reported_sha256": "130ecfdcfbdde83bf6aa95f4d5f2f2da2fcd024b626858cc331fbafe8db0ee8f",
+                "current_sha256": "130ecfdcfbdde83bf6aa95f4d5f2f2da2fcd024b626858cc331fbafe8db0ee8f",
+                "matches": true,
+                "bytes": 30459
+              },
+              {
+                "label": "review-sheets report",
+                "member": "reports/review-sheets-report.json",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/review-sheets-report.json",
+                "exists": true,
+                "reported_sha256": "9a366ccfdfc5605ebce62ad5ac4260676840fbd37834c3a8181b519ee21be33f",
+                "current_sha256": "9a366ccfdfc5605ebce62ad5ac4260676840fbd37834c3a8181b519ee21be33f",
+                "matches": true,
+                "bytes": 13682
+              },
+              {
+                "label": "scene preview sheet",
+                "member": "preview/scene_preview_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/scene_preview_sheet.png",
+                "exists": true,
+                "reported_sha256": "0c5aa960588c27bebf588abd244d897540b2b1aa57423054e44f59aae7544cff",
+                "current_sha256": "0c5aa960588c27bebf588abd244d897540b2b1aa57423054e44f59aae7544cff",
+                "matches": true,
+                "bytes": 73301
+              },
+              {
+                "label": "storyboard sheet",
+                "member": "preview/storyboard_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/storyboard_sheet.png",
+                "exists": true,
+                "reported_sha256": "ea2e400388911884e5dd82aa1f73920de948559ee44706db299418d3127f7ccf",
+                "current_sha256": "ea2e400388911884e5dd82aa1f73920de948559ee44706db299418d3127f7ccf",
+                "matches": true,
+                "bytes": 37033
+              },
+              {
+                "label": "source asset 1",
+                "member": "assets/sources/backgrounds_source.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/sources/backgrounds_source.png",
+                "exists": true,
+                "reported_sha256": "fa07e2ddcdc30d1b0814065da25eaf04df8b18620c2b27b43c912c0ec14d351d",
+                "current_sha256": "fa07e2ddcdc30d1b0814065da25eaf04df8b18620c2b27b43c912c0ec14d351d",
+                "matches": true,
+                "bytes": 5865
+              },
+              {
+                "label": "source asset 2",
+                "member": "assets/sources/characters_source.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/sources/characters_source.png",
+                "exists": true,
+                "reported_sha256": "d2636e1c096d94dad89d222b5a1b0c54b4edced39fd437100012aa5e7c54c35a",
+                "current_sha256": "d2636e1c096d94dad89d222b5a1b0c54b4edced39fd437100012aa5e7c54c35a",
+                "matches": true,
+                "bytes": 18985
+              },
+              {
+                "label": "background asset 1",
+                "member": "assets/backgrounds/glass_case.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/backgrounds/glass_case.png",
+                "exists": true,
+                "reported_sha256": "aba48a22d6b161fbf46d49e54113ee69f8b8448f59414b2406f4cac6716677a1",
+                "current_sha256": "aba48a22d6b161fbf46d49e54113ee69f8b8448f59414b2406f4cac6716677a1",
+                "matches": true,
+                "bytes": 2004
+              },
+              {
+                "label": "background asset 2",
+                "member": "assets/backgrounds/market_aisle.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/backgrounds/market_aisle.png",
+                "exists": true,
+                "reported_sha256": "32011ae73dc5323b14a97a4d12883fe56cba96ad7e17ebe72553df2137d1d4f5",
+                "current_sha256": "32011ae73dc5323b14a97a4d12883fe56cba96ad7e17ebe72553df2137d1d4f5",
+                "matches": true,
+                "bytes": 1834
+              },
+              {
+                "label": "background asset 3",
+                "member": "assets/backgrounds/platform_trade.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/backgrounds/platform_trade.png",
+                "exists": true,
+                "reported_sha256": "20aab921e3c923c8f85673df47bc3aec56da740ac98a20d5e5c9284b3406eea1",
+                "current_sha256": "20aab921e3c923c8f85673df47bc3aec56da740ac98a20d5e5c9284b3406eea1",
+                "matches": true,
+                "bytes": 1143
+              },
+              {
+                "label": "character asset 1",
+                "member": "assets/characters/jun_blink.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/characters/jun_blink.png",
+                "exists": true,
+                "reported_sha256": "9ef6786af6c00b69ced388517b4c0e6678d4f4f647861d697068640141751a51",
+                "current_sha256": "9ef6786af6c00b69ced388517b4c0e6678d4f4f647861d697068640141751a51",
+                "matches": true,
+                "bytes": 1939
+              },
+              {
+                "label": "character asset 2",
+                "member": "assets/characters/jun_neutral.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/characters/jun_neutral.png",
+                "exists": true,
+                "reported_sha256": "3b6fed40e724873e1e16f11a771317372c1124e370f9930c0d14ff13f0fb2bc3",
+                "current_sha256": "3b6fed40e724873e1e16f11a771317372c1124e370f9930c0d14ff13f0fb2bc3",
+                "matches": true,
+                "bytes": 1935
+              },
+              {
+                "label": "character asset 3",
+                "member": "assets/characters/jun_talk.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/characters/jun_talk.png",
+                "exists": true,
+                "reported_sha256": "8039af674288b8482785804cf9928e2788680a1faa10a047a7623cf2abcee9ca",
+                "current_sha256": "8039af674288b8482785804cf9928e2788680a1faa10a047a7623cf2abcee9ca",
+                "matches": true,
+                "bytes": 1938
+              },
+              {
+                "label": "character asset 4",
+                "member": "assets/characters/sora_blink.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/characters/sora_blink.png",
+                "exists": true,
+                "reported_sha256": "0f5594e26b5d92e80528d71e488e60f2d0130b9d1d4152508f5be2014d491f74",
+                "current_sha256": "0f5594e26b5d92e80528d71e488e60f2d0130b9d1d4152508f5be2014d491f74",
+                "matches": true,
+                "bytes": 1968
+              },
+              {
+                "label": "character asset 5",
+                "member": "assets/characters/sora_neutral.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/characters/sora_neutral.png",
+                "exists": true,
+                "reported_sha256": "eabeeafa51ed5182cdfd838a532ab2686aae6de59a8713bd1dda9df026cd3543",
+                "current_sha256": "eabeeafa51ed5182cdfd838a532ab2686aae6de59a8713bd1dda9df026cd3543",
+                "matches": true,
+                "bytes": 1983
+              },
+              {
+                "label": "character asset 6",
+                "member": "assets/characters/sora_talk.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/characters/sora_talk.png",
+                "exists": true,
+                "reported_sha256": "fbfa976508e244f8ba77530d237d6cf4b32e016a7ff99ed13d522a2085ff3fef",
+                "current_sha256": "fbfa976508e244f8ba77530d237d6cf4b32e016a7ff99ed13d522a2085ff3fef",
+                "matches": true,
+                "bytes": 1995
+              }
+            ]
+          },
+          "release_summary": {
+            "lines": 43,
+            "expected_lines": 34,
+            "visual_evidence_lines": 8,
+            "has_visual_evidence": true,
+            "missing_expected_lines": 0
+          }
+        },
+        "game_binding_evidence": {
+          "has_reports": true,
+          "has_project": true,
+          "has_rom": true,
+          "has_manifest": true,
+          "has_manifest_artifacts": true,
+          "has_package_sources": true,
+          "has_workspace": true,
+          "reports": {
+            "build": true,
+            "smoke": true,
+            "readiness": true,
+            "audit": true
+          },
+          "project_sha256": "16ec8a1916bfaa06c34b003080504a44911e8c926504bbd6f7a389754d26b770",
+          "rom_sha256": "30d54d816521fe7738e37ce5c3f7e8e9b40ef44e357373136acb606b7e1a253d",
+          "rom_md5": "0x89334d7dd091735abe1bad0af76c6c20",
+          "has_audit_rom_binding": true,
+          "audit_rom_sha256": "30d54d816521fe7738e37ce5c3f7e8e9b40ef44e357373136acb606b7e1a253d",
+          "manifest_files": 31,
+          "manifest_project_sha256": "16ec8a1916bfaa06c34b003080504a44911e8c926504bbd6f7a389754d26b770",
+          "manifest_rom_checksum": "0x349f",
+          "package_sources": {
+            "readme": {
+              "exists": true,
+              "sha256": "1b4962474364fbc73f591aeae79c16c382a7bd07b2a286324a9c1197b7f1bf73",
+              "member": "docs/README.md"
+            },
+            "asset_builder": {
+              "exists": true,
+              "sha256": "c1a19e702f73fa1c0d6320c97c21da5c2a27ef379aafff2681369100d2e253c2",
+              "member": "source/build_mono_cart_morning.py"
+            },
+            "qa_report": {
+              "exists": true,
+              "sha256": "6a266b3974ba453caa3f7c72aac0400cd6c4554fec82f9bd39fd78b4e0bbb61a",
+              "member": "reports/mono-cart-morning-qa-report.json"
+            }
+          },
+          "has_review_sheets_report": true,
+          "workspace_checked": 31
+        },
+        "ship_evidence": {
+          "report": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/ship-report.json",
+            "exists": true,
+            "bytes": 12174,
+            "sha256": "7174c1609dc1fe3ee9102bdcaf1a25e480017adbb5ac2a4f23f1055e5b38ec03"
+          },
+          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260710T191738Z-30d54d816521.zip",
+          "release_zip_sha256": "7e546294675073d3f2914e8aacde4fd2c13222f5d60fb1c8e9254aebeb7856a9",
+          "actual_zip": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260710T191738Z-30d54d816521.zip",
+            "exists": true,
+            "bytes": 297771,
+            "sha256": "7e546294675073d3f2914e8aacde4fd2c13222f5d60fb1c8e9254aebeb7856a9"
+          },
+          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260710T191738Z-30d54d816521.zip",
+          "verified_zip_sha256": "7e546294675073d3f2914e8aacde4fd2c13222f5d60fb1c8e9254aebeb7856a9"
+        }
+      },
+      {
+        "name": "pocket-harbor",
+        "kind": "game",
+        "release_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases",
+        "archive_count": 51,
+        "archive_bytes": 193679399,
+        "soft_keep": 10,
+        "older_than_soft_keep": 41,
+        "oldest_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260710T042400Z-6126e1f77b4f.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260710T191745Z-079293d7dbba.zip",
+        "release_report": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/release-report.json",
+          "exists": true,
+          "bytes": 1246,
+          "sha256": "6b5676895f7e774cf180d92e080e63e1f1066419ba53e03dfa53ea5515c5ae81"
+        },
+        "verify_report": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/release-verify-report.json",
+          "exists": true,
+          "bytes": 14142,
+          "sha256": "fcf70ff955b4c5c97a32b9379803192ffb7006be1edef7a522e796a7fce86e1e"
+        },
+        "notes": [
+          "41 older archive(s) exceed the soft keep count; no files were deleted."
+        ],
+        "current_zip": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260710T191745Z-079293d7dbba.zip",
+          "exists": true,
+          "bytes": 3984295,
+          "sha256": "7c1f0ef3249a5fc5217ac1457b73002cc40ac1b2757cfae75648af3d8a454e2e"
+        },
+        "current_zip_is_latest_by_name": true,
+        "verified_zip": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260710T191745Z-079293d7dbba.zip",
+          "sha256": "7c1f0ef3249a5fc5217ac1457b73002cc40ac1b2757cfae75648af3d8a454e2e"
+        },
+        "current_workspace": {
+          "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor",
+          "checked": 31,
+          "missing": [],
+          "mismatches": [],
+          "stable_report_diffs": [],
+          "unmapped": [],
+          "extra_current": []
+        },
+        "game_verify_evidence": {
+          "has_readiness_assets": true,
+          "has_release_summary_visual_evidence": true,
+          "has_review_sheets_report": true,
+          "source_count": 2,
+          "background_asset_count": 3,
+          "character_asset_count": 6,
+          "sfx_asset_count": 0,
+          "expected_source_count": 2,
+          "expected_background_asset_count": 3,
+          "expected_character_asset_count": 6,
+          "expected_sfx_asset_count": 0,
+          "has_contact_sheet": true,
+          "extra_source_count": 0,
+          "live_readiness_assets": {
+            "present": true,
+            "checked": 15,
+            "mismatches": 0,
+            "missing": 0,
+            "unmapped": 0,
+            "extra_current": [],
+            "items": [
+              {
+                "label": "contact sheet",
+                "member": "preview/contact_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/contact_sheet.png",
+                "exists": true,
+                "reported_sha256": "a308c8ec736ef2d1d76736ac15da0a30dfd6ae0cecb6c32d1094e4c01a278c3e",
+                "current_sha256": "a308c8ec736ef2d1d76736ac15da0a30dfd6ae0cecb6c32d1094e4c01a278c3e",
+                "matches": true,
+                "bytes": 67029
+              },
+              {
+                "label": "review-sheets report",
+                "member": "reports/review-sheets-report.json",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/review-sheets-report.json",
+                "exists": true,
+                "reported_sha256": "3c3e3490e2a6c9c22fce567da70472c3153a5f882c0a43bd6b0ca1096a0f7ddf",
+                "current_sha256": "3c3e3490e2a6c9c22fce567da70472c3153a5f882c0a43bd6b0ca1096a0f7ddf",
+                "matches": true,
+                "bytes": 13679
+              },
+              {
+                "label": "scene preview sheet",
+                "member": "preview/scene_preview_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/scene_preview_sheet.png",
+                "exists": true,
+                "reported_sha256": "ce562c64a549a28a96310e763a1f612221502a83d337a94265c8145bc0d71847",
+                "current_sha256": "ce562c64a549a28a96310e763a1f612221502a83d337a94265c8145bc0d71847",
+                "matches": true,
+                "bytes": 212669
+              },
+              {
+                "label": "storyboard sheet",
+                "member": "preview/storyboard_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/storyboard_sheet.png",
+                "exists": true,
+                "reported_sha256": "97a1aa799795de02fb2305d4a4569e5f731e4cd4dc86341fcaa7ca4bfadd72c3",
+                "current_sha256": "97a1aa799795de02fb2305d4a4569e5f731e4cd4dc86341fcaa7ca4bfadd72c3",
+                "matches": true,
+                "bytes": 71068
+              },
+              {
+                "label": "source asset 1",
+                "member": "assets/sources/backgrounds_imagegen_source.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/sources/backgrounds_imagegen_source.png",
+                "exists": true,
+                "reported_sha256": "ff9e97d2d37e456a3aca2f3826f36cdb9a0d66ac01dc0a18bdf646508cc45c51",
+                "current_sha256": "ff9e97d2d37e456a3aca2f3826f36cdb9a0d66ac01dc0a18bdf646508cc45c51",
+                "matches": true,
+                "bytes": 1697619
+              },
+              {
+                "label": "source asset 2",
+                "member": "assets/sources/characters_imagegen_source.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/sources/characters_imagegen_source.png",
+                "exists": true,
+                "reported_sha256": "02260a9f6aabde1c91d99e1c9a4c8ebb04c0dae94bb0527c3362e2f0a60a2779",
+                "current_sha256": "02260a9f6aabde1c91d99e1c9a4c8ebb04c0dae94bb0527c3362e2f0a60a2779",
+                "matches": true,
+                "bytes": 1770293
+              },
+              {
+                "label": "background asset 1",
+                "member": "assets/backgrounds/rain_counter.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/backgrounds/rain_counter.png",
+                "exists": true,
+                "reported_sha256": "c6365aeabe325126f517d2b68ed60ada2fb0e85c5222c067bec021ab1fdd753e",
+                "current_sha256": "c6365aeabe325126f517d2b68ed60ada2fb0e85c5222c067bec021ab1fdd753e",
+                "matches": true,
+                "bytes": 14359
+              },
+              {
+                "label": "background asset 2",
+                "member": "assets/backgrounds/shelf_room.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/backgrounds/shelf_room.png",
+                "exists": true,
+                "reported_sha256": "aa137feea6b056d8652e149cd70bb947290d4fa245459de6aadead8035d259d4",
+                "current_sha256": "aa137feea6b056d8652e149cd70bb947290d4fa245459de6aadead8035d259d4",
+                "matches": true,
+                "bytes": 11988
+              },
+              {
+                "label": "background asset 3",
+                "member": "assets/backgrounds/swap_table.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/backgrounds/swap_table.png",
+                "exists": true,
+                "reported_sha256": "c8024a42763d81d9fabf003b4397b0c3a836ecbd50bdc233f3d7bbcb9dbcf54b",
+                "current_sha256": "c8024a42763d81d9fabf003b4397b0c3a836ecbd50bdc233f3d7bbcb9dbcf54b",
+                "matches": true,
+                "bytes": 15729
+              },
+              {
+                "label": "character asset 1",
+                "member": "assets/characters/mina_blink.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/characters/mina_blink.png",
+                "exists": true,
+                "reported_sha256": "95c1e8d0532691d3bd2c9cc2b80c44803ef2a80417522a8d0891a07bf8c89549",
+                "current_sha256": "95c1e8d0532691d3bd2c9cc2b80c44803ef2a80417522a8d0891a07bf8c89549",
+                "matches": true,
+                "bytes": 5674
+              },
+              {
+                "label": "character asset 2",
+                "member": "assets/characters/mina_neutral.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/characters/mina_neutral.png",
+                "exists": true,
+                "reported_sha256": "dfca0f7a742e9e718bc435e263167d731d7964634aad733659ae360e4209f5e1",
+                "current_sha256": "dfca0f7a742e9e718bc435e263167d731d7964634aad733659ae360e4209f5e1",
+                "matches": true,
+                "bytes": 5617
+              },
+              {
+                "label": "character asset 3",
+                "member": "assets/characters/mina_talk.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/characters/mina_talk.png",
+                "exists": true,
+                "reported_sha256": "2a067219297652288d2a0efba00d96bddaa0bb285bc3f5ac48034134e9591638",
+                "current_sha256": "2a067219297652288d2a0efba00d96bddaa0bb285bc3f5ac48034134e9591638",
+                "matches": true,
+                "bytes": 5778
+              },
+              {
+                "label": "character asset 4",
+                "member": "assets/characters/ren_blink.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/characters/ren_blink.png",
+                "exists": true,
+                "reported_sha256": "217a04d86ec8b2f6997e542e2b2738b639afe0b2b71c8afa6d7a7e466de4584c",
+                "current_sha256": "217a04d86ec8b2f6997e542e2b2738b639afe0b2b71c8afa6d7a7e466de4584c",
+                "matches": true,
+                "bytes": 5909
+              },
+              {
+                "label": "character asset 5",
+                "member": "assets/characters/ren_neutral.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/characters/ren_neutral.png",
+                "exists": true,
+                "reported_sha256": "4bdb5053c0a0aa6bf137c3b26fce0337bf1caa22b0af40c644413c26ac06b783",
+                "current_sha256": "4bdb5053c0a0aa6bf137c3b26fce0337bf1caa22b0af40c644413c26ac06b783",
+                "matches": true,
+                "bytes": 5752
+              },
+              {
+                "label": "character asset 6",
+                "member": "assets/characters/ren_talk.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/characters/ren_talk.png",
+                "exists": true,
+                "reported_sha256": "d6015da912bce9606139d4789c3386ecacb058ba2682dd9637cf5289886346f7",
+                "current_sha256": "d6015da912bce9606139d4789c3386ecacb058ba2682dd9637cf5289886346f7",
+                "matches": true,
+                "bytes": 5754
+              }
+            ]
+          },
+          "release_summary": {
+            "lines": 43,
+            "expected_lines": 34,
+            "visual_evidence_lines": 8,
+            "has_visual_evidence": true,
+            "missing_expected_lines": 0
+          }
+        },
+        "game_binding_evidence": {
+          "has_reports": true,
+          "has_project": true,
+          "has_rom": true,
+          "has_manifest": true,
+          "has_manifest_artifacts": true,
+          "has_package_sources": true,
+          "has_workspace": true,
+          "reports": {
+            "build": true,
+            "smoke": true,
+            "readiness": true,
+            "audit": true
+          },
+          "project_sha256": "030317635dd49c0ca6aa191cd4a099eabff50f5015593cb4ea86a2c3b5817603",
+          "rom_sha256": "079293d7dbba5d9d42085141f0c9323e5e11added72be0d8bec224195a3efeb3",
+          "rom_md5": "0xbbdd43e4df39e7901e91c1035bf838e4",
+          "has_audit_rom_binding": true,
+          "audit_rom_sha256": "079293d7dbba5d9d42085141f0c9323e5e11added72be0d8bec224195a3efeb3",
+          "manifest_files": 31,
+          "manifest_project_sha256": "030317635dd49c0ca6aa191cd4a099eabff50f5015593cb4ea86a2c3b5817603",
+          "manifest_rom_checksum": "0x6d04",
+          "package_sources": {
+            "readme": {
+              "exists": true,
+              "sha256": "67b0980819071b7999fb1c1a621104acf94357fcde5ab3f841afe5da30b781ed",
+              "member": "docs/README.md"
+            },
+            "asset_builder": {
+              "exists": true,
+              "sha256": "366ff37cd335c412494a3338c6ffbd1df09e2fb686eafb827be67385deb1d67c",
+              "member": "source/build_pocket_harbor.py"
+            },
+            "qa_report": {
+              "exists": true,
+              "sha256": "e484e3bf822706e55a4f8e997baeddb69bd67f6f1fe99d63199056fb34dcb65d",
+              "member": "reports/pocket-harbor-qa-report.json"
+            }
+          },
+          "has_review_sheets_report": true,
+          "workspace_checked": 31
+        },
+        "ship_evidence": {
+          "report": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/ship-report.json",
+            "exists": true,
+            "bytes": 12105,
+            "sha256": "a817adef061cc073042f3ab14a1dd9d13595e6055dd5740b6c58168698c184ea"
+          },
+          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260710T191745Z-079293d7dbba.zip",
+          "release_zip_sha256": "7c1f0ef3249a5fc5217ac1457b73002cc40ac1b2757cfae75648af3d8a454e2e",
+          "actual_zip": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260710T191745Z-079293d7dbba.zip",
+            "exists": true,
+            "bytes": 3984295,
+            "sha256": "7c1f0ef3249a5fc5217ac1457b73002cc40ac1b2757cfae75648af3d8a454e2e"
+          },
+          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260710T191745Z-079293d7dbba.zip",
+          "verified_zip_sha256": "7c1f0ef3249a5fc5217ac1457b73002cc40ac1b2757cfae75648af3d8a454e2e"
+        }
+      },
+      {
+        "name": "soft-click-sunday",
+        "kind": "game",
+        "release_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases",
+        "archive_count": 72,
+        "archive_bytes": 305271782,
+        "soft_keep": 10,
+        "older_than_soft_keep": 62,
+        "oldest_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260710T014500Z-8d8434f4fddf.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260710T191752Z-dc95468ac60f.zip",
+        "release_report": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/release-report.json",
+          "exists": true,
+          "bytes": 1266,
+          "sha256": "33fe18f2830b9ba7e7467d68b70ef455a58ccef87f33f0b74367a7bf0ac9e26c"
+        },
+        "verify_report": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/release-verify-report.json",
+          "exists": true,
+          "bytes": 14195,
+          "sha256": "12ac5012005057e91a400919f8cee156cbd8c5c3e475fa5c46408948aa8d0204"
+        },
+        "notes": [
+          "62 older archive(s) exceed the soft keep count; no files were deleted."
+        ],
+        "current_zip": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260710T191752Z-dc95468ac60f.zip",
+          "exists": true,
+          "bytes": 4436111,
+          "sha256": "080810d88ff2e03bfa1c06021cd5061b43ae258191340fce68063d141f26ee32"
+        },
+        "current_zip_is_latest_by_name": true,
+        "verified_zip": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260710T191752Z-dc95468ac60f.zip",
+          "sha256": "080810d88ff2e03bfa1c06021cd5061b43ae258191340fce68063d141f26ee32"
+        },
+        "current_workspace": {
+          "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday",
+          "checked": 31,
+          "missing": [],
+          "mismatches": [],
+          "stable_report_diffs": [],
+          "unmapped": [],
+          "extra_current": []
+        },
+        "game_verify_evidence": {
+          "has_readiness_assets": true,
+          "has_release_summary_visual_evidence": true,
+          "has_review_sheets_report": true,
+          "source_count": 2,
+          "background_asset_count": 3,
+          "character_asset_count": 6,
+          "sfx_asset_count": 0,
+          "expected_source_count": 2,
+          "expected_background_asset_count": 3,
+          "expected_character_asset_count": 6,
+          "expected_sfx_asset_count": 0,
+          "has_contact_sheet": true,
+          "extra_source_count": 0,
+          "live_readiness_assets": {
+            "present": true,
+            "checked": 15,
+            "mismatches": 0,
+            "missing": 0,
+            "unmapped": 0,
+            "extra_current": [],
+            "items": [
+              {
+                "label": "contact sheet",
+                "member": "preview/contact_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/contact_sheet.png",
+                "exists": true,
+                "reported_sha256": "7674fc70e2872e86c0a7520b2ed107211bf265278aff3a94f74820fadf3e3d05",
+                "current_sha256": "7674fc70e2872e86c0a7520b2ed107211bf265278aff3a94f74820fadf3e3d05",
+                "matches": true,
+                "bytes": 71624
+              },
+              {
+                "label": "review-sheets report",
+                "member": "reports/review-sheets-report.json",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/review-sheets-report.json",
+                "exists": true,
+                "reported_sha256": "238f8ce60a95d7e300f5a1ebfcc3ce2d43073956eb284e2f6a48bcd614c2362a",
+                "current_sha256": "238f8ce60a95d7e300f5a1ebfcc3ce2d43073956eb284e2f6a48bcd614c2362a",
+                "matches": true,
+                "bytes": 12169
+              },
+              {
+                "label": "scene preview sheet",
+                "member": "preview/scene_preview_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/scene_preview_sheet.png",
+                "exists": true,
+                "reported_sha256": "75b4ef0cd5c262cc3367a8f28ce3d8f1d333b05262918e67b259b9ee03996e14",
+                "current_sha256": "75b4ef0cd5c262cc3367a8f28ce3d8f1d333b05262918e67b259b9ee03996e14",
+                "matches": true,
+                "bytes": 195253
+              },
+              {
+                "label": "storyboard sheet",
+                "member": "preview/storyboard_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/storyboard_sheet.png",
+                "exists": true,
+                "reported_sha256": "6d5f8db304885d4bffc060a98ae8cc3b56ac4e162e3b2c8fe9790f9d65ad916c",
+                "current_sha256": "6d5f8db304885d4bffc060a98ae8cc3b56ac4e162e3b2c8fe9790f9d65ad916c",
+                "matches": true,
+                "bytes": 69734
+              },
+              {
+                "label": "source asset 1",
+                "member": "assets/sources/backgrounds_imagegen_source.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/sources/backgrounds_imagegen_source.png",
+                "exists": true,
+                "reported_sha256": "9861681d9f81c74edcde6d3caace0e166ba6338ec4925c60b13a2cddb8828d8e",
+                "current_sha256": "9861681d9f81c74edcde6d3caace0e166ba6338ec4925c60b13a2cddb8828d8e",
+                "matches": true,
+                "bytes": 2067443
+              },
+              {
+                "label": "source asset 2",
+                "member": "assets/sources/characters_imagegen_source.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/sources/characters_imagegen_source.png",
+                "exists": true,
+                "reported_sha256": "b6423ede1c88a4085adb53e3b14540cfd2a44c6c080b7c9b3d73de2c0ff19a6b",
+                "current_sha256": "b6423ede1c88a4085adb53e3b14540cfd2a44c6c080b7c9b3d73de2c0ff19a6b",
+                "matches": true,
+                "bytes": 1852719
+              },
+              {
+                "label": "background asset 1",
+                "member": "assets/backgrounds/game_room.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/backgrounds/game_room.png",
+                "exists": true,
+                "reported_sha256": "7479212a4c19643aa268305c07a856d93de5353e8b7a86ef21a1d3d8354072b5",
+                "current_sha256": "7479212a4c19643aa268305c07a856d93de5353e8b7a86ef21a1d3d8354072b5",
+                "matches": true,
+                "bytes": 15527
+              },
+              {
+                "label": "background asset 2",
+                "member": "assets/backgrounds/shop_counter.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/backgrounds/shop_counter.png",
+                "exists": true,
+                "reported_sha256": "92199e0eebb51880ace798c7445fb509eaa04bacbab860f3fcdde4bfedc07d86",
+                "current_sha256": "92199e0eebb51880ace798c7445fb509eaa04bacbab860f3fcdde4bfedc07d86",
+                "matches": true,
+                "bytes": 14951
+              },
+              {
+                "label": "background asset 3",
+                "member": "assets/backgrounds/swap_platform.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/backgrounds/swap_platform.png",
+                "exists": true,
+                "reported_sha256": "1b54328ef2b0a6979656fd9f2e35f1fb0b33de3f0b92e1302d447bf76f724ca4",
+                "current_sha256": "1b54328ef2b0a6979656fd9f2e35f1fb0b33de3f0b92e1302d447bf76f724ca4",
+                "matches": true,
+                "bytes": 15892
+              },
+              {
+                "label": "character asset 1",
+                "member": "assets/characters/mina_blink.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/characters/mina_blink.png",
+                "exists": true,
+                "reported_sha256": "bb7a9151b79649b9dbb8e1c1b7b7df2da5635adc6ef593eac9c07481fe257b82",
+                "current_sha256": "bb7a9151b79649b9dbb8e1c1b7b7df2da5635adc6ef593eac9c07481fe257b82",
+                "matches": true,
+                "bytes": 5625
+              },
+              {
+                "label": "character asset 2",
+                "member": "assets/characters/mina_neutral.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/characters/mina_neutral.png",
+                "exists": true,
+                "reported_sha256": "c6fdb10122134fd02db17c5ff22a6b951276c77ed9d300c3ff2e1f9ab7aadd6f",
+                "current_sha256": "c6fdb10122134fd02db17c5ff22a6b951276c77ed9d300c3ff2e1f9ab7aadd6f",
+                "matches": true,
+                "bytes": 5678
+              },
+              {
+                "label": "character asset 3",
+                "member": "assets/characters/mina_talk.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/characters/mina_talk.png",
+                "exists": true,
+                "reported_sha256": "a1e792c3ea6cf69dd3c017d551a0241cbd3adb1c5fc748066ba9848024f1a15d",
+                "current_sha256": "a1e792c3ea6cf69dd3c017d551a0241cbd3adb1c5fc748066ba9848024f1a15d",
+                "matches": true,
+                "bytes": 5649
+              },
+              {
+                "label": "character asset 4",
+                "member": "assets/characters/niko_blink.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/characters/niko_blink.png",
+                "exists": true,
+                "reported_sha256": "b1f5fbf6cb52da5752cee794303ced1d5916fba07da6d02062532785b78cde57",
+                "current_sha256": "b1f5fbf6cb52da5752cee794303ced1d5916fba07da6d02062532785b78cde57",
+                "matches": true,
+                "bytes": 5628
+              },
+              {
+                "label": "character asset 5",
+                "member": "assets/characters/niko_neutral.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/characters/niko_neutral.png",
+                "exists": true,
+                "reported_sha256": "82ef0562ea8edfecb32f48f15c5e04ef3d9f72a2d5ff5681c9a3223ce62c5015",
+                "current_sha256": "82ef0562ea8edfecb32f48f15c5e04ef3d9f72a2d5ff5681c9a3223ce62c5015",
+                "matches": true,
+                "bytes": 5694
+              },
+              {
+                "label": "character asset 6",
+                "member": "assets/characters/niko_talk.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/characters/niko_talk.png",
+                "exists": true,
+                "reported_sha256": "5d338ddebaafad5d1aab96482d125dab3672c0f776977af1c8ddc37fc17d89b1",
+                "current_sha256": "5d338ddebaafad5d1aab96482d125dab3672c0f776977af1c8ddc37fc17d89b1",
+                "matches": true,
+                "bytes": 5708
+              }
+            ]
+          },
+          "release_summary": {
+            "lines": 43,
+            "expected_lines": 34,
+            "visual_evidence_lines": 8,
+            "has_visual_evidence": true,
+            "missing_expected_lines": 0
+          }
+        },
+        "game_binding_evidence": {
+          "has_reports": true,
+          "has_project": true,
+          "has_rom": true,
+          "has_manifest": true,
+          "has_manifest_artifacts": true,
+          "has_package_sources": true,
+          "has_workspace": true,
+          "reports": {
+            "build": true,
+            "smoke": true,
+            "readiness": true,
+            "audit": true
+          },
+          "project_sha256": "08d9ab6055254285adbc390ab8f6489b48153200ec10e1617d076a0c4a55e59e",
+          "rom_sha256": "dc95468ac60f88b33d4728ea6e980e05e3c724b509551e505616ccb73005ec07",
+          "rom_md5": "0x823ae6a618fd728eb102f7931afc1382",
+          "has_audit_rom_binding": true,
+          "audit_rom_sha256": "dc95468ac60f88b33d4728ea6e980e05e3c724b509551e505616ccb73005ec07",
+          "manifest_files": 31,
+          "manifest_project_sha256": "08d9ab6055254285adbc390ab8f6489b48153200ec10e1617d076a0c4a55e59e",
+          "manifest_rom_checksum": "0xca78",
+          "package_sources": {
+            "readme": {
+              "exists": true,
+              "sha256": "e5e50aa8f6953298b2f9230154956a611be088760af5cb32f15e7b5a6b0b88b3",
+              "member": "docs/README.md"
+            },
+            "asset_builder": {
+              "exists": true,
+              "sha256": "9193f513cc9d0b6cb3426830fffec8c93f3e98e7c9239a6cad75f71e7bea51d4",
+              "member": "source/build_soft_click_sunday.py"
+            },
+            "qa_report": {
+              "exists": true,
+              "sha256": "91aa77f10ce4b2939b7b6b824a88f263376226facdfdf238f1de396f8bebda4e",
+              "member": "reports/soft-click-sunday-qa-report.json"
+            }
+          },
+          "has_review_sheets_report": true,
+          "workspace_checked": 31
+        },
+        "ship_evidence": {
+          "report": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/ship-report.json",
+            "exists": true,
+            "bytes": 12175,
+            "sha256": "32e3994afd449fe13eece65f90f1829788712eb22df2cc555821d1db38334e8d"
+          },
+          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260710T191752Z-dc95468ac60f.zip",
+          "release_zip_sha256": "080810d88ff2e03bfa1c06021cd5061b43ae258191340fce68063d141f26ee32",
+          "actual_zip": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260710T191752Z-dc95468ac60f.zip",
+            "exists": true,
+            "bytes": 4436111,
+            "sha256": "080810d88ff2e03bfa1c06021cd5061b43ae258191340fce68063d141f26ee32"
+          },
+          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260710T191752Z-dc95468ac60f.zip",
+          "verified_zip_sha256": "080810d88ff2e03bfa1c06021cd5061b43ae258191340fce68063d141f26ee32"
+        }
+      },
+      {
+        "name": "swan-case-club",
+        "kind": "game",
+        "release_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases",
+        "archive_count": 19,
+        "archive_bytes": 3771299,
+        "soft_keep": 10,
+        "older_than_soft_keep": 9,
+        "oldest_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260710T094119Z-c3ca948463fb.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260710T191759Z-6c2dae651cb1.zip",
+        "release_report": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/release-report.json",
+          "exists": true,
+          "bytes": 1250,
+          "sha256": "b9c11db56d1a9fb6f89f7276b74343468b2690835e24b0c34623fbb059889651"
+        },
+        "verify_report": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/release-verify-report.json",
+          "exists": true,
+          "bytes": 14063,
+          "sha256": "c64c1cec0eb99c0152047ffe89dea24a38aec0be11e3f2e60128b7fe781d2dd9"
+        },
+        "notes": [
+          "9 older archive(s) exceed the soft keep count; no files were deleted."
+        ],
+        "current_zip": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260710T191759Z-6c2dae651cb1.zip",
+          "exists": true,
+          "bytes": 241212,
+          "sha256": "bfa1778053ac5c19e961281934618747f61ebbf272d7acb67b34a62add5420e8"
+        },
+        "current_zip_is_latest_by_name": true,
+        "verified_zip": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260710T191759Z-6c2dae651cb1.zip",
+          "sha256": "bfa1778053ac5c19e961281934618747f61ebbf272d7acb67b34a62add5420e8"
+        },
+        "current_workspace": {
+          "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club",
+          "checked": 31,
+          "missing": [],
+          "mismatches": [],
+          "stable_report_diffs": [],
+          "unmapped": [],
+          "extra_current": []
+        },
+        "game_verify_evidence": {
+          "has_readiness_assets": true,
+          "has_release_summary_visual_evidence": true,
+          "has_review_sheets_report": true,
+          "source_count": 2,
+          "background_asset_count": 3,
+          "character_asset_count": 6,
+          "sfx_asset_count": 0,
+          "expected_source_count": 2,
+          "expected_background_asset_count": 3,
+          "expected_character_asset_count": 6,
+          "expected_sfx_asset_count": 0,
+          "has_contact_sheet": true,
+          "extra_source_count": 0,
+          "live_readiness_assets": {
+            "present": true,
+            "checked": 15,
+            "mismatches": 0,
+            "missing": 0,
+            "unmapped": 0,
+            "extra_current": [],
+            "items": [
+              {
+                "label": "contact sheet",
+                "member": "preview/contact_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/contact_sheet.png",
+                "exists": true,
+                "reported_sha256": "e551094ca9b412e867e79ebd24eccb176959f5d3c5de704b93757ed38706a66e",
+                "current_sha256": "e551094ca9b412e867e79ebd24eccb176959f5d3c5de704b93757ed38706a66e",
+                "matches": true,
+                "bytes": 13933
+              },
+              {
+                "label": "review-sheets report",
+                "member": "reports/review-sheets-report.json",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/review-sheets-report.json",
+                "exists": true,
+                "reported_sha256": "034ce3fa2d9f402986f105bf20c0ebf7c03fda291edbcc0de2ffc542549cd76e",
+                "current_sha256": "034ce3fa2d9f402986f105bf20c0ebf7c03fda291edbcc0de2ffc542549cd76e",
+                "matches": true,
+                "bytes": 11623
+              },
+              {
+                "label": "scene preview sheet",
+                "member": "preview/scene_preview_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/scene_preview_sheet.png",
+                "exists": true,
+                "reported_sha256": "804370e54e7661d480d834786dc772e10acd7973faa8800ac8236809d6708bc7",
+                "current_sha256": "804370e54e7661d480d834786dc772e10acd7973faa8800ac8236809d6708bc7",
+                "matches": true,
+                "bytes": 52603
+              },
+              {
+                "label": "storyboard sheet",
+                "member": "preview/storyboard_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/storyboard_sheet.png",
+                "exists": true,
+                "reported_sha256": "e209f63484feb9d1d70fc8fd6fbfe81f799798c31d2c3f321efa17324f280d68",
+                "current_sha256": "e209f63484feb9d1d70fc8fd6fbfe81f799798c31d2c3f321efa17324f280d68",
+                "matches": true,
+                "bytes": 26485
+              },
+              {
+                "label": "source asset 1",
+                "member": "assets/sources/backgrounds_source.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/sources/backgrounds_source.png",
+                "exists": true,
+                "reported_sha256": "8618cf6a70c0fe2a330e66b16ee0ab4c16a5d14d87e55a87f25dcf915eb86852",
+                "current_sha256": "8618cf6a70c0fe2a330e66b16ee0ab4c16a5d14d87e55a87f25dcf915eb86852",
+                "matches": true,
+                "bytes": 5182
+              },
+              {
+                "label": "source asset 2",
+                "member": "assets/sources/characters_source.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/sources/characters_source.png",
+                "exists": true,
+                "reported_sha256": "4e0a10e5debbbb742601f6004c0b63dfe33df34eafb89597f2e9ddf9ad029957",
+                "current_sha256": "4e0a10e5debbbb742601f6004c0b63dfe33df34eafb89597f2e9ddf9ad029957",
+                "matches": true,
+                "bytes": 19582
+              },
+              {
+                "label": "background asset 1",
+                "member": "assets/backgrounds/market_stall.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/backgrounds/market_stall.png",
+                "exists": true,
+                "reported_sha256": "ef03ae2001b8a059abe7f5857d5ef1a47ccb87785bd79a8498328e5ec714b66c",
+                "current_sha256": "ef03ae2001b8a059abe7f5857d5ef1a47ccb87785bd79a8498328e5ec714b66c",
+                "matches": true,
+                "bytes": 1787
+              },
+              {
+                "label": "background asset 2",
+                "member": "assets/backgrounds/rooftop_swap.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/backgrounds/rooftop_swap.png",
+                "exists": true,
+                "reported_sha256": "b916eb8c8891619c5bdd892cc1980561f3db2052fb757cc7d2a305d106994b94",
+                "current_sha256": "b916eb8c8891619c5bdd892cc1980561f3db2052fb757cc7d2a305d106994b94",
+                "matches": true,
+                "bytes": 1552
+              },
+              {
+                "label": "background asset 3",
+                "member": "assets/backgrounds/tram_shelf.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/backgrounds/tram_shelf.png",
+                "exists": true,
+                "reported_sha256": "95622ce2751389c2d6b4c76219952a320cd6a262f6f5776b69028997e782a08d",
+                "current_sha256": "95622ce2751389c2d6b4c76219952a320cd6a262f6f5776b69028997e782a08d",
+                "matches": true,
+                "bytes": 1227
+              },
+              {
+                "label": "character asset 1",
+                "member": "assets/characters/mina_blink.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/characters/mina_blink.png",
+                "exists": true,
+                "reported_sha256": "e59ab3b830464da47f9e4c5afcbc455fb5e91c8458e157e758cd0ff9fe85d990",
+                "current_sha256": "e59ab3b830464da47f9e4c5afcbc455fb5e91c8458e157e758cd0ff9fe85d990",
+                "matches": true,
+                "bytes": 1517
+              },
+              {
+                "label": "character asset 2",
+                "member": "assets/characters/mina_neutral.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/characters/mina_neutral.png",
+                "exists": true,
+                "reported_sha256": "99d4ea98c57b1d400d23c885b5eaef94e7dcfa79019c1f5486405a01d461f849",
+                "current_sha256": "99d4ea98c57b1d400d23c885b5eaef94e7dcfa79019c1f5486405a01d461f849",
+                "matches": true,
+                "bytes": 1515
+              },
+              {
+                "label": "character asset 3",
+                "member": "assets/characters/mina_talk.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/characters/mina_talk.png",
+                "exists": true,
+                "reported_sha256": "326f89c16834040e41741022a79e43a018203daad99dbbbaadd320d231bcc4e2",
+                "current_sha256": "326f89c16834040e41741022a79e43a018203daad99dbbbaadd320d231bcc4e2",
+                "matches": true,
+                "bytes": 1524
+              },
+              {
+                "label": "character asset 4",
+                "member": "assets/characters/ren_blink.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/characters/ren_blink.png",
+                "exists": true,
+                "reported_sha256": "bf2924da9b5739519f4b0e2419bdc70377e1bee08823ce5fe5574cf7cb9cb88a",
+                "current_sha256": "bf2924da9b5739519f4b0e2419bdc70377e1bee08823ce5fe5574cf7cb9cb88a",
+                "matches": true,
+                "bytes": 1376
+              },
+              {
+                "label": "character asset 5",
+                "member": "assets/characters/ren_neutral.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/characters/ren_neutral.png",
+                "exists": true,
+                "reported_sha256": "59916d7778fc52565a693737fcbc76937dff5977306f3a4d414b991a03f85299",
+                "current_sha256": "59916d7778fc52565a693737fcbc76937dff5977306f3a4d414b991a03f85299",
+                "matches": true,
+                "bytes": 1373
+              },
+              {
+                "label": "character asset 6",
+                "member": "assets/characters/ren_talk.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/characters/ren_talk.png",
+                "exists": true,
+                "reported_sha256": "b0c39f97cace55e947f8ea502ecd1c0eb6a0c967efaa0f37884e5577bcbb3a2d",
+                "current_sha256": "b0c39f97cace55e947f8ea502ecd1c0eb6a0c967efaa0f37884e5577bcbb3a2d",
+                "matches": true,
+                "bytes": 1387
+              }
+            ]
+          },
+          "release_summary": {
+            "lines": 43,
+            "expected_lines": 34,
+            "visual_evidence_lines": 8,
+            "has_visual_evidence": true,
+            "missing_expected_lines": 0
+          }
+        },
+        "game_binding_evidence": {
+          "has_reports": true,
+          "has_project": true,
+          "has_rom": true,
+          "has_manifest": true,
+          "has_manifest_artifacts": true,
+          "has_package_sources": true,
+          "has_workspace": true,
+          "reports": {
+            "build": true,
+            "smoke": true,
+            "readiness": true,
+            "audit": true
+          },
+          "project_sha256": "5b0e681c5bbb816be432a9cb069571ec04c3818fc70804a7e38b0dc74a06c667",
+          "rom_sha256": "6c2dae651cb122ead961393223203becd11d6b421143cd39f5529b25fd0b7979",
+          "rom_md5": "0x74c3b5b543b3a04e271504c1e4ca50af",
+          "has_audit_rom_binding": true,
+          "audit_rom_sha256": "6c2dae651cb122ead961393223203becd11d6b421143cd39f5529b25fd0b7979",
+          "manifest_files": 31,
+          "manifest_project_sha256": "5b0e681c5bbb816be432a9cb069571ec04c3818fc70804a7e38b0dc74a06c667",
+          "manifest_rom_checksum": "0x4c87",
+          "package_sources": {
+            "readme": {
+              "exists": true,
+              "sha256": "25d06e2d23089635bbe8a0fa0f66045beb5f705907ff38d786a29ccdf8f2ea04",
+              "member": "docs/README.md"
+            },
+            "asset_builder": {
+              "exists": true,
+              "sha256": "66e76fbf50fc6be711623798fd5d3ca9bd5adee7a2263d7328ec084530af36d3",
+              "member": "source/build_swan_case_club.py"
+            },
+            "qa_report": {
+              "exists": true,
+              "sha256": "ba852df052d723b2acd6cf3ca4a9a8c7112ff60a0d2200039ab7ae331b8ba180",
+              "member": "reports/swan-case-club-qa-report.json"
+            }
+          },
+          "has_review_sheets_report": true,
+          "workspace_checked": 31
+        },
+        "ship_evidence": {
+          "report": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/ship-report.json",
+            "exists": true,
+            "bytes": 12121,
+            "sha256": "c5c22c45fa1ef5c801755bc7a337e65feee6c9695cc7f91b0f4f81388fc02f9c"
+          },
+          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260710T191759Z-6c2dae651cb1.zip",
+          "release_zip_sha256": "bfa1778053ac5c19e961281934618747f61ebbf272d7acb67b34a62add5420e8",
+          "actual_zip": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260710T191759Z-6c2dae651cb1.zip",
+            "exists": true,
+            "bytes": 241212,
+            "sha256": "bfa1778053ac5c19e961281934618747f61ebbf272d7acb67b34a62add5420e8"
+          },
+          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260710T191759Z-6c2dae651cb1.zip",
+          "verified_zip_sha256": "bfa1778053ac5c19e961281934618747f61ebbf272d7acb67b34a62add5420e8"
+        }
+      },
+      {
+        "name": "swanlight-ledger",
+        "kind": "game",
+        "release_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases",
+        "archive_count": 9,
+        "archive_bytes": 225605741,
+        "soft_keep": 10,
+        "older_than_soft_keep": 0,
+        "oldest_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T120115Z-0f089aba4922.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T191808Z-628715603a3c.zip",
+        "release_report": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/release-report.json",
+          "exists": true,
+          "bytes": 1262,
+          "sha256": "ac3569cffdc5e178cfe7b3d2ca1c69fafc263ed0bc72f8541f3b53aec77820d5"
+        },
+        "verify_report": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/release-verify-report.json",
+          "exists": true,
+          "bytes": 26536,
+          "sha256": "9cb821ef8f2fdb0473879af8fb61f3730d87c475a1100218e6516e5ec5651712"
+        },
+        "notes": [],
+        "current_zip": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T191808Z-628715603a3c.zip",
+          "exists": true,
+          "bytes": 41171090,
+          "sha256": "55133be68478186ba580fd39ccb253320658f612261c687bd707ea0e1d3c2857"
+        },
+        "current_zip_is_latest_by_name": true,
+        "verified_zip": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T191808Z-628715603a3c.zip",
+          "sha256": "55133be68478186ba580fd39ccb253320658f612261c687bd707ea0e1d3c2857"
+        },
+        "current_workspace": {
+          "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger",
+          "checked": 72,
+          "missing": [],
+          "mismatches": [],
+          "stable_report_diffs": [],
+          "unmapped": [],
+          "extra_current": []
+        },
+        "game_verify_evidence": {
+          "has_readiness_assets": true,
+          "has_release_summary_visual_evidence": true,
+          "has_review_sheets_report": true,
+          "source_count": 27,
+          "background_asset_count": 13,
+          "character_asset_count": 12,
+          "sfx_asset_count": 0,
+          "expected_source_count": 27,
+          "expected_background_asset_count": 13,
+          "expected_character_asset_count": 12,
+          "expected_sfx_asset_count": 0,
+          "has_contact_sheet": true,
+          "extra_source_count": 0,
+          "live_readiness_assets": {
+            "present": true,
+            "checked": 56,
+            "mismatches": 0,
+            "missing": 0,
+            "unmapped": 0,
+            "extra_current": [],
+            "items": [
+              {
+                "label": "contact sheet",
+                "member": "preview/contact_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/contact_sheet.png",
+                "exists": true,
+                "reported_sha256": "ad1ad0eed796a95f106cf2f52f0caab9391160564123b4c54e5af3cb64021d73",
+                "current_sha256": "ad1ad0eed796a95f106cf2f52f0caab9391160564123b4c54e5af3cb64021d73",
+                "matches": true,
+                "bytes": 196393
+              },
+              {
+                "label": "review-sheets report",
+                "member": "reports/review-sheets-report.json",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/review-sheets-report.json",
+                "exists": true,
+                "reported_sha256": "10dc3892af73df2743d17164ba8d6e0ede6e8bcadc2f03b620223d30c70882c8",
+                "current_sha256": "10dc3892af73df2743d17164ba8d6e0ede6e8bcadc2f03b620223d30c70882c8",
+                "matches": true,
+                "bytes": 14301
+              },
+              {
+                "label": "scene preview sheet",
+                "member": "preview/scene_preview_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/scene_preview_sheet.png",
+                "exists": true,
+                "reported_sha256": "f4ff9458b609cbdc4fb8ac252d4750be9321d7112f0a2c465e0cff71189c230d",
+                "current_sha256": "f4ff9458b609cbdc4fb8ac252d4750be9321d7112f0a2c465e0cff71189c230d",
+                "matches": true,
+                "bytes": 252262
+              },
+              {
+                "label": "storyboard sheet",
+                "member": "preview/storyboard_sheet.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/storyboard_sheet.png",
+                "exists": true,
+                "reported_sha256": "c18e791035f09208f2ed04a439bcdbf125365435a6bb4f27c7ed475999abae63",
+                "current_sha256": "c18e791035f09208f2ed04a439bcdbf125365435a6bb4f27c7ed475999abae63",
+                "matches": true,
+                "bytes": 98224
+              },
+              {
+                "label": "source asset 1",
+                "member": "assets/sources/backgrounds_concept_v1.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/backgrounds_concept_v1.png",
+                "exists": true,
+                "reported_sha256": "6e984d9328ae24d829909d08727c8e75f181009bcfbf7de9db0b18ce3b2d84df",
+                "current_sha256": "6e984d9328ae24d829909d08727c8e75f181009bcfbf7de9db0b18ce3b2d84df",
+                "matches": true,
+                "bytes": 1753504
+              },
+              {
+                "label": "source asset 2",
+                "member": "assets/sources/backgrounds_source.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/backgrounds_source.png",
+                "exists": true,
+                "reported_sha256": "073549064ebfd0642cb0379310f7cc84f8ad99bb2baf49bfbbd0e1ef81678937",
+                "current_sha256": "073549064ebfd0642cb0379310f7cc84f8ad99bb2baf49bfbbd0e1ef81678937",
+                "matches": true,
+                "bytes": 650349
+              },
+              {
+                "label": "source asset 3",
+                "member": "assets/sources/bg_book_cart_source_v3.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_book_cart_source_v3.png",
+                "exists": true,
+                "reported_sha256": "3edf55523bf06a845cfd4ab3143316b24c3dda45c6733ceb1ee62a4150ef137a",
+                "current_sha256": "3edf55523bf06a845cfd4ab3143316b24c3dda45c6733ceb1ee62a4150ef137a",
+                "matches": true,
+                "bytes": 1847976
+              },
+              {
+                "label": "source asset 4",
+                "member": "assets/sources/bg_end_archive_source_v2.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_end_archive_source_v2.png",
+                "exists": true,
+                "reported_sha256": "7534be2a4797061964bd8425342216ad36fc0fa31ee0f3a673c6b29479fe9a34",
+                "current_sha256": "7534be2a4797061964bd8425342216ad36fc0fa31ee0f3a673c6b29479fe9a34",
+                "matches": true,
+                "bytes": 1723549
+              },
+              {
+                "label": "source asset 5",
+                "member": "assets/sources/bg_end_archive_source_v3.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_end_archive_source_v3.png",
+                "exists": true,
+                "reported_sha256": "d92fa5919a06bc01aa25229a810523f6a96a8a21d1d914fef63afb69a52cb760",
+                "current_sha256": "d92fa5919a06bc01aa25229a810523f6a96a8a21d1d914fef63afb69a52cb760",
+                "matches": true,
+                "bytes": 1745803
+              },
+              {
+                "label": "source asset 6",
+                "member": "assets/sources/bg_end_play_source_v2.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_end_play_source_v2.png",
+                "exists": true,
+                "reported_sha256": "0870b69191666dd0841fa579ceff790b6183ec2f2157b661d2c6ff9f00b6435f",
+                "current_sha256": "0870b69191666dd0841fa579ceff790b6183ec2f2157b661d2c6ff9f00b6435f",
+                "matches": true,
+                "bytes": 2024973
+              },
+              {
+                "label": "source asset 7",
+                "member": "assets/sources/bg_end_play_source_v3.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_end_play_source_v3.png",
+                "exists": true,
+                "reported_sha256": "d57571ea1ac16375a1cab806296ed455db6bf26bb8369715549dcd4cdb81930d",
+                "current_sha256": "d57571ea1ac16375a1cab806296ed455db6bf26bb8369715549dcd4cdb81930d",
+                "matches": true,
+                "bytes": 2087324
+              },
+              {
+                "label": "source asset 8",
+                "member": "assets/sources/bg_end_share_source_v2.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_end_share_source_v2.png",
+                "exists": true,
+                "reported_sha256": "4979ff4409ef2110206d82c0e85f5445e1c44c1f411389431fc892a5aea99252",
+                "current_sha256": "4979ff4409ef2110206d82c0e85f5445e1c44c1f411389431fc892a5aea99252",
+                "matches": true,
+                "bytes": 1800609
+              },
+              {
+                "label": "source asset 9",
+                "member": "assets/sources/bg_end_share_source_v3.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_end_share_source_v3.png",
+                "exists": true,
+                "reported_sha256": "e54a689d763d9b4f416a4dd513354a20d9eede3ed6cb86860775fd990258a039",
+                "current_sha256": "e54a689d763d9b4f416a4dd513354a20d9eede3ed6cb86860775fd990258a039",
+                "matches": true,
+                "bytes": 2019522
+              },
+              {
+                "label": "source asset 10",
+                "member": "assets/sources/bg_found_map_source_v2.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_found_map_source_v2.png",
+                "exists": true,
+                "reported_sha256": "08df9136d2d0152a81edfaaca522a35b2f84891129b817e2b326d21814126f17",
+                "current_sha256": "08df9136d2d0152a81edfaaca522a35b2f84891129b817e2b326d21814126f17",
+                "matches": true,
+                "bytes": 1867350
+              },
+              {
+                "label": "source asset 11",
+                "member": "assets/sources/bg_home_shelf_source_v2.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_home_shelf_source_v2.png",
+                "exists": true,
+                "reported_sha256": "1418cbd8c27f6b063c28617aed609940acee73ccbf310e33ed76bc93b6340447",
+                "current_sha256": "1418cbd8c27f6b063c28617aed609940acee73ccbf310e33ed76bc93b6340447",
+                "matches": true,
+                "bytes": 1600490
+              },
+              {
+                "label": "source asset 12",
+                "member": "assets/sources/bg_library_sale_source_v2.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_library_sale_source_v2.png",
+                "exists": true,
+                "reported_sha256": "82c1a171ef002299c7022f10e878fb6e6c0f87da71f17611594af2e6f29c4209",
+                "current_sha256": "82c1a171ef002299c7022f10e878fb6e6c0f87da71f17611594af2e6f29c4209",
+                "matches": true,
+                "bytes": 1825241
+              },
+              {
+                "label": "source asset 13",
+                "member": "assets/sources/bg_library_sort_source_v3.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_library_sort_source_v3.png",
+                "exists": true,
+                "reported_sha256": "530349855e9b0127b5fb9ffbdb38bf5cb3a452f9748f51d7f790892a1bf3cb6b",
+                "current_sha256": "530349855e9b0127b5fb9ffbdb38bf5cb3a452f9748f51d7f790892a1bf3cb6b",
+                "matches": true,
+                "bytes": 2036637
+              },
+              {
+                "label": "source asset 14",
+                "member": "assets/sources/bg_lost_box_source_v3.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_lost_box_source_v3.png",
+                "exists": true,
+                "reported_sha256": "e81b57b05ab6f9feb99ec9c337a6280b8093e63cd512cebaefc70a31e6432ec5",
+                "current_sha256": "e81b57b05ab6f9feb99ec9c337a6280b8093e63cd512cebaefc70a31e6432ec5",
+                "matches": true,
+                "bytes": 1946675
+              },
+              {
+                "label": "source asset 15",
+                "member": "assets/sources/bg_staff_desk_source_v3.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_staff_desk_source_v3.png",
+                "exists": true,
+                "reported_sha256": "0d22eed9c4a8efb1e6b10e46071bf6b6fa4785f25baff2e3b39b4b61913eb3c0",
+                "current_sha256": "0d22eed9c4a8efb1e6b10e46071bf6b6fa4785f25baff2e3b39b4b61913eb3c0",
+                "matches": true,
+                "bytes": 1884632
+              },
+              {
+                "label": "source asset 16",
+                "member": "assets/sources/bg_test_blue_source_v2.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_test_blue_source_v2.png",
+                "exists": true,
+                "reported_sha256": "2dbe583473621ca6dac80c29734c23fce22d953d0ddc9490d25fc384691c24a3",
+                "current_sha256": "2dbe583473621ca6dac80c29734c23fce22d953d0ddc9490d25fc384691c24a3",
+                "matches": true,
+                "bytes": 1870716
+              },
+              {
+                "label": "source asset 17",
+                "member": "assets/sources/bg_test_table_source_v2.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_test_table_source_v2.png",
+                "exists": true,
+                "reported_sha256": "a74c8ae001d8d9874afa9cd7224965535584395b3c0ae9553dbc7ca496a29a28",
+                "current_sha256": "a74c8ae001d8d9874afa9cd7224965535584395b3c0ae9553dbc7ca496a29a28",
+                "matches": true,
+                "bytes": 1759943
+              },
+              {
+                "label": "source asset 18",
+                "member": "assets/sources/bg_title_source_v2.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_title_source_v2.png",
+                "exists": true,
+                "reported_sha256": "03065108d448fadfde1bf4ef2c786a47408f712c9fc31230f19d595b69825934",
+                "current_sha256": "03065108d448fadfde1bf4ef2c786a47408f712c9fc31230f19d595b69825934",
+                "matches": true,
+                "bytes": 1559498
+              },
+              {
+                "label": "source asset 19",
+                "member": "assets/sources/characters_concept_v1.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/characters_concept_v1.png",
+                "exists": true,
+                "reported_sha256": "1e77b54f8943607d3aea20f31eb43fc1be0f2068fcc9aba76886cab65047dcc4",
+                "current_sha256": "1e77b54f8943607d3aea20f31eb43fc1be0f2068fcc9aba76886cab65047dcc4",
+                "matches": true,
+                "bytes": 1864316
+              },
+              {
+                "label": "source asset 20",
+                "member": "assets/sources/characters_source.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/characters_source.png",
+                "exists": true,
+                "reported_sha256": "e42456a3de6d8e369fb31fe0cf9168366879c94364fa4f5e23a247cb18a76606",
+                "current_sha256": "e42456a3de6d8e369fb31fe0cf9168366879c94364fa4f5e23a247cb18a76606",
+                "matches": true,
+                "bytes": 23128
+              },
+              {
+                "label": "source asset 21",
+                "member": "assets/sources/emi_base_master_source_v2.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/emi_base_master_source_v2.png",
+                "exists": true,
+                "reported_sha256": "2ed1e3d3007d1ccdcb44461a15395a0c55bebb6259a53703dd713fde9d641217",
+                "current_sha256": "2ed1e3d3007d1ccdcb44461a15395a0c55bebb6259a53703dd713fde9d641217",
+                "matches": true,
+                "bytes": 231799
+              },
+              {
+                "label": "source asset 22",
+                "member": "assets/sources/emi_hope_master_keyed_source_v2.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/emi_hope_master_keyed_source_v2.png",
+                "exists": true,
+                "reported_sha256": "13e0a10e7841a0f268cd5bd4e41dc278c7da46792953ee7b8d7070c180f0b4d4",
+                "current_sha256": "13e0a10e7841a0f268cd5bd4e41dc278c7da46792953ee7b8d7070c180f0b4d4",
+                "matches": true,
+                "bytes": 1169491
+              },
+              {
+                "label": "source asset 23",
+                "member": "assets/sources/emi_hope_master_source_v2.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/emi_hope_master_source_v2.png",
+                "exists": true,
+                "reported_sha256": "fb3d136fca347338369e1a5c0b5289663a197696b217937930ea4e39116a658a",
+                "current_sha256": "fb3d136fca347338369e1a5c0b5289663a197696b217937930ea4e39116a658a",
+                "matches": true,
+                "bytes": 1567015
+              },
+              {
+                "label": "source asset 24",
+                "member": "assets/sources/kai_base_master_source_v2.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/kai_base_master_source_v2.png",
+                "exists": true,
+                "reported_sha256": "fc88ce288eee2e71a744c03c7ca774d5db3af8a451a171f6e3360150f7a42446",
+                "current_sha256": "fc88ce288eee2e71a744c03c7ca774d5db3af8a451a171f6e3360150f7a42446",
+                "matches": true,
+                "bytes": 263510
+              },
+              {
+                "label": "source asset 25",
+                "member": "assets/sources/kai_warm_master_keyed_source_v2.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/kai_warm_master_keyed_source_v2.png",
+                "exists": true,
+                "reported_sha256": "df5b563afd8d40c01e276c2039fd4ad04cedb43a3ad51c2c0cea7812d0625bd7",
+                "current_sha256": "df5b563afd8d40c01e276c2039fd4ad04cedb43a3ad51c2c0cea7812d0625bd7",
+                "matches": true,
+                "bytes": 1460716
+              },
+              {
+                "label": "source asset 26",
+                "member": "assets/sources/kai_warm_master_source_v2.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/kai_warm_master_source_v2.png",
+                "exists": true,
+                "reported_sha256": "ee2094852113f6dd26955117c4329e0bd37a7546d5a5e641e9cf598ec8f1e3db",
+                "current_sha256": "ee2094852113f6dd26955117c4329e0bd37a7546d5a5e641e9cf598ec8f1e3db",
+                "matches": true,
+                "bytes": 1748604
+              },
+              {
+                "label": "source asset 27",
+                "member": "assets/sources/references/wonderswan-color-blue-reference-public-domain.jpg",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/references/wonderswan-color-blue-reference-public-domain.jpg",
+                "exists": true,
+                "reported_sha256": "67897be58c4b16c7317c277eaebf348d4bdbab0b1c3a015caee8d6bb15d741bc",
+                "current_sha256": "67897be58c4b16c7317c277eaebf348d4bdbab0b1c3a015caee8d6bb15d741bc",
+                "matches": true,
+                "bytes": 120559
+              },
+              {
+                "label": "background asset 1",
+                "member": "assets/backgrounds/book_cart.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/book_cart.png",
+                "exists": true,
+                "reported_sha256": "8b2f8c224cfb96f5e86932b9acd288d6ad964149b4221abc9d5851997c51c7ce",
+                "current_sha256": "8b2f8c224cfb96f5e86932b9acd288d6ad964149b4221abc9d5851997c51c7ce",
+                "matches": true,
+                "bytes": 12327
+              },
+              {
+                "label": "background asset 2",
+                "member": "assets/backgrounds/end_archive.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/end_archive.png",
+                "exists": true,
+                "reported_sha256": "2012b856f7a2b1d73827ed473494c14a2074b8f016a89ea01b01b7b7dce8c9c3",
+                "current_sha256": "2012b856f7a2b1d73827ed473494c14a2074b8f016a89ea01b01b7b7dce8c9c3",
+                "matches": true,
+                "bytes": 8707
+              },
+              {
+                "label": "background asset 3",
+                "member": "assets/backgrounds/end_play.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/end_play.png",
+                "exists": true,
+                "reported_sha256": "a2c49713613787ee1738e05e427e7336b8f4f301f2ee851a2f4b425fb1c6d668",
+                "current_sha256": "a2c49713613787ee1738e05e427e7336b8f4f301f2ee851a2f4b425fb1c6d668",
+                "matches": true,
+                "bytes": 9833
+              },
+              {
+                "label": "background asset 4",
+                "member": "assets/backgrounds/end_share.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/end_share.png",
+                "exists": true,
+                "reported_sha256": "00900bb0cd052f8a11b712add1c914cecc99a37fe6276922019c429c65580149",
+                "current_sha256": "00900bb0cd052f8a11b712add1c914cecc99a37fe6276922019c429c65580149",
+                "matches": true,
+                "bytes": 9804
+              },
+              {
+                "label": "background asset 5",
+                "member": "assets/backgrounds/found_map.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/found_map.png",
+                "exists": true,
+                "reported_sha256": "83eaba95ac6f6ac13b08c8ffe1ac119a547899e09fde5f9e028cf6523f3bda19",
+                "current_sha256": "83eaba95ac6f6ac13b08c8ffe1ac119a547899e09fde5f9e028cf6523f3bda19",
+                "matches": true,
+                "bytes": 13567
+              },
+              {
+                "label": "background asset 6",
+                "member": "assets/backgrounds/home_shelf.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/home_shelf.png",
+                "exists": true,
+                "reported_sha256": "7bf129dad9086738530f621c8063561693bcd8df00137ce6357a9012f8fb9e4f",
+                "current_sha256": "7bf129dad9086738530f621c8063561693bcd8df00137ce6357a9012f8fb9e4f",
+                "matches": true,
+                "bytes": 8884
+              },
+              {
+                "label": "background asset 7",
+                "member": "assets/backgrounds/library_sale.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/library_sale.png",
+                "exists": true,
+                "reported_sha256": "84162c0fe9c08850fc08f6d077448c00fea7bdcb7da2dd60b4fd7a6f4192ef99",
+                "current_sha256": "84162c0fe9c08850fc08f6d077448c00fea7bdcb7da2dd60b4fd7a6f4192ef99",
+                "matches": true,
+                "bytes": 13165
+              },
+              {
+                "label": "background asset 8",
+                "member": "assets/backgrounds/library_sort.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/library_sort.png",
+                "exists": true,
+                "reported_sha256": "ff4567b6e2f1d21945c3314154a0771b8012b286849306b447d6361eb606ccc4",
+                "current_sha256": "ff4567b6e2f1d21945c3314154a0771b8012b286849306b447d6361eb606ccc4",
+                "matches": true,
+                "bytes": 10497
+              },
+              {
+                "label": "background asset 9",
+                "member": "assets/backgrounds/lost_box.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/lost_box.png",
+                "exists": true,
+                "reported_sha256": "5e48a16b305114344bca75e0ff058deace601a5c1fe5fae6263d07505efc0019",
+                "current_sha256": "5e48a16b305114344bca75e0ff058deace601a5c1fe5fae6263d07505efc0019",
+                "matches": true,
+                "bytes": 12381
+              },
+              {
+                "label": "background asset 10",
+                "member": "assets/backgrounds/staff_desk.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/staff_desk.png",
+                "exists": true,
+                "reported_sha256": "85e36b86d0e3aa79d1322650ef073385f8f40eaa579f30a5e07f9691491ff3f5",
+                "current_sha256": "85e36b86d0e3aa79d1322650ef073385f8f40eaa579f30a5e07f9691491ff3f5",
+                "matches": true,
+                "bytes": 11197
+              },
+              {
+                "label": "background asset 11",
+                "member": "assets/backgrounds/test_blue.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/test_blue.png",
+                "exists": true,
+                "reported_sha256": "af773ebf24f682840b3255d1d4ec62aeb509dfb003f2d5e01e19884ed9486787",
+                "current_sha256": "af773ebf24f682840b3255d1d4ec62aeb509dfb003f2d5e01e19884ed9486787",
+                "matches": true,
+                "bytes": 13273
+              },
+              {
+                "label": "background asset 12",
+                "member": "assets/backgrounds/test_table.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/test_table.png",
+                "exists": true,
+                "reported_sha256": "274d31fb48f2c60f8bcb8af3dea528b0f2e1092f593185a33160cd8855a3f489",
+                "current_sha256": "274d31fb48f2c60f8bcb8af3dea528b0f2e1092f593185a33160cd8855a3f489",
+                "matches": true,
+                "bytes": 13441
+              },
+              {
+                "label": "background asset 13",
+                "member": "assets/backgrounds/title.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/title.png",
+                "exists": true,
+                "reported_sha256": "aace3376d9971f11a002c9b4ee2ad2c91eefc5e596f2005a84930ebeb50e09c4",
+                "current_sha256": "aace3376d9971f11a002c9b4ee2ad2c91eefc5e596f2005a84930ebeb50e09c4",
+                "matches": true,
+                "bytes": 7198
+              },
+              {
+                "label": "character asset 1",
+                "member": "assets/characters/emi_blink.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/emi_blink.png",
+                "exists": true,
+                "reported_sha256": "0e4e43522a56806776df5fd335e8f9482d6591ed5a3b5ee7cf6882d874b50db8",
+                "current_sha256": "0e4e43522a56806776df5fd335e8f9482d6591ed5a3b5ee7cf6882d874b50db8",
+                "matches": true,
+                "bytes": 6011
+              },
+              {
+                "label": "character asset 2",
+                "member": "assets/characters/emi_hope_blink.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/emi_hope_blink.png",
+                "exists": true,
+                "reported_sha256": "098daea76198d80900192164032dd39f3d0b4d14d78f7f8a878d4e67cb7a87b0",
+                "current_sha256": "098daea76198d80900192164032dd39f3d0b4d14d78f7f8a878d4e67cb7a87b0",
+                "matches": true,
+                "bytes": 5113
+              },
+              {
+                "label": "character asset 3",
+                "member": "assets/characters/emi_hope_neutral.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/emi_hope_neutral.png",
+                "exists": true,
+                "reported_sha256": "c56a945bc9c6472f41b74cbfbaa57d96b9807c5f0beb9c8ff5ec09ba06604798",
+                "current_sha256": "c56a945bc9c6472f41b74cbfbaa57d96b9807c5f0beb9c8ff5ec09ba06604798",
+                "matches": true,
+                "bytes": 5314
+              },
+              {
+                "label": "character asset 4",
+                "member": "assets/characters/emi_hope_talk.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/emi_hope_talk.png",
+                "exists": true,
+                "reported_sha256": "76129975973acf4e60a92101028657c5dd6eb49705560e2953af981df9ae46b4",
+                "current_sha256": "76129975973acf4e60a92101028657c5dd6eb49705560e2953af981df9ae46b4",
+                "matches": true,
+                "bytes": 5346
+              },
+              {
+                "label": "character asset 5",
+                "member": "assets/characters/emi_neutral.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/emi_neutral.png",
+                "exists": true,
+                "reported_sha256": "3b7a0e2f50dac7c0d1fbfc7ea1eb5aff990e278b59f73f67f66b8a8cea487750",
+                "current_sha256": "3b7a0e2f50dac7c0d1fbfc7ea1eb5aff990e278b59f73f67f66b8a8cea487750",
+                "matches": true,
+                "bytes": 6136
+              },
+              {
+                "label": "character asset 6",
+                "member": "assets/characters/emi_talk.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/emi_talk.png",
+                "exists": true,
+                "reported_sha256": "f741c4f28fdea2899552b86824bce7ea47bba79f3392034df76c6f5288037f79",
+                "current_sha256": "f741c4f28fdea2899552b86824bce7ea47bba79f3392034df76c6f5288037f79",
+                "matches": true,
+                "bytes": 6166
+              },
+              {
+                "label": "character asset 7",
+                "member": "assets/characters/kai_blink.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/kai_blink.png",
+                "exists": true,
+                "reported_sha256": "ebc751441660a77e74783f1126215a3ff06f6dab0554c5c282d9e22ca29ecb72",
+                "current_sha256": "ebc751441660a77e74783f1126215a3ff06f6dab0554c5c282d9e22ca29ecb72",
+                "matches": true,
+                "bytes": 5814
+              },
+              {
+                "label": "character asset 8",
+                "member": "assets/characters/kai_neutral.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/kai_neutral.png",
+                "exists": true,
+                "reported_sha256": "1219a11df059c41492c4a681586207af32526e947637e2c13bf85aa89cd4e252",
+                "current_sha256": "1219a11df059c41492c4a681586207af32526e947637e2c13bf85aa89cd4e252",
+                "matches": true,
+                "bytes": 6005
+              },
+              {
+                "label": "character asset 9",
+                "member": "assets/characters/kai_talk.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/kai_talk.png",
+                "exists": true,
+                "reported_sha256": "542fe04bba8bcc98ebf087ec7b0983b806608bf5553135f859331a89db91fbf4",
+                "current_sha256": "542fe04bba8bcc98ebf087ec7b0983b806608bf5553135f859331a89db91fbf4",
+                "matches": true,
+                "bytes": 6022
+              },
+              {
+                "label": "character asset 10",
+                "member": "assets/characters/kai_warm_blink.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/kai_warm_blink.png",
+                "exists": true,
+                "reported_sha256": "84d6d1a890c8c9d45118efd5add2ef13a53000694cb0a36e814a11ba6c51570e",
+                "current_sha256": "84d6d1a890c8c9d45118efd5add2ef13a53000694cb0a36e814a11ba6c51570e",
+                "matches": true,
+                "bytes": 4644
+              },
+              {
+                "label": "character asset 11",
+                "member": "assets/characters/kai_warm_neutral.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/kai_warm_neutral.png",
+                "exists": true,
+                "reported_sha256": "10f8336f437590279c8921e9ee5f760ef771a2d88e248482f893bbf11534037f",
+                "current_sha256": "10f8336f437590279c8921e9ee5f760ef771a2d88e248482f893bbf11534037f",
+                "matches": true,
+                "bytes": 4897
+              },
+              {
+                "label": "character asset 12",
+                "member": "assets/characters/kai_warm_talk.png",
+                "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/kai_warm_talk.png",
+                "exists": true,
+                "reported_sha256": "c07a9cd5dafdd30177a7ee6187c63a76a96e2ac373ad64f7b5dbbab2b3cff371",
+                "current_sha256": "c07a9cd5dafdd30177a7ee6187c63a76a96e2ac373ad64f7b5dbbab2b3cff371",
+                "matches": true,
+                "bytes": 4952
+              }
+            ]
+          },
+          "release_summary": {
+            "lines": 43,
+            "expected_lines": 34,
+            "visual_evidence_lines": 8,
+            "has_visual_evidence": true,
+            "missing_expected_lines": 0
+          }
+        },
+        "game_binding_evidence": {
+          "has_reports": true,
+          "has_project": true,
+          "has_rom": true,
+          "has_manifest": true,
+          "has_manifest_artifacts": true,
+          "has_package_sources": true,
+          "has_workspace": true,
+          "reports": {
+            "build": true,
+            "smoke": true,
+            "readiness": true,
+            "audit": true
+          },
+          "project_sha256": "ab7ec4e1d96d0f4826ac00dbe609a1a72a5db2eb3226d25be76cda4792eb879c",
+          "rom_sha256": "628715603a3c7c32e71c9207339d1188c3c453fafbbf90d84c7b4f2fe5292cba",
+          "rom_md5": "0xb4f6bc3b24f16a5d4369778fe27f38ca",
+          "has_audit_rom_binding": true,
+          "audit_rom_sha256": "628715603a3c7c32e71c9207339d1188c3c453fafbbf90d84c7b4f2fe5292cba",
+          "manifest_files": 72,
+          "manifest_project_sha256": "ab7ec4e1d96d0f4826ac00dbe609a1a72a5db2eb3226d25be76cda4792eb879c",
+          "manifest_rom_checksum": "0x64ce",
+          "package_sources": {
+            "readme": {
+              "exists": true,
+              "sha256": "2e8a2850cb8ebded880a498a504d50fae17db4315184c93923841e7d18371952",
+              "member": "docs/README.md"
+            },
+            "asset_builder": {
+              "exists": true,
+              "sha256": "6e822b62c535f12ac4d6baa6524b896454aee0543c7ed081117294859134e08e",
+              "member": "source/build_swanlight_ledger.py"
+            },
+            "qa_report": {
+              "exists": true,
+              "sha256": "1579ce46b768f407ea427fa4af28aea20b3dc4530c6f4d5745a15f1772980f02",
+              "member": "reports/swanlight-ledger-qa-report.json"
+            }
+          },
+          "has_review_sheets_report": true,
+          "workspace_checked": 72
+        },
+        "ship_evidence": {
+          "report": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/ship-report.json",
+            "exists": true,
+            "bytes": 12158,
+            "sha256": "15af44f8ae3d33cd9c948a6b06e87de5f7cfbb28ac13c7cd9b63d5c166e59609"
+          },
+          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T191808Z-628715603a3c.zip",
+          "release_zip_sha256": "55133be68478186ba580fd39ccb253320658f612261c687bd707ea0e1d3c2857",
+          "actual_zip": {
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T191808Z-628715603a3c.zip",
+            "exists": true,
+            "bytes": 41171090,
+            "sha256": "55133be68478186ba580fd39ccb253320658f612261c687bd707ea0e1d3c2857"
+          },
+          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T191808Z-628715603a3c.zip",
+          "verified_zip_sha256": "55133be68478186ba580fd39ccb253320658f612261c687bd707ea0e1d3c2857"
+        }
+      }
+    ],
+    "malformed_games": [],
+    "total_archives": 404,
+    "total_archive_bytes": 1146149799
+  }
+}

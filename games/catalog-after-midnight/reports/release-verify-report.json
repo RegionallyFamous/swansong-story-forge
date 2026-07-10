@@ -1,0 +1,377 @@
+{
+  "ok": true,
+  "errors": [],
+  "facts": {
+    "mode": "normal",
+    "zip": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260710T191725Z-b24b54a12373.zip",
+      "bytes": 284035,
+      "sha256": "97dcdc8c2c2242abb3d6e202eddd3c7f2a04048256870f25266077c4bd10670f"
+    },
+    "entries": 32,
+    "members": 32,
+    "duplicate_members": [],
+    "unsafe_members": [],
+    "manifest": {
+      "schema_version": 1,
+      "slug": "catalog-after-midnight",
+      "title": "Catalog After Midnight",
+      "files": 31,
+      "runtime_inputs": 6,
+      "emulator_screenshot": false
+    },
+    "package_sources": {
+      "readme": {
+        "member": "docs/README.md",
+        "exists": true,
+        "bytes": 1742,
+        "sha256": "84ff2b44ff8556264254803b0dea6b5b2a04b8955f414dd1a4c0aec8551cccfb"
+      },
+      "asset_builder": {
+        "member": "source/build_catalog_after_midnight.py",
+        "exists": true,
+        "bytes": 43550,
+        "sha256": "cd57b8dae74e26278fa63a7c43e5493ab0828adbac1d9a76832570df831af4d2"
+      },
+      "qa_report": {
+        "member": "reports/catalog-after-midnight-qa-report.json",
+        "exists": true,
+        "bytes": 2880,
+        "sha256": "330f24a5ff7f2527a375d5aca5a5ed0f129ba6a6ba76dfc62d8cfb64a2942441"
+      }
+    },
+    "runtime_inputs": {
+      "present": true,
+      "expected_count": 6,
+      "files": [
+        {
+          "member": "runtime/src/main.c",
+          "exists": true,
+          "bytes": 87870,
+          "sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a",
+          "manifest_bytes": 87870,
+          "manifest_sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a"
+        },
+        {
+          "member": "runtime/src/game_types.h",
+          "exists": true,
+          "bytes": 6635,
+          "sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b",
+          "manifest_bytes": 6635,
+          "manifest_sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b"
+        },
+        {
+          "member": "runtime/src/font.h",
+          "exists": true,
+          "bytes": 5470,
+          "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
+          "manifest_bytes": 5470,
+          "manifest_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+        },
+        {
+          "member": "runtime/tools/convert_json.py",
+          "exists": true,
+          "bytes": 88024,
+          "sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb",
+          "manifest_bytes": 88024,
+          "manifest_sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb"
+        },
+        {
+          "member": "runtime/Makefile",
+          "exists": true,
+          "bytes": 3590,
+          "sha256": "e0f41fd8922c00e79ef5ba123fb44cb423060cb80f0bed1c0d11c72068ee6fcd",
+          "manifest_bytes": 3590,
+          "manifest_sha256": "e0f41fd8922c00e79ef5ba123fb44cb423060cb80f0bed1c0d11c72068ee6fcd"
+        },
+        {
+          "member": "runtime/wfconfig.toml",
+          "exists": true,
+          "bytes": 169,
+          "sha256": "c0aaecc791cee419c8141f203f50a712fc3021bc869f77fa818218b78a175c78",
+          "manifest_bytes": 169,
+          "manifest_sha256": "c0aaecc791cee419c8141f203f50a712fc3021bc869f77fa818218b78a175c78"
+        }
+      ],
+      "count": 6,
+      "missing": [],
+      "extra": [],
+      "duplicates": []
+    },
+    "current_workspace": {
+      "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight",
+      "checked": 31,
+      "missing": [],
+      "mismatches": [],
+      "stable_report_diffs": [],
+      "unmapped": [],
+      "extra_current": []
+    },
+    "reports": {
+      "build": true,
+      "smoke": true,
+      "readiness": true,
+      "audit": true,
+      "review_sheets": true
+    },
+    "smoke_verification": {
+      "result_scope": "boot-and-checksum",
+      "boot": {
+        "performed": true,
+        "passed": true,
+        "method": "headless-mednafen-startup-metadata",
+        "pixels_observed": false
+      },
+      "checksum": {
+        "performed": true,
+        "passed": true,
+        "method": "mednafen-recorded-vs-real-checksum"
+      },
+      "visual": {
+        "performed": false,
+        "passed": null,
+        "status": "not-performed",
+        "pixels_observed": false,
+        "proof_bound": false,
+        "screenshot": null
+      },
+      "proof_bound": false
+    },
+    "readiness_assets": {
+      "contact_sheet": {
+        "member": "preview/contact_sheet.png",
+        "expected_sha256": "7cf316927feb7ce4855cc79d04623adda96656f2b8745e9062244ddb48d0c973",
+        "exists": true,
+        "sha256": "7cf316927feb7ce4855cc79d04623adda96656f2b8745e9062244ddb48d0c973"
+      },
+      "review_sheets": {
+        "scene_preview_sheet": {
+          "member": "preview/scene_preview_sheet.png",
+          "expected_sha256": "05f9c6a46ed84b578a83aa5255e3c56f2e8ba86998735cf9f62bec5cad602608",
+          "exists": true,
+          "sha256": "05f9c6a46ed84b578a83aa5255e3c56f2e8ba86998735cf9f62bec5cad602608"
+        },
+        "storyboard_sheet": {
+          "member": "preview/storyboard_sheet.png",
+          "expected_sha256": "9e524614935241c08f4c930b11ac10fb07a178b58f5e47bcf31180953c03813d",
+          "exists": true,
+          "sha256": "9e524614935241c08f4c930b11ac10fb07a178b58f5e47bcf31180953c03813d"
+        }
+      },
+      "sources": [
+        {
+          "member": "assets/sources/backgrounds_imagegen_source.png",
+          "expected_sha256": "4e5f62c84e51e2601d3e87c582ae13c7e40bc5e0d32432309f6173559db5193f",
+          "exists": true,
+          "sha256": "4e5f62c84e51e2601d3e87c582ae13c7e40bc5e0d32432309f6173559db5193f"
+        },
+        {
+          "member": "assets/sources/characters_imagegen_source.png",
+          "expected_sha256": "7e78037b339de8a342c1632a4f433520fefba0e482c32b2d6bcfbe320787c4b6",
+          "exists": true,
+          "sha256": "7e78037b339de8a342c1632a4f433520fefba0e482c32b2d6bcfbe320787c4b6"
+        }
+      ],
+      "extra_sources": [],
+      "review_sheets_report": {
+        "member": "reports/review-sheets-report.json",
+        "expected_sha256": "c774e2c1b17195a688e3890dd8383a616e14e8f8c5609764fb02f61f5ce9b07c",
+        "exists": true,
+        "sha256": "c774e2c1b17195a688e3890dd8383a616e14e8f8c5609764fb02f61f5ce9b07c"
+      },
+      "packaged_source_count": 2,
+      "backgrounds": {
+        "count": 3,
+        "files": [
+          {
+            "member": "assets/backgrounds/back_shelf.png",
+            "expected_sha256": "f6b9a862150de0d9c6fe6693296b6ac56a39f537354c2dc5c47aba3e5f8caa61",
+            "exists": true,
+            "sha256": "f6b9a862150de0d9c6fe6693296b6ac56a39f537354c2dc5c47aba3e5f8caa61"
+          },
+          {
+            "member": "assets/backgrounds/last_train.png",
+            "expected_sha256": "b5695de8a2edad1e566b1c0f61a3290b41a84b5af82a643801d956d44dd13a6d",
+            "exists": true,
+            "sha256": "b5695de8a2edad1e566b1c0f61a3290b41a84b5af82a643801d956d44dd13a6d"
+          },
+          {
+            "member": "assets/backgrounds/repair_counter.png",
+            "expected_sha256": "f1082d2fed6135e93813545f5139ae051b7c0dad1ce1d631a4e4682fe876a52b",
+            "exists": true,
+            "sha256": "f1082d2fed6135e93813545f5139ae051b7c0dad1ce1d631a4e4682fe876a52b"
+          }
+        ],
+        "packaged_count": 3,
+        "extra_members": []
+      },
+      "characters": {
+        "count": 6,
+        "files": [
+          {
+            "member": "assets/characters/miki_blink.png",
+            "expected_sha256": "560c6d847585e1be2c632db9dc53d913c9afc95ba1485ed5f4d3ba97349846ea",
+            "exists": true,
+            "sha256": "560c6d847585e1be2c632db9dc53d913c9afc95ba1485ed5f4d3ba97349846ea"
+          },
+          {
+            "member": "assets/characters/miki_neutral.png",
+            "expected_sha256": "1b8752004bc388a3142b33c3371b62bc90913b82346f87bd6b4845a9f3f44bc6",
+            "exists": true,
+            "sha256": "1b8752004bc388a3142b33c3371b62bc90913b82346f87bd6b4845a9f3f44bc6"
+          },
+          {
+            "member": "assets/characters/miki_talk.png",
+            "expected_sha256": "89763909d902c3f3729968aed2367644e0a415809becad59f30d650185f94c9f",
+            "exists": true,
+            "sha256": "89763909d902c3f3729968aed2367644e0a415809becad59f30d650185f94c9f"
+          },
+          {
+            "member": "assets/characters/nao_blink.png",
+            "expected_sha256": "50b3c20057e3b8e02fa69f6671b806ee333c55386b1b8eca9522ce81a3d8a48e",
+            "exists": true,
+            "sha256": "50b3c20057e3b8e02fa69f6671b806ee333c55386b1b8eca9522ce81a3d8a48e"
+          },
+          {
+            "member": "assets/characters/nao_neutral.png",
+            "expected_sha256": "7b95aef2bbed6547601b6170c94fef9d2761705cb07ab9725e7a730cbf97db26",
+            "exists": true,
+            "sha256": "7b95aef2bbed6547601b6170c94fef9d2761705cb07ab9725e7a730cbf97db26"
+          },
+          {
+            "member": "assets/characters/nao_talk.png",
+            "expected_sha256": "f804853c88807d27431f6c1a11334097fd8975f316f3120c8c0c36b6f2d3c024",
+            "exists": true,
+            "sha256": "f804853c88807d27431f6c1a11334097fd8975f316f3120c8c0c36b6f2d3c024"
+          }
+        ],
+        "packaged_count": 6,
+        "extra_members": []
+      },
+      "sfx": {
+        "count": 0,
+        "files": [],
+        "packaged_count": 0,
+        "extra_members": []
+      }
+    },
+    "project": {
+      "member": "project/catalog-after-midnight.wscvn.json",
+      "bytes": 65380,
+      "sha256": "ec49ab473b663b9f193394d551fb6776df924f7dd88c57a53b75ade1d5275039"
+    },
+    "rom": {
+      "member": "rom/catalog-after-midnight.wsc",
+      "bytes": 8388608,
+      "sha256": "b24b54a12373d8f51ae825f30153780321ed04940924db91ba167b13997e8bd4",
+      "md5": "0xa5d8191ee6c0fbc83591b102dc3e30e5"
+    },
+    "review_sheets_report": {
+      "present": true,
+      "member": "reports/review-sheets-report.json",
+      "project_file": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json",
+        "bytes": 65380,
+        "sha256": "ec49ab473b663b9f193394d551fb6776df924f7dd88c57a53b75ade1d5275039"
+      },
+      "nodes_rendered": 24,
+      "preview_node_ids": [
+        "title",
+        "closing_light",
+        "forgotten_box",
+        "first_boot",
+        "sort_choice",
+        "sort_labels",
+        "sort_boots",
+        "sort_names",
+        "child_name",
+        "sealed_case",
+        "case_choice",
+        "keep_sealed",
+        "open_test",
+        "photo_first",
+        "missing_line",
+        "last_search",
+        "last_train",
+        "future_choice",
+        "make_shelf",
+        "make_log",
+        "make_lending",
+        "end_shelf",
+        "end_log",
+        "end_lending"
+      ],
+      "font": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h",
+        "bytes": 5470,
+        "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
+        "member": "runtime/src/font.h",
+        "packaged_bytes": 5470,
+        "packaged_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+      },
+      "scene_preview_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/scene_preview_sheet.png",
+        "bytes": 66397,
+        "sha256": "05f9c6a46ed84b578a83aa5255e3c56f2e8ba86998735cf9f62bec5cad602608",
+        "member": "preview/scene_preview_sheet.png",
+        "packaged_bytes": 66397,
+        "packaged_sha256": "05f9c6a46ed84b578a83aa5255e3c56f2e8ba86998735cf9f62bec5cad602608"
+      },
+      "storyboard_sheet": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/storyboard_sheet.png",
+        "bytes": 33657,
+        "sha256": "9e524614935241c08f4c930b11ac10fb07a178b58f5e47bcf31180953c03813d",
+        "member": "preview/storyboard_sheet.png",
+        "packaged_bytes": 33657,
+        "packaged_sha256": "9e524614935241c08f4c930b11ac10fb07a178b58f5e47bcf31180953c03813d"
+      }
+    },
+    "project_report_bindings": {
+      "readiness": {
+        "present": true,
+        "member": "project/catalog-after-midnight.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json",
+        "bytes": 65380,
+        "sha256": "ec49ab473b663b9f193394d551fb6776df924f7dd88c57a53b75ade1d5275039"
+      },
+      "audit": {
+        "present": true,
+        "member": "project/catalog-after-midnight.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json",
+        "bytes": 65380,
+        "sha256": "ec49ab473b663b9f193394d551fb6776df924f7dd88c57a53b75ade1d5275039"
+      }
+    },
+    "audit_rom_binding": {
+      "present": true,
+      "member": "rom/catalog-after-midnight.wsc",
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
+      "bytes": 8388608,
+      "sha256": "b24b54a12373d8f51ae825f30153780321ed04940924db91ba167b13997e8bd4"
+    },
+    "manifest_artifacts": {
+      "project": {
+        "present": true,
+        "member": "project/catalog-after-midnight.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json",
+        "bytes": 65380,
+        "sha256": "ec49ab473b663b9f193394d551fb6776df924f7dd88c57a53b75ade1d5275039"
+      },
+      "rom": {
+        "present": true,
+        "member": "rom/catalog-after-midnight.wsc",
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
+        "sha256": "b24b54a12373d8f51ae825f30153780321ed04940924db91ba167b13997e8bd4",
+        "md5": "0xa5d8191ee6c0fbc83591b102dc3e30e5",
+        "checksum": "0x9ffc"
+      }
+    },
+    "release_summary": {
+      "lines": 43,
+      "expected_lines": 34,
+      "visual_evidence_lines": 8,
+      "has_visual_evidence": true,
+      "missing_expected_lines": []
+    }
+  }
+}

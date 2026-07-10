@@ -1,0 +1,398 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-10T19:17:26.000997+00:00",
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "review_sheet_schema_version": 2,
+    "slug": "last-blue-spine",
+    "project": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/projects/last-blue-spine.wscvn.json",
+    "project_file": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/projects/last-blue-spine.wscvn.json",
+      "exists": true,
+      "bytes": 128684,
+      "sha256": "f8191212d79e663dd6b3dd5ca42ebd3db0d20cc8081f07732426f8d4a3aea390"
+    },
+    "asset_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets",
+    "font": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h",
+      "exists": true,
+      "bytes": 5470,
+      "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+    },
+    "nodes_rendered": 15,
+    "preview_node_ids": [
+      "title",
+      "market_open",
+      "first_choice",
+      "faded_loose",
+      "near_mint_box",
+      "manual_pouch",
+      "test_counter",
+      "care_choice",
+      "clean_boot",
+      "owner_save",
+      "fair_trade",
+      "shelf_home",
+      "end_next_owner",
+      "end_fair_shelf",
+      "end_blue_chime"
+    ],
+    "scene_preview_sheet": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/scene_preview_sheet.png",
+      "exists": true,
+      "bytes": 135373,
+      "sha256": "4940efc632ad58f22473465cb1b33a34c11aa9fe827dcd5e3aec84a0a8b5c34f",
+      "size": [
+        712,
+        860
+      ],
+      "mode": "RGB"
+    },
+    "storyboard_sheet": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/storyboard_sheet.png",
+      "exists": true,
+      "bytes": 52980,
+      "sha256": "7864f3a475caded37f7cddf9f56bf1aee7ab9f87e9ad8d66051712b1068d67c7",
+      "size": [
+        488,
+        392
+      ],
+      "mode": "RGB"
+    },
+    "scene_preview_cells": [
+      {
+        "index": 0,
+        "node_id": "title",
+        "rect": [
+          10,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "d50390d2526f7665727ce3dedbaf84c2247242910f9c228da7dda64b6675beb2"
+      },
+      {
+        "index": 1,
+        "node_id": "market_open",
+        "rect": [
+          244,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "c9dbe7dbb3f4232a110963debba0b0f64c75ffd23a0ce0e27cdedcdf79d3f580"
+      },
+      {
+        "index": 2,
+        "node_id": "first_choice",
+        "rect": [
+          478,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "4485387dd3ac8b8fe2ff007cbaaace0efe7681bc4854f2b74510830d9dc74ea1"
+      },
+      {
+        "index": 3,
+        "node_id": "faded_loose",
+        "rect": [
+          10,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "4c0a8a6a161c7ac09dd28ca54483c9ba42b0912295bd2ea67cea677c44d5dffb"
+      },
+      {
+        "index": 4,
+        "node_id": "near_mint_box",
+        "rect": [
+          244,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "ad2a29c83876b796f775f03ab1a55e2b344fe107dfbcd455485f572df99e19da"
+      },
+      {
+        "index": 5,
+        "node_id": "manual_pouch",
+        "rect": [
+          478,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "d0e96dc73fc4b5749f82687274b89015c0e59d191dc22eeeef7d82a768d2a9d5"
+      },
+      {
+        "index": 6,
+        "node_id": "test_counter",
+        "rect": [
+          10,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "12ece7ed313969ce594de300ca9a41be0b667a533805147713d11c7bc15822ef"
+      },
+      {
+        "index": 7,
+        "node_id": "care_choice",
+        "rect": [
+          244,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "3773dcc80f5bc2d1e22a2d3be7016ce096cd580e0c3c7b0f1ed12a5eb1430e96"
+      },
+      {
+        "index": 8,
+        "node_id": "clean_boot",
+        "rect": [
+          478,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "97b67fa83478b63bc45f795499ae779b982a39954bc0b31d094dc77233062cfa"
+      },
+      {
+        "index": 9,
+        "node_id": "owner_save",
+        "rect": [
+          10,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "e6b5bdb7fd4bde97f1f95e71835db8b5dfcb662930ea313a9c2fb642f3342b08"
+      },
+      {
+        "index": 10,
+        "node_id": "fair_trade",
+        "rect": [
+          244,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "6e9a372f9a24d2e6598086b780d321d003772b558faec131af213e5995c77f25"
+      },
+      {
+        "index": 11,
+        "node_id": "shelf_home",
+        "rect": [
+          478,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "16ad396e438b21c76a83a8efbe1c2f6c9b27da7258c5b91f6af82338cd7e556a"
+      },
+      {
+        "index": 12,
+        "node_id": "end_next_owner",
+        "rect": [
+          10,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "a21a9ca2ba4a63ae45b1bed625cad637a8db5d3b59a43ac71ca05b6d2e5bc6ba"
+      },
+      {
+        "index": 13,
+        "node_id": "end_fair_shelf",
+        "rect": [
+          244,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "b980c736aa6d129c50507ae7e8ca5a52c02aa277a067501c6d49675caa1a852f"
+      },
+      {
+        "index": 14,
+        "node_id": "end_blue_chime",
+        "rect": [
+          478,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "92c4de86c6da83f0b9a2eff6c37ef5d2a8d59e11a4defc5ca7e4ef03471abb5e"
+      }
+    ],
+    "storyboard_cells": [
+      {
+        "index": 0,
+        "node_id": "title",
+        "rect": [
+          8,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "66dd7247dae6cc73d64a4b37bc1c747ba200b1075a584658bfa66ba85f5bf1b1"
+      },
+      {
+        "index": 1,
+        "node_id": "market_open",
+        "rect": [
+          128,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "242fafc88821f8300530c8b56c4a2f565f079d97bb011916d22405151596649a"
+      },
+      {
+        "index": 2,
+        "node_id": "first_choice",
+        "rect": [
+          248,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "100fadefcc74e48d0369ece17a1f6341f01a92cfcc5cbade7d37be649b43863c"
+      },
+      {
+        "index": 3,
+        "node_id": "faded_loose",
+        "rect": [
+          368,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "91f97fc6f1b7cacab178e5ee0845c88b5899b278aa1057bad0c1c9cba1e163ca"
+      },
+      {
+        "index": 4,
+        "node_id": "near_mint_box",
+        "rect": [
+          8,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "39c333edb7383733a6bcdb38bd8c8c5e789df04f797b5ef75ecf07c0ebea3202"
+      },
+      {
+        "index": 5,
+        "node_id": "manual_pouch",
+        "rect": [
+          128,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "e6ff6384397141d9b39b3782bf0dea401d6b0274e8dec6c2646f6ab770be80ed"
+      },
+      {
+        "index": 6,
+        "node_id": "test_counter",
+        "rect": [
+          248,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "ba0f99788365614d326f01cbfd1f8a2f45e48ef375ffbe08f89ec3980471beb7"
+      },
+      {
+        "index": 7,
+        "node_id": "care_choice",
+        "rect": [
+          368,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "08cffcb02d2a4a5dac0848f23a979a2cd12b38f113c401ef8151b1ece013ab5e"
+      },
+      {
+        "index": 8,
+        "node_id": "clean_boot",
+        "rect": [
+          8,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "c4fe2bfb133aa490ae8f494d11b962ddfcbae25aee73bbc7840a09b747841763"
+      },
+      {
+        "index": 9,
+        "node_id": "owner_save",
+        "rect": [
+          128,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "9f3bf2fe7d10f0dc05fa11ccbe7f96b1ffe9e5277a17502e661999c9e5cb51ff"
+      },
+      {
+        "index": 10,
+        "node_id": "fair_trade",
+        "rect": [
+          248,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "e32c6fea5484c2d6b4856a1a203a550207ce5543822d68feef808eaf00ce6aa5"
+      },
+      {
+        "index": 11,
+        "node_id": "shelf_home",
+        "rect": [
+          368,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "7a14be15ddfa5ef8325d686882ab7062c04b371da21af0723d864a4ce7d2c75a"
+      },
+      {
+        "index": 12,
+        "node_id": "end_next_owner",
+        "rect": [
+          8,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "c2504758d16197fcbfc2c481d5b97ab73a6cf8dbbef5b90099523e5dae3c432a"
+      },
+      {
+        "index": 13,
+        "node_id": "end_fair_shelf",
+        "rect": [
+          128,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "1eee1a4936e4958b2e7544f7f620baa48651e8b634d34f6a8b94e9b5e931f9d0"
+      },
+      {
+        "index": 14,
+        "node_id": "end_blue_chime",
+        "rect": [
+          248,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "56d0d49d050f81e5518103612efdab1319b9f9fe396372ba3a1b74b100696e3e"
+      }
+    ]
+  }
+}
