@@ -57,6 +57,7 @@ EXPECTED_VISUAL_ASSETS = [
     "backgrounds/cabin_radio.png",
     "backgrounds/deck_night.png",
     "backgrounds/lighthouse_dawn.png",
+    "backgrounds/title_night.png",
     "characters/lune_alert_blink.png",
     "characters/lune_alert_neutral.png",
     "characters/lune_alert_talk.png",
@@ -82,6 +83,8 @@ EXPECTED_VISUAL_ASSETS = [
     "characters/mira_worried_neutral.png",
     "characters/mira_worried_talk.png",
     "contact_sheet.png",
+    "emulator-opening-scene-v1.png",
+    "emulator-title-screen-v1.png",
     "expression_audition_sheet.png",
     "font-proof-sheet.png",
     "scene_preview_sheet.png",
@@ -127,6 +130,7 @@ EXPECTED_REPORTS = [
     "game-readiness-guard-report.json",
     "game-release-guard-report.json",
     "game-ship-guard-report.json",
+    "emulator-audio-proof-report.json",
     "emulator-smoke-report.json",
     "graphics-contract-guard-report.json",
     "graphics-contract-report.json",
@@ -149,6 +153,7 @@ EXPECTED_REPORTS = [
     "skill-mirror-guard-report.json",
     "source-tree-guard-report.json",
     "source-tree-report.json",
+    "soundtrack-preview-report.json",
     "sprite-approval-guard-report.json",
     "sprite-family-guard-report.json",
     "system-audit-report.json",
@@ -166,6 +171,7 @@ EXPECTED_PROJECTS = [
 EXPECTED_DOC_FILES = [
     "docs/cross-console-text-tooling-research.md",
     "docs/reusable-wonderswan-sprite-workflow.md",
+    "docs/runtime-audio-timing.md",
     "docs/sprite-art-direction.md",
 ]
 EXPECTED_SCRIPT_FILES = [
@@ -177,6 +183,7 @@ EXPECTED_SCRIPT_FILES = [
     "scripts/check_build_wonderswan_vn_skill.py",
     "scripts/check_wscvn_game_project.py",
     "scripts/check_wscvn_game_readiness.py",
+    "scripts/check_wscvn_audio_proof.py",
     "scripts/check_wscvn_light_novel_readiness.py",
     "scripts/check_wscvn_text_contract.py",
     "scripts/check_wscvn_visual_contract.py",
@@ -191,6 +198,7 @@ EXPECTED_SCRIPT_FILES = [
     "scripts/package_signal_before_dawn_slice.py",
     "scripts/repro_signal_before_dawn_slice.py",
     "scripts/review_signal_before_dawn_visuals.py",
+    "scripts/render_wscvn_music_preview.py",
     "scripts/selftest_signal_before_dawn_audit_guards.py",
     "scripts/selftest_signal_before_dawn_guards.py",
     "scripts/selftest_signal_ship_gate.py",
@@ -224,6 +232,18 @@ EXPECTED_SCRIPT_FILES = [
     "scripts/wscvn_release_evidence.py",
     "scripts/wscvn_sprite_family.py",
 ]
+EXPECTED_AUDIO_FILES = [
+    "audio/signal-before-dawn-slice/README.md",
+    "audio/signal-before-dawn-slice/00-dead_air-emulator-proof.wav",
+    "audio/signal-before-dawn-slice/01-dead_air.wav",
+    "audio/signal-before-dawn-slice/02-three_notes.wav",
+    "audio/signal-before-dawn-slice/03-below_the_light.wav",
+    "audio/signal-before-dawn-slice/04-answer_together.wav",
+    "audio/signal-before-dawn-slice/05-blue_lens.wav",
+    "audio/signal-before-dawn-slice/06-hidden_room.wav",
+    "audio/signal-before-dawn-slice/07-far_reply.wav",
+    "audio/signal-before-dawn-slice/08-first_gull.wav",
+]
 EXPECTED_UNTRACKED_FILES = (
     {".gitignore", "AGENTS.md", "README.md", "CURRENT_RELEASES.md"}
     | set(EXPECTED_DOC_FILES)
@@ -232,6 +252,8 @@ EXPECTED_UNTRACKED_FILES = (
     | {f"assets/signal-before-dawn-slice/{name}" for name in EXPECTED_VISUAL_ASSETS}
     | {f"assets/signal-before-dawn-slice/{name}" for name in EXPECTED_SFX_ASSETS}
     | {f"assets/signal-before-dawn-slice/{name}" for name in EXPECTED_REPORTS}
+    | set(EXPECTED_AUDIO_FILES)
+    | {"runtime-patches/visual-novel-creator-lab-runtime.patch"}
 )
 IGNORED_GENERATED_PATHS = {
     "assets/signal-before-dawn-slice/latest-build.log",

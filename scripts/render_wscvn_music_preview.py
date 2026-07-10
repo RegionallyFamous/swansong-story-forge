@@ -119,6 +119,31 @@ def write_wav(path: Path, samples: list[int], sample_rate: int) -> None:
         output.writeframes(struct.pack(f"<{len(samples)}h", *samples))
 
 
+def sample_metrics(samples: list[int], loops: int) -> dict[str, Any]:
+    if not samples:
+        return {
+            "peak_dbfs": -240.0,
+            "rms_dbfs": -240.0,
+            "near_silent_sample_share": 1.0,
+            "max_loop_jump_linear": 0.0,
+        }
+    peak = max(abs(sample) for sample in samples) / 32767.0
+    rms = math.sqrt(sum(float(sample) * float(sample) for sample in samples) / len(samples)) / 32767.0
+    near_silent = sum(abs(sample) < 64 for sample in samples) / len(samples)
+    loop_samples = len(samples) / max(1, loops)
+    seam_jumps = []
+    for loop_index in range(1, loops):
+        seam = round(loop_samples * loop_index)
+        if 0 < seam < len(samples):
+            seam_jumps.append(abs(samples[seam] - samples[seam - 1]) / 32767.0)
+    return {
+        "peak_dbfs": round(20.0 * math.log10(max(peak, 1e-12)), 3),
+        "rms_dbfs": round(20.0 * math.log10(max(rms, 1e-12)), 3),
+        "near_silent_sample_share": round(near_silent, 6),
+        "max_loop_jump_linear": round(max(seam_jumps, default=0.0), 6),
+    }
+
+
 def safe_stem(track_id: str) -> str:
     stem = track_id.removeprefix("track_")
     return re.sub(r"[^a-z0-9_-]+", "-", stem.lower()).strip("-") or "track"
@@ -133,11 +158,23 @@ def render_project(project_path: Path, out_dir: Path, report_path: Path, sample_
         raise ValueError("Project has no legacy tracker music")
 
     files: list[dict[str, Any]] = []
+    errors: list[str] = []
     for index, track in enumerate(tracks, start=1):
         track_id = str(track.get("id") or f"track_{index}")
         path = out_dir / f"{index:02d}-{safe_stem(track_id)}.wav"
         samples = render_track(track, sample_rate, loops)
         write_wav(path, samples, sample_rate)
+        metrics = sample_metrics(samples, loops)
+        if metrics["rms_dbfs"] < -45.0:
+            errors.append(f"{track_id}: audition is effectively silent at {metrics['rms_dbfs']} dBFS RMS")
+        if metrics["peak_dbfs"] > -0.1:
+            errors.append(f"{track_id}: audition is clipped at {metrics['peak_dbfs']} dBFS peak")
+        if metrics["near_silent_sample_share"] > 0.75:
+            errors.append(f"{track_id}: audition is mostly near-silent")
+        if metrics["max_loop_jump_linear"] > 0.16:
+            errors.append(
+                f"{track_id}: loop seam jump is {metrics['max_loop_jump_linear']:.3f}, maximum 0.160"
+            )
         files.append(
             {
                 "id": track_id,
@@ -148,6 +185,7 @@ def render_project(project_path: Path, out_dir: Path, report_path: Path, sample_
                 "bytes": path.stat().st_size,
                 "sha256": sha256_path(path),
                 "duration_seconds": round(len(samples) / sample_rate, 3),
+                "metrics": metrics,
             }
         )
 
@@ -161,7 +199,8 @@ def render_project(project_path: Path, out_dir: Path, report_path: Path, sample_
         if node.get("musicAction") == "change"
     ]
     payload = {
-        "ok": True,
+        "ok": not errors,
+        "errors": errors,
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "project": {
             "path": str(project_path.resolve()),
@@ -205,8 +244,17 @@ def main() -> int:
     )
     print(f"Rendered {len(payload['tracks'])} soundtrack cues")
     for track in payload["tracks"]:
-        print(f"  {track['name']}: {track['path']}")
+        metrics = track["metrics"]
+        print(
+            f"  {track['name']}: {track['path']} "
+            f"({metrics['peak_dbfs']} dBFS peak, {metrics['rms_dbfs']} dBFS RMS, "
+            f"seam {metrics['max_loop_jump_linear']})"
+        )
     print(f"Report: {args.report.expanduser().resolve()}")
+    if payload["errors"]:
+        for error in payload["errors"]:
+            print(f"[x] {error}")
+        return 1
     return 0
 
 

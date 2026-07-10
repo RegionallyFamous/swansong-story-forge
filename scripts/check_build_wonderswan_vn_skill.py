@@ -19,6 +19,7 @@ REQUIRED_FILES = [
     "SKILL.md",
     "agents/openai.yaml",
     "references/graphics-quality.md",
+    "references/audio-quality.md",
     "references/local-workflow.md",
     "references/visual-contract-template.json",
 ]
@@ -37,6 +38,8 @@ REQUIRED_SKILL_SNIPPETS = [
     "text-preview",
     "font provenance",
     "wscvn_sprite_family.py",
+    "75.472",
+    "measured loop period",
 ]
 REQUIRED_GRAPHICS_SNIPPETS = [
     "224x144",
@@ -71,6 +74,16 @@ REQUIRED_LOCAL_WORKFLOW_SNIPPETS = [
     "skills/build-wonderswan-vn",
     "Font provenance",
     "wscvn_sprite_family.py",
+    "visual-novel-creator-lab-runtime.patch",
+]
+REQUIRED_AUDIO_SNIPPETS = [
+    "75.472 Hz",
+    "bpm * 106",
+    "120,000",
+    "53",
+    "Channel 2",
+    "measured repeat period",
+    "without another rebuild",
 ]
 IGNORED_FILE_NAMES = {".DS_Store"}
 IGNORED_FILE_SUFFIXES = {".pyc", ".pyo", ".tmp", ".temp", ".swp"}
@@ -219,6 +232,16 @@ def validate_local_workflow_reference(mirror: Path, errors: list[str]) -> dict[s
     return facts
 
 
+def validate_audio_reference(mirror: Path, errors: list[str]) -> dict[str, Any]:
+    path = mirror / "references" / "audio-quality.md"
+    text = read_text(path, errors)
+    facts = {"path": str(path), "lines": len(text.splitlines()) if text else 0}
+    for snippet in REQUIRED_AUDIO_SNIPPETS:
+        if snippet not in text:
+            errors.append(f"audio-quality.md missing required snippet: {snippet}")
+    return facts
+
+
 def validate_visual_contract_template(mirror: Path, errors: list[str]) -> dict[str, Any]:
     path = mirror / "references" / "visual-contract-template.json"
     try:
@@ -321,6 +344,7 @@ def main() -> int:
     facts["openai_yaml"] = validate_openai_yaml(mirror, errors)
     facts["graphics_quality"] = validate_graphics_reference(mirror, errors)
     facts["local_workflow"] = validate_local_workflow_reference(mirror, errors)
+    facts["audio_quality"] = validate_audio_reference(mirror, errors)
     facts["visual_contract_template"] = validate_visual_contract_template(mirror, errors)
     facts["installed"] = compare_installed(mirror, installed, files)
     if args.require_installed_match and facts["installed"].get("matches") is not True:

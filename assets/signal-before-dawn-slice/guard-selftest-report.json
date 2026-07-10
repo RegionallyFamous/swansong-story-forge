@@ -1,36 +1,36 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-10T19:17:02.572836+00:00",
-  "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip",
+  "generated_at_utc": "2026-07-10T21:41:24.542441+00:00",
+  "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T214041Z-7e9e6713cb43.zip",
   "errors": [],
   "cases": [
     {
       "name": "valid-release",
-      "zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip",
+      "zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T214041Z-7e9e6713cb43.zip",
       "expected_ok": true,
       "actual_ok": true,
       "passed": true,
       "errors": [],
       "facts": {
         "zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip",
-          "bytes": 1566794,
-          "sha256": "44c813f02169225703a7776abd559d33d63747bace3bb748b28a85e12b50ecc8"
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T214041Z-7e9e6713cb43.zip",
+          "bytes": 4056179,
+          "sha256": "f8cb819d39bd559067fd68e83c209b761d17c86b828482dacf63ad20aecddeac"
         },
-        "entries": 55,
-        "members": 55,
+        "entries": 73,
+        "members": 73,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 54,
+          "files": 72,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 54,
+          "checked": 72,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -56,12 +56,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -91,31 +91,31 @@
     },
     {
       "name": "valid-noisy-source-tree-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/valid-noisy-source-tree-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/valid-noisy-source-tree-report.zip",
       "expected_ok": true,
       "actual_ok": true,
       "passed": true,
       "errors": [],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/valid-noisy-source-tree-report.zip",
-          "bytes": 1566808,
-          "sha256": "c45186145b64e67e2c4b5b8a806f06b53ff45c3c5589513914bf0390f1af78cc"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/valid-noisy-source-tree-report.zip",
+          "bytes": 4056192,
+          "sha256": "45f753dcf43a7e944f2c99ca2b48298166e8112cc3f325a2a5155de104f76a4b"
         },
-        "entries": 55,
-        "members": 55,
+        "entries": 73,
+        "members": 73,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 54,
+          "files": 72,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 54,
+          "checked": 72,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -141,12 +141,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -176,7 +176,7 @@
     },
     {
       "name": "invalid-zip",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/invalid.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/invalid.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -185,7 +185,7 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/invalid.zip",
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/invalid.zip",
           "bytes": 23,
           "sha256": "7501a6005d2666b2af31abe0a73d69b67983fa969cf6872fa42763180ed237a3"
         }
@@ -193,7 +193,7 @@
     },
     {
       "name": "missing-manifest",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-manifest.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-manifest.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -202,19 +202,19 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-manifest.zip",
-          "bytes": 1563372,
-          "sha256": "27725034c7bb67c070b3d55f20b43f4e65b97253f8bdefc7124b3fd8e4f1f21c"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-manifest.zip",
+          "bytes": 4051692,
+          "sha256": "0a7abdd2cdf9d1a126bd1df19eb346821c6a53d2a8b366a2b81474c3ebf829fa"
         },
-        "entries": 54,
-        "members": 54,
+        "entries": 72,
+        "members": 72,
         "duplicate_members": [],
         "unsafe_members": []
       }
     },
     {
       "name": "invalid-manifest-json",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/invalid-manifest-json.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/invalid-manifest-json.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -223,19 +223,19 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/invalid-manifest-json.zip",
-          "bytes": 1563496,
-          "sha256": "9179ac92ceb333daf48c223d67ad6723fd71c1d2fd6e8a597685fe549c27d618"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/invalid-manifest-json.zip",
+          "bytes": 4051816,
+          "sha256": "fb5fff51608d077801610e1fd8dcd29bf21af18ada2182bdeb4513a85df4840b"
         },
-        "entries": 55,
-        "members": 55,
+        "entries": 73,
+        "members": 73,
         "duplicate_members": [],
         "unsafe_members": []
       }
     },
     {
       "name": "invalid-report-json",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/invalid-report-json.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/invalid-report-json.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -245,31 +245,31 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/invalid-report-json.zip",
-          "bytes": 1562249,
-          "sha256": "a047a0a3f9da1011824d1636d7071515a6bdd8683402a4ac9898aaabeca8cb73"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/invalid-report-json.zip",
+          "bytes": 4051566,
+          "sha256": "3a1ca3c49e17ae6ed06fed307c6c1e1d79347cff54aadd5bb21828c67749fb72"
         },
-        "entries": 55,
-        "members": 55,
+        "entries": 73,
+        "members": 73,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 54,
+          "files": 72,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 54,
+          "checked": 72,
           "missing": [],
           "mismatches": [
             {
               "member": "reports/qa-report.json",
               "current": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/qa-report.json",
               "packaged_sha256": "e1a1fdc9fc1f4a4bb1ade5d3d5737f607901505927073603291f5a525e444657",
-              "current_sha256": "65c6f99d5a81b67cd6133f2be8b89ae6d95227e423d98b78dbaafed362eea3eb"
+              "current_sha256": "8befb6b6bf19ea804302bc0a41002cce2a9b69894021011c3c04acfc9ae7cc31"
             }
           ],
           "stable_report_diffs": [
@@ -295,12 +295,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -330,7 +330,7 @@
     },
     {
       "name": "stale-build-report-graphics-contract",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/stale-build-report-graphics-contract.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/stale-build-report-graphics-contract.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -340,31 +340,31 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/stale-build-report-graphics-contract.zip",
-          "bytes": 1566832,
-          "sha256": "6e4aa75314d1b2da8a81c8d47aebb9198089fa8bf011dc4506e236b141b490d7"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/stale-build-report-graphics-contract.zip",
+          "bytes": 4056217,
+          "sha256": "e53fb05fe90579f368fe5b274856b48f24a3f3632a609494279ae1765a56dc62"
         },
-        "entries": 55,
-        "members": 55,
+        "entries": 73,
+        "members": 73,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 54,
+          "files": 72,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 54,
+          "checked": 72,
           "missing": [],
           "mismatches": [
             {
               "member": "reports/build-report.json",
               "current": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/build-report.json",
-              "packaged_sha256": "1aa634391d8a00c7c2e7386cd5a9fe3921d042f6ff31fe2c61d6dca6c4deedfd",
-              "current_sha256": "40bf912a00951488b7c2c50b976e6f23b4595533ad8ac0b4718e14bf22ae6e0e"
+              "packaged_sha256": "4c8b6c969b6f447b5471bbf80c3a1019617adef4b6d54bcef17d21d0f41c5fc6",
+              "current_sha256": "ef668de145fe62942033abc42bcd4e0c9f78664ebb5242496b56c7d39130dd3a"
             }
           ],
           "stable_report_diffs": [
@@ -390,12 +390,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -425,7 +425,7 @@
     },
     {
       "name": "stale-build-report-light-novel-readiness",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/stale-build-report-light-novel-readiness.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/stale-build-report-light-novel-readiness.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -435,31 +435,31 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/stale-build-report-light-novel-readiness.zip",
-          "bytes": 1566824,
-          "sha256": "1bffa2bf7227fe27b28f640cd1da143265f33d33d0e834db514c562c27e15ca7"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/stale-build-report-light-novel-readiness.zip",
+          "bytes": 4056213,
+          "sha256": "9a2b04bd8460f682143cbf70a845de62c643bafed951c03db5bf1e3b7498ec44"
         },
-        "entries": 55,
-        "members": 55,
+        "entries": 73,
+        "members": 73,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 54,
+          "files": 72,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 54,
+          "checked": 72,
           "missing": [],
           "mismatches": [
             {
               "member": "reports/build-report.json",
               "current": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/build-report.json",
-              "packaged_sha256": "e9db900c8271a5c3422f31b4f00f4ca4597f8c9ccc00a2bba1fde82ef534ad1f",
-              "current_sha256": "40bf912a00951488b7c2c50b976e6f23b4595533ad8ac0b4718e14bf22ae6e0e"
+              "packaged_sha256": "fc8e841bb71a3c1c235917cb45d24fb01f1e9541397cdedef9f176752a374c77",
+              "current_sha256": "ef668de145fe62942033abc42bcd4e0c9f78664ebb5242496b56c7d39130dd3a"
             }
           ],
           "stable_report_diffs": [
@@ -485,12 +485,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -520,7 +520,7 @@
     },
     {
       "name": "stale-build-report-rom-byte-count",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/stale-build-report-rom-byte-count.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/stale-build-report-rom-byte-count.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -530,31 +530,31 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/stale-build-report-rom-byte-count.zip",
-          "bytes": 1566794,
-          "sha256": "3544354b44e591dba5928455a8f2b5505f3ca2df2741bf8473984b5801af44c9"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/stale-build-report-rom-byte-count.zip",
+          "bytes": 4056180,
+          "sha256": "fae5fbb8fcdbb88517c90551f65846f45ec6cc3c96623c89a9d9fafd9d19353e"
         },
-        "entries": 55,
-        "members": 55,
+        "entries": 73,
+        "members": 73,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 54,
+          "files": 72,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 54,
+          "checked": 72,
           "missing": [],
           "mismatches": [
             {
               "member": "reports/build-report.json",
               "current": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/build-report.json",
-              "packaged_sha256": "032ac1d9062fd7f08a785a8bbedbbfa252877b34f961a086a29d9d26986d039e",
-              "current_sha256": "40bf912a00951488b7c2c50b976e6f23b4595533ad8ac0b4718e14bf22ae6e0e"
+              "packaged_sha256": "8ff02c4a1de1fe6b41de9deccfb5b2f88bdefa09db753cf8c0f2590c104c9b0e",
+              "current_sha256": "ef668de145fe62942033abc42bcd4e0c9f78664ebb5242496b56c7d39130dd3a"
             }
           ],
           "stable_report_diffs": [
@@ -580,12 +580,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -617,7 +617,7 @@
     },
     {
       "name": "stale-build-report-project-byte-count",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/stale-build-report-project-byte-count.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/stale-build-report-project-byte-count.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -627,31 +627,31 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/stale-build-report-project-byte-count.zip",
-          "bytes": 1566792,
-          "sha256": "6df2d753bdb3f3ed5b585ab5255f37a7842dcf721fe9ac1619f70fc7c530268e"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/stale-build-report-project-byte-count.zip",
+          "bytes": 4056184,
+          "sha256": "e75b46e2faa4fb8b9fe7757877ec65e208ac72d023735f879dae46b8f978a87c"
         },
-        "entries": 55,
-        "members": 55,
+        "entries": 73,
+        "members": 73,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 54,
+          "files": 72,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 54,
+          "checked": 72,
           "missing": [],
           "mismatches": [
             {
               "member": "reports/build-report.json",
               "current": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/build-report.json",
-              "packaged_sha256": "eeb2199f78e8b369f9538cef9ac02d979048a61ae55c35cd23360d52749806e3",
-              "current_sha256": "40bf912a00951488b7c2c50b976e6f23b4595533ad8ac0b4718e14bf22ae6e0e"
+              "packaged_sha256": "62250ab3b2890642f87809a00268e1c512a37fe5e71a3d67a59853b100a9ae99",
+              "current_sha256": "ef668de145fe62942033abc42bcd4e0c9f78664ebb5242496b56c7d39130dd3a"
             }
           ],
           "stable_report_diffs": [
@@ -677,12 +677,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -714,7 +714,7 @@
     },
     {
       "name": "tampered-text-preview",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/tampered-text-preview.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/tampered-text-preview.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -724,24 +724,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/tampered-text-preview.zip",
-          "bytes": 1566794,
-          "sha256": "0d634f535c57c9129ecc74053b7ad92ff17ad24ec11105d9be63468002f589a8"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/tampered-text-preview.zip",
+          "bytes": 4056178,
+          "sha256": "967d4957d8505e7d302345e9e4ea7cdf03b9df438e7d9cab9bb24834ca6e14fe"
         },
-        "entries": 55,
-        "members": 55,
+        "entries": 73,
+        "members": 73,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 54,
+          "files": 72,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 54,
+          "checked": 72,
           "missing": [],
           "mismatches": [
             {
@@ -774,12 +774,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -809,42 +809,44 @@
     },
     {
       "name": "tampered-project",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/tampered-project.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/tampered-project.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
       "errors": [
         "Current workspace file does not match packaged member: project/signal-before-dawn-slice.wscvn.json",
         "Packaged build report project byte count does not match packaged project JSON",
-        "Packaged build report project sha256 does not match packaged project JSON"
+        "Packaged build report project sha256 does not match packaged project JSON",
+        "Packaged audio proof project sha256 does not match packaged project",
+        "Packaged soundtrack preview project sha256 does not match packaged project"
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/tampered-project.zip",
-          "bytes": 1566794,
-          "sha256": "acd71b1deeb4eb5019c3125f8a0c5ff63a599b5fd3be41bed8de532606a3d0a6"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/tampered-project.zip",
+          "bytes": 4056172,
+          "sha256": "88658529c6508a065d0b9a3ae299a1a8fd1b924949ee4e053e9af0e0d508fb93"
         },
-        "entries": 55,
-        "members": 55,
+        "entries": 73,
+        "members": 73,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 54,
+          "files": 72,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 54,
+          "checked": 72,
           "missing": [],
           "mismatches": [
             {
               "member": "project/signal-before-dawn-slice.wscvn.json",
               "current": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json",
-              "packaged_sha256": "3d662cf6be9ad4315892e54c2b9b72f67476166758ab1eaad41f7b0e3cc3f9e7",
-              "current_sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+              "packaged_sha256": "02343f0accc70eab8cf93400b786c9ca6c1e1a57bb73d77b9541b886df9ef7cb",
+              "current_sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
             }
           ],
           "stable_report_diffs": [
@@ -870,12 +872,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305020,
-          "sha256": "3d662cf6be9ad4315892e54c2b9b72f67476166758ab1eaad41f7b0e3cc3f9e7"
+          "bytes": 352870,
+          "sha256": "02343f0accc70eab8cf93400b786c9ca6c1e1a57bb73d77b9541b886df9ef7cb"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -905,7 +907,7 @@
     },
     {
       "name": "tampered-visual-contract",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/tampered-visual-contract.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/tampered-visual-contract.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -915,24 +917,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/tampered-visual-contract.zip",
-          "bytes": 1566795,
-          "sha256": "2f405c32935d36713f0e702fb1d96f98b863872b9d1817c502dc3c67661bc7fd"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/tampered-visual-contract.zip",
+          "bytes": 4056177,
+          "sha256": "07df6d2565ade8ee2c8f518ccefbe5af42d2e208f3b9b350a9395474dd744027"
         },
-        "entries": 55,
-        "members": 55,
+        "entries": 73,
+        "members": 73,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 54,
+          "files": 72,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 54,
+          "checked": 72,
           "missing": [],
           "mismatches": [
             {
@@ -965,12 +967,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -1000,7 +1002,7 @@
     },
     {
       "name": "tampered-skill-mirror",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/tampered-skill-mirror.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/tampered-skill-mirror.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -1011,24 +1013,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/tampered-skill-mirror.zip",
-          "bytes": 1566809,
-          "sha256": "753126676888cbea3ae4766c481bb9add891120e65cfa3a0582589b2ddf84b8a"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/tampered-skill-mirror.zip",
+          "bytes": 4056196,
+          "sha256": "2d22ac162c3e7de0d5e18baec02da0a90efb790005d63c35ed48271e64ee0853"
         },
-        "entries": 55,
-        "members": 55,
+        "entries": 73,
+        "members": 73,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 54,
+          "files": 72,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 54,
+          "checked": 72,
           "missing": [],
           "mismatches": [
             {
@@ -1061,12 +1063,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -1096,7 +1098,7 @@
     },
     {
       "name": "tampered-readme-current-workspace",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/tampered-readme-current-workspace.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/tampered-readme-current-workspace.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -1105,24 +1107,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/tampered-readme-current-workspace.zip",
-          "bytes": 1566805,
-          "sha256": "5a46097c13291632399b0fc3b645b3e3c3b703054989f7398bd8adbccd9a934c"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/tampered-readme-current-workspace.zip",
+          "bytes": 4056188,
+          "sha256": "ee614883e774eebcde1bf38cd50d317ee9dc05f19197cbc92aa0df1bf9efb3f6"
         },
-        "entries": 55,
-        "members": 55,
+        "entries": 73,
+        "members": 73,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 54,
+          "files": 72,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 54,
+          "checked": 72,
           "missing": [],
           "mismatches": [
             {
@@ -1155,12 +1157,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -1190,32 +1192,32 @@
     },
     {
       "name": "archive-only-cli-skips-current-workspace",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/archive-only-current-workspace-drift.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/archive-only-current-workspace-drift.zip",
       "expected_ok": true,
       "actual_ok": true,
       "passed": true,
       "errors": [],
       "returncode": 0,
-      "output": "Release verify report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/archive-only-report.json\nRelease verification passed",
-      "archive_report": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/archive-only-report.json",
+      "output": "Release verify report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/archive-only-report.json\nRelease verification passed",
+      "archive_report": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/archive-only-report.json",
       "default_report": "/private/tmp/wscvn-signal-archive-verify-report.json",
       "default_report_is_temp": true,
       "live_report_unchanged": true,
       "facts": {
         "zip": {
-          "path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/archive-only-current-workspace-drift.zip",
-          "bytes": 1566805,
-          "sha256": "5a46097c13291632399b0fc3b645b3e3c3b703054989f7398bd8adbccd9a934c"
+          "path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/archive-only-current-workspace-drift.zip",
+          "bytes": 4056188,
+          "sha256": "f5c9016f2b6c6210087e368437b90bf1910ed673d69adfc7303d6f789a43ebc8"
         },
-        "entries": 55,
-        "members": 55,
+        "entries": 73,
+        "members": 73,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 54,
+          "files": 72,
           "duplicate_paths": []
         },
         "current_workspace": {
@@ -1223,12 +1225,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -1259,7 +1261,7 @@
     },
     {
       "name": "tampered-rom",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/tampered-rom.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/tampered-rom.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -1269,35 +1271,36 @@
         "Manifest ROM sha256 does not match packaged ROM",
         "Manifest ROM md5 does not match packaged ROM",
         "Packaged build report ROM sha256 does not match packaged ROM",
-        "Packaged smoke report ROM MD5 does not match packaged ROM"
+        "Packaged smoke report ROM MD5 does not match packaged ROM",
+        "Packaged audio proof ROM sha256 does not match packaged ROM"
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/tampered-rom.zip",
-          "bytes": 1566794,
-          "sha256": "ddef5994b6ed1b96da517c100d2169531c6511c06febd3eddcee73f44548d203"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/tampered-rom.zip",
+          "bytes": 4056180,
+          "sha256": "136a50be84c1fd3af058572e66d0ee20b601a77ec49ed96cc17341771f1285a3"
         },
-        "entries": 55,
-        "members": 55,
+        "entries": 73,
+        "members": 73,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 54,
+          "files": 72,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 54,
+          "checked": 72,
           "missing": [],
           "mismatches": [
             {
               "member": "rom/signal-before-dawn-slice.wsc",
               "current": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn-slice.wsc",
-              "packaged_sha256": "f2ae6e95f828d15f4842c63b05a9c44802ec8471cce703a6e74a947a5e28761a",
-              "current_sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10"
+              "packaged_sha256": "abd6d4c11f9153a332fa422083055dc0971e1899398162f417ed553dbd09a80c",
+              "current_sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7"
             }
           ],
           "stable_report_diffs": [
@@ -1323,12 +1326,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "f2ae6e95f828d15f4842c63b05a9c44802ec8471cce703a6e74a947a5e28761a",
-          "md5": "0xb4fa19c21a5d956184a3d763f15b1442"
+          "sha256": "abd6d4c11f9153a332fa422083055dc0971e1899398162f417ed553dbd09a80c",
+          "md5": "0xb47748ff3bf6512ff7b3a62b876e73b8"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -1358,33 +1361,33 @@
     },
     {
       "name": "tampered-manifest",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/tampered-manifest.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/tampered-manifest.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
       "errors": [
-        "Manifest sha256 mismatch: auditions/lune_base_approval.json"
+        "Manifest sha256 mismatch: assets/backgrounds/title_night.png"
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/tampered-manifest.zip",
-          "bytes": 1566758,
-          "sha256": "1cecb98dbb220ac2e72be49f12431f80f3fed7f904fafab16dcb789375b08614"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/tampered-manifest.zip",
+          "bytes": 4056143,
+          "sha256": "c024ee787ee13325d40712055366441739cb212c6bcdcb9db4685ad05228a0cb"
         },
-        "entries": 55,
-        "members": 55,
+        "entries": 73,
+        "members": 73,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 54,
+          "files": 72,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 54,
+          "checked": 72,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -1410,12 +1413,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -1445,35 +1448,35 @@
     },
     {
       "name": "duplicate-manifest-entry",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/duplicate-manifest-entry.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/duplicate-manifest-entry.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
       "errors": [
-        "Manifest contains duplicate file entries: auditions/lune_base_approval.json"
+        "Manifest contains duplicate file entries: assets/backgrounds/title_night.png"
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/duplicate-manifest-entry.zip",
-          "bytes": 1566804,
-          "sha256": "d1a4da882538dfa1cfa1dcb8f3384d4cdb410bbbe5ffd0ee2ee1c358051d1b77"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/duplicate-manifest-entry.zip",
+          "bytes": 4056186,
+          "sha256": "353f4542de1185c1b57b2839ff02ace69d45d9542958159c89bca0d0bfae272f"
         },
-        "entries": 55,
-        "members": 55,
+        "entries": 73,
+        "members": 73,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 55,
+          "files": 73,
           "duplicate_paths": [
-            "auditions/lune_base_approval.json"
+            "assets/backgrounds/title_night.png"
           ]
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 55,
+          "checked": 73,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -1499,12 +1502,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -1534,7 +1537,7 @@
     },
     {
       "name": "extra-member",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/extra-member.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/extra-member.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -1543,24 +1546,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/extra-member.zip",
-          "bytes": 1566955,
-          "sha256": "9397b998c564ef911b8e167ef23bf50a5a36a393482cc2bd8e5455a035b14ab4"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/extra-member.zip",
+          "bytes": 4056340,
+          "sha256": "22bf0830b8cfe026ba5c56a613b3895809c08543d38c9d0eee4c9c68f32fc087"
         },
-        "entries": 56,
-        "members": 56,
+        "entries": 74,
+        "members": 74,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 54,
+          "files": 72,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 54,
+          "checked": 72,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -1586,12 +1589,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -1621,7 +1624,7 @@
     },
     {
       "name": "missing-audit-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-audit-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-audit-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -1630,24 +1633,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-audit-guard-report.zip",
-          "bytes": 1565003,
-          "sha256": "a25b166ededa5046dab5757e12f867a050280a2dc901f06ce56dc01f101195c8"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-audit-guard-report.zip",
+          "bytes": 4054390,
+          "sha256": "c3c82f1acd4de2bb38c26cb34ca5b2071beaf7c38e917b95cfcfeb7076fdd607"
         },
-        "entries": 54,
-        "members": 54,
+        "entries": 72,
+        "members": 72,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 53,
+          "files": 71,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 53,
+          "checked": 71,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -1672,12 +1675,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -1707,7 +1710,7 @@
     },
     {
       "name": "missing-source-tree-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-source-tree-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-source-tree-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -1716,24 +1719,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-source-tree-guard-report.zip",
-          "bytes": 1564328,
-          "sha256": "e4faa4f9a89ef531b7984d93961ed4b96118612de964e5d86432f7025be80b9d"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-source-tree-guard-report.zip",
+          "bytes": 4053679,
+          "sha256": "31886296645568f230e5556ecfcc425000a4d7960640581362da13afa6efa605"
         },
-        "entries": 54,
-        "members": 54,
+        "entries": 72,
+        "members": 72,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 53,
+          "files": 71,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 53,
+          "checked": 71,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -1758,12 +1761,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -1793,7 +1796,7 @@
     },
     {
       "name": "missing-sprite-approval-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-sprite-approval-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-sprite-approval-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -1802,24 +1805,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-sprite-approval-guard-report.zip",
-          "bytes": 1565709,
-          "sha256": "263a64261065ff69cd76cf3a6eea6e6ef193ffa3b19e221adec248b897247c1e"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-sprite-approval-guard-report.zip",
+          "bytes": 4055094,
+          "sha256": "a732922c0de26dad7ea0f9b2f9ab33f82922cdf5b8dee4ae1a135e9c382e7f81"
         },
-        "entries": 54,
-        "members": 54,
+        "entries": 72,
+        "members": 72,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 53,
+          "files": 71,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 53,
+          "checked": 71,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -1844,12 +1847,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -1879,7 +1882,7 @@
     },
     {
       "name": "missing-skill-mirror-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-skill-mirror-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-skill-mirror-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -1888,24 +1891,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-skill-mirror-guard-report.zip",
-          "bytes": 1565622,
-          "sha256": "b8c70db98c598daeffb2161cba26c01c46e6d6a9fc9340ff7c0af6699d3c7c59"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-skill-mirror-guard-report.zip",
+          "bytes": 4054892,
+          "sha256": "73111ca28bf7c806ea95875ae8029aa6bb1ef3b7ebb30f9f53ab89f3c4bf1dac"
         },
-        "entries": 54,
-        "members": 54,
+        "entries": 72,
+        "members": 72,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 53,
+          "files": 71,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 53,
+          "checked": 71,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -1930,12 +1933,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -1965,7 +1968,7 @@
     },
     {
       "name": "missing-signal-ship-gate-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-signal-ship-gate-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-signal-ship-gate-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -1974,24 +1977,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-signal-ship-gate-guard-report.zip",
-          "bytes": 1564936,
-          "sha256": "3506e910c8c350fd72e0a536a3fe34d6315023e59edf21b53ba9e1408e6e00fb"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-signal-ship-gate-guard-report.zip",
+          "bytes": 4054301,
+          "sha256": "b689ad6eb845aa470eb9e83257e104a315a144f39346c1d9b499f4bf40f825ff"
         },
-        "entries": 54,
-        "members": 54,
+        "entries": 72,
+        "members": 72,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 53,
+          "files": 71,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 53,
+          "checked": 71,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -2016,12 +2019,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -2051,7 +2054,7 @@
     },
     {
       "name": "missing-graphics-contract-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-graphics-contract-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-graphics-contract-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -2060,24 +2063,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-graphics-contract-report.zip",
-          "bytes": 1560071,
-          "sha256": "333fcfa4c85f75dd2f9215fb19bf7c1a8f9150443c3fa08ea6e0ada77c882229"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-graphics-contract-report.zip",
+          "bytes": 4049385,
+          "sha256": "239099dbda540482407729e94b1dd580e995ee91cff1171e67b9e6f4647ad4d8"
         },
-        "entries": 54,
-        "members": 54,
+        "entries": 72,
+        "members": 72,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 53,
+          "files": 71,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 53,
+          "checked": 71,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -2102,12 +2105,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -2137,7 +2140,7 @@
     },
     {
       "name": "missing-graphics-contract-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-graphics-contract-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-graphics-contract-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -2146,24 +2149,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-graphics-contract-guard-report.zip",
-          "bytes": 1565091,
-          "sha256": "63462a4fc39b6cf05b7c2cb4b84e63374e38be0b1b6c689d25ac3ccae849a154"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-graphics-contract-guard-report.zip",
+          "bytes": 4054477,
+          "sha256": "6729d8bba69fa478bff7472cefc0cca854db71fc58cf5abb296e4eca3a7e4ae6"
         },
-        "entries": 54,
-        "members": 54,
+        "entries": 72,
+        "members": 72,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 53,
+          "files": 71,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 53,
+          "checked": 71,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -2188,12 +2191,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -2223,7 +2226,7 @@
     },
     {
       "name": "missing-text-contract-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-text-contract-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-text-contract-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -2232,24 +2235,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-text-contract-report.zip",
-          "bytes": 1564731,
-          "sha256": "2d0160cdcd8fb0279a9a79ff89af3efbf01a4ac5af2072ae9fd5869e1ad4e8db"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-text-contract-report.zip",
+          "bytes": 4054118,
+          "sha256": "38324c6e494efde6b81b3448b1c9db909b8ac34522c33dab7ba1f639e8ee9b4e"
         },
-        "entries": 54,
-        "members": 54,
+        "entries": 72,
+        "members": 72,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 53,
+          "files": 71,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 53,
+          "checked": 71,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -2274,12 +2277,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "visual_contract": {
           "bytes": 1248,
@@ -2289,7 +2292,7 @@
     },
     {
       "name": "missing-text-contract-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-text-contract-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-text-contract-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -2298,24 +2301,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-text-contract-guard-report.zip",
-          "bytes": 1565826,
-          "sha256": "a2ed2ef66f70e70d781acb271894b0c7e327e50b0932b5383c4641fe5447f9c8"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-text-contract-guard-report.zip",
+          "bytes": 4055214,
+          "sha256": "0fad977eaa3f312ab7326690b82b8034f85c4e2d1551bce4286fc038439d9637"
         },
-        "entries": 54,
-        "members": 54,
+        "entries": 72,
+        "members": 72,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 53,
+          "files": 71,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 53,
+          "checked": 71,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -2340,12 +2343,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -2375,7 +2378,7 @@
     },
     {
       "name": "missing-visual-contract-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-visual-contract-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-visual-contract-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -2384,24 +2387,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-visual-contract-report.zip",
-          "bytes": 1563369,
-          "sha256": "086f017df133a1edb0e0d66184ed752f20b5ed1492ef71285c6b60dd0874ef1c"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-visual-contract-report.zip",
+          "bytes": 4052514,
+          "sha256": "b98dda62113877e14fdf689abdb904cbc22055d85e707ec6782ba9f2bc1cdbc5"
         },
-        "entries": 54,
-        "members": 54,
+        "entries": 72,
+        "members": 72,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 53,
+          "files": 71,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 53,
+          "checked": 71,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -2426,12 +2429,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -2457,7 +2460,7 @@
     },
     {
       "name": "missing-visual-contract-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-visual-contract-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-visual-contract-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -2466,24 +2469,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-visual-contract-guard-report.zip",
-          "bytes": 1565337,
-          "sha256": "a078ef64e7be0d6c8663c1c0accda2692cbf5803f06e4e065d6e57c5004ef1a8"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-visual-contract-guard-report.zip",
+          "bytes": 4054724,
+          "sha256": "c9973390b5750bebca2cd4c36e2679c3266c07fd3664c85821e797797a099503"
         },
-        "entries": 54,
-        "members": 54,
+        "entries": 72,
+        "members": 72,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 53,
+          "files": 71,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 53,
+          "checked": 71,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -2508,12 +2511,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -2543,7 +2546,7 @@
     },
     {
       "name": "missing-light-novel-readiness-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-light-novel-readiness-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-light-novel-readiness-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -2552,24 +2555,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-light-novel-readiness-report.zip",
-          "bytes": 1563601,
-          "sha256": "25f487ceb77e7ebbc991c5879eeab1f198207f386e4c866390e580fa7ef9b544"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-light-novel-readiness-report.zip",
+          "bytes": 4052983,
+          "sha256": "2145c7af38cef3ae769713bbe2bd3951b83599c510a181406a69c53d6e00a8fd"
         },
-        "entries": 54,
-        "members": 54,
+        "entries": 72,
+        "members": 72,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 53,
+          "files": 71,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 53,
+          "checked": 71,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -2594,12 +2597,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -2629,7 +2632,7 @@
     },
     {
       "name": "missing-light-novel-readiness-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-light-novel-readiness-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-light-novel-readiness-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -2638,24 +2641,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/missing-light-novel-readiness-guard-report.zip",
-          "bytes": 1565982,
-          "sha256": "55f3018674ae734b1b4cfdfa694a5c1aa165fd400b3f74fa60337a3f2940a6b4"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/missing-light-novel-readiness-guard-report.zip",
+          "bytes": 4055371,
+          "sha256": "2c13a92e7bbb2793025bd334797355f59b984ea169b63e2a031636759228455f"
         },
-        "entries": 54,
-        "members": 54,
+        "entries": 72,
+        "members": 72,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 53,
+          "files": 71,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 53,
+          "checked": 71,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -2680,12 +2683,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -2715,7 +2718,7 @@
     },
     {
       "name": "duplicate-member",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/duplicate-member.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/duplicate-member.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -2724,12 +2727,12 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/duplicate-member.zip",
-          "bytes": 1575467,
-          "sha256": "67337a1879e51aada0bbc55b06eae760365ecfab4b940ab320db9259cb8bca18"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/duplicate-member.zip",
+          "bytes": 4064852,
+          "sha256": "28f2839a4aa1ebb0c6ad793d181abf24a95a1a965ff4d4b82b5271e569291ee2"
         },
-        "entries": 56,
-        "members": 55,
+        "entries": 74,
+        "members": 73,
         "duplicate_members": [
           "docs/README.md"
         ],
@@ -2738,12 +2741,12 @@
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 54,
+          "files": 72,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 54,
+          "checked": 72,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -2769,12 +2772,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -2804,7 +2807,7 @@
     },
     {
       "name": "unsafe-member-path",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/unsafe-member.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/unsafe-member.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -2814,12 +2817,12 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/unsafe-member.zip",
-          "bytes": 1566921,
-          "sha256": "b84638b32e33ef15aad75f69d171571725161c06a19ecee654ab0cfdcda7e80f"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/unsafe-member.zip",
+          "bytes": 4056306,
+          "sha256": "409023f85c096af86efc91c3b05a4aebb29d23b2a24557184a7cb04d090de6bd"
         },
-        "entries": 56,
-        "members": 56,
+        "entries": 74,
+        "members": 74,
         "duplicate_members": [],
         "unsafe_members": [
           "../escape.txt"
@@ -2828,12 +2831,12 @@
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 54,
+          "files": 72,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 54,
+          "checked": 72,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -2859,12 +2862,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {
@@ -2894,23 +2897,23 @@
     },
     {
       "name": "unsafe-manifest-path",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/unsafe-manifest.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/unsafe-manifest.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
       "errors": [
         "Zip contains unsafe member paths: ../escape.txt",
-        "Manifest file entry 55 has unsafe path: ../escape.txt",
+        "Manifest file entry 73 has unsafe path: ../escape.txt",
         "Zip contains unmanifested members: ../escape.txt"
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-4m5azll2/unsafe-manifest.zip",
-          "bytes": 1566976,
-          "sha256": "75e0b8d6e62bfa5342925451ffe3e67c57b90a61fc1f832789bf9f071eb85621"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-nfdnx95_/unsafe-manifest.zip",
+          "bytes": 4056361,
+          "sha256": "a618cad8bcf0e862c6a7d7e7ea13837e64a3623582a5eed199082d4a68e2a970"
         },
-        "entries": 56,
-        "members": 56,
+        "entries": 74,
+        "members": 74,
         "duplicate_members": [],
         "unsafe_members": [
           "../escape.txt"
@@ -2919,12 +2922,12 @@
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 55,
+          "files": 73,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 54,
+          "checked": 72,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -2950,12 +2953,12 @@
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-          "md5": "0xc82fabab8f613016cb398f032819d95d"
+          "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+          "md5": "0x478b4733ef200a764f657429543a5cd3"
         },
         "project": {
-          "bytes": 305027,
-          "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+          "bytes": 352877,
+          "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
         },
         "text_contract_images": {
           "font_proof_sheet": {

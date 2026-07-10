@@ -1,0 +1,133 @@
+--- a/runtime/src/main.c
++++ b/runtime/src/main.c
+@@ -90,0 +91,3 @@
++static void ui_sfx_text(void);
++static void ui_sfx_cursor(void);
++static void ui_sfx_confirm(void);
+@@ -92,7 +94,0 @@
+-static void ui_sfx_play(uint8_t id) {
+-    if (id != 0xFF && id < NUM_SFX) sfx_play(id, 0);
+-}
+-static void ui_sfx_text(void) { ui_sfx_play((uint8_t)UI_SFX_TEXT); }
+-static void ui_sfx_cursor(void) { ui_sfx_play((uint8_t)UI_SFX_CURSOR); }
+-static void ui_sfx_confirm(void) { ui_sfx_play((uint8_t)UI_SFX_CONFIRM); }
+-
+@@ -116,0 +113 @@
++static uint8_t  g_talk_frame_id   = 0xFF;
+@@ -533 +530 @@
+-static uint16_t g_music_acc   = 0;
++static uint32_t g_music_acc   = 0;
+@@ -554,0 +552,13 @@
++static void ui_sfx_play(uint8_t id) {
++    if (id != 0xFF && id < NUM_SFX) sfx_play(id, 0);
++}
++
++static void ui_sfx_text(void) {
++    /* PCM uses music channel 2. Preserve scored scenes and active authored SFX. */
++    if (g_music != 0xFF || g_sfx_looping || g_sfx_frames_left) return;
++    ui_sfx_play((uint8_t)UI_SFX_TEXT);
++}
++
++static void ui_sfx_cursor(void) { ui_sfx_play((uint8_t)UI_SFX_CURSOR); }
++static void ui_sfx_confirm(void) { ui_sfx_play((uint8_t)UI_SFX_CONFIRM); }
++
+@@ -910,0 +921,20 @@
++static void char_talk_begin(void) {
++    if (g_talk_enabled && g_talk_frame_id != 0xFF && g_talk_frame_id < NUM_CHAR_ASSETS) {
++        if (g_blink_enabled && g_blink_closed) char_blink_show(0);
++        if (g_blink_closed_id != g_talk_frame_id || g_loaded_char2 != g_talk_frame_id) {
++            const image_asset_t __far *talk = &CHAR_ASSETS[g_talk_frame_id];
++            wait_vblank_start();
++            for (uint16_t i=0;i<talk->tile_count;i++) wtb0f(CHAR2_BASE+i, image_tile_ptr(talk,i));
++            g_loaded_char2 = g_talk_frame_id;
++            g_blink_closed_id = g_talk_frame_id;
++        }
++        g_blink_enabled = 0;
++        g_blink_closed = 0;
++    }
++    if (g_fg_talk_enabled) {
++        if (g_fg_blink_enabled && g_fg_blink_closed) fg_blink_show(0);
++        g_fg_blink_enabled = 0;
++        g_fg_blink_closed = 0;
++    }
++}
++
+@@ -913 +943 @@
+-    if (final_page && g_talk_enabled && g_talk_blink_id != 0xFF && g_talk_blink_id < NUM_CHAR_ASSETS) {
++    if (g_talk_enabled && g_talk_blink_id != 0xFF && g_talk_blink_id < NUM_CHAR_ASSETS) {
+@@ -923 +953 @@
+-    if (final_page && g_fg_talk_enabled && g_fg_blink_patch != 0xFF && g_fg_blink_patch < NUM_FG_ANIM_PATCHES) {
++    if (g_fg_talk_enabled && g_fg_blink_patch != 0xFF && g_fg_blink_patch < NUM_FG_ANIM_PATCHES) {
+@@ -929,0 +960 @@
++        g_talk_frame_id = 0xFF;
+@@ -1040,0 +1072 @@
++    char_talk_begin();
+@@ -1234 +1266 @@
+-    /* 4 kHz -> ~66.67 samples per frame @ 60 FPS (ceil(len * 60 / 4000)). */
++    /* Default WS timing is exactly 53 4 kHz samples per 40704-clock frame. */
+@@ -1236 +1268 @@
+-    g_sfx_frames_left = g_sfx_looping ? 0 : (uint16_t)((len * 3u + 199u) / 200u);
++    g_sfx_frames_left = g_sfx_looping ? 0 : (uint16_t)((len + 52u) / 53u);
+@@ -1355,5 +1387,6 @@
+-    /* Editor uses 16th notes: step_ms = (60 / bpm / 4) * 1000.
+-     * At ~60 FPS, frames_per_step â‰ˆ 900 / bpm. Use an accumulator: +bpm each frame, step at >=900. */
+-    g_music_acc = (uint16_t)(g_music_acc + bpm);
+-    while (g_music_acc >= 900) {
+-        g_music_acc = (uint16_t)(g_music_acc - 900);
++    /* A default WS frame is 40704 clocks at 3.072 MHz (~75.472 Hz).
++     * Reduced by their exact GCD, each frame contributes bpm*106 units and
++     * one 16th-note step is 120000 units. */
++    g_music_acc += (uint32_t)bpm * 106UL;
++    while (g_music_acc >= 120000UL) {
++        g_music_acc -= 120000UL;
+@@ -1404,0 +1438 @@
++    g_talk_frame_id = 0xFF;
+@@ -1504,0 +1539 @@
++                g_talk_frame_id = s->char2_id;
+@@ -1522,0 +1558,15 @@
++static void prepare_scene_visuals_with_transition(const scene_t __far *s) {
++    if (s->transition == TRANSITION_FADE) {
++        transition_fade_to_black(8);
++        prepare_scene_visuals(s);
++        pal_snapshot(g_trans_pal);
++        /* Start from black, then fade in to the new palette. */
++        transition_fade_from_black(8);
++    } else if (s->transition == TRANSITION_FLASH) {
++        transition_flash_white(2);
++        prepare_scene_visuals(s);
++    } else {
++        prepare_scene_visuals(s);
++    }
++}
++
+@@ -1768,0 +1819 @@
++    set_pal2(PAL_SPEAKER,0x0111,col(s->speaker_color));
+@@ -1776 +1827 @@
+-        textf((SCREEN_W-l)/2,6,s->title_sub,PAL_TEXT);
++        textf((SCREEN_W-l)/2,6,s->title_sub,PAL_SPEAKER);
+@@ -1802,0 +1854 @@
++                    uint8_t pal = sel==i ? PAL_SPEAKER : PAL_TEXT;
+@@ -1804,2 +1856,2 @@
+-                    glyph(SCR2_PTR,2,10+i,sel==i?'>':' ',PAL_TEXT);
+-                    textf(4,10+i,s->menu_items[i],PAL_TEXT);
++                    glyph(SCR2_PTR,2,10+i,sel==i?'>':' ',pal);
++                    textf(4,10+i,s->menu_items[i],pal);
+@@ -1842,12 +1894 @@
+-    if (s->transition == TRANSITION_FADE) {
+-        transition_fade_to_black(8);
+-        prepare_scene_visuals(s);
+-        pal_snapshot(g_trans_pal);
+-        /* Start from black, then fade in to the new palette. */
+-        transition_fade_from_black(8);
+-    } else if (s->transition == TRANSITION_FLASH) {
+-        transition_flash_white(2);
+-        prepare_scene_visuals(s);
+-    } else {
+-        prepare_scene_visuals(s);
+-    }
++    prepare_scene_visuals_with_transition(s);
+@@ -1974 +2014,0 @@
+-    uint8_t saved_tb_style = g_tb_style;
+@@ -1981,0 +2022,2 @@
++    if (c->has_visuals) prepare_scene_visuals_with_transition(&c->visuals);
++    uint8_t saved_tb_style = g_tb_style;

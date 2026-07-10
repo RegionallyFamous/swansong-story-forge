@@ -73,6 +73,11 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
   wavetable channels per track. Use `square`, `triangle`, `sawtooth`, or
   `sine`; the current runtime maps editor `noise` to square rather than true
   hardware noise.
+- Verify the runtime uses the WonderSwan's default ~75.472 Hz frame timing,
+  not a 60 Hz assumption. The lab patch under
+  `runtime-patches/visual-novel-creator-lab-runtime.patch` fixes tracker and
+  4 kHz PCM timing and prevents PCM text ticks from repeatedly stealing the
+  score's channel 2 voice.
 - Change music at narrative pivots, not every node. Title, search, discovery,
   home/aftermath, and materially different endings are useful cue boundaries.
 - Keep a shared melodic or harmonic motif across cues. Variation sounds like a
@@ -83,6 +88,8 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
 - Compile and confirm `NUM_TRACKS` plus scene `musicTrack` wiring. Then record
   at least one cue from the real ROM with Mednafen `-soundrecord` and validate
   it with `scripts/check_wscvn_audio_proof.py`.
+- Require the emulator proof's measured loop period to match the editable BPM;
+  trimming a WAV to the expected duration alone does not prove correct timing.
 - Use `scripts/mesen_capture_wscvn.lua` through Mesen's headless `--testRunner`
   for clean console-frame evidence. Pass that screenshot to
   `ship_wscvn_game.py --screenshot` so the one-command release retains visual

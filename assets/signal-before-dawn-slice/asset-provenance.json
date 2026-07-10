@@ -1,10 +1,11 @@
 {
   "ok": true,
-  "generated_at": "2026-07-10T14:16:12.303199",
+  "generated_at": "2026-07-10T16:22:02.168665",
   "active_background_sources": {
     "cabin_radio.png": "cabin_imagegen_source_v2.png",
     "deck_night.png": "deck_imagegen_source_v2.png",
-    "lighthouse_dawn.png": "lighthouse_imagegen_source_v2.png"
+    "lighthouse_dawn.png": "lighthouse_imagegen_source_v2.png",
+    "title_night.png": "deck_imagegen_source_v2.png"
   },
   "active_character_sources": {
     "lune": "lune_sheet_source_v4.png",
@@ -89,6 +90,32 @@
         "wsc_12bit_snapped": true,
         "textbox_zone_luma": 33.67
       }
+    },
+    "backgrounds/title_night.png": {
+      "derived_from": "sources/deck_imagegen_source_v2.png",
+      "source_sha256": "afb25a40787f22bb31fe193877227914ad4d584288e9a95da9971fbdb2cb9684",
+      "output_sha256": "1ffcc158658e011371a5f97aff00cb87e65383cac94c0d8ca154c6ae026f14c2",
+      "source_metrics": {
+        "kind": "background",
+        "size": [
+          1672,
+          940
+        ],
+        "sha256": "afb25a40787f22bb31fe193877227914ad4d584288e9a95da9971fbdb2cb9684",
+        "aspect": 1.7787
+      },
+      "output_metrics": {
+        "kind": "background",
+        "size": [
+          224,
+          144
+        ],
+        "tiles": 504,
+        "visible_colors": 15,
+        "wsc_12bit_snapped": true,
+        "textbox_zone_luma": 34.45
+      },
+      "derivation": "deck_source_grade_plus_palette_locked_title_plaque"
     },
     "characters/lune_neutral.png": {
       "derived_from": "sources/lune_sheet_source_v4.png",

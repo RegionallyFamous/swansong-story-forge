@@ -21,6 +21,7 @@ RUNTIME_LOCAL = ROOT / "runtime-local"
 SCRIPT_NAMES = [
     "make_signal_before_dawn_slice.py",
     "check_wscvn_graphics_contract.py",
+    "check_wscvn_audio_proof.py",
     "check_wscvn_text_contract.py",
     "check_wscvn_visual_contract.py",
     "check_wscvn_light_novel_readiness.py",
@@ -46,6 +47,7 @@ SCRIPT_NAMES = [
     "package_signal_before_dawn_slice.py",
     "make_wscvn_game_review_sheets.py",
     "review_signal_before_dawn_visuals.py",
+    "render_wscvn_music_preview.py",
     "verify_release_signal_before_dawn_slice.py",
     "selftest_signal_before_dawn_guards.py",
     "selftest_signal_before_dawn_audit_guards.py",
@@ -78,6 +80,8 @@ SCRIPT_NAMES = [
 EVIDENCE_REPORTS = [
     "qa-report.json",
     "emulator-smoke-report.json",
+    "emulator-audio-proof-report.json",
+    "soundtrack-preview-report.json",
     "build-report.json",
     "game-audit-guard-report.json",
     "game-builder-guard-report.json",
@@ -341,15 +345,27 @@ def build_commands(env: dict[str, str], script_paths: list[str]) -> list[tuple[s
     ]
 
 
+def finalize_commands(env: dict[str, str]) -> list[tuple[str, list[str], dict[str, str], int]]:
+    return [
+        ("source-tree-check", [sys.executable, str(ROOT / "scripts" / "check_signal_before_dawn_tree.py")], env, 60),
+        ("skill-mirror-check", [sys.executable, str(ROOT / "scripts" / "check_build_wonderswan_vn_skill.py")], env, 60),
+        ("verify-release", [sys.executable, str(ROOT / "scripts" / "verify_release_signal_before_dawn_slice.py")], env, 60),
+        ("release-inventory", [sys.executable, str(ROOT / "scripts" / "audit_wscvn_releases.py")], env, 60),
+        ("doctor-release", [sys.executable, str(ROOT / "scripts" / "doctor_signal_before_dawn_slice.py")], env, 160),
+        ("git-diff-check", ["git", "diff", "--check"], env, 60),
+    ]
+
+
 def main() -> int:
-    if len(sys.argv) > 1:
-        print("Usage: ship_signal_before_dawn_slice.py", file=sys.stderr)
+    finalize_existing = sys.argv[1:] == ["--finalize-existing"]
+    if len(sys.argv) > 1 and not finalize_existing:
+        print("Usage: ship_signal_before_dawn_slice.py [--finalize-existing]", file=sys.stderr)
         return 2
     env = os.environ.copy()
     env["WSC_VN_RUNTIME"] = str(RUNTIME_LOCAL)
 
     script_paths = [str(ROOT / "scripts" / name) for name in SCRIPT_NAMES]
-    commands = build_commands(env, script_paths)
+    commands = finalize_commands(env) if finalize_existing else build_commands(env, script_paths)
 
     results: list[dict[str, Any]] = []
     errors: list[str] = []

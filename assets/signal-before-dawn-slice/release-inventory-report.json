@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-10T19:18:21.319954+00:00",
+  "generated_at_utc": "2026-07-10T21:40:43.211994+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
@@ -11,61 +11,46 @@
         "name": "signal-before-dawn-slice",
         "kind": "signal-slice",
         "release_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice",
-        "archive_count": 129,
-        "archive_bytes": 149605335,
+        "archive_count": 134,
+        "archive_bytes": 169886285,
         "soft_keep": 10,
-        "older_than_soft_keep": 119,
+        "older_than_soft_keep": 124,
         "oldest_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260709T140433Z-05397b7f1f7a.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T214041Z-7e9e6713cb43.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-report.json",
           "exists": true,
-          "bytes": 1262,
-          "sha256": "9176d004c22d88538e34fda0205fa7407de28a8f5b5ff8ce37f14d7b995aeebe"
+          "bytes": 1247,
+          "sha256": "7266b227ae84706ea34516d6138f90ec6fcd67cba93f43678e95703e21173c9f"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-verify-report.json",
           "exists": true,
-          "bytes": 2670,
-          "sha256": "20af0360555595adaf5889e9758ff874a5f2dd36e468ee6abe323beb864068bd"
+          "bytes": 1913,
+          "sha256": "f2d9981c4ee17c61038e6931760cd50ec93cee4d874f3d4653cb10f501de6c06"
         },
         "notes": [
-          "119 older archive(s) exceed the soft keep count; no files were deleted."
+          "124 older archive(s) exceed the soft keep count; no files were deleted."
         ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip",
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T214041Z-7e9e6713cb43.zip",
           "exists": true,
-          "bytes": 1566794,
-          "sha256": "44c813f02169225703a7776abd559d33d63747bace3bb748b28a85e12b50ecc8"
+          "bytes": 4056179,
+          "sha256": "f8cb819d39bd559067fd68e83c209b761d17c86b828482dacf63ad20aecddeac"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip",
-          "sha256": "44c813f02169225703a7776abd559d33d63747bace3bb748b28a85e12b50ecc8"
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T214041Z-7e9e6713cb43.zip",
+          "sha256": "f8cb819d39bd559067fd68e83c209b761d17c86b828482dacf63ad20aecddeac"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 54,
+          "checked": 72,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
-            "reports/audit-guard-report.json",
-            "reports/graphics-contract-guard-report.json",
-            "reports/graphics-contract-report.json",
-            "reports/light-novel-readiness-guard-report.json",
-            "reports/light-novel-readiness-report.json",
-            "reports/signal-ship-gate-guard-report.json",
-            "reports/skill-mirror-guard-report.json",
             "reports/skill-mirror-report.json",
-            "reports/source-tree-guard-report.json",
-            "reports/source-tree-report.json",
-            "reports/sprite-approval-guard-report.json",
-            "reports/text-contract-guard-report.json",
-            "reports/text-contract-report.json",
-            "reports/visual-contract-guard-report.json",
-            "reports/visual-contract-report.json",
-            "reports/visual-review-guard-report.json",
-            "reports/visual-review-report.json"
+            "reports/source-tree-report.json"
           ],
           "unmapped": []
         },
@@ -73,19 +58,19 @@
           "report": {
             "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/ship-report.json",
             "exists": true,
-            "bytes": 32239,
-            "sha256": "e38396407c735fdb4e9887bd9b177dd58410b75689c9633cdf5197713d29f2a8"
+            "bytes": 2536,
+            "sha256": "2bdae5271f6bc90a7f4ce90201dc6d34a42c719c3a8b2337731692b73ba78c12"
           },
-          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip",
-          "release_zip_sha256": "44c813f02169225703a7776abd559d33d63747bace3bb748b28a85e12b50ecc8",
+          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T214041Z-7e9e6713cb43.zip",
+          "release_zip_sha256": "f8cb819d39bd559067fd68e83c209b761d17c86b828482dacf63ad20aecddeac",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip",
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T214041Z-7e9e6713cb43.zip",
             "exists": true,
-            "bytes": 1566794,
-            "sha256": "44c813f02169225703a7776abd559d33d63747bace3bb748b28a85e12b50ecc8"
+            "bytes": 4056179,
+            "sha256": "f8cb819d39bd559067fd68e83c209b761d17c86b828482dacf63ad20aecddeac"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T191626Z-ebf9c3813aeb.zip",
-          "verified_zip_sha256": "44c813f02169225703a7776abd559d33d63747bace3bb748b28a85e12b50ecc8"
+          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T214041Z-7e9e6713cb43.zip",
+          "verified_zip_sha256": "f8cb819d39bd559067fd68e83c209b761d17c86b828482dacf63ad20aecddeac"
         }
       },
       {
@@ -2106,39 +2091,41 @@
         "name": "swanlight-ledger",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases",
-        "archive_count": 9,
-        "archive_bytes": 225605741,
+        "archive_count": 12,
+        "archive_bytes": 349144755,
         "soft_keep": 10,
-        "older_than_soft_keep": 0,
+        "older_than_soft_keep": 2,
         "oldest_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T120115Z-0f089aba4922.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T191808Z-628715603a3c.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T203523Z-9b210f01fc6b.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/release-report.json",
           "exists": true,
           "bytes": 1262,
-          "sha256": "ac3569cffdc5e178cfe7b3d2ca1c69fafc263ed0bc72f8541f3b53aec77820d5"
+          "sha256": "7225957d6a865b5842a3ae3070bad1dc5857016fb5132ede6dcfc40dfb1628b7"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/release-verify-report.json",
           "exists": true,
-          "bytes": 26536,
-          "sha256": "9cb821ef8f2fdb0473879af8fb61f3730d87c475a1100218e6516e5ec5651712"
+          "bytes": 27113,
+          "sha256": "ac9ea06be327841ac72505f24599244b73143300acf33e72f8b2e976938e9932"
         },
-        "notes": [],
+        "notes": [
+          "2 older archive(s) exceed the soft keep count; no files were deleted."
+        ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T191808Z-628715603a3c.zip",
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T203523Z-9b210f01fc6b.zip",
           "exists": true,
-          "bytes": 41171090,
-          "sha256": "55133be68478186ba580fd39ccb253320658f612261c687bd707ea0e1d3c2857"
+          "bytes": 41182120,
+          "sha256": "564dc0a925226c8c7b3e087ddc64b3226bd3b436cd5f314832c691fda7b17815"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T191808Z-628715603a3c.zip",
-          "sha256": "55133be68478186ba580fd39ccb253320658f612261c687bd707ea0e1d3c2857"
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T203523Z-9b210f01fc6b.zip",
+          "sha256": "564dc0a925226c8c7b3e087ddc64b3226bd3b436cd5f314832c691fda7b17815"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger",
-          "checked": 72,
+          "checked": 73,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [],
@@ -2172,18 +2159,18 @@
                 "member": "preview/contact_sheet.png",
                 "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/contact_sheet.png",
                 "exists": true,
-                "reported_sha256": "ad1ad0eed796a95f106cf2f52f0caab9391160564123b4c54e5af3cb64021d73",
-                "current_sha256": "ad1ad0eed796a95f106cf2f52f0caab9391160564123b4c54e5af3cb64021d73",
+                "reported_sha256": "f99fd0e1c56f9e08f8ad9a614e9b60352a2f0f89a3f7c0e8f8f07a249f42e385",
+                "current_sha256": "f99fd0e1c56f9e08f8ad9a614e9b60352a2f0f89a3f7c0e8f8f07a249f42e385",
                 "matches": true,
-                "bytes": 196393
+                "bytes": 196278
               },
               {
                 "label": "review-sheets report",
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "10dc3892af73df2743d17164ba8d6e0ede6e8bcadc2f03b620223d30c70882c8",
-                "current_sha256": "10dc3892af73df2743d17164ba8d6e0ede6e8bcadc2f03b620223d30c70882c8",
+                "reported_sha256": "7512359f40ad6ff4824cae6901d1f1009626a863014a1df7a48f5f7dbdd4ccd8",
+                "current_sha256": "7512359f40ad6ff4824cae6901d1f1009626a863014a1df7a48f5f7dbdd4ccd8",
                 "matches": true,
                 "bytes": 14301
               },
@@ -2192,20 +2179,20 @@
                 "member": "preview/scene_preview_sheet.png",
                 "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/scene_preview_sheet.png",
                 "exists": true,
-                "reported_sha256": "f4ff9458b609cbdc4fb8ac252d4750be9321d7112f0a2c465e0cff71189c230d",
-                "current_sha256": "f4ff9458b609cbdc4fb8ac252d4750be9321d7112f0a2c465e0cff71189c230d",
+                "reported_sha256": "0f674d6cbf4899b7067523068986aa2f087e6ace5a1a5ea20858fdb8faeb0894",
+                "current_sha256": "0f674d6cbf4899b7067523068986aa2f087e6ace5a1a5ea20858fdb8faeb0894",
                 "matches": true,
-                "bytes": 252262
+                "bytes": 252060
               },
               {
                 "label": "storyboard sheet",
                 "member": "preview/storyboard_sheet.png",
                 "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/storyboard_sheet.png",
                 "exists": true,
-                "reported_sha256": "c18e791035f09208f2ed04a439bcdbf125365435a6bb4f27c7ed475999abae63",
-                "current_sha256": "c18e791035f09208f2ed04a439bcdbf125365435a6bb4f27c7ed475999abae63",
+                "reported_sha256": "55f15339294d7347d516b4b1b2482d5ee03f1450ac0f743dd1238c23febf3fca",
+                "current_sha256": "55f15339294d7347d516b4b1b2482d5ee03f1450ac0f743dd1238c23febf3fca",
                 "matches": true,
-                "bytes": 98224
+                "bytes": 98205
               },
               {
                 "label": "source asset 1",
@@ -2602,10 +2589,10 @@
                 "member": "assets/backgrounds/title.png",
                 "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/title.png",
                 "exists": true,
-                "reported_sha256": "aace3376d9971f11a002c9b4ee2ad2c91eefc5e596f2005a84930ebeb50e09c4",
-                "current_sha256": "aace3376d9971f11a002c9b4ee2ad2c91eefc5e596f2005a84930ebeb50e09c4",
+                "reported_sha256": "4ed714b9dfbb0ded38eb1b30ca6e1abe1dd032ad185e7214c05c2f0ec50bb284",
+                "current_sha256": "4ed714b9dfbb0ded38eb1b30ca6e1abe1dd032ad185e7214c05c2f0ec50bb284",
                 "matches": true,
-                "bytes": 7198
+                "bytes": 7094
               },
               {
                 "label": "character asset 1",
@@ -2751,56 +2738,56 @@
             "readiness": true,
             "audit": true
           },
-          "project_sha256": "ab7ec4e1d96d0f4826ac00dbe609a1a72a5db2eb3226d25be76cda4792eb879c",
-          "rom_sha256": "628715603a3c7c32e71c9207339d1188c3c453fafbbf90d84c7b4f2fe5292cba",
-          "rom_md5": "0xb4f6bc3b24f16a5d4369778fe27f38ca",
+          "project_sha256": "1b1ff31bdf658ec4a173da1d96d02f3d3b415a7197a544fe8001144b25ec385f",
+          "rom_sha256": "9b210f01fc6b8e38b162f5915d951206df4176749c71b22200369f83993edeb5",
+          "rom_md5": "0xdee28e9dedb759cad9a0847b50b06de5",
           "has_audit_rom_binding": true,
-          "audit_rom_sha256": "628715603a3c7c32e71c9207339d1188c3c453fafbbf90d84c7b4f2fe5292cba",
-          "manifest_files": 72,
-          "manifest_project_sha256": "ab7ec4e1d96d0f4826ac00dbe609a1a72a5db2eb3226d25be76cda4792eb879c",
-          "manifest_rom_checksum": "0x64ce",
+          "audit_rom_sha256": "9b210f01fc6b8e38b162f5915d951206df4176749c71b22200369f83993edeb5",
+          "manifest_files": 73,
+          "manifest_project_sha256": "1b1ff31bdf658ec4a173da1d96d02f3d3b415a7197a544fe8001144b25ec385f",
+          "manifest_rom_checksum": "0xd180",
           "package_sources": {
             "readme": {
               "exists": true,
-              "sha256": "2e8a2850cb8ebded880a498a504d50fae17db4315184c93923841e7d18371952",
+              "sha256": "fe5f5dcea0c68bb70944422851512587caec6d0ccf354b6d6bcd6ef2f75f1700",
               "member": "docs/README.md"
             },
             "asset_builder": {
               "exists": true,
-              "sha256": "6e822b62c535f12ac4d6baa6524b896454aee0543c7ed081117294859134e08e",
+              "sha256": "68f94c97853b47c1b651a63620f773cc731efe7f5c7668b6e77a1d015e5a0b6a",
               "member": "source/build_swanlight_ledger.py"
             },
             "qa_report": {
               "exists": true,
-              "sha256": "1579ce46b768f407ea427fa4af28aea20b3dc4530c6f4d5745a15f1772980f02",
+              "sha256": "56e14161dfb603bae81857f2cd404725bf189f6fa8a900db52e3a8b9c6c8a573",
               "member": "reports/swanlight-ledger-qa-report.json"
             }
           },
           "has_review_sheets_report": true,
-          "workspace_checked": 72
+          "workspace_checked": 73
         },
         "ship_evidence": {
           "report": {
             "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/ship-report.json",
             "exists": true,
-            "bytes": 12158,
-            "sha256": "15af44f8ae3d33cd9c948a6b06e87de5f7cfbb28ac13c7cd9b63d5c166e59609"
+            "bytes": 12432,
+            "sha256": "00cabbc9cbc23ce5398907107b1c680060054a62404fccd075529fb78ebd16dc"
           },
-          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T191808Z-628715603a3c.zip",
-          "release_zip_sha256": "55133be68478186ba580fd39ccb253320658f612261c687bd707ea0e1d3c2857",
+          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T203523Z-9b210f01fc6b.zip",
+          "release_zip_sha256": "564dc0a925226c8c7b3e087ddc64b3226bd3b436cd5f314832c691fda7b17815",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T191808Z-628715603a3c.zip",
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T203523Z-9b210f01fc6b.zip",
             "exists": true,
-            "bytes": 41171090,
-            "sha256": "55133be68478186ba580fd39ccb253320658f612261c687bd707ea0e1d3c2857"
+            "bytes": 41182120,
+            "sha256": "564dc0a925226c8c7b3e087ddc64b3226bd3b436cd5f314832c691fda7b17815"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T191808Z-628715603a3c.zip",
-          "verified_zip_sha256": "55133be68478186ba580fd39ccb253320658f612261c687bd707ea0e1d3c2857"
+          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T203523Z-9b210f01fc6b.zip",
+          "verified_zip_sha256": "564dc0a925226c8c7b3e087ddc64b3226bd3b436cd5f314832c691fda7b17815"
         }
       }
     ],
     "malformed_games": [],
-    "total_archives": 404,
-    "total_archive_bytes": 1146149799
+    "total_archives": 412,
+    "total_archive_bytes": 1289969763
   }
 }

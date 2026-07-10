@@ -1,0 +1,54 @@
+{
+  "ok": true,
+  "schema_version": 1,
+  "generated_at_utc": "2026-07-10T21:23:25.262341+00:00",
+  "errors": [],
+  "facts": {
+    "capture_method": "Mednafen -soundrecord from compiled WonderSwan ROM",
+    "track": {
+      "id": "track_dead_air",
+      "name": "Dead Air",
+      "bpm": 72,
+      "loop_seconds": 6.666667,
+      "expected_loops": 2,
+      "cue_nodes": [
+        "title"
+      ]
+    },
+    "audio": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/audio/signal-before-dawn-slice/00-dead_air-emulator-proof.wav",
+      "bytes": 2560078,
+      "sha256": "77880fb480a92b44433201d5ab23ee2646dd74dcc82e42d4b27331df6de15b44",
+      "channels": 2,
+      "sample_width_bytes": 2,
+      "sample_rate": 48000,
+      "frames": 640000,
+      "duration_seconds": 13.333333,
+      "peak_linear": 0.159154,
+      "peak_dbfs": -15.964,
+      "rms_linear": 0.039495,
+      "rms_dbfs": -28.069,
+      "dc_offset": 5.535e-05,
+      "near_silent_sample_share": 0.034577,
+      "loop_period": {
+        "method": "10ms_absolute_envelope_autocorrelation",
+        "expected_seconds": 6.666667,
+        "detected_seconds": 6.66,
+        "error_seconds": 0.006667,
+        "error_share": 0.001,
+        "correlation": 0.842759,
+        "window_seconds": 0.01
+      }
+    },
+    "project": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json",
+      "bytes": 352877,
+      "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
+    },
+    "rom": {
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn-slice.wsc",
+      "bytes": 8388608,
+      "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7"
+    }
+  }
+}

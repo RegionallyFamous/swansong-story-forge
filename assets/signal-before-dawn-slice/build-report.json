@@ -2,17 +2,17 @@
   "schema_version": 5,
   "ok": true,
   "build_mode": "full",
-  "built_at_utc": "2026-07-10T19:16:26.306528+00:00",
+  "built_at_utc": "2026-07-10T21:24:15.408375+00:00",
   "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
   "project": {
     "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json",
-    "bytes": 305027,
-    "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+    "bytes": 352877,
+    "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
   },
   "rom": {
     "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn-slice.wsc",
     "size_bytes": 8388608,
-    "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10"
+    "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7"
   },
   "toolchain": {
     "wonderful_toolchain": "/opt/wonderful",
@@ -64,8 +64,8 @@
     },
     "src/main.c": {
       "path": "src/main.c",
-      "bytes": 87870,
-      "sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a"
+      "bytes": 88119,
+      "sha256": "457bad41ec7d39df3facd9cbfd999039120c1df2cb1b10f9f68171bf8c96f89e"
     },
     "third_party/README.md": {
       "path": "third_party/README.md",
@@ -131,25 +131,25 @@
   "generated_runtime_files": {
     "src/game_data.c": {
       "path": "src/game_data.c",
-      "bytes": 1679750,
-      "sha256": "b7c3970dc5656be9a8f61128ed67632e5b43d539a8e48e4617af4146b46f3964"
+      "bytes": 1795758,
+      "sha256": "a47a58df6c8a13ac359087bab0e67d418f9ee40f8bfe2fd89080907e56ef71c8"
     },
     "src/game_data.h": {
       "path": "src/game_data.h",
       "bytes": 1676,
-      "sha256": "4798d25e880e4fa986b842adc079dfa9fd0a321d2d48edebb639cd854bfbe431"
+      "sha256": "4698d50a875cb4ac27bedfbaf34253c20f2e74f7307f3781d9965fd7aeaf7470"
     }
   },
   "build_output_files": {
     "stage1_elf": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/build/signal-before-dawn-slice/signal-before-dawn-slice_stage1.elf",
-      "bytes": 583116,
-      "sha256": "149a321794cbedd6ab5bc222442e1ca033ba5c20c1b1a527d5ad58a8d9df8437"
+      "bytes": 615672,
+      "sha256": "a69f172a0972f2302d6caddf53e04b1356acbcbe96cee4d2bbb2d1ad275c27ab"
     },
     "rom_output_elf": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/build/signal-before-dawn-slice/signal-before-dawn-slice.elf",
-      "bytes": 567574,
-      "sha256": "b297ac5a6190f8d4e5fcbd15206ac40e79f8fa92cf2ed0cafdd7f85fdb32b8d1"
+      "bytes": 599487,
+      "sha256": "48d2e2c334702dc3f0d8f45df485ec22ee8d22504c143ebac5a06fcd578742d4"
     }
   },
   "generated_header_counts": {
@@ -157,9 +157,9 @@
     "NUM_FLAGS": 3,
     "NUM_CYG_SONGS": 0,
     "NUM_CYG_SFX": 0,
-    "NUM_TRACKS": 1,
+    "NUM_TRACKS": 8,
     "NUM_SFX": 8,
-    "NUM_BG_ASSETS": 3,
+    "NUM_BG_ASSETS": 4,
     "NUM_FG_ASSETS": 0,
     "NUM_FG_ANIM_PATCHES": 1,
     "NUM_CHAR_ASSETS": 24
@@ -171,8 +171,8 @@
     "facts": {
       "project": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json",
-        "bytes": 305027,
-        "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+        "bytes": 352877,
+        "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
       },
       "source_art": {
         "mira_sheet_source_v4.png": {
@@ -343,10 +343,12 @@
           "mira_expression_sheet_source_v6.png",
           "lune_expression_sheet_source_v5.png",
           "deck_imagegen_source_v2.png",
+          "deck_imagegen_source_v2.png",
           "cabin_imagegen_source_v2.png",
           "lighthouse_imagegen_source_v2.png"
         ],
         "active_background_sources": {
+          "title_night.png": "deck_imagegen_source_v2.png",
           "deck_night.png": "deck_imagegen_source_v2.png",
           "cabin_radio.png": "cabin_imagegen_source_v2.png",
           "lighthouse_dawn.png": "lighthouse_imagegen_source_v2.png"
@@ -391,7 +393,7 @@
           "warning_count": 0,
           "tool_provenance": {
             "scripts/audition_wscvn_sprite_sheet.py": "679622b784497723d71fa93a4115dcdbb4df1e342ed38bd3249e478d8b762576",
-            "scripts/make_signal_before_dawn_slice.py": "9abc41e601e837b1a44105a7c3c6c9a922ac1f5d54333353bb04d70cb98d35e2"
+            "scripts/make_signal_before_dawn_slice.py": "04036d568b2ac78e9767f64984d2ccb6b3230bd62f4e0321a8f06a089d4ecb28"
           }
         },
         "lune_base": {
@@ -409,7 +411,7 @@
           "warning_count": 0,
           "tool_provenance": {
             "scripts/audition_wscvn_sprite_sheet.py": "679622b784497723d71fa93a4115dcdbb4df1e342ed38bd3249e478d8b762576",
-            "scripts/make_signal_before_dawn_slice.py": "9abc41e601e837b1a44105a7c3c6c9a922ac1f5d54333353bb04d70cb98d35e2"
+            "scripts/make_signal_before_dawn_slice.py": "04036d568b2ac78e9767f64984d2ccb6b3230bd62f4e0321a8f06a089d4ecb28"
           }
         },
         "mira_expression": {
@@ -433,7 +435,7 @@
           "warning_count": 0,
           "tool_provenance": {
             "scripts/audition_wscvn_sprite_sheet.py": "679622b784497723d71fa93a4115dcdbb4df1e342ed38bd3249e478d8b762576",
-            "scripts/make_signal_before_dawn_slice.py": "9abc41e601e837b1a44105a7c3c6c9a922ac1f5d54333353bb04d70cb98d35e2"
+            "scripts/make_signal_before_dawn_slice.py": "04036d568b2ac78e9767f64984d2ccb6b3230bd62f4e0321a8f06a089d4ecb28"
           }
         },
         "lune_expression": {
@@ -457,12 +459,12 @@
           "warning_count": 0,
           "tool_provenance": {
             "scripts/audition_wscvn_sprite_sheet.py": "679622b784497723d71fa93a4115dcdbb4df1e342ed38bd3249e478d8b762576",
-            "scripts/make_signal_before_dawn_slice.py": "9abc41e601e837b1a44105a7c3c6c9a922ac1f5d54333353bb04d70cb98d35e2"
+            "scripts/make_signal_before_dawn_slice.py": "04036d568b2ac78e9767f64984d2ccb6b3230bd62f4e0321a8f06a089d4ecb28"
           }
         }
       },
       "asset_counts": {
-        "backgrounds": 3,
+        "backgrounds": 4,
         "characters": 24,
         "sfx": 8,
         "musicFur": 0,
@@ -470,6 +472,15 @@
       },
       "asset_files": {
         "backgrounds": {
+          "title_night.png": {
+            "id": "bg_title_night",
+            "width": 224,
+            "height": 144,
+            "bytes": 14350,
+            "sha256": "1ffcc158658e011371a5f97aff00cb87e65383cac94c0d8ca154c6ae026f14c2",
+            "visible_colors": 15,
+            "tiles": 504
+          },
           "deck_night.png": {
             "id": "bg_deck_night",
             "width": 224,
@@ -817,19 +828,19 @@
       },
       "asset_provenance": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/asset-provenance.json",
-        "bytes": 78225,
-        "sha256": "8cea1950c670d8a5220be0ba345c76d0891e2843a7ad981e5aa7be77b8e514a1",
-        "outputs": 27
+        "bytes": 79119,
+        "sha256": "bf73242a37e3f171ab3d8918588daa30d5e50de09c16623f7337200ce097bb31",
+        "outputs": 28
       },
       "node_count": 46,
       "flag_count": 3,
-      "track_count": 1,
+      "track_count": 8,
       "reachable_nodes": 46
     }
   },
   "graphics_contract": {
     "ok": true,
-    "generated_at_utc": "2026-07-10T19:16:13.157034+00:00",
+    "generated_at_utc": "2026-07-10T21:24:10.420661+00:00",
     "errors": [],
     "warnings": [],
     "facts": {
@@ -922,6 +933,18 @@
           "wsc_12bit_snapped": true,
           "textbox_zone_luma": 33.67,
           "sha256": "11bf7f890965f407936ae4ab0ebb948e9014116112c98bc41c23f92046ecb54c"
+        },
+        "backgrounds/title_night.png": {
+          "kind": "background",
+          "size": [
+            224,
+            144
+          ],
+          "tiles": 504,
+          "visible_colors": 15,
+          "wsc_12bit_snapped": true,
+          "textbox_zone_luma": 34.45,
+          "sha256": "1ffcc158658e011371a5f97aff00cb87e65383cac94c0d8ca154c6ae026f14c2"
         }
       },
       "characters": {
@@ -2933,9 +2956,14 @@
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json",
         "ok": true,
         "assets": {
-          "background_asset_count": 3,
+          "background_asset_count": 4,
           "character_asset_count": 24,
           "backgrounds": {
+            "bg_title_night": {
+              "origName": "title_night.png",
+              "rel_path": "backgrounds/title_night.png",
+              "exists": true
+            },
             "bg_deck_night": {
               "origName": "deck_night.png",
               "rel_path": "backgrounds/deck_night.png",
@@ -3755,24 +3783,24 @@
         }
       },
       "counts": {
-        "backgrounds": 3,
+        "backgrounds": 4,
         "characters": 24,
         "sprite_families": 8,
         "sprite_approval_outputs": 24,
-        "provenance_outputs": 27
+        "provenance_outputs": 28
       }
     }
   },
   "text_contract": {
     "ok": true,
-    "generated_at_utc": "2026-07-10T19:16:13.240979+00:00",
+    "generated_at_utc": "2026-07-10T21:24:10.512606+00:00",
     "errors": [],
     "warnings": [],
     "facts": {
       "project": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json",
-        "bytes": 305027,
-        "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+        "bytes": 352877,
+        "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
       },
       "font": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h",
@@ -3806,8 +3834,8 @@
       },
       "runtime": {
         "main_c": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/main.c",
-        "main_c_bytes": 87870,
-        "main_c_sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a"
+        "main_c_bytes": 88119,
+        "main_c_sha256": "457bad41ec7d39df3facd9cbfd999039120c1df2cb1b10f9f68171bf8c96f89e"
       },
       "wonder_swan_text_surface": {
         "visible_screen_tiles": [
@@ -4071,7 +4099,7 @@
   },
   "visual_contract": {
     "ok": true,
-    "generated_at_utc": "2026-07-10T19:16:13.748166+00:00",
+    "generated_at_utc": "2026-07-10T21:24:11.166208+00:00",
     "errors": [],
     "warnings": [],
     "facts": {
@@ -4082,7 +4110,7 @@
       },
       "project": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json",
-        "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+        "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
       },
       "thresholds": {
         "max_choice_label_chars": 22,
@@ -4944,6 +4972,134 @@
           "position": "right",
           "sprite_bg_luma_delta": 168.51,
           "background_detail_under_sprite": 20.41
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_lune_alert_neutral",
+          "position": "left",
+          "sprite_bg_luma_delta": 53.77,
+          "background_detail_under_sprite": 43.24
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_lune_alert_neutral",
+          "position": "right",
+          "sprite_bg_luma_delta": 63.47,
+          "background_detail_under_sprite": 41.37
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_lune_neutral",
+          "position": "left",
+          "sprite_bg_luma_delta": 52.55,
+          "background_detail_under_sprite": 43.87
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_lune_neutral",
+          "position": "right",
+          "sprite_bg_luma_delta": 63.65,
+          "background_detail_under_sprite": 42.24
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_lune_resolved_neutral",
+          "position": "left",
+          "sprite_bg_luma_delta": 53.82,
+          "background_detail_under_sprite": 43.64
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_lune_resolved_neutral",
+          "position": "right",
+          "sprite_bg_luma_delta": 63.7,
+          "background_detail_under_sprite": 41.58
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_lune_warm_neutral",
+          "position": "left",
+          "sprite_bg_luma_delta": 54.79,
+          "background_detail_under_sprite": 43.34
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_lune_warm_neutral",
+          "position": "right",
+          "sprite_bg_luma_delta": 64.02,
+          "background_detail_under_sprite": 41.14
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_mira_neutral",
+          "position": "left",
+          "sprite_bg_luma_delta": 63.45,
+          "background_detail_under_sprite": 43.28
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_mira_neutral",
+          "position": "right",
+          "sprite_bg_luma_delta": 72.64,
+          "background_detail_under_sprite": 39.88
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_mira_resolved_neutral",
+          "position": "left",
+          "sprite_bg_luma_delta": 61.88,
+          "background_detail_under_sprite": 43.12
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_mira_resolved_neutral",
+          "position": "right",
+          "sprite_bg_luma_delta": 70.41,
+          "background_detail_under_sprite": 39.5
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_mira_smile_neutral",
+          "position": "left",
+          "sprite_bg_luma_delta": 61.18,
+          "background_detail_under_sprite": 43.15
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_mira_smile_neutral",
+          "position": "right",
+          "sprite_bg_luma_delta": 69.7,
+          "background_detail_under_sprite": 39.36
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_mira_worried_neutral",
+          "position": "left",
+          "sprite_bg_luma_delta": 60.57,
+          "background_detail_under_sprite": 42.61
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_mira_worried_neutral",
+          "position": "right",
+          "sprite_bg_luma_delta": 68.64,
+          "background_detail_under_sprite": 39.33
         }
       ],
       "weakest_lane_matrix_contrast": [
@@ -4954,28 +5110,28 @@
           "sprite_bg_luma_delta": 52.45
         },
         {
+          "background": "bg_title_night",
+          "character": "char_lune_neutral",
+          "position": "left",
+          "sprite_bg_luma_delta": 52.55
+        },
+        {
+          "background": "bg_title_night",
+          "character": "char_lune_alert_neutral",
+          "position": "left",
+          "sprite_bg_luma_delta": 53.77
+        },
+        {
+          "background": "bg_title_night",
+          "character": "char_lune_resolved_neutral",
+          "position": "left",
+          "sprite_bg_luma_delta": 53.82
+        },
+        {
           "background": "bg_deck_night",
           "character": "char_lune_resolved_neutral",
           "position": "left",
           "sprite_bg_luma_delta": 53.9
-        },
-        {
-          "background": "bg_deck_night",
-          "character": "char_lune_alert_neutral",
-          "position": "left",
-          "sprite_bg_luma_delta": 54.43
-        },
-        {
-          "background": "bg_deck_night",
-          "character": "char_lune_warm_neutral",
-          "position": "left",
-          "sprite_bg_luma_delta": 55.19
-        },
-        {
-          "background": "bg_deck_night",
-          "character": "char_mira_worried_neutral",
-          "position": "left",
-          "sprite_bg_luma_delta": 58.02
         }
       ],
       "busiest_lane_matrix": [
@@ -5462,7 +5618,7 @@
   },
   "visual_review": {
     "ok": true,
-    "generated_at_utc": "2026-07-10T19:16:14.256653+00:00",
+    "generated_at_utc": "2026-07-10T21:24:11.817477+00:00",
     "errors": [],
     "warnings": [],
     "facts": {
@@ -6483,6 +6639,134 @@
           "position": "right",
           "sprite_bg_luma_delta": 168.51,
           "background_detail_under_sprite": 20.41
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_lune_alert_neutral",
+          "position": "left",
+          "sprite_bg_luma_delta": 53.77,
+          "background_detail_under_sprite": 43.24
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_lune_alert_neutral",
+          "position": "right",
+          "sprite_bg_luma_delta": 63.47,
+          "background_detail_under_sprite": 41.37
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_lune_neutral",
+          "position": "left",
+          "sprite_bg_luma_delta": 52.55,
+          "background_detail_under_sprite": 43.87
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_lune_neutral",
+          "position": "right",
+          "sprite_bg_luma_delta": 63.65,
+          "background_detail_under_sprite": 42.24
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_lune_resolved_neutral",
+          "position": "left",
+          "sprite_bg_luma_delta": 53.82,
+          "background_detail_under_sprite": 43.64
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_lune_resolved_neutral",
+          "position": "right",
+          "sprite_bg_luma_delta": 63.7,
+          "background_detail_under_sprite": 41.58
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_lune_warm_neutral",
+          "position": "left",
+          "sprite_bg_luma_delta": 54.79,
+          "background_detail_under_sprite": 43.34
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_lune_warm_neutral",
+          "position": "right",
+          "sprite_bg_luma_delta": 64.02,
+          "background_detail_under_sprite": 41.14
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_mira_neutral",
+          "position": "left",
+          "sprite_bg_luma_delta": 63.45,
+          "background_detail_under_sprite": 43.28
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_mira_neutral",
+          "position": "right",
+          "sprite_bg_luma_delta": 72.64,
+          "background_detail_under_sprite": 39.88
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_mira_resolved_neutral",
+          "position": "left",
+          "sprite_bg_luma_delta": 61.88,
+          "background_detail_under_sprite": 43.12
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_mira_resolved_neutral",
+          "position": "right",
+          "sprite_bg_luma_delta": 70.41,
+          "background_detail_under_sprite": 39.5
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_mira_smile_neutral",
+          "position": "left",
+          "sprite_bg_luma_delta": 61.18,
+          "background_detail_under_sprite": 43.15
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_mira_smile_neutral",
+          "position": "right",
+          "sprite_bg_luma_delta": 69.7,
+          "background_detail_under_sprite": 39.36
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_mira_worried_neutral",
+          "position": "left",
+          "sprite_bg_luma_delta": 60.57,
+          "background_detail_under_sprite": 42.61
+        },
+        {
+          "background": "bg_title_night",
+          "background_file": "title_night.png",
+          "character": "char_mira_worried_neutral",
+          "position": "right",
+          "sprite_bg_luma_delta": 68.64,
+          "background_detail_under_sprite": 39.33
         }
       ],
       "weakest_lane_matrix_contrast": [
@@ -6493,28 +6777,28 @@
           "sprite_bg_luma_delta": 52.45
         },
         {
+          "background": "bg_title_night",
+          "character": "char_lune_neutral",
+          "position": "left",
+          "sprite_bg_luma_delta": 52.55
+        },
+        {
+          "background": "bg_title_night",
+          "character": "char_lune_alert_neutral",
+          "position": "left",
+          "sprite_bg_luma_delta": 53.77
+        },
+        {
+          "background": "bg_title_night",
+          "character": "char_lune_resolved_neutral",
+          "position": "left",
+          "sprite_bg_luma_delta": 53.82
+        },
+        {
           "background": "bg_deck_night",
           "character": "char_lune_resolved_neutral",
           "position": "left",
           "sprite_bg_luma_delta": 53.9
-        },
-        {
-          "background": "bg_deck_night",
-          "character": "char_lune_alert_neutral",
-          "position": "left",
-          "sprite_bg_luma_delta": 54.43
-        },
-        {
-          "background": "bg_deck_night",
-          "character": "char_lune_warm_neutral",
-          "position": "left",
-          "sprite_bg_luma_delta": 55.19
-        },
-        {
-          "background": "bg_deck_night",
-          "character": "char_mira_worried_neutral",
-          "position": "left",
-          "sprite_bg_luma_delta": 58.02
         }
       ],
       "busiest_lane_matrix": [
@@ -6977,13 +7261,13 @@
     "schema_version": 1,
     "ok": true,
     "ready_for_small_light_novel": true,
-    "generated_at_utc": "2026-07-10T19:16:17.289513+00:00",
+    "generated_at_utc": "2026-07-10T21:24:15.399092+00:00",
     "errors": [],
     "warnings": [],
     "facts": {
       "project": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json",
-        "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+        "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
       },
       "asset_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice",
       "thresholds": {
@@ -7009,7 +7293,7 @@
         "choice_label_count": 20,
         "branch_count": 4,
         "end_count": 1,
-        "background_asset_count": 3,
+        "background_asset_count": 4,
         "character_asset_count": 24,
         "backgrounds_used": {
           "bg_deck_night": 9,
@@ -7141,10 +7425,10 @@
           "exists": true,
           "size": [
             1000,
-            2112
+            2000
           ],
-          "bytes": 138885,
-          "sha256": "795c504d2bceff1d6e6335e5ca5f5ca62cf7d7f743d888b3763cdb1d6161ac99"
+          "bytes": 137818,
+          "sha256": "3d112790f0f93901aa03981573afae92e1fb0e12b600defe1e1b6419df94a85e"
         },
         "expression_audition_sheet": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/expression_audition_sheet.png",
@@ -7535,32 +7819,32 @@
         "qa": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/qa-report.json",
           "ok": true,
-          "stable_sha256": "712ec8dd1d81508d8f2cb92b170a510f551a8a145d9ce27efa9b409eff43d31b"
+          "stable_sha256": "36f86be28fc7f09779f3f5f0eda2a1c1c26e4fb696b221c5c1659882b780cfb5"
         },
         "graphics_contract": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/graphics-contract-report.json",
           "ok": true,
-          "stable_sha256": "47f7ee80b7b5e6c734d48955c9d6bb431132e7593475c3c1745e0238642639de"
+          "stable_sha256": "4254fa0cd32a8c5b8b30dd6824976239645ca5b47da422bbc2710b438776992a"
         },
         "text_contract": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/text-contract-report.json",
           "ok": true,
-          "stable_sha256": "1c48acc73121ad470c8b7b8d9b0c46e656c1a58e3de56bc19446842b16cd1075"
+          "stable_sha256": "807450c157f22d99321dad399afa3e06e8a0701c74f19c0c4e03cf9a8a32523f"
         },
         "visual_contract": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-contract-report.json",
           "ok": true,
-          "stable_sha256": "0abd0f47c17f5b09d2a89d62bf8142fbd711082eee8becc9d2dfe7329ddd8310"
+          "stable_sha256": "82e4f5e2b605fc9c07a1db138d462c009955b4fed52956c40f86bd4117f88aef"
         },
         "visual_review": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-review-report.json",
           "ok": true,
-          "stable_sha256": "ad10b5ec8a36bb26bfe5bf48e7af0b87712fe22a69159c83716afaa662e96565"
+          "stable_sha256": "a5ffb1a9753b9d4a5d6988ac2ff603f68e16e210a70a238a2cc5813e4f69daa1"
         },
         "asset_provenance": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/asset-provenance.json",
           "ok": true,
-          "stable_sha256": "c1abcff99ccc80ac84def60556a90220dc85c6d61c352f5377af18bbc63f9fe6"
+          "stable_sha256": "9b3febc38b021b5ee96e4eaad84c9af23c41adca7a3e07c52dcc490a2537c183"
         }
       },
       "notes": [
@@ -7577,9 +7861,9 @@
       "mednafen_version": "1.32.1",
       "module": "wswan(WonderSwan)",
       "rom_size_reported": "8192KiB",
-      "rom_md5": "0xc82fabab8f613016cb398f032819d95d",
-      "recorded_checksum": "0x0216",
-      "real_checksum": "0x0216"
+      "rom_md5": "0x478b4733ef200a764f657429543a5cd3",
+      "recorded_checksum": "0xc413",
+      "real_checksum": "0xc413"
     },
     "verification": {
       "boot": {
@@ -7596,15 +7880,20 @@
       "visual": {
         "performed": false,
         "passed": null,
-        "status": "not-performed",
+        "status": "screenshot-proof-bound",
         "pixels_observed": false,
-        "proof_bound": false,
-        "screenshot": null
+        "proof_bound": true,
+        "screenshot": {
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-opening-scene-v1.png",
+          "bytes": 11352,
+          "sha256": "7cebbc182244b5ce493879071148510eef47e1af3077db647ff3b3f28381b005",
+          "media_type": "image/png"
+        }
       }
     },
     "result_scope": "boot-and-checksum",
     "exit_mode": "metadata-timeout-terminated",
     "rom": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn-slice.wsc",
-    "output_excerpt": "Starting Mednafen 1.32.1\n  Using module: wswan(WonderSwan)\n   ROM:       8192KiB\n   ROM MD5:   0xc82fabab8f613016cb398f032819d95d\n   Recorded Checksum:  0x0216\n   Real Checksum:      0x0216"
+    "output_excerpt": "Starting Mednafen 1.32.1\n  Using module: wswan(WonderSwan)\n   ROM:       8192KiB\n   ROM MD5:   0x478b4733ef200a764f657429543a5cd3\n   Recorded Checksum:  0xc413\n   Real Checksum:      0xc413"
   }
 }

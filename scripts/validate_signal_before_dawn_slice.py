@@ -23,6 +23,7 @@ REPORT = ASSET_ROOT / "qa-report.json"
 ASSET_PROVENANCE = ASSET_ROOT / "asset-provenance.json"
 AUDITION_APPROVAL_ROOT = ASSET_ROOT / "auditions"
 ACTIVE_BACKGROUND_SOURCES = {
+    "title_night.png": "deck_imagegen_source_v2.png",
     "deck_night.png": "deck_imagegen_source_v2.png",
     "cabin_radio.png": "cabin_imagegen_source_v2.png",
     "lighthouse_dawn.png": "lighthouse_imagegen_source_v2.png",

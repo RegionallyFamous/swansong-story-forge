@@ -61,6 +61,48 @@ def audio_metrics(path: Path) -> dict[str, Any]:
     return facts
 
 
+def loop_period_metrics(path: Path, expected_seconds: float) -> dict[str, Any]:
+    facts, samples = read_pcm16(path)
+    channels = facts["channels"]
+    sample_rate = facts["sample_rate"]
+    window_frames = max(1, round(sample_rate * 0.01))
+    envelope: list[float] = []
+    for frame_start in range(0, facts["frames"] - window_frames + 1, window_frames):
+        sample_start = frame_start * channels
+        sample_end = (frame_start + window_frames) * channels
+        window = samples[sample_start:sample_end]
+        envelope.append(sum(abs(sample) for sample in window) / len(window))
+
+    def correlation(lag: int) -> float:
+        left = envelope[:-lag]
+        right = envelope[lag:]
+        if len(left) < 8:
+            return 0.0
+        left_mean = sum(left) / len(left)
+        right_mean = sum(right) / len(right)
+        numerator = sum((a - left_mean) * (b - right_mean) for a, b in zip(left, right))
+        left_energy = sum((value - left_mean) ** 2 for value in left)
+        right_energy = sum((value - right_mean) ** 2 for value in right)
+        denominator = math.sqrt(left_energy * right_energy)
+        return numerator / denominator if denominator else 0.0
+
+    window_seconds = window_frames / sample_rate
+    min_lag = max(1, round(expected_seconds * 0.70 / window_seconds))
+    max_lag = min(len(envelope) - 8, round(expected_seconds * 1.30 / window_seconds))
+    candidates = [(correlation(lag), lag) for lag in range(min_lag, max_lag + 1)]
+    best_correlation, best_lag = max(candidates, default=(0.0, 0))
+    detected_seconds = best_lag * window_seconds
+    return {
+        "method": "10ms_absolute_envelope_autocorrelation",
+        "expected_seconds": round(expected_seconds, 6),
+        "detected_seconds": round(detected_seconds, 6),
+        "error_seconds": round(abs(detected_seconds - expected_seconds), 6),
+        "error_share": round(abs(detected_seconds - expected_seconds) / expected_seconds, 6),
+        "correlation": round(best_correlation, 6),
+        "window_seconds": round(window_seconds, 6),
+    }
+
+
 def check_audio_proof(
     wav_path: Path,
     project_path: Path,
@@ -96,6 +138,18 @@ def check_audio_proof(
         errors.append(f"Audio proof has excessive DC offset: {metrics['dc_offset']}")
     if float(metrics["near_silent_sample_share"]) > 0.75:
         errors.append("Audio proof is mostly near-silent samples")
+    if expected_loops >= 2:
+        period = loop_period_metrics(wav_path, loop_seconds)
+        metrics["loop_period"] = period
+        if float(period["correlation"]) < 0.5:
+            errors.append(
+                f"Audio proof loop repetition is too weak to verify ({period['correlation']:.3f} correlation)"
+            )
+        if float(period["error_share"]) > 0.015:
+            errors.append(
+                f"Detected loop period {period['detected_seconds']:.3f}s does not match "
+                f"the tracker period {loop_seconds:.3f}s"
+            )
 
     cues = [
         str(node.get("id") or "")
@@ -136,6 +190,12 @@ def check_audio_proof(
         f"Audio proof passed: {track_id} "
         f"{metrics['duration_seconds']:.3f}s, {metrics['peak_dbfs']} dBFS peak, {metrics['rms_dbfs']} dBFS RMS"
     )
+    if expected_loops >= 2:
+        period = metrics["loop_period"]
+        print(
+            f"Loop period verified: {period['detected_seconds']:.3f}s "
+            f"({period['correlation']:.3f} correlation)"
+        )
     return 0
 
 

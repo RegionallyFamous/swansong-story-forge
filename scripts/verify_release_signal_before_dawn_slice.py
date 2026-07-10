@@ -16,6 +16,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 REPO_ROOT = ROOT
 ASSET_ROOT = ROOT / "assets" / "signal-before-dawn-slice"
+AUDIO_ROOT = ROOT / "audio" / "signal-before-dawn-slice"
 VERIFY_REPORT = ASSET_ROOT / "release-verify-report.json"
 LATEST_RELEASE_REPORT = ASSET_ROOT / "release-report.json"
 SKILL_MIRROR = ROOT / "skills" / "build-wonderswan-vn"
@@ -31,14 +32,30 @@ REQUIRED_MEMBERS = {
     "preview/storyboard_sheet.png",
     "preview/font-proof-sheet.png",
     "preview/text-preview-sheet.png",
+    "preview/emulator-title-screen-v1.png",
+    "preview/emulator-opening-scene-v1.png",
+    "assets/backgrounds/title_night.png",
+    "audio/README.md",
+    "audio/00-dead_air-emulator-proof.wav",
+    "audio/01-dead_air.wav",
+    "audio/02-three_notes.wav",
+    "audio/03-below_the_light.wav",
+    "audio/04-answer_together.wav",
+    "audio/05-blue_lens.wav",
+    "audio/06-hidden_room.wav",
+    "audio/07-far_reply.wav",
+    "audio/08-first_gull.wav",
     "project/visual-contract.json",
     "docs/README.md",
     "docs/sprite-art-direction.md",
     "docs/reusable-wonderswan-sprite-workflow.md",
     "docs/cross-console-text-tooling-research.md",
+    "docs/runtime-audio-timing.md",
+    "runtime-patches/visual-novel-creator-lab-runtime.patch",
     "skill/build-wonderswan-vn/SKILL.md",
     "skill/build-wonderswan-vn/agents/openai.yaml",
     "skill/build-wonderswan-vn/references/graphics-quality.md",
+    "skill/build-wonderswan-vn/references/audio-quality.md",
     "skill/build-wonderswan-vn/references/local-workflow.md",
     "skill/build-wonderswan-vn/references/visual-contract-template.json",
     "auditions/lune_base_approval.json",
@@ -55,6 +72,8 @@ REQUIRED_MEMBERS = {
     "auditions/mira_expression_audition.png",
     "reports/qa-report.json",
     "reports/emulator-smoke-report.json",
+    "reports/emulator-audio-proof-report.json",
+    "reports/soundtrack-preview-report.json",
     "reports/build-report.json",
     "reports/system-audit-report.json",
     "reports/audit-guard-report.json",
@@ -222,6 +241,10 @@ def current_path_for_member(member: str) -> Path | None:
         return ASSET_ROOT / "visual-contract.json"
     if section == "preview" and len(rest) == 1:
         return ASSET_ROOT / rest[0]
+    if section == "assets" and rest[:1] == ["backgrounds"]:
+        return ASSET_ROOT / Path(*rest)
+    if section == "audio":
+        return AUDIO_ROOT / Path(*rest)
     if section == "auditions" and len(rest) == 1:
         return ASSET_ROOT / "auditions" / rest[0]
     if section == "reports":
@@ -230,6 +253,8 @@ def current_path_for_member(member: str) -> Path | None:
         return ROOT / "README.md"
     if section == "docs":
         return ROOT / "docs" / Path(*rest)
+    if section == "runtime-patches":
+        return ROOT / "runtime-patches" / Path(*rest)
     if section == "skill" and len(rest) >= 2 and rest[0] == "build-wonderswan-vn":
         return SKILL_MIRROR / Path(*rest[1:])
     return None
@@ -392,6 +417,8 @@ def verify_zip(zip_path: Path, *, check_current: bool = True) -> tuple[list[str]
         for report_name in [
             "reports/qa-report.json",
             "reports/emulator-smoke-report.json",
+            "reports/emulator-audio-proof-report.json",
+            "reports/soundtrack-preview-report.json",
             "reports/build-report.json",
             "reports/system-audit-report.json",
             "reports/audit-guard-report.json",
@@ -548,6 +575,56 @@ def verify_zip(zip_path: Path, *, check_current: bool = True) -> tuple[list[str]
                         errors.append("Packaged smoke report checksum mismatch")
                     if manifest_rom.get("checksum") != smoke_facts.get("real_checksum"):
                         errors.append("Manifest checksum does not match packaged smoke report")
+                    screenshot = (((smoke.get("verification") or {}).get("visual") or {}).get("screenshot") or {})
+                    screenshot_member = f"preview/{Path(str(screenshot.get('path') or '')).name}"
+                    if screenshot_member not in names:
+                        errors.append("Packaged smoke screenshot proof is missing")
+                    else:
+                        screenshot_data = zf.read(screenshot_member)
+                        if screenshot.get("sha256") != sha256_bytes(screenshot_data):
+                            errors.append("Packaged smoke screenshot does not match the smoke report")
+                        if screenshot.get("bytes") != len(screenshot_data):
+                            errors.append("Packaged smoke screenshot byte count does not match the smoke report")
+
+            if "reports/emulator-audio-proof-report.json" in names:
+                audio_proof = read_json_member(zf, "reports/emulator-audio-proof-report.json", errors)
+                if audio_proof is not None:
+                    proof_facts = audio_proof.get("facts") or {}
+                    proof_audio = proof_facts.get("audio") or {}
+                    proof_project = proof_facts.get("project") or {}
+                    proof_rom = proof_facts.get("rom") or {}
+                    wav_member = "audio/00-dead_air-emulator-proof.wav"
+                    if wav_member in names:
+                        wav_data = zf.read(wav_member)
+                        if proof_audio.get("sha256") != sha256_bytes(wav_data):
+                            errors.append("Packaged emulator proof WAV does not match its audio proof report")
+                        if proof_audio.get("bytes") != len(wav_data):
+                            errors.append("Packaged emulator proof WAV byte count does not match its report")
+                    if proof_project.get("sha256") != sha256_bytes(
+                        zf.read("project/signal-before-dawn-slice.wscvn.json")
+                    ):
+                        errors.append("Packaged audio proof project sha256 does not match packaged project")
+                    if proof_rom.get("sha256") != rom_sha:
+                        errors.append("Packaged audio proof ROM sha256 does not match packaged ROM")
+
+            if "reports/soundtrack-preview-report.json" in names:
+                soundtrack = read_json_member(zf, "reports/soundtrack-preview-report.json", errors)
+                if soundtrack is not None:
+                    soundtrack_project = soundtrack.get("project") or {}
+                    if soundtrack_project.get("sha256") != sha256_bytes(
+                        zf.read("project/signal-before-dawn-slice.wscvn.json")
+                    ):
+                        errors.append("Packaged soundtrack preview project sha256 does not match packaged project")
+                    for track in soundtrack.get("tracks") or []:
+                        member = f"audio/{Path(str(track.get('path') or '')).name}"
+                        if member not in names:
+                            errors.append(f"Packaged soundtrack audition is missing: {member}")
+                            continue
+                        data = zf.read(member)
+                        if track.get("sha256") != sha256_bytes(data):
+                            errors.append(f"Packaged soundtrack audition sha256 mismatch: {member}")
+                        if track.get("bytes") != len(data):
+                            errors.append(f"Packaged soundtrack audition byte count mismatch: {member}")
 
     return errors, facts
 

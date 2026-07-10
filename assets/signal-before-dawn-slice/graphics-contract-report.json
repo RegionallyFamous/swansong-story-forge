@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-10T19:16:42.254669+00:00",
+  "generated_at_utc": "2026-07-10T21:40:56.122634+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
@@ -93,6 +93,18 @@
         "wsc_12bit_snapped": true,
         "textbox_zone_luma": 33.67,
         "sha256": "11bf7f890965f407936ae4ab0ebb948e9014116112c98bc41c23f92046ecb54c"
+      },
+      "backgrounds/title_night.png": {
+        "kind": "background",
+        "size": [
+          224,
+          144
+        ],
+        "tiles": 504,
+        "visible_colors": 15,
+        "wsc_12bit_snapped": true,
+        "textbox_zone_luma": 34.45,
+        "sha256": "1ffcc158658e011371a5f97aff00cb87e65383cac94c0d8ca154c6ae026f14c2"
       }
     },
     "characters": {
@@ -2104,9 +2116,14 @@
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json",
       "ok": true,
       "assets": {
-        "background_asset_count": 3,
+        "background_asset_count": 4,
         "character_asset_count": 24,
         "backgrounds": {
+          "bg_title_night": {
+            "origName": "title_night.png",
+            "rel_path": "backgrounds/title_night.png",
+            "exists": true
+          },
           "bg_deck_night": {
             "origName": "deck_night.png",
             "rel_path": "backgrounds/deck_night.png",
@@ -2926,11 +2943,11 @@
       }
     },
     "counts": {
-      "backgrounds": 3,
+      "backgrounds": 4,
       "characters": 24,
       "sprite_families": 8,
       "sprite_approval_outputs": 24,
-      "provenance_outputs": 27
+      "provenance_outputs": 28
     }
   }
 }

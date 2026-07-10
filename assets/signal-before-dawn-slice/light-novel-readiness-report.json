@@ -2,13 +2,13 @@
   "schema_version": 1,
   "ok": true,
   "ready_for_small_light_novel": true,
-  "generated_at_utc": "2026-07-10T19:16:46.812781+00:00",
+  "generated_at_utc": "2026-07-10T21:41:01.283964+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
     "project": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json",
-      "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+      "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
     },
     "asset_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice",
     "thresholds": {
@@ -34,7 +34,7 @@
       "choice_label_count": 20,
       "branch_count": 4,
       "end_count": 1,
-      "background_asset_count": 3,
+      "background_asset_count": 4,
       "character_asset_count": 24,
       "backgrounds_used": {
         "bg_deck_night": 9,
@@ -166,10 +166,10 @@
         "exists": true,
         "size": [
           1000,
-          2112
+          2000
         ],
-        "bytes": 138885,
-        "sha256": "795c504d2bceff1d6e6335e5ca5f5ca62cf7d7f743d888b3763cdb1d6161ac99"
+        "bytes": 137818,
+        "sha256": "3d112790f0f93901aa03981573afae92e1fb0e12b600defe1e1b6419df94a85e"
       },
       "expression_audition_sheet": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/expression_audition_sheet.png",
@@ -560,32 +560,32 @@
       "qa": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/qa-report.json",
         "ok": true,
-        "stable_sha256": "712ec8dd1d81508d8f2cb92b170a510f551a8a145d9ce27efa9b409eff43d31b"
+        "stable_sha256": "36f86be28fc7f09779f3f5f0eda2a1c1c26e4fb696b221c5c1659882b780cfb5"
       },
       "graphics_contract": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/graphics-contract-report.json",
         "ok": true,
-        "stable_sha256": "47f7ee80b7b5e6c734d48955c9d6bb431132e7593475c3c1745e0238642639de"
+        "stable_sha256": "4254fa0cd32a8c5b8b30dd6824976239645ca5b47da422bbc2710b438776992a"
       },
       "text_contract": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/text-contract-report.json",
         "ok": true,
-        "stable_sha256": "1c48acc73121ad470c8b7b8d9b0c46e656c1a58e3de56bc19446842b16cd1075"
+        "stable_sha256": "807450c157f22d99321dad399afa3e06e8a0701c74f19c0c4e03cf9a8a32523f"
       },
       "visual_contract": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-contract-report.json",
         "ok": true,
-        "stable_sha256": "0abd0f47c17f5b09d2a89d62bf8142fbd711082eee8becc9d2dfe7329ddd8310"
+        "stable_sha256": "82e4f5e2b605fc9c07a1db138d462c009955b4fed52956c40f86bd4117f88aef"
       },
       "visual_review": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-review-report.json",
         "ok": true,
-        "stable_sha256": "ad10b5ec8a36bb26bfe5bf48e7af0b87712fe22a69159c83716afaa662e96565"
+        "stable_sha256": "a5ffb1a9753b9d4a5d6988ac2ff603f68e16e210a70a238a2cc5813e4f69daa1"
       },
       "asset_provenance": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/asset-provenance.json",
         "ok": true,
-        "stable_sha256": "c1abcff99ccc80ac84def60556a90220dc85c6d61c352f5377af18bbc63f9fe6"
+        "stable_sha256": "9b3febc38b021b5ee96e4eaad84c9af23c41adca7a3e07c52dcc490a2537c183"
       }
     },
     "notes": [

@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-10T19:16:26.412715+00:00",
+  "generated_at_utc": "2026-07-10T21:22:17.131460+00:00",
   "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
   "errors": [],
   "source_reproducible": true,
@@ -10,7 +10,7 @@
     {
       "label": "build-1",
       "build_mode": "full",
-      "project_sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920",
+      "project_sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41",
       "asset_hashes": {
         "source_art/cabin_imagegen_source.png": "dd2cda148577504a4d12503884121528aa7904f7459610cdf63ce84ce07ebbbf",
         "source_art/cabin_imagegen_source_v2.png": "25a6be8f728ed4f6a5760c58ec9d22cde37d3f2214bfe8d6c6a707093bbee526",
@@ -35,6 +35,7 @@
         "backgrounds/cabin_radio.png": "afe51325e327624fbdd2843509a4a827ec78e88cd55672b659e7993b2ee93ef9",
         "backgrounds/deck_night.png": "008130ec1ef022d47416f91cab7b77b1a1b23c50db8c1232d7a69ff42e6bd316",
         "backgrounds/lighthouse_dawn.png": "11bf7f890965f407936ae4ab0ebb948e9014116112c98bc41c23f92046ecb54c",
+        "backgrounds/title_night.png": "1ffcc158658e011371a5f97aff00cb87e65383cac94c0d8ca154c6ae026f14c2",
         "characters/lune_alert_blink.png": "f95698d27d79c05d296265911001d6cb6400cc3207f3a13437f199c3182c508e",
         "characters/lune_alert_neutral.png": "622644adedf6dd50eeaec5cf9b2f1f5ae3e88ec73c3acf7010d0ce744b769aa3",
         "characters/lune_alert_talk.png": "239c5945051316290e9daee7ccf0b6826339db5bb64ce6ec6151fd654085abcc",
@@ -69,22 +70,22 @@
         "sfx/wind_soft.wav": "dfe4ccf9ec92137d51f47be8696d18e0035bd5f486b84e8236697234ab1d5598"
       },
       "generated_runtime_hashes": {
-        "src/game_data.c": "b7c3970dc5656be9a8f61128ed67632e5b43d539a8e48e4617af4146b46f3964",
-        "src/game_data.h": "4798d25e880e4fa986b842adc079dfa9fd0a321d2d48edebb639cd854bfbe431"
+        "src/game_data.c": "a47a58df6c8a13ac359087bab0e67d418f9ee40f8bfe2fd89080907e56ef71c8",
+        "src/game_data.h": "4698d50a875cb4ac27bedfbaf34253c20f2e74f7307f3781d9965fd7aeaf7470"
       },
       "stage1_elf": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/build/signal-before-dawn-slice/signal-before-dawn-slice_stage1.elf",
-        "bytes": 583116,
-        "sha256": "149a321794cbedd6ab5bc222442e1ca033ba5c20c1b1a527d5ad58a8d9df8437"
+        "bytes": 615672,
+        "sha256": "a69f172a0972f2302d6caddf53e04b1356acbcbe96cee4d2bbb2d1ad275c27ab"
       },
       "generated_header_counts": {
         "NUM_NODES": 46,
         "NUM_FLAGS": 3,
         "NUM_CYG_SONGS": 0,
         "NUM_CYG_SFX": 0,
-        "NUM_TRACKS": 1,
+        "NUM_TRACKS": 8,
         "NUM_SFX": 8,
-        "NUM_BG_ASSETS": 3,
+        "NUM_BG_ASSETS": 4,
         "NUM_FG_ASSETS": 0,
         "NUM_FG_ANIM_PATCHES": 1,
         "NUM_CHAR_ASSETS": 24
@@ -92,14 +93,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn-slice.wsc",
         "size_bytes": 8388608,
-        "sha256": "ff1cbdcff82b7226fbe6683756be4d5ceab962ca54e4d9d37fe9a4645a6cf4af",
-        "disk_sha256": "ff1cbdcff82b7226fbe6683756be4d5ceab962ca54e4d9d37fe9a4645a6cf4af"
+        "sha256": "c598bff29cce81e6c859d325ce040d8a4834d22d2464e687fce0256e2296f995",
+        "disk_sha256": "c598bff29cce81e6c859d325ce040d8a4834d22d2464e687fce0256e2296f995"
       },
       "emulator": {
         "module": "wswan(WonderSwan)",
-        "rom_md5": "0x7e6035c22787a16648a4afb567940aa1",
-        "recorded_checksum": "0xe4cd",
-        "real_checksum": "0xe4cd"
+        "rom_md5": "0xcf183d4fe1212b24315a3adbc4b5716c",
+        "recorded_checksum": "0xb9ea",
+        "real_checksum": "0xb9ea"
       },
       "report_ok": {
         "build": true,
@@ -110,7 +111,7 @@
     {
       "label": "build-2",
       "build_mode": "full",
-      "project_sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920",
+      "project_sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41",
       "asset_hashes": {
         "source_art/cabin_imagegen_source.png": "dd2cda148577504a4d12503884121528aa7904f7459610cdf63ce84ce07ebbbf",
         "source_art/cabin_imagegen_source_v2.png": "25a6be8f728ed4f6a5760c58ec9d22cde37d3f2214bfe8d6c6a707093bbee526",
@@ -135,6 +136,7 @@
         "backgrounds/cabin_radio.png": "afe51325e327624fbdd2843509a4a827ec78e88cd55672b659e7993b2ee93ef9",
         "backgrounds/deck_night.png": "008130ec1ef022d47416f91cab7b77b1a1b23c50db8c1232d7a69ff42e6bd316",
         "backgrounds/lighthouse_dawn.png": "11bf7f890965f407936ae4ab0ebb948e9014116112c98bc41c23f92046ecb54c",
+        "backgrounds/title_night.png": "1ffcc158658e011371a5f97aff00cb87e65383cac94c0d8ca154c6ae026f14c2",
         "characters/lune_alert_blink.png": "f95698d27d79c05d296265911001d6cb6400cc3207f3a13437f199c3182c508e",
         "characters/lune_alert_neutral.png": "622644adedf6dd50eeaec5cf9b2f1f5ae3e88ec73c3acf7010d0ce744b769aa3",
         "characters/lune_alert_talk.png": "239c5945051316290e9daee7ccf0b6826339db5bb64ce6ec6151fd654085abcc",
@@ -169,22 +171,22 @@
         "sfx/wind_soft.wav": "dfe4ccf9ec92137d51f47be8696d18e0035bd5f486b84e8236697234ab1d5598"
       },
       "generated_runtime_hashes": {
-        "src/game_data.c": "b7c3970dc5656be9a8f61128ed67632e5b43d539a8e48e4617af4146b46f3964",
-        "src/game_data.h": "4798d25e880e4fa986b842adc079dfa9fd0a321d2d48edebb639cd854bfbe431"
+        "src/game_data.c": "a47a58df6c8a13ac359087bab0e67d418f9ee40f8bfe2fd89080907e56ef71c8",
+        "src/game_data.h": "4698d50a875cb4ac27bedfbaf34253c20f2e74f7307f3781d9965fd7aeaf7470"
       },
       "stage1_elf": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/build/signal-before-dawn-slice/signal-before-dawn-slice_stage1.elf",
-        "bytes": 583116,
-        "sha256": "149a321794cbedd6ab5bc222442e1ca033ba5c20c1b1a527d5ad58a8d9df8437"
+        "bytes": 615672,
+        "sha256": "a69f172a0972f2302d6caddf53e04b1356acbcbe96cee4d2bbb2d1ad275c27ab"
       },
       "generated_header_counts": {
         "NUM_NODES": 46,
         "NUM_FLAGS": 3,
         "NUM_CYG_SONGS": 0,
         "NUM_CYG_SFX": 0,
-        "NUM_TRACKS": 1,
+        "NUM_TRACKS": 8,
         "NUM_SFX": 8,
-        "NUM_BG_ASSETS": 3,
+        "NUM_BG_ASSETS": 4,
         "NUM_FG_ASSETS": 0,
         "NUM_FG_ANIM_PATCHES": 1,
         "NUM_CHAR_ASSETS": 24
@@ -192,14 +194,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn-slice.wsc",
         "size_bytes": 8388608,
-        "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10",
-        "disk_sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10"
+        "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
+        "disk_sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7"
       },
       "emulator": {
         "module": "wswan(WonderSwan)",
-        "rom_md5": "0xc82fabab8f613016cb398f032819d95d",
-        "recorded_checksum": "0x0216",
-        "real_checksum": "0x0216"
+        "rom_md5": "0x478b4733ef200a764f657429543a5cd3",
+        "recorded_checksum": "0xc413",
+        "real_checksum": "0xc413"
       },
       "report_ok": {
         "build": true,

@@ -4,24 +4,24 @@
   "warnings": [],
   "facts": {
     "project": {
-      "bytes": 305027,
-      "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+      "bytes": 352877,
+      "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
     },
     "build_mode": "full",
     "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
     "rom": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn-slice.wsc",
       "size_bytes": 8388608,
-      "sha256": "ebf9c3813aebd5c737e6da61b03c116357128ea842f136389f840a0698ac0f10"
+      "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7"
     },
     "generated_header_counts": {
       "NUM_NODES": 46,
       "NUM_FLAGS": 3,
       "NUM_CYG_SONGS": 0,
       "NUM_CYG_SFX": 0,
-      "NUM_TRACKS": 1,
+      "NUM_TRACKS": 8,
       "NUM_SFX": 8,
-      "NUM_BG_ASSETS": 3,
+      "NUM_BG_ASSETS": 4,
       "NUM_FG_ASSETS": 0,
       "NUM_FG_ANIM_PATCHES": 1,
       "NUM_CHAR_ASSETS": 24
@@ -35,15 +35,15 @@
       "mednafen_version": "1.32.1",
       "module": "wswan(WonderSwan)",
       "rom_size_reported": "8192KiB",
-      "rom_md5": "0xc82fabab8f613016cb398f032819d95d",
-      "recorded_checksum": "0x0216",
-      "real_checksum": "0x0216"
+      "rom_md5": "0x478b4733ef200a764f657429543a5cd3",
+      "recorded_checksum": "0xc413",
+      "real_checksum": "0xc413"
     },
     "contact_sheet": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/contact_sheet.png",
       "width": 1000,
-      "height": 2112,
-      "sha256": "795c504d2bceff1d6e6335e5ca5f5ca62cf7d7f743d888b3763cdb1d6161ac99"
+      "height": 2000,
+      "sha256": "3d112790f0f93901aa03981573afae92e1fb0e12b600defe1e1b6419df94a85e"
     },
     "expression_audition_sheet": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/expression_audition_sheet.png",
@@ -96,8 +96,8 @@
     },
     "polish": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/polish-report.json",
-      "sha256": "0d0945698683799e0e3fe974d2f74acb3d3a77dd9244b93b3a8c779703f15917",
-      "backgrounds": 3,
+      "sha256": "0a923c027fbb040cfe53a61d121ceb52b47417d46e769b0ab57471549f5769ea",
+      "backgrounds": 4,
       "characters": 24,
       "constraints": {
         "screen": [

@@ -17,7 +17,7 @@
       "speaker": "",
       "dialogue": "",
       "textSpeed": "normal",
-      "bgImageId": "bg_deck_night",
+      "bgImageId": "bg_title_night",
       "fgImageId": null,
       "fgTalkImageId": null,
       "fgBlinkImageId": null,
@@ -40,7 +40,7 @@
       "palCycleLen": 2,
       "palCycleSpeed": 8,
       "musicAction": "change",
-      "musicTrack": "track_night_signal",
+      "musicTrack": "track_dead_air",
       "musicLoop": true,
       "sfxAction": "keep",
       "sfx": "",
@@ -177,8 +177,8 @@
       "palCycleStart": 0,
       "palCycleLen": 2,
       "palCycleSpeed": 8,
-      "musicAction": "keep",
-      "musicTrack": "",
+      "musicAction": "change",
+      "musicTrack": "track_three_notes",
       "musicLoop": true,
       "sfxAction": "change",
       "sfx": "sfx_radio_chirp",
@@ -1180,8 +1180,8 @@
       "palCycleStart": 0,
       "palCycleLen": 2,
       "palCycleSpeed": 8,
-      "musicAction": "keep",
-      "musicTrack": "",
+      "musicAction": "change",
+      "musicTrack": "track_below_the_light",
       "musicLoop": true,
       "sfxAction": "keep",
       "sfx": "",
@@ -1226,8 +1226,8 @@
       "palCycleStart": 0,
       "palCycleLen": 2,
       "palCycleSpeed": 8,
-      "musicAction": "keep",
-      "musicTrack": "",
+      "musicAction": "change",
+      "musicTrack": "track_below_the_light",
       "musicLoop": true,
       "sfxAction": "change",
       "sfx": "sfx_beacon_pulse",
@@ -1272,8 +1272,8 @@
       "palCycleStart": 0,
       "palCycleLen": 2,
       "palCycleSpeed": 8,
-      "musicAction": "keep",
-      "musicTrack": "",
+      "musicAction": "change",
+      "musicTrack": "track_below_the_light",
       "musicLoop": true,
       "sfxAction": "change",
       "sfx": "sfx_beacon_pulse",
@@ -1389,8 +1389,8 @@
       "palCycleStart": 0,
       "palCycleLen": 2,
       "palCycleSpeed": 8,
-      "musicAction": "keep",
-      "musicTrack": "",
+      "musicAction": "change",
+      "musicTrack": "track_answer_together",
       "musicLoop": true,
       "sfxAction": "change",
       "sfx": "sfx_reply_tap",
@@ -1435,8 +1435,8 @@
       "palCycleStart": 0,
       "palCycleLen": 2,
       "palCycleSpeed": 8,
-      "musicAction": "keep",
-      "musicTrack": "",
+      "musicAction": "change",
+      "musicTrack": "track_below_the_light",
       "musicLoop": true,
       "sfxAction": "change",
       "sfx": "sfx_reply_tap",
@@ -1481,8 +1481,8 @@
       "palCycleStart": 0,
       "palCycleLen": 2,
       "palCycleSpeed": 8,
-      "musicAction": "keep",
-      "musicTrack": "",
+      "musicAction": "change",
+      "musicTrack": "track_below_the_light",
       "musicLoop": true,
       "sfxAction": "change",
       "sfx": "sfx_hatch_click",
@@ -1527,8 +1527,8 @@
       "palCycleStart": 0,
       "palCycleLen": 2,
       "palCycleSpeed": 8,
-      "musicAction": "keep",
-      "musicTrack": "",
+      "musicAction": "change",
+      "musicTrack": "track_below_the_light",
       "musicLoop": true,
       "sfxAction": "change",
       "sfx": "sfx_room_hum",
@@ -1573,8 +1573,8 @@
       "palCycleStart": 0,
       "palCycleLen": 2,
       "palCycleSpeed": 8,
-      "musicAction": "keep",
-      "musicTrack": "",
+      "musicAction": "change",
+      "musicTrack": "track_below_the_light",
       "musicLoop": true,
       "sfxAction": "keep",
       "sfx": "",
@@ -1690,8 +1690,8 @@
       "palCycleStart": 0,
       "palCycleLen": 2,
       "palCycleSpeed": 8,
-      "musicAction": "keep",
-      "musicTrack": "",
+      "musicAction": "change",
+      "musicTrack": "track_blue_lens",
       "musicLoop": true,
       "sfxAction": "change",
       "sfx": "sfx_beacon_pulse",
@@ -1736,8 +1736,8 @@
       "palCycleStart": 0,
       "palCycleLen": 2,
       "palCycleSpeed": 8,
-      "musicAction": "keep",
-      "musicTrack": "",
+      "musicAction": "change",
+      "musicTrack": "track_hidden_room",
       "musicLoop": true,
       "sfxAction": "change",
       "sfx": "sfx_room_hum",
@@ -1782,8 +1782,8 @@
       "palCycleStart": 0,
       "palCycleLen": 2,
       "palCycleSpeed": 8,
-      "musicAction": "keep",
-      "musicTrack": "",
+      "musicAction": "change",
+      "musicTrack": "track_far_reply",
       "musicLoop": true,
       "sfxAction": "change",
       "sfx": "sfx_reply_tap",
@@ -1828,8 +1828,8 @@
       "palCycleStart": 0,
       "palCycleLen": 2,
       "palCycleSpeed": 8,
-      "musicAction": "keep",
-      "musicTrack": "",
+      "musicAction": "change",
+      "musicTrack": "track_first_gull",
       "musicLoop": true,
       "sfxAction": "change",
       "sfx": "sfx_gull_call",
@@ -2368,15 +2368,580 @@
   ],
   "tracks": [
     {
-      "id": "track_night_signal",
-      "name": "Night Signal",
-      "bpm": 118,
+      "id": "track_dead_air",
+      "name": "Dead Air",
+      "bpm": 72,
+      "v": 1,
+      "channels": [
+        {
+          "wave": "sine",
+          "vol": 6,
+          "pattern": [
+            {
+              "note": "D5",
+              "len": 3
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "F5",
+              "len": 3
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "A4",
+              "len": 3
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "C5",
+              "len": 3
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "wave": "triangle",
+          "vol": 5,
+          "pattern": [
+            {
+              "note": "D3",
+              "len": 16
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "Bb2",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "A2",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "wave": "sine",
+          "vol": 3,
+          "pattern": [
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "A3",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "D4",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "F3",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "E3",
+              "len": 4
+            },
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "wave": "sine",
+          "vol": 2,
+          "pattern": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "D6",
+              "len": 1
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "F6",
+              "len": 1
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "A5",
+              "len": 1
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "C6",
+              "len": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track_three_notes",
+      "name": "Three Notes",
+      "bpm": 98,
       "v": 1,
       "channels": [
         {
           "wave": "square",
-          "vol": 10,
+          "vol": 5,
           "pattern": [
+            {
+              "note": "D5",
+              "len": 2
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "F5",
+              "len": 2
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "A5",
+              "len": 2
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "F5",
+              "len": 2
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "D5",
+              "len": 2
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "E5",
+              "len": 2
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "E5",
+              "len": 2
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "A4",
+              "len": 2
+            },
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "wave": "triangle",
+          "vol": 5,
+          "pattern": [
+            {
+              "note": "D3",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "Bb2",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "C3",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "A2",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "wave": "sine",
+          "vol": 3,
+          "pattern": [
+            {
+              "note": "A3",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "F3",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "G3",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "E3",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "wave": "sine",
+          "vol": 2,
+          "pattern": [
+            null,
+            null,
+            null,
+            {
+              "note": "D6",
+              "len": 1
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "A5",
+              "len": 1
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "E6",
+              "len": 1
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "C6",
+              "len": 1
+            },
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track_below_the_light",
+      "name": "Below the Light",
+      "bpm": 86,
+      "v": 1,
+      "channels": [
+        {
+          "wave": "sine",
+          "vol": 7,
+          "pattern": [
+            {
+              "note": "A4",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "C5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "D5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "F5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "E5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "G5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "F5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "A5",
+              "len": 4
+            },
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "wave": "triangle",
+          "vol": 5,
+          "pattern": [
+            {
+              "note": "D3",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "Bb2",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "C3",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "A2",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "wave": "square",
+          "vol": 3,
+          "pattern": [
+            {
+              "note": "D4",
+              "len": 2
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "F4",
+              "len": 2
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "Bb3",
+              "len": 2
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "D4",
+              "len": 2
+            },
+            null,
+            null,
+            null,
             {
               "note": "C4",
               "len": 2
@@ -2392,42 +2957,14 @@
             null,
             null,
             {
-              "note": "G4",
+              "note": "A3",
               "len": 2
             },
             null,
             null,
             null,
             {
-              "note": "E4",
-              "len": 2
-            },
-            null,
-            null,
-            null,
-            {
-              "note": "A4",
-              "len": 2
-            },
-            null,
-            null,
-            null,
-            {
-              "note": "G4",
-              "len": 2
-            },
-            null,
-            null,
-            null,
-            {
-              "note": "E4",
-              "len": 2
-            },
-            null,
-            null,
-            null,
-            {
-              "note": "D4",
+              "note": "C#4",
               "len": 2
             },
             null,
@@ -2436,11 +2973,585 @@
           ]
         },
         {
-          "wave": "triangle",
+          "wave": "sine",
+          "vol": 2,
+          "pattern": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "D6",
+              "len": 1
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "F6",
+              "len": 1
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "G6",
+              "len": 1
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "A6",
+              "len": 1
+            },
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track_answer_together",
+      "name": "Answer Together",
+      "bpm": 82,
+      "v": 1,
+      "channels": [
+        {
+          "wave": "sine",
           "vol": 7,
           "pattern": [
             {
+              "note": "A4",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "C5",
+              "len": 2
+            },
+            null,
+            {
+              "note": "F5",
+              "len": 2
+            },
+            null,
+            {
+              "note": "G5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "E5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "F5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "D5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "C5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "A4",
+              "len": 4
+            },
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "wave": "triangle",
+          "vol": 5,
+          "pattern": [
+            {
+              "note": "F2",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
               "note": "C3",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "D3",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "F2",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "wave": "sine",
+          "vol": 4,
+          "pattern": [
+            {
+              "note": "C4",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "G3",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "A3",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "F3",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "wave": "square",
+          "vol": 1,
+          "pattern": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "F6",
+              "len": 1
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "E6",
+              "len": 1
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "D6",
+              "len": 1
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "C6",
+              "len": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track_blue_lens",
+      "name": "Blue Lens",
+      "bpm": 90,
+      "v": 1,
+      "channels": [
+        {
+          "wave": "sine",
+          "vol": 6,
+          "pattern": [
+            {
+              "note": "G4",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "D5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "F5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "E5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "D5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "G5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "E5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "C5",
+              "len": 4
+            },
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "wave": "triangle",
+          "vol": 5,
+          "pattern": [
+            {
+              "note": "C3",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "G2",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "F2",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "G2",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "wave": "sine",
+          "vol": 3,
+          "pattern": [
+            {
+              "note": "E4",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "D4",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "C4",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "D4",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "wave": "square",
+          "vol": 1,
+          "pattern": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "D6",
+              "len": 1
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "E6",
+              "len": 1
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "G6",
+              "len": 1
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "E6",
+              "len": 1
+            },
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track_hidden_room",
+      "name": "Hidden Room",
+      "bpm": 76,
+      "v": 1,
+      "channels": [
+        {
+          "wave": "sine",
+          "vol": 6,
+          "pattern": [
+            {
+              "note": "D5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "F5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "A5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "F5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "G5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "D5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "E5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "C#5",
+              "len": 4
+            },
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "wave": "triangle",
+          "vol": 5,
+          "pattern": [
+            {
+              "note": "D3",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "Bb2",
               "len": 8
             },
             null,
@@ -2471,6 +3582,429 @@
             null,
             null,
             null,
+            null
+          ]
+        },
+        {
+          "wave": "sawtooth",
+          "vol": 2,
+          "pattern": [
+            {
+              "note": "A3",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "F3",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "D4",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "E4",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "wave": "sine",
+          "vol": 2,
+          "pattern": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "A5",
+              "len": 1
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "F6",
+              "len": 1
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "D6",
+              "len": 1
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "C#6",
+              "len": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track_far_reply",
+      "name": "Far Reply",
+      "bpm": 84,
+      "v": 1,
+      "channels": [
+        {
+          "wave": "sine",
+          "vol": 6,
+          "pattern": [
+            {
+              "note": "D5",
+              "len": 2
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "F5",
+              "len": 2
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "A5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "A4",
+              "len": 2
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "C5",
+              "len": 2
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "F5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "E5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "D5",
+              "len": 4
+            },
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "wave": "triangle",
+          "vol": 5,
+          "pattern": [
+            {
+              "note": "D3",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "F2",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "F2",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "C3",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "wave": "square",
+          "vol": 3,
+          "pattern": [
+            null,
+            null,
+            {
+              "note": "A3",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "F3",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "C4",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "G3",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "wave": "sine",
+          "vol": 2,
+          "pattern": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "D6",
+              "len": 1
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "A5",
+              "len": 1
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "F6",
+              "len": 1
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "D6",
+              "len": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track_first_gull",
+      "name": "First Gull",
+      "bpm": 68,
+      "v": 1,
+      "channels": [
+        {
+          "wave": "sine",
+          "vol": 6,
+          "pattern": [
+            {
+              "note": "A4",
+              "len": 6
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "G4",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "F4",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "D5",
+              "len": 6
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "C5",
+              "len": 4
+            },
+            null,
+            null,
+            null,
+            {
+              "note": "A4",
+              "len": 4
+            },
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "wave": "triangle",
+          "vol": 4,
+          "pattern": [
+            {
+              "note": "F2",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "C3",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "D3",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
             null,
             {
               "note": "F2",
@@ -2486,34 +4020,12 @@
           ]
         },
         {
-          "wave": "sawtooth",
-          "vol": 5,
+          "wave": "sine",
+          "vol": 3,
           "pattern": [
             {
               "note": "C4",
-              "len": 6
-            },
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            {
-              "note": "B3",
-              "len": 6
-            },
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            {
-              "note": "A3",
-              "len": 6
+              "len": 8
             },
             null,
             null,
@@ -2524,7 +4036,29 @@
             null,
             {
               "note": "G3",
-              "len": 6
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "A3",
+              "len": 8
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "note": "F3",
+              "len": 8
             },
             null,
             null,
@@ -2536,65 +4070,47 @@
           ]
         },
         {
-          "wave": "noise",
-          "vol": 4,
+          "wave": "sine",
+          "vol": 2,
           "pattern": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
             {
-              "note": "C3",
+              "note": "A5",
               "len": 1
             },
             null,
             null,
             null,
-            {
-              "note": "C3",
-              "len": 1
-            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
             null,
             null,
             null,
             {
-              "note": "C3",
+              "note": "F5",
               "len": 1
-            },
-            null,
-            null,
-            null,
-            {
-              "note": "C3",
-              "len": 1
-            },
-            null,
-            null,
-            null,
-            {
-              "note": "C3",
-              "len": 1
-            },
-            null,
-            null,
-            null,
-            {
-              "note": "C3",
-              "len": 1
-            },
-            null,
-            null,
-            null,
-            {
-              "note": "C3",
-              "len": 1
-            },
-            null,
-            null,
-            null,
-            {
-              "note": "C3",
-              "len": 1
-            },
-            null,
-            null,
-            null
+            }
           ]
         }
       ]
@@ -2602,6 +4118,19 @@
   ],
   "assets": {
     "backgrounds": [
+      {
+        "id": "bg_title_night",
+        "name": "Title Night",
+        "dataUrl": "data:image/png;base64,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",
+        "w": 224,
+        "h": 144,
+        "origW": 224,
+        "origH": 144,
+        "origName": "title_night.png",
+        "size": 14350,
+        "mime": "image/png",
+        "paletteMode": "top-bottom"
+      },
       {
         "id": "bg_deck_night",
         "name": "Deck Night",

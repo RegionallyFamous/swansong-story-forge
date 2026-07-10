@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-10T19:16:34.068391+00:00",
+  "generated_at_utc": "2026-07-10T21:40:46.911890+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
@@ -1021,6 +1021,134 @@
         "position": "right",
         "sprite_bg_luma_delta": 168.51,
         "background_detail_under_sprite": 20.41
+      },
+      {
+        "background": "bg_title_night",
+        "background_file": "title_night.png",
+        "character": "char_lune_alert_neutral",
+        "position": "left",
+        "sprite_bg_luma_delta": 53.77,
+        "background_detail_under_sprite": 43.24
+      },
+      {
+        "background": "bg_title_night",
+        "background_file": "title_night.png",
+        "character": "char_lune_alert_neutral",
+        "position": "right",
+        "sprite_bg_luma_delta": 63.47,
+        "background_detail_under_sprite": 41.37
+      },
+      {
+        "background": "bg_title_night",
+        "background_file": "title_night.png",
+        "character": "char_lune_neutral",
+        "position": "left",
+        "sprite_bg_luma_delta": 52.55,
+        "background_detail_under_sprite": 43.87
+      },
+      {
+        "background": "bg_title_night",
+        "background_file": "title_night.png",
+        "character": "char_lune_neutral",
+        "position": "right",
+        "sprite_bg_luma_delta": 63.65,
+        "background_detail_under_sprite": 42.24
+      },
+      {
+        "background": "bg_title_night",
+        "background_file": "title_night.png",
+        "character": "char_lune_resolved_neutral",
+        "position": "left",
+        "sprite_bg_luma_delta": 53.82,
+        "background_detail_under_sprite": 43.64
+      },
+      {
+        "background": "bg_title_night",
+        "background_file": "title_night.png",
+        "character": "char_lune_resolved_neutral",
+        "position": "right",
+        "sprite_bg_luma_delta": 63.7,
+        "background_detail_under_sprite": 41.58
+      },
+      {
+        "background": "bg_title_night",
+        "background_file": "title_night.png",
+        "character": "char_lune_warm_neutral",
+        "position": "left",
+        "sprite_bg_luma_delta": 54.79,
+        "background_detail_under_sprite": 43.34
+      },
+      {
+        "background": "bg_title_night",
+        "background_file": "title_night.png",
+        "character": "char_lune_warm_neutral",
+        "position": "right",
+        "sprite_bg_luma_delta": 64.02,
+        "background_detail_under_sprite": 41.14
+      },
+      {
+        "background": "bg_title_night",
+        "background_file": "title_night.png",
+        "character": "char_mira_neutral",
+        "position": "left",
+        "sprite_bg_luma_delta": 63.45,
+        "background_detail_under_sprite": 43.28
+      },
+      {
+        "background": "bg_title_night",
+        "background_file": "title_night.png",
+        "character": "char_mira_neutral",
+        "position": "right",
+        "sprite_bg_luma_delta": 72.64,
+        "background_detail_under_sprite": 39.88
+      },
+      {
+        "background": "bg_title_night",
+        "background_file": "title_night.png",
+        "character": "char_mira_resolved_neutral",
+        "position": "left",
+        "sprite_bg_luma_delta": 61.88,
+        "background_detail_under_sprite": 43.12
+      },
+      {
+        "background": "bg_title_night",
+        "background_file": "title_night.png",
+        "character": "char_mira_resolved_neutral",
+        "position": "right",
+        "sprite_bg_luma_delta": 70.41,
+        "background_detail_under_sprite": 39.5
+      },
+      {
+        "background": "bg_title_night",
+        "background_file": "title_night.png",
+        "character": "char_mira_smile_neutral",
+        "position": "left",
+        "sprite_bg_luma_delta": 61.18,
+        "background_detail_under_sprite": 43.15
+      },
+      {
+        "background": "bg_title_night",
+        "background_file": "title_night.png",
+        "character": "char_mira_smile_neutral",
+        "position": "right",
+        "sprite_bg_luma_delta": 69.7,
+        "background_detail_under_sprite": 39.36
+      },
+      {
+        "background": "bg_title_night",
+        "background_file": "title_night.png",
+        "character": "char_mira_worried_neutral",
+        "position": "left",
+        "sprite_bg_luma_delta": 60.57,
+        "background_detail_under_sprite": 42.61
+      },
+      {
+        "background": "bg_title_night",
+        "background_file": "title_night.png",
+        "character": "char_mira_worried_neutral",
+        "position": "right",
+        "sprite_bg_luma_delta": 68.64,
+        "background_detail_under_sprite": 39.33
       }
     ],
     "weakest_lane_matrix_contrast": [
@@ -1031,28 +1159,28 @@
         "sprite_bg_luma_delta": 52.45
       },
       {
+        "background": "bg_title_night",
+        "character": "char_lune_neutral",
+        "position": "left",
+        "sprite_bg_luma_delta": 52.55
+      },
+      {
+        "background": "bg_title_night",
+        "character": "char_lune_alert_neutral",
+        "position": "left",
+        "sprite_bg_luma_delta": 53.77
+      },
+      {
+        "background": "bg_title_night",
+        "character": "char_lune_resolved_neutral",
+        "position": "left",
+        "sprite_bg_luma_delta": 53.82
+      },
+      {
         "background": "bg_deck_night",
         "character": "char_lune_resolved_neutral",
         "position": "left",
         "sprite_bg_luma_delta": 53.9
-      },
-      {
-        "background": "bg_deck_night",
-        "character": "char_lune_alert_neutral",
-        "position": "left",
-        "sprite_bg_luma_delta": 54.43
-      },
-      {
-        "background": "bg_deck_night",
-        "character": "char_lune_warm_neutral",
-        "position": "left",
-        "sprite_bg_luma_delta": 55.19
-      },
-      {
-        "background": "bg_deck_night",
-        "character": "char_mira_worried_neutral",
-        "position": "left",
-        "sprite_bg_luma_delta": 58.02
       }
     ],
     "busiest_lane_matrix": [

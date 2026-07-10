@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-10T19:16:32.616264+00:00",
+  "generated_at_utc": "2026-07-10T21:40:45.123879+00:00",
   "errors": [],
   "cases": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "name": "valid-json",
-      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-nag7yv2r/valid.json",
+      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-mdntdh5e/valid.json",
       "expected_ok": true,
       "actual_ok": true,
       "passed": true,
@@ -28,13 +28,13 @@
     },
     {
       "name": "missing-final-newline",
-      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-nag7yv2r/missing-newline.json",
+      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-mdntdh5e/missing-newline.json",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
       "expected_error_text": "does not end with a newline",
       "errors": [
-        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-nag7yv2r/missing-newline.json does not end with a newline"
+        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-mdntdh5e/missing-newline.json does not end with a newline"
       ],
       "warnings": [],
       "info": {
@@ -45,13 +45,13 @@
     },
     {
       "name": "invalid-json",
-      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-nag7yv2r/invalid.json",
+      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-mdntdh5e/invalid.json",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
       "expected_error_text": "invalid JSON",
       "errors": [
-        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-nag7yv2r/invalid.json is invalid JSON: line 1 column 8"
+        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-mdntdh5e/invalid.json is invalid JSON: line 1 column 8"
       ],
       "warnings": [],
       "info": {
@@ -62,13 +62,13 @@
     },
     {
       "name": "risky-rmtree",
-      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-nag7yv2r/risky_rmtree.py",
+      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-mdntdh5e/risky_rmtree.py",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
       "expected_error_text": "risky delete operation",
       "errors": [
-        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-nag7yv2r/risky_rmtree.py:2 uses a risky delete operation: shutil.rmtree"
+        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-mdntdh5e/risky_rmtree.py:2 uses a risky delete operation: shutil.rmtree"
       ],
       "warnings": [],
       "info": {
@@ -79,13 +79,13 @@
     },
     {
       "name": "risky-unlink",
-      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-nag7yv2r/risky_unlink.py",
+      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-mdntdh5e/risky_unlink.py",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
       "expected_error_text": "risky delete operation",
       "errors": [
-        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-nag7yv2r/risky_unlink.py:2 uses a risky delete operation: unlink"
+        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-mdntdh5e/risky_unlink.py:2 uses a risky delete operation: unlink"
       ],
       "warnings": [],
       "info": {
@@ -96,13 +96,13 @@
     },
     {
       "name": "risky-shell-delete",
-      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-nag7yv2r/risky_shell.py",
+      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-mdntdh5e/risky_shell.py",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
       "expected_error_text": "risky shell delete command",
       "errors": [
-        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-nag7yv2r/risky_shell.py:1 contains a risky shell delete command: cmd = \"rm -rf assets/signal-before-dawn-slice\""
+        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-mdntdh5e/risky_shell.py:1 contains a risky shell delete command: cmd = \"rm -rf assets/signal-before-dawn-slice\""
       ],
       "warnings": [],
       "info": {
@@ -118,15 +118,15 @@
       "passed": true,
       "expected_error_text": "sources/mira_expression_sheet_source_v5.png",
       "errors": [
-        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-nag7yv2r/fake-assets/sources/mira_expression_sheet_source_v5.png",
-        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-nag7yv2r/fake-assets/sfx/beacon_pulse.wav",
-        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-nag7yv2r/fake-assets/sfx/dialogue_blip.wav",
-        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-nag7yv2r/fake-assets/sfx/gull_call.wav",
-        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-nag7yv2r/fake-assets/sfx/hatch_click.wav",
-        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-nag7yv2r/fake-assets/sfx/radio_chirp.wav",
-        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-nag7yv2r/fake-assets/sfx/reply_tap.wav",
-        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-nag7yv2r/fake-assets/sfx/room_hum.wav",
-        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-nag7yv2r/fake-assets/sfx/wind_soft.wav"
+        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-mdntdh5e/fake-assets/sources/mira_expression_sheet_source_v5.png",
+        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-mdntdh5e/fake-assets/sfx/beacon_pulse.wav",
+        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-mdntdh5e/fake-assets/sfx/dialogue_blip.wav",
+        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-mdntdh5e/fake-assets/sfx/gull_call.wav",
+        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-mdntdh5e/fake-assets/sfx/hatch_click.wav",
+        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-mdntdh5e/fake-assets/sfx/radio_chirp.wav",
+        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-mdntdh5e/fake-assets/sfx/reply_tap.wav",
+        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-mdntdh5e/fake-assets/sfx/room_hum.wav",
+        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-mdntdh5e/fake-assets/sfx/wind_soft.wav"
       ],
       "facts": {
         "asset-provenance.json": {
@@ -194,6 +194,10 @@
           "bytes": 7
         },
         "backgrounds/lighthouse_dawn.png": {
+          "exists": true,
+          "bytes": 7
+        },
+        "backgrounds/title_night.png": {
           "exists": true,
           "bytes": 7
         },
@@ -294,6 +298,14 @@
           "bytes": 7
         },
         "contact_sheet.png": {
+          "exists": true,
+          "bytes": 7
+        },
+        "emulator-opening-scene-v1.png": {
+          "exists": true,
+          "bytes": 7
+        },
+        "emulator-title-screen-v1.png": {
           "exists": true,
           "bytes": 7
         },
@@ -438,8 +450,8 @@
       "passed": true,
       "expected_error_text": "risky delete operation",
       "checked_paths": [
-        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-nag7yv2r/games/sample-game/README.md",
-        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-nag7yv2r/games/sample-game/build_sample_game.py"
+        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-mdntdh5e/games/sample-game/README.md",
+        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-mdntdh5e/games/sample-game/build_sample_game.py"
       ],
       "errors": [
         "games/sample-game/build_sample_game.py:2 uses a risky delete operation: shutil.rmtree"
@@ -527,7 +539,7 @@
           "."
         ],
         "returncode": 0,
-        "allowed_untracked_files": 177,
+        "allowed_untracked_files": 196,
         "ignored_generated_paths": [
           "**/__pycache__/",
           "assets/signal-before-dawn-slice/latest-build.log",
@@ -569,7 +581,7 @@
           "."
         ],
         "returncode": 0,
-        "allowed_untracked_files": 177,
+        "allowed_untracked_files": 196,
         "ignored_generated_paths": [
           "**/__pycache__/",
           "assets/signal-before-dawn-slice/latest-build.log",
@@ -611,7 +623,7 @@
           "."
         ],
         "returncode": 0,
-        "allowed_untracked_files": 177,
+        "allowed_untracked_files": 196,
         "ignored_generated_paths": [
           "**/__pycache__/",
           "assets/signal-before-dawn-slice/latest-build.log",
@@ -653,7 +665,7 @@
           "."
         ],
         "returncode": 0,
-        "allowed_untracked_files": 177,
+        "allowed_untracked_files": 196,
         "ignored_generated_paths": [
           "**/__pycache__/",
           "assets/signal-before-dawn-slice/latest-build.log",
@@ -701,7 +713,7 @@
           "."
         ],
         "returncode": 0,
-        "allowed_untracked_files": 177,
+        "allowed_untracked_files": 196,
         "ignored_generated_paths": [
           "**/__pycache__/",
           "assets/signal-before-dawn-slice/latest-build.log",
@@ -747,7 +759,7 @@
           "."
         ],
         "returncode": 0,
-        "allowed_untracked_files": 177,
+        "allowed_untracked_files": 196,
         "ignored_generated_paths": [
           "**/__pycache__/",
           "assets/signal-before-dawn-slice/latest-build.log",
@@ -791,7 +803,7 @@
           "."
         ],
         "returncode": 0,
-        "allowed_untracked_files": 177,
+        "allowed_untracked_files": 196,
         "ignored_generated_paths": [
           "**/__pycache__/",
           "assets/signal-before-dawn-slice/latest-build.log",

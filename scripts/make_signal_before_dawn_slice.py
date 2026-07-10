@@ -34,6 +34,14 @@ SPRITE_LANE_BOTTOM = TEXTBOX_Y
 CHAR_SCALE = 0.84
 CHAR_CANVAS_LIFT = 28
 SFX_RATE = 4000
+TRACK_DEAD_AIR = "track_dead_air"
+TRACK_THREE_NOTES = "track_three_notes"
+TRACK_BELOW_LIGHT = "track_below_the_light"
+TRACK_TOGETHER = "track_answer_together"
+TRACK_SIGNAL = "track_blue_lens"
+TRACK_HATCH = "track_hidden_room"
+TRACK_REPLY = "track_far_reply"
+TRACK_SUNRISE = "track_first_gull"
 MAX_BG_COLORS = 16
 MAX_CHAR_VISIBLE_COLORS = 15
 SPRITE_OUTLINE_RGB = (0, 0, 17)
@@ -91,6 +99,7 @@ BACKGROUND_POLISH = {
 }
 
 ACTIVE_BG_SOURCE_FILES = {
+    "title_night.png": "deck_imagegen_source_v2.png",
     "deck_night.png": "deck_imagegen_source_v2.png",
     "cabin_radio.png": "cabin_imagegen_source_v2.png",
     "lighthouse_dawn.png": "lighthouse_imagegen_source_v2.png",
@@ -564,6 +573,27 @@ def imagegen_source_to_background(path: Path, scene_id: str = "") -> Image.Image
     fitted = add_portrait_lane_guard(fitted, scene_id)
     quantized = fitted.quantize(colors=MAX_BG_COLORS, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE).convert("RGB")
     return snap_to_wsc_12bit(quantized).convert("RGB")
+
+
+def add_title_plaque(img: Image.Image) -> Image.Image:
+    """Reserve a quiet, tile-friendly title field using the deck palette."""
+    out = img.convert("RGB").copy()
+    d = ImageDraw.Draw(out)
+    deep = (0, 0, 17)
+    fill = (34, 85, 119)
+    border = (34, 85, 119)
+    accent = (51, 153, 187)
+    outer = [(24, 29), (30, 23), (194, 23), (200, 29), (200, 57), (194, 63), (30, 63), (24, 57)]
+    inner = [(27, 31), (32, 26), (192, 26), (197, 31), (197, 55), (192, 60), (32, 60), (27, 55)]
+    d.polygon(outer, fill=deep)
+    d.polygon(inner, fill=fill)
+    d.line([(31, 26), (193, 26), (197, 30)], fill=border, width=1)
+    d.line([(27, 56), (31, 60), (193, 60), (197, 56)], fill=border, width=1)
+    d.line((36, 30, 188, 30), fill=accent, width=1)
+    d.line((36, 57, 188, 57), fill=border, width=1)
+    for point in ((31, 31), (193, 31), (31, 55), (193, 55)):
+        d.point(point, fill=accent)
+    return out
 
 
 def quantize_sprite(img: Image.Image) -> Image.Image:
@@ -1667,6 +1697,10 @@ def write_asset_provenance(
             "source_metrics": source_metrics(source_path, "background"),
             "output_metrics": output_metrics(output_path, "background"),
         }
+        if output_name == "title_night.png":
+            outputs[f"backgrounds/{output_name}"]["derivation"] = (
+                "deck_source_grade_plus_palette_locked_title_plaque"
+            )
     for character, source_path in sorted(sheet_sources.items()):
         for frame in ("neutral", "talk", "blink"):
             output_name = f"{character}_{frame}.png"
@@ -1806,7 +1840,11 @@ def make_assets() -> None:
     source_dir = OUT / "sources"
     active_bg_sources, active_sheet_sources, active_expression_sources = require_active_source_art(source_dir)
     for filename, path in active_bg_sources.items():
-        save_png(imagegen_source_to_background(path, filename), OUT / "backgrounds" / filename)
+        profile_name = "deck_night.png" if filename == "title_night.png" else filename
+        background = imagegen_source_to_background(path, profile_name)
+        if filename == "title_night.png":
+            background = add_title_plaque(background)
+        save_png(background, OUT / "backgrounds" / filename)
     make_character_assets(active_sheet_sources, active_expression_sources)
     make_sfx()
     assert_asset_limits()
@@ -1989,25 +2027,117 @@ def end_node() -> dict:
     return n
 
 
-def make_track() -> dict:
-    steps = 32
+def tracker_channel(wave: str, volume: int, events: list[tuple[int, str, int]]) -> dict:
+    pattern: list[dict | None] = [None] * 32
+    occupied: set[int] = set()
+    for step, note, length in events:
+        if not 0 <= step < 32 or not 1 <= length <= 32 - step:
+            raise ValueError(f"Invalid tracker event: {step=} {note=} {length=}")
+        span = set(range(step, step + length))
+        if occupied & span:
+            raise ValueError(f"Overlapping tracker event: {step=} {note=} {length=}")
+        occupied |= span
+        pattern[step] = {"note": note, "len": length}
+    return {"wave": wave, "vol": volume, "pattern": pattern}
 
-    def empty(wave: str, vol: int) -> dict:
-        return {"wave": wave, "vol": vol, "pattern": [None] * steps}
 
-    ch1 = empty("square", 10)
-    ch2 = empty("triangle", 7)
-    ch3 = empty("sawtooth", 5)
-    ch4 = empty("noise", 4)
-    for step, note in [(0, "C4"), (4, "E4"), (8, "G4"), (12, "E4"), (16, "A4"), (20, "G4"), (24, "E4"), (28, "D4")]:
-        ch1["pattern"][step] = {"note": note, "len": 2}
-    for step, note in [(0, "C3"), (8, "G2"), (16, "A2"), (24, "F2")]:
-        ch2["pattern"][step] = {"note": note, "len": 8}
-    for step, note in [(0, "C4"), (8, "B3"), (16, "A3"), (24, "G3")]:
-        ch3["pattern"][step] = {"note": note, "len": 6}
-    for step in range(0, steps, 4):
-        ch4["pattern"][step] = {"note": "C3", "len": 1}
-    return {"id": "track_night_signal", "name": "Night Signal", "bpm": 118, "v": 1, "channels": [ch1, ch2, ch3, ch4]}
+def tracker_track(track_id: str, name: str, bpm: int, channels: list[dict]) -> dict:
+    return {"id": track_id, "name": name, "bpm": bpm, "v": 1, "channels": channels}
+
+
+def make_tracks() -> list[dict]:
+    # D-F-A is the radio's three-note identity. Every cue reshapes it so the
+    # branches feel related even when their tempo, register, and cadence differ.
+    return [
+        tracker_track(
+            TRACK_DEAD_AIR,
+            "Dead Air",
+            72,
+            [
+                tracker_channel("sine", 6, [(0, "D5", 3), (8, "F5", 3), (16, "A4", 3), (24, "C5", 3)]),
+                tracker_channel("triangle", 5, [(0, "D3", 16), (16, "Bb2", 8), (24, "A2", 8)]),
+                tracker_channel("sine", 3, [(4, "A3", 4), (12, "D4", 4), (20, "F3", 4), (28, "E3", 4)]),
+                tracker_channel("sine", 2, [(7, "D6", 1), (15, "F6", 1), (23, "A5", 1), (31, "C6", 1)]),
+            ],
+        ),
+        tracker_track(
+            TRACK_THREE_NOTES,
+            "Three Notes",
+            98,
+            [
+                tracker_channel("square", 5, [(0, "D5", 2), (4, "F5", 2), (8, "A5", 2), (12, "F5", 2), (16, "D5", 2), (20, "E5", 2), (24, "E5", 2), (28, "A4", 2)]),
+                tracker_channel("triangle", 5, [(0, "D3", 8), (8, "Bb2", 8), (16, "C3", 8), (24, "A2", 8)]),
+                tracker_channel("sine", 3, [(0, "A3", 8), (8, "F3", 8), (16, "G3", 8), (24, "E3", 8)]),
+                tracker_channel("sine", 2, [(3, "D6", 1), (11, "A5", 1), (19, "E6", 1), (27, "C6", 1)]),
+            ],
+        ),
+        tracker_track(
+            TRACK_BELOW_LIGHT,
+            "Below the Light",
+            86,
+            [
+                tracker_channel("sine", 7, [(0, "A4", 4), (4, "C5", 4), (8, "D5", 4), (12, "F5", 4), (16, "E5", 4), (20, "G5", 4), (24, "F5", 4), (28, "A5", 4)]),
+                tracker_channel("triangle", 5, [(0, "D3", 8), (8, "Bb2", 8), (16, "C3", 8), (24, "A2", 8)]),
+                tracker_channel("square", 3, [(0, "D4", 2), (4, "F4", 2), (8, "Bb3", 2), (12, "D4", 2), (16, "C4", 2), (20, "E4", 2), (24, "A3", 2), (28, "C#4", 2)]),
+                tracker_channel("sine", 2, [(6, "D6", 1), (14, "F6", 1), (22, "G6", 1), (30, "A6", 1)]),
+            ],
+        ),
+        tracker_track(
+            TRACK_TOGETHER,
+            "Answer Together",
+            82,
+            [
+                tracker_channel("sine", 7, [(0, "A4", 4), (4, "C5", 2), (6, "F5", 2), (8, "G5", 4), (12, "E5", 4), (16, "F5", 4), (20, "D5", 4), (24, "C5", 4), (28, "A4", 4)]),
+                tracker_channel("triangle", 5, [(0, "F2", 8), (8, "C3", 8), (16, "D3", 8), (24, "F2", 8)]),
+                tracker_channel("sine", 4, [(0, "C4", 8), (8, "G3", 8), (16, "A3", 8), (24, "F3", 8)]),
+                tracker_channel("square", 1, [(7, "F6", 1), (15, "E6", 1), (23, "D6", 1), (31, "C6", 1)]),
+            ],
+        ),
+        tracker_track(
+            TRACK_SIGNAL,
+            "Blue Lens",
+            90,
+            [
+                tracker_channel("sine", 6, [(0, "G4", 4), (4, "D5", 4), (8, "F5", 4), (12, "E5", 4), (16, "D5", 4), (20, "G5", 4), (24, "E5", 4), (28, "C5", 4)]),
+                tracker_channel("triangle", 5, [(0, "C3", 8), (8, "G2", 8), (16, "F2", 8), (24, "G2", 8)]),
+                tracker_channel("sine", 3, [(0, "E4", 8), (8, "D4", 8), (16, "C4", 8), (24, "D4", 8)]),
+                tracker_channel("square", 1, [(5, "D6", 1), (13, "E6", 1), (21, "G6", 1), (29, "E6", 1)]),
+            ],
+        ),
+        tracker_track(
+            TRACK_HATCH,
+            "Hidden Room",
+            76,
+            [
+                tracker_channel("sine", 6, [(0, "D5", 4), (4, "F5", 4), (8, "A5", 4), (12, "F5", 4), (16, "G5", 4), (20, "D5", 4), (24, "E5", 4), (28, "C#5", 4)]),
+                tracker_channel("triangle", 5, [(0, "D3", 8), (8, "Bb2", 8), (16, "G2", 8), (24, "A2", 8)]),
+                tracker_channel("sawtooth", 2, [(0, "A3", 8), (8, "F3", 8), (16, "D4", 8), (24, "E4", 8)]),
+                tracker_channel("sine", 2, [(7, "A5", 1), (15, "F6", 1), (23, "D6", 1), (31, "C#6", 1)]),
+            ],
+        ),
+        tracker_track(
+            TRACK_REPLY,
+            "Far Reply",
+            84,
+            [
+                tracker_channel("sine", 6, [(0, "D5", 2), (4, "F5", 2), (8, "A5", 4), (12, "A4", 2), (16, "C5", 2), (20, "F5", 4), (24, "E5", 4), (28, "D5", 4)]),
+                tracker_channel("triangle", 5, [(0, "D3", 8), (8, "F2", 8), (16, "F2", 8), (24, "C3", 8)]),
+                tracker_channel("square", 3, [(2, "A3", 4), (10, "F3", 4), (18, "C4", 4), (26, "G3", 4)]),
+                tracker_channel("sine", 2, [(7, "D6", 1), (15, "A5", 1), (23, "F6", 1), (31, "D6", 1)]),
+            ],
+        ),
+        tracker_track(
+            TRACK_SUNRISE,
+            "First Gull",
+            68,
+            [
+                tracker_channel("sine", 6, [(0, "A4", 6), (8, "G4", 4), (12, "F4", 4), (16, "D5", 6), (24, "C5", 4), (28, "A4", 4)]),
+                tracker_channel("triangle", 4, [(0, "F2", 8), (8, "C3", 8), (16, "D3", 8), (24, "F2", 8)]),
+                tracker_channel("sine", 3, [(0, "C4", 8), (8, "G3", 8), (16, "A3", 8), (24, "F3", 8)]),
+                tracker_channel("sine", 2, [(15, "A5", 1), (31, "F5", 1)]),
+            ],
+        ),
+    ]
 
 
 def make_project() -> dict:
@@ -2017,7 +2147,7 @@ def make_project() -> dict:
     title = node_base("title", "title", "Title Screen")
     title.update(
         {
-            "bgImageId": "bg_deck_night",
+            "bgImageId": "bg_title_night",
             "tbStyle": "none",
             "particles": "stars",
             "screenFx": "scanline",
@@ -2026,7 +2156,7 @@ def make_project() -> dict:
             "titleSub": "one-hour mystery",
             "titleMenu": "Begin|Load",
             "musicAction": "change",
-            "musicTrack": "track_night_signal",
+            "musicTrack": TRACK_DEAD_AIR,
         }
     )
     nodes.append(title)
@@ -2071,6 +2201,8 @@ def make_project() -> dict:
                 "char_lune_blink",
                 "#ffd36a",
                 sfx="sfx_radio_chirp",
+                music_action="change",
+                music_track=TRACK_THREE_NOTES,
             ),
             choice(
                 "first_choice",
@@ -2333,6 +2465,8 @@ def make_project() -> dict:
                 "char_mira_talk",
                 "char_mira_blink",
                 "#144c73",
+                music_action="change",
+                music_track=TRACK_BELOW_LIGHT,
             ),
             scene(
                 "signal_key_clue",
@@ -2346,6 +2480,8 @@ def make_project() -> dict:
                 "char_mira_blink",
                 "#144c73",
                 sfx="sfx_beacon_pulse",
+                music_action="change",
+                music_track=TRACK_BELOW_LIGHT,
             ),
             scene(
                 "all_clues",
@@ -2359,6 +2495,8 @@ def make_project() -> dict:
                 "char_mira_blink",
                 "#144c73",
                 sfx="sfx_beacon_pulse",
+                music_action="change",
+                music_track=TRACK_BELOW_LIGHT,
             ),
             choice(
                 "true_final_choice",
@@ -2384,6 +2522,8 @@ def make_project() -> dict:
                 "char_lune_blink",
                 "#7a2343",
                 sfx="sfx_reply_tap",
+                music_action="change",
+                music_track=TRACK_TOGETHER,
             ),
             scene(
                 "signal_lune_clue",
@@ -2397,6 +2537,8 @@ def make_project() -> dict:
                 "char_lune_blink",
                 "#7a2343",
                 sfx="sfx_reply_tap",
+                music_action="change",
+                music_track=TRACK_BELOW_LIGHT,
             ),
             scene(
                 "under_hatch",
@@ -2410,6 +2552,8 @@ def make_project() -> dict:
                 "char_lune_blink",
                 "#ffd36a",
                 sfx="sfx_hatch_click",
+                music_action="change",
+                music_track=TRACK_BELOW_LIGHT,
             ),
             scene(
                 "key_lune_clue",
@@ -2423,6 +2567,8 @@ def make_project() -> dict:
                 "char_lune_blink",
                 "#ffd36a",
                 sfx="sfx_room_hum",
+                music_action="change",
+                music_track=TRACK_BELOW_LIGHT,
             ),
             scene(
                 "shared_clue",
@@ -2435,6 +2581,8 @@ def make_project() -> dict:
                 "char_lune_talk",
                 "char_lune_blink",
                 "#ffd36a",
+                music_action="change",
+                music_track=TRACK_BELOW_LIGHT,
             ),
             choice(
                 "final_choice",
@@ -2460,6 +2608,8 @@ def make_project() -> dict:
                 "char_mira_blink",
                 "#144c73",
                 sfx="sfx_beacon_pulse",
+                music_action="change",
+                music_track=TRACK_SIGNAL,
             ),
             scene(
                 "hatch_room_wakes",
@@ -2473,6 +2623,8 @@ def make_project() -> dict:
                 "char_lune_blink",
                 "#ffd36a",
                 sfx="sfx_room_hum",
+                music_action="change",
+                music_track=TRACK_HATCH,
             ),
             scene(
                 "lune_reply",
@@ -2486,6 +2638,8 @@ def make_project() -> dict:
                 "char_lune_blink",
                 "#7a2343",
                 sfx="sfx_reply_tap",
+                music_action="change",
+                music_track=TRACK_REPLY,
             ),
             scene(
                 "sunrise_wait",
@@ -2499,6 +2653,8 @@ def make_project() -> dict:
                 "char_mira_blink",
                 "#7a2343",
                 sfx="sfx_gull_call",
+                music_action="change",
+                music_track=TRACK_SUNRISE,
             ),
             scene(
                 "ending_signal",
@@ -2656,9 +2812,10 @@ def make_project() -> dict:
             {"name": "found_key", "initial": 0},
             {"name": "trust", "initial": 0},
         ],
-        "tracks": [make_track()],
+        "tracks": make_tracks(),
         "assets": {
             "backgrounds": [
+                image_asset("bg_title_night", "Title Night", bg_dir / "title_night.png", "top-bottom"),
                 image_asset("bg_deck_night", "Deck Night", bg_dir / "deck_night.png", "top-bottom"),
                 image_asset("bg_cabin_radio", "Cabin Radio", bg_dir / "cabin_radio.png", "top-bottom"),
                 image_asset("bg_lighthouse_dawn", "Lighthouse Dawn", bg_dir / "lighthouse_dawn.png", "top-bottom"),

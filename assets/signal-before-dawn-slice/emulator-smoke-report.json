@@ -5,9 +5,9 @@
     "mednafen_version": "1.32.1",
     "module": "wswan(WonderSwan)",
     "rom_size_reported": "8192KiB",
-    "rom_md5": "0xc82fabab8f613016cb398f032819d95d",
-    "recorded_checksum": "0x0216",
-    "real_checksum": "0x0216"
+    "rom_md5": "0x478b4733ef200a764f657429543a5cd3",
+    "recorded_checksum": "0xc413",
+    "real_checksum": "0xc413"
   },
   "verification": {
     "boot": {
@@ -24,14 +24,19 @@
     "visual": {
       "performed": false,
       "passed": null,
-      "status": "not-performed",
+      "status": "screenshot-proof-bound",
       "pixels_observed": false,
-      "proof_bound": false,
-      "screenshot": null
+      "proof_bound": true,
+      "screenshot": {
+        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-opening-scene-v1.png",
+        "bytes": 11352,
+        "sha256": "7cebbc182244b5ce493879071148510eef47e1af3077db647ff3b3f28381b005",
+        "media_type": "image/png"
+      }
     }
   },
   "result_scope": "boot-and-checksum",
   "exit_mode": "metadata-timeout-terminated",
   "rom": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn-slice.wsc",
-  "output_excerpt": "Starting Mednafen 1.32.1\n  Using module: wswan(WonderSwan)\n   ROM:       8192KiB\n   ROM MD5:   0xc82fabab8f613016cb398f032819d95d\n   Recorded Checksum:  0x0216\n   Real Checksum:      0x0216"
+  "output_excerpt": "Starting Mednafen 1.32.1\n  Using module: wswan(WonderSwan)\n   ROM:       8192KiB\n   ROM MD5:   0x478b4733ef200a764f657429543a5cd3\n   Recorded Checksum:  0xc413\n   Real Checksum:      0xc413"
 }

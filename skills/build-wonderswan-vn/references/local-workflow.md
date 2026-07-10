@@ -89,6 +89,10 @@ Use these paths and commands for Nick's current Mac setup.
   `/opt/homebrew/bin/mednafen`
 - Mesen app:
   `/Applications/Mesen.app`
+- Runtime audio timing patch:
+  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-patches/visual-novel-creator-lab-runtime.patch`
+- Runtime timing rationale:
+  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/docs/runtime-audio-timing.md`
 
 ## Verify Toolchain
 
@@ -154,6 +158,9 @@ Official docs to re-check when hardware assumptions matter:
 ```bash
 git clone https://github.com/maskofsin/Visual-Novel-Creator-for-Wonderswan.git \
   /Users/nick/Documents/GitHub/Visual-Novel-Creator-for-Wonderswan
+cd /Users/nick/Documents/GitHub/Visual-Novel-Creator-for-Wonderswan
+git apply --unidiff-zero \
+  /Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-patches/visual-novel-creator-lab-runtime.patch
 ```
 
 Open the browser editor with:

@@ -5,8 +5,8 @@
   "facts": {
     "project": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json",
-      "bytes": 305027,
-      "sha256": "c0b5cd771fd7e9a5dbd26fa72e9899c0e3715c77a7fed31b029c749c03c5f920"
+      "bytes": 352877,
+      "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
     },
     "source_art": {
       "mira_sheet_source_v4.png": {
@@ -177,10 +177,12 @@
         "mira_expression_sheet_source_v6.png",
         "lune_expression_sheet_source_v5.png",
         "deck_imagegen_source_v2.png",
+        "deck_imagegen_source_v2.png",
         "cabin_imagegen_source_v2.png",
         "lighthouse_imagegen_source_v2.png"
       ],
       "active_background_sources": {
+        "title_night.png": "deck_imagegen_source_v2.png",
         "deck_night.png": "deck_imagegen_source_v2.png",
         "cabin_radio.png": "cabin_imagegen_source_v2.png",
         "lighthouse_dawn.png": "lighthouse_imagegen_source_v2.png"
@@ -225,7 +227,7 @@
         "warning_count": 0,
         "tool_provenance": {
           "scripts/audition_wscvn_sprite_sheet.py": "679622b784497723d71fa93a4115dcdbb4df1e342ed38bd3249e478d8b762576",
-          "scripts/make_signal_before_dawn_slice.py": "9abc41e601e837b1a44105a7c3c6c9a922ac1f5d54333353bb04d70cb98d35e2"
+          "scripts/make_signal_before_dawn_slice.py": "04036d568b2ac78e9767f64984d2ccb6b3230bd62f4e0321a8f06a089d4ecb28"
         }
       },
       "lune_base": {
@@ -243,7 +245,7 @@
         "warning_count": 0,
         "tool_provenance": {
           "scripts/audition_wscvn_sprite_sheet.py": "679622b784497723d71fa93a4115dcdbb4df1e342ed38bd3249e478d8b762576",
-          "scripts/make_signal_before_dawn_slice.py": "9abc41e601e837b1a44105a7c3c6c9a922ac1f5d54333353bb04d70cb98d35e2"
+          "scripts/make_signal_before_dawn_slice.py": "04036d568b2ac78e9767f64984d2ccb6b3230bd62f4e0321a8f06a089d4ecb28"
         }
       },
       "mira_expression": {
@@ -267,7 +269,7 @@
         "warning_count": 0,
         "tool_provenance": {
           "scripts/audition_wscvn_sprite_sheet.py": "679622b784497723d71fa93a4115dcdbb4df1e342ed38bd3249e478d8b762576",
-          "scripts/make_signal_before_dawn_slice.py": "9abc41e601e837b1a44105a7c3c6c9a922ac1f5d54333353bb04d70cb98d35e2"
+          "scripts/make_signal_before_dawn_slice.py": "04036d568b2ac78e9767f64984d2ccb6b3230bd62f4e0321a8f06a089d4ecb28"
         }
       },
       "lune_expression": {
@@ -291,12 +293,12 @@
         "warning_count": 0,
         "tool_provenance": {
           "scripts/audition_wscvn_sprite_sheet.py": "679622b784497723d71fa93a4115dcdbb4df1e342ed38bd3249e478d8b762576",
-          "scripts/make_signal_before_dawn_slice.py": "9abc41e601e837b1a44105a7c3c6c9a922ac1f5d54333353bb04d70cb98d35e2"
+          "scripts/make_signal_before_dawn_slice.py": "04036d568b2ac78e9767f64984d2ccb6b3230bd62f4e0321a8f06a089d4ecb28"
         }
       }
     },
     "asset_counts": {
-      "backgrounds": 3,
+      "backgrounds": 4,
       "characters": 24,
       "sfx": 8,
       "musicFur": 0,
@@ -304,6 +306,15 @@
     },
     "asset_files": {
       "backgrounds": {
+        "title_night.png": {
+          "id": "bg_title_night",
+          "width": 224,
+          "height": 144,
+          "bytes": 14350,
+          "sha256": "1ffcc158658e011371a5f97aff00cb87e65383cac94c0d8ca154c6ae026f14c2",
+          "visible_colors": 15,
+          "tiles": 504
+        },
         "deck_night.png": {
           "id": "bg_deck_night",
           "width": 224,
@@ -651,13 +662,13 @@
     },
     "asset_provenance": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/asset-provenance.json",
-      "bytes": 78225,
-      "sha256": "8cea1950c670d8a5220be0ba345c76d0891e2843a7ad981e5aa7be77b8e514a1",
-      "outputs": 27
+      "bytes": 79119,
+      "sha256": "bf73242a37e3f171ab3d8918588daa30d5e50de09c16623f7337200ce097bb31",
+      "outputs": 28
     },
     "node_count": 46,
     "flag_count": 3,
-    "track_count": 1,
+    "track_count": 8,
     "reachable_nodes": 46
   }
 }

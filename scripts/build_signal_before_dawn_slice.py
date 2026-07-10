@@ -283,14 +283,18 @@ def write_build_report(env: dict[str, str], build_mode: str) -> None:
 
 
 def main() -> int:
-    if len(sys.argv) > 2 or (len(sys.argv) == 2 and sys.argv[1] != "--report-existing"):
-        print("Usage: build_signal_before_dawn_slice.py [--report-existing]", file=sys.stderr)
+    report_mode = sys.argv[1] if len(sys.argv) == 2 else None
+    if len(sys.argv) > 2 or report_mode not in {None, "--report-existing", "--finalize-evidence"}:
+        print(
+            "Usage: build_signal_before_dawn_slice.py [--report-existing|--finalize-evidence]",
+            file=sys.stderr,
+        )
         return 2
     if not RUNTIME.exists():
         print(f"Missing runtime checkout: {RUNTIME}", file=sys.stderr)
         return 1
     env = wonderful_env()
-    if len(sys.argv) == 2 and sys.argv[1] == "--report-existing":
+    if report_mode in {"--report-existing", "--finalize-evidence"}:
         if not ROM.exists():
             print(f"Existing ROM not found: {ROM}", file=sys.stderr)
             return 1
@@ -300,9 +304,10 @@ def main() -> int:
         run([sys.executable, str(ROOT / "scripts" / "review_signal_before_dawn_visuals.py")])
         run([sys.executable, str(ROOT / "scripts" / "validate_signal_before_dawn_slice.py")])
         run(light_novel_readiness_cmd())
-        write_build_report(env, "existing-artifact-report")
+        write_build_report(env, "full" if report_mode == "--finalize-evidence" else "existing-artifact-report")
         run([sys.executable, str(ROOT / "scripts" / "audit_signal_before_dawn_slice.py")])
-        print(f"Audited existing ROM: {ROM}")
+        action = "Finalized evidence for" if report_mode == "--finalize-evidence" else "Audited"
+        print(f"{action} existing ROM: {ROM}")
         return 0
 
     run([sys.executable, str(ROOT / "scripts" / "make_signal_before_dawn_slice.py")])

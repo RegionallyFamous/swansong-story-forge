@@ -15,12 +15,15 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 REPO_ROOT = ROOT
 ASSET_ROOT = ROOT / "assets" / "signal-before-dawn-slice"
+AUDIO_ROOT = ROOT / "audio" / "signal-before-dawn-slice"
 PROJECT = ROOT / "projects" / "signal-before-dawn-slice.wscvn.json"
 SKILL_MIRROR = ROOT / "skills" / "build-wonderswan-vn"
 README = ROOT / "README.md"
 SPRITE_ART_DIRECTION = ROOT / "docs" / "sprite-art-direction.md"
 REUSABLE_SPRITE_WORKFLOW = ROOT / "docs" / "reusable-wonderswan-sprite-workflow.md"
 CROSS_CONSOLE_TEXT_RESEARCH = ROOT / "docs" / "cross-console-text-tooling-research.md"
+RUNTIME_AUDIO_TIMING = ROOT / "docs" / "runtime-audio-timing.md"
+RUNTIME_PATCH = ROOT / "runtime-patches" / "visual-novel-creator-lab-runtime.patch"
 RELEASE_ROOT = ROOT / "releases" / "signal-before-dawn-slice"
 RELEASE_REPORT = ASSET_ROOT / "release-report.json"
 
@@ -42,6 +45,8 @@ AUDITION_EVIDENCE = [
 REPORTS = {
     "reports/qa-report.json": ASSET_ROOT / "qa-report.json",
     "reports/emulator-smoke-report.json": ASSET_ROOT / "emulator-smoke-report.json",
+    "reports/emulator-audio-proof-report.json": ASSET_ROOT / "emulator-audio-proof-report.json",
+    "reports/soundtrack-preview-report.json": ASSET_ROOT / "soundtrack-preview-report.json",
     "reports/build-report.json": ASSET_ROOT / "build-report.json",
     "reports/system-audit-report.json": ASSET_ROOT / "system-audit-report.json",
     "reports/audit-guard-report.json": ASSET_ROOT / "audit-guard-report.json",
@@ -70,8 +75,22 @@ SKILL_FILES = [
     "SKILL.md",
     "agents/openai.yaml",
     "references/graphics-quality.md",
+    "references/audio-quality.md",
     "references/local-workflow.md",
     "references/visual-contract-template.json",
+]
+
+AUDIO_EVIDENCE = [
+    "README.md",
+    "00-dead_air-emulator-proof.wav",
+    "01-dead_air.wav",
+    "02-three_notes.wav",
+    "03-below_the_light.wav",
+    "04-answer_together.wav",
+    "05-blue_lens.wav",
+    "06-hidden_room.wav",
+    "07-far_reply.wav",
+    "08-first_gull.wav",
 ]
 
 
@@ -98,7 +117,8 @@ def require_report_ok(path: Path, errors: list[str]) -> dict[str, Any]:
 
 
 def run_doctor() -> dict[str, Any]:
-    cmd = [sys.executable, str(ROOT / "scripts" / "doctor_signal_before_dawn_slice.py"), "--deep", "--skip-release"]
+    # Final packaging must not rebuild after emulator evidence has been bound.
+    cmd = [sys.executable, str(ROOT / "scripts" / "doctor_signal_before_dawn_slice.py"), "--skip-release"]
     print("+ " + " ".join(cmd), flush=True)
     result = subprocess.run(
         cmd,
@@ -112,8 +132,41 @@ def run_doctor() -> dict[str, Any]:
         "cmd": cmd,
         "returncode": result.returncode,
         "output": result.stdout.strip(),
-        "deep": True,
+        "deep": False,
     }
+
+
+def validate_media_evidence(build: dict[str, Any], errors: list[str]) -> None:
+    project_sha = (build.get("project") or {}).get("sha256")
+    rom_sha = (build.get("rom") or {}).get("sha256")
+    audio_proof_path = ASSET_ROOT / "emulator-audio-proof-report.json"
+    preview_path = ASSET_ROOT / "soundtrack-preview-report.json"
+    audio_proof = read_json(audio_proof_path) if audio_proof_path.exists() else {}
+    preview = read_json(preview_path) if preview_path.exists() else {}
+
+    proof_facts = audio_proof.get("facts") or {}
+    if ((proof_facts.get("project") or {}).get("sha256")) != project_sha:
+        errors.append("Emulator audio proof project sha256 does not match the full build")
+    if ((proof_facts.get("rom") or {}).get("sha256")) != rom_sha:
+        errors.append("Emulator audio proof ROM sha256 does not match the full build")
+    proof_audio = proof_facts.get("audio") or {}
+    proof_wav = AUDIO_ROOT / "00-dead_air-emulator-proof.wav"
+    if not proof_wav.exists():
+        errors.append(f"Missing emulator audio proof WAV: {proof_wav}")
+    elif proof_audio.get("sha256") != sha256(proof_wav):
+        errors.append("Emulator audio proof WAV sha256 is stale")
+
+    if ((preview.get("project") or {}).get("sha256")) != project_sha:
+        errors.append("Soundtrack preview project sha256 does not match the full build")
+    preview_tracks = preview.get("tracks") or []
+    if len(preview_tracks) != 8:
+        errors.append(f"Soundtrack preview records {len(preview_tracks)} tracks; expected 8")
+    for track in preview_tracks:
+        wav = AUDIO_ROOT / Path(str(track.get("path") or "")).name
+        if not wav.exists():
+            errors.append(f"Missing soundtrack audition WAV: {wav}")
+        elif track.get("sha256") != sha256(wav):
+            errors.append(f"Soundtrack audition WAV sha256 is stale: {wav.name}")
 
 
 def copy_release_files(release_dir: Path, build: dict[str, Any]) -> list[Path]:
@@ -127,13 +180,19 @@ def copy_release_files(release_dir: Path, build: dict[str, Any]) -> list[Path]:
         "preview/storyboard_sheet.png": ASSET_ROOT / "storyboard_sheet.png",
         "preview/font-proof-sheet.png": ASSET_ROOT / "font-proof-sheet.png",
         "preview/text-preview-sheet.png": ASSET_ROOT / "text-preview-sheet.png",
+        "preview/emulator-title-screen-v1.png": ASSET_ROOT / "emulator-title-screen-v1.png",
+        "preview/emulator-opening-scene-v1.png": ASSET_ROOT / "emulator-opening-scene-v1.png",
+        "assets/backgrounds/title_night.png": ASSET_ROOT / "backgrounds" / "title_night.png",
         "project/visual-contract.json": ASSET_ROOT / "visual-contract.json",
         "docs/README.md": README,
         "docs/sprite-art-direction.md": SPRITE_ART_DIRECTION,
         "docs/reusable-wonderswan-sprite-workflow.md": REUSABLE_SPRITE_WORKFLOW,
         "docs/cross-console-text-tooling-research.md": CROSS_CONSOLE_TEXT_RESEARCH,
+        "docs/runtime-audio-timing.md": RUNTIME_AUDIO_TIMING,
+        "runtime-patches/visual-novel-creator-lab-runtime.patch": RUNTIME_PATCH,
         **{f"skill/build-wonderswan-vn/{name}": SKILL_MIRROR / name for name in SKILL_FILES},
         **{f"auditions/{name}": ASSET_ROOT / "auditions" / name for name in AUDITION_EVIDENCE},
+        **{f"audio/{name}": AUDIO_ROOT / name for name in AUDIO_EVIDENCE},
         **REPORTS,
     }
     copied: list[Path] = []
@@ -232,6 +291,7 @@ def main() -> int:
     rom_sha = (build.get("rom") or {}).get("sha256")
     if not rom_sha:
         errors.append("Build report does not include ROM sha256")
+    validate_media_evidence(build, errors)
 
     if errors:
         payload = {

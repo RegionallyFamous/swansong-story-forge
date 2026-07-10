@@ -20,6 +20,28 @@ label to `WAVE_SQUARE`. Do not write a drum part that depends on true noise.
 PCM sound effects temporarily use channel two voice mode; the runtime restores
 the current tracker step after the effect ends.
 
+## Hardware Timing And Channel Arbitration
+
+A default WonderSwan frame is 40,704 clocks at 3.072 MHz, approximately
+75.472 Hz. Never advance tracker or PCM lifetimes using a 60 Hz assumption.
+That error makes every cue about 25.8 percent too fast and truncates one-shot
+effects. The lab's proven runtime correction is:
+
+```bash
+git apply --unidiff-zero \
+  runtime-patches/visual-novel-creator-lab-runtime.patch
+```
+
+The corrected tracker accumulator adds `bpm * 106` units each frame and steps
+at 120,000 units. Those are the exact 40,704-clock and 46,080,000-clock values
+reduced by their common divisor. At 4 kHz, one default frame spans exactly 53
+PCM samples, so one-shot lifetime is `ceil(length / 53)` frames.
+
+Channel 2 is also the hardware PCM voice. Do not let typewriter blips restart
+DMA while authored scene audio is active or while a score depends on channel
+2. The proven patch suppresses PCM text ticks during scored scenes and active
+scene SFX; cursor and confirm sounds remain available at interactions.
+
 ## Compose For Story
 
 Start with a four-note motif and a small harmonic world. Reuse them in several
@@ -109,6 +131,12 @@ python3 scripts/check_wscvn_audio_proof.py \
 ```
 
 This binds the WAV, editable project, compiled ROM, cue ID, duration, hashes,
-peak, RMS, DC offset, and silence share. It proves that the compiled title cue
-reaches an emulator audio stream. Human listening is still required to decide
-whether the composition is good.
+peak, RMS, DC offset, silence share, and measured repeat period. The repeat
+period must match the editable BPM; a clip manually trimmed to two nominal
+loops is not sufficient proof. It proves that the compiled title cue reaches
+an emulator audio stream at the intended tempo. Human listening is still
+required to decide whether the composition is good.
+
+Capture emulator evidence only after the final reproducibility build. Finalize
+the build report and package without another rebuild, or the ROM hash can drift
+away from the screenshot and audio recording.
