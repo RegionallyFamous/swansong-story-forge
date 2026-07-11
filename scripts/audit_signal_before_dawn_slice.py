@@ -16,7 +16,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 ASSET_ROOT = ROOT / "assets" / "signal-before-dawn-slice"
 PROJECT = ROOT / "projects" / "signal-before-dawn-slice.wscvn.json"
-DEFAULT_RUNTIME = Path("/Users/nick/Documents/GitHub/Visual-Novel-Creator-for-Wonderswan/runtime")
+DEFAULT_RUNTIME = ROOT / "runtime-local"
 RUNTIME = Path(os.environ.get("WSC_VN_RUNTIME", str(DEFAULT_RUNTIME))).expanduser().resolve()
 ROM = RUNTIME / "signal-before-dawn-slice.wsc"
 
@@ -417,7 +417,11 @@ def audit_visual_contract_source_binding(state: AuditState, visual_contract: dic
         state.error("Visual contract report schema_version does not match current visual-contract.json")
 
 
-def parse_runtime_visual_layout(state: AuditState, runtime: Path, project: dict[str, Any]) -> dict[str, Any]:
+def parse_runtime_visual_layout(
+    state: AuditState,
+    runtime: Path,
+    project: dict[str, Any],
+) -> dict[str, Any]:
     main_c = runtime / "src" / "main.c"
     if not main_c.exists():
         state.error(f"Missing runtime main.c for visual contract: {main_c}")
@@ -437,8 +441,20 @@ def parse_runtime_visual_layout(state: AuditState, runtime: Path, project: dict[
     screen_px = [defines["SCREEN_W"] * tile_px, defines["SCREEN_H"] * tile_px]
     textbox_px = [0, defines["TBOX_Y"] * tile_px, screen_px[0], defines["TBOX_H"] * tile_px]
     speaker_y_px = (defines["TBOX_Y"] - 1) * tile_px
-    preview_scene_count = 3
     preview_scale = 2
+    preview_row_px = screen_px[1] * preview_scale + 30
+    preview_scene_count = 0
+    if SCENE_PREVIEW_SHEET.exists():
+        with Image.open(SCENE_PREVIEW_SHEET) as preview:
+            preview_content_height = preview.height - 12
+        if preview_content_height < preview_row_px or preview_content_height % preview_row_px:
+            state.error("Scene preview sheet does not contain complete preview rows")
+        else:
+            preview_scene_count = preview_content_height // preview_row_px
+            if preview_scene_count < 6:
+                state.error(
+                    f"Scene preview sheet covers {preview_scene_count} scenes; expected at least 6 authored showcase scenes"
+                )
     scene_node_count = sum(1 for node in project.get("nodes") or [] if node.get("type") == "scene" and node.get("bgImageId"))
     storyboard_rows = (scene_node_count + STORYBOARD_COLS - 1) // STORYBOARD_COLS
     preview_sheet_px = [

@@ -378,11 +378,14 @@ def all_background_lane_matrix(
     characters: dict[str, Path],
     asset_root: Path,
     thresholds: dict[str, Any],
+    excluded_background_ids: set[str],
     errors: list[str],
 ) -> list[dict[str, Any]]:
     entries: list[dict[str, Any]] = []
     neutral_ids = sorted(asset_id for asset_id in characters if parse_character_id(asset_id) and asset_id.endswith("_neutral"))
     for bg_id, bg_path in sorted(backgrounds.items()):
+        if bg_id in excluded_background_ids:
+            continue
         if not bg_path.exists():
             continue
         for char_id in neutral_ids:
@@ -501,9 +504,21 @@ def main() -> int:
     detail_values: list[float] = []
     staged_positions: list[dict[str, str]] = []
     expression_deltas = expression_variant_deltas(contract, characters, args.asset_root, thresholds, errors)
-    lane_matrix = all_background_lane_matrix(backgrounds, characters, args.asset_root, thresholds, errors)
-
     staging_contract = contract.get("staging") or {}
+    excluded_background_ids = {
+        str(asset_id)
+        for asset_id in (staging_contract.get("non_portrait_backgrounds") or [])
+        if str(asset_id)
+    }
+    lane_matrix = all_background_lane_matrix(
+        backgrounds,
+        characters,
+        args.asset_root,
+        thresholds,
+        excluded_background_ids,
+        errors,
+    )
+
     forbid_center = bool(staging_contract.get("forbid_center", True))
     allowed_positions = set(staging_contract.get("allowed_positions") or ["left", "right"])
 

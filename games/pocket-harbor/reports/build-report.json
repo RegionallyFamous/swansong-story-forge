@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-10T19:17:45.699322+00:00",
+  "generated_at_utc": "2026-07-11T00:40:11.986437+00:00",
   "errors": [],
   "facts": {
     "slug": "pocket-harbor",
@@ -72,51 +72,51 @@
       "quarantined": [
         {
           "path": "src/game_data.h",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/runtime-stale/20260710T191740017744Z/src/game_data.h",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/runtime-stale/20260711T004006248469Z/src/game_data.h",
           "kind": "file"
         },
         {
           "path": "src/game_data.c",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/runtime-stale/20260710T191740017744Z/src/game_data.c",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/runtime-stale/20260711T004006248469Z/src/game_data.c",
           "kind": "file"
         },
         {
           "path": "pocket-harbor.wsc",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/runtime-stale/20260710T191740017744Z/pocket-harbor.wsc",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/runtime-stale/20260711T004006248469Z/pocket-harbor.wsc",
           "kind": "file"
         },
         {
           "path": "build/pocket-harbor/src/main.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/runtime-stale/20260710T191740017744Z/build/pocket-harbor/src/main.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/runtime-stale/20260711T004006248469Z/build/pocket-harbor/src/main.o",
           "kind": "file"
         },
         {
           "path": "build/pocket-harbor/src/main.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/runtime-stale/20260710T191740017744Z/build/pocket-harbor/src/main.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/runtime-stale/20260711T004006248469Z/build/pocket-harbor/src/main.d",
           "kind": "file"
         },
         {
           "path": "build/pocket-harbor/src/game_data.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/runtime-stale/20260710T191740017744Z/build/pocket-harbor/src/game_data.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/runtime-stale/20260711T004006248469Z/build/pocket-harbor/src/game_data.o",
           "kind": "file"
         },
         {
           "path": "build/pocket-harbor/src/game_data.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/runtime-stale/20260710T191740017744Z/build/pocket-harbor/src/game_data.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/runtime-stale/20260711T004006248469Z/build/pocket-harbor/src/game_data.d",
           "kind": "file"
         },
         {
           "path": "build/pocket-harbor/pocket-harbor_stage1.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/runtime-stale/20260710T191740017744Z/build/pocket-harbor/pocket-harbor_stage1.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/runtime-stale/20260711T004006248469Z/build/pocket-harbor/pocket-harbor_stage1.elf",
           "kind": "file"
         },
         {
           "path": "build/pocket-harbor/pocket-harbor.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/runtime-stale/20260710T191740017744Z/build/pocket-harbor/pocket-harbor.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/runtime-stale/20260711T004006248469Z/build/pocket-harbor/pocket-harbor.elf",
           "kind": "file"
         }
       ],
-      "quarantine_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/runtime-stale/20260710T191740017744Z"
+      "quarantine_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/runtime-stale/20260711T004006248469Z"
     },
     "runtime_source": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
     "asset_builder": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/build_pocket_harbor.py",
@@ -124,27 +124,27 @@
     "rom": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/runtime-local/pocket-harbor.wsc",
       "bytes": 8388608,
-      "sha256": "079293d7dbba5d9d42085141f0c9323e5e11added72be0d8bec224195a3efeb3"
+      "sha256": "c315831a2687c2315cf72cbbb6a053cbad6e2080e92bf863ab07a480314c1420"
     },
     "smoke_report": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/emulator-smoke-report.json",
       "bytes": 1179,
-      "sha256": "ad589579bec96c514bc7406b17e61a0fa7177d35705e26819bfbc97101b98849"
+      "sha256": "06bb84977f577345aec927aba5ed63c57709b7390763ff1d40a4b18912a2b13a"
     },
     "readiness_report": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/game-readiness-report.json",
       "bytes": 18655,
-      "sha256": "0229d04696ff0376403eea5415a9a70e672d2de4e7dee24420c59f66e8d10128"
+      "sha256": "37327c1f349958786628ebc322bb50c44ea5e626b560e67031d270138362af63"
     },
     "graphics_contract_report": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/graphics-contract-report.json",
       "bytes": 32078,
-      "sha256": "216e6adbcc81f4776db51e329402d6a2116ad5d380dddb87b6063592d0e6d72f"
+      "sha256": "672b86a3e0061af8d02b8fa9bde3db27e2705a526533fb3b410dc01416001c94"
     },
     "audit_report": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/game-audit-report.json",
       "bytes": 2898,
-      "sha256": "43c1cff0c74d883f544e97bdc9bd992e9643fcbed5ef4b7be25aa52e272ad2d1"
+      "sha256": "173f3ccda1f583a593992cbf3fc9047303c536c3dba2950f44b9ef9a365524d6"
     },
     "commands": [
       {
@@ -241,7 +241,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/pocket-harbor/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/pocket-harbor/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/pocket-harbor/pocket-harbor_stage1.elf build/pocket-harbor/src/main.o build/pocket-harbor/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o pocket-harbor.wsc --output-elf build/pocket-harbor/pocket-harbor.elf build/pocket-harbor/pocket-harbor_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 14:17 pocket-harbor.wsc"
+        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/pocket-harbor/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/pocket-harbor/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/pocket-harbor/pocket-harbor_stage1.elf build/pocket-harbor/src/main.o build/pocket-harbor/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o pocket-harbor.wsc --output-elf build/pocket-harbor/pocket-harbor.elf build/pocket-harbor/pocket-harbor_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 19:40 pocket-harbor.wsc"
       },
       {
         "name": "smoke",
@@ -254,7 +254,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor",
         "returncode": 0,
-        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x6d04\nVisual verification not performed; no emulator screenshot proof was bound"
+        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x4968\nVisual verification not performed; no emulator screenshot proof was bound"
       },
       {
         "name": "audit",

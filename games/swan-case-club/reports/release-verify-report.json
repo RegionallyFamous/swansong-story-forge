@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260710T191759Z-6c2dae651cb1.zip",
-      "bytes": 241212,
-      "sha256": "bfa1778053ac5c19e961281934618747f61ebbf272d7acb67b34a62add5420e8"
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T004026Z-ad01b9dba381.zip",
+      "bytes": 241341,
+      "sha256": "8afbe721b67f7a0e310db641acd6b10947cd6a625d78951149f6e12205325c2d"
     },
     "entries": 32,
     "members": 32,
@@ -37,7 +37,7 @@
         "member": "reports/swan-case-club-qa-report.json",
         "exists": true,
         "bytes": 2471,
-        "sha256": "ba852df052d723b2acd6cf3ca4a9a8c7112ff60a0d2200039ab7ae331b8ba180"
+        "sha256": "5d7c773343668aeb2aec6410db51c004fd4673f8e61990ed008d188e9df42d86"
       }
     },
     "runtime_inputs": {
@@ -47,10 +47,10 @@
         {
           "member": "runtime/src/main.c",
           "exists": true,
-          "bytes": 87870,
-          "sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a",
-          "manifest_bytes": 87870,
-          "manifest_sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a"
+          "bytes": 88119,
+          "sha256": "457bad41ec7d39df3facd9cbfd999039120c1df2cb1b10f9f68171bf8c96f89e",
+          "manifest_bytes": 88119,
+          "manifest_sha256": "457bad41ec7d39df3facd9cbfd999039120c1df2cb1b10f9f68171bf8c96f89e"
         },
         {
           "member": "runtime/src/game_types.h",
@@ -175,9 +175,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "034ce3fa2d9f402986f105bf20c0ebf7c03fda291edbcc0de2ffc542549cd76e",
+        "expected_sha256": "a322bedd2c2294f4bd725cda958a29638dc27b0750faf2c7c2eaa9b769d7a18a",
         "exists": true,
-        "sha256": "034ce3fa2d9f402986f105bf20c0ebf7c03fda291edbcc0de2ffc542549cd76e"
+        "sha256": "a322bedd2c2294f4bd725cda958a29638dc27b0750faf2c7c2eaa9b769d7a18a"
       },
       "packaged_source_count": 2,
       "backgrounds": {
@@ -263,8 +263,8 @@
     "rom": {
       "member": "rom/swan-case-club.wsc",
       "bytes": 8388608,
-      "sha256": "6c2dae651cb122ead961393223203becd11d6b421143cd39f5529b25fd0b7979",
-      "md5": "0x74c3b5b543b3a04e271504c1e4ca50af"
+      "sha256": "ad01b9dba38114c24b8e55049a8bbe0e61d6cc19fad6ec416fd8bb819247f88e",
+      "md5": "0xd42882e739bf137640d77cd87ceca4ba"
     },
     "review_sheets_report": {
       "present": true,
@@ -342,7 +342,7 @@
       "member": "rom/swan-case-club.wsc",
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local/swan-case-club.wsc",
       "bytes": 8388608,
-      "sha256": "6c2dae651cb122ead961393223203becd11d6b421143cd39f5529b25fd0b7979"
+      "sha256": "ad01b9dba38114c24b8e55049a8bbe0e61d6cc19fad6ec416fd8bb819247f88e"
     },
     "manifest_artifacts": {
       "project": {
@@ -356,9 +356,9 @@
         "present": true,
         "member": "rom/swan-case-club.wsc",
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local/swan-case-club.wsc",
-        "sha256": "6c2dae651cb122ead961393223203becd11d6b421143cd39f5529b25fd0b7979",
-        "md5": "0x74c3b5b543b3a04e271504c1e4ca50af",
-        "checksum": "0x4c87"
+        "sha256": "ad01b9dba38114c24b8e55049a8bbe0e61d6cc19fad6ec416fd8bb819247f88e",
+        "md5": "0xd42882e739bf137640d77cd87ceca4ba",
+        "checksum": "0x21fa"
       }
     },
     "release_summary": {

@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260710T191718Z-fe9766cddc98.zip",
-      "bytes": 239769,
-      "sha256": "95d51294b031e5ab0d8f11fae18731582c2560d8130ba2360f0221e876aee5d7"
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T003944Z-36aaacd422ce.zip",
+      "bytes": 239883,
+      "sha256": "5f4cfe8bc303254e32c489df158324be51224432a58c18886f4bfd633664b612"
     },
     "entries": 32,
     "members": 32,
@@ -37,7 +37,7 @@
         "member": "reports/backlight-bazaar-qa-report.json",
         "exists": true,
         "bytes": 2477,
-        "sha256": "278911185d4269d5373932fc2eef904470b71465539b421e36a1c6de329a2a9d"
+        "sha256": "f65f1ffd679d03d6dcac7d12e26d3f05a788f20fd327deeac1ae1da1e3546f98"
       }
     },
     "runtime_inputs": {
@@ -47,10 +47,10 @@
         {
           "member": "runtime/src/main.c",
           "exists": true,
-          "bytes": 87870,
-          "sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a",
-          "manifest_bytes": 87870,
-          "manifest_sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a"
+          "bytes": 88119,
+          "sha256": "457bad41ec7d39df3facd9cbfd999039120c1df2cb1b10f9f68171bf8c96f89e",
+          "manifest_bytes": 88119,
+          "manifest_sha256": "457bad41ec7d39df3facd9cbfd999039120c1df2cb1b10f9f68171bf8c96f89e"
         },
         {
           "member": "runtime/src/game_types.h",
@@ -175,9 +175,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "9f461680c6e1a4e8a8c6a057be980f8d84e5ef6ea2bd867e8968f05628723fea",
+        "expected_sha256": "cc1a2644fddafe885b34e29f5482a4c5f253e520ec6d144cf63b4ff48b95c606",
         "exists": true,
-        "sha256": "9f461680c6e1a4e8a8c6a057be980f8d84e5ef6ea2bd867e8968f05628723fea"
+        "sha256": "cc1a2644fddafe885b34e29f5482a4c5f253e520ec6d144cf63b4ff48b95c606"
       },
       "packaged_source_count": 2,
       "backgrounds": {
@@ -263,8 +263,8 @@
     "rom": {
       "member": "rom/backlight-bazaar.wsc",
       "bytes": 8388608,
-      "sha256": "fe9766cddc989870b9fff7b1d3d5a278e8d3bcd18fd2a75487def3b990c97df9",
-      "md5": "0xc7c4655b9f7af6f42b52db447b4079fb"
+      "sha256": "36aaacd422ce00e75ba53b3ab0d489cc17d26bd8b9a966b6bc44cf393ee1199d",
+      "md5": "0x290556a7bcb26aa3df41c9969c9341a9"
     },
     "review_sheets_report": {
       "present": true,
@@ -342,7 +342,7 @@
       "member": "rom/backlight-bazaar.wsc",
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc",
       "bytes": 8388608,
-      "sha256": "fe9766cddc989870b9fff7b1d3d5a278e8d3bcd18fd2a75487def3b990c97df9"
+      "sha256": "36aaacd422ce00e75ba53b3ab0d489cc17d26bd8b9a966b6bc44cf393ee1199d"
     },
     "manifest_artifacts": {
       "project": {
@@ -356,9 +356,9 @@
         "present": true,
         "member": "rom/backlight-bazaar.wsc",
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc",
-        "sha256": "fe9766cddc989870b9fff7b1d3d5a278e8d3bcd18fd2a75487def3b990c97df9",
-        "md5": "0xc7c4655b9f7af6f42b52db447b4079fb",
-        "checksum": "0x6868"
+        "sha256": "36aaacd422ce00e75ba53b3ab0d489cc17d26bd8b9a966b6bc44cf393ee1199d",
+        "md5": "0x290556a7bcb26aa3df41c9969c9341a9",
+        "checksum": "0x4f9d"
       }
     },
     "release_summary": {

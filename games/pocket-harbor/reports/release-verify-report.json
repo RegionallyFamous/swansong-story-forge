@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260710T191745Z-079293d7dbba.zip",
-      "bytes": 3984295,
-      "sha256": "7c1f0ef3249a5fc5217ac1457b73002cc40ac1b2757cfae75648af3d8a454e2e"
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T004012Z-c315831a2687.zip",
+      "bytes": 3984418,
+      "sha256": "2054fc83785febb4a9ff1f00ca3a5ed37331f90f3e525a0c90ed67e0d4a24fec"
     },
     "entries": 32,
     "members": 32,
@@ -37,7 +37,7 @@
         "member": "reports/pocket-harbor-qa-report.json",
         "exists": true,
         "bytes": 2568,
-        "sha256": "e484e3bf822706e55a4f8e997baeddb69bd67f6f1fe99d63199056fb34dcb65d"
+        "sha256": "042fb52de778d206c7284be55785fa273f28e530e28bbf7502ae313a7793d79d"
       }
     },
     "runtime_inputs": {
@@ -47,10 +47,10 @@
         {
           "member": "runtime/src/main.c",
           "exists": true,
-          "bytes": 87870,
-          "sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a",
-          "manifest_bytes": 87870,
-          "manifest_sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a"
+          "bytes": 88119,
+          "sha256": "457bad41ec7d39df3facd9cbfd999039120c1df2cb1b10f9f68171bf8c96f89e",
+          "manifest_bytes": 88119,
+          "manifest_sha256": "457bad41ec7d39df3facd9cbfd999039120c1df2cb1b10f9f68171bf8c96f89e"
         },
         {
           "member": "runtime/src/game_types.h",
@@ -175,9 +175,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "3c3e3490e2a6c9c22fce567da70472c3153a5f882c0a43bd6b0ca1096a0f7ddf",
+        "expected_sha256": "0d19fa4e2cbfa6ad60ff7fb91f443410aa20d0c997314968f1d1d3b7877e425b",
         "exists": true,
-        "sha256": "3c3e3490e2a6c9c22fce567da70472c3153a5f882c0a43bd6b0ca1096a0f7ddf"
+        "sha256": "0d19fa4e2cbfa6ad60ff7fb91f443410aa20d0c997314968f1d1d3b7877e425b"
       },
       "packaged_source_count": 2,
       "backgrounds": {
@@ -263,8 +263,8 @@
     "rom": {
       "member": "rom/pocket-harbor.wsc",
       "bytes": 8388608,
-      "sha256": "079293d7dbba5d9d42085141f0c9323e5e11added72be0d8bec224195a3efeb3",
-      "md5": "0xbbdd43e4df39e7901e91c1035bf838e4"
+      "sha256": "c315831a2687c2315cf72cbbb6a053cbad6e2080e92bf863ab07a480314c1420",
+      "md5": "0xd61e706c3c5f81a3a0aa605fa141618b"
     },
     "review_sheets_report": {
       "present": true,
@@ -346,7 +346,7 @@
       "member": "rom/pocket-harbor.wsc",
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/runtime-local/pocket-harbor.wsc",
       "bytes": 8388608,
-      "sha256": "079293d7dbba5d9d42085141f0c9323e5e11added72be0d8bec224195a3efeb3"
+      "sha256": "c315831a2687c2315cf72cbbb6a053cbad6e2080e92bf863ab07a480314c1420"
     },
     "manifest_artifacts": {
       "project": {
@@ -360,9 +360,9 @@
         "present": true,
         "member": "rom/pocket-harbor.wsc",
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/runtime-local/pocket-harbor.wsc",
-        "sha256": "079293d7dbba5d9d42085141f0c9323e5e11added72be0d8bec224195a3efeb3",
-        "md5": "0xbbdd43e4df39e7901e91c1035bf838e4",
-        "checksum": "0x6d04"
+        "sha256": "c315831a2687c2315cf72cbbb6a053cbad6e2080e92bf863ab07a480314c1420",
+        "md5": "0xd61e706c3c5f81a3a0aa605fa141618b",
+        "checksum": "0x4968"
       }
     },
     "release_summary": {

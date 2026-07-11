@@ -11,7 +11,8 @@
       "required_moods": [
         "worried",
         "resolved",
-        "smile"
+        "smile",
+        "action"
       ]
     },
     "lune": {
@@ -24,7 +25,8 @@
       "required_moods": [
         "alert",
         "warm",
-        "resolved"
+        "resolved",
+        "radio"
       ]
     }
   },
@@ -36,6 +38,9 @@
     "allowed_positions": [
       "left",
       "right"
+    ],
+    "non_portrait_backgrounds": [
+      "bg_title_night"
     ],
     "forbid_center": true
   },
@@ -61,7 +66,7 @@
       "path": "expression_audition_sheet.png",
       "size": [
         900,
-        1408
+        1748
       ]
     }
   }

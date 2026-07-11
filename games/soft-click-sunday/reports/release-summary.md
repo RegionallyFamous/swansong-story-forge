@@ -2,9 +2,9 @@
 
 - Slug: `soft-click-sunday`
 - ROM: `soft-click-sunday.wsc`
-- ROM SHA-256: `dc95468ac60f88b33d4728ea6e980e05e3c724b509551e505616ccb73005ec07`
+- ROM SHA-256: `f249ea33762f178a3bbca59b0fe302ffed23f96afd505473058fb13baaa3f7d3`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0xca78` / `0xca78`
+- Recorded/real checksum: `0xa8be` / `0xa8be`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
 

@@ -2,13 +2,13 @@
   "schema_version": 1,
   "ok": true,
   "ready_for_small_light_novel": true,
-  "generated_at_utc": "2026-07-10T21:41:01.283964+00:00",
+  "generated_at_utc": "2026-07-11T00:42:30.536964+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
     "project": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json",
-      "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
+      "sha256": "ae104267326e1ebbf3153475f8061e17faa2319816022c42616d4ec5669e5a79"
     },
     "asset_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice",
     "thresholds": {
@@ -34,22 +34,26 @@
       "choice_label_count": 20,
       "branch_count": 4,
       "end_count": 1,
-      "background_asset_count": 4,
-      "character_asset_count": 24,
+      "background_asset_count": 8,
+      "character_asset_count": 30,
       "backgrounds_used": {
-        "bg_deck_night": 9,
-        "bg_cabin_radio": 12,
-        "bg_lighthouse_dawn": 14
+        "bg_deck_night": 7,
+        "bg_radio_closeup": 5,
+        "bg_cabin_radio": 4,
+        "bg_lighthouse_dawn": 4,
+        "bg_beacon_lens": 6,
+        "bg_hatch_key": 4,
+        "bg_sunrise_deck": 5
       },
-      "backgrounds_used_count": 3,
+      "backgrounds_used_count": 7,
       "speakers": {
         "Mira": 16,
         "Lune": 19
       },
       "speaker_count": 2,
       "positions": {
-        "right": 21,
-        "left": 14
+        "right": 19,
+        "left": 16
       },
       "staged_scene_count": 35,
       "animated_scene_count": 35,
@@ -62,23 +66,27 @@
       "expression_bodies_by_character": {
         "lune": [
           "lune_alert",
+          "lune_radio",
           "lune_resolved",
           "lune_warm"
         ],
         "mira": [
+          "mira_action",
           "mira_resolved",
           "mira_smile",
           "mira_worried"
         ]
       },
-      "expression_body_count_total": 6,
+      "expression_body_count_total": 8,
       "moods_by_character": {
         "lune": [
           "alert",
+          "radio",
           "resolved",
           "warm"
         ],
         "mira": [
+          "action",
           "resolved",
           "smile",
           "worried"
@@ -129,33 +137,42 @@
       "start_node_exists": true
     },
     "source_evidence": {
-      "source_png_count": 20,
-      "audition_approval_count": 4,
+      "source_png_count": 27,
+      "audition_approval_count": 6,
       "source_pngs": [
+        "beacon_lens_source_v1.png",
         "cabin_imagegen_source.png",
         "cabin_imagegen_source_v2.png",
         "deck_imagegen_source.png",
         "deck_imagegen_source_v2.png",
+        "hatch_key_source_v1.png",
         "latest_imagegen_contact.png",
         "lighthouse_imagegen_source.png",
         "lighthouse_imagegen_source_v2.png",
         "lune_expression_sheet_source_v5.png",
         "lune_imagegen_source.png",
+        "lune_radio_pose_source_v1.png",
         "lune_sheet_source.png",
         "lune_sheet_source_v2.png",
         "lune_sheet_source_v3.png",
         "lune_sheet_source_v4.png",
+        "mira_action_pose_source_v1.png",
         "mira_expression_sheet_source_v5.png",
         "mira_expression_sheet_source_v6.png",
         "mira_imagegen_source.png",
         "mira_sheet_source.png",
         "mira_sheet_source_v2.png",
         "mira_sheet_source_v3.png",
-        "mira_sheet_source_v4.png"
+        "mira_sheet_source_v4.png",
+        "radio_signal_source_v1.png",
+        "sunrise_deck_source_v1.png",
+        "title_signal_source_v3.png"
       ],
       "audition_approvals": [
         "lune_base_approval.json",
         "lune_expression_approval.json",
+        "lune_radio_pose_approval.json",
+        "mira_action_pose_approval.json",
         "mira_base_approval.json",
         "mira_expression_approval.json"
       ]
@@ -166,30 +183,30 @@
         "exists": true,
         "size": [
           1000,
-          2000
+          2788
         ],
-        "bytes": 137818,
-        "sha256": "3d112790f0f93901aa03981573afae92e1fb0e12b600defe1e1b6419df94a85e"
+        "bytes": 260713,
+        "sha256": "47f6b144f196fd048d9f5ceff3c4b094695e6acec57215cf19c8af9efe0e8e46"
       },
       "expression_audition_sheet": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/expression_audition_sheet.png",
         "exists": true,
         "size": [
           900,
-          1408
+          1748
         ],
-        "bytes": 87559,
-        "sha256": "bb89ef230548907e4c1f32b902dce6e4672571c92f243c2c9db408f7b9892242"
+        "bytes": 109799,
+        "sha256": "5e2fda27a1291b956e2814e630cd02b332ca1e1a197fa2df78d52322094617f8"
       },
       "scene_preview_sheet": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/scene_preview_sheet.png",
         "exists": true,
         "size": [
           472,
-          966
+          1920
         ],
-        "bytes": 70275,
-        "sha256": "8bfabd0248a0b0043fa72101d07e33e00429495f64e595ea1140019b715114f4"
+        "bytes": 144921,
+        "sha256": "111da417dcf6dbc72222f0f0e099bdf6c663a335bc86bc5402f19f75664f3e32"
       },
       "storyboard_sheet": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/storyboard_sheet.png",
@@ -198,8 +215,8 @@
           934,
           5770
         ],
-        "bytes": 731765,
-        "sha256": "459ea8ce7eecfee878649e2b479ddddba1b25a1d519020b4f92bd157b63afe77"
+        "bytes": 816983,
+        "sha256": "cf31b10e63419b7b08396674516139fa20c02c15f5681048bf9b304a78581752"
       },
       "font_proof_sheet": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/font-proof-sheet.png",
@@ -223,17 +240,17 @@
       }
     },
     "visual_margins": {
-      "minimum_sprite_bg_luma_delta": 55.19,
+      "minimum_sprite_bg_luma_delta": 51.2,
       "maximum_background_detail_under_sprite": 58.73,
       "position_balance": {
         "staged_scene_count": 35,
         "counts": {
-          "right": 21,
-          "left": 14
+          "right": 19,
+          "left": 16
         },
         "shares": {
-          "left": 0.4,
-          "right": 0.6
+          "left": 0.457,
+          "right": 0.543
         },
         "longest_staging_streak": {
           "position": "right",
@@ -249,17 +266,17 @@
         "staging_streaks": [
           {
             "position": "right",
-            "count": 3,
+            "count": 2,
             "scene_ids": [
               "opening_watch",
-              "deck_open",
-              "lune_enters"
+              "deck_open"
             ]
           },
           {
             "position": "left",
-            "count": 2,
+            "count": 3,
             "scene_ids": [
+              "lune_enters",
               "radio_tune",
               "locker"
             ]
@@ -337,16 +354,16 @@
           },
           {
             "position": "left",
-            "count": 1,
+            "count": 2,
             "scene_ids": [
-              "hatch_room_wakes"
+              "hatch_room_wakes",
+              "lune_reply"
             ]
           },
           {
             "position": "right",
-            "count": 5,
+            "count": 4,
             "scene_ids": [
-              "lune_reply",
               "sunrise_wait",
               "ending_signal",
               "signal_coda",
@@ -433,19 +450,37 @@
             "id": "lune_second",
             "speaker": "Lune",
             "background": "bg_deck_night",
-            "character": "char_lune_warm_neutral",
+            "character": "char_lune_radio_neutral",
             "position": "left",
-            "mood": "warm",
-            "sprite_bg_luma_delta": 55.19
+            "mood": "radio",
+            "sprite_bg_luma_delta": 51.2
           },
           {
             "id": "lune_third",
             "speaker": "Lune",
             "background": "bg_deck_night",
-            "character": "char_lune_warm_neutral",
+            "character": "char_lune_radio_neutral",
             "position": "left",
-            "mood": "warm",
-            "sprite_bg_luma_delta": 55.19
+            "mood": "radio",
+            "sprite_bg_luma_delta": 51.2
+          },
+          {
+            "id": "lune_enters",
+            "speaker": "Lune",
+            "background": "bg_radio_closeup",
+            "character": "char_lune_radio_neutral",
+            "position": "left",
+            "mood": "radio",
+            "sprite_bg_luma_delta": 52.97
+          },
+          {
+            "id": "lune_reply",
+            "speaker": "Lune",
+            "background": "bg_radio_closeup",
+            "character": "char_lune_radio_neutral",
+            "position": "left",
+            "mood": "radio",
+            "sprite_bg_luma_delta": 52.97
           },
           {
             "id": "shared_clue",
@@ -455,46 +490,10 @@
             "position": "left",
             "mood": "warm",
             "sprite_bg_luma_delta": 55.19
-          },
-          {
-            "id": "together_coda",
-            "speaker": "Lune",
-            "background": "bg_deck_night",
-            "character": "char_lune_warm_neutral",
-            "position": "left",
-            "mood": "warm",
-            "sprite_bg_luma_delta": 55.19
-          },
-          {
-            "id": "sunrise_coda",
-            "speaker": "Mira",
-            "background": "bg_deck_night",
-            "character": "char_mira_smile_neutral",
-            "position": "left",
-            "mood": "smile",
-            "sprite_bg_luma_delta": 58.21
           }
         ],
         "busiest_sprite_lanes": [
           {
-            "id": "lune_second",
-            "speaker": "Lune",
-            "background": "bg_deck_night",
-            "character": "char_lune_warm_neutral",
-            "position": "left",
-            "mood": "warm",
-            "background_detail_under_sprite": 58.73
-          },
-          {
-            "id": "lune_third",
-            "speaker": "Lune",
-            "background": "bg_deck_night",
-            "character": "char_lune_warm_neutral",
-            "position": "left",
-            "mood": "warm",
-            "background_detail_under_sprite": 58.73
-          },
-          {
             "id": "shared_clue",
             "speaker": "Lune",
             "background": "bg_deck_night",
@@ -504,22 +503,40 @@
             "background_detail_under_sprite": 58.73
           },
           {
-            "id": "together_coda",
+            "id": "lune_second",
             "speaker": "Lune",
             "background": "bg_deck_night",
+            "character": "char_lune_radio_neutral",
+            "position": "left",
+            "mood": "radio",
+            "background_detail_under_sprite": 57.33
+          },
+          {
+            "id": "lune_third",
+            "speaker": "Lune",
+            "background": "bg_deck_night",
+            "character": "char_lune_radio_neutral",
+            "position": "left",
+            "mood": "radio",
+            "background_detail_under_sprite": 57.33
+          },
+          {
+            "id": "together_coda",
+            "speaker": "Lune",
+            "background": "bg_sunrise_deck",
             "character": "char_lune_warm_neutral",
             "position": "left",
             "mood": "warm",
-            "background_detail_under_sprite": 58.73
+            "background_detail_under_sprite": 55.22
           },
           {
             "id": "sunrise_coda",
             "speaker": "Mira",
-            "background": "bg_deck_night",
+            "background": "bg_sunrise_deck",
             "character": "char_mira_smile_neutral",
             "position": "left",
             "mood": "smile",
-            "background_detail_under_sprite": 57.73
+            "background_detail_under_sprite": 55.21
           }
         ],
         "most_text_pressure": [
@@ -560,32 +577,32 @@
       "qa": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/qa-report.json",
         "ok": true,
-        "stable_sha256": "36f86be28fc7f09779f3f5f0eda2a1c1c26e4fb696b221c5c1659882b780cfb5"
+        "stable_sha256": "544b48c972a241fb1b5d904ecc824bf932224064d1e3057f7f1d0079c51b6739"
       },
       "graphics_contract": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/graphics-contract-report.json",
         "ok": true,
-        "stable_sha256": "4254fa0cd32a8c5b8b30dd6824976239645ca5b47da422bbc2710b438776992a"
+        "stable_sha256": "67546ab66281563259e2ad0375ee268de628df7ee36c93fa28739e6eda908947"
       },
       "text_contract": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/text-contract-report.json",
         "ok": true,
-        "stable_sha256": "807450c157f22d99321dad399afa3e06e8a0701c74f19c0c4e03cf9a8a32523f"
+        "stable_sha256": "28f9552f8b303e84527484db70186273742df3b6787d43ad19d2a01846356f9e"
       },
       "visual_contract": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-contract-report.json",
         "ok": true,
-        "stable_sha256": "82e4f5e2b605fc9c07a1db138d462c009955b4fed52956c40f86bd4117f88aef"
+        "stable_sha256": "e5001391c3160eb74c04cbc236d88b740609c73244704274db7273f649c9d477"
       },
       "visual_review": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-review-report.json",
         "ok": true,
-        "stable_sha256": "a5ffb1a9753b9d4a5d6988ac2ff603f68e16e210a70a238a2cc5813e4f69daa1"
+        "stable_sha256": "191755886b37da53f80f973967a5a43cc27eef508169e7d89dcdeac35d3fdb4a"
       },
       "asset_provenance": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/asset-provenance.json",
         "ok": true,
-        "stable_sha256": "9b3febc38b021b5ee96e4eaad84c9af23c41adca7a3e07c52dcc490a2537c183"
+        "stable_sha256": "c6c3246f915462e454603d850f36a77255cbaf7f3f2f14ffa496e8b1007844a1"
       }
     },
     "notes": [

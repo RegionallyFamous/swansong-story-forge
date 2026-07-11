@@ -1,11 +1,11 @@
 {
   "ok": true,
   "errors": [],
-  "generated_at_utc": "2026-07-10T21:37:28.678493+00:00",
+  "generated_at_utc": "2026-07-11T00:10:54.356228+00:00",
   "project": {
     "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json",
-    "bytes": 352877,
-    "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
+    "bytes": 474324,
+    "sha256": "ae104267326e1ebbf3153475f8061e17faa2319816022c42616d4ec5669e5a79"
   },
   "renderer": {
     "backend": "legacy-tracker-wavetable-audition",
@@ -35,17 +35,17 @@
     {
       "id": "track_three_notes",
       "name": "Three Notes",
-      "bpm": 98,
+      "bpm": 92,
       "channels": 4,
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/audio/signal-before-dawn-slice/02-three_notes.wav",
-      "bytes": 432044,
-      "sha256": "f0a7931e3fd7415e2fbb447590c52db5d18cd49c32844659dfd35833db6c5902",
-      "duration_seconds": 9.796,
+      "bytes": 460218,
+      "sha256": "8d9048fdedcad80762ad2d488deb4eecf422357fe318fc5715c719e3defb29a7",
+      "duration_seconds": 10.435,
       "metrics": {
-        "peak_dbfs": -9.751,
-        "rms_dbfs": -17.686,
-        "near_silent_sample_share": 0.015718,
-        "max_loop_jump_linear": 0.019379
+        "peak_dbfs": -10.411,
+        "rms_dbfs": -18.67,
+        "near_silent_sample_share": 0.015512,
+        "max_loop_jump_linear": 0.011841
       }
     },
     {
@@ -87,12 +87,12 @@
       "channels": 4,
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/audio/signal-before-dawn-slice/05-blue_lens.wav",
       "bytes": 470444,
-      "sha256": "f8c308a3bb607e08cd8ec26c00bf4ee412813c29843c7850fa750902d34aa481",
+      "sha256": "c30b3602f8fb20019413cd8ce771bbf32b62311ac4b11d7d73b265672e3b247f",
       "duration_seconds": 10.667,
       "metrics": {
         "peak_dbfs": -8.587,
-        "rms_dbfs": -16.922,
-        "near_silent_sample_share": 0.011994,
+        "rms_dbfs": -16.915,
+        "near_silent_sample_share": 0.010867,
         "max_loop_jump_linear": 0.0
       }
     },

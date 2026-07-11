@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-10T19:17:38.859830+00:00",
+  "generated_at_utc": "2026-07-11T00:40:05.048280+00:00",
   "errors": [],
   "facts": {
     "slug": "mono-cart-morning",
@@ -72,51 +72,51 @@
       "quarantined": [
         {
           "path": "src/game_data.h",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/runtime-stale/20260710T191733156045Z/src/game_data.h",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/runtime-stale/20260711T003959346495Z/src/game_data.h",
           "kind": "file"
         },
         {
           "path": "src/game_data.c",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/runtime-stale/20260710T191733156045Z/src/game_data.c",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/runtime-stale/20260711T003959346495Z/src/game_data.c",
           "kind": "file"
         },
         {
           "path": "mono-cart-morning.wsc",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/runtime-stale/20260710T191733156045Z/mono-cart-morning.wsc",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/runtime-stale/20260711T003959346495Z/mono-cart-morning.wsc",
           "kind": "file"
         },
         {
           "path": "build/mono-cart-morning/src/main.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/runtime-stale/20260710T191733156045Z/build/mono-cart-morning/src/main.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/runtime-stale/20260711T003959346495Z/build/mono-cart-morning/src/main.o",
           "kind": "file"
         },
         {
           "path": "build/mono-cart-morning/src/main.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/runtime-stale/20260710T191733156045Z/build/mono-cart-morning/src/main.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/runtime-stale/20260711T003959346495Z/build/mono-cart-morning/src/main.d",
           "kind": "file"
         },
         {
           "path": "build/mono-cart-morning/src/game_data.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/runtime-stale/20260710T191733156045Z/build/mono-cart-morning/src/game_data.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/runtime-stale/20260711T003959346495Z/build/mono-cart-morning/src/game_data.o",
           "kind": "file"
         },
         {
           "path": "build/mono-cart-morning/src/game_data.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/runtime-stale/20260710T191733156045Z/build/mono-cart-morning/src/game_data.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/runtime-stale/20260711T003959346495Z/build/mono-cart-morning/src/game_data.d",
           "kind": "file"
         },
         {
           "path": "build/mono-cart-morning/mono-cart-morning_stage1.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/runtime-stale/20260710T191733156045Z/build/mono-cart-morning/mono-cart-morning_stage1.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/runtime-stale/20260711T003959346495Z/build/mono-cart-morning/mono-cart-morning_stage1.elf",
           "kind": "file"
         },
         {
           "path": "build/mono-cart-morning/mono-cart-morning.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/runtime-stale/20260710T191733156045Z/build/mono-cart-morning/mono-cart-morning.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/runtime-stale/20260711T003959346495Z/build/mono-cart-morning/mono-cart-morning.elf",
           "kind": "file"
         }
       ],
-      "quarantine_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/runtime-stale/20260710T191733156045Z"
+      "quarantine_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/runtime-stale/20260711T003959346495Z"
     },
     "runtime_source": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
     "asset_builder": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/build_mono_cart_morning.py",
@@ -124,27 +124,27 @@
     "rom": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
       "bytes": 8388608,
-      "sha256": "30d54d816521fe7738e37ce5c3f7e8e9b40ef44e357373136acb606b7e1a253d"
+      "sha256": "fa2107c30b7a9b8108a951e93aa5c5a9c21c22c5e9c331672cf7b71dc9e85ee3"
     },
     "smoke_report": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/emulator-smoke-report.json",
       "bytes": 1187,
-      "sha256": "74dd7561e19f4f10eb3048ad72706b52d13cb9344ced2332f47260e3357f06ad"
+      "sha256": "de9f843573965b88e37d8475615343ad58c31dcc544f7293806ec85ef9c6801d"
     },
     "readiness_report": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/game-readiness-report.json",
       "bytes": 18756,
-      "sha256": "c5649f41e919e268a8400b759e158b0922b9e903bf8e5102350acb5fdd03e43f"
+      "sha256": "93aa1fad1e5fb6031acaf1e98ead7effea51a5bb2eea083fab066ee88d8d7544"
     },
     "graphics_contract_report": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/graphics-contract-report.json",
       "bytes": 32173,
-      "sha256": "8ecd718174772499a62cde98ddfaa6d140c9cf1ae5e8b324bebf541b2119954c"
+      "sha256": "118ea4461ac9c339cf945514ba0f8c88c412c0a1fb536d8d73f4f64901a950a8"
     },
     "audit_report": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/game-audit-report.json",
       "bytes": 2985,
-      "sha256": "b68e0608e91ed3415d8d0bb51f4cd83963dc75fdc0bd443b8386c08825f10762"
+      "sha256": "97e861c7317789c0afe381a2a5a8605b02419335c52c455fed306e2c06fd4d44"
     },
     "commands": [
       {
@@ -241,7 +241,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/mono-cart-morning/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/mono-cart-morning/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/mono-cart-morning/mono-cart-morning_stage1.elf build/mono-cart-morning/src/main.o build/mono-cart-morning/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o mono-cart-morning.wsc --output-elf build/mono-cart-morning/mono-cart-morning.elf build/mono-cart-morning/mono-cart-morning_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 14:17 mono-cart-morning.wsc"
+        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/mono-cart-morning/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/mono-cart-morning/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/mono-cart-morning/mono-cart-morning_stage1.elf build/mono-cart-morning/src/main.o build/mono-cart-morning/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o mono-cart-morning.wsc --output-elf build/mono-cart-morning/mono-cart-morning.elf build/mono-cart-morning/mono-cart-morning_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 19:39 mono-cart-morning.wsc"
       },
       {
         "name": "smoke",
@@ -254,7 +254,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning",
         "returncode": 0,
-        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x349f\nVisual verification not performed; no emulator screenshot proof was bound"
+        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x100c\nVisual verification not performed; no emulator screenshot proof was bound"
       },
       {
         "name": "audit",

@@ -22,6 +22,7 @@ from make_signal_before_dawn_slice import (
     file_sha256,
     image_pixels,
     imagegen_image_to_sprite,
+    offset_sprite,
     save_png,
     source_non_key_ratio,
 )
@@ -113,6 +114,8 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument("--out", required=True, type=Path, help="Output PNG audition sheet path.")
     parser.add_argument("--scale", type=int, default=4, help="Nearest-neighbor display scale. Default: 4.")
+    parser.add_argument("--offset-x", type=int, default=0, help="Horizontal runtime sprite offset. Default: 0.")
+    parser.add_argument("--offset-y", type=int, default=0, help="Vertical runtime sprite offset. Default: 0.")
     parser.add_argument("--report-json", type=Path, help="Optional JSON report path with delta metrics.")
     parser.add_argument(
         "--max-visible-colors",
@@ -306,7 +309,12 @@ def source_cell_box(sheet: Image.Image, frame_index: int, frame_count: int) -> t
     return (left, 0, right, sheet.height)
 
 
-def make_expression_auditions(sources: list[SourceSpec], labels: list[str], character: str) -> list[FrameAudition]:
+def make_expression_auditions(
+    sources: list[SourceSpec],
+    labels: list[str],
+    character: str,
+    offset: tuple[int, int],
+) -> list[FrameAudition]:
     auditions: list[FrameAudition] = []
     character_hint = None if character == "generic" else character
 
@@ -315,7 +323,7 @@ def make_expression_auditions(sources: list[SourceSpec], labels: list[str], char
         for index, frame_label in enumerate(labels):
             box = source_cell_box(sheet, index, len(labels))
             cell = sheet.crop(box)
-            neutral = imagegen_image_to_sprite(cell)
+            neutral = offset_sprite(imagegen_image_to_sprite(cell), offset)
             talk = derive_character_frame(neutral, "talk", character_hint)
             blink = derive_character_frame(neutral, "blink", character_hint)
             auditions.append(
@@ -335,7 +343,11 @@ def make_expression_auditions(sources: list[SourceSpec], labels: list[str], char
     return auditions
 
 
-def make_animation_auditions(sources: list[SourceSpec], labels: list[str]) -> list[FrameAudition]:
+def make_animation_auditions(
+    sources: list[SourceSpec],
+    labels: list[str],
+    offset: tuple[int, int],
+) -> list[FrameAudition]:
     if len(labels) != 3:
         raise SystemExit("--sheet-kind animation requires exactly three labels: neutral,talk,blink")
     auditions: list[FrameAudition] = []
@@ -343,7 +355,7 @@ def make_animation_auditions(sources: list[SourceSpec], labels: list[str]) -> li
         sheet = Image.open(source.path).convert("RGBA")
         boxes = [source_cell_box(sheet, index, len(labels)) for index in range(3)]
         cells = [sheet.crop(box) for box in boxes]
-        neutral, talk, blink = [imagegen_image_to_sprite(cell) for cell in cells]
+        neutral, talk, blink = [offset_sprite(imagegen_image_to_sprite(cell), offset) for cell in cells]
         auditions.append(
             FrameAudition(
                 source_label=source.label,
@@ -361,7 +373,12 @@ def make_animation_auditions(sources: list[SourceSpec], labels: list[str]) -> li
     return auditions
 
 
-def make_base_auditions(sources: list[SourceSpec], labels: list[str], character: str) -> list[FrameAudition]:
+def make_base_auditions(
+    sources: list[SourceSpec],
+    labels: list[str],
+    character: str,
+    offset: tuple[int, int],
+) -> list[FrameAudition]:
     if len(labels) != 3:
         raise SystemExit("--sheet-kind base requires exactly three labels: neutral,talk,blink")
     auditions: list[FrameAudition] = []
@@ -370,7 +387,7 @@ def make_base_auditions(sources: list[SourceSpec], labels: list[str], character:
         sheet = Image.open(source.path).convert("RGBA")
         box = source_cell_box(sheet, 0, len(labels))
         cell = sheet.crop(box)
-        neutral = imagegen_image_to_sprite(cell)
+        neutral = offset_sprite(imagegen_image_to_sprite(cell), offset)
         talk = derive_character_frame(neutral, "talk", character_hint)
         blink = derive_character_frame(neutral, "blink", character_hint)
         auditions.append(
@@ -395,12 +412,13 @@ def make_auditions(
     labels: list[str],
     character: str,
     sheet_kind: str,
+    offset: tuple[int, int],
 ) -> list[FrameAudition]:
     if sheet_kind == "base":
-        return make_base_auditions(sources, labels, character)
+        return make_base_auditions(sources, labels, character, offset)
     if sheet_kind == "animation":
-        return make_animation_auditions(sources, labels)
-    return make_expression_auditions(sources, labels, character)
+        return make_animation_auditions(sources, labels, offset)
+    return make_expression_auditions(sources, labels, character, offset)
 
 
 def scaled(img: Image.Image, scale: int) -> Image.Image:
@@ -1017,6 +1035,7 @@ def write_report(
         "schema_version": 1,
         "character": args.character,
         "sheet_kind": args.sheet_kind,
+        "sprite_offset": [args.offset_x, args.offset_y],
         "labels": labels,
         "scale": args.scale,
         "out": str(args.out.resolve()),
@@ -1043,7 +1062,13 @@ def main() -> None:
         raise SystemExit("--scale must be 1 or greater")
 
     sources = [parse_source(raw) for raw in args.source]
-    auditions = make_auditions(sources, labels, args.character, args.sheet_kind)
+    auditions = make_auditions(
+        sources,
+        labels,
+        args.character,
+        args.sheet_kind,
+        (args.offset_x, args.offset_y),
+    )
     frame_reports = [frame_report(audition) for audition in auditions]
     quality_summary = attach_quality(frame_reports, quality_thresholds(args))
     draw_contact_sheet(auditions, frame_reports, args.out, args.scale)

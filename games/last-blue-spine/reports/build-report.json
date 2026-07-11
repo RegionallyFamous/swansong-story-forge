@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-10T19:17:32.030118+00:00",
+  "generated_at_utc": "2026-07-11T00:39:58.093104+00:00",
   "errors": [],
   "facts": {
     "slug": "last-blue-spine",
@@ -72,51 +72,51 @@
       "quarantined": [
         {
           "path": "src/game_data.h",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/runtime-stale/20260710T191726341365Z/src/game_data.h",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/runtime-stale/20260711T003952378581Z/src/game_data.h",
           "kind": "file"
         },
         {
           "path": "src/game_data.c",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/runtime-stale/20260710T191726341365Z/src/game_data.c",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/runtime-stale/20260711T003952378581Z/src/game_data.c",
           "kind": "file"
         },
         {
           "path": "last-blue-spine.wsc",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/runtime-stale/20260710T191726341365Z/last-blue-spine.wsc",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/runtime-stale/20260711T003952378581Z/last-blue-spine.wsc",
           "kind": "file"
         },
         {
           "path": "build/last-blue-spine/src/main.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/runtime-stale/20260710T191726341365Z/build/last-blue-spine/src/main.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/runtime-stale/20260711T003952378581Z/build/last-blue-spine/src/main.o",
           "kind": "file"
         },
         {
           "path": "build/last-blue-spine/src/main.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/runtime-stale/20260710T191726341365Z/build/last-blue-spine/src/main.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/runtime-stale/20260711T003952378581Z/build/last-blue-spine/src/main.d",
           "kind": "file"
         },
         {
           "path": "build/last-blue-spine/src/game_data.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/runtime-stale/20260710T191726341365Z/build/last-blue-spine/src/game_data.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/runtime-stale/20260711T003952378581Z/build/last-blue-spine/src/game_data.o",
           "kind": "file"
         },
         {
           "path": "build/last-blue-spine/src/game_data.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/runtime-stale/20260710T191726341365Z/build/last-blue-spine/src/game_data.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/runtime-stale/20260711T003952378581Z/build/last-blue-spine/src/game_data.d",
           "kind": "file"
         },
         {
           "path": "build/last-blue-spine/last-blue-spine_stage1.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/runtime-stale/20260710T191726341365Z/build/last-blue-spine/last-blue-spine_stage1.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/runtime-stale/20260711T003952378581Z/build/last-blue-spine/last-blue-spine_stage1.elf",
           "kind": "file"
         },
         {
           "path": "build/last-blue-spine/last-blue-spine.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/runtime-stale/20260710T191726341365Z/build/last-blue-spine/last-blue-spine.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/runtime-stale/20260711T003952378581Z/build/last-blue-spine/last-blue-spine.elf",
           "kind": "file"
         }
       ],
-      "quarantine_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/runtime-stale/20260710T191726341365Z"
+      "quarantine_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/runtime-stale/20260711T003952378581Z"
     },
     "runtime_source": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
     "asset_builder": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/build_last_blue_spine.py",
@@ -124,27 +124,27 @@
     "rom": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local/last-blue-spine.wsc",
       "bytes": 8388608,
-      "sha256": "18fbc53916e3a2885f6593e187b215743d743c9e20634f9474bc4540fe048c4a"
+      "sha256": "22ffba49125c5883a12f6cf0e1ecf1ac0d4c8feabdaece8f8ef1226725c24c9d"
     },
     "smoke_report": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/emulator-smoke-report.json",
       "bytes": 1183,
-      "sha256": "d42504b8a3905de4c97520d053d8d9b91a55613004afa03d9c30d78095108c21"
+      "sha256": "490e76f8bc3d4ecd185c44962a71c4f81874405534be3047aea90b39bc425383"
     },
     "readiness_report": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/game-readiness-report.json",
       "bytes": 18365,
-      "sha256": "2e92743f2759cde6e8217fa2782cc6c8ef1c968903a60b42fcc68c6c617689bb"
+      "sha256": "a54d8ff3b64de1b1308781086a9f5ef479e91b40c857b1647fd6675b29cdea42"
     },
     "graphics_contract_report": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/graphics-contract-report.json",
       "bytes": 27647,
-      "sha256": "8c31dfb29481dbd1824a657219c7d630aedd544ac278f4c8cfc04dcefcf5ddcb"
+      "sha256": "f450345eacbc70910347cd210f9d41acaded62ee8d194eb492c27fe144d9f30a"
     },
     "audit_report": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/game-audit-report.json",
       "bytes": 2946,
-      "sha256": "6d6749ca4b370ed6adbabf96642572c09bfe3b51613042c728ef50e1a7ae9ace"
+      "sha256": "8bc775b7c671247d6412075b69e7fb55d3a2c36bb3c3e37781ffa59aac9887d3"
     },
     "commands": [
       {
@@ -241,7 +241,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/last-blue-spine/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/last-blue-spine/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/last-blue-spine/last-blue-spine_stage1.elf build/last-blue-spine/src/main.o build/last-blue-spine/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o last-blue-spine.wsc --output-elf build/last-blue-spine/last-blue-spine.elf build/last-blue-spine/last-blue-spine_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 14:17 last-blue-spine.wsc"
+        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/last-blue-spine/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/last-blue-spine/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/last-blue-spine/last-blue-spine_stage1.elf build/last-blue-spine/src/main.o build/last-blue-spine/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o last-blue-spine.wsc --output-elf build/last-blue-spine/last-blue-spine.elf build/last-blue-spine/last-blue-spine_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 19:39 last-blue-spine.wsc"
       },
       {
         "name": "smoke",
@@ -254,7 +254,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine",
         "returncode": 0,
-        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xca1e\nVisual verification not performed; no emulator screenshot proof was bound"
+        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x8cbe\nVisual verification not performed; no emulator screenshot proof was bound"
       },
       {
         "name": "audit",

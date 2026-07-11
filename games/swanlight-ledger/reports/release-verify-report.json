@@ -4,28 +4,28 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T203523Z-9b210f01fc6b.zip",
-      "bytes": 41182120,
-      "sha256": "564dc0a925226c8c7b3e087ddc64b3226bd3b436cd5f314832c691fda7b17815"
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T004035Z-8e1837b138cf.zip",
+      "bytes": 41180055,
+      "sha256": "6f5d949189a9ebf0fe4771635389262e0a6803f1bd8781384ff382719e0766ab"
     },
-    "entries": 74,
-    "members": 74,
+    "entries": 73,
+    "members": 73,
     "duplicate_members": [],
     "unsafe_members": [],
     "manifest": {
       "schema_version": 1,
       "slug": "swanlight-ledger",
       "title": "Swanlight Ledger",
-      "files": 73,
+      "files": 72,
       "runtime_inputs": 6,
-      "emulator_screenshot": true
+      "emulator_screenshot": false
     },
     "package_sources": {
       "readme": {
         "member": "docs/README.md",
         "exists": true,
-        "bytes": 2269,
-        "sha256": "fe5f5dcea0c68bb70944422851512587caec6d0ccf354b6d6bcd6ef2f75f1700"
+        "bytes": 2457,
+        "sha256": "0a9c1597256074d5abb754dde3613b4d9e451981e414d345deb44cd8abfa4aa5"
       },
       "asset_builder": {
         "member": "source/build_swanlight_ledger.py",
@@ -37,7 +37,7 @@
         "member": "reports/swanlight-ledger-qa-report.json",
         "exists": true,
         "bytes": 7445,
-        "sha256": "56e14161dfb603bae81857f2cd404725bf189f6fa8a900db52e3a8b9c6c8a573"
+        "sha256": "639f714308438b9acd01bd443461630d267b33da40caf35949427bd68a1053bd"
       }
     },
     "runtime_inputs": {
@@ -47,10 +47,10 @@
         {
           "member": "runtime/src/main.c",
           "exists": true,
-          "bytes": 87870,
-          "sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a",
-          "manifest_bytes": 87870,
-          "manifest_sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a"
+          "bytes": 88119,
+          "sha256": "457bad41ec7d39df3facd9cbfd999039120c1df2cb1b10f9f68171bf8c96f89e",
+          "manifest_bytes": 88119,
+          "manifest_sha256": "457bad41ec7d39df3facd9cbfd999039120c1df2cb1b10f9f68171bf8c96f89e"
         },
         {
           "member": "runtime/src/game_types.h",
@@ -100,7 +100,7 @@
     },
     "current_workspace": {
       "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger",
-      "checked": 73,
+      "checked": 72,
       "missing": [],
       "mismatches": [],
       "stable_report_diffs": [],
@@ -130,24 +130,12 @@
       "visual": {
         "performed": false,
         "passed": null,
-        "status": "screenshot-proof-bound",
+        "status": "not-performed",
         "pixels_observed": false,
-        "proof_bound": true,
-        "screenshot": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/emulator-scene-proof-v3.png",
-          "bytes": 9196,
-          "sha256": "5c103935bcc21e7819a5d34f81f6e1ab2b5d44eb16eb5829273c5a69895bc2d8",
-          "media_type": "image/png"
-        }
+        "proof_bound": false,
+        "screenshot": null
       },
-      "proof_bound": true,
-      "screenshot_member": "evidence/emulator-screenshot.png",
-      "screenshot": {
-        "path": "evidence/emulator-screenshot.png",
-        "bytes": 9196,
-        "sha256": "5c103935bcc21e7819a5d34f81f6e1ab2b5d44eb16eb5829273c5a69895bc2d8",
-        "media_type": "image/png"
-      }
+      "proof_bound": false
     },
     "readiness_assets": {
       "contact_sheet": {
@@ -337,9 +325,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "7512359f40ad6ff4824cae6901d1f1009626a863014a1df7a48f5f7dbdd4ccd8",
+        "expected_sha256": "30f33957dd1050a6b1d109f53f5c96da67cb941973f5c06acba5bad5f22a8e89",
         "exists": true,
-        "sha256": "7512359f40ad6ff4824cae6901d1f1009626a863014a1df7a48f5f7dbdd4ccd8"
+        "sha256": "30f33957dd1050a6b1d109f53f5c96da67cb941973f5c06acba5bad5f22a8e89"
       },
       "packaged_source_count": 27,
       "backgrounds": {
@@ -521,8 +509,8 @@
     "rom": {
       "member": "rom/swanlight-ledger.wsc",
       "bytes": 8388608,
-      "sha256": "9b210f01fc6b8e38b162f5915d951206df4176749c71b22200369f83993edeb5",
-      "md5": "0xdee28e9dedb759cad9a0847b50b06de5"
+      "sha256": "8e1837b138cf102a8bb8275a082438a9e3afb2504d2967b815eb0c5e4c3398c6",
+      "md5": "0xe819e30d6affa3a365d335791ef1abc0"
     },
     "review_sheets_report": {
       "present": true,
@@ -605,7 +593,7 @@
       "member": "rom/swanlight-ledger.wsc",
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local/swanlight-ledger.wsc",
       "bytes": 8388608,
-      "sha256": "9b210f01fc6b8e38b162f5915d951206df4176749c71b22200369f83993edeb5"
+      "sha256": "8e1837b138cf102a8bb8275a082438a9e3afb2504d2967b815eb0c5e4c3398c6"
     },
     "manifest_artifacts": {
       "project": {
@@ -619,9 +607,9 @@
         "present": true,
         "member": "rom/swanlight-ledger.wsc",
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local/swanlight-ledger.wsc",
-        "sha256": "9b210f01fc6b8e38b162f5915d951206df4176749c71b22200369f83993edeb5",
-        "md5": "0xdee28e9dedb759cad9a0847b50b06de5",
-        "checksum": "0xd180"
+        "sha256": "8e1837b138cf102a8bb8275a082438a9e3afb2504d2967b815eb0c5e4c3398c6",
+        "md5": "0xe819e30d6affa3a365d335791ef1abc0",
+        "checksum": "0xdd69"
       }
     },
     "release_summary": {

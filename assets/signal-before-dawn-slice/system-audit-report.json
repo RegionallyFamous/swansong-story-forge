@@ -4,15 +4,15 @@
   "warnings": [],
   "facts": {
     "project": {
-      "bytes": 352877,
-      "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
+      "bytes": 474324,
+      "sha256": "ae104267326e1ebbf3153475f8061e17faa2319816022c42616d4ec5669e5a79"
     },
     "build_mode": "full",
     "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
     "rom": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn-slice.wsc",
       "size_bytes": 8388608,
-      "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7"
+      "sha256": "773bc348619b760b6b782fb524191b35e2673a30465a9c3d2da3f38cd8fa7154"
     },
     "generated_header_counts": {
       "NUM_NODES": 46,
@@ -21,10 +21,10 @@
       "NUM_CYG_SFX": 0,
       "NUM_TRACKS": 8,
       "NUM_SFX": 8,
-      "NUM_BG_ASSETS": 4,
+      "NUM_BG_ASSETS": 8,
       "NUM_FG_ASSETS": 0,
       "NUM_FG_ANIM_PATCHES": 1,
-      "NUM_CHAR_ASSETS": 24
+      "NUM_CHAR_ASSETS": 30
     },
     "toolchain": {
       "wonderful_toolchain": "/opt/wonderful",
@@ -35,33 +35,33 @@
       "mednafen_version": "1.32.1",
       "module": "wswan(WonderSwan)",
       "rom_size_reported": "8192KiB",
-      "rom_md5": "0x478b4733ef200a764f657429543a5cd3",
-      "recorded_checksum": "0xc413",
-      "real_checksum": "0xc413"
+      "rom_md5": "0x925d4c18a9a8b253154a115d12682c39",
+      "recorded_checksum": "0xfec1",
+      "real_checksum": "0xfec1"
     },
     "contact_sheet": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/contact_sheet.png",
       "width": 1000,
-      "height": 2000,
-      "sha256": "3d112790f0f93901aa03981573afae92e1fb0e12b600defe1e1b6419df94a85e"
+      "height": 2788,
+      "sha256": "47f6b144f196fd048d9f5ceff3c4b094695e6acec57215cf19c8af9efe0e8e46"
     },
     "expression_audition_sheet": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/expression_audition_sheet.png",
       "width": 900,
-      "height": 1408,
-      "sha256": "bb89ef230548907e4c1f32b902dce6e4672571c92f243c2c9db408f7b9892242"
+      "height": 1748,
+      "sha256": "5e2fda27a1291b956e2814e630cd02b332ca1e1a197fa2df78d52322094617f8"
     },
     "scene_preview_sheet": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/scene_preview_sheet.png",
       "width": 472,
-      "height": 966,
-      "sha256": "8bfabd0248a0b0043fa72101d07e33e00429495f64e595ea1140019b715114f4"
+      "height": 1920,
+      "sha256": "111da417dcf6dbc72222f0f0e099bdf6c663a335bc86bc5402f19f75664f3e32"
     },
     "storyboard_sheet": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/storyboard_sheet.png",
       "width": 934,
       "height": 5770,
-      "sha256": "459ea8ce7eecfee878649e2b479ddddba1b25a1d519020b4f92bd157b63afe77"
+      "sha256": "cf31b10e63419b7b08396674516139fa20c02c15f5681048bf9b304a78581752"
     },
     "font_proof_sheet": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/font-proof-sheet.png",
@@ -91,14 +91,14 @@
     },
     "visual_contract_source": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-contract.json",
-      "sha256": "dd3e7d3fb535d5aa048dc85eaff764a74867bd4f2403602c6d19daa400202f3d",
+      "sha256": "ad6cd0e54887d1f12ee431f913c4ef970d90f80e22fed8f08ef666e9a80c3eea",
       "schema_version": 1
     },
     "polish": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/polish-report.json",
-      "sha256": "0a923c027fbb040cfe53a61d121ceb52b47417d46e769b0ab57471549f5769ea",
-      "backgrounds": 4,
-      "characters": 24,
+      "sha256": "62b0670ebf3a1765ac730bbc4adeaeaafa5c4b91c0961e44d70011ee460a64e4",
+      "backgrounds": 8,
+      "characters": 30,
       "constraints": {
         "screen": [
           224,
@@ -143,10 +143,10 @@
       ],
       "speaker_y_px": 96,
       "preview_scale": 2,
-      "preview_scene_count": 3,
+      "preview_scene_count": 6,
       "preview_sheet_px": [
         472,
-        966
+        1920
       ],
       "storyboard_cols": 2,
       "storyboard_scene_count": 35,

@@ -3,24 +3,24 @@
   "errors": [],
   "facts": {
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260710T214041Z-7e9e6713cb43.zip",
-      "bytes": 4056179,
-      "sha256": "f8cb819d39bd559067fd68e83c209b761d17c86b828482dacf63ad20aecddeac"
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260711T004155Z-773bc348619b.zip",
+      "bytes": 43147850,
+      "sha256": "ebbf3fe5432c1fc18acba63ef3962bcad355b2a4edd283d810ca48529ae01435"
     },
-    "entries": 73,
-    "members": 73,
+    "entries": 148,
+    "members": 148,
     "duplicate_members": [],
     "unsafe_members": [],
     "manifest": {
       "schema_version": 1,
       "title": "Signal Before Dawn: Vertical Slice",
       "build_mode": "full",
-      "files": 72,
+      "files": 147,
       "duplicate_paths": []
     },
     "current_workspace": {
       "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-      "checked": 72,
+      "checked": 147,
       "missing": [],
       "mismatches": [],
       "stable_report_diffs": [
@@ -44,14 +44,53 @@
       ],
       "unmapped": []
     },
+    "asset_provenance": {
+      "member": "reports/asset-provenance.json",
+      "runtime_assets": 38,
+      "source_assets": 27,
+      "output_hashes_verified": 38,
+      "source_hash_references_verified": 62,
+      "outputs": 38,
+      "referenced_sources": [
+        "assets/sources/beacon_lens_source_v1.png",
+        "assets/sources/cabin_imagegen_source_v2.png",
+        "assets/sources/deck_imagegen_source_v2.png",
+        "assets/sources/hatch_key_source_v1.png",
+        "assets/sources/lighthouse_imagegen_source_v2.png",
+        "assets/sources/lune_expression_sheet_source_v5.png",
+        "assets/sources/lune_radio_pose_source_v1.png",
+        "assets/sources/lune_sheet_source_v4.png",
+        "assets/sources/mira_action_pose_source_v1.png",
+        "assets/sources/mira_expression_sheet_source_v6.png",
+        "assets/sources/mira_sheet_source_v4.png",
+        "assets/sources/radio_signal_source_v1.png",
+        "assets/sources/sunrise_deck_source_v1.png",
+        "assets/sources/title_signal_source_v3.png"
+      ],
+      "unreferenced_sources": [
+        "assets/sources/cabin_imagegen_source.png",
+        "assets/sources/deck_imagegen_source.png",
+        "assets/sources/latest_imagegen_contact.png",
+        "assets/sources/lighthouse_imagegen_source.png",
+        "assets/sources/lune_imagegen_source.png",
+        "assets/sources/lune_sheet_source.png",
+        "assets/sources/lune_sheet_source_v2.png",
+        "assets/sources/lune_sheet_source_v3.png",
+        "assets/sources/mira_expression_sheet_source_v5.png",
+        "assets/sources/mira_imagegen_source.png",
+        "assets/sources/mira_sheet_source.png",
+        "assets/sources/mira_sheet_source_v2.png",
+        "assets/sources/mira_sheet_source_v3.png"
+      ]
+    },
     "rom": {
       "bytes": 8388608,
-      "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
-      "md5": "0x478b4733ef200a764f657429543a5cd3"
+      "sha256": "773bc348619b760b6b782fb524191b35e2673a30465a9c3d2da3f38cd8fa7154",
+      "md5": "0x925d4c18a9a8b253154a115d12682c39"
     },
     "project": {
-      "bytes": 352877,
-      "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
+      "bytes": 474324,
+      "sha256": "ae104267326e1ebbf3153475f8061e17faa2319816022c42616d4ec5669e5a79"
     },
     "text_contract_images": {
       "font_proof_sheet": {
@@ -74,8 +113,8 @@
       }
     },
     "visual_contract": {
-      "bytes": 1248,
-      "sha256": "dd3e7d3fb535d5aa048dc85eaff764a74867bd4f2403602c6d19daa400202f3d"
+      "bytes": 1347,
+      "sha256": "ad6cd0e54887d1f12ee431f913c4ef970d90f80e22fed8f08ef666e9a80c3eea"
     },
     "archive_only": false
   }

@@ -2,9 +2,9 @@
 
 - Slug: `backlight-bazaar`
 - ROM: `backlight-bazaar.wsc`
-- ROM SHA-256: `fe9766cddc989870b9fff7b1d3d5a278e8d3bcd18fd2a75487def3b990c97df9`
+- ROM SHA-256: `36aaacd422ce00e75ba53b3ab0d489cc17d26bd8b9a966b6bc44cf393ee1199d`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0x6868` / `0x6868`
+- Recorded/real checksum: `0x4f9d` / `0x4f9d`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
 

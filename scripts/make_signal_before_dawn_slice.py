@@ -8,6 +8,7 @@ import json
 import math
 import random
 import wave
+from collections import Counter
 from datetime import datetime
 from functools import lru_cache
 from pathlib import Path
@@ -49,10 +50,17 @@ SPRITE_SHADOW_RGB = (0, 0, 0)
 PREVIEW_SCALE = 2
 STORYBOARD_COLS = 2
 FACE_ACTING_BOX = (28, 36, 68, 72)
-EXPRESSION_AUDITION_SHEET_SIZE = (900, 1408)
+EXPRESSION_AUDITION_SHEET_SIZE = (900, 1748)
 EXPRESSION_AUDITION_ROW_H = 170
 
 BACKGROUND_POLISH = {
+    "title_night.png": {
+        "centering": (0.50, 0.50),
+        "brightness": 1.02,
+        "contrast": 1.10,
+        "color": 1.10,
+        "palette_anchors": [(102, 221, 255), (255, 187, 68), (204, 102, 85)],
+    },
     "deck_night.png": {
         "centering": (0.52, 0.50),
         "brightness": 1.05,
@@ -96,13 +104,96 @@ BACKGROUND_POLISH = {
         "textbox_rgb": (16, 18, 35),
         "textbox_alpha": 110,
     },
+    "radio_closeup.png": {
+        "centering": (0.50, 0.48),
+        "brightness": 1.04,
+        "contrast": 1.12,
+        "color": 1.12,
+        "textbox_rgb": (4, 8, 16),
+        "textbox_alpha": 118,
+        "palette_anchors": [(102, 221, 255), (255, 204, 85), (51, 102, 136)],
+        "portrait_lanes": {
+            "left": {
+                "rgb": (154, 172, 190),
+                "alpha": 82,
+                "blur_radius": 1.5,
+            },
+        },
+    },
+    "hatch_key.png": {
+        "centering": (0.50, 0.48),
+        "brightness": 1.04,
+        "contrast": 1.14,
+        "color": 1.15,
+        "textbox_rgb": (3, 8, 16),
+        "textbox_alpha": 116,
+        "palette_anchors": [(238, 187, 68), (187, 34, 51), (68, 119, 187)],
+        "portrait_lanes": {
+            "left": {
+                "rgb": (142, 158, 184),
+                "alpha": 42,
+                "blur_radius": 1.0,
+            },
+            "right": {
+                "rgb": (24, 46, 76),
+                "alpha": 20,
+                "blur_radius": 2.0,
+            },
+        },
+    },
+    "beacon_lens.png": {
+        "centering": (0.50, 0.47),
+        "brightness": 1.05,
+        "contrast": 1.14,
+        "color": 1.18,
+        "textbox_rgb": (3, 6, 18),
+        "textbox_alpha": 118,
+        "palette_anchors": [(102, 221, 255), (255, 187, 68), (221, 119, 102)],
+        "portrait_lanes": {
+            "left": {
+                "rgb": (24, 42, 72),
+                "alpha": 42,
+                "blur_radius": 3.4,
+            },
+            "right": {
+                "rgb": (102, 136, 187),
+                "alpha": 150,
+                "blur_radius": 1.5,
+            },
+        },
+    },
+    "sunrise_deck.png": {
+        "centering": (0.50, 0.47),
+        "brightness": 1.01,
+        "contrast": 1.08,
+        "color": 1.06,
+        "textbox_rgb": (12, 18, 36),
+        "textbox_alpha": 92,
+        "palette_anchors": [(255, 221, 136), (238, 153, 119), (102, 170, 238)],
+        "portrait_lanes": {
+            "left": {
+                "rgb": (68, 92, 132),
+                "alpha": 36,
+                "blur_radius": 3.3,
+            },
+            "right": {
+                "rgb": (45, 72, 116),
+                "alpha": 72,
+                "blur_radius": 1.0,
+            },
+        },
+    },
 }
 
 ACTIVE_BG_SOURCE_FILES = {
-    "title_night.png": "deck_imagegen_source_v2.png",
+    "title_night.png": "title_signal_source_v3.png",
     "deck_night.png": "deck_imagegen_source_v2.png",
     "cabin_radio.png": "cabin_imagegen_source_v2.png",
     "lighthouse_dawn.png": "lighthouse_imagegen_source_v2.png",
+    "radio_closeup.png": "radio_signal_source_v1.png",
+    "hatch_key.png": "hatch_key_source_v1.png",
+    "beacon_lens.png": "beacon_lens_source_v1.png",
+    "sunrise_deck.png": "sunrise_deck_source_v1.png",
 }
 ACTIVE_CHARACTER_SHEET_FILES = {
     "mira": "mira_sheet_source_v4.png",
@@ -111,6 +202,19 @@ ACTIVE_CHARACTER_SHEET_FILES = {
 ACTIVE_EXPRESSION_SHEET_FILES = {
     "mira": "mira_expression_sheet_source_v6.png",
     "lune": "lune_expression_sheet_source_v5.png",
+}
+POSE_VARIANTS = {
+    "mira_action": {
+        "source": "mira_action_pose_source_v1.png",
+        "character": "mira",
+        "label": "Mira Worried Action",
+        "offset": (6, 10),
+    },
+    "lune_radio": {
+        "source": "lune_radio_pose_source_v1.png",
+        "character": "lune",
+        "label": "Lune Radio Focus",
+    },
 }
 EXPRESSION_VARIANTS = {
     "mira_worried": {"sheet": "mira", "frame": 0, "label": "Mira Worried"},
@@ -153,32 +257,62 @@ TALK_MOUTH_PROFILES = {
         "anchor": (44, 63),
     },
 }
+POSE_ANIMATION_PROFILES = {
+    "mira_action": {
+        "mouth_anchor": (38, 54),
+        "mouth_clear": (35, 52, 42, 57),
+        "eyes": [
+            {
+                "clear": (30, 45, 36, 49),
+                "lid": [(31, 47), (32, 48), (33, 48), (34, 47)],
+            },
+            {
+                "clear": (40, 44, 47, 49),
+                "lid": [(41, 47), (42, 48), (43, 48), (44, 47), (45, 46)],
+            },
+        ],
+    },
+    "lune_radio": {
+        "mouth_anchor": (37, 58),
+        "mouth_clear": (34, 56, 41, 61),
+        "eyes": [
+            {
+                "clear": (30, 44, 38, 50),
+                "lid": [(31, 47), (32, 48), (33, 48), (34, 48), (35, 47), (36, 46)],
+            },
+            {
+                "clear": (41, 44, 50, 50),
+                "lid": [(42, 46), (43, 47), (44, 48), (45, 48), (46, 47), (47, 46), (48, 45)],
+            },
+        ],
+    },
+}
 SCENE_ART_DIRECTION = {
-    "opening_watch": {"mood": "worried", "pos": "right"},
+    "opening_watch": {"mood": "action", "pos": "right"},
     "deck_open": {"mood": "worried", "pos": "right"},
-    "lune_enters": {"mood": "alert", "pos": "right"},
+    "lune_enters": {"mood": "radio", "pos": "left"},
     "radio_tune": {"mood": "resolved", "pos": "left"},
     "locker": {"mood": "alert", "pos": "left"},
-    "wake_lune": {"mood": "alert", "pos": "right"},
+    "wake_lune": {"mood": "radio", "pos": "right"},
     "quiet_deck": {"mood": "worried", "pos": "right"},
     "radio_second": {"mood": "resolved", "pos": "left"},
     "locker_second": {"mood": "resolved", "pos": "right"},
-    "lune_second": {"mood": "warm", "pos": "left"},
+    "lune_second": {"mood": "radio", "pos": "left"},
     "radio_third": {"mood": "resolved", "pos": "left"},
     "locker_third": {"mood": "resolved", "pos": "right"},
-    "lune_third": {"mood": "warm", "pos": "left"},
+    "lune_third": {"mood": "radio", "pos": "left"},
     "lighthouse_signal": {"mood": "resolved", "pos": "right"},
     "signal_key_clue": {"mood": "resolved", "pos": "right"},
     "all_clues": {"mood": "resolved", "pos": "right"},
     "together_answer": {"mood": "warm", "pos": "right"},
-    "signal_lune_clue": {"mood": "warm", "pos": "right"},
+    "signal_lune_clue": {"mood": "radio", "pos": "right"},
     "under_hatch": {"mood": "alert", "pos": "left"},
     "key_lune_clue": {"mood": "warm", "pos": "left"},
     "shared_clue": {"mood": "warm", "pos": "left"},
     "beacon_answer": {"mood": "resolved", "pos": "right"},
     "hatch_room_wakes": {"mood": "resolved", "pos": "left"},
-    "lune_reply": {"mood": "warm", "pos": "right"},
-    "sunrise_wait": {"mood": "worried", "pos": "right"},
+    "lune_reply": {"mood": "radio", "pos": "left"},
+    "sunrise_wait": {"mood": "action", "pos": "right"},
     "ending_signal": {"mood": "smile", "pos": "right"},
     "signal_coda": {"mood": "smile", "pos": "right"},
     "ending_together": {"mood": "smile", "pos": "right"},
@@ -324,6 +458,22 @@ def validate_character_sheet_source(path: Path) -> None:
         raise SystemExit(f"{path.name}: invalid active character sheet source: {'; '.join(errors)}")
 
 
+def validate_character_master_source(path: Path) -> None:
+    img = Image.open(path).convert("RGBA")
+    errors: list[str] = []
+    if img.width < 800 or img.height < 700:
+        errors.append(f"expected at least 800x700, got {img.width}x{img.height}")
+    non_key = source_non_key_ratio(img)
+    bbox = chroma_mask_bbox(img)
+    bbox_area = ((bbox[2] - bbox[0]) * (bbox[3] - bbox[1])) / max(1, img.width * img.height)
+    if not (0.20 <= non_key <= 0.75):
+        errors.append(f"master has {non_key:.1%} non-key pixels")
+    if not (0.35 <= bbox_area <= 0.92):
+        errors.append(f"subject bbox covers {bbox_area:.1%} of master")
+    if errors:
+        raise SystemExit(f"{path.name}: invalid active character master source: {'; '.join(errors)}")
+
+
 def validate_background_source(path: Path) -> None:
     img = Image.open(path)
     errors: list[str] = []
@@ -336,20 +486,26 @@ def validate_background_source(path: Path) -> None:
         raise SystemExit(f"{path.name}: invalid active background source: {'; '.join(errors)}")
 
 
-def require_active_source_art(source_dir: Path) -> tuple[dict[str, Path], dict[str, Path], dict[str, Path]]:
+def require_active_source_art(
+    source_dir: Path,
+) -> tuple[dict[str, Path], dict[str, Path], dict[str, Path], dict[str, Path]]:
     bg_paths = active_source_paths(source_dir, ACTIVE_BG_SOURCE_FILES)
     sheet_paths = active_source_paths(source_dir, ACTIVE_CHARACTER_SHEET_FILES)
     expression_paths = active_source_paths(source_dir, ACTIVE_EXPRESSION_SHEET_FILES)
+    pose_paths = {variant: source_dir / str(spec["source"]) for variant, spec in POSE_VARIANTS.items()}
     require_existing_sources(bg_paths, "background")
     require_existing_sources(sheet_paths, "character sheet")
     require_existing_sources(expression_paths, "expression sheet")
+    require_existing_sources(pose_paths, "character pose master")
     for path in bg_paths.values():
         validate_background_source(path)
     for path in sheet_paths.values():
         validate_character_sheet_source(path)
     for path in expression_paths.values():
         validate_character_sheet_source(path)
-    return bg_paths, sheet_paths, expression_paths
+    for path in pose_paths.values():
+        validate_character_master_source(path)
+    return bg_paths, sheet_paths, expression_paths, pose_paths
 
 
 def chroma_key_to_alpha(img: Image.Image) -> Image.Image:
@@ -447,6 +603,15 @@ def imagegen_image_to_sprite(src: Image.Image) -> Image.Image:
 
 def imagegen_source_to_sprite(path: Path) -> Image.Image:
     return imagegen_image_to_sprite(Image.open(path))
+
+
+def offset_sprite(img: Image.Image, offset: tuple[int, int]) -> Image.Image:
+    dx, dy = offset
+    if dx == 0 and dy == 0:
+        return img.convert("RGBA")
+    out = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    out.alpha_composite(img.convert("RGBA"), (dx, dy))
+    return out
 
 
 def imagegen_sheet_to_sprites(path: Path) -> list[Image.Image]:
@@ -571,7 +736,39 @@ def imagegen_source_to_background(path: Path, scene_id: str = "") -> Image.Image
     fitted = tiny_screen_grade(fitted, scene_id)
     fitted = add_textbox_guard(fitted, scene_id)
     fitted = add_portrait_lane_guard(fitted, scene_id)
-    quantized = fitted.quantize(colors=MAX_BG_COLORS, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE).convert("RGB")
+    anchors = [
+        tuple(snap_channel_to_wsc(int(channel)) for channel in color)
+        for color in profile.get("palette_anchors", [])
+    ]
+    anchors = list(dict.fromkeys(anchors))
+    if not anchors:
+        quantized = fitted.quantize(
+            colors=MAX_BG_COLORS,
+            method=Image.Quantize.MEDIANCUT,
+            dither=Image.Dither.NONE,
+        ).convert("RGB")
+        return snap_to_wsc_12bit(quantized).convert("RGB")
+
+    base = fitted.quantize(
+        colors=max(1, MAX_BG_COLORS - len(anchors)),
+        method=Image.Quantize.MEDIANCUT,
+        dither=Image.Dither.NONE,
+    ).convert("RGB")
+    palette_colors = list(anchors)
+    for color, _count in Counter(image_pixels(base)).most_common():
+        snapped = tuple(snap_channel_to_wsc(channel) for channel in color)
+        if snapped not in palette_colors:
+            palette_colors.append(snapped)
+        if len(palette_colors) == MAX_BG_COLORS:
+            break
+
+    palette_bytes = [channel for color in palette_colors for channel in color]
+    fallback = palette_colors[0]
+    while len(palette_bytes) < 256 * 3:
+        palette_bytes.extend(fallback)
+    palette = Image.new("P", (1, 1))
+    palette.putpalette(palette_bytes[: 256 * 3])
+    quantized = fitted.quantize(palette=palette, dither=Image.Dither.NONE).convert("RGB")
     return snap_to_wsc_12bit(quantized).convert("RGB")
 
 
@@ -897,8 +1094,66 @@ def paint_closed_eyes(
     paint_opaque_points(img, [(39, 50), (60, 50)], warm)
 
 
+def paint_pose_talk_mouth(
+    img: Image.Image,
+    profile: dict,
+    skin: tuple[int, int, int, int],
+    dark: tuple[int, int, int, int],
+    warm: tuple[int, int, int, int],
+) -> None:
+    mouth_x, mouth_y = profile["mouth_anchor"]
+    paint_opaque_rect(img, tuple(profile["mouth_clear"]), skin)
+    paint_opaque_points(
+        img,
+        [
+            (mouth_x - 2, mouth_y - 1),
+            (mouth_x - 1, mouth_y - 1),
+            (mouth_x, mouth_y - 1),
+            (mouth_x + 1, mouth_y - 1),
+            (mouth_x + 2, mouth_y - 1),
+            (mouth_x - 2, mouth_y),
+            (mouth_x + 2, mouth_y),
+            (mouth_x - 1, mouth_y + 1),
+            (mouth_x, mouth_y + 1),
+            (mouth_x + 1, mouth_y + 1),
+            (mouth_x - 2, mouth_y + 1),
+            (mouth_x + 2, mouth_y + 1),
+            (mouth_x, mouth_y + 2),
+        ],
+        dark,
+    )
+    paint_opaque_points(img, [(mouth_x - 1, mouth_y), (mouth_x, mouth_y), (mouth_x + 1, mouth_y)], warm)
+
+
+def paint_pose_closed_eyes(
+    img: Image.Image,
+    profile: dict,
+    skin: tuple[int, int, int, int],
+    dark: tuple[int, int, int, int],
+) -> None:
+    for eye in profile["eyes"]:
+        paint_opaque_rect(img, tuple(eye["clear"]), skin)
+        paint_opaque_points(img, [tuple(point) for point in eye["lid"]], dark)
+
+
 def derive_character_frame(base: Image.Image, frame: str, character: str | None = None) -> Image.Image:
     img = base.copy().convert("RGBA")
+    pose_profile = POSE_ANIMATION_PROFILES.get(str(character or ""))
+    if pose_profile:
+        mouth_x, mouth_y = pose_profile["mouth_anchor"]
+        skin = dominant_color(
+            img,
+            (max(0, mouth_x - 7), max(0, mouth_y - 7), min(CHAR_W, mouth_x + 8), min(CHAR_H, mouth_y + 6)),
+        )
+        skin = nearest_visible_color(img, skin[:3])
+        dark = nearest_visible_color(img, (22, 18, 30))
+        warm = nearest_visible_color(img, (238, 166, 150))
+        if frame == "talk":
+            paint_pose_talk_mouth(img, pose_profile, skin, dark, warm)
+        elif frame == "blink":
+            paint_pose_closed_eyes(img, pose_profile, skin, dark)
+        return img
+
     if character == "mira":
         mouth_x, mouth_y = (45, 63)
     elif character == "lune":
@@ -1201,12 +1456,15 @@ def draw_character(name: str, frame: str) -> Image.Image:
 def make_character_assets(
     sheet_paths: dict[str, Path] | None = None,
     expression_paths: dict[str, Path] | None = None,
+    pose_paths: dict[str, Path] | None = None,
 ) -> None:
     source_dir = OUT / "sources"
     sheet_paths = sheet_paths or active_source_paths(source_dir, ACTIVE_CHARACTER_SHEET_FILES)
     expression_paths = expression_paths or active_source_paths(source_dir, ACTIVE_EXPRESSION_SHEET_FILES)
+    pose_paths = pose_paths or {variant: source_dir / str(spec["source"]) for variant, spec in POSE_VARIANTS.items()}
     require_existing_sources(sheet_paths, "character sheet")
     require_existing_sources(expression_paths, "expression sheet")
+    require_existing_sources(pose_paths, "character pose master")
     for name, path in sheet_paths.items():
         validate_character_sheet_source(path)
         neutral = imagegen_sheet_frame_to_sprite(path, 0)
@@ -1223,6 +1481,13 @@ def make_character_assets(
         save_png(base, OUT / "characters" / f"{variant}_neutral.png")
         save_png(derive_character_frame(base, "talk", character), OUT / "characters" / f"{variant}_talk.png")
         save_png(derive_character_frame(base, "blink", character), OUT / "characters" / f"{variant}_blink.png")
+    for variant, path in sorted(pose_paths.items()):
+        validate_character_master_source(path)
+        base = imagegen_source_to_sprite(path)
+        base = offset_sprite(base, tuple(POSE_VARIANTS[variant].get("offset", (0, 0))))
+        save_png(base, OUT / "characters" / f"{variant}_neutral.png")
+        save_png(derive_character_frame(base, "talk", variant), OUT / "characters" / f"{variant}_talk.png")
+        save_png(derive_character_frame(base, "blink", variant), OUT / "characters" / f"{variant}_blink.png")
 
 
 def make_contact_sheet() -> None:
@@ -1261,6 +1526,8 @@ def expression_audition_rows() -> list[tuple[str, str]]:
         ("lune_alert", "Lune Alert"),
         ("lune_warm", "Lune Warm"),
         ("lune_resolved", "Lune Resolved"),
+        ("mira_action", "Mira Worried Action"),
+        ("lune_radio", "Lune Radio Focus"),
     ]
 
 
@@ -1377,14 +1644,14 @@ def make_scene_preview_sheet() -> None:
             "deck + mira",
         ),
         (
-            "cabin_radio.png",
-            "lune_alert_neutral.png",
-            "right",
+            "radio_closeup.png",
+            "lune_radio_neutral.png",
+            "left",
             "Lune",
             (255, 211, 106),
             "Then the radio taps three notes, soft as a finger on glass.",
             "royal",
-            "cabin + lune",
+            "radio close-up + lune focus",
         ),
         (
             "lighthouse_dawn.png",
@@ -1395,6 +1662,36 @@ def make_scene_preview_sheet() -> None:
             "The antenna points to the lighthouse. Something there is answering us.",
             "ocean",
             "lighthouse + mira",
+        ),
+        (
+            "hatch_key.png",
+            "lune_resolved_neutral.png",
+            "left",
+            "Lune",
+            (255, 211, 106),
+            "The key turns. A hidden room below the deck wakes with gold light.",
+            "royal",
+            "hatch key + lune",
+        ),
+        (
+            "beacon_lens.png",
+            "mira_resolved_neutral.png",
+            "right",
+            "Mira",
+            (20, 76, 115),
+            "The lens answers: three blue flashes, then one gold.",
+            "ocean",
+            "beacon lens + mira",
+        ),
+        (
+            "sunrise_deck.png",
+            "mira_action_neutral.png",
+            "right",
+            "Mira",
+            (122, 35, 67),
+            "Dawn spills across the rail, and one gull calls.",
+            "ocean",
+            "sunrise deck + mira action",
         ),
     ]
     scale = PREVIEW_SCALE
@@ -1414,9 +1711,14 @@ def make_scene_preview_sheet() -> None:
 
 def background_filename_for_id(asset_id: str | None) -> str | None:
     mapping = {
+        "bg_title_night": "title_night.png",
         "bg_deck_night": "deck_night.png",
         "bg_cabin_radio": "cabin_radio.png",
         "bg_lighthouse_dawn": "lighthouse_dawn.png",
+        "bg_radio_closeup": "radio_closeup.png",
+        "bg_hatch_key": "hatch_key.png",
+        "bg_beacon_lens": "beacon_lens.png",
+        "bg_sunrise_deck": "sunrise_deck.png",
     }
     return mapping.get(str(asset_id or ""))
 
@@ -1562,9 +1864,10 @@ def source_metrics(path: Path, kind: str) -> dict:
         metrics["aspect"] = round(img.width / max(1, img.height), 4)
     else:
         frames = []
-        for index in range(3):
-            left = round(index * img.width / 3)
-            right = round((index + 1) * img.width / 3)
+        frame_count = 1 if kind == "character_master" else 3
+        for index in range(frame_count):
+            left = round(index * img.width / frame_count)
+            right = round((index + 1) * img.width / frame_count)
             cell = img.crop((left, 0, right, img.height))
             bbox = source_chroma_bbox(cell)
             bbox_area = 0.0
@@ -1686,6 +1989,7 @@ def write_asset_provenance(
     bg_sources: dict[str, Path],
     sheet_sources: dict[str, Path],
     expression_sources: dict[str, Path],
+    pose_sources: dict[str, Path],
 ) -> None:
     outputs: dict[str, dict] = {}
     for output_name, source_path in sorted(bg_sources.items()):
@@ -1699,7 +2003,7 @@ def write_asset_provenance(
         }
         if output_name == "title_night.png":
             outputs[f"backgrounds/{output_name}"]["derivation"] = (
-                "deck_source_grade_plus_palette_locked_title_plaque"
+                "dedicated_title_composition_with_palette_locked_signal_accents"
             )
     for character, source_path in sorted(sheet_sources.items()):
         for frame in ("neutral", "talk", "blink"):
@@ -1710,6 +2014,24 @@ def write_asset_provenance(
                 "source_sha256": file_sha256(source_path),
                 "output_sha256": file_sha256(output_path),
                 "source_metrics": source_metrics(source_path, "character_sheet"),
+                "output_metrics": output_metrics(output_path, "character"),
+            }
+    for variant, spec in sorted(POSE_VARIANTS.items()):
+        source_path = pose_sources[variant]
+        character = str(spec["character"])
+        base_sheet_path = sheet_sources[character]
+        for frame in ("neutral", "talk", "blink"):
+            output_name = f"{variant}_{frame}.png"
+            output_path = OUT / "characters" / output_name
+            outputs[f"characters/{output_name}"] = {
+                "derived_from": f"sources/{source_path.name}",
+                "pose_strategy": "single_pose_master_with_local_talk_blink_overlays",
+                "base_character_source": f"sources/{base_sheet_path.name}",
+                "source_sha256": file_sha256(source_path),
+                "base_character_source_sha256": file_sha256(base_sheet_path),
+                "output_sha256": file_sha256(output_path),
+                "source_metrics": source_metrics(source_path, "character_master"),
+                "base_character_source_metrics": source_metrics(base_sheet_path, "character_sheet"),
                 "output_metrics": output_metrics(output_path, "character"),
             }
     for variant, spec in sorted(EXPRESSION_VARIANTS.items()):
@@ -1736,6 +2058,7 @@ def write_asset_provenance(
         "active_background_sources": {name: path.name for name, path in sorted(bg_sources.items())},
         "active_character_sources": {name: path.name for name, path in sorted(sheet_sources.items())},
         "active_expression_sources": {name: path.name for name, path in sorted(expression_sources.items())},
+        "active_pose_sources": {name: path.name for name, path in sorted(pose_sources.items())},
         "outputs": outputs,
     }
     (OUT / "asset-provenance.json").write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
@@ -1838,17 +2161,16 @@ def make_sfx() -> None:
 
 def make_assets() -> None:
     source_dir = OUT / "sources"
-    active_bg_sources, active_sheet_sources, active_expression_sources = require_active_source_art(source_dir)
+    active_bg_sources, active_sheet_sources, active_expression_sources, active_pose_sources = require_active_source_art(
+        source_dir
+    )
     for filename, path in active_bg_sources.items():
-        profile_name = "deck_night.png" if filename == "title_night.png" else filename
-        background = imagegen_source_to_background(path, profile_name)
-        if filename == "title_night.png":
-            background = add_title_plaque(background)
+        background = imagegen_source_to_background(path, filename)
         save_png(background, OUT / "backgrounds" / filename)
-    make_character_assets(active_sheet_sources, active_expression_sources)
+    make_character_assets(active_sheet_sources, active_expression_sources, active_pose_sources)
     make_sfx()
     assert_asset_limits()
-    write_asset_provenance(active_bg_sources, active_sheet_sources, active_expression_sources)
+    write_asset_provenance(active_bg_sources, active_sheet_sources, active_expression_sources, active_pose_sources)
     make_contact_sheet()
     make_expression_audition_sheet()
     make_scene_preview_sheet()
@@ -1967,8 +2289,13 @@ def scene(
             "musicAction": music_action,
             "musicTrack": music_track,
             "musicLoop": True,
-            "particles": "stars" if bg == "bg_deck_night" else "dust" if bg == "bg_cabin_radio" else "sparks",
-            "screenFx": "scanline" if bg != "bg_lighthouse_dawn" else "none",
+            "particles": {
+                "bg_deck_night": "stars",
+                "bg_cabin_radio": "dust",
+            }.get(bg, "none"),
+            "screenFx": "scanline"
+            if bg in {"bg_deck_night", "bg_cabin_radio", "bg_radio_closeup", "bg_hatch_key"}
+            else "none",
             "tbStyle": "ocean" if speaker == "Mira" else "royal",
         }
     )
@@ -1978,6 +2305,7 @@ def scene(
 def character_asset_variants() -> list[tuple[str, str]]:
     variants = [(key, key.title()) for key in ACTIVE_CHARACTER_SHEET_FILES]
     variants.extend((key, str(spec["label"])) for key, spec in EXPRESSION_VARIANTS.items())
+    variants.extend((key, str(spec["label"])) for key, spec in POSE_VARIANTS.items())
     return variants
 
 
@@ -1987,9 +2315,9 @@ def char_triplet(character: str, mood: str = "neutral") -> tuple[str, str, str]:
 
 
 def default_char_pos_for_bg(bg_id: str) -> str:
-    if bg_id == "bg_cabin_radio":
-        return "right"
-    if bg_id in {"bg_deck_night", "bg_lighthouse_dawn"}:
+    if bg_id in {"bg_radio_closeup", "bg_hatch_key"}:
+        return "left"
+    if bg_id in {"bg_deck_night", "bg_cabin_radio", "bg_lighthouse_dawn", "bg_beacon_lens", "bg_sunrise_deck"}:
         return "right"
     return "center"
 
@@ -2063,10 +2391,10 @@ def make_tracks() -> list[dict]:
         tracker_track(
             TRACK_THREE_NOTES,
             "Three Notes",
-            98,
+            92,
             [
-                tracker_channel("square", 5, [(0, "D5", 2), (4, "F5", 2), (8, "A5", 2), (12, "F5", 2), (16, "D5", 2), (20, "E5", 2), (24, "E5", 2), (28, "A4", 2)]),
-                tracker_channel("triangle", 5, [(0, "D3", 8), (8, "Bb2", 8), (16, "C3", 8), (24, "A2", 8)]),
+                tracker_channel("square", 4, [(0, "D5", 2), (4, "F5", 2), (8, "A5", 2), (12, "F5", 2), (16, "D5", 2), (20, "E5", 2), (28, "A4", 2)]),
+                tracker_channel("triangle", 5, [(0, "D3", 8), (8, "F2", 8), (16, "C3", 8), (24, "A2", 8)]),
                 tracker_channel("sine", 3, [(0, "A3", 8), (8, "F3", 8), (16, "G3", 8), (24, "E3", 8)]),
                 tracker_channel("sine", 2, [(3, "D6", 1), (11, "A5", 1), (19, "E6", 1), (27, "C6", 1)]),
             ],
@@ -2098,7 +2426,7 @@ def make_tracks() -> list[dict]:
             "Blue Lens",
             90,
             [
-                tracker_channel("sine", 6, [(0, "G4", 4), (4, "D5", 4), (8, "F5", 4), (12, "E5", 4), (16, "D5", 4), (20, "G5", 4), (24, "E5", 4), (28, "C5", 4)]),
+                tracker_channel("sine", 6, [(0, "G4", 4), (4, "D5", 4), (8, "F5", 4), (12, "E5", 4), (16, "D5", 4), (20, "F5", 4), (24, "A5", 4), (28, "G5", 4)]),
                 tracker_channel("triangle", 5, [(0, "C3", 8), (8, "G2", 8), (16, "F2", 8), (24, "G2", 8)]),
                 tracker_channel("sine", 3, [(0, "E4", 8), (8, "D4", 8), (16, "C4", 8), (24, "D4", 8)]),
                 tracker_channel("square", 1, [(5, "D6", 1), (13, "E6", 1), (21, "G6", 1), (29, "E6", 1)]),
@@ -2149,7 +2477,7 @@ def make_project() -> dict:
         {
             "bgImageId": "bg_title_night",
             "tbStyle": "none",
-            "particles": "stars",
+            "particles": "none",
             "screenFx": "scanline",
             "next": "opening_watch",
             "titleMain": "SIGNAL BEFORE DAWN",
@@ -2195,7 +2523,7 @@ def make_project() -> dict:
                 "Lune",
                 "Then the radio taps three notes, soft as a finger on glass.",
                 "first_choice",
-                "bg_cabin_radio",
+                "bg_radio_closeup",
                 "char_lune_neutral",
                 "char_lune_talk",
                 "char_lune_blink",
@@ -2242,7 +2570,7 @@ def make_project() -> dict:
                 "Mira",
                 "She slows the dial. The tones become words: BELOW THE LIGHT.",
                 "second_choice",
-                "bg_cabin_radio",
+                "bg_radio_closeup",
                 "char_mira_neutral",
                 "char_mira_talk",
                 "char_mira_blink",
@@ -2320,7 +2648,7 @@ def make_project() -> dict:
                 "Mira",
                 "The repeat is clearer: the lighthouse is calling from below the beam.",
                 "third_choice",
-                "bg_cabin_radio",
+                "bg_radio_closeup",
                 "char_mira_neutral",
                 "char_mira_talk",
                 "char_mira_blink",
@@ -2386,7 +2714,7 @@ def make_project() -> dict:
                 "Mira",
                 "Mira catches the missing phrase: ANSWER TOGETHER BEFORE DAWN.",
                 "route_check",
-                "bg_cabin_radio",
+                "bg_radio_closeup",
                 "char_mira_neutral",
                 "char_mira_talk",
                 "char_mira_blink",
@@ -2516,7 +2844,7 @@ def make_project() -> dict:
                 "Lune",
                 "They answer at once. The lighthouse opens, not upward, but inward.",
                 "ending_together",
-                "bg_lighthouse_dawn",
+                "bg_beacon_lens",
                 "char_lune_neutral",
                 "char_lune_talk",
                 "char_lune_blink",
@@ -2546,7 +2874,7 @@ def make_project() -> dict:
                 "Lune",
                 "Below the deck, a warm lamp blinks in a room nobody mapped.",
                 "final_choice",
-                "bg_cabin_radio",
+                "bg_hatch_key",
                 "char_lune_neutral",
                 "char_lune_talk",
                 "char_lune_blink",
@@ -2602,7 +2930,7 @@ def make_project() -> dict:
                 "Mira",
                 "The lens answers before Mira speaks: three blue flashes, then one gold.",
                 "ending_signal",
-                "bg_lighthouse_dawn",
+                "bg_beacon_lens",
                 "char_mira_neutral",
                 "char_mira_talk",
                 "char_mira_blink",
@@ -2617,7 +2945,7 @@ def make_project() -> dict:
                 "Lune",
                 "The key turns. A hidden room below the deck wakes with gold light.",
                 "ending_hatch",
-                "bg_cabin_radio",
+                "bg_hatch_key",
                 "char_lune_neutral",
                 "char_lune_talk",
                 "char_lune_blink",
@@ -2632,7 +2960,7 @@ def make_project() -> dict:
                 "Lune",
                 "Lune sends three taps. The receiver clicks back, careful and close.",
                 "ending_lune",
-                "bg_lighthouse_dawn",
+                "bg_radio_closeup",
                 "char_lune_neutral",
                 "char_lune_talk",
                 "char_lune_blink",
@@ -2647,7 +2975,7 @@ def make_project() -> dict:
                 "Mira",
                 "Mira lowers the receiver. Dawn spills across the rail, and one gull calls.",
                 "ending_sunrise",
-                "bg_lighthouse_dawn",
+                "bg_sunrise_deck",
                 "char_mira_neutral",
                 "char_mira_talk",
                 "char_mira_blink",
@@ -2662,7 +2990,7 @@ def make_project() -> dict:
                 "Mira",
                 "At dawn, the lighthouse lens flashes their names in patient blue.",
                 "signal_coda",
-                "bg_lighthouse_dawn",
+                "bg_beacon_lens",
                 "char_mira_neutral",
                 "char_mira_talk",
                 "char_mira_blink",
@@ -2674,7 +3002,7 @@ def make_project() -> dict:
                 "Mira",
                 "Mira pockets the last flash. Somewhere below, a door unlocks.",
                 "end",
-                "bg_lighthouse_dawn",
+                "bg_beacon_lens",
                 "char_mira_neutral",
                 "char_mira_talk",
                 "char_mira_blink",
@@ -2687,7 +3015,7 @@ def make_project() -> dict:
                 "Mira",
                 "Inside the light, their two names become a map home.",
                 "together_coda",
-                "bg_lighthouse_dawn",
+                "bg_beacon_lens",
                 "char_mira_neutral",
                 "char_mira_talk",
                 "char_mira_blink",
@@ -2699,7 +3027,7 @@ def make_project() -> dict:
                 "Lune",
                 "By sunrise, the ship has a new course and the sea remembers them.",
                 "end",
-                "bg_deck_night",
+                "bg_sunrise_deck",
                 "char_lune_neutral",
                 "char_lune_talk",
                 "char_lune_blink",
@@ -2712,7 +3040,7 @@ def make_project() -> dict:
                 "Lune",
                 "Under the hatch waits a humming room, bright as a held breath.",
                 "hatch_coda",
-                "bg_cabin_radio",
+                "bg_hatch_key",
                 "char_lune_neutral",
                 "char_lune_talk",
                 "char_lune_blink",
@@ -2724,7 +3052,7 @@ def make_project() -> dict:
                 "Lune",
                 "Lune steps in first. The machine writes tomorrow across the wall.",
                 "end",
-                "bg_cabin_radio",
+                "bg_hatch_key",
                 "char_lune_neutral",
                 "char_lune_talk",
                 "char_lune_blink",
@@ -2737,7 +3065,7 @@ def make_project() -> dict:
                 "Lune",
                 "Lune taps back once. Far away, the sea answers with a light.",
                 "lune_coda",
-                "bg_lighthouse_dawn",
+                "bg_beacon_lens",
                 "char_lune_neutral",
                 "char_lune_talk",
                 "char_lune_blink",
@@ -2749,7 +3077,7 @@ def make_project() -> dict:
                 "Lune",
                 "The answer repeats their names, softer each time, until dawn keeps it.",
                 "end",
-                "bg_lighthouse_dawn",
+                "bg_sunrise_deck",
                 "char_lune_neutral",
                 "char_lune_talk",
                 "char_lune_blink",
@@ -2762,7 +3090,7 @@ def make_project() -> dict:
                 "Mira",
                 "They wait. The first gull cries, and the mystery saves one secret.",
                 "sunrise_coda",
-                "bg_lighthouse_dawn",
+                "bg_sunrise_deck",
                 "char_mira_neutral",
                 "char_mira_talk",
                 "char_mira_blink",
@@ -2774,7 +3102,7 @@ def make_project() -> dict:
                 "Mira",
                 "They leave the radio on. By noon, it will be quiet enough to miss.",
                 "end",
-                "bg_deck_night",
+                "bg_sunrise_deck",
                 "char_mira_neutral",
                 "char_mira_talk",
                 "char_mira_blink",
@@ -2819,6 +3147,10 @@ def make_project() -> dict:
                 image_asset("bg_deck_night", "Deck Night", bg_dir / "deck_night.png", "top-bottom"),
                 image_asset("bg_cabin_radio", "Cabin Radio", bg_dir / "cabin_radio.png", "top-bottom"),
                 image_asset("bg_lighthouse_dawn", "Lighthouse Dawn", bg_dir / "lighthouse_dawn.png", "top-bottom"),
+                image_asset("bg_radio_closeup", "Radio Signal Close-up", bg_dir / "radio_closeup.png", "top-bottom"),
+                image_asset("bg_hatch_key", "Hidden Hatch Key", bg_dir / "hatch_key.png", "top-bottom"),
+                image_asset("bg_beacon_lens", "Blue Beacon Lens", bg_dir / "beacon_lens.png", "top-bottom"),
+                image_asset("bg_sunrise_deck", "Sunrise Deck", bg_dir / "sunrise_deck.png", "top-bottom"),
             ],
             "foregrounds": [],
             "characters": character_assets,

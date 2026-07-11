@@ -26,6 +26,7 @@ RUNTIME_AUDIO_TIMING = ROOT / "docs" / "runtime-audio-timing.md"
 RUNTIME_PATCH = ROOT / "runtime-patches" / "visual-novel-creator-lab-runtime.patch"
 RELEASE_ROOT = ROOT / "releases" / "signal-before-dawn-slice"
 RELEASE_REPORT = ASSET_ROOT / "release-report.json"
+ART_ASSET_SECTIONS = ("backgrounds", "characters", "sources")
 
 AUDITION_EVIDENCE = [
     "lune_base_approval.json",
@@ -34,6 +35,12 @@ AUDITION_EVIDENCE = [
     "lune_expression_approval.json",
     "lune_expression_audition.json",
     "lune_expression_audition.png",
+    "lune_radio_pose_approval.json",
+    "lune_radio_pose_audition.json",
+    "lune_radio_pose_audition.png",
+    "mira_action_pose_approval.json",
+    "mira_action_pose_audition.json",
+    "mira_action_pose_audition.png",
     "mira_base_approval.json",
     "mira_base_audition.json",
     "mira_base_audition.png",
@@ -169,6 +176,20 @@ def validate_media_evidence(build: dict[str, Any], errors: list[str]) -> None:
             errors.append(f"Soundtrack audition WAV sha256 is stale: {wav.name}")
 
 
+def art_asset_files() -> dict[str, Path]:
+    files: dict[str, Path] = {}
+    for section in ART_ASSET_SECTIONS:
+        section_root = ASSET_ROOT / section
+        paths = sorted(
+            (path for path in section_root.rglob("*.png") if path.is_file()),
+            key=lambda path: path.relative_to(section_root).as_posix(),
+        )
+        for path in paths:
+            rel = path.relative_to(section_root).as_posix()
+            files[f"assets/{section}/{rel}"] = path
+    return files
+
+
 def copy_release_files(release_dir: Path, build: dict[str, Any]) -> list[Path]:
     rom_path = Path(str((build.get("rom") or {}).get("path") or ""))
     files = {
@@ -180,9 +201,14 @@ def copy_release_files(release_dir: Path, build: dict[str, Any]) -> list[Path]:
         "preview/storyboard_sheet.png": ASSET_ROOT / "storyboard_sheet.png",
         "preview/font-proof-sheet.png": ASSET_ROOT / "font-proof-sheet.png",
         "preview/text-preview-sheet.png": ASSET_ROOT / "text-preview-sheet.png",
-        "preview/emulator-title-screen-v1.png": ASSET_ROOT / "emulator-title-screen-v1.png",
+        "preview/emulator-beacon-payoff-v1.png": ASSET_ROOT / "emulator-beacon-payoff-v1.png",
+        "preview/emulator-hatch-payoff-v1.png": ASSET_ROOT / "emulator-hatch-payoff-v1.png",
         "preview/emulator-opening-scene-v1.png": ASSET_ROOT / "emulator-opening-scene-v1.png",
-        "assets/backgrounds/title_night.png": ASSET_ROOT / "backgrounds" / "title_night.png",
+        "preview/emulator-radio-payoff-v1.png": ASSET_ROOT / "emulator-radio-payoff-v1.png",
+        "preview/emulator-sunrise-payoff-v1.png": ASSET_ROOT / "emulator-sunrise-payoff-v1.png",
+        "preview/emulator-title-screen-v1.png": ASSET_ROOT / "emulator-title-screen-v1.png",
+        "preview/emulator-title-screen-v2.png": ASSET_ROOT / "emulator-title-screen-v2.png",
+        **art_asset_files(),
         "project/visual-contract.json": ASSET_ROOT / "visual-contract.json",
         "docs/README.md": README,
         "docs/sprite-art-direction.md": SPRITE_ART_DIRECTION,
@@ -196,7 +222,8 @@ def copy_release_files(release_dir: Path, build: dict[str, Any]) -> list[Path]:
         **REPORTS,
     }
     copied: list[Path] = []
-    for rel, src in files.items():
+    for rel in sorted(files):
+        src = files[rel]
         if not src.exists():
             raise FileNotFoundError(f"Package source missing: {src}")
         dst = release_dir / rel
@@ -209,7 +236,7 @@ def copy_release_files(release_dir: Path, build: dict[str, Any]) -> list[Path]:
 def manifest_for_files(release_dir: Path, files: list[Path], build: dict[str, Any]) -> dict[str, Any]:
     smoke = read_json(ASSET_ROOT / "emulator-smoke-report.json")
     entries = []
-    for path in sorted(files):
+    for path in sorted(files, key=lambda item: item.relative_to(release_dir).as_posix()):
         entries.append(
             {
                 "path": path.relative_to(release_dir).as_posix(),

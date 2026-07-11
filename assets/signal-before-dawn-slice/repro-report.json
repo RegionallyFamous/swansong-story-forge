@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-10T21:22:17.131460+00:00",
+  "generated_at_utc": "2026-07-11T00:26:52.708883+00:00",
   "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
   "errors": [],
   "source_reproducible": true,
@@ -10,21 +10,25 @@
     {
       "label": "build-1",
       "build_mode": "full",
-      "project_sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41",
+      "project_sha256": "ae104267326e1ebbf3153475f8061e17faa2319816022c42616d4ec5669e5a79",
       "asset_hashes": {
+        "source_art/beacon_lens_source_v1.png": "4f9d25f36eb85064346b99423460a297d76125690b7d29bf91e564196d4c2e9a",
         "source_art/cabin_imagegen_source.png": "dd2cda148577504a4d12503884121528aa7904f7459610cdf63ce84ce07ebbbf",
         "source_art/cabin_imagegen_source_v2.png": "25a6be8f728ed4f6a5760c58ec9d22cde37d3f2214bfe8d6c6a707093bbee526",
         "source_art/deck_imagegen_source.png": "f53fcc5e19a5b3172a8d3ed6b8051d50be4310b5e6d0213321d9b3554261766b",
         "source_art/deck_imagegen_source_v2.png": "afb25a40787f22bb31fe193877227914ad4d584288e9a95da9971fbdb2cb9684",
+        "source_art/hatch_key_source_v1.png": "9bb415aa455fdafbe566ff4573ccd3664af7b654c5c24116f2a4df52b787dcc8",
         "source_art/latest_imagegen_contact.png": "86fdcffcf2f67f820255e67d1d0581f0a4595869529a8169f188ecd2073aa43c",
         "source_art/lighthouse_imagegen_source.png": "e3d03569d1113125a3738ef47d568f459a4dc49c2cc2f7d95147833b84877ceb",
         "source_art/lighthouse_imagegen_source_v2.png": "8001686f25aa696ba637296a74a35932bab817e1ac5b83bdfbf0e84fa48be62d",
         "source_art/lune_expression_sheet_source_v5.png": "ddd7ccb679da1ca55ad5eb32a43fdd108c8fa53b2bae0d5b1adfa7e805532466",
         "source_art/lune_imagegen_source.png": "9ed206fb8e00b9ed3457bf6996b96e4e5f1a0761e3ee1e5456c12c09b6fdfbb8",
+        "source_art/lune_radio_pose_source_v1.png": "8ac4d7f699fd4b7bdf8c226e626284f9e2ed44a168abcec1d8a8a7a106679472",
         "source_art/lune_sheet_source.png": "cce07e8ed5d322bf51f339810ac47830ff4bcc979fce60eeabfb19e701236191",
         "source_art/lune_sheet_source_v2.png": "355b7229d9709048a2f47124f87da31ec40a1a75357c9d9b8e4c9d5f91a42b7b",
         "source_art/lune_sheet_source_v3.png": "d88a7b31ccaf643659d432c12d293aee360ece2f1d5217a1e2da05188c6c4c11",
         "source_art/lune_sheet_source_v4.png": "3d1e63bcc286e8f6093c0e089549daae349698cba3f7e79250f08826d78885ab",
+        "source_art/mira_action_pose_source_v1.png": "4876c1e883bed3da1451cafd4ee5d2897666d7cee2db22363db9e5e9fa444b90",
         "source_art/mira_expression_sheet_source_v5.png": "497126b3ada6a4806074ec87efac54c0d7cbbbf2e60a7974251dcc74380bce8d",
         "source_art/mira_expression_sheet_source_v6.png": "9d8a0fcc410de30f570a60a12b4163dd22f5a404854ff52acb4d41385026e570",
         "source_art/mira_imagegen_source.png": "8026dbd88ec0dd3e7397650c6ec5e4527e6aa1599218d0a2c848aba61f217b60",
@@ -32,15 +36,25 @@
         "source_art/mira_sheet_source_v2.png": "57615ccbcdd8a8e80164f8b1abae510dcd38fd0ba3b47cf71e397d54fd74d23b",
         "source_art/mira_sheet_source_v3.png": "a331cf83f00c169dc333a98621ed3f2b3c4253ca93d9b15e0d1d618bd71c0294",
         "source_art/mira_sheet_source_v4.png": "db00d7c580b65b2c90c1dc324bc321b6d5739f2da8bdeb4fabe05a816d768ec6",
+        "source_art/radio_signal_source_v1.png": "9290a6259fbd4547572c1989afe185f35554634830bec521e2c2678e607aae90",
+        "source_art/sunrise_deck_source_v1.png": "acbf2ff6d4586fc75d05c901cac8f095dd25860373b4a61bb4ec6b0e1698fa88",
+        "source_art/title_signal_source_v3.png": "4e6e3f3c8d1c453e5f3adfc49919be853b72da2e63d165566df670268246e2a8",
+        "backgrounds/beacon_lens.png": "2194669d61c0235f274ba009d2b6d8b33335153998873a1080a00844a2b9f88c",
         "backgrounds/cabin_radio.png": "afe51325e327624fbdd2843509a4a827ec78e88cd55672b659e7993b2ee93ef9",
         "backgrounds/deck_night.png": "008130ec1ef022d47416f91cab7b77b1a1b23c50db8c1232d7a69ff42e6bd316",
+        "backgrounds/hatch_key.png": "803976b2eaddcfbada1b265106263349d2e0a96fb4d58582fba27e5d31158014",
         "backgrounds/lighthouse_dawn.png": "11bf7f890965f407936ae4ab0ebb948e9014116112c98bc41c23f92046ecb54c",
-        "backgrounds/title_night.png": "1ffcc158658e011371a5f97aff00cb87e65383cac94c0d8ca154c6ae026f14c2",
+        "backgrounds/radio_closeup.png": "de59feeb66280259fc0405503d1064e97ad3ddcb9e9e903d4399fe7da0da608a",
+        "backgrounds/sunrise_deck.png": "3837f05bcd7fc7ba2262c5fff6ee86e0ac09d12b7f54216e0db95c0c6189c00e",
+        "backgrounds/title_night.png": "5a87520acb0017328aded07ae89d1ffb53b7fa317f0784a6222d8122acbebe3f",
         "characters/lune_alert_blink.png": "f95698d27d79c05d296265911001d6cb6400cc3207f3a13437f199c3182c508e",
         "characters/lune_alert_neutral.png": "622644adedf6dd50eeaec5cf9b2f1f5ae3e88ec73c3acf7010d0ce744b769aa3",
         "characters/lune_alert_talk.png": "239c5945051316290e9daee7ccf0b6826339db5bb64ce6ec6151fd654085abcc",
         "characters/lune_blink.png": "bb1f6f04276cf0911d09ad51ec99eb4b6252613d47dc43404e1a507e72a84b98",
         "characters/lune_neutral.png": "8b8bc6bc1d4383da379a01bf5a7d6007f589e2f5ec7dd47008f294ff82ad06aa",
+        "characters/lune_radio_blink.png": "a169d8002976ae0fc16cae15bc47007bc8902881c1a2727ab531ab0f24156a3f",
+        "characters/lune_radio_neutral.png": "c017146d77cc7ce7e293434829bbc4dd90b420ffdbeef8df3452a1f603ac7982",
+        "characters/lune_radio_talk.png": "e3bd1f6141c1ce54f07f43f16e98aba763349b1141938ad779a3b434f4681ef1",
         "characters/lune_resolved_blink.png": "d9cc0c4eb80fadc317aef3186e538d42cba279f9db42d235b55137c24fb30ab5",
         "characters/lune_resolved_neutral.png": "2a971ae5c8bf012b00bed383afdf959eb53cb53e528aeb1003140af63211fbec",
         "characters/lune_resolved_talk.png": "4dedd6bf1d05ba1cabf4b83239ba4b5334b2475b869846beff680d4052eaeb36",
@@ -48,6 +62,9 @@
         "characters/lune_warm_blink.png": "ce5bd01e8d307b24eb14f5cf505e231b288445f5abaad1b898a7b589ad09e75e",
         "characters/lune_warm_neutral.png": "61dffc4f8cadc549d625350abfe00a43c79d4f911efd38f3fff0a8d43de53319",
         "characters/lune_warm_talk.png": "e1b4a94e4a41f241b1bbbc53e1f6e78a0c9d94c0f1ee9fc772f5e9235f4b7093",
+        "characters/mira_action_blink.png": "e02875ffc9dbdfc442f28b34996ea11061c1c9cac6f7c3143ca3840a133aaaf1",
+        "characters/mira_action_neutral.png": "9e65911aa8a771b64885244b6edc1dbaae6c9a72ac39c7acd4c783f7b8750a66",
+        "characters/mira_action_talk.png": "c3435ffe8aee3ade0ad5ded510b20fb4dc6e648bfcb9ef78999b36c0ff9cbd52",
         "characters/mira_blink.png": "689d8fe01b7a8256d28d2dcc856e94a7967776861ac0d57dbbb979152ffd0f4a",
         "characters/mira_neutral.png": "72c0d4efee5fb56a006cd5d1cbdec17105a9a582586f0987a5f58136a3ff27c2",
         "characters/mira_resolved_blink.png": "1a7f39416798415439c6afebf08f4e8ee9df66ee6a97cb3a7c35e05c8b4d771e",
@@ -70,13 +87,13 @@
         "sfx/wind_soft.wav": "dfe4ccf9ec92137d51f47be8696d18e0035bd5f486b84e8236697234ab1d5598"
       },
       "generated_runtime_hashes": {
-        "src/game_data.c": "a47a58df6c8a13ac359087bab0e67d418f9ee40f8bfe2fd89080907e56ef71c8",
-        "src/game_data.h": "4698d50a875cb4ac27bedfbaf34253c20f2e74f7307f3781d9965fd7aeaf7470"
+        "src/game_data.c": "c76676fd6ba4fa6d89b6c702fe839270a300592aeb4a41d168af5367d4b402fc",
+        "src/game_data.h": "f426295fd51d73d5fc4f294fc2730dff7faf9330a50b9a9280b5b97dc7e78f89"
       },
       "stage1_elf": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/build/signal-before-dawn-slice/signal-before-dawn-slice_stage1.elf",
-        "bytes": 615672,
-        "sha256": "a69f172a0972f2302d6caddf53e04b1356acbcbe96cee4d2bbb2d1ad275c27ab"
+        "bytes": 783936,
+        "sha256": "f2c7a244f82a764ce0f2398ddf559a6925484bb2e68c6ea0e32fac2889e71b60"
       },
       "generated_header_counts": {
         "NUM_NODES": 46,
@@ -85,22 +102,22 @@
         "NUM_CYG_SFX": 0,
         "NUM_TRACKS": 8,
         "NUM_SFX": 8,
-        "NUM_BG_ASSETS": 4,
+        "NUM_BG_ASSETS": 8,
         "NUM_FG_ASSETS": 0,
         "NUM_FG_ANIM_PATCHES": 1,
-        "NUM_CHAR_ASSETS": 24
+        "NUM_CHAR_ASSETS": 30
       },
       "rom": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn-slice.wsc",
         "size_bytes": 8388608,
-        "sha256": "c598bff29cce81e6c859d325ce040d8a4834d22d2464e687fce0256e2296f995",
-        "disk_sha256": "c598bff29cce81e6c859d325ce040d8a4834d22d2464e687fce0256e2296f995"
+        "sha256": "300fec7a85cdbaa001572d09d31a85de6f511177e06fe273570e99bd4b7aa900",
+        "disk_sha256": "300fec7a85cdbaa001572d09d31a85de6f511177e06fe273570e99bd4b7aa900"
       },
       "emulator": {
         "module": "wswan(WonderSwan)",
-        "rom_md5": "0xcf183d4fe1212b24315a3adbc4b5716c",
-        "recorded_checksum": "0xb9ea",
-        "real_checksum": "0xb9ea"
+        "rom_md5": "0x01cf81ce05052a479c6533bc82b55c9f",
+        "recorded_checksum": "0x2977",
+        "real_checksum": "0x2977"
       },
       "report_ok": {
         "build": true,
@@ -111,21 +128,25 @@
     {
       "label": "build-2",
       "build_mode": "full",
-      "project_sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41",
+      "project_sha256": "ae104267326e1ebbf3153475f8061e17faa2319816022c42616d4ec5669e5a79",
       "asset_hashes": {
+        "source_art/beacon_lens_source_v1.png": "4f9d25f36eb85064346b99423460a297d76125690b7d29bf91e564196d4c2e9a",
         "source_art/cabin_imagegen_source.png": "dd2cda148577504a4d12503884121528aa7904f7459610cdf63ce84ce07ebbbf",
         "source_art/cabin_imagegen_source_v2.png": "25a6be8f728ed4f6a5760c58ec9d22cde37d3f2214bfe8d6c6a707093bbee526",
         "source_art/deck_imagegen_source.png": "f53fcc5e19a5b3172a8d3ed6b8051d50be4310b5e6d0213321d9b3554261766b",
         "source_art/deck_imagegen_source_v2.png": "afb25a40787f22bb31fe193877227914ad4d584288e9a95da9971fbdb2cb9684",
+        "source_art/hatch_key_source_v1.png": "9bb415aa455fdafbe566ff4573ccd3664af7b654c5c24116f2a4df52b787dcc8",
         "source_art/latest_imagegen_contact.png": "86fdcffcf2f67f820255e67d1d0581f0a4595869529a8169f188ecd2073aa43c",
         "source_art/lighthouse_imagegen_source.png": "e3d03569d1113125a3738ef47d568f459a4dc49c2cc2f7d95147833b84877ceb",
         "source_art/lighthouse_imagegen_source_v2.png": "8001686f25aa696ba637296a74a35932bab817e1ac5b83bdfbf0e84fa48be62d",
         "source_art/lune_expression_sheet_source_v5.png": "ddd7ccb679da1ca55ad5eb32a43fdd108c8fa53b2bae0d5b1adfa7e805532466",
         "source_art/lune_imagegen_source.png": "9ed206fb8e00b9ed3457bf6996b96e4e5f1a0761e3ee1e5456c12c09b6fdfbb8",
+        "source_art/lune_radio_pose_source_v1.png": "8ac4d7f699fd4b7bdf8c226e626284f9e2ed44a168abcec1d8a8a7a106679472",
         "source_art/lune_sheet_source.png": "cce07e8ed5d322bf51f339810ac47830ff4bcc979fce60eeabfb19e701236191",
         "source_art/lune_sheet_source_v2.png": "355b7229d9709048a2f47124f87da31ec40a1a75357c9d9b8e4c9d5f91a42b7b",
         "source_art/lune_sheet_source_v3.png": "d88a7b31ccaf643659d432c12d293aee360ece2f1d5217a1e2da05188c6c4c11",
         "source_art/lune_sheet_source_v4.png": "3d1e63bcc286e8f6093c0e089549daae349698cba3f7e79250f08826d78885ab",
+        "source_art/mira_action_pose_source_v1.png": "4876c1e883bed3da1451cafd4ee5d2897666d7cee2db22363db9e5e9fa444b90",
         "source_art/mira_expression_sheet_source_v5.png": "497126b3ada6a4806074ec87efac54c0d7cbbbf2e60a7974251dcc74380bce8d",
         "source_art/mira_expression_sheet_source_v6.png": "9d8a0fcc410de30f570a60a12b4163dd22f5a404854ff52acb4d41385026e570",
         "source_art/mira_imagegen_source.png": "8026dbd88ec0dd3e7397650c6ec5e4527e6aa1599218d0a2c848aba61f217b60",
@@ -133,15 +154,25 @@
         "source_art/mira_sheet_source_v2.png": "57615ccbcdd8a8e80164f8b1abae510dcd38fd0ba3b47cf71e397d54fd74d23b",
         "source_art/mira_sheet_source_v3.png": "a331cf83f00c169dc333a98621ed3f2b3c4253ca93d9b15e0d1d618bd71c0294",
         "source_art/mira_sheet_source_v4.png": "db00d7c580b65b2c90c1dc324bc321b6d5739f2da8bdeb4fabe05a816d768ec6",
+        "source_art/radio_signal_source_v1.png": "9290a6259fbd4547572c1989afe185f35554634830bec521e2c2678e607aae90",
+        "source_art/sunrise_deck_source_v1.png": "acbf2ff6d4586fc75d05c901cac8f095dd25860373b4a61bb4ec6b0e1698fa88",
+        "source_art/title_signal_source_v3.png": "4e6e3f3c8d1c453e5f3adfc49919be853b72da2e63d165566df670268246e2a8",
+        "backgrounds/beacon_lens.png": "2194669d61c0235f274ba009d2b6d8b33335153998873a1080a00844a2b9f88c",
         "backgrounds/cabin_radio.png": "afe51325e327624fbdd2843509a4a827ec78e88cd55672b659e7993b2ee93ef9",
         "backgrounds/deck_night.png": "008130ec1ef022d47416f91cab7b77b1a1b23c50db8c1232d7a69ff42e6bd316",
+        "backgrounds/hatch_key.png": "803976b2eaddcfbada1b265106263349d2e0a96fb4d58582fba27e5d31158014",
         "backgrounds/lighthouse_dawn.png": "11bf7f890965f407936ae4ab0ebb948e9014116112c98bc41c23f92046ecb54c",
-        "backgrounds/title_night.png": "1ffcc158658e011371a5f97aff00cb87e65383cac94c0d8ca154c6ae026f14c2",
+        "backgrounds/radio_closeup.png": "de59feeb66280259fc0405503d1064e97ad3ddcb9e9e903d4399fe7da0da608a",
+        "backgrounds/sunrise_deck.png": "3837f05bcd7fc7ba2262c5fff6ee86e0ac09d12b7f54216e0db95c0c6189c00e",
+        "backgrounds/title_night.png": "5a87520acb0017328aded07ae89d1ffb53b7fa317f0784a6222d8122acbebe3f",
         "characters/lune_alert_blink.png": "f95698d27d79c05d296265911001d6cb6400cc3207f3a13437f199c3182c508e",
         "characters/lune_alert_neutral.png": "622644adedf6dd50eeaec5cf9b2f1f5ae3e88ec73c3acf7010d0ce744b769aa3",
         "characters/lune_alert_talk.png": "239c5945051316290e9daee7ccf0b6826339db5bb64ce6ec6151fd654085abcc",
         "characters/lune_blink.png": "bb1f6f04276cf0911d09ad51ec99eb4b6252613d47dc43404e1a507e72a84b98",
         "characters/lune_neutral.png": "8b8bc6bc1d4383da379a01bf5a7d6007f589e2f5ec7dd47008f294ff82ad06aa",
+        "characters/lune_radio_blink.png": "a169d8002976ae0fc16cae15bc47007bc8902881c1a2727ab531ab0f24156a3f",
+        "characters/lune_radio_neutral.png": "c017146d77cc7ce7e293434829bbc4dd90b420ffdbeef8df3452a1f603ac7982",
+        "characters/lune_radio_talk.png": "e3bd1f6141c1ce54f07f43f16e98aba763349b1141938ad779a3b434f4681ef1",
         "characters/lune_resolved_blink.png": "d9cc0c4eb80fadc317aef3186e538d42cba279f9db42d235b55137c24fb30ab5",
         "characters/lune_resolved_neutral.png": "2a971ae5c8bf012b00bed383afdf959eb53cb53e528aeb1003140af63211fbec",
         "characters/lune_resolved_talk.png": "4dedd6bf1d05ba1cabf4b83239ba4b5334b2475b869846beff680d4052eaeb36",
@@ -149,6 +180,9 @@
         "characters/lune_warm_blink.png": "ce5bd01e8d307b24eb14f5cf505e231b288445f5abaad1b898a7b589ad09e75e",
         "characters/lune_warm_neutral.png": "61dffc4f8cadc549d625350abfe00a43c79d4f911efd38f3fff0a8d43de53319",
         "characters/lune_warm_talk.png": "e1b4a94e4a41f241b1bbbc53e1f6e78a0c9d94c0f1ee9fc772f5e9235f4b7093",
+        "characters/mira_action_blink.png": "e02875ffc9dbdfc442f28b34996ea11061c1c9cac6f7c3143ca3840a133aaaf1",
+        "characters/mira_action_neutral.png": "9e65911aa8a771b64885244b6edc1dbaae6c9a72ac39c7acd4c783f7b8750a66",
+        "characters/mira_action_talk.png": "c3435ffe8aee3ade0ad5ded510b20fb4dc6e648bfcb9ef78999b36c0ff9cbd52",
         "characters/mira_blink.png": "689d8fe01b7a8256d28d2dcc856e94a7967776861ac0d57dbbb979152ffd0f4a",
         "characters/mira_neutral.png": "72c0d4efee5fb56a006cd5d1cbdec17105a9a582586f0987a5f58136a3ff27c2",
         "characters/mira_resolved_blink.png": "1a7f39416798415439c6afebf08f4e8ee9df66ee6a97cb3a7c35e05c8b4d771e",
@@ -171,13 +205,13 @@
         "sfx/wind_soft.wav": "dfe4ccf9ec92137d51f47be8696d18e0035bd5f486b84e8236697234ab1d5598"
       },
       "generated_runtime_hashes": {
-        "src/game_data.c": "a47a58df6c8a13ac359087bab0e67d418f9ee40f8bfe2fd89080907e56ef71c8",
-        "src/game_data.h": "4698d50a875cb4ac27bedfbaf34253c20f2e74f7307f3781d9965fd7aeaf7470"
+        "src/game_data.c": "c76676fd6ba4fa6d89b6c702fe839270a300592aeb4a41d168af5367d4b402fc",
+        "src/game_data.h": "f426295fd51d73d5fc4f294fc2730dff7faf9330a50b9a9280b5b97dc7e78f89"
       },
       "stage1_elf": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/build/signal-before-dawn-slice/signal-before-dawn-slice_stage1.elf",
-        "bytes": 615672,
-        "sha256": "a69f172a0972f2302d6caddf53e04b1356acbcbe96cee4d2bbb2d1ad275c27ab"
+        "bytes": 783936,
+        "sha256": "f2c7a244f82a764ce0f2398ddf559a6925484bb2e68c6ea0e32fac2889e71b60"
       },
       "generated_header_counts": {
         "NUM_NODES": 46,
@@ -186,22 +220,22 @@
         "NUM_CYG_SFX": 0,
         "NUM_TRACKS": 8,
         "NUM_SFX": 8,
-        "NUM_BG_ASSETS": 4,
+        "NUM_BG_ASSETS": 8,
         "NUM_FG_ASSETS": 0,
         "NUM_FG_ANIM_PATCHES": 1,
-        "NUM_CHAR_ASSETS": 24
+        "NUM_CHAR_ASSETS": 30
       },
       "rom": {
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn-slice.wsc",
         "size_bytes": 8388608,
-        "sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7",
-        "disk_sha256": "7e9e6713cb435803dbb16641607cab3140331b6bddbc7c7a47560f15520efbd7"
+        "sha256": "773bc348619b760b6b782fb524191b35e2673a30465a9c3d2da3f38cd8fa7154",
+        "disk_sha256": "773bc348619b760b6b782fb524191b35e2673a30465a9c3d2da3f38cd8fa7154"
       },
       "emulator": {
         "module": "wswan(WonderSwan)",
-        "rom_md5": "0x478b4733ef200a764f657429543a5cd3",
-        "recorded_checksum": "0xc413",
-        "real_checksum": "0xc413"
+        "rom_md5": "0x925d4c18a9a8b253154a115d12682c39",
+        "recorded_checksum": "0xfec1",
+        "real_checksum": "0xfec1"
       },
       "report_ok": {
         "build": true,

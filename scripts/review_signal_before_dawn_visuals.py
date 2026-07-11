@@ -26,11 +26,12 @@ STORYBOARD_LABEL_H = 18
 STORYBOARD_GAP = 14
 STORYBOARD_MARGIN = 12
 FACE_ACTING_BOX = (28, 36, 68, 72)
-EXPRESSION_AUDITION_SHEET_SIZE = [900, 1408]
+EXPRESSION_AUDITION_SHEET_SIZE = [900, 1748]
+EXPECTED_SCENE_COUNT = 35
 
 EXPECTED_MOODS = {
-    "mira": {"worried", "resolved", "smile"},
-    "lune": {"alert", "warm", "resolved"},
+    "mira": {"worried", "resolved", "smile", "action"},
+    "lune": {"alert", "warm", "resolved", "radio"},
 }
 BASE_CHARACTER_IDS = {"char_mira_neutral", "char_lune_neutral"}
 MAX_CHOICE_LABEL_CHARS = 22
@@ -44,6 +45,7 @@ MIN_MOOD_PAIR_FACE_DELTA = 28
 MIN_SIDE_POSITION_SHARE = 0.25
 MAX_SAME_SIDE_STAGING_RUN = 5
 REVIEW_FOCUS_COUNT = 5
+NON_PORTRAIT_BACKGROUND_IDS = {"bg_title_night"}
 
 
 def load_json(path: Path) -> dict[str, Any]:
@@ -352,6 +354,8 @@ def all_background_lane_matrix(
         asset_id for asset_id in character_ids if parse_character_id(str(asset_id) or "") and str(asset_id).endswith("_neutral")
     )
     for bg_id, bg_path in sorted(background_by_id.items()):
+        if bg_id in NON_PORTRAIT_BACKGROUND_IDS:
+            continue
         if not bg_path.exists():
             continue
         for char_id in neutral_character_ids:
@@ -399,6 +403,8 @@ def main() -> int:
     }
 
     scene_nodes = [node for node in project.get("nodes") or [] if node.get("type") == "scene"]
+    if len(scene_nodes) != EXPECTED_SCENE_COUNT:
+        errors.append(f"Project has {len(scene_nodes)} scenes, expected {EXPECTED_SCENE_COUNT}")
     mood_usage: dict[str, Counter[str]] = defaultdict(Counter)
     position_usage: Counter[str] = Counter()
     scene_facts: list[dict[str, Any]] = []

@@ -97,9 +97,12 @@ env WSCVN_SCREENSHOT=/private/tmp/<slug>-title.png \
     --debug.scriptWindow.allowIoOsAccess=true --timeout=10
 ```
 
-To advance from a title screen before capture, add a comma-separated frame
-schedule such as `WSCVN_PRESS_A_FRAMES=120,340`. The first press starts the
-game; later presses can clear `{pause}` waits.
+Inputs use comma-separated frame schedules and may be combined. Set
+`WSCVN_PRESS_<BUTTON>_FRAMES`, where `<BUTTON>` is `A`, `B`, or `START`;
+`UP`, `DOWN`, `LEFT`, or `RIGHT` for the primary directional pad; or `UP2`,
+`DOWN2`, `LEFT2`, or `RIGHT2` for the secondary pad. `WSCVN_PRESS_DURATION`
+controls the shared hold length (default 2 frames), so scripted captures can
+navigate choices as well as clear `{pause}` waits.
 
 Save approved captures under the game's asset tree and bind one through:
 

@@ -1,11 +1,15 @@
 {
   "ok": true,
-  "generated_at": "2026-07-10T16:22:02.168665",
+  "generated_at": "2026-07-10T19:26:33.291398",
   "active_background_sources": {
+    "beacon_lens.png": "beacon_lens_source_v1.png",
     "cabin_radio.png": "cabin_imagegen_source_v2.png",
     "deck_night.png": "deck_imagegen_source_v2.png",
+    "hatch_key.png": "hatch_key_source_v1.png",
     "lighthouse_dawn.png": "lighthouse_imagegen_source_v2.png",
-    "title_night.png": "deck_imagegen_source_v2.png"
+    "radio_closeup.png": "radio_signal_source_v1.png",
+    "sunrise_deck.png": "sunrise_deck_source_v1.png",
+    "title_night.png": "title_signal_source_v3.png"
   },
   "active_character_sources": {
     "lune": "lune_sheet_source_v4.png",
@@ -15,7 +19,36 @@
     "lune": "lune_expression_sheet_source_v5.png",
     "mira": "mira_expression_sheet_source_v6.png"
   },
+  "active_pose_sources": {
+    "lune_radio": "lune_radio_pose_source_v1.png",
+    "mira_action": "mira_action_pose_source_v1.png"
+  },
   "outputs": {
+    "backgrounds/beacon_lens.png": {
+      "derived_from": "sources/beacon_lens_source_v1.png",
+      "source_sha256": "4f9d25f36eb85064346b99423460a297d76125690b7d29bf91e564196d4c2e9a",
+      "output_sha256": "2194669d61c0235f274ba009d2b6d8b33335153998873a1080a00844a2b9f88c",
+      "source_metrics": {
+        "kind": "background",
+        "size": [
+          1562,
+          1007
+        ],
+        "sha256": "4f9d25f36eb85064346b99423460a297d76125690b7d29bf91e564196d4c2e9a",
+        "aspect": 1.5511
+      },
+      "output_metrics": {
+        "kind": "background",
+        "size": [
+          224,
+          144
+        ],
+        "tiles": 504,
+        "visible_colors": 14,
+        "wsc_12bit_snapped": true,
+        "textbox_zone_luma": 8.52
+      }
+    },
     "backgrounds/cabin_radio.png": {
       "derived_from": "sources/cabin_imagegen_source_v2.png",
       "source_sha256": "25a6be8f728ed4f6a5760c58ec9d22cde37d3f2214bfe8d6c6a707093bbee526",
@@ -66,6 +99,31 @@
         "textbox_zone_luma": 34.45
       }
     },
+    "backgrounds/hatch_key.png": {
+      "derived_from": "sources/hatch_key_source_v1.png",
+      "source_sha256": "9bb415aa455fdafbe566ff4573ccd3664af7b654c5c24116f2a4df52b787dcc8",
+      "output_sha256": "803976b2eaddcfbada1b265106263349d2e0a96fb4d58582fba27e5d31158014",
+      "source_metrics": {
+        "kind": "background",
+        "size": [
+          1672,
+          941
+        ],
+        "sha256": "9bb415aa455fdafbe566ff4573ccd3664af7b654c5c24116f2a4df52b787dcc8",
+        "aspect": 1.7768
+      },
+      "output_metrics": {
+        "kind": "background",
+        "size": [
+          224,
+          144
+        ],
+        "tiles": 504,
+        "visible_colors": 15,
+        "wsc_12bit_snapped": true,
+        "textbox_zone_luma": 34.14
+      }
+    },
     "backgrounds/lighthouse_dawn.png": {
       "derived_from": "sources/lighthouse_imagegen_source_v2.png",
       "source_sha256": "8001686f25aa696ba637296a74a35932bab817e1ac5b83bdfbf0e84fa48be62d",
@@ -91,18 +149,18 @@
         "textbox_zone_luma": 33.67
       }
     },
-    "backgrounds/title_night.png": {
-      "derived_from": "sources/deck_imagegen_source_v2.png",
-      "source_sha256": "afb25a40787f22bb31fe193877227914ad4d584288e9a95da9971fbdb2cb9684",
-      "output_sha256": "1ffcc158658e011371a5f97aff00cb87e65383cac94c0d8ca154c6ae026f14c2",
+    "backgrounds/radio_closeup.png": {
+      "derived_from": "sources/radio_signal_source_v1.png",
+      "source_sha256": "9290a6259fbd4547572c1989afe185f35554634830bec521e2c2678e607aae90",
+      "output_sha256": "de59feeb66280259fc0405503d1064e97ad3ddcb9e9e903d4399fe7da0da608a",
       "source_metrics": {
         "kind": "background",
         "size": [
-          1672,
-          940
+          1563,
+          1006
         ],
-        "sha256": "afb25a40787f22bb31fe193877227914ad4d584288e9a95da9971fbdb2cb9684",
-        "aspect": 1.7787
+        "sha256": "9290a6259fbd4547572c1989afe185f35554634830bec521e2c2678e607aae90",
+        "aspect": 1.5537
       },
       "output_metrics": {
         "kind": "background",
@@ -113,9 +171,59 @@
         "tiles": 504,
         "visible_colors": 15,
         "wsc_12bit_snapped": true,
-        "textbox_zone_luma": 34.45
+        "textbox_zone_luma": 17.81
+      }
+    },
+    "backgrounds/sunrise_deck.png": {
+      "derived_from": "sources/sunrise_deck_source_v1.png",
+      "source_sha256": "acbf2ff6d4586fc75d05c901cac8f095dd25860373b4a61bb4ec6b0e1698fa88",
+      "output_sha256": "3837f05bcd7fc7ba2262c5fff6ee86e0ac09d12b7f54216e0db95c0c6189c00e",
+      "source_metrics": {
+        "kind": "background",
+        "size": [
+          1566,
+          1005
+        ],
+        "sha256": "acbf2ff6d4586fc75d05c901cac8f095dd25860373b4a61bb4ec6b0e1698fa88",
+        "aspect": 1.5582
       },
-      "derivation": "deck_source_grade_plus_palette_locked_title_plaque"
+      "output_metrics": {
+        "kind": "background",
+        "size": [
+          224,
+          144
+        ],
+        "tiles": 504,
+        "visible_colors": 16,
+        "wsc_12bit_snapped": true,
+        "textbox_zone_luma": 35.47
+      }
+    },
+    "backgrounds/title_night.png": {
+      "derived_from": "sources/title_signal_source_v3.png",
+      "source_sha256": "4e6e3f3c8d1c453e5f3adfc49919be853b72da2e63d165566df670268246e2a8",
+      "output_sha256": "5a87520acb0017328aded07ae89d1ffb53b7fa317f0784a6222d8122acbebe3f",
+      "source_metrics": {
+        "kind": "background",
+        "size": [
+          1563,
+          1006
+        ],
+        "sha256": "4e6e3f3c8d1c453e5f3adfc49919be853b72da2e63d165566df670268246e2a8",
+        "aspect": 1.5537
+      },
+      "output_metrics": {
+        "kind": "background",
+        "size": [
+          224,
+          144
+        ],
+        "tiles": 504,
+        "visible_colors": 13,
+        "wsc_12bit_snapped": true,
+        "textbox_zone_luma": 23.37
+      },
+      "derivation": "dedicated_title_composition_with_palette_locked_signal_accents"
     },
     "characters/lune_neutral.png": {
       "derived_from": "sources/lune_sheet_source_v4.png",
@@ -628,6 +736,666 @@
         "alpha_components": {
           "component_count": 1,
           "largest_component_pixels": 5306,
+          "largest_component_share": 1.0,
+          "tiny_component_count": 0
+        }
+      }
+    },
+    "characters/lune_radio_neutral.png": {
+      "derived_from": "sources/lune_radio_pose_source_v1.png",
+      "pose_strategy": "single_pose_master_with_local_talk_blink_overlays",
+      "base_character_source": "sources/lune_sheet_source_v4.png",
+      "source_sha256": "8ac4d7f699fd4b7bdf8c226e626284f9e2ed44a168abcec1d8a8a7a106679472",
+      "base_character_source_sha256": "3d1e63bcc286e8f6093c0e089549daae349698cba3f7e79250f08826d78885ab",
+      "output_sha256": "c017146d77cc7ce7e293434829bbc4dd90b420ffdbeef8df3452a1f603ac7982",
+      "source_metrics": {
+        "kind": "character_master",
+        "size": [
+          1536,
+          1024
+        ],
+        "sha256": "8ac4d7f699fd4b7bdf8c226e626284f9e2ed44a168abcec1d8a8a7a106679472",
+        "frames": [
+          {
+            "index": 0,
+            "non_key_ratio": 0.3554,
+            "subject_bbox": [
+              372,
+              29,
+              1177,
+              992
+            ],
+            "subject_bbox_area": 0.4929
+          }
+        ]
+      },
+      "base_character_source_metrics": {
+        "kind": "character_sheet",
+        "size": [
+          2172,
+          724
+        ],
+        "sha256": "3d1e63bcc286e8f6093c0e089549daae349698cba3f7e79250f08826d78885ab",
+        "frames": [
+          {
+            "index": 0,
+            "non_key_ratio": 0.5462,
+            "subject_bbox": [
+              125,
+              34,
+              703,
+              703
+            ],
+            "subject_bbox_area": 0.7377
+          },
+          {
+            "index": 1,
+            "non_key_ratio": 0.5446,
+            "subject_bbox": [
+              116,
+              34,
+              692,
+              703
+            ],
+            "subject_bbox_area": 0.7351
+          },
+          {
+            "index": 2,
+            "non_key_ratio": 0.5418,
+            "subject_bbox": [
+              96,
+              36,
+              670,
+              703
+            ],
+            "subject_bbox_area": 0.7304
+          }
+        ]
+      },
+      "output_metrics": {
+        "kind": "character",
+        "size": [
+          96,
+          128
+        ],
+        "tiles": 192,
+        "visible_colors": 14,
+        "wsc_12bit_snapped": true,
+        "bbox": [
+          8,
+          12,
+          87,
+          101
+        ],
+        "alpha_coverage": 0.4272,
+        "binary_alpha": true,
+        "visible_above_runtime_textbox": 0.8072,
+        "darkest_visible_luma": 0.0,
+        "visible_luma_stddev": 53.53,
+        "face_detail": {
+          "box": [
+            28,
+            36,
+            68,
+            72
+          ],
+          "visible_colors": 13,
+          "luma_stddev": 79.43
+        },
+        "green_fringe_pixels": 0,
+        "alpha_components": {
+          "component_count": 1,
+          "largest_component_pixels": 5250,
+          "largest_component_share": 1.0,
+          "tiny_component_count": 0
+        }
+      }
+    },
+    "characters/lune_radio_talk.png": {
+      "derived_from": "sources/lune_radio_pose_source_v1.png",
+      "pose_strategy": "single_pose_master_with_local_talk_blink_overlays",
+      "base_character_source": "sources/lune_sheet_source_v4.png",
+      "source_sha256": "8ac4d7f699fd4b7bdf8c226e626284f9e2ed44a168abcec1d8a8a7a106679472",
+      "base_character_source_sha256": "3d1e63bcc286e8f6093c0e089549daae349698cba3f7e79250f08826d78885ab",
+      "output_sha256": "e3bd1f6141c1ce54f07f43f16e98aba763349b1141938ad779a3b434f4681ef1",
+      "source_metrics": {
+        "kind": "character_master",
+        "size": [
+          1536,
+          1024
+        ],
+        "sha256": "8ac4d7f699fd4b7bdf8c226e626284f9e2ed44a168abcec1d8a8a7a106679472",
+        "frames": [
+          {
+            "index": 0,
+            "non_key_ratio": 0.3554,
+            "subject_bbox": [
+              372,
+              29,
+              1177,
+              992
+            ],
+            "subject_bbox_area": 0.4929
+          }
+        ]
+      },
+      "base_character_source_metrics": {
+        "kind": "character_sheet",
+        "size": [
+          2172,
+          724
+        ],
+        "sha256": "3d1e63bcc286e8f6093c0e089549daae349698cba3f7e79250f08826d78885ab",
+        "frames": [
+          {
+            "index": 0,
+            "non_key_ratio": 0.5462,
+            "subject_bbox": [
+              125,
+              34,
+              703,
+              703
+            ],
+            "subject_bbox_area": 0.7377
+          },
+          {
+            "index": 1,
+            "non_key_ratio": 0.5446,
+            "subject_bbox": [
+              116,
+              34,
+              692,
+              703
+            ],
+            "subject_bbox_area": 0.7351
+          },
+          {
+            "index": 2,
+            "non_key_ratio": 0.5418,
+            "subject_bbox": [
+              96,
+              36,
+              670,
+              703
+            ],
+            "subject_bbox_area": 0.7304
+          }
+        ]
+      },
+      "output_metrics": {
+        "kind": "character",
+        "size": [
+          96,
+          128
+        ],
+        "tiles": 192,
+        "visible_colors": 14,
+        "wsc_12bit_snapped": true,
+        "bbox": [
+          8,
+          12,
+          87,
+          101
+        ],
+        "alpha_coverage": 0.4272,
+        "binary_alpha": true,
+        "visible_above_runtime_textbox": 0.8072,
+        "darkest_visible_luma": 0.0,
+        "visible_luma_stddev": 53.58,
+        "face_detail": {
+          "box": [
+            28,
+            36,
+            68,
+            72
+          ],
+          "visible_colors": 13,
+          "luma_stddev": 79.67
+        },
+        "green_fringe_pixels": 0,
+        "alpha_components": {
+          "component_count": 1,
+          "largest_component_pixels": 5250,
+          "largest_component_share": 1.0,
+          "tiny_component_count": 0
+        }
+      }
+    },
+    "characters/lune_radio_blink.png": {
+      "derived_from": "sources/lune_radio_pose_source_v1.png",
+      "pose_strategy": "single_pose_master_with_local_talk_blink_overlays",
+      "base_character_source": "sources/lune_sheet_source_v4.png",
+      "source_sha256": "8ac4d7f699fd4b7bdf8c226e626284f9e2ed44a168abcec1d8a8a7a106679472",
+      "base_character_source_sha256": "3d1e63bcc286e8f6093c0e089549daae349698cba3f7e79250f08826d78885ab",
+      "output_sha256": "a169d8002976ae0fc16cae15bc47007bc8902881c1a2727ab531ab0f24156a3f",
+      "source_metrics": {
+        "kind": "character_master",
+        "size": [
+          1536,
+          1024
+        ],
+        "sha256": "8ac4d7f699fd4b7bdf8c226e626284f9e2ed44a168abcec1d8a8a7a106679472",
+        "frames": [
+          {
+            "index": 0,
+            "non_key_ratio": 0.3554,
+            "subject_bbox": [
+              372,
+              29,
+              1177,
+              992
+            ],
+            "subject_bbox_area": 0.4929
+          }
+        ]
+      },
+      "base_character_source_metrics": {
+        "kind": "character_sheet",
+        "size": [
+          2172,
+          724
+        ],
+        "sha256": "3d1e63bcc286e8f6093c0e089549daae349698cba3f7e79250f08826d78885ab",
+        "frames": [
+          {
+            "index": 0,
+            "non_key_ratio": 0.5462,
+            "subject_bbox": [
+              125,
+              34,
+              703,
+              703
+            ],
+            "subject_bbox_area": 0.7377
+          },
+          {
+            "index": 1,
+            "non_key_ratio": 0.5446,
+            "subject_bbox": [
+              116,
+              34,
+              692,
+              703
+            ],
+            "subject_bbox_area": 0.7351
+          },
+          {
+            "index": 2,
+            "non_key_ratio": 0.5418,
+            "subject_bbox": [
+              96,
+              36,
+              670,
+              703
+            ],
+            "subject_bbox_area": 0.7304
+          }
+        ]
+      },
+      "output_metrics": {
+        "kind": "character",
+        "size": [
+          96,
+          128
+        ],
+        "tiles": 192,
+        "visible_colors": 14,
+        "wsc_12bit_snapped": true,
+        "bbox": [
+          8,
+          12,
+          87,
+          101
+        ],
+        "alpha_coverage": 0.4272,
+        "binary_alpha": true,
+        "visible_above_runtime_textbox": 0.8072,
+        "darkest_visible_luma": 0.0,
+        "visible_luma_stddev": 55.37,
+        "face_detail": {
+          "box": [
+            28,
+            36,
+            68,
+            72
+          ],
+          "visible_colors": 13,
+          "luma_stddev": 81.78
+        },
+        "green_fringe_pixels": 0,
+        "alpha_components": {
+          "component_count": 1,
+          "largest_component_pixels": 5250,
+          "largest_component_share": 1.0,
+          "tiny_component_count": 0
+        }
+      }
+    },
+    "characters/mira_action_neutral.png": {
+      "derived_from": "sources/mira_action_pose_source_v1.png",
+      "pose_strategy": "single_pose_master_with_local_talk_blink_overlays",
+      "base_character_source": "sources/mira_sheet_source_v4.png",
+      "source_sha256": "4876c1e883bed3da1451cafd4ee5d2897666d7cee2db22363db9e5e9fa444b90",
+      "base_character_source_sha256": "db00d7c580b65b2c90c1dc324bc321b6d5739f2da8bdeb4fabe05a816d768ec6",
+      "output_sha256": "9e65911aa8a771b64885244b6edc1dbaae6c9a72ac39c7acd4c783f7b8750a66",
+      "source_metrics": {
+        "kind": "character_master",
+        "size": [
+          1086,
+          1448
+        ],
+        "sha256": "4876c1e883bed3da1451cafd4ee5d2897666d7cee2db22363db9e5e9fa444b90",
+        "frames": [
+          {
+            "index": 0,
+            "non_key_ratio": 0.5569,
+            "subject_bbox": [
+              46,
+              48,
+              1046,
+              1398
+            ],
+            "subject_bbox_area": 0.8585
+          }
+        ]
+      },
+      "base_character_source_metrics": {
+        "kind": "character_sheet",
+        "size": [
+          2138,
+          736
+        ],
+        "sha256": "db00d7c580b65b2c90c1dc324bc321b6d5739f2da8bdeb4fabe05a816d768ec6",
+        "frames": [
+          {
+            "index": 0,
+            "non_key_ratio": 0.5466,
+            "subject_bbox": [
+              122,
+              25,
+              692,
+              706
+            ],
+            "subject_bbox_area": 0.7397
+          },
+          {
+            "index": 1,
+            "non_key_ratio": 0.5476,
+            "subject_bbox": [
+              121,
+              25,
+              691,
+              706
+            ],
+            "subject_bbox_area": 0.7407
+          },
+          {
+            "index": 2,
+            "non_key_ratio": 0.5472,
+            "subject_bbox": [
+              118,
+              25,
+              689,
+              706
+            ],
+            "subject_bbox_area": 0.741
+          }
+        ]
+      },
+      "output_metrics": {
+        "kind": "character",
+        "size": [
+          96,
+          128
+        ],
+        "tiles": 192,
+        "visible_colors": 14,
+        "wsc_12bit_snapped": true,
+        "bbox": [
+          14,
+          13,
+          93,
+          111
+        ],
+        "alpha_coverage": 0.4282,
+        "binary_alpha": true,
+        "visible_above_runtime_textbox": 0.729,
+        "darkest_visible_luma": 1.23,
+        "visible_luma_stddev": 53.71,
+        "face_detail": {
+          "box": [
+            28,
+            36,
+            68,
+            72
+          ],
+          "visible_colors": 13,
+          "luma_stddev": 73.38
+        },
+        "green_fringe_pixels": 0,
+        "alpha_components": {
+          "component_count": 1,
+          "largest_component_pixels": 5262,
+          "largest_component_share": 1.0,
+          "tiny_component_count": 0
+        }
+      }
+    },
+    "characters/mira_action_talk.png": {
+      "derived_from": "sources/mira_action_pose_source_v1.png",
+      "pose_strategy": "single_pose_master_with_local_talk_blink_overlays",
+      "base_character_source": "sources/mira_sheet_source_v4.png",
+      "source_sha256": "4876c1e883bed3da1451cafd4ee5d2897666d7cee2db22363db9e5e9fa444b90",
+      "base_character_source_sha256": "db00d7c580b65b2c90c1dc324bc321b6d5739f2da8bdeb4fabe05a816d768ec6",
+      "output_sha256": "c3435ffe8aee3ade0ad5ded510b20fb4dc6e648bfcb9ef78999b36c0ff9cbd52",
+      "source_metrics": {
+        "kind": "character_master",
+        "size": [
+          1086,
+          1448
+        ],
+        "sha256": "4876c1e883bed3da1451cafd4ee5d2897666d7cee2db22363db9e5e9fa444b90",
+        "frames": [
+          {
+            "index": 0,
+            "non_key_ratio": 0.5569,
+            "subject_bbox": [
+              46,
+              48,
+              1046,
+              1398
+            ],
+            "subject_bbox_area": 0.8585
+          }
+        ]
+      },
+      "base_character_source_metrics": {
+        "kind": "character_sheet",
+        "size": [
+          2138,
+          736
+        ],
+        "sha256": "db00d7c580b65b2c90c1dc324bc321b6d5739f2da8bdeb4fabe05a816d768ec6",
+        "frames": [
+          {
+            "index": 0,
+            "non_key_ratio": 0.5466,
+            "subject_bbox": [
+              122,
+              25,
+              692,
+              706
+            ],
+            "subject_bbox_area": 0.7397
+          },
+          {
+            "index": 1,
+            "non_key_ratio": 0.5476,
+            "subject_bbox": [
+              121,
+              25,
+              691,
+              706
+            ],
+            "subject_bbox_area": 0.7407
+          },
+          {
+            "index": 2,
+            "non_key_ratio": 0.5472,
+            "subject_bbox": [
+              118,
+              25,
+              689,
+              706
+            ],
+            "subject_bbox_area": 0.741
+          }
+        ]
+      },
+      "output_metrics": {
+        "kind": "character",
+        "size": [
+          96,
+          128
+        ],
+        "tiles": 192,
+        "visible_colors": 14,
+        "wsc_12bit_snapped": true,
+        "bbox": [
+          14,
+          13,
+          93,
+          111
+        ],
+        "alpha_coverage": 0.4282,
+        "binary_alpha": true,
+        "visible_above_runtime_textbox": 0.729,
+        "darkest_visible_luma": 1.23,
+        "visible_luma_stddev": 53.24,
+        "face_detail": {
+          "box": [
+            28,
+            36,
+            68,
+            72
+          ],
+          "visible_colors": 13,
+          "luma_stddev": 72.69
+        },
+        "green_fringe_pixels": 0,
+        "alpha_components": {
+          "component_count": 1,
+          "largest_component_pixels": 5262,
+          "largest_component_share": 1.0,
+          "tiny_component_count": 0
+        }
+      }
+    },
+    "characters/mira_action_blink.png": {
+      "derived_from": "sources/mira_action_pose_source_v1.png",
+      "pose_strategy": "single_pose_master_with_local_talk_blink_overlays",
+      "base_character_source": "sources/mira_sheet_source_v4.png",
+      "source_sha256": "4876c1e883bed3da1451cafd4ee5d2897666d7cee2db22363db9e5e9fa444b90",
+      "base_character_source_sha256": "db00d7c580b65b2c90c1dc324bc321b6d5739f2da8bdeb4fabe05a816d768ec6",
+      "output_sha256": "e02875ffc9dbdfc442f28b34996ea11061c1c9cac6f7c3143ca3840a133aaaf1",
+      "source_metrics": {
+        "kind": "character_master",
+        "size": [
+          1086,
+          1448
+        ],
+        "sha256": "4876c1e883bed3da1451cafd4ee5d2897666d7cee2db22363db9e5e9fa444b90",
+        "frames": [
+          {
+            "index": 0,
+            "non_key_ratio": 0.5569,
+            "subject_bbox": [
+              46,
+              48,
+              1046,
+              1398
+            ],
+            "subject_bbox_area": 0.8585
+          }
+        ]
+      },
+      "base_character_source_metrics": {
+        "kind": "character_sheet",
+        "size": [
+          2138,
+          736
+        ],
+        "sha256": "db00d7c580b65b2c90c1dc324bc321b6d5739f2da8bdeb4fabe05a816d768ec6",
+        "frames": [
+          {
+            "index": 0,
+            "non_key_ratio": 0.5466,
+            "subject_bbox": [
+              122,
+              25,
+              692,
+              706
+            ],
+            "subject_bbox_area": 0.7397
+          },
+          {
+            "index": 1,
+            "non_key_ratio": 0.5476,
+            "subject_bbox": [
+              121,
+              25,
+              691,
+              706
+            ],
+            "subject_bbox_area": 0.7407
+          },
+          {
+            "index": 2,
+            "non_key_ratio": 0.5472,
+            "subject_bbox": [
+              118,
+              25,
+              689,
+              706
+            ],
+            "subject_bbox_area": 0.741
+          }
+        ]
+      },
+      "output_metrics": {
+        "kind": "character",
+        "size": [
+          96,
+          128
+        ],
+        "tiles": 192,
+        "visible_colors": 14,
+        "wsc_12bit_snapped": true,
+        "bbox": [
+          14,
+          13,
+          93,
+          111
+        ],
+        "alpha_coverage": 0.4282,
+        "binary_alpha": true,
+        "visible_above_runtime_textbox": 0.729,
+        "darkest_visible_luma": 1.23,
+        "visible_luma_stddev": 54.31,
+        "face_detail": {
+          "box": [
+            28,
+            36,
+            68,
+            72
+          ],
+          "visible_colors": 13,
+          "luma_stddev": 74.52
+        },
+        "green_fringe_pixels": 0,
+        "alpha_components": {
+          "component_count": 1,
+          "largest_component_pixels": 5262,
           "largest_component_share": 1.0,
           "tiny_component_count": 0
         }

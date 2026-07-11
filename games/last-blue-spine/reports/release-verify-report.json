@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260710T191732Z-18fbc53916e3.zip",
-      "bytes": 4472090,
-      "sha256": "6ba3625f6546932e7f457446cdab54762c6d3c3c89bba3972e6a9bffb08b82c7"
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T003958Z-22ffba49125c.zip",
+      "bytes": 4472187,
+      "sha256": "461ace47dc2544ef215714283274dcb4e038711adbdbf8ed771b88ec0d65c998"
     },
     "entries": 32,
     "members": 32,
@@ -37,7 +37,7 @@
         "member": "reports/last-blue-spine-qa-report.json",
         "exists": true,
         "bytes": 2532,
-        "sha256": "c8c79b21d599dfdc726efc2e385e38f2035d35c7dc4d90fe9411b623a5aa9e38"
+        "sha256": "8b8a030c3934428b89eca638e3f5da5526ddb38ab9e0289f7bf053633df0b68b"
       }
     },
     "runtime_inputs": {
@@ -47,10 +47,10 @@
         {
           "member": "runtime/src/main.c",
           "exists": true,
-          "bytes": 87870,
-          "sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a",
-          "manifest_bytes": 87870,
-          "manifest_sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a"
+          "bytes": 88119,
+          "sha256": "457bad41ec7d39df3facd9cbfd999039120c1df2cb1b10f9f68171bf8c96f89e",
+          "manifest_bytes": 88119,
+          "manifest_sha256": "457bad41ec7d39df3facd9cbfd999039120c1df2cb1b10f9f68171bf8c96f89e"
         },
         {
           "member": "runtime/src/game_types.h",
@@ -175,9 +175,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "4af73106461aa45e58b1385d573f9bb1e8a321c0a24472430ebeae01f60d81e0",
+        "expected_sha256": "c96d2ebc34af6cb118307b833e54fb05e5fa3fb82edb56b362b73dd8127930b1",
         "exists": true,
-        "sha256": "4af73106461aa45e58b1385d573f9bb1e8a321c0a24472430ebeae01f60d81e0"
+        "sha256": "c96d2ebc34af6cb118307b833e54fb05e5fa3fb82edb56b362b73dd8127930b1"
       },
       "packaged_source_count": 2,
       "backgrounds": {
@@ -263,8 +263,8 @@
     "rom": {
       "member": "rom/last-blue-spine.wsc",
       "bytes": 8388608,
-      "sha256": "18fbc53916e3a2885f6593e187b215743d743c9e20634f9474bc4540fe048c4a",
-      "md5": "0x8aef395f4cd02ddf7faaa07422377169"
+      "sha256": "22ffba49125c5883a12f6cf0e1ecf1ac0d4c8feabdaece8f8ef1226725c24c9d",
+      "md5": "0x883a79a1676e46278c9e067c822c6ee8"
     },
     "review_sheets_report": {
       "present": true,
@@ -338,7 +338,7 @@
       "member": "rom/last-blue-spine.wsc",
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local/last-blue-spine.wsc",
       "bytes": 8388608,
-      "sha256": "18fbc53916e3a2885f6593e187b215743d743c9e20634f9474bc4540fe048c4a"
+      "sha256": "22ffba49125c5883a12f6cf0e1ecf1ac0d4c8feabdaece8f8ef1226725c24c9d"
     },
     "manifest_artifacts": {
       "project": {
@@ -352,9 +352,9 @@
         "present": true,
         "member": "rom/last-blue-spine.wsc",
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local/last-blue-spine.wsc",
-        "sha256": "18fbc53916e3a2885f6593e187b215743d743c9e20634f9474bc4540fe048c4a",
-        "md5": "0x8aef395f4cd02ddf7faaa07422377169",
-        "checksum": "0xca1e"
+        "sha256": "22ffba49125c5883a12f6cf0e1ecf1ac0d4c8feabdaece8f8ef1226725c24c9d",
+        "md5": "0x883a79a1676e46278c9e067c822c6ee8",
+        "checksum": "0x8cbe"
       }
     },
     "release_summary": {

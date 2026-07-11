@@ -23,10 +23,14 @@ REPORT = ASSET_ROOT / "qa-report.json"
 ASSET_PROVENANCE = ASSET_ROOT / "asset-provenance.json"
 AUDITION_APPROVAL_ROOT = ASSET_ROOT / "auditions"
 ACTIVE_BACKGROUND_SOURCES = {
-    "title_night.png": "deck_imagegen_source_v2.png",
+    "title_night.png": "title_signal_source_v3.png",
     "deck_night.png": "deck_imagegen_source_v2.png",
     "cabin_radio.png": "cabin_imagegen_source_v2.png",
     "lighthouse_dawn.png": "lighthouse_imagegen_source_v2.png",
+    "radio_closeup.png": "radio_signal_source_v1.png",
+    "hatch_key.png": "hatch_key_source_v1.png",
+    "beacon_lens.png": "beacon_lens_source_v1.png",
+    "sunrise_deck.png": "sunrise_deck_source_v1.png",
 }
 ACTIVE_CHARACTER_SOURCES = {
     "mira": "mira_sheet_source_v4.png",
@@ -35,6 +39,24 @@ ACTIVE_CHARACTER_SOURCES = {
 ACTIVE_EXPRESSION_SOURCES = {
     "mira": "mira_expression_sheet_source_v6.png",
     "lune": "lune_expression_sheet_source_v5.png",
+}
+POSE_VARIANTS = {
+    "mira_action": {
+        "source": "mira_action_pose_source_v1.png",
+        "character": "mira",
+        "source_kind": "character_master",
+        "pose_strategy": "single_pose_master_with_local_talk_blink_overlays",
+    },
+    "lune_radio": {
+        "source": "lune_radio_pose_source_v1.png",
+        "character": "lune",
+        "source_kind": "character_master",
+        "pose_strategy": "single_pose_master_with_local_talk_blink_overlays",
+    },
+}
+ACTIVE_POSE_SOURCES = {
+    variant: str(spec["source"])
+    for variant, spec in POSE_VARIANTS.items()
 }
 EXPRESSION_VARIANTS = {
     "mira_worried": {"sheet": "mira", "frame": 0},
@@ -59,6 +81,7 @@ ACTIVE_SOURCE_ART = (
     list(ACTIVE_CHARACTER_SOURCES.values())
     + list(ACTIVE_EXPRESSION_SOURCES.values())
     + list(ACTIVE_BACKGROUND_SOURCES.values())
+    + list(ACTIVE_POSE_SOURCES.values())
 )
 PRESERVED_SOURCE_ART = [
     "mira_sheet_source_v3.png",
@@ -85,6 +108,7 @@ EXPECTED_SPRITE_AUDITION_APPROVALS = {
         "character": "mira",
         "sheet_kind": "base",
         "labels": ["neutral", "talk", "blink"],
+        "source_kind": "character_sheet",
         "covered_outputs": base_character_outputs("mira"),
     },
     "lune_base": {
@@ -95,6 +119,7 @@ EXPECTED_SPRITE_AUDITION_APPROVALS = {
         "character": "lune",
         "sheet_kind": "base",
         "labels": ["neutral", "talk", "blink"],
+        "source_kind": "character_sheet",
         "covered_outputs": base_character_outputs("lune"),
     },
     "mira_expression": {
@@ -105,6 +130,8 @@ EXPECTED_SPRITE_AUDITION_APPROVALS = {
         "character": "mira",
         "sheet_kind": "expression",
         "labels": ["worried", "resolved", "smile"],
+        "source_kind": "expression_sheet",
+        "expression_strategy": "source_expression_frame_with_local_talk_blink_overlays",
         "covered_outputs": expression_character_outputs("mira_worried", "mira_resolved", "mira_smile"),
     },
     "lune_expression": {
@@ -115,7 +142,35 @@ EXPECTED_SPRITE_AUDITION_APPROVALS = {
         "character": "lune",
         "sheet_kind": "expression",
         "labels": ["alert", "warm", "resolved"],
+        "source_kind": "expression_sheet",
+        "expression_strategy": "source_expression_frame_with_local_talk_blink_overlays",
         "covered_outputs": expression_character_outputs("lune_alert", "lune_warm", "lune_resolved"),
+    },
+    "mira_action_pose": {
+        "approval": "mira_action_pose_approval.json",
+        "report": "mira_action_pose_audition.json",
+        "png": "mira_action_pose_audition.png",
+        "source": ACTIVE_POSE_SOURCES["mira_action"],
+        "character": "mira_action",
+        "sheet_kind": "expression",
+        "labels": ["action"],
+        "source_kind": POSE_VARIANTS["mira_action"]["source_kind"],
+        "pose_strategy": POSE_VARIANTS["mira_action"]["pose_strategy"],
+        "base_character": POSE_VARIANTS["mira_action"]["character"],
+        "covered_outputs": base_character_outputs("mira_action"),
+    },
+    "lune_radio_pose": {
+        "approval": "lune_radio_pose_approval.json",
+        "report": "lune_radio_pose_audition.json",
+        "png": "lune_radio_pose_audition.png",
+        "source": ACTIVE_POSE_SOURCES["lune_radio"],
+        "character": "lune_radio",
+        "sheet_kind": "expression",
+        "labels": ["radio"],
+        "source_kind": POSE_VARIANTS["lune_radio"]["source_kind"],
+        "pose_strategy": POSE_VARIANTS["lune_radio"]["pose_strategy"],
+        "base_character": POSE_VARIANTS["lune_radio"]["character"],
+        "covered_outputs": base_character_outputs("lune_radio"),
     },
 }
 
@@ -134,6 +189,7 @@ MAX_CHAR_VISIBLE_COLORS = 15
 FACE_DETAIL_BOX = (28, 36, 68, 72)
 SFX_RATE = 4000
 SFX_MAX_SECONDS = 6.0
+EXPECTED_SCENE_COUNT = 35
 
 
 @dataclass
@@ -329,9 +385,10 @@ def source_metrics(path: Path, kind: str) -> dict[str, Any]:
         metrics["aspect"] = round(img.width / max(1, img.height), 4)
     else:
         frames = []
-        for index in range(3):
-            left = round(index * img.width / 3)
-            right = round((index + 1) * img.width / 3)
+        frame_count = 1 if kind == "character_master" else 3
+        for index in range(frame_count):
+            left = round(index * img.width / frame_count)
+            right = round((index + 1) * img.width / frame_count)
             cell = img.crop((left, 0, right, img.height))
             bbox = chroma_bbox(cell)
             bbox_area = 0.0
@@ -521,13 +578,15 @@ def validate_sources(state: CheckState) -> None:
     if missing_preserved:
         state.error(f"Missing preserved source art files: {', '.join(missing_preserved)}")
     source_facts: dict[str, Any] = {}
+    active_sheet_sources = set(ACTIVE_CHARACTER_SOURCES.values()) | set(ACTIVE_EXPRESSION_SOURCES.values())
+    active_pose_sources = set(ACTIVE_POSE_SOURCES.values())
     for name in EXPECTED_SOURCE_ART:
         path = source_dir / name
         if not path.exists():
             continue
         with Image.open(path) as img:
             errors_before = len(state.errors)
-            if name in set(ACTIVE_CHARACTER_SOURCES.values()) | set(ACTIVE_EXPRESSION_SOURCES.values()):
+            if name in active_sheet_sources:
                 if img.width < 1500 or img.height < 600:
                     state.error(f"{name}: active sprite sheet is {img.width}x{img.height}, expected at least 1500x600")
                 cell_ratio = (img.width / 3) / max(1, img.height)
@@ -548,6 +607,20 @@ def validate_sources(state: CheckState) -> None:
                         bbox_area = ((bbox[2] - bbox[0]) * (bbox[3] - bbox[1])) / max(1, cell.width * cell.height)
                         if not (0.40 <= bbox_area <= 0.90):
                             state.error(f"{name}: frame {i + 1} subject bbox covers {bbox_area:.1%} of cell")
+            if name in active_pose_sources:
+                if img.width < 800 or img.height < 700:
+                    state.error(f"{name}: active character master is {img.width}x{img.height}, expected at least 800x700")
+                rgba = img.convert("RGBA")
+                non_key = source_non_key_ratio(rgba)
+                bbox = chroma_bbox(rgba)
+                if not (0.20 <= non_key <= 0.75):
+                    state.error(f"{name}: character master has {non_key:.1%} non-key pixels")
+                if bbox is None:
+                    state.error(f"{name}: character master has no subject pixels")
+                else:
+                    bbox_area = ((bbox[2] - bbox[0]) * (bbox[3] - bbox[1])) / max(1, rgba.width * rgba.height)
+                    if not (0.35 <= bbox_area <= 0.92):
+                        state.error(f"{name}: character master subject bbox covers {bbox_area:.1%} of source")
             if name in ACTIVE_BACKGROUND_SOURCES.values():
                 if img.width < SCREEN_W * 4 or img.height < SCREEN_H * 4:
                     state.error(
@@ -571,6 +644,7 @@ def validate_sources(state: CheckState) -> None:
         "active_background_sources": ACTIVE_BACKGROUND_SOURCES,
         "active_character_sources": ACTIVE_CHARACTER_SOURCES,
         "active_expression_sources": ACTIVE_EXPRESSION_SOURCES,
+        "active_pose_sources": ACTIVE_POSE_SOURCES,
         "preserved_references": PRESERVED_SOURCE_ART,
     }
 
@@ -663,10 +737,26 @@ def validate_sprite_approval_covered_outputs(
             state.error(f"{key}: {output_rel} provenance source hash is stale")
         if provenance_record.get("output_sha256") != output_sha:
             state.error(f"{key}: {output_rel} provenance output hash is stale")
-        if expected["sheet_kind"] == "expression" and (
-            provenance_record.get("expression_strategy") != "source_expression_frame_with_local_talk_blink_overlays"
+        source_metrics_record = provenance_record.get("source_metrics") or {}
+        if source_metrics_record.get("kind") != expected["source_kind"]:
+            state.error(
+                f"{key}: {output_rel} provenance source kind is "
+                f"{source_metrics_record.get('kind')!r}, expected {expected['source_kind']!r}"
+            )
+        if expected.get("expression_strategy") and (
+            provenance_record.get("expression_strategy") != expected["expression_strategy"]
         ):
             state.error(f"{key}: {output_rel} expression strategy is missing or wrong")
+        if expected.get("pose_strategy") and provenance_record.get("pose_strategy") != expected["pose_strategy"]:
+            state.error(f"{key}: {output_rel} pose strategy is missing or wrong")
+        base_character = expected.get("base_character")
+        if base_character:
+            base_rel = f"sources/{ACTIVE_CHARACTER_SOURCES[str(base_character)]}"
+            if provenance_record.get("base_character_source") != base_rel:
+                state.error(
+                    f"{key}: {output_rel} base character source is "
+                    f"{provenance_record.get('base_character_source')!r}, expected {base_rel!r}"
+                )
 
     return expected_approval_paths
 
@@ -811,6 +901,15 @@ def validate_asset_provenance(state: CheckState) -> None:
         return
     if provenance.get("ok") is not True:
         state.error("Asset provenance report is not ok")
+    active_source_maps = {
+        "active_background_sources": ACTIVE_BACKGROUND_SOURCES,
+        "active_character_sources": ACTIVE_CHARACTER_SOURCES,
+        "active_expression_sources": ACTIVE_EXPRESSION_SOURCES,
+        "active_pose_sources": ACTIVE_POSE_SOURCES,
+    }
+    for key, expected_map in active_source_maps.items():
+        if provenance.get(key) != expected_map:
+            state.error(f"Asset provenance {key} does not match the canonical active source map")
     outputs = provenance.get("outputs") or {}
     expected: dict[str, str] = {}
     for output_name, source_name in ACTIVE_BACKGROUND_SOURCES.items():
@@ -818,10 +917,18 @@ def validate_asset_provenance(state: CheckState) -> None:
     for character, source_name in ACTIVE_CHARACTER_SOURCES.items():
         for frame in ("neutral", "talk", "blink"):
             expected[f"characters/{character}_{frame}.png"] = f"sources/{source_name}"
+    for variant, source_name in ACTIVE_POSE_SOURCES.items():
+        for frame in ("neutral", "talk", "blink"):
+            expected[f"characters/{variant}_{frame}.png"] = f"sources/{source_name}"
     for variant, spec in EXPRESSION_VARIANTS.items():
         source_name = ACTIVE_EXPRESSION_SOURCES[str(spec["sheet"])]
         for frame in ("neutral", "talk", "blink"):
             expected[f"characters/{variant}_{frame}.png"] = f"sources/{source_name}"
+    pose_outputs = {
+        f"characters/{variant}_{frame}.png": (variant, spec)
+        for variant, spec in POSE_VARIANTS.items()
+        for frame in ("neutral", "talk", "blink")
+    }
     expression_outputs = {
         f"characters/{variant}_{frame}.png": (variant, spec)
         for variant, spec in EXPRESSION_VARIANTS.items()
@@ -844,7 +951,9 @@ def validate_asset_provenance(state: CheckState) -> None:
         if record.get("source_sha256") != file_sha256(source_path):
             state.error(f"{output_rel}: provenance source hash is stale")
         source_kind = "background" if output_rel.startswith("backgrounds/") else "character_sheet"
-        if output_rel in expression_outputs:
+        if output_rel in pose_outputs:
+            source_kind = str(pose_outputs[output_rel][1]["source_kind"])
+        elif output_rel in expression_outputs:
             source_kind = "expression_sheet"
         expected_source_metrics = source_metrics(source_path, source_kind)
         expected_output_metrics = output_metrics(
@@ -855,6 +964,23 @@ def validate_asset_provenance(state: CheckState) -> None:
             state.error(f"{output_rel}: provenance source metrics are stale or missing")
         if record.get("output_metrics") != expected_output_metrics:
             state.error(f"{output_rel}: provenance output metrics are stale or missing")
+        if output_rel in pose_outputs:
+            _variant, spec = pose_outputs[output_rel]
+            base_rel = f"sources/{ACTIVE_CHARACTER_SOURCES[str(spec['character'])]}"
+            base_path = ASSET_ROOT / base_rel
+            if record.get("pose_strategy") != spec["pose_strategy"]:
+                state.error(f"{output_rel}: pose strategy is missing or wrong")
+            if record.get("base_character_source") != base_rel:
+                state.error(
+                    f"{output_rel}: base character source is "
+                    f"{record.get('base_character_source')!r}, expected {base_rel!r}"
+                )
+            if base_path.exists() and record.get("base_character_source_sha256") != file_sha256(base_path):
+                state.error(f"{output_rel}: base character source hash is stale")
+            if base_path.exists() and record.get("base_character_source_metrics") != source_metrics(
+                base_path, "character_sheet"
+            ):
+                state.error(f"{output_rel}: base character source metrics are stale or missing")
         if output_rel in expression_outputs:
             _variant, spec = expression_outputs[output_rel]
             base_rel = f"sources/{ACTIVE_CHARACTER_SOURCES[str(spec['sheet'])]}"
@@ -896,11 +1022,15 @@ def validate_references(project: dict[str, Any], state: CheckState) -> None:
     sfx_ids = {a.get("id") for a in assets.get("sfx", []) or [] if a.get("id")}
     node_ids = [n.get("id") for n in nodes]
     node_id_set = {nid for nid in node_ids if nid}
+    scene_count = sum(1 for node in nodes if node.get("type") == "scene")
 
     state.facts["node_count"] = len(nodes)
+    state.facts["scene_count"] = scene_count
     state.facts["flag_count"] = len(flags)
     state.facts["track_count"] = len(tracks)
 
+    if scene_count != EXPECTED_SCENE_COUNT:
+        state.error(f"Project has {scene_count} scenes, expected {EXPECTED_SCENE_COUNT}")
     if len(node_id_set) != len([nid for nid in node_ids if nid]):
         state.error("Node IDs must be unique")
     if project.get("startNodeId") not in node_id_set:

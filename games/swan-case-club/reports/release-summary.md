@@ -2,9 +2,9 @@
 
 - Slug: `swan-case-club`
 - ROM: `swan-case-club.wsc`
-- ROM SHA-256: `6c2dae651cb122ead961393223203becd11d6b421143cd39f5529b25fd0b7979`
+- ROM SHA-256: `ad01b9dba38114c24b8e55049a8bbe0e61d6cc19fad6ec416fd8bb819247f88e`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0x4c87` / `0x4c87`
+- Recorded/real checksum: `0x21fa` / `0x21fa`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
 

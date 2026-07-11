@@ -2,6 +2,10 @@
   "schema_version": 1,
   "character": "mira",
   "sheet_kind": "expression",
+  "sprite_offset": [
+    0,
+    0
+  ],
   "labels": [
     "worried",
     "resolved",
@@ -12,11 +16,11 @@
   "tool_provenance": [
     {
       "path": "scripts/audition_wscvn_sprite_sheet.py",
-      "sha256": "679622b784497723d71fa93a4115dcdbb4df1e342ed38bd3249e478d8b762576"
+      "sha256": "ee4ce1260197c0e54fbeb8de8d22d82a0468c0b4861bb3bcef96f61c453071cc"
     },
     {
       "path": "scripts/make_signal_before_dawn_slice.py",
-      "sha256": "04036d568b2ac78e9767f64984d2ccb6b3230bd62f4e0321a8f06a089d4ecb28"
+      "sha256": "0733b750ba26a31f91e3befad301f4705683f6cc09cd17369367d30fcf4de296"
     }
   ],
   "quality": {

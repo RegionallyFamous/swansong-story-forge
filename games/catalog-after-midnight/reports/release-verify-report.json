@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260710T191725Z-b24b54a12373.zip",
-      "bytes": 284035,
-      "sha256": "97dcdc8c2c2242abb3d6e202eddd3c7f2a04048256870f25266077c4bd10670f"
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T003951Z-1a31b5c94355.zip",
+      "bytes": 284136,
+      "sha256": "1912b33070ac3b230fa13672b217aed3d5505e93e9f6e7077249a99c48872322"
     },
     "entries": 32,
     "members": 32,
@@ -37,7 +37,7 @@
         "member": "reports/catalog-after-midnight-qa-report.json",
         "exists": true,
         "bytes": 2880,
-        "sha256": "330f24a5ff7f2527a375d5aca5a5ed0f129ba6a6ba76dfc62d8cfb64a2942441"
+        "sha256": "8c78e0e00572b020ca2d3dbb405bc5512ad40f85da6887830529caf1c20f865f"
       }
     },
     "runtime_inputs": {
@@ -47,10 +47,10 @@
         {
           "member": "runtime/src/main.c",
           "exists": true,
-          "bytes": 87870,
-          "sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a",
-          "manifest_bytes": 87870,
-          "manifest_sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a"
+          "bytes": 88119,
+          "sha256": "457bad41ec7d39df3facd9cbfd999039120c1df2cb1b10f9f68171bf8c96f89e",
+          "manifest_bytes": 88119,
+          "manifest_sha256": "457bad41ec7d39df3facd9cbfd999039120c1df2cb1b10f9f68171bf8c96f89e"
         },
         {
           "member": "runtime/src/game_types.h",
@@ -175,9 +175,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "c774e2c1b17195a688e3890dd8383a616e14e8f8c5609764fb02f61f5ce9b07c",
+        "expected_sha256": "caa2ab8887b6ea6aa5b0f80679ccf4cca7b93571643c99549de5d31881a916c0",
         "exists": true,
-        "sha256": "c774e2c1b17195a688e3890dd8383a616e14e8f8c5609764fb02f61f5ce9b07c"
+        "sha256": "caa2ab8887b6ea6aa5b0f80679ccf4cca7b93571643c99549de5d31881a916c0"
       },
       "packaged_source_count": 2,
       "backgrounds": {
@@ -263,8 +263,8 @@
     "rom": {
       "member": "rom/catalog-after-midnight.wsc",
       "bytes": 8388608,
-      "sha256": "b24b54a12373d8f51ae825f30153780321ed04940924db91ba167b13997e8bd4",
-      "md5": "0xa5d8191ee6c0fbc83591b102dc3e30e5"
+      "sha256": "1a31b5c9435543c0d99d4c2c2c55170925285937e441ff537f507b31f2d74d37",
+      "md5": "0x36ff0cea435f0478e17fefe0f29ec4de"
     },
     "review_sheets_report": {
       "present": true,
@@ -347,7 +347,7 @@
       "member": "rom/catalog-after-midnight.wsc",
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
       "bytes": 8388608,
-      "sha256": "b24b54a12373d8f51ae825f30153780321ed04940924db91ba167b13997e8bd4"
+      "sha256": "1a31b5c9435543c0d99d4c2c2c55170925285937e441ff537f507b31f2d74d37"
     },
     "manifest_artifacts": {
       "project": {
@@ -361,9 +361,9 @@
         "present": true,
         "member": "rom/catalog-after-midnight.wsc",
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
-        "sha256": "b24b54a12373d8f51ae825f30153780321ed04940924db91ba167b13997e8bd4",
-        "md5": "0xa5d8191ee6c0fbc83591b102dc3e30e5",
-        "checksum": "0x9ffc"
+        "sha256": "1a31b5c9435543c0d99d4c2c2c55170925285937e441ff537f507b31f2d74d37",
+        "md5": "0x36ff0cea435f0478e17fefe0f29ec4de",
+        "checksum": "0x7309"
       }
     },
     "release_summary": {

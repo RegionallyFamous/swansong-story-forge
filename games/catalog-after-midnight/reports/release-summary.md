@@ -2,9 +2,9 @@
 
 - Slug: `catalog-after-midnight`
 - ROM: `catalog-after-midnight.wsc`
-- ROM SHA-256: `b24b54a12373d8f51ae825f30153780321ed04940924db91ba167b13997e8bd4`
+- ROM SHA-256: `1a31b5c9435543c0d99d4c2c2c55170925285937e441ff537f507b31f2d74d37`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0x9ffc` / `0x9ffc`
+- Recorded/real checksum: `0x7309` / `0x7309`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
 

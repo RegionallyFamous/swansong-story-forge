@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "approval_type": "wscvn_sprite_audition_approval",
+  "approved_at": "2026-07-11T00:08:37+00:00",
+  "reviewer": "codex",
+  "notes": "Approved Mira worried action pose with receiver and pose-specific face animation.",
+  "character": "mira_action",
+  "sheet_kind": "expression",
+  "labels": [
+    "action"
+  ],
+  "tool_provenance": [
+    {
+      "path": "scripts/audition_wscvn_sprite_sheet.py",
+      "sha256": "ee4ce1260197c0e54fbeb8de8d22d82a0468c0b4861bb3bcef96f61c453071cc"
+    },
+    {
+      "path": "scripts/make_signal_before_dawn_slice.py",
+      "sha256": "0733b750ba26a31f91e3befad301f4705683f6cc09cd17369367d30fcf4de296"
+    }
+  ],
+  "quality": {
+    "status": "pass",
+    "error_count": 0,
+    "warning_count": 0,
+    "info_count": 0,
+    "thresholds": {
+      "max_visible_colors": 15,
+      "min_talk_face_delta": 18,
+      "min_blink_face_delta": 18,
+      "min_alpha_coverage": 0.2,
+      "max_alpha_coverage": 0.75,
+      "max_animation_alpha_changed": 0,
+      "min_visible_above_textbox": 0.52,
+      "max_visible_above_textbox": 0.92,
+      "max_animation_bbox_area": 1200,
+      "max_source_center_drift": 0.09,
+      "max_source_scale_drift": 0.18,
+      "max_sprite_center_drift": 0.04,
+      "max_sprite_scale_drift": 0.08,
+      "max_tiny_color_pixels": 10,
+      "max_green_fringe_pixels": 0,
+      "max_alpha_components": 8,
+      "min_largest_alpha_component_share": 0.96
+    }
+  },
+  "audition_report": {
+    "path": "assets/signal-before-dawn-slice/auditions/mira_action_pose_audition.json",
+    "sha256": "25659ac451a9631178732e99b3377d9a50a0561e76bf5443892ed12ed3207462"
+  },
+  "audition_png": {
+    "path": "assets/signal-before-dawn-slice/auditions/mira_action_pose_audition.png",
+    "sha256": "65edbd2aac7793e4aab1436feeed2b6b5c878f6eb2bd87490999d4796d065933"
+  },
+  "sources": [
+    {
+      "label": "pose",
+      "path": "assets/signal-before-dawn-slice/sources/mira_action_pose_source_v1.png",
+      "sha256": "4876c1e883bed3da1451cafd4ee5d2897666d7cee2db22363db9e5e9fa444b90"
+    }
+  ],
+  "covered_outputs": [
+    {
+      "path": "assets/signal-before-dawn-slice/characters/mira_action_neutral.png",
+      "sha256": "9e65911aa8a771b64885244b6edc1dbaae6c9a72ac39c7acd4c783f7b8750a66"
+    },
+    {
+      "path": "assets/signal-before-dawn-slice/characters/mira_action_talk.png",
+      "sha256": "c3435ffe8aee3ade0ad5ded510b20fb4dc6e648bfcb9ef78999b36c0ff9cbd52"
+    },
+    {
+      "path": "assets/signal-before-dawn-slice/characters/mira_action_blink.png",
+      "sha256": "e02875ffc9dbdfc442f28b34996ea11061c1c9cac6f7c3143ca3840a133aaaf1"
+    }
+  ]
+}

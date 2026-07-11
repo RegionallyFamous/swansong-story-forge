@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-07-10T16:22:02.419490",
+  "generated_at": "2026-07-10T19:26:33.662806",
   "research_constraints": {
     "screen": [
       224,
@@ -25,6 +25,15 @@
   "errors": [],
   "warnings": [],
   "backgrounds": {
+    "beacon_lens.png": {
+      "size": [
+        224,
+        144
+      ],
+      "visible_colors": 14,
+      "textbox_zone_luma": 8.52,
+      "wsc_12bit_snapped": true
+    },
     "cabin_radio.png": {
       "size": [
         224,
@@ -43,6 +52,15 @@
       "textbox_zone_luma": 34.45,
       "wsc_12bit_snapped": true
     },
+    "hatch_key.png": {
+      "size": [
+        224,
+        144
+      ],
+      "visible_colors": 15,
+      "textbox_zone_luma": 34.14,
+      "wsc_12bit_snapped": true
+    },
     "lighthouse_dawn.png": {
       "size": [
         224,
@@ -52,13 +70,31 @@
       "textbox_zone_luma": 33.67,
       "wsc_12bit_snapped": true
     },
-    "title_night.png": {
+    "radio_closeup.png": {
       "size": [
         224,
         144
       ],
       "visible_colors": 15,
-      "textbox_zone_luma": 34.45,
+      "textbox_zone_luma": 17.81,
+      "wsc_12bit_snapped": true
+    },
+    "sunrise_deck.png": {
+      "size": [
+        224,
+        144
+      ],
+      "visible_colors": 16,
+      "textbox_zone_luma": 35.47,
+      "wsc_12bit_snapped": true
+    },
+    "title_night.png": {
+      "size": [
+        224,
+        144
+      ],
+      "visible_colors": 13,
+      "textbox_zone_luma": 23.37,
       "wsc_12bit_snapped": true
     }
   },
@@ -145,6 +181,57 @@
       "visible_colors": 14,
       "alpha_coverage": 0.4325,
       "visible_above_runtime_textbox": 0.8101,
+      "darkest_visible_luma": 0.0,
+      "wsc_12bit_snapped": true
+    },
+    "lune_radio_blink.png": {
+      "size": [
+        96,
+        128
+      ],
+      "bbox": [
+        8,
+        12,
+        87,
+        101
+      ],
+      "visible_colors": 14,
+      "alpha_coverage": 0.4272,
+      "visible_above_runtime_textbox": 0.8072,
+      "darkest_visible_luma": 0.0,
+      "wsc_12bit_snapped": true
+    },
+    "lune_radio_neutral.png": {
+      "size": [
+        96,
+        128
+      ],
+      "bbox": [
+        8,
+        12,
+        87,
+        101
+      ],
+      "visible_colors": 14,
+      "alpha_coverage": 0.4272,
+      "visible_above_runtime_textbox": 0.8072,
+      "darkest_visible_luma": 0.0,
+      "wsc_12bit_snapped": true
+    },
+    "lune_radio_talk.png": {
+      "size": [
+        96,
+        128
+      ],
+      "bbox": [
+        8,
+        12,
+        87,
+        101
+      ],
+      "visible_colors": 14,
+      "alpha_coverage": 0.4272,
+      "visible_above_runtime_textbox": 0.8072,
       "darkest_visible_luma": 0.0,
       "wsc_12bit_snapped": true
     },
@@ -265,6 +352,57 @@
       "alpha_coverage": 0.42,
       "visible_above_runtime_textbox": 0.8084,
       "darkest_visible_luma": 0.0,
+      "wsc_12bit_snapped": true
+    },
+    "mira_action_blink.png": {
+      "size": [
+        96,
+        128
+      ],
+      "bbox": [
+        14,
+        13,
+        93,
+        111
+      ],
+      "visible_colors": 14,
+      "alpha_coverage": 0.4282,
+      "visible_above_runtime_textbox": 0.729,
+      "darkest_visible_luma": 1.23,
+      "wsc_12bit_snapped": true
+    },
+    "mira_action_neutral.png": {
+      "size": [
+        96,
+        128
+      ],
+      "bbox": [
+        14,
+        13,
+        93,
+        111
+      ],
+      "visible_colors": 14,
+      "alpha_coverage": 0.4282,
+      "visible_above_runtime_textbox": 0.729,
+      "darkest_visible_luma": 1.23,
+      "wsc_12bit_snapped": true
+    },
+    "mira_action_talk.png": {
+      "size": [
+        96,
+        128
+      ],
+      "bbox": [
+        14,
+        13,
+        93,
+        111
+      ],
+      "visible_colors": 14,
+      "alpha_coverage": 0.4282,
+      "visible_above_runtime_textbox": 0.729,
+      "darkest_visible_luma": 1.23,
       "wsc_12bit_snapped": true
     },
     "mira_blink.png": {

@@ -5,12 +5,12 @@ Use these paths and commands for Nick's current Mac setup.
 ## Proven Local Paths
 
 - Wonderful Toolchain: `/opt/wonderful`
-- WSC VN Creator checkout:
+- WSC VN Creator checkout (editor, schema, and upstream comparison only):
   `/Users/nick/Documents/GitHub/Visual-Novel-Creator-for-Wonderswan`
-- Runtime directory:
-  `/Users/nick/Documents/GitHub/Visual-Novel-Creator-for-Wonderswan/runtime`
 - Weirdo VN lab:
   `/Users/nick/Documents/GitHub/wonderswan-vn-lab`
+- Polished runtime source and direct-build directory:
+  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local`
 - Current graphics-first sample builder:
   `/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/build_swanlight_ledger.py`
 - Current graphics-first sample project:
@@ -20,7 +20,7 @@ Use these paths and commands for Nick's current Mac setup.
 - Legacy asset-free proof project:
   `/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn.wscvn.json`
 - Legacy asset-free proof ROM:
-  `/Users/nick/Documents/GitHub/Visual-Novel-Creator-for-Wonderswan/runtime/signal-before-dawn.wsc`
+  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn.wsc`
 - Current asset-backed slice project:
   `/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json`
 - Hardened slice build runner:
@@ -158,10 +158,12 @@ Official docs to re-check when hardware assumptions matter:
 ```bash
 git clone https://github.com/maskofsin/Visual-Novel-Creator-for-Wonderswan.git \
   /Users/nick/Documents/GitHub/Visual-Novel-Creator-for-Wonderswan
-cd /Users/nick/Documents/GitHub/Visual-Novel-Creator-for-Wonderswan
-git apply --unidiff-zero \
-  /Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-patches/visual-novel-creator-lab-runtime.patch
 ```
+
+Use that checkout for the browser editor, starter schema, and upstream
+comparison. Do not convert, build, package, or release there. The lab's
+repo-local `runtime-local/` contains the polished runtime and is the build
+source of truth; never replace or bypass it with an unrelated upstream runtime.
 
 Open the browser editor with:
 
@@ -181,8 +183,8 @@ python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/build_signal_befo
 This regenerates assets/project JSON, validates source art/assets/project
 references/story graph/audio/tracker data, runs the reusable graphics contract
 with project wiring checks, runs the reusable text/font contract, runs the
-reusable visual contract, runs visual review, runs the upstream converter,
-builds the ROM, validates again,
+reusable visual contract, runs visual review, runs the repo-local polished
+converter and runtime build, validates again,
 smoke-tests the ROM in Mednafen with an isolated temporary config and dummy SDL
 drivers, and writes:
 
@@ -238,6 +240,11 @@ manual runtime copying:
 ```bash
 python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/build_wscvn_game.py soft-click-sunday
 ```
+
+Its runtime source defaults to the lab's `runtime-local/`. Keep that default
+for builds and releases; do not pass an external checkout through
+`--runtime-source`. The builder's game-local mirror is disposable build state,
+while the repo-local polished runtime is the authoritative template.
 
 After visually reviewing a real emulator PNG/JPEG, bind it without pretending
 the smoke helper reviewed the pixels:
@@ -692,7 +699,7 @@ issue.
 Use a real path, not the placeholder `/path/to/...`.
 
 ```bash
-cd /Users/nick/Documents/GitHub/Visual-Novel-Creator-for-Wonderswan/runtime
+cd /Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local
 source /opt/wonderful/bin/wf-env
 
 make convert JSON=/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn.wscvn.json PY=$(which python3)
@@ -715,14 +722,14 @@ Try Mesen first for a normal app window:
 
 ```bash
 open -a /Applications/Mesen.app \
-  /Users/nick/Documents/GitHub/Visual-Novel-Creator-for-Wonderswan/runtime/signal-before-dawn.wsc
+  /Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn.wsc
 ```
 
 If Mesen launches but does not visibly open the ROM, use Mednafen:
 
 ```bash
 /opt/homebrew/bin/mednafen \
-  /Users/nick/Documents/GitHub/Visual-Novel-Creator-for-Wonderswan/runtime/signal-before-dawn.wsc
+  /Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn.wsc
 ```
 
 Mednafen should report `Using module: wswan(WonderSwan)`, the ROM size, and
@@ -744,9 +751,12 @@ env WSCVN_SCREENSHOT=/private/tmp/swanlight-ledger-title.png \
     --debug.scriptWindow.allowIoOsAccess=true --timeout=10
 ```
 
-The same script accepts `WSCVN_PRESS_A_FRAMES=120,340` to start the game and
-clear a later pause before capture. Bind an approved screenshot through the
-single release command:
+The same script accepts comma-separated `WSCVN_PRESS_<BUTTON>_FRAMES`
+schedules. Use `A`, `B`, or `START`; `UP`, `DOWN`, `LEFT`, or `RIGHT` for the
+primary pad; and `UP2`, `DOWN2`, `LEFT2`, or `RIGHT2` for the secondary pad.
+Combine schedules to follow a route or choice before capture;
+`WSCVN_PRESS_DURATION` sets the shared hold length and defaults to 2 frames.
+Bind an approved screenshot through the single release command:
 
 ```bash
 python3 scripts/ship_wscvn_game.py swanlight-ledger \
@@ -786,21 +796,24 @@ instead of broad infrastructure work.
 
 Use this approach for characters:
 
-- Generate a three-frame sprite sheet per character on flat `#00ff00`.
-- Ask for frames left-to-right: neutral, talking, blink.
-- Require same pose, scale, lighting, and no labels/panel borders.
+- Generate one strong master per character pose on transparency or a safe flat
+  key color; do not ask imagegen to redraw talk and blink frames.
+- Require a clear silhouette, stable scale and lighting, and no labels or panel
+  borders.
 - Prompt for large readable clusters, crisp pixel edges, limited-palette feel,
   and dark colored outlines instead of pure black.
-- Locally chroma-key, split into frames, crop each frame, resize to `96x128`,
-  quantize to 13-15 visible colors, and save transparent PNGs.
+- Locally chroma-key, crop, resize to `96x128`, and quantize the neutral master
+  once to 13-15 visible colors, then derive talk/blink locally. Alternate poses
+  need pose-specific mouth/eye geometry and the same x/y offset in both sprite
+  audition and production conversion.
 
 Use this approach for backgrounds:
 
 - Generate landscape scene art with no characters, text, UI, logos, or speech.
 - Ask for visual-novel composition: clear focal prop, strong planes, uncluttered
   character area, and a calmer lower area for the textbox overlay.
-- Fit/crop to `224x144`, darken the bottom textbox zone if needed, quantize to
-  16 colors without dithering, and validate exact dimensions.
+- Fit/crop to `224x144`, leave the opaque textbox treatment to the runtime,
+  quantize to 16 colors without dithering, and validate exact dimensions.
 
 Use this extra polish pass for WonderSwan Color assets:
 
@@ -821,7 +834,8 @@ Use this extra polish pass for WonderSwan Color assets:
 - Keep `char2Id`/`char3Id` as hidden hardware animation alternates when using
   `blink`, `talking`, or `talk-blink`; do not use those fields as visible
   second-character slots in animated scenes.
-- Favor one readable focal prop, a quiet textbox-safe lower third, and matching
+- Favor cinematic inserts with one readable focal point above the textbox, a
+  quiet portrait lane when a character is present, and matching
   outline/lighting language across the cast.
 - Inspect `font-proof-sheet.png` and `text-preview-sheet.png` alongside the
   sprite sheets. If the font, choices, or speaker tags feel crowded at 224x144,

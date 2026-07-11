@@ -2,9 +2,9 @@
 
 - Slug: `mono-cart-morning`
 - ROM: `mono-cart-morning.wsc`
-- ROM SHA-256: `30d54d816521fe7738e37ce5c3f7e8e9b40ef44e357373136acb606b7e1a253d`
+- ROM SHA-256: `fa2107c30b7a9b8108a951e93aa5c5a9c21c22c5e9c331672cf7b71dc9e85ee3`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0x349f` / `0x349f`
+- Recorded/real checksum: `0x100c` / `0x100c`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
 

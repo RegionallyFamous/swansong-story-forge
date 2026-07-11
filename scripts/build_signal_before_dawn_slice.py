@@ -16,7 +16,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 REPO_ROOT = ROOT
 PROJECT = ROOT / "projects" / "signal-before-dawn-slice.wscvn.json"
-DEFAULT_RUNTIME = Path("/Users/nick/Documents/GitHub/Visual-Novel-Creator-for-Wonderswan/runtime")
+DEFAULT_RUNTIME = ROOT / "runtime-local"
 RUNTIME = Path(os.environ.get("WSC_VN_RUNTIME", str(DEFAULT_RUNTIME))).expanduser().resolve()
 ROM = RUNTIME / "signal-before-dawn-slice.wsc"
 NAME = "signal-before-dawn-slice"

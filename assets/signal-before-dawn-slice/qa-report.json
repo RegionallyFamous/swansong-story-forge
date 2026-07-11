@@ -5,8 +5,8 @@
   "facts": {
     "project": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json",
-      "bytes": 352877,
-      "sha256": "0404f443fa0fcdba70a1b4c2f258b3fc28eda8c7a77ab4fd38d21e5273f52d41"
+      "bytes": 474324,
+      "sha256": "ae104267326e1ebbf3153475f8061e17faa2319816022c42616d4ec5669e5a79"
     },
     "source_art": {
       "mira_sheet_source_v4.png": {
@@ -41,6 +41,14 @@
         "sha256": "ddd7ccb679da1ca55ad5eb32a43fdd108c8fa53b2bae0d5b1adfa7e805532466",
         "contract_ok": true
       },
+      "title_signal_source_v3.png": {
+        "width": 1563,
+        "height": 1006,
+        "mode": "RGB",
+        "bytes": 1574457,
+        "sha256": "4e6e3f3c8d1c453e5f3adfc49919be853b72da2e63d165566df670268246e2a8",
+        "contract_ok": true
+      },
       "deck_imagegen_source_v2.png": {
         "width": 1672,
         "height": 940,
@@ -63,6 +71,54 @@
         "mode": "RGB",
         "bytes": 1471201,
         "sha256": "8001686f25aa696ba637296a74a35932bab817e1ac5b83bdfbf0e84fa48be62d",
+        "contract_ok": true
+      },
+      "radio_signal_source_v1.png": {
+        "width": 1563,
+        "height": 1006,
+        "mode": "RGB",
+        "bytes": 1624501,
+        "sha256": "9290a6259fbd4547572c1989afe185f35554634830bec521e2c2678e607aae90",
+        "contract_ok": true
+      },
+      "hatch_key_source_v1.png": {
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "bytes": 1581590,
+        "sha256": "9bb415aa455fdafbe566ff4573ccd3664af7b654c5c24116f2a4df52b787dcc8",
+        "contract_ok": true
+      },
+      "beacon_lens_source_v1.png": {
+        "width": 1562,
+        "height": 1007,
+        "mode": "RGB",
+        "bytes": 1865862,
+        "sha256": "4f9d25f36eb85064346b99423460a297d76125690b7d29bf91e564196d4c2e9a",
+        "contract_ok": true
+      },
+      "sunrise_deck_source_v1.png": {
+        "width": 1566,
+        "height": 1005,
+        "mode": "RGB",
+        "bytes": 2047238,
+        "sha256": "acbf2ff6d4586fc75d05c901cac8f095dd25860373b4a61bb4ec6b0e1698fa88",
+        "contract_ok": true
+      },
+      "mira_action_pose_source_v1.png": {
+        "width": 1086,
+        "height": 1448,
+        "mode": "RGB",
+        "bytes": 1307785,
+        "sha256": "4876c1e883bed3da1451cafd4ee5d2897666d7cee2db22363db9e5e9fa444b90",
+        "contract_ok": true
+      },
+      "lune_radio_pose_source_v1.png": {
+        "width": 1536,
+        "height": 1024,
+        "mode": "RGB",
+        "bytes": 1430812,
+        "sha256": "8ac4d7f699fd4b7bdf8c226e626284f9e2ed44a168abcec1d8a8a7a106679472",
         "contract_ok": true
       },
       "mira_sheet_source_v3.png": {
@@ -176,16 +232,26 @@
         "lune_sheet_source_v4.png",
         "mira_expression_sheet_source_v6.png",
         "lune_expression_sheet_source_v5.png",
-        "deck_imagegen_source_v2.png",
+        "title_signal_source_v3.png",
         "deck_imagegen_source_v2.png",
         "cabin_imagegen_source_v2.png",
-        "lighthouse_imagegen_source_v2.png"
+        "lighthouse_imagegen_source_v2.png",
+        "radio_signal_source_v1.png",
+        "hatch_key_source_v1.png",
+        "beacon_lens_source_v1.png",
+        "sunrise_deck_source_v1.png",
+        "mira_action_pose_source_v1.png",
+        "lune_radio_pose_source_v1.png"
       ],
       "active_background_sources": {
-        "title_night.png": "deck_imagegen_source_v2.png",
+        "title_night.png": "title_signal_source_v3.png",
         "deck_night.png": "deck_imagegen_source_v2.png",
         "cabin_radio.png": "cabin_imagegen_source_v2.png",
-        "lighthouse_dawn.png": "lighthouse_imagegen_source_v2.png"
+        "lighthouse_dawn.png": "lighthouse_imagegen_source_v2.png",
+        "radio_closeup.png": "radio_signal_source_v1.png",
+        "hatch_key.png": "hatch_key_source_v1.png",
+        "beacon_lens.png": "beacon_lens_source_v1.png",
+        "sunrise_deck.png": "sunrise_deck_source_v1.png"
       },
       "active_character_sources": {
         "mira": "mira_sheet_source_v4.png",
@@ -194,6 +260,10 @@
       "active_expression_sources": {
         "mira": "mira_expression_sheet_source_v6.png",
         "lune": "lune_expression_sheet_source_v5.png"
+      },
+      "active_pose_sources": {
+        "mira_action": "mira_action_pose_source_v1.png",
+        "lune_radio": "lune_radio_pose_source_v1.png"
       },
       "preserved_references": [
         "mira_sheet_source_v3.png",
@@ -226,8 +296,8 @@
         "quality_status": "pass",
         "warning_count": 0,
         "tool_provenance": {
-          "scripts/audition_wscvn_sprite_sheet.py": "679622b784497723d71fa93a4115dcdbb4df1e342ed38bd3249e478d8b762576",
-          "scripts/make_signal_before_dawn_slice.py": "04036d568b2ac78e9767f64984d2ccb6b3230bd62f4e0321a8f06a089d4ecb28"
+          "scripts/audition_wscvn_sprite_sheet.py": "ee4ce1260197c0e54fbeb8de8d22d82a0468c0b4861bb3bcef96f61c453071cc",
+          "scripts/make_signal_before_dawn_slice.py": "0733b750ba26a31f91e3befad301f4705683f6cc09cd17369367d30fcf4de296"
         }
       },
       "lune_base": {
@@ -244,8 +314,8 @@
         "quality_status": "pass",
         "warning_count": 0,
         "tool_provenance": {
-          "scripts/audition_wscvn_sprite_sheet.py": "679622b784497723d71fa93a4115dcdbb4df1e342ed38bd3249e478d8b762576",
-          "scripts/make_signal_before_dawn_slice.py": "04036d568b2ac78e9767f64984d2ccb6b3230bd62f4e0321a8f06a089d4ecb28"
+          "scripts/audition_wscvn_sprite_sheet.py": "ee4ce1260197c0e54fbeb8de8d22d82a0468c0b4861bb3bcef96f61c453071cc",
+          "scripts/make_signal_before_dawn_slice.py": "0733b750ba26a31f91e3befad301f4705683f6cc09cd17369367d30fcf4de296"
         }
       },
       "mira_expression": {
@@ -268,8 +338,8 @@
         "quality_status": "pass",
         "warning_count": 0,
         "tool_provenance": {
-          "scripts/audition_wscvn_sprite_sheet.py": "679622b784497723d71fa93a4115dcdbb4df1e342ed38bd3249e478d8b762576",
-          "scripts/make_signal_before_dawn_slice.py": "04036d568b2ac78e9767f64984d2ccb6b3230bd62f4e0321a8f06a089d4ecb28"
+          "scripts/audition_wscvn_sprite_sheet.py": "ee4ce1260197c0e54fbeb8de8d22d82a0468c0b4861bb3bcef96f61c453071cc",
+          "scripts/make_signal_before_dawn_slice.py": "0733b750ba26a31f91e3befad301f4705683f6cc09cd17369367d30fcf4de296"
         }
       },
       "lune_expression": {
@@ -292,14 +362,50 @@
         "quality_status": "pass",
         "warning_count": 0,
         "tool_provenance": {
-          "scripts/audition_wscvn_sprite_sheet.py": "679622b784497723d71fa93a4115dcdbb4df1e342ed38bd3249e478d8b762576",
-          "scripts/make_signal_before_dawn_slice.py": "04036d568b2ac78e9767f64984d2ccb6b3230bd62f4e0321a8f06a089d4ecb28"
+          "scripts/audition_wscvn_sprite_sheet.py": "ee4ce1260197c0e54fbeb8de8d22d82a0468c0b4861bb3bcef96f61c453071cc",
+          "scripts/make_signal_before_dawn_slice.py": "0733b750ba26a31f91e3befad301f4705683f6cc09cd17369367d30fcf4de296"
+        }
+      },
+      "mira_action_pose": {
+        "approval": "assets/signal-before-dawn-slice/auditions/mira_action_pose_approval.json",
+        "report": "assets/signal-before-dawn-slice/auditions/mira_action_pose_audition.json",
+        "png": "assets/signal-before-dawn-slice/auditions/mira_action_pose_audition.png",
+        "source": "assets/signal-before-dawn-slice/sources/mira_action_pose_source_v1.png",
+        "source_sha256": "4876c1e883bed3da1451cafd4ee5d2897666d7cee2db22363db9e5e9fa444b90",
+        "covered_outputs": [
+          "assets/signal-before-dawn-slice/characters/mira_action_neutral.png",
+          "assets/signal-before-dawn-slice/characters/mira_action_talk.png",
+          "assets/signal-before-dawn-slice/characters/mira_action_blink.png"
+        ],
+        "quality_status": "pass",
+        "warning_count": 0,
+        "tool_provenance": {
+          "scripts/audition_wscvn_sprite_sheet.py": "ee4ce1260197c0e54fbeb8de8d22d82a0468c0b4861bb3bcef96f61c453071cc",
+          "scripts/make_signal_before_dawn_slice.py": "0733b750ba26a31f91e3befad301f4705683f6cc09cd17369367d30fcf4de296"
+        }
+      },
+      "lune_radio_pose": {
+        "approval": "assets/signal-before-dawn-slice/auditions/lune_radio_pose_approval.json",
+        "report": "assets/signal-before-dawn-slice/auditions/lune_radio_pose_audition.json",
+        "png": "assets/signal-before-dawn-slice/auditions/lune_radio_pose_audition.png",
+        "source": "assets/signal-before-dawn-slice/sources/lune_radio_pose_source_v1.png",
+        "source_sha256": "8ac4d7f699fd4b7bdf8c226e626284f9e2ed44a168abcec1d8a8a7a106679472",
+        "covered_outputs": [
+          "assets/signal-before-dawn-slice/characters/lune_radio_neutral.png",
+          "assets/signal-before-dawn-slice/characters/lune_radio_talk.png",
+          "assets/signal-before-dawn-slice/characters/lune_radio_blink.png"
+        ],
+        "quality_status": "pass",
+        "warning_count": 0,
+        "tool_provenance": {
+          "scripts/audition_wscvn_sprite_sheet.py": "ee4ce1260197c0e54fbeb8de8d22d82a0468c0b4861bb3bcef96f61c453071cc",
+          "scripts/make_signal_before_dawn_slice.py": "0733b750ba26a31f91e3befad301f4705683f6cc09cd17369367d30fcf4de296"
         }
       }
     },
     "asset_counts": {
-      "backgrounds": 4,
-      "characters": 24,
+      "backgrounds": 8,
+      "characters": 30,
       "sfx": 8,
       "musicFur": 0,
       "foregrounds": 0
@@ -310,9 +416,9 @@
           "id": "bg_title_night",
           "width": 224,
           "height": 144,
-          "bytes": 14350,
-          "sha256": "1ffcc158658e011371a5f97aff00cb87e65383cac94c0d8ca154c6ae026f14c2",
-          "visible_colors": 15,
+          "bytes": 17093,
+          "sha256": "5a87520acb0017328aded07ae89d1ffb53b7fa317f0784a6222d8122acbebe3f",
+          "visible_colors": 13,
           "tiles": 504
         },
         "deck_night.png": {
@@ -340,6 +446,42 @@
           "bytes": 13494,
           "sha256": "11bf7f890965f407936ae4ab0ebb948e9014116112c98bc41c23f92046ecb54c",
           "visible_colors": 15,
+          "tiles": 504
+        },
+        "radio_closeup.png": {
+          "id": "bg_radio_closeup",
+          "width": 224,
+          "height": 144,
+          "bytes": 16740,
+          "sha256": "de59feeb66280259fc0405503d1064e97ad3ddcb9e9e903d4399fe7da0da608a",
+          "visible_colors": 15,
+          "tiles": 504
+        },
+        "hatch_key.png": {
+          "id": "bg_hatch_key",
+          "width": 224,
+          "height": 144,
+          "bytes": 21389,
+          "sha256": "803976b2eaddcfbada1b265106263349d2e0a96fb4d58582fba27e5d31158014",
+          "visible_colors": 15,
+          "tiles": 504
+        },
+        "beacon_lens.png": {
+          "id": "bg_beacon_lens",
+          "width": 224,
+          "height": 144,
+          "bytes": 12887,
+          "sha256": "2194669d61c0235f274ba009d2b6d8b33335153998873a1080a00844a2b9f88c",
+          "visible_colors": 14,
+          "tiles": 504
+        },
+        "sunrise_deck.png": {
+          "id": "bg_sunrise_deck",
+          "width": 224,
+          "height": 144,
+          "bytes": 14833,
+          "sha256": "3837f05bcd7fc7ba2262c5fff6ee86e0ac09d12b7f54216e0db95c0c6189c00e",
+          "visible_colors": 16,
           "tiles": 504
         }
       },
@@ -583,6 +725,66 @@
           "visible_colors": 14,
           "tiles": 192,
           "has_transparency": true
+        },
+        "mira_action_neutral.png": {
+          "id": "char_mira_action_neutral",
+          "width": 96,
+          "height": 128,
+          "bytes": 3140,
+          "sha256": "9e65911aa8a771b64885244b6edc1dbaae6c9a72ac39c7acd4c783f7b8750a66",
+          "visible_colors": 14,
+          "tiles": 192,
+          "has_transparency": true
+        },
+        "mira_action_talk.png": {
+          "id": "char_mira_action_talk",
+          "width": 96,
+          "height": 128,
+          "bytes": 3140,
+          "sha256": "c3435ffe8aee3ade0ad5ded510b20fb4dc6e648bfcb9ef78999b36c0ff9cbd52",
+          "visible_colors": 14,
+          "tiles": 192,
+          "has_transparency": true
+        },
+        "mira_action_blink.png": {
+          "id": "char_mira_action_blink",
+          "width": 96,
+          "height": 128,
+          "bytes": 3123,
+          "sha256": "e02875ffc9dbdfc442f28b34996ea11061c1c9cac6f7c3143ca3840a133aaaf1",
+          "visible_colors": 14,
+          "tiles": 192,
+          "has_transparency": true
+        },
+        "lune_radio_neutral.png": {
+          "id": "char_lune_radio_neutral",
+          "width": 96,
+          "height": 128,
+          "bytes": 3543,
+          "sha256": "c017146d77cc7ce7e293434829bbc4dd90b420ffdbeef8df3452a1f603ac7982",
+          "visible_colors": 14,
+          "tiles": 192,
+          "has_transparency": true
+        },
+        "lune_radio_talk.png": {
+          "id": "char_lune_radio_talk",
+          "width": 96,
+          "height": 128,
+          "bytes": 3543,
+          "sha256": "e3bd1f6141c1ce54f07f43f16e98aba763349b1141938ad779a3b434f4681ef1",
+          "visible_colors": 14,
+          "tiles": 192,
+          "has_transparency": true
+        },
+        "lune_radio_blink.png": {
+          "id": "char_lune_radio_blink",
+          "width": 96,
+          "height": 128,
+          "bytes": 3479,
+          "sha256": "a169d8002976ae0fc16cae15bc47007bc8902881c1a2727ab531ab0f24156a3f",
+          "visible_colors": 14,
+          "tiles": 192,
+          "has_transparency": true
         }
       },
       "sfx": {
@@ -662,11 +864,12 @@
     },
     "asset_provenance": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/asset-provenance.json",
-      "bytes": 79119,
-      "sha256": "bf73242a37e3f171ab3d8918588daa30d5e50de09c16623f7337200ce097bb31",
-      "outputs": 28
+      "bytes": 100112,
+      "sha256": "ebe60193094bc11dcb12db7f8389372d780d9190fb9cf03143220011db5117c7",
+      "outputs": 38
     },
     "node_count": 46,
+    "scene_count": 35,
     "flag_count": 3,
     "track_count": 8,
     "reachable_nodes": 46

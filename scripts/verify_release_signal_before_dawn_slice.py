@@ -21,8 +21,22 @@ VERIFY_REPORT = ASSET_ROOT / "release-verify-report.json"
 LATEST_RELEASE_REPORT = ASSET_ROOT / "release-report.json"
 SKILL_MIRROR = ROOT / "skills" / "build-wonderswan-vn"
 ARCHIVE_VERIFY_REPORT = Path("/private/tmp/wscvn-signal-archive-verify-report.json")
+ART_ASSET_SECTIONS = ("backgrounds", "characters", "sources")
+
+
+def current_art_members() -> set[str]:
+    members: set[str] = set()
+    for section in ART_ASSET_SECTIONS:
+        section_root = ASSET_ROOT / section
+        for path in section_root.rglob("*.png"):
+            if path.is_file():
+                rel = path.relative_to(section_root).as_posix()
+                members.add(f"assets/{section}/{rel}")
+    return members
+
 
 REQUIRED_MEMBERS = {
+    *current_art_members(),
     "manifest.json",
     "rom/signal-before-dawn-slice.wsc",
     "project/signal-before-dawn-slice.wscvn.json",
@@ -32,9 +46,13 @@ REQUIRED_MEMBERS = {
     "preview/storyboard_sheet.png",
     "preview/font-proof-sheet.png",
     "preview/text-preview-sheet.png",
-    "preview/emulator-title-screen-v1.png",
+    "preview/emulator-beacon-payoff-v1.png",
+    "preview/emulator-hatch-payoff-v1.png",
     "preview/emulator-opening-scene-v1.png",
-    "assets/backgrounds/title_night.png",
+    "preview/emulator-radio-payoff-v1.png",
+    "preview/emulator-sunrise-payoff-v1.png",
+    "preview/emulator-title-screen-v1.png",
+    "preview/emulator-title-screen-v2.png",
     "audio/README.md",
     "audio/00-dead_air-emulator-proof.wav",
     "audio/01-dead_air.wav",
@@ -64,6 +82,12 @@ REQUIRED_MEMBERS = {
     "auditions/lune_expression_approval.json",
     "auditions/lune_expression_audition.json",
     "auditions/lune_expression_audition.png",
+    "auditions/lune_radio_pose_approval.json",
+    "auditions/lune_radio_pose_audition.json",
+    "auditions/lune_radio_pose_audition.png",
+    "auditions/mira_action_pose_approval.json",
+    "auditions/mira_action_pose_audition.json",
+    "auditions/mira_action_pose_audition.png",
     "auditions/mira_base_approval.json",
     "auditions/mira_base_audition.json",
     "auditions/mira_base_audition.png",
@@ -218,6 +242,117 @@ def verify_text_contract_image_member(
             errors.append(f"Packaged {member} height does not match text contract report")
 
 
+def verify_asset_provenance(
+    zf: zipfile.ZipFile,
+    names: set[str],
+    errors: list[str],
+    facts: dict[str, Any],
+) -> None:
+    provenance_member = "reports/asset-provenance.json"
+    if provenance_member not in names:
+        return
+    provenance = read_json_member(zf, provenance_member, errors)
+    if provenance is None:
+        return
+
+    runtime_members = {
+        name
+        for name in names
+        if name.endswith(".png")
+        and any(name.startswith(f"assets/{section}/") for section in ("backgrounds", "characters"))
+    }
+    source_members = {name for name in names if name.startswith("assets/sources/") and name.endswith(".png")}
+    provenance_facts: dict[str, Any] = {
+        "member": provenance_member,
+        "runtime_assets": len(runtime_members),
+        "source_assets": len(source_members),
+        "output_hashes_verified": 0,
+        "source_hash_references_verified": 0,
+    }
+    facts["asset_provenance"] = provenance_facts
+
+    outputs = provenance.get("outputs")
+    if not isinstance(outputs, dict):
+        errors.append("Packaged asset provenance outputs field is not an object")
+        provenance_facts["outputs"] = None
+        return
+    provenance_facts["outputs"] = len(outputs)
+
+    provenance_runtime_members: set[str] = set()
+    referenced_source_members: set[str] = set()
+
+    def verify_source_reference(
+        output_rel: str,
+        record: dict[str, Any],
+        path_key: str,
+        hash_key: str,
+        label: str,
+    ) -> None:
+        source_rel = record.get(path_key)
+        if not isinstance(source_rel, str) or not source_rel.startswith("sources/"):
+            errors.append(f"Packaged asset provenance {output_rel} has invalid {label} path")
+            return
+        if not source_rel.endswith(".png") or not is_safe_member_path(source_rel):
+            errors.append(f"Packaged asset provenance {output_rel} has unsafe {label} path: {source_rel!r}")
+            return
+        source_member = f"assets/{source_rel}"
+        referenced_source_members.add(source_member)
+        if source_member not in names:
+            errors.append(f"Packaged asset provenance {output_rel} references missing {label}: {source_member}")
+            return
+        source_sha = sha256_bytes(zf.read(source_member))
+        if record.get(hash_key) != source_sha:
+            errors.append(f"Packaged asset provenance {label} sha256 mismatch: {output_rel}")
+            return
+        provenance_facts["source_hash_references_verified"] += 1
+
+    for output_rel, record in sorted(outputs.items(), key=lambda item: str(item[0])):
+        if not isinstance(output_rel, str):
+            errors.append(f"Packaged asset provenance output path is not a string: {output_rel!r}")
+            continue
+        output_parts = output_rel.split("/")
+        if (
+            len(output_parts) < 2
+            or output_parts[0] not in {"backgrounds", "characters"}
+            or not output_rel.endswith(".png")
+            or not is_safe_member_path(output_rel)
+        ):
+            errors.append(f"Packaged asset provenance has invalid runtime output path: {output_rel!r}")
+            continue
+        output_member = f"assets/{output_rel}"
+        provenance_runtime_members.add(output_member)
+        if not isinstance(record, dict):
+            errors.append(f"Packaged asset provenance output record is not an object: {output_rel}")
+            continue
+        if output_member not in names:
+            continue
+        output_sha = sha256_bytes(zf.read(output_member))
+        if record.get("output_sha256") != output_sha:
+            errors.append(f"Packaged asset provenance output sha256 mismatch: {output_member}")
+        else:
+            provenance_facts["output_hashes_verified"] += 1
+
+        verify_source_reference(output_rel, record, "derived_from", "source_sha256", "source")
+        if "base_character_source" in record or "base_character_source_sha256" in record:
+            verify_source_reference(
+                output_rel,
+                record,
+                "base_character_source",
+                "base_character_source_sha256",
+                "base character source",
+            )
+
+    missing_provenance = sorted(runtime_members - provenance_runtime_members)
+    missing_runtime = sorted(provenance_runtime_members - runtime_members)
+    if missing_provenance:
+        errors.append(f"Packaged runtime art is missing asset provenance: {', '.join(missing_provenance)}")
+    if missing_runtime:
+        errors.append(f"Packaged asset provenance references missing runtime art: {', '.join(missing_runtime)}")
+
+    provenance_facts["referenced_sources"] = sorted(referenced_source_members)
+    provenance_facts["unreferenced_sources"] = sorted(source_members - referenced_source_members)
+
+
 def default_zip_path() -> Path | None:
     if not LATEST_RELEASE_REPORT.exists():
         return None
@@ -241,7 +376,7 @@ def current_path_for_member(member: str) -> Path | None:
         return ASSET_ROOT / "visual-contract.json"
     if section == "preview" and len(rest) == 1:
         return ASSET_ROOT / rest[0]
-    if section == "assets" and rest[:1] == ["backgrounds"]:
+    if section == "assets" and rest and rest[0] in ART_ASSET_SECTIONS:
         return ASSET_ROOT / Path(*rest)
     if section == "audio":
         return AUDIO_ROOT / Path(*rest)
@@ -413,6 +548,8 @@ def verify_zip(zip_path: Path, *, check_current: bool = True) -> tuple[list[str]
                 errors.append(f"Manifest byte count mismatch: {path}")
             if sha256_bytes(data) != entry.get("sha256"):
                 errors.append(f"Manifest sha256 mismatch: {path}")
+
+        verify_asset_provenance(zf, names, errors, facts)
 
         for report_name in [
             "reports/qa-report.json",

@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-10T19:17:52.600636+00:00",
+  "generated_at_utc": "2026-07-11T00:40:19.122352+00:00",
   "errors": [],
   "facts": {
     "slug": "soft-click-sunday",
@@ -72,51 +72,51 @@
       "quarantined": [
         {
           "path": "src/game_data.h",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260710T191746908334Z/src/game_data.h",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260711T004013351209Z/src/game_data.h",
           "kind": "file"
         },
         {
           "path": "src/game_data.c",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260710T191746908334Z/src/game_data.c",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260711T004013351209Z/src/game_data.c",
           "kind": "file"
         },
         {
           "path": "soft-click-sunday.wsc",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260710T191746908334Z/soft-click-sunday.wsc",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260711T004013351209Z/soft-click-sunday.wsc",
           "kind": "file"
         },
         {
           "path": "build/soft-click-sunday/src/main.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260710T191746908334Z/build/soft-click-sunday/src/main.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260711T004013351209Z/build/soft-click-sunday/src/main.o",
           "kind": "file"
         },
         {
           "path": "build/soft-click-sunday/src/main.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260710T191746908334Z/build/soft-click-sunday/src/main.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260711T004013351209Z/build/soft-click-sunday/src/main.d",
           "kind": "file"
         },
         {
           "path": "build/soft-click-sunday/src/game_data.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260710T191746908334Z/build/soft-click-sunday/src/game_data.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260711T004013351209Z/build/soft-click-sunday/src/game_data.o",
           "kind": "file"
         },
         {
           "path": "build/soft-click-sunday/src/game_data.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260710T191746908334Z/build/soft-click-sunday/src/game_data.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260711T004013351209Z/build/soft-click-sunday/src/game_data.d",
           "kind": "file"
         },
         {
           "path": "build/soft-click-sunday/soft-click-sunday_stage1.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260710T191746908334Z/build/soft-click-sunday/soft-click-sunday_stage1.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260711T004013351209Z/build/soft-click-sunday/soft-click-sunday_stage1.elf",
           "kind": "file"
         },
         {
           "path": "build/soft-click-sunday/soft-click-sunday.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260710T191746908334Z/build/soft-click-sunday/soft-click-sunday.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260711T004013351209Z/build/soft-click-sunday/soft-click-sunday.elf",
           "kind": "file"
         }
       ],
-      "quarantine_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260710T191746908334Z"
+      "quarantine_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260711T004013351209Z"
     },
     "runtime_source": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
     "asset_builder": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/build_soft_click_sunday.py",
@@ -124,27 +124,27 @@
     "rom": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local/soft-click-sunday.wsc",
       "bytes": 8388608,
-      "sha256": "dc95468ac60f88b33d4728ea6e980e05e3c724b509551e505616ccb73005ec07"
+      "sha256": "f249ea33762f178a3bbca59b0fe302ffed23f96afd505473058fb13baaa3f7d3"
     },
     "smoke_report": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/emulator-smoke-report.json",
       "bytes": 1187,
-      "sha256": "4197c2e9490b7aab177ca9d50824df8859123e31dfae623e28b165d44d6b27e1"
+      "sha256": "0b4ca083d0435a66f8c0f89f88d0a61593296193dae069b4886714284786bdb6"
     },
     "readiness_report": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/game-readiness-report.json",
       "bytes": 18875,
-      "sha256": "3d98b5799da2a420753551d9075225ee3bac79767a3b6ce6cafc2471cd0583a4"
+      "sha256": "f0a9befe016d83e24ed9f89c354fd1bf64731a09751de664296922039d375ca8"
     },
     "graphics_contract_report": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/graphics-contract-report.json",
       "bytes": 30324,
-      "sha256": "bc0de849eded950d95ae123fe4948b5b6a47ca7b7dda69bc3f419093883cea3c"
+      "sha256": "7bc6f5bcb2b7cc8e1a1a6a3daafa67371e6953f0c12dcc1a0f5134dc90d199a5"
     },
     "audit_report": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/game-audit-report.json",
       "bytes": 2986,
-      "sha256": "0181cc0a38afd6707f627f81ddba97f2e1de8c79c6d4c1ee94a02e672bacc869"
+      "sha256": "3db8428851e483e8392daa5c814ffabe0ad07db100eb3a22a7456e0fc6c169e4"
     },
     "commands": [
       {
@@ -241,7 +241,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/soft-click-sunday/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/soft-click-sunday/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/soft-click-sunday/soft-click-sunday_stage1.elf build/soft-click-sunday/src/main.o build/soft-click-sunday/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o soft-click-sunday.wsc --output-elf build/soft-click-sunday/soft-click-sunday.elf build/soft-click-sunday/soft-click-sunday_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 14:17 soft-click-sunday.wsc"
+        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/soft-click-sunday/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/soft-click-sunday/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/soft-click-sunday/soft-click-sunday_stage1.elf build/soft-click-sunday/src/main.o build/soft-click-sunday/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o soft-click-sunday.wsc --output-elf build/soft-click-sunday/soft-click-sunday.elf build/soft-click-sunday/soft-click-sunday_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 19:40 soft-click-sunday.wsc"
       },
       {
         "name": "smoke",
@@ -254,7 +254,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday",
         "returncode": 0,
-        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xca78\nVisual verification not performed; no emulator screenshot proof was bound"
+        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xa8be\nVisual verification not performed; no emulator screenshot proof was bound"
       },
       {
         "name": "audit",

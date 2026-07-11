@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-10T19:17:18.619900+00:00",
+  "generated_at_utc": "2026-07-11T00:39:44.474523+00:00",
   "errors": [],
   "facts": {
     "slug": "backlight-bazaar",
@@ -72,51 +72,51 @@
       "quarantined": [
         {
           "path": "src/game_data.h",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/runtime-stale/20260710T191712929523Z/src/game_data.h",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/runtime-stale/20260711T003938714443Z/src/game_data.h",
           "kind": "file"
         },
         {
           "path": "src/game_data.c",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/runtime-stale/20260710T191712929523Z/src/game_data.c",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/runtime-stale/20260711T003938714443Z/src/game_data.c",
           "kind": "file"
         },
         {
           "path": "build/backlight-bazaar/src/main.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/runtime-stale/20260710T191712929523Z/build/backlight-bazaar/src/main.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/runtime-stale/20260711T003938714443Z/build/backlight-bazaar/src/main.o",
           "kind": "file"
         },
         {
           "path": "build/backlight-bazaar/src/main.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/runtime-stale/20260710T191712929523Z/build/backlight-bazaar/src/main.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/runtime-stale/20260711T003938714443Z/build/backlight-bazaar/src/main.d",
           "kind": "file"
         },
         {
           "path": "build/backlight-bazaar/src/game_data.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/runtime-stale/20260710T191712929523Z/build/backlight-bazaar/src/game_data.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/runtime-stale/20260711T003938714443Z/build/backlight-bazaar/src/game_data.o",
           "kind": "file"
         },
         {
           "path": "build/backlight-bazaar/src/game_data.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/runtime-stale/20260710T191712929523Z/build/backlight-bazaar/src/game_data.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/runtime-stale/20260711T003938714443Z/build/backlight-bazaar/src/game_data.d",
           "kind": "file"
         },
         {
           "path": "build/backlight-bazaar/backlight-bazaar_stage1.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/runtime-stale/20260710T191712929523Z/build/backlight-bazaar/backlight-bazaar_stage1.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/runtime-stale/20260711T003938714443Z/build/backlight-bazaar/backlight-bazaar_stage1.elf",
           "kind": "file"
         },
         {
           "path": "build/backlight-bazaar/backlight-bazaar.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/runtime-stale/20260710T191712929523Z/build/backlight-bazaar/backlight-bazaar.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/runtime-stale/20260711T003938714443Z/build/backlight-bazaar/backlight-bazaar.elf",
           "kind": "file"
         },
         {
           "path": "backlight-bazaar.wsc",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/runtime-stale/20260710T191712929523Z/backlight-bazaar.wsc",
+          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/runtime-stale/20260711T003938714443Z/backlight-bazaar.wsc",
           "kind": "file"
         }
       ],
-      "quarantine_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/runtime-stale/20260710T191712929523Z"
+      "quarantine_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/runtime-stale/20260711T003938714443Z"
     },
     "runtime_source": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
     "asset_builder": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/build_backlight_bazaar.py",
@@ -124,27 +124,27 @@
     "rom": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc",
       "bytes": 8388608,
-      "sha256": "fe9766cddc989870b9fff7b1d3d5a278e8d3bcd18fd2a75487def3b990c97df9"
+      "sha256": "36aaacd422ce00e75ba53b3ab0d489cc17d26bd8b9a966b6bc44cf393ee1199d"
     },
     "smoke_report": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/emulator-smoke-report.json",
       "bytes": 1185,
-      "sha256": "93e1230ba2a9c0076f507741c075be85da1a327a72af3107f0618babb89b70b8"
+      "sha256": "3034520c7b6947a50b5f579608de58ef65ca2d18f637f214062938031d8bfffc"
     },
     "readiness_report": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/game-readiness-report.json",
       "bytes": 18406,
-      "sha256": "e78b00b1ead4788da1b4072a196f4dac7a195e2bc0c5099c3d95fb9c41fb82f5"
+      "sha256": "c0e5423d5e04f2098b97cfb94b9be210dec69b7753cc9a298df1163f1509eb7d"
     },
     "graphics_contract_report": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/graphics-contract-report.json",
       "bytes": 30264,
-      "sha256": "e4b2a7a960ff2506cc65b8106ec21e650b523c7106f91520b71dc9f232d673ae"
+      "sha256": "bc50eca7b3256815d9f43650c2e0b7e0f3e0580d2db3f0d97eb75ab809da1671"
     },
     "audit_report": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/game-audit-report.json",
       "bytes": 2963,
-      "sha256": "0b588f89620f7258a8b23865b25c10515e0fc9a2a21fe2f79319c202e2a7ff15"
+      "sha256": "e314c428b91e2571d3307bb93010cc7926eb1c44c75ac0646b684c6eebbc80a6"
     },
     "commands": [
       {
@@ -241,7 +241,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/backlight-bazaar/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/backlight-bazaar/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/backlight-bazaar/backlight-bazaar_stage1.elf build/backlight-bazaar/src/main.o build/backlight-bazaar/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o backlight-bazaar.wsc --output-elf build/backlight-bazaar/backlight-bazaar.elf build/backlight-bazaar/backlight-bazaar_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 14:17 backlight-bazaar.wsc"
+        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/backlight-bazaar/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/backlight-bazaar/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/backlight-bazaar/backlight-bazaar_stage1.elf build/backlight-bazaar/src/main.o build/backlight-bazaar/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o backlight-bazaar.wsc --output-elf build/backlight-bazaar/backlight-bazaar.elf build/backlight-bazaar/backlight-bazaar_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 19:39 backlight-bazaar.wsc"
       },
       {
         "name": "smoke",
@@ -254,7 +254,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar",
         "returncode": 0,
-        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x6868\nVisual verification not performed; no emulator screenshot proof was bound"
+        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x4f9d\nVisual verification not performed; no emulator screenshot proof was bound"
       },
       {
         "name": "audit",

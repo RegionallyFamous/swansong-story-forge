@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260710T191738Z-30d54d816521.zip",
-      "bytes": 297771,
-      "sha256": "7e546294675073d3f2914e8aacde4fd2c13222f5d60fb1c8e9254aebeb7856a9"
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T004005Z-fa2107c30b7a.zip",
+      "bytes": 297854,
+      "sha256": "381540e90b38b6c4dbc6391798c9eeda468aa9231638f0ac28d793a573a5587e"
     },
     "entries": 32,
     "members": 32,
@@ -37,7 +37,7 @@
         "member": "reports/mono-cart-morning-qa-report.json",
         "exists": true,
         "bytes": 2811,
-        "sha256": "6a266b3974ba453caa3f7c72aac0400cd6c4554fec82f9bd39fd78b4e0bbb61a"
+        "sha256": "81270d722a8f48f58284a6480763335f8276089423f90746d681c7885e9bac31"
       }
     },
     "runtime_inputs": {
@@ -47,10 +47,10 @@
         {
           "member": "runtime/src/main.c",
           "exists": true,
-          "bytes": 87870,
-          "sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a",
-          "manifest_bytes": 87870,
-          "manifest_sha256": "bc19ed69756c529bcef78e0d519b1b73a91d847b6ff6b766e0d604dee379125a"
+          "bytes": 88119,
+          "sha256": "457bad41ec7d39df3facd9cbfd999039120c1df2cb1b10f9f68171bf8c96f89e",
+          "manifest_bytes": 88119,
+          "manifest_sha256": "457bad41ec7d39df3facd9cbfd999039120c1df2cb1b10f9f68171bf8c96f89e"
         },
         {
           "member": "runtime/src/game_types.h",
@@ -175,9 +175,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "9a366ccfdfc5605ebce62ad5ac4260676840fbd37834c3a8181b519ee21be33f",
+        "expected_sha256": "76749efc9573470d9926c1d5f253c3bfa972b6444291849d97bbe6c36462d4ec",
         "exists": true,
-        "sha256": "9a366ccfdfc5605ebce62ad5ac4260676840fbd37834c3a8181b519ee21be33f"
+        "sha256": "76749efc9573470d9926c1d5f253c3bfa972b6444291849d97bbe6c36462d4ec"
       },
       "packaged_source_count": 2,
       "backgrounds": {
@@ -263,8 +263,8 @@
     "rom": {
       "member": "rom/mono-cart-morning.wsc",
       "bytes": 8388608,
-      "sha256": "30d54d816521fe7738e37ce5c3f7e8e9b40ef44e357373136acb606b7e1a253d",
-      "md5": "0x89334d7dd091735abe1bad0af76c6c20"
+      "sha256": "fa2107c30b7a9b8108a951e93aa5c5a9c21c22c5e9c331672cf7b71dc9e85ee3",
+      "md5": "0x55a822dd00996d52dd45db7dd0c442f0"
     },
     "review_sheets_report": {
       "present": true,
@@ -346,7 +346,7 @@
       "member": "rom/mono-cart-morning.wsc",
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
       "bytes": 8388608,
-      "sha256": "30d54d816521fe7738e37ce5c3f7e8e9b40ef44e357373136acb606b7e1a253d"
+      "sha256": "fa2107c30b7a9b8108a951e93aa5c5a9c21c22c5e9c331672cf7b71dc9e85ee3"
     },
     "manifest_artifacts": {
       "project": {
@@ -360,9 +360,9 @@
         "present": true,
         "member": "rom/mono-cart-morning.wsc",
         "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
-        "sha256": "30d54d816521fe7738e37ce5c3f7e8e9b40ef44e357373136acb606b7e1a253d",
-        "md5": "0x89334d7dd091735abe1bad0af76c6c20",
-        "checksum": "0x349f"
+        "sha256": "fa2107c30b7a9b8108a951e93aa5c5a9c21c22c5e9c331672cf7b71dc9e85ee3",
+        "md5": "0x55a822dd00996d52dd45db7dd0c442f0",
+        "checksum": "0x100c"
       }
     },
     "release_summary": {

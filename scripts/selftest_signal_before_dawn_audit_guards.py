@@ -290,7 +290,7 @@ def write_polish(
     path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
 
 
-def write_preview(path: Path, size: tuple[int, int] = (472, 966)) -> None:
+def write_preview(path: Path, size: tuple[int, int] = (472, 1920)) -> None:
     Image.new("RGBA", size, (20, 24, 32, 255)).save(path)
 
 
@@ -335,7 +335,7 @@ def run_contract_case(
     expected_error_text: str = "",
     runtime_text: str | None = None,
     polish_kwargs: dict[str, Any] | None = None,
-    preview_size: tuple[int, int] = (472, 966),
+    preview_size: tuple[int, int] = (472, 1920),
     storyboard_size: tuple[int, int] = (934, 650),
 ) -> dict[str, Any]:
     case_dir = tmpdir / name
@@ -491,7 +491,7 @@ def main() -> int:
                     name="preview-size-drift",
                     expect_ok=False,
                     expected_error_text="Scene preview sheet size",
-                    preview_size=(470, 966),
+                    preview_size=(470, 1920),
                 ),
                 run_contract_case(
                     auditor,

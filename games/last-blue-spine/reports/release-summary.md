@@ -2,9 +2,9 @@
 
 - Slug: `last-blue-spine`
 - ROM: `last-blue-spine.wsc`
-- ROM SHA-256: `18fbc53916e3a2885f6593e187b215743d743c9e20634f9474bc4540fe048c4a`
+- ROM SHA-256: `22ffba49125c5883a12f6cf0e1ecf1ac0d4c8feabdaece8f8ef1226725c24c9d`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0xca1e` / `0xca1e`
+- Recorded/real checksum: `0x8cbe` / `0x8cbe`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
 

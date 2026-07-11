@@ -19,14 +19,17 @@ ASSET_ROOT = ROOT / "assets" / "signal-before-dawn-slice"
 REPORT = ASSET_ROOT / "visual-review-guard-report.json"
 REVIEW_SCRIPT = ROOT / "scripts" / "review_signal_before_dawn_visuals.py"
 
-SCENES = [
+SCENE_CYCLE = [
     ("mira_worried", "Mira", "right"),
-    ("mira_resolved", "Mira", "right"),
-    ("mira_smile", "Mira", "right"),
     ("lune_alert", "Lune", "left"),
+    ("mira_resolved", "Mira", "right"),
     ("lune_resolved", "Lune", "left"),
+    ("mira_smile", "Mira", "right"),
     ("lune_warm", "Lune", "left"),
+    ("mira_action", "Mira", "right"),
+    ("lune_radio", "Lune", "left"),
 ]
+SCENES = SCENE_CYCLE * 4 + SCENE_CYCLE[:3]
 
 
 def load_reviewer():
@@ -65,11 +68,13 @@ def write_pngs(
         "mira_worried": (220, 210, 255, 255),
         "mira_resolved": (180, 225, 255, 255),
         "mira_smile": (255, 230, 190, 255),
+        "mira_action": (255, 180, 220, 255),
         "lune_alert": (255, 210, 150, 255),
         "lune_resolved": (215, 240, 255, 255),
         "lune_warm": (255, 235, 210, 255),
+        "lune_radio": (170, 255, 220, 255),
     }
-    for stem in [scene[0] for scene in SCENES] + ["mira", "lune"]:
+    for stem in sorted({scene[0] for scene in SCENES} | {"mira", "lune"}):
         for frame in ("neutral", "talk", "blink"):
             img = Image.new("RGBA", (96, 128), (0, 0, 0, 0))
             color = (238, 238, 255, 255) if stem.startswith("mira") else (255, 221, 180, 255)
@@ -106,15 +111,18 @@ def write_pngs(
 
 
 def write_expression_audition_fixture(asset_root: Path) -> None:
-    Image.new("RGBA", (900, 1408), (20, 24, 32, 255)).save(asset_root / "expression_audition_sheet.png")
+    Image.new("RGBA", (900, 1748), (20, 24, 32, 255)).save(asset_root / "expression_audition_sheet.png")
 
 
 def build_project(*, case: str = "valid") -> dict[str, Any]:
     scenes = list(SCENES)
     if case == "missing-mood":
-        scenes = [scene for scene in scenes if scene[0] != "mira_smile"]
+        scenes = [
+            ("mira_resolved", speaker, pos) if stem == "mira_smile" else (stem, speaker, pos)
+            for stem, speaker, pos in scenes
+        ]
     if case == "base-neutral":
-        scenes.append(("mira", "Mira", "right"))
+        scenes[0] = ("mira", "Mira", "right")
 
     nodes: list[dict[str, Any]] = []
     character_ids: set[str] = set()
@@ -216,6 +224,8 @@ def run_current_visual_review_case() -> dict[str, Any]:
     if result.returncode == 0:
         data = json.loads((ASSET_ROOT / "visual-review-report.json").read_text(encoding="utf-8"))
         facts = data.get("facts") or {}
+        if facts.get("scene_count") != 35:
+            focus_errors.append("scene_count is missing or not 35")
         focus = facts.get("review_focus") or {}
         for key in focus_keys:
             if not isinstance(focus.get(key), list) or not focus.get(key):
@@ -226,8 +236,58 @@ def run_current_visual_review_case() -> dict[str, Any]:
             focus_errors.append("weakest_lane_matrix_contrast is missing or empty")
         if not isinstance(facts.get("busiest_lane_matrix"), list) or not facts.get("busiest_lane_matrix"):
             focus_errors.append("busiest_lane_matrix is missing or empty")
+        expected_mood_families = {
+            "mira": {"action", "resolved", "smile", "worried"},
+            "lune": {"alert", "radio", "resolved", "warm"},
+        }
+        mood_usage = facts.get("mood_usage") or {}
+        for character, moods in expected_mood_families.items():
+            usage = mood_usage.get(character) or {}
+            missing = sorted(mood for mood in moods if not isinstance(usage.get(mood), int) or usage[mood] < 1)
+            if missing:
+                focus_errors.append(f"mood_usage.{character} is missing used moods: {', '.join(missing)}")
+
+        expression_deltas = facts.get("expression_deltas") or []
+        if not isinstance(expression_deltas, list) or not expression_deltas:
+            focus_errors.append("expression_deltas is missing or empty")
+            expression_deltas = []
+        for character, new_mood in (("mira", "action"), ("lune", "radio")):
+            base_delta = next(
+                (
+                    entry
+                    for entry in expression_deltas
+                    if entry.get("character") == character
+                    and entry.get("comparison") == "base_to_mood"
+                    and entry.get("mood") == new_mood
+                ),
+                None,
+            )
+            if not base_delta:
+                focus_errors.append(f"expression_deltas is missing {character} base_to_{new_mood}")
+            elif base_delta.get("minimum") != 50 or not isinstance(base_delta.get("face_pixels_changed"), int) or base_delta[
+                "face_pixels_changed"
+            ] < 50:
+                focus_errors.append(f"expression_deltas.{character}_base_to_{new_mood} is below the production threshold")
+            for other_mood in sorted(expected_mood_families[character] - {new_mood}):
+                pair_delta = next(
+                    (
+                        entry
+                        for entry in expression_deltas
+                        if entry.get("character") == character
+                        and entry.get("comparison") == "mood_to_mood"
+                        and {entry.get("mood_a"), entry.get("mood_b")} == {new_mood, other_mood}
+                    ),
+                    None,
+                )
+                pair_name = f"{character}_{new_mood}_to_{other_mood}"
+                if not pair_delta:
+                    focus_errors.append(f"expression_deltas is missing {pair_name}")
+                elif pair_delta.get("minimum") != 28 or not isinstance(
+                    pair_delta.get("face_pixels_changed"), int
+                ) or pair_delta["face_pixels_changed"] < 28:
+                    focus_errors.append(f"expression_deltas.{pair_name} is below the production threshold")
         audition = facts.get("expression_audition_sheet") or {}
-        if audition.get("expected_size") != [900, 1408] or audition.get("size") != [900, 1408]:
+        if audition.get("expected_size") != [900, 1748] or audition.get("size") != [900, 1748]:
             focus_errors.append("expression_audition_sheet facts are missing or wrong")
         thresholds = facts.get("thresholds") or {}
         if thresholds.get("text_lines") != 3:

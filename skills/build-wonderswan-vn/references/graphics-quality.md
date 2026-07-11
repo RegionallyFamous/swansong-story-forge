@@ -19,6 +19,10 @@ still weak.
   cursors, or effects.
 - Reserve palettes deliberately. Screen palettes and sprite palettes are not a
   free shared paint bucket; keep UI/text and character roles separated.
+- Palette area is not narrative importance. Reserve a few exact,
+  RGB444-snapped anchor colors before adaptive quantization when tiny signal
+  lamps, key glints, eye highlights, or other critical accents must survive,
+  then confirm those pixels still read at 1x.
 
 ## Source Art Rules
 
@@ -43,6 +47,9 @@ Generate source art for the final handheld use:
   two-thirds of the authored scene. Keep one focal prop and quiet portrait
   lanes. Do not bake a dark lower-third gradient when the runtime uses an
   opaque textbox.
+- Generate the title as its own composition with a deliberate quiet field for
+  runtime lettering and a story-specific visual motif. Do not cover a recycled
+  scene with a generic plaque and call it a title screen.
 - For hardware in the art, use a real reference. A WonderSwan must read as a
   landscape handheld with two four-button directional diamonds on the left
   and A/B controls on the right, not as a generic Game Boy Advance.
@@ -79,16 +86,23 @@ locks RGB444 colors and alpha, and imports only the mouth or eye regions from
 the other cells. Run `scripts/selftest_wscvn_sprite_family.py` after changing
 that helper.
 
+Treat each alternate pose as its own locked family: derive neutral/talk/blink
+from one pose master, but define eye clear/lid geometry and mouth coordinates
+for that pose instead of reusing the base face coordinates. Establish its
+runtime framing offset during audition, pass the same values through
+`--offset-x`/`--offset-y`, and apply them in production before approval.
+
 ## Storyboard Rhythm
 
 - A choice should change the picture, not only the sentence. Give important
-  branches their own object/location inserts before converging again.
+  branches cinematic object/location inserts with deliberate scale, lighting,
+  and a single focal point before converging again.
 - Break repeated left/right talking-head runs with empty establishing frames,
   prop close-ups, and reaction shots. A speaking scene may intentionally hide
   the portrait when the object is the dramatic subject.
-- Compose focal props inside the upper 224x88 stage. The runtime's opaque
-  textbox hides the lower 40 pixels and visually dominates more of the lower
-  screen, so endings and discovery objects must remain legible above it.
+- Compose insert focal points inside the upper 224x88 stage. The runtime's
+  opaque textbox hides the lower 40 pixels and visually dominates more of the
+  lower screen, so endings and discovery objects must remain legible above it.
 - Match dialogue to visible evidence: if the line names a cart, missing page,
   cable label, returns drawer, sleeve, wave, or ledger entry, show that object
   in the frame.

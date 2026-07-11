@@ -7,10 +7,10 @@ description: Create, edit, convert, build, run, score, and visually polish Wonde
 
 ## Overview
 
-Use the upstream WSC VN Studio format and runtime to create original
-WonderSwan Color visual novels, convert `.wscvn.json` projects into generated
-C data, build `.wsc` ROMs with Wonderful Toolchain, and launch them in an
-emulator for testing.
+Use the upstream WSC VN Studio project format with the lab's repo-local,
+polished `runtime-local/` to create original WonderSwan Color visual novels,
+convert `.wscvn.json` projects into generated C data, build `.wsc` ROMs with
+Wonderful Toolchain, and launch them in an emulator for testing.
 
 For exact local paths, visual-polish commands, install checks, command
 snippets, and the proven `Signal Before Dawn` sample workflow, read
@@ -43,14 +43,17 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
    WSC-safe backgrounds and neutral/talk/blink sprite families. Validate the
    pixels, font proof, text preview, and project wiring before compiling.
    Generate one excellent master per pose, quantize it once, and derive talk
-   and blink locally from that locked master; do not ask imagegen to redraw
-   animation frames independently.
+   and blink locally from that locked master. Give alternate poses their own
+   eye/mouth geometry and audition them at the same x/y offset used at runtime;
+   do not ask imagegen to redraw animation frames independently.
 6. Give a release candidate a small authored score instead of one placeholder
    loop. Reuse a motif across title, investigation, reveal, quiet aftermath,
    and branch-specific endings; audition every tracker cue as WAV before ROM
    integration, then record at least one cue from the compiled ROM.
-7. Convert with the upstream `runtime/tools/convert_json.py` through
-   `make convert`, then build with `make NAME=<slug>`.
+7. Convert and build from the repo-local polished `runtime-local/`: use its
+   `tools/convert_json.py` through `make convert`, then `make NAME=<slug>`.
+   Game builders may mirror it into `games/<slug>/runtime-local`; never build
+   or release from an unrelated external upstream runtime checkout.
 8. Launch the resulting `.wsc` in Mesen or Mednafen. Verify that the emulator
    detected the WonderSwan module and that recorded and real checksums match
    when using Mednafen.
@@ -93,7 +96,8 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
 - Use `scripts/mesen_capture_wscvn.lua` through Mesen's headless `--testRunner`
   for clean console-frame evidence. Pass that screenshot to
   `ship_wscvn_game.py --screenshot` so the one-command release retains visual
-  proof instead of replacing it with an unbound smoke report.
+  proof instead of replacing it with an unbound smoke report. The script can
+  schedule A/B/Start and both the primary and secondary directional pads.
 
 ## Visual Quality Gates
 
@@ -107,17 +111,25 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
 - Prefer imagegen/source sheets for art exploration, but make final runtime
   assets deterministic: chroma-key, crop, quantize, snap channels, and write
   transparent PNGs under the asset tree.
-- Compose major backgrounds independently at the final 14:9 shape. Do not
-  center-crop scene rows from one panoramic concept sheet, and do not bake a
-  lower-third darkness treatment when the runtime textbox is already opaque.
-- Make branching visible. Use branch-specific object inserts, empty
+- Reserve a few RGB444 palette anchors before quantizing when tiny critical
+  accents such as signal lights or key highlights must survive; adaptive
+  quantization can discard colors that occupy very few pixels.
+- Compose titles and major backgrounds independently at the final 14:9 shape.
+  Give the title a dedicated composition with an intentional quiet title field,
+  not a generic plaque pasted over a reused scene. Do not center-crop scene
+  rows from one panoramic sheet or bake a lower-third darkness treatment when
+  the runtime textbox is already opaque.
+- Make branching visible. Use cinematic branch-specific object inserts, empty
   establishing frames, and reaction shots to break repeated alternating
-  portraits. Keep discovery and ending focal props in the upper 224x88 stage
-  so the opaque textbox cannot hide the payoff.
+  portraits. Let the insert own the frame when appropriate, and keep its
+  discovery or ending focal point in the upper 224x88 stage so the opaque
+  textbox cannot hide the payoff.
 - Require complete `*_neutral.png`, `*_talk.png`, and `*_blink.png` families.
   Quantize one 96x128 master once, lock its palette and binary alpha, then edit
   only the mouth or eye band with existing palette colors. Talk and blink must
   read at 1x without redrawing the face, hair, clothing, prop, or silhouette.
+  For alternate poses, use pose-specific mouth/eye coordinates and apply the
+  same tested sprite offset in both production conversion and audition proof.
   For lab game builders, use `scripts/wscvn_sprite_family.py` to enforce that
   locked-master conversion instead of quantizing expression cells separately.
 - When validating a project JSON, pass both `--asset-root` and `--project` to
@@ -198,8 +210,11 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
   ROM contents.
 - Preserve user-provided assets. Do not delete generated image assets unless
   the user explicitly asks.
-- Treat upstream generated `runtime/src/game_data.c` and `game_data.h` as build
-  outputs, not hand-authored source.
+- Treat generated `runtime-local/src/game_data.c` and `game_data.h` (including
+  game-local mirrors) as build outputs, not hand-authored source.
+- Keep external upstream checkouts reference/bootstrap-only. The repo-local
+  polished runtime is the source of truth for direct builds, game runtime
+  mirrors, packaging, and release verification.
 - If installing or updating Wonderful Toolchain, verify current official docs
   first because package/bootstrap commands may change.
 - In the standalone VN lab, keep the canonical skill under
