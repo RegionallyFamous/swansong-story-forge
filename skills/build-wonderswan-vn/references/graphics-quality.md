@@ -160,6 +160,11 @@ Before compiling a polished slice, inspect:
 - `scene_preview_sheet.png` for sprite/background/textbox composition.
 - `storyboard_sheet.png` for expression variety and staging rhythm.
 - `font-proof-sheet.png` and `text-preview-sheet.png` for actual readability.
+- An all-scene native review sheet for every staged frame at exactly `224x144`,
+  with labels outside the image and project/storyboard/cell hashes in a report.
+- A separate release-art proof containing cover and cartridge-label masters.
+  Generate clean unlettered key art first, then add exact title and platform
+  text deterministically with a documented font.
 For `games/<slug>` projects, scene/storyboard sheets should also prove title,
 scene, and choice text using the runtime 8x8 bitmap font; treat clipped or
 crowded text in those sheets as a content problem, not a renderer quirk. Generic

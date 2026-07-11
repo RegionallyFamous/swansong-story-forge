@@ -17,11 +17,24 @@ ROOT = Path(__file__).resolve().parents[1]
 REPO_ROOT = ROOT
 ASSET_ROOT = ROOT / "assets" / "signal-before-dawn-slice"
 AUDIO_ROOT = ROOT / "audio" / "signal-before-dawn-slice"
+PUBLIC_RELEASE_ROOT = ROOT / "release-materials" / "signal-before-dawn"
+RELEASE_ART_ROOT = ASSET_ROOT / "release"
 VERIFY_REPORT = ASSET_ROOT / "release-verify-report.json"
 LATEST_RELEASE_REPORT = ASSET_ROOT / "release-report.json"
 SKILL_MIRROR = ROOT / "skills" / "build-wonderswan-vn"
 ARCHIVE_VERIFY_REPORT = Path("/private/tmp/wscvn-signal-archive-verify-report.json")
 ART_ASSET_SECTIONS = ("backgrounds", "characters", "sources")
+ENDING_ROUTES = ("signal", "together", "hatch", "reply", "sunrise")
+PUBLIC_RELEASE_DOC_NAMES = {
+    "README.md",
+    "CREDITS.md",
+    "LICENSES.md",
+    "HARDWARE-TEST.md",
+    "hardware-test-report.json",
+}
+ENDING_MEMBERS = {
+    f"preview/emulator-ending-{route}.png" for route in ENDING_ROUTES
+}
 
 
 def current_art_members() -> set[str]:
@@ -53,6 +66,12 @@ REQUIRED_MEMBERS = {
     "preview/emulator-sunrise-payoff-v1.png",
     "preview/emulator-title-screen-v1.png",
     "preview/emulator-title-screen-v2.png",
+    "preview/native-scene-review-sheet.png",
+    *ENDING_MEMBERS,
+    "preview/emulator-save-load.png",
+    "release-art/cover-art-v1.png",
+    "release-art/cartridge-label-v1.png",
+    "release-art/release-art-preview.png",
     "audio/README.md",
     "audio/00-dead_air-emulator-proof.wav",
     "audio/01-dead_air.wav",
@@ -65,6 +84,10 @@ REQUIRED_MEMBERS = {
     "audio/08-first_gull.wav",
     "project/visual-contract.json",
     "docs/README.md",
+    "docs/CREDITS.md",
+    "docs/LICENSES.md",
+    "docs/HARDWARE-TEST.md",
+    "docs/hardware-test-report.json",
     "docs/sprite-art-direction.md",
     "docs/reusable-wonderswan-sprite-workflow.md",
     "docs/cross-console-text-tooling-research.md",
@@ -120,6 +143,10 @@ REQUIRED_MEMBERS = {
     "reports/skill-mirror-guard-report.json",
     "reports/signal-ship-gate-guard-report.json",
     "reports/repro-report.json",
+    "reports/release-art-report.json",
+    "reports/native-scene-review-report.json",
+    "reports/playthrough-manifest.json",
+    "reports/playthrough-report.json",
 }
 
 
@@ -353,6 +380,334 @@ def verify_asset_provenance(
     provenance_facts["unreferenced_sources"] = sorted(source_members - referenced_source_members)
 
 
+def verify_recorded_member(
+    zf: zipfile.ZipFile,
+    names: set[str],
+    member: str,
+    record: Any,
+    errors: list[str],
+    label: str,
+    *,
+    recorded_name: str | None = None,
+) -> dict[str, Any]:
+    fact: dict[str, Any] = {"member": member, "exists": member in names}
+    if not isinstance(record, dict):
+        errors.append(f"Packaged {label} record is missing or is not an object")
+        return fact
+    if member not in names:
+        errors.append(f"Packaged {label} member is missing: {member}")
+        return fact
+    data = zf.read(member)
+    fact.update({"bytes": len(data), "sha256": sha256_bytes(data)})
+    if member.endswith(".png"):
+        fact["size"] = image_size_from_bytes(data, member, errors)
+
+    expected_recorded_name = recorded_name or Path(member).name
+    path_value = record.get("path") or record.get("absolute_path") or record.get("image_path")
+    if not isinstance(path_value, str) or Path(path_value).name != expected_recorded_name:
+        errors.append(f"Packaged {label} path does not identify {expected_recorded_name}")
+    if record.get("bytes") != fact["bytes"]:
+        errors.append(f"Packaged {label} byte count mismatch: {member}")
+    if record.get("sha256") != fact["sha256"]:
+        errors.append(f"Packaged {label} sha256 mismatch: {member}")
+    recorded_size = record.get("size", record.get("dimensions"))
+    if recorded_size is not None and fact.get("size") is not None and recorded_size != fact["size"]:
+        errors.append(f"Packaged {label} dimensions mismatch: {member}")
+    return fact
+
+
+def verify_release_art_evidence(
+    zf: zipfile.ZipFile,
+    names: set[str],
+    errors: list[str],
+    facts: dict[str, Any],
+) -> None:
+    report_member = "reports/release-art-report.json"
+    report = read_json_member(zf, report_member, errors)
+    if report is None:
+        return
+    result: dict[str, Any] = {
+        "report": report_member,
+        "physical_print_status": report.get("physical_print_status"),
+        "outputs": {},
+        "sources": {},
+    }
+    facts.setdefault("release_materials", {})["release_art"] = result
+    if report.get("ok") is not True:
+        errors.append("Packaged release art report is not ok")
+    if report.get("physical_print_status") != "pending-real-cartridge-measurement":
+        errors.append("Packaged release art report must keep physical print dimensions pending")
+
+    outputs = report.get("outputs") or {}
+    output_members = {
+        "cover": "release-art/cover-art-v1.png",
+        "cartridge_label": "release-art/cartridge-label-v1.png",
+        "preview": "release-art/release-art-preview.png",
+    }
+    for key, member in output_members.items():
+        result["outputs"][key] = verify_recorded_member(
+            zf,
+            names,
+            member,
+            outputs.get(key),
+            errors,
+            f"release art {key}",
+        )
+
+    sources = report.get("sources") or {}
+    source_members = {
+        "cover": "assets/sources/cover_key_art_source_v1.png",
+        "cartridge_label": "assets/sources/cartridge_label_source_v1.png",
+    }
+    for key, member in source_members.items():
+        result["sources"][key] = verify_recorded_member(
+            zf,
+            names,
+            member,
+            sources.get(key),
+            errors,
+            f"release art {key} source",
+        )
+
+    text_contract = read_json_member(zf, "reports/text-contract-report.json", errors)
+    report_font_sha = ((report.get("font") or {}).get("sha256"))
+    contract_font_sha = None
+    if text_contract is not None:
+        contract_font_sha = (((text_contract.get("facts") or {}).get("font") or {}).get("sha256"))
+    result["font_sha256"] = report_font_sha
+    if not report_font_sha or report_font_sha != contract_font_sha:
+        errors.append("Packaged release art font sha256 does not match the text contract font")
+
+
+def verify_native_scene_evidence(
+    zf: zipfile.ZipFile,
+    names: set[str],
+    errors: list[str],
+    facts: dict[str, Any],
+) -> None:
+    report_member = "reports/native-scene-review-report.json"
+    report = read_json_member(zf, report_member, errors)
+    if report is None:
+        return
+    result: dict[str, Any] = {
+        "report": report_member,
+        "status": report.get("status"),
+        "verification_passed": ((report.get("verification") or {}).get("passed")),
+    }
+    facts.setdefault("release_materials", {})["native_scene_review"] = result
+    if report.get("status") != "pass" or result["verification_passed"] is not True:
+        errors.append("Packaged native scene review report does not record a passing review")
+    result["sheet"] = verify_recorded_member(
+        zf,
+        names,
+        "preview/native-scene-review-sheet.png",
+        report.get("output"),
+        errors,
+        "native scene review sheet",
+    )
+    result["project"] = verify_recorded_member(
+        zf,
+        names,
+        "project/signal-before-dawn-slice.wscvn.json",
+        report.get("project"),
+        errors,
+        "native scene review project",
+    )
+    result["storyboard"] = verify_recorded_member(
+        zf,
+        names,
+        "preview/storyboard_sheet.png",
+        report.get("source_storyboard"),
+        errors,
+        "native scene source storyboard",
+    )
+
+
+def verify_playthrough_evidence(
+    zf: zipfile.ZipFile,
+    names: set[str],
+    errors: list[str],
+    facts: dict[str, Any],
+) -> None:
+    manifest_member = "reports/playthrough-manifest.json"
+    report_member = "reports/playthrough-report.json"
+    manifest = read_json_member(zf, manifest_member, errors)
+    report = read_json_member(zf, report_member, errors)
+    if manifest is None or report is None:
+        return
+    result: dict[str, Any] = {"manifest": manifest_member, "report": report_member, "routes": {}}
+    facts.setdefault("release_materials", {})["playthrough"] = result
+    if manifest.get("schema_version") != 1 or report.get("schema_version") != 1:
+        errors.append("Packaged playthrough evidence schema_version is not 1")
+    if report.get("ok") is not True or report.get("errors"):
+        errors.append("Packaged playthrough report is not ok")
+    checks = report.get("checks")
+    if not isinstance(checks, dict) or not checks or not all(value is True for value in checks.values()):
+        errors.append("Packaged playthrough report does not pass every recorded check")
+    result["checks"] = checks
+    result["manifest_file"] = verify_recorded_member(
+        zf,
+        names,
+        manifest_member,
+        report.get("manifest"),
+        errors,
+        "playthrough manifest",
+    )
+
+    rom_member = "rom/signal-before-dawn-slice.wsc"
+    if rom_member in names:
+        rom_data = zf.read(rom_member)
+        manifest_rom = manifest.get("rom") or {}
+        if manifest_rom.get("required_bytes") != len(rom_data):
+            errors.append("Packaged playthrough manifest ROM byte count does not match the ROM")
+        if manifest_rom.get("required_sha256") != sha256_bytes(rom_data):
+            errors.append("Packaged playthrough manifest ROM sha256 does not match the ROM")
+        result["rom"] = verify_recorded_member(
+            zf,
+            names,
+            rom_member,
+            ((report.get("runtime") or {}).get("final_rom")),
+            errors,
+            "playthrough final ROM",
+        )
+
+    manifest_routes = manifest.get("routes") or []
+    report_routes = report.get("routes") or []
+    manifest_by_id = {
+        route.get("route_id"): route for route in manifest_routes if isinstance(route, dict) and route.get("route_id")
+    }
+    report_by_id = {
+        route.get("route_id"): route for route in report_routes if isinstance(route, dict) and route.get("route_id")
+    }
+    expected_routes = set(ENDING_ROUTES)
+    if set(manifest_by_id) != expected_routes or len(manifest_routes) != len(ENDING_ROUTES):
+        errors.append("Packaged playthrough manifest does not contain exactly the five required routes")
+    if set(report_by_id) != expected_routes or len(report_routes) != len(ENDING_ROUTES):
+        errors.append("Packaged playthrough report does not contain exactly the five required routes")
+
+    capture_hashes: list[str] = []
+    for route_id in ENDING_ROUTES:
+        member = f"preview/emulator-ending-{route_id}.png"
+        manifest_route = manifest_by_id.get(route_id) or {}
+        report_route = report_by_id.get(route_id) or {}
+        capture = manifest_route.get("capture") or {}
+        approved_sha = capture.get("approved_sha256")
+        route_fact = verify_recorded_member(
+            zf,
+            names,
+            member,
+            report_route.get("screenshot"),
+            errors,
+            f"playthrough {route_id} ending capture",
+        )
+        result["routes"][route_id] = route_fact
+        if route_fact.get("sha256"):
+            capture_hashes.append(route_fact["sha256"])
+        if approved_sha != route_fact.get("sha256"):
+            errors.append(f"Packaged playthrough manifest {route_id} capture sha256 is stale")
+        if capture.get("approved_dimensions") != route_fact.get("size"):
+            errors.append(f"Packaged playthrough manifest {route_id} capture dimensions are stale")
+        capture_path = capture.get("screenshot_path")
+        if not isinstance(capture_path, str) or Path(capture_path).name != f"emulator-ending-{route_id}.png":
+            errors.append(f"Packaged playthrough manifest {route_id} capture path is invalid")
+        if ((manifest_route.get("manual_visual_review") or {}).get("status")) != "pass":
+            errors.append(f"Packaged playthrough manifest {route_id} visual review is not passing")
+        if report_route.get("ok") is not True or report_route.get("errors"):
+            errors.append(f"Packaged playthrough route is not ok: {route_id}")
+        screenshot = report_route.get("screenshot") or {}
+        if ((screenshot.get("nonblank") or {}).get("passed")) is not True:
+            errors.append(f"Packaged playthrough capture is not proven nonblank: {route_id}")
+        visual_binding = report_route.get("manual_visual_review_binding") or {}
+        if visual_binding.get("status") != "pass" or visual_binding.get("approved_sha256") != approved_sha:
+            errors.append(f"Packaged playthrough {route_id} visual review binding is stale")
+    if len(capture_hashes) != len(ENDING_ROUTES) or len(set(capture_hashes)) != len(ENDING_ROUTES):
+        errors.append("Packaged playthrough ending capture hashes are not all distinct")
+
+    manifest_save = manifest.get("save_load_smoke") or {}
+    report_save = report.get("save_load_smoke") or {}
+    if manifest_save.get("required_status") != "pass":
+        errors.append("Packaged playthrough manifest does not require a passing save/load smoke case")
+    if report_save.get("status") != "pass" or report_save.get("ok") is not True:
+        errors.append("Packaged playthrough save/load smoke case is not passing")
+    save_checks = report_save.get("checks")
+    if not isinstance(save_checks, dict) or not save_checks or not all(value is True for value in save_checks.values()):
+        errors.append("Packaged playthrough save/load smoke case does not pass every recorded check")
+    save_capture = manifest_save.get("capture") or {}
+    save_fact = verify_recorded_member(
+        zf,
+        names,
+        "preview/emulator-save-load.png",
+        report_save.get("screenshot"),
+        errors,
+        "playthrough save/load capture",
+    )
+    result["save_load"] = save_fact
+    approved_save_sha = save_capture.get("approved_sha256")
+    if approved_save_sha != save_fact.get("sha256"):
+        errors.append("Packaged playthrough save/load capture sha256 is stale")
+    if save_capture.get("approved_dimensions") != save_fact.get("size"):
+        errors.append("Packaged playthrough save/load capture dimensions are stale")
+    save_capture_path = save_capture.get("screenshot_path")
+    if not isinstance(save_capture_path, str) or Path(save_capture_path).name != "emulator-save-load.png":
+        errors.append("Packaged playthrough save/load capture path is invalid")
+    save_visual = report_save.get("manual_visual_review_binding") or {}
+    if save_visual.get("status") != "pass" or save_visual.get("approved_sha256") != approved_save_sha:
+        errors.append("Packaged playthrough save/load visual review binding is stale")
+    slot = ((report_save.get("sram_session") or {}).get("slot_1_evidence") or {})
+    if slot.get("node") != "opening_watch" or slot.get("checksum_valid") is not True:
+        errors.append("Packaged playthrough save/load SRAM slot is not valid")
+
+
+def verify_pending_hardware_test(
+    zf: zipfile.ZipFile,
+    names: set[str],
+    errors: list[str],
+    facts: dict[str, Any],
+) -> None:
+    member = "docs/hardware-test-report.json"
+    if member not in names:
+        return
+    report = read_json_member(zf, member, errors)
+    if report is None:
+        return
+    result = {
+        "member": member,
+        "status": report.get("status"),
+        "tested": report.get("tested"),
+        "rom_sha256": report.get("rom_sha256"),
+    }
+    facts.setdefault("release_materials", {})["hardware_test"] = result
+    if report.get("status") != "pending" or report.get("tested") is not False:
+        errors.append("Packaged hardware test report must remain pending and untested")
+    rom_member = "rom/signal-before-dawn-slice.wsc"
+    if rom_member in names and report.get("rom_sha256") != sha256_bytes(zf.read(rom_member)):
+        errors.append("Packaged hardware test report ROM sha256 does not match the packaged ROM")
+    for key in ("tester", "tested_at_utc", "result"):
+        if report.get(key) is not None:
+            errors.append(f"Packaged hardware test report must not invent {key}")
+    for section in ("device", "cartridge_or_flashcart"):
+        values = report.get(section)
+        if not isinstance(values, dict) or any(value is not None for value in values.values()):
+            errors.append(f"Packaged hardware test report must leave {section} unrecorded")
+    expected_ids = [
+        "boot",
+        "controls",
+        "save-load",
+        "lcd-contrast-ghosting",
+        "all-five-endings",
+        "audio-balance",
+        "cartridge-flashcart-used",
+        "cartridge-label-recess-trim-bleed",
+    ]
+    checklist = report.get("checklist")
+    if not isinstance(checklist, list) or [item.get("id") for item in checklist if isinstance(item, dict)] != expected_ids:
+        errors.append("Packaged hardware test checklist is incomplete or out of order")
+        return
+    for item in checklist:
+        if item.get("status") != "pending" or item.get("passed") is not None or item.get("notes") is not None:
+            errors.append(f"Packaged hardware checklist item is not pending: {item.get('id')}")
+
+
 def default_zip_path() -> Path | None:
     if not LATEST_RELEASE_REPORT.exists():
         return None
@@ -376,16 +731,20 @@ def current_path_for_member(member: str) -> Path | None:
         return ASSET_ROOT / "visual-contract.json"
     if section == "preview" and len(rest) == 1:
         return ASSET_ROOT / rest[0]
+    if section == "release-art" and len(rest) == 1:
+        return RELEASE_ART_ROOT / rest[0]
     if section == "assets" and rest and rest[0] in ART_ASSET_SECTIONS:
         return ASSET_ROOT / Path(*rest)
     if section == "audio":
         return AUDIO_ROOT / Path(*rest)
     if section == "auditions" and len(rest) == 1:
         return ASSET_ROOT / "auditions" / rest[0]
+    if section == "reports" and rest == ["release-art-report.json"]:
+        return RELEASE_ART_ROOT / rest[0]
     if section == "reports":
         return ASSET_ROOT / Path(*rest)
-    if section == "docs" and rest == ["README.md"]:
-        return ROOT / "README.md"
+    if section == "docs" and len(rest) == 1 and rest[0] in PUBLIC_RELEASE_DOC_NAMES:
+        return PUBLIC_RELEASE_ROOT / rest[0]
     if section == "docs":
         return ROOT / "docs" / Path(*rest)
     if section == "runtime-patches":
@@ -550,6 +909,10 @@ def verify_zip(zip_path: Path, *, check_current: bool = True) -> tuple[list[str]
                 errors.append(f"Manifest sha256 mismatch: {path}")
 
         verify_asset_provenance(zf, names, errors, facts)
+        verify_release_art_evidence(zf, names, errors, facts)
+        verify_native_scene_evidence(zf, names, errors, facts)
+        verify_playthrough_evidence(zf, names, errors, facts)
+        verify_pending_hardware_test(zf, names, errors, facts)
 
         for report_name in [
             "reports/qa-report.json",
@@ -577,6 +940,8 @@ def verify_zip(zip_path: Path, *, check_current: bool = True) -> tuple[list[str]
             "reports/skill-mirror-report.json",
             "reports/skill-mirror-guard-report.json",
             "reports/repro-report.json",
+            "reports/release-art-report.json",
+            "reports/playthrough-report.json",
         ]:
             if report_name not in names:
                 continue

@@ -99,6 +99,12 @@ EXPECTED_VISUAL_ASSETS = [
     "characters/mira_worried_neutral.png",
     "characters/mira_worried_talk.png",
     "contact_sheet.png",
+    "emulator-ending-hatch.png",
+    "emulator-ending-reply.png",
+    "emulator-ending-signal.png",
+    "emulator-ending-sunrise.png",
+    "emulator-ending-together.png",
+    "emulator-save-load.png",
     "emulator-beacon-payoff-v1.png",
     "emulator-hatch-payoff-v1.png",
     "emulator-opening-scene-v1.png",
@@ -108,11 +114,17 @@ EXPECTED_VISUAL_ASSETS = [
     "emulator-title-screen-v2.png",
     "expression_audition_sheet.png",
     "font-proof-sheet.png",
+    "native-scene-review-sheet.png",
+    "release/cartridge-label-v1.png",
+    "release/cover-art-v1.png",
+    "release/release-art-preview.png",
     "scene_preview_sheet.png",
     "storyboard_sheet.png",
     "text-preview-sheet.png",
     "sources/cabin_imagegen_source.png",
     "sources/cabin_imagegen_source_v2.png",
+    "sources/cartridge_label_source_v1.png",
+    "sources/cover_key_art_source_v1.png",
     "sources/beacon_lens_source_v1.png",
     "sources/deck_imagegen_source.png",
     "sources/deck_imagegen_source_v2.png",
@@ -168,12 +180,16 @@ EXPECTED_REPORTS = [
     "light-novel-readiness-guard-report.json",
     "light-novel-readiness-report.json",
     "polish-report.json",
+    "playthrough-manifest.json",
+    "playthrough-report.json",
     "qa-report.json",
+    "native-scene-review-report.json",
     "release-report.json",
     "release-inventory-guard-report.json",
     "release-inventory-report.json",
     "release-verify-report.json",
     "repro-report.json",
+    "release/release-art-report.json",
     "rom-smoke-guard-report.json",
     "signal-ship-gate-guard-report.json",
     "ship-report.json",
@@ -201,6 +217,11 @@ EXPECTED_DOC_FILES = [
     "docs/reusable-wonderswan-sprite-workflow.md",
     "docs/runtime-audio-timing.md",
     "docs/sprite-art-direction.md",
+    "release-materials/signal-before-dawn/CREDITS.md",
+    "release-materials/signal-before-dawn/HARDWARE-TEST.md",
+    "release-materials/signal-before-dawn/LICENSES.md",
+    "release-materials/signal-before-dawn/README.md",
+    "release-materials/signal-before-dawn/hardware-test-report.json",
 ]
 EXPECTED_SCRIPT_FILES = [
     "scripts/approve_wscvn_sprite_audition.py",
@@ -221,9 +242,12 @@ EXPECTED_SCRIPT_FILES = [
     "scripts/doctor_signal_before_dawn_slice.py",
     "scripts/doctor_wscvn_lab.py",
     "scripts/make_signal_before_dawn_slice.py",
+    "scripts/make_signal_before_dawn_native_review.py",
+    "scripts/make_signal_before_dawn_release_art.py",
     "scripts/make_wscvn_game_review_sheets.py",
     "scripts/package_wscvn_game.py",
     "scripts/package_signal_before_dawn_slice.py",
+    "scripts/playtest_signal_before_dawn_routes.py",
     "scripts/repro_signal_before_dawn_slice.py",
     "scripts/review_signal_before_dawn_visuals.py",
     "scripts/render_wscvn_music_preview.py",
@@ -272,6 +296,31 @@ EXPECTED_AUDIO_FILES = [
     "audio/signal-before-dawn-slice/07-far_reply.wav",
     "audio/signal-before-dawn-slice/08-first_gull.wav",
 ]
+EXPECTED_PUBLIC_RELEASE_FILES = {
+    "release-materials/signal-before-dawn/README.md",
+    "release-materials/signal-before-dawn/CREDITS.md",
+    "release-materials/signal-before-dawn/LICENSES.md",
+    "release-materials/signal-before-dawn/HARDWARE-TEST.md",
+    "release-materials/signal-before-dawn/hardware-test-report.json",
+    "scripts/make_signal_before_dawn_native_review.py",
+    "scripts/make_signal_before_dawn_release_art.py",
+    "scripts/playtest_signal_before_dawn_routes.py",
+    "assets/signal-before-dawn-slice/native-scene-review-sheet.png",
+    "assets/signal-before-dawn-slice/native-scene-review-report.json",
+    "assets/signal-before-dawn-slice/playthrough-manifest.json",
+    "assets/signal-before-dawn-slice/playthrough-report.json",
+    "assets/signal-before-dawn-slice/emulator-save-load.png",
+    "assets/signal-before-dawn-slice/release/cover-art-v1.png",
+    "assets/signal-before-dawn-slice/release/cartridge-label-v1.png",
+    "assets/signal-before-dawn-slice/release/release-art-preview.png",
+    "assets/signal-before-dawn-slice/release/release-art-report.json",
+    "assets/signal-before-dawn-slice/sources/cover_key_art_source_v1.png",
+    "assets/signal-before-dawn-slice/sources/cartridge_label_source_v1.png",
+    *{
+        f"assets/signal-before-dawn-slice/emulator-ending-{route}.png"
+        for route in ("signal", "together", "hatch", "reply", "sunrise")
+    },
+}
 EXPECTED_UNTRACKED_FILES = (
     {".gitignore", "AGENTS.md", "README.md", "CURRENT_RELEASES.md"}
     | set(EXPECTED_DOC_FILES)
@@ -281,6 +330,7 @@ EXPECTED_UNTRACKED_FILES = (
     | {f"assets/signal-before-dawn-slice/{name}" for name in EXPECTED_SFX_ASSETS}
     | {f"assets/signal-before-dawn-slice/{name}" for name in EXPECTED_REPORTS}
     | set(EXPECTED_AUDIO_FILES)
+    | EXPECTED_PUBLIC_RELEASE_FILES
     | {"runtime-patches/visual-novel-creator-lab-runtime.patch"}
 )
 IGNORED_GENERATED_PATHS = {
@@ -584,6 +634,17 @@ def check_expected_assets(errors: list[str]) -> dict[str, Any]:
     return assets
 
 
+def check_expected_public_release_files(errors: list[str]) -> dict[str, Any]:
+    files: dict[str, Any] = {}
+    for name in sorted(EXPECTED_PUBLIC_RELEASE_FILES):
+        path = ROOT / name
+        exists = path.is_file()
+        files[name] = {"exists": exists, "bytes": path.stat().st_size if exists else None}
+        if not exists:
+            errors.append(f"Missing expected public release file: {path}")
+    return files
+
+
 def lab_rel_from_git_path(path: str) -> str | None:
     prefix = f"{ROOT.name}/"
     if path == ROOT.name:
@@ -727,6 +788,7 @@ def main() -> int:
             "game_source_wrappers": check_game_source_wrappers(errors),
             "game_builder_determinism": check_game_builder_determinism(errors),
             "expected_visual_assets": check_expected_assets(errors),
+            "expected_public_release_files": check_expected_public_release_files(errors),
             "git_pollution": check_git_pollution(errors, warnings),
             "delete_policy": "Only __pycache__ cleanup is allowed; generated images are preserved.",
         },

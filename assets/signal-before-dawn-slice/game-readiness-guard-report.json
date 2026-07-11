@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-11T00:38:20.485146+00:00",
+  "generated_at_utc": "2026-07-11T01:42:15.912791+00:00",
   "errors": [],
   "cases": [
     {
@@ -130,14 +130,14 @@
       "name": "corrupt-source-png-fails",
       "passed": true,
       "errors": [
-        "Source image could not be opened: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-readiness-pp59w5hq/corrupt-source-png/lab/games/sample-game/assets/sources/hero_source.png: cannot identify image file '/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-readiness-pp59w5hq/corrupt-source-png/lab/games/sample-game/assets/sources/hero_source.png'"
+        "Source image could not be opened: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-readiness-ckrwryk_/corrupt-source-png/lab/games/sample-game/assets/sources/hero_source.png: cannot identify image file '/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-readiness-ckrwryk_/corrupt-source-png/lab/games/sample-game/assets/sources/hero_source.png'"
       ]
     },
     {
       "name": "tiny-character-source-fails",
       "passed": true,
       "errors": [
-        "Character source image is too small: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-readiness-pp59w5hq/tiny-character-source/lab/games/sample-game/assets/sources/hero_source.png is 96x128, expected at least 288x128"
+        "Character source image is too small: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-readiness-ckrwryk_/tiny-character-source/lab/games/sample-game/assets/sources/hero_source.png is 96x128, expected at least 288x128"
       ]
     },
     {
@@ -308,7 +308,7 @@
       "name": "tiny-contact-sheet-fails",
       "passed": true,
       "errors": [
-        "Contact sheet is too small: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-readiness-pp59w5hq/tiny-contact-sheet/lab/games/sample-game/assets/contact_sheet.png is 224x144, expected at least 448x288"
+        "Contact sheet is too small: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-readiness-ckrwryk_/tiny-contact-sheet/lab/games/sample-game/assets/contact_sheet.png is 224x144, expected at least 448x288"
       ]
     },
     {
@@ -373,7 +373,7 @@
       "name": "missing-review-sheets-report-fails",
       "passed": true,
       "errors": [
-        "Missing review sheets report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-readiness-pp59w5hq/missing-review-sheets-report/lab/games/sample-game/reports/review-sheets-report.json"
+        "Missing review sheets report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-readiness-ckrwryk_/missing-review-sheets-report/lab/games/sample-game/reports/review-sheets-report.json"
       ]
     },
     {

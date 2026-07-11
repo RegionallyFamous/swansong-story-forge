@@ -3,24 +3,24 @@
   "errors": [],
   "facts": {
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260711T004155Z-773bc348619b.zip",
-      "bytes": 43147850,
-      "sha256": "ebbf3fe5432c1fc18acba63ef3962bcad355b2a4edd283d810ca48529ae01435"
+      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260711T014533Z-773bc348619b.zip",
+      "bytes": 52292783,
+      "sha256": "3ef9cf10825177af1f9452674580f2c568c90f5655bde250f680cf96ae1b5dec"
     },
-    "entries": 148,
-    "members": 148,
+    "entries": 168,
+    "members": 168,
     "duplicate_members": [],
     "unsafe_members": [],
     "manifest": {
       "schema_version": 1,
       "title": "Signal Before Dawn: Vertical Slice",
       "build_mode": "full",
-      "files": 147,
+      "files": 167,
       "duplicate_paths": []
     },
     "current_workspace": {
       "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-      "checked": 147,
+      "checked": 167,
       "missing": [],
       "mismatches": [],
       "stable_report_diffs": [
@@ -47,7 +47,7 @@
     "asset_provenance": {
       "member": "reports/asset-provenance.json",
       "runtime_assets": 38,
-      "source_assets": 27,
+      "source_assets": 29,
       "output_hashes_verified": 38,
       "source_hash_references_verified": 62,
       "outputs": 38,
@@ -69,6 +69,8 @@
       ],
       "unreferenced_sources": [
         "assets/sources/cabin_imagegen_source.png",
+        "assets/sources/cartridge_label_source_v1.png",
+        "assets/sources/cover_key_art_source_v1.png",
         "assets/sources/deck_imagegen_source.png",
         "assets/sources/latest_imagegen_contact.png",
         "assets/sources/lighthouse_imagegen_source.png",
@@ -82,6 +84,202 @@
         "assets/sources/mira_sheet_source_v2.png",
         "assets/sources/mira_sheet_source_v3.png"
       ]
+    },
+    "release_materials": {
+      "release_art": {
+        "report": "reports/release-art-report.json",
+        "physical_print_status": "pending-real-cartridge-measurement",
+        "outputs": {
+          "cover": {
+            "member": "release-art/cover-art-v1.png",
+            "exists": true,
+            "bytes": 1797287,
+            "sha256": "2fea73300c5fe5299f47a32842f9f426cc628cb4edc43a33dea210bd8e701d59",
+            "size": [
+              1024,
+              1536
+            ]
+          },
+          "cartridge_label": {
+            "member": "release-art/cartridge-label-v1.png",
+            "exists": true,
+            "bytes": 1682380,
+            "sha256": "7cf728447789db3a40b2f17f3ac45f9be0f8fadd5a41a8353a378859cccaea58",
+            "size": [
+              1500,
+              900
+            ]
+          },
+          "preview": {
+            "member": "release-art/release-art-preview.png",
+            "exists": true,
+            "bytes": 1025895,
+            "sha256": "eb661f767edc3f204f89d06bcf5e39f42688329d931068c63238787706627c71",
+            "size": [
+              1500,
+              980
+            ]
+          }
+        },
+        "sources": {
+          "cover": {
+            "member": "assets/sources/cover_key_art_source_v1.png",
+            "exists": true,
+            "bytes": 2087829,
+            "sha256": "b4bc15e9cd048f8ecf80ca1fef89736d530dd21cf3ff003a318ef2d9de9c4f2c",
+            "size": [
+              1024,
+              1536
+            ]
+          },
+          "cartridge_label": {
+            "member": "assets/sources/cartridge_label_source_v1.png",
+            "exists": true,
+            "bytes": 2109580,
+            "sha256": "be172247766e0ed5d289414b99e6549c09d8f1c4228c2fba1247f7defd5dfd4c",
+            "size": [
+              1536,
+              1024
+            ]
+          }
+        },
+        "font_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+      },
+      "native_scene_review": {
+        "report": "reports/native-scene-review-report.json",
+        "status": "pass",
+        "verification_passed": true,
+        "sheet": {
+          "member": "preview/native-scene-review-sheet.png",
+          "exists": true,
+          "bytes": 567310,
+          "sha256": "af464f915f78ba930e2abee05953b73a012bd33ab7ace35d2b8447dc08bf5478",
+          "size": [
+            1212,
+            1254
+          ]
+        },
+        "project": {
+          "member": "project/signal-before-dawn-slice.wscvn.json",
+          "exists": true,
+          "bytes": 474324,
+          "sha256": "ae104267326e1ebbf3153475f8061e17faa2319816022c42616d4ec5669e5a79"
+        },
+        "storyboard": {
+          "member": "preview/storyboard_sheet.png",
+          "exists": true,
+          "bytes": 816983,
+          "sha256": "cf31b10e63419b7b08396674516139fa20c02c15f5681048bf9b304a78581752",
+          "size": [
+            934,
+            5770
+          ]
+        }
+      },
+      "playthrough": {
+        "manifest": "reports/playthrough-manifest.json",
+        "report": "reports/playthrough-report.json",
+        "routes": {
+          "signal": {
+            "member": "preview/emulator-ending-signal.png",
+            "exists": true,
+            "bytes": 9408,
+            "sha256": "f7646db5683dc217e0aa85243e05259a5e3a6720efaef865bbd38daf74d19145",
+            "size": [
+              237,
+              144
+            ]
+          },
+          "together": {
+            "member": "preview/emulator-ending-together.png",
+            "exists": true,
+            "bytes": 8283,
+            "sha256": "6a47e913ba050d993705513be94193282ef896369a530d3d86e53e6dbdb1eeda",
+            "size": [
+              237,
+              144
+            ]
+          },
+          "hatch": {
+            "member": "preview/emulator-ending-hatch.png",
+            "exists": true,
+            "bytes": 13040,
+            "sha256": "f2d74297a443ce4783760d8c7bc9ec8df5d27b3cbab1675492e6ff6ebdd08202",
+            "size": [
+              237,
+              144
+            ]
+          },
+          "reply": {
+            "member": "preview/emulator-ending-reply.png",
+            "exists": true,
+            "bytes": 9425,
+            "sha256": "2664a9f519c8c8469558d4a46a502b96b33532a6268c68b20f8888e01b6b821f",
+            "size": [
+              237,
+              144
+            ]
+          },
+          "sunrise": {
+            "member": "preview/emulator-ending-sunrise.png",
+            "exists": true,
+            "bytes": 7823,
+            "sha256": "7cba964cad3e0ec4d2b40a13e2e239baa04ccc4e3ed2fd03da5c7130442ab149",
+            "size": [
+              237,
+              144
+            ]
+          }
+        },
+        "checks": {
+          "preflight_inputs_match_manifest": true,
+          "all_five_routes_executed": true,
+          "all_five_route_processes_exited_zero": true,
+          "all_five_route_screenshots_freshly_written": true,
+          "all_five_route_screenshots_nonblank": true,
+          "all_screenshot_file_hashes_distinct": true,
+          "all_screenshot_pixel_hashes_distinct": true,
+          "all_ten_screenshot_pairs_have_differing_pixels": true,
+          "all_five_route_visual_reviews_bound_by_exact_hash": true,
+          "save_load_status_pass": true,
+          "save_load_one_mesen_process": true,
+          "save_load_process_exited_zero": true,
+          "save_load_started_without_matching_sram": true,
+          "save_load_slot_1_checksum_and_node_valid": true,
+          "save_load_screenshot_freshly_written": true,
+          "save_load_screenshot_nonblank": true,
+          "save_load_visual_review_bound_by_exact_hash": true,
+          "save_load_scratch_cleanup_passed": true
+        },
+        "manifest_file": {
+          "member": "reports/playthrough-manifest.json",
+          "exists": true,
+          "bytes": 20497,
+          "sha256": "8c7817d253c68cccc7e41e3693593dd634f7cde94a1ed9530cd72afff71f989f"
+        },
+        "rom": {
+          "member": "rom/signal-before-dawn-slice.wsc",
+          "exists": true,
+          "bytes": 8388608,
+          "sha256": "773bc348619b760b6b782fb524191b35e2673a30465a9c3d2da3f38cd8fa7154"
+        },
+        "save_load": {
+          "member": "preview/emulator-save-load.png",
+          "exists": true,
+          "bytes": 11552,
+          "sha256": "fe8bda49df42699ebb2bdb854077a672c515bea08c0e6f407d68464bcccec91b",
+          "size": [
+            237,
+            144
+          ]
+        }
+      },
+      "hardware_test": {
+        "member": "docs/hardware-test-report.json",
+        "status": "pending",
+        "tested": false,
+        "rom_sha256": "773bc348619b760b6b782fb524191b35e2673a30465a9c3d2da3f38cd8fa7154"
+      }
     },
     "rom": {
       "bytes": 8388608,

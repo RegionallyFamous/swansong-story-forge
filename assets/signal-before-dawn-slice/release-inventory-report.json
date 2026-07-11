@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-11T00:42:02.401952+00:00",
+  "generated_at_utc": "2026-07-11T01:45:39.348732+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
@@ -11,41 +11,41 @@
         "name": "signal-before-dawn-slice",
         "kind": "signal-slice",
         "release_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice",
-        "archive_count": 136,
-        "archive_bytes": 256181335,
+        "archive_count": 138,
+        "archive_bytes": 360766330,
         "soft_keep": 10,
-        "older_than_soft_keep": 126,
+        "older_than_soft_keep": 128,
         "oldest_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260709T140433Z-05397b7f1f7a.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260711T004155Z-773bc348619b.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260711T014533Z-773bc348619b.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-report.json",
           "exists": true,
           "bytes": 1249,
-          "sha256": "0c7f1e7fccb9c3b7044a9018b3476856d7b92f8f3ba525c0ad117c6704fd6b19"
+          "sha256": "ab814c3c9d1cf9c6b751b02f55a43276d465c98daaf0e22ce6088e3883fde0df"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-verify-report.json",
           "exists": true,
-          "bytes": 3681,
-          "sha256": "33d983c322a1f33d424bb88530de6858bcdf8bd44b0d815a4e3e47e8b51b6000"
+          "bytes": 10485,
+          "sha256": "729317bff1c31781b66c309fe003f039f6ebdc9e73d26f72d93a421cf1a44aa2"
         },
         "notes": [
-          "126 older archive(s) exceed the soft keep count; no files were deleted."
+          "128 older archive(s) exceed the soft keep count; no files were deleted."
         ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260711T004155Z-773bc348619b.zip",
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260711T014533Z-773bc348619b.zip",
           "exists": true,
-          "bytes": 43147850,
-          "sha256": "ebbf3fe5432c1fc18acba63ef3962bcad355b2a4edd283d810ca48529ae01435"
+          "bytes": 52292783,
+          "sha256": "3ef9cf10825177af1f9452674580f2c568c90f5655bde250f680cf96ae1b5dec"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260711T004155Z-773bc348619b.zip",
-          "sha256": "ebbf3fe5432c1fc18acba63ef3962bcad355b2a4edd283d810ca48529ae01435"
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260711T014533Z-773bc348619b.zip",
+          "sha256": "3ef9cf10825177af1f9452674580f2c568c90f5655bde250f680cf96ae1b5dec"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
-          "checked": 147,
+          "checked": 167,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -59,55 +59,55 @@
             "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/ship-report.json",
             "exists": true,
             "bytes": 2537,
-            "sha256": "1f78a217475923c814ddd586eebbcb46475448d17f876dc54a9c47e436b28b6a"
+            "sha256": "cfb2321a11c58a73c106782745d42553d9559391744bbcc99e11dfce5381bd37"
           },
-          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260711T004155Z-773bc348619b.zip",
-          "release_zip_sha256": "ebbf3fe5432c1fc18acba63ef3962bcad355b2a4edd283d810ca48529ae01435",
+          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260711T014533Z-773bc348619b.zip",
+          "release_zip_sha256": "3ef9cf10825177af1f9452674580f2c568c90f5655bde250f680cf96ae1b5dec",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260711T004155Z-773bc348619b.zip",
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260711T014533Z-773bc348619b.zip",
             "exists": true,
-            "bytes": 43147850,
-            "sha256": "ebbf3fe5432c1fc18acba63ef3962bcad355b2a4edd283d810ca48529ae01435"
+            "bytes": 52292783,
+            "sha256": "3ef9cf10825177af1f9452674580f2c568c90f5655bde250f680cf96ae1b5dec"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260711T004155Z-773bc348619b.zip",
-          "verified_zip_sha256": "ebbf3fe5432c1fc18acba63ef3962bcad355b2a4edd283d810ca48529ae01435"
+          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260711T014533Z-773bc348619b.zip",
+          "verified_zip_sha256": "3ef9cf10825177af1f9452674580f2c568c90f5655bde250f680cf96ae1b5dec"
         }
       },
       {
         "name": "backlight-bazaar",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases",
-        "archive_count": 18,
-        "archive_bytes": 3646782,
+        "archive_count": 19,
+        "archive_bytes": 3886670,
         "soft_keep": 10,
-        "older_than_soft_keep": 8,
+        "older_than_soft_keep": 9,
         "oldest_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260710T085529Z-21a1e1e07fa5.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T003944Z-36aaacd422ce.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T014341Z-36aaacd422ce.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/release-report.json",
           "exists": true,
           "bytes": 1260,
-          "sha256": "3bfee4fe988fd45d76dae38e00d7f450ceec0b53f1fffa869c03f5da4525feac"
+          "sha256": "7a967be4e56fa5db38add083355c231b6b7fc0b3c3b813d6c4d215bbb6e4d7a0"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/release-verify-report.json",
           "exists": true,
           "bytes": 14120,
-          "sha256": "1311d3080eeaccc15ff255e1966d6fc92ab0fe08d2e5cf71eb4c4ebd3351942b"
+          "sha256": "be4f17bffc954c06c90e194678fbadc8efd14004faf32cc19c4f0db9844ceed2"
         },
         "notes": [
-          "8 older archive(s) exceed the soft keep count; no files were deleted."
+          "9 older archive(s) exceed the soft keep count; no files were deleted."
         ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T003944Z-36aaacd422ce.zip",
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T014341Z-36aaacd422ce.zip",
           "exists": true,
-          "bytes": 239883,
-          "sha256": "5f4cfe8bc303254e32c489df158324be51224432a58c18886f4bfd633664b612"
+          "bytes": 239888,
+          "sha256": "c220e4a3fcbd0e49a6eeb9d533c27be9e7745865ab0f76e701b03f28cca5ac27"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T003944Z-36aaacd422ce.zip",
-          "sha256": "5f4cfe8bc303254e32c489df158324be51224432a58c18886f4bfd633664b612"
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T014341Z-36aaacd422ce.zip",
+          "sha256": "c220e4a3fcbd0e49a6eeb9d533c27be9e7745865ab0f76e701b03f28cca5ac27"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar",
@@ -155,8 +155,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "cc1a2644fddafe885b34e29f5482a4c5f253e520ec6d144cf63b4ff48b95c606",
-                "current_sha256": "cc1a2644fddafe885b34e29f5482a4c5f253e520ec6d144cf63b4ff48b95c606",
+                "reported_sha256": "43b13ce467cec51fe5cc2ff2b18c032d898d799db4dde9154c2c58d14680206c",
+                "current_sha256": "43b13ce467cec51fe5cc2ff2b18c032d898d799db4dde9154c2c58d14680206c",
                 "matches": true,
                 "bytes": 11648
               },
@@ -335,7 +335,7 @@
             },
             "qa_report": {
               "exists": true,
-              "sha256": "f65f1ffd679d03d6dcac7d12e26d3f05a788f20fd327deeac1ae1da1e3546f98",
+              "sha256": "3c3407d11d4af5c057427f8339886a324ea1ea933050b03d75eab989c06a37cd",
               "member": "reports/backlight-bazaar-qa-report.json"
             }
           },
@@ -347,55 +347,55 @@
             "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/ship-report.json",
             "exists": true,
             "bytes": 12189,
-            "sha256": "2fc37b59e764d02d2d29859375757e8ef5087a3c024e68eeaaec706dbc3a6381"
+            "sha256": "78566ffef68c93ef16b434e342ca68bfb03c341442839a285f4c2922173001c1"
           },
-          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T003944Z-36aaacd422ce.zip",
-          "release_zip_sha256": "5f4cfe8bc303254e32c489df158324be51224432a58c18886f4bfd633664b612",
+          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T014341Z-36aaacd422ce.zip",
+          "release_zip_sha256": "c220e4a3fcbd0e49a6eeb9d533c27be9e7745865ab0f76e701b03f28cca5ac27",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T003944Z-36aaacd422ce.zip",
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T014341Z-36aaacd422ce.zip",
             "exists": true,
-            "bytes": 239883,
-            "sha256": "5f4cfe8bc303254e32c489df158324be51224432a58c18886f4bfd633664b612"
+            "bytes": 239888,
+            "sha256": "c220e4a3fcbd0e49a6eeb9d533c27be9e7745865ab0f76e701b03f28cca5ac27"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T003944Z-36aaacd422ce.zip",
-          "verified_zip_sha256": "5f4cfe8bc303254e32c489df158324be51224432a58c18886f4bfd633664b612"
+          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T014341Z-36aaacd422ce.zip",
+          "verified_zip_sha256": "c220e4a3fcbd0e49a6eeb9d533c27be9e7745865ab0f76e701b03f28cca5ac27"
         }
       },
       {
         "name": "catalog-after-midnight",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases",
-        "archive_count": 45,
-        "archive_bytes": 8317249,
+        "archive_count": 46,
+        "archive_bytes": 8601394,
         "soft_keep": 10,
-        "older_than_soft_keep": 35,
+        "older_than_soft_keep": 36,
         "oldest_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260710T052525Z-c14ae147379a.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T003951Z-1a31b5c94355.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T014348Z-1a31b5c94355.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/release-report.json",
           "exists": true,
           "bytes": 1290,
-          "sha256": "ab1b5a0d38f39412280a385246f0427a4118814485eca3a20a74a2900839d4bb"
+          "sha256": "064c71583513b2fe3329ff12f16c46898a2a128d27919bf3004116e75f277238"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/release-verify-report.json",
           "exists": true,
           "bytes": 14394,
-          "sha256": "74462beb5af28338e38a3d3c56d3322f6fd3be28df289d9f265f8befc74466ff"
+          "sha256": "488ae661472ae74887f3456bd5acff49223b70644eb5f1229d7b6041695d2e8c"
         },
         "notes": [
-          "35 older archive(s) exceed the soft keep count; no files were deleted."
+          "36 older archive(s) exceed the soft keep count; no files were deleted."
         ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T003951Z-1a31b5c94355.zip",
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T014348Z-1a31b5c94355.zip",
           "exists": true,
-          "bytes": 284136,
-          "sha256": "1912b33070ac3b230fa13672b217aed3d5505e93e9f6e7077249a99c48872322"
+          "bytes": 284145,
+          "sha256": "ccc8c7cd170e539e37b5e40345ff115ffe8a706a978ce5258111dde80091d63a"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T003951Z-1a31b5c94355.zip",
-          "sha256": "1912b33070ac3b230fa13672b217aed3d5505e93e9f6e7077249a99c48872322"
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T014348Z-1a31b5c94355.zip",
+          "sha256": "ccc8c7cd170e539e37b5e40345ff115ffe8a706a978ce5258111dde80091d63a"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight",
@@ -443,8 +443,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "caa2ab8887b6ea6aa5b0f80679ccf4cca7b93571643c99549de5d31881a916c0",
-                "current_sha256": "caa2ab8887b6ea6aa5b0f80679ccf4cca7b93571643c99549de5d31881a916c0",
+                "reported_sha256": "eddf3b759b854672e68ca5d7c6e7a7af0e120bc92465f13b81a695240e063567",
+                "current_sha256": "eddf3b759b854672e68ca5d7c6e7a7af0e120bc92465f13b81a695240e063567",
                 "matches": true,
                 "bytes": 14245
               },
@@ -623,7 +623,7 @@
             },
             "qa_report": {
               "exists": true,
-              "sha256": "8c78e0e00572b020ca2d3dbb405bc5512ad40f85da6887830529caf1c20f865f",
+              "sha256": "5e06748d94c65e15bdc2f2f1ebe5548d8bd2d58883100d23fc105b465f457b1c",
               "member": "reports/catalog-after-midnight-qa-report.json"
             }
           },
@@ -635,55 +635,55 @@
             "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/ship-report.json",
             "exists": true,
             "bytes": 12296,
-            "sha256": "c3a0ab9edc4807b0d1e7137ed7c6d6373b3880595cd602aeebde52c1f9dfe756"
+            "sha256": "f48b254bbe243cf957d0e3ff6bce3196bb1ee86314b266b5ca19c2ab97777e52"
           },
-          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T003951Z-1a31b5c94355.zip",
-          "release_zip_sha256": "1912b33070ac3b230fa13672b217aed3d5505e93e9f6e7077249a99c48872322",
+          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T014348Z-1a31b5c94355.zip",
+          "release_zip_sha256": "ccc8c7cd170e539e37b5e40345ff115ffe8a706a978ce5258111dde80091d63a",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T003951Z-1a31b5c94355.zip",
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T014348Z-1a31b5c94355.zip",
             "exists": true,
-            "bytes": 284136,
-            "sha256": "1912b33070ac3b230fa13672b217aed3d5505e93e9f6e7077249a99c48872322"
+            "bytes": 284145,
+            "sha256": "ccc8c7cd170e539e37b5e40345ff115ffe8a706a978ce5258111dde80091d63a"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T003951Z-1a31b5c94355.zip",
-          "verified_zip_sha256": "1912b33070ac3b230fa13672b217aed3d5505e93e9f6e7077249a99c48872322"
+          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T014348Z-1a31b5c94355.zip",
+          "verified_zip_sha256": "ccc8c7cd170e539e37b5e40345ff115ffe8a706a978ce5258111dde80091d63a"
         }
       },
       {
         "name": "last-blue-spine",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases",
-        "archive_count": 60,
-        "archive_bytes": 260155633,
+        "archive_count": 61,
+        "archive_bytes": 264627827,
         "soft_keep": 10,
-        "older_than_soft_keep": 50,
+        "older_than_soft_keep": 51,
         "oldest_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260710T032623Z-876d23659a10.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T003958Z-22ffba49125c.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T014355Z-22ffba49125c.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/release-report.json",
           "exists": true,
           "bytes": 1256,
-          "sha256": "e12cd83ed74ba58cfc7268e944ad41c99bfe2e7986cb2f386fa6f9d017f5bb1a"
+          "sha256": "c21e1d51d7028c9a88864645fd9187469c27906a081215b74d8375a05f95de67"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/release-verify-report.json",
           "exists": true,
           "bytes": 14026,
-          "sha256": "4b149e8e0792c3fe05ed56315aa76f1f8e4eec9229525f5a069274dba6f3fc3f"
+          "sha256": "2415789ca3084f67f6bca95800c8d7a6bc7af3711645d576a1410321c192093f"
         },
         "notes": [
-          "50 older archive(s) exceed the soft keep count; no files were deleted."
+          "51 older archive(s) exceed the soft keep count; no files were deleted."
         ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T003958Z-22ffba49125c.zip",
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T014355Z-22ffba49125c.zip",
           "exists": true,
-          "bytes": 4472187,
-          "sha256": "461ace47dc2544ef215714283274dcb4e038711adbdbf8ed771b88ec0d65c998"
+          "bytes": 4472194,
+          "sha256": "b7d83537e8db298108c490a28b5bbb34417d227c45d8f867d6ce330963abcb52"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T003958Z-22ffba49125c.zip",
-          "sha256": "461ace47dc2544ef215714283274dcb4e038711adbdbf8ed771b88ec0d65c998"
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T014355Z-22ffba49125c.zip",
+          "sha256": "b7d83537e8db298108c490a28b5bbb34417d227c45d8f867d6ce330963abcb52"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine",
@@ -731,8 +731,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "c96d2ebc34af6cb118307b833e54fb05e5fa3fb82edb56b362b73dd8127930b1",
-                "current_sha256": "c96d2ebc34af6cb118307b833e54fb05e5fa3fb82edb56b362b73dd8127930b1",
+                "reported_sha256": "893c10585576807f2d2a526c2574f1ab6768375f8e4b9ffe3a8db3e3f18afd89",
+                "current_sha256": "893c10585576807f2d2a526c2574f1ab6768375f8e4b9ffe3a8db3e3f18afd89",
                 "matches": true,
                 "bytes": 9550
               },
@@ -911,7 +911,7 @@
             },
             "qa_report": {
               "exists": true,
-              "sha256": "8b8a030c3934428b89eca638e3f5da5526ddb38ab9e0289f7bf053633df0b68b",
+              "sha256": "abae2f7bd6318a7464087376757fdd8fd353e28e74eec33979dcbc5233057e18",
               "member": "reports/last-blue-spine-qa-report.json"
             }
           },
@@ -923,53 +923,53 @@
             "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/ship-report.json",
             "exists": true,
             "bytes": 12173,
-            "sha256": "56ec3b72a8eaec7c2be1c1e97700520a9d82f82382ae5814d761500bcc9f6992"
+            "sha256": "60339ec4db20b66dd0e3102e74abd79c85b517c578971e62e5472966eb7dfb7b"
           },
-          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T003958Z-22ffba49125c.zip",
-          "release_zip_sha256": "461ace47dc2544ef215714283274dcb4e038711adbdbf8ed771b88ec0d65c998",
+          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T014355Z-22ffba49125c.zip",
+          "release_zip_sha256": "b7d83537e8db298108c490a28b5bbb34417d227c45d8f867d6ce330963abcb52",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T003958Z-22ffba49125c.zip",
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T014355Z-22ffba49125c.zip",
             "exists": true,
-            "bytes": 4472187,
-            "sha256": "461ace47dc2544ef215714283274dcb4e038711adbdbf8ed771b88ec0d65c998"
+            "bytes": 4472194,
+            "sha256": "b7d83537e8db298108c490a28b5bbb34417d227c45d8f867d6ce330963abcb52"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T003958Z-22ffba49125c.zip",
-          "verified_zip_sha256": "461ace47dc2544ef215714283274dcb4e038711adbdbf8ed771b88ec0d65c998"
+          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T014355Z-22ffba49125c.zip",
+          "verified_zip_sha256": "b7d83537e8db298108c490a28b5bbb34417d227c45d8f867d6ce330963abcb52"
         }
       },
       {
         "name": "mono-cart-morning",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases",
-        "archive_count": 5,
-        "archive_bytes": 1390639,
+        "archive_count": 6,
+        "archive_bytes": 1688501,
         "soft_keep": 10,
         "older_than_soft_keep": 0,
         "oldest_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260710T111321Z-cee40c59b0cc.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T004005Z-fa2107c30b7a.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T014401Z-fa2107c30b7a.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/release-report.json",
           "exists": true,
           "bytes": 1265,
-          "sha256": "732856937c5a1fc7732a0e962d21da82885f3aeb2816cc6a8bd8f45b129ecef9"
+          "sha256": "254d9e6b7c586d72551003b88c98af7f27071f17073dca2a38371d28adda3e95"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/release-verify-report.json",
           "exists": true,
           "bytes": 14220,
-          "sha256": "4ab4255918ba8dd7ecb5b994f328735a224790e59b42b6b5935346afb85e6f62"
+          "sha256": "54e1ce6242463c82ffcdc104299b4e6725cca70763b03f17e6f06cdd82f3af4b"
         },
         "notes": [],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T004005Z-fa2107c30b7a.zip",
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T014401Z-fa2107c30b7a.zip",
           "exists": true,
-          "bytes": 297854,
-          "sha256": "381540e90b38b6c4dbc6391798c9eeda468aa9231638f0ac28d793a573a5587e"
+          "bytes": 297862,
+          "sha256": "432a5f567d7dcdc56e6f108ba43127b4ef462313b490563c39322e2bbd6c3c6e"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T004005Z-fa2107c30b7a.zip",
-          "sha256": "381540e90b38b6c4dbc6391798c9eeda468aa9231638f0ac28d793a573a5587e"
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T014401Z-fa2107c30b7a.zip",
+          "sha256": "432a5f567d7dcdc56e6f108ba43127b4ef462313b490563c39322e2bbd6c3c6e"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning",
@@ -1017,8 +1017,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "76749efc9573470d9926c1d5f253c3bfa972b6444291849d97bbe6c36462d4ec",
-                "current_sha256": "76749efc9573470d9926c1d5f253c3bfa972b6444291849d97bbe6c36462d4ec",
+                "reported_sha256": "3b0e09a21b03e31f3300a30c268470f54b7c57dfd31e54f3555791e5ebce5ba7",
+                "current_sha256": "3b0e09a21b03e31f3300a30c268470f54b7c57dfd31e54f3555791e5ebce5ba7",
                 "matches": true,
                 "bytes": 13682
               },
@@ -1197,7 +1197,7 @@
             },
             "qa_report": {
               "exists": true,
-              "sha256": "81270d722a8f48f58284a6480763335f8276089423f90746d681c7885e9bac31",
+              "sha256": "acbdc856b36b0eaadb9c403128504c7e25037eacb93f138a36921bb1dd305a79",
               "member": "reports/mono-cart-morning-qa-report.json"
             }
           },
@@ -1209,55 +1209,55 @@
             "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/ship-report.json",
             "exists": true,
             "bytes": 12207,
-            "sha256": "afe722861fae0eef7d555a27900671c8675260d45510501fd83f24cd1b8a54c6"
+            "sha256": "69c8743c480ffa4ea0916050c8249f34cdc36b60253a888d9377ee59b0f4cd80"
           },
-          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T004005Z-fa2107c30b7a.zip",
-          "release_zip_sha256": "381540e90b38b6c4dbc6391798c9eeda468aa9231638f0ac28d793a573a5587e",
+          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T014401Z-fa2107c30b7a.zip",
+          "release_zip_sha256": "432a5f567d7dcdc56e6f108ba43127b4ef462313b490563c39322e2bbd6c3c6e",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T004005Z-fa2107c30b7a.zip",
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T014401Z-fa2107c30b7a.zip",
             "exists": true,
-            "bytes": 297854,
-            "sha256": "381540e90b38b6c4dbc6391798c9eeda468aa9231638f0ac28d793a573a5587e"
+            "bytes": 297862,
+            "sha256": "432a5f567d7dcdc56e6f108ba43127b4ef462313b490563c39322e2bbd6c3c6e"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T004005Z-fa2107c30b7a.zip",
-          "verified_zip_sha256": "381540e90b38b6c4dbc6391798c9eeda468aa9231638f0ac28d793a573a5587e"
+          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T014401Z-fa2107c30b7a.zip",
+          "verified_zip_sha256": "432a5f567d7dcdc56e6f108ba43127b4ef462313b490563c39322e2bbd6c3c6e"
         }
       },
       {
         "name": "pocket-harbor",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases",
-        "archive_count": 52,
-        "archive_bytes": 197663817,
+        "archive_count": 53,
+        "archive_bytes": 201648228,
         "soft_keep": 10,
-        "older_than_soft_keep": 42,
+        "older_than_soft_keep": 43,
         "oldest_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260710T042400Z-6126e1f77b4f.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T004012Z-c315831a2687.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T014408Z-c315831a2687.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/release-report.json",
           "exists": true,
           "bytes": 1246,
-          "sha256": "5b7f1337137b93f752d340b3f360e8744506bbf5129f08bda8e6b2208f26feed"
+          "sha256": "7eee8ee9146b3bf4117ec5a0813fa9a344841ac774dde7b87e9f0c0fa602b569"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/release-verify-report.json",
           "exists": true,
           "bytes": 14142,
-          "sha256": "dde55cc03dc530efe286edcd3b39dce09cbcfc86c5ea0828a0c8f8704c11dbc5"
+          "sha256": "2c80f441c36c6b4f8b01a9c565ba90f9eebd684f976adbaf4af4bfc14c52c8c0"
         },
         "notes": [
-          "42 older archive(s) exceed the soft keep count; no files were deleted."
+          "43 older archive(s) exceed the soft keep count; no files were deleted."
         ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T004012Z-c315831a2687.zip",
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T014408Z-c315831a2687.zip",
           "exists": true,
-          "bytes": 3984418,
-          "sha256": "2054fc83785febb4a9ff1f00ca3a5ed37331f90f3e525a0c90ed67e0d4a24fec"
+          "bytes": 3984411,
+          "sha256": "de3ba824499473ee2337858079d0b554a8630ad4ae89ee84e4a7aa53b1eee541"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T004012Z-c315831a2687.zip",
-          "sha256": "2054fc83785febb4a9ff1f00ca3a5ed37331f90f3e525a0c90ed67e0d4a24fec"
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T014408Z-c315831a2687.zip",
+          "sha256": "de3ba824499473ee2337858079d0b554a8630ad4ae89ee84e4a7aa53b1eee541"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor",
@@ -1305,8 +1305,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "0d19fa4e2cbfa6ad60ff7fb91f443410aa20d0c997314968f1d1d3b7877e425b",
-                "current_sha256": "0d19fa4e2cbfa6ad60ff7fb91f443410aa20d0c997314968f1d1d3b7877e425b",
+                "reported_sha256": "904d7f600846aef1238695f874cec762b09ab4b27c3c002762db80b171ce66ee",
+                "current_sha256": "904d7f600846aef1238695f874cec762b09ab4b27c3c002762db80b171ce66ee",
                 "matches": true,
                 "bytes": 13679
               },
@@ -1485,7 +1485,7 @@
             },
             "qa_report": {
               "exists": true,
-              "sha256": "042fb52de778d206c7284be55785fa273f28e530e28bbf7502ae313a7793d79d",
+              "sha256": "0101edcb37eb190f5282ea37d36f8861c698073291a10bd513f64e324e1e7a7b",
               "member": "reports/pocket-harbor-qa-report.json"
             }
           },
@@ -1497,55 +1497,55 @@
             "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/ship-report.json",
             "exists": true,
             "bytes": 12138,
-            "sha256": "d075c4346de91dc5b340d5254b9f8f6e910c5edce100083cb179913a0546e80f"
+            "sha256": "f92c23c5f45cb21df871c92121f048e7541801c20132e0462edae0bf83155ffb"
           },
-          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T004012Z-c315831a2687.zip",
-          "release_zip_sha256": "2054fc83785febb4a9ff1f00ca3a5ed37331f90f3e525a0c90ed67e0d4a24fec",
+          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T014408Z-c315831a2687.zip",
+          "release_zip_sha256": "de3ba824499473ee2337858079d0b554a8630ad4ae89ee84e4a7aa53b1eee541",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T004012Z-c315831a2687.zip",
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T014408Z-c315831a2687.zip",
             "exists": true,
-            "bytes": 3984418,
-            "sha256": "2054fc83785febb4a9ff1f00ca3a5ed37331f90f3e525a0c90ed67e0d4a24fec"
+            "bytes": 3984411,
+            "sha256": "de3ba824499473ee2337858079d0b554a8630ad4ae89ee84e4a7aa53b1eee541"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T004012Z-c315831a2687.zip",
-          "verified_zip_sha256": "2054fc83785febb4a9ff1f00ca3a5ed37331f90f3e525a0c90ed67e0d4a24fec"
+          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T014408Z-c315831a2687.zip",
+          "verified_zip_sha256": "de3ba824499473ee2337858079d0b554a8630ad4ae89ee84e4a7aa53b1eee541"
         }
       },
       {
         "name": "soft-click-sunday",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases",
-        "archive_count": 73,
-        "archive_bytes": 309707992,
+        "archive_count": 74,
+        "archive_bytes": 314144214,
         "soft_keep": 10,
-        "older_than_soft_keep": 63,
+        "older_than_soft_keep": 64,
         "oldest_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260710T014500Z-8d8434f4fddf.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T004019Z-f249ea33762f.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T014415Z-f249ea33762f.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/release-report.json",
           "exists": true,
           "bytes": 1266,
-          "sha256": "623cdcd738325f7f9c9e4bc41657288230dced35328ea991802cfd27f6a5d4a8"
+          "sha256": "1c5b69482867889cc06a168e74d0b09c8331789ffffb02ce74b82e08441cda79"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/release-verify-report.json",
           "exists": true,
           "bytes": 14195,
-          "sha256": "43ddf0ff48bd625ce194ee7691c855e8d6d4a6419a4f1b0f8113dee5b9dadfd5"
+          "sha256": "09e074b29a696bcd33391d20d40ac9cd72d93c6ffcf12f64f2c0d695ea0e4b15"
         },
         "notes": [
-          "63 older archive(s) exceed the soft keep count; no files were deleted."
+          "64 older archive(s) exceed the soft keep count; no files were deleted."
         ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T004019Z-f249ea33762f.zip",
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T014415Z-f249ea33762f.zip",
           "exists": true,
-          "bytes": 4436210,
-          "sha256": "65bb53c75280d5e0256a93983677297dae4d92321af15d1ccf062a3525feed2d"
+          "bytes": 4436222,
+          "sha256": "ddeeece304e0c0332e29ee7aa8f86edef0005b3a72e7af95af06910ee46e4474"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T004019Z-f249ea33762f.zip",
-          "sha256": "65bb53c75280d5e0256a93983677297dae4d92321af15d1ccf062a3525feed2d"
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T014415Z-f249ea33762f.zip",
+          "sha256": "ddeeece304e0c0332e29ee7aa8f86edef0005b3a72e7af95af06910ee46e4474"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday",
@@ -1593,8 +1593,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "a8e672ba13daf17f7ef2c4214adde656c1b00bff8a074939767f4d6410aa648c",
-                "current_sha256": "a8e672ba13daf17f7ef2c4214adde656c1b00bff8a074939767f4d6410aa648c",
+                "reported_sha256": "ae6e008dc5251b92657d5977a8b7b936c8e81f8a561ddf73472f888d065a74dc",
+                "current_sha256": "ae6e008dc5251b92657d5977a8b7b936c8e81f8a561ddf73472f888d065a74dc",
                 "matches": true,
                 "bytes": 12169
               },
@@ -1773,7 +1773,7 @@
             },
             "qa_report": {
               "exists": true,
-              "sha256": "be77d1916f696647e17c8ff57f4e0d208518ef98c6fac6e40459724d022800e5",
+              "sha256": "378a2a5f03d4bf244dd19c845be438860a5d1e28de767d72034b751796256703",
               "member": "reports/soft-click-sunday-qa-report.json"
             }
           },
@@ -1785,55 +1785,55 @@
             "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/ship-report.json",
             "exists": true,
             "bytes": 12208,
-            "sha256": "7e369c3431e0633ab8a3909aa455f7933b42a72d5ebd5f8e03637257b993e857"
+            "sha256": "b9eff200750bcb180dc99f3527e6afaaed75031c945919c89eed242f713a29d3"
           },
-          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T004019Z-f249ea33762f.zip",
-          "release_zip_sha256": "65bb53c75280d5e0256a93983677297dae4d92321af15d1ccf062a3525feed2d",
+          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T014415Z-f249ea33762f.zip",
+          "release_zip_sha256": "ddeeece304e0c0332e29ee7aa8f86edef0005b3a72e7af95af06910ee46e4474",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T004019Z-f249ea33762f.zip",
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T014415Z-f249ea33762f.zip",
             "exists": true,
-            "bytes": 4436210,
-            "sha256": "65bb53c75280d5e0256a93983677297dae4d92321af15d1ccf062a3525feed2d"
+            "bytes": 4436222,
+            "sha256": "ddeeece304e0c0332e29ee7aa8f86edef0005b3a72e7af95af06910ee46e4474"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T004019Z-f249ea33762f.zip",
-          "verified_zip_sha256": "65bb53c75280d5e0256a93983677297dae4d92321af15d1ccf062a3525feed2d"
+          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T014415Z-f249ea33762f.zip",
+          "verified_zip_sha256": "ddeeece304e0c0332e29ee7aa8f86edef0005b3a72e7af95af06910ee46e4474"
         }
       },
       {
         "name": "swan-case-club",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases",
-        "archive_count": 20,
-        "archive_bytes": 4012640,
+        "archive_count": 21,
+        "archive_bytes": 4253988,
         "soft_keep": 10,
-        "older_than_soft_keep": 10,
+        "older_than_soft_keep": 11,
         "oldest_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260710T094119Z-c3ca948463fb.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T004026Z-ad01b9dba381.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T014422Z-ad01b9dba381.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/release-report.json",
           "exists": true,
           "bytes": 1250,
-          "sha256": "3bc489add37c6a049d7d84de2312fb469c3c40e547c67be49e5e39e76235620c"
+          "sha256": "17bc2b5091e02af4bebe92311771947215c70f004b2941252cdeafffb03ec011"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/release-verify-report.json",
           "exists": true,
           "bytes": 14063,
-          "sha256": "fa548f30f2e94abd418420c4d743f5562bff95b6b2c430f91de350fe71a70f7c"
+          "sha256": "c1abdd2bc49c0b744250d333abe56d6ff30405e9534558f77831c7af661e036d"
         },
         "notes": [
-          "10 older archive(s) exceed the soft keep count; no files were deleted."
+          "11 older archive(s) exceed the soft keep count; no files were deleted."
         ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T004026Z-ad01b9dba381.zip",
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T014422Z-ad01b9dba381.zip",
           "exists": true,
-          "bytes": 241341,
-          "sha256": "8afbe721b67f7a0e310db641acd6b10947cd6a625d78951149f6e12205325c2d"
+          "bytes": 241348,
+          "sha256": "f5240bdd25cf04518cf1ce5ad9deff6275220504085082ac86b65c2bedafad4b"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T004026Z-ad01b9dba381.zip",
-          "sha256": "8afbe721b67f7a0e310db641acd6b10947cd6a625d78951149f6e12205325c2d"
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T014422Z-ad01b9dba381.zip",
+          "sha256": "f5240bdd25cf04518cf1ce5ad9deff6275220504085082ac86b65c2bedafad4b"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club",
@@ -1881,8 +1881,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "a322bedd2c2294f4bd725cda958a29638dc27b0750faf2c7c2eaa9b769d7a18a",
-                "current_sha256": "a322bedd2c2294f4bd725cda958a29638dc27b0750faf2c7c2eaa9b769d7a18a",
+                "reported_sha256": "4ac213ee55b967d37e29c622d7484f60fb7b8b154d3492920ec625dc4c912bd7",
+                "current_sha256": "4ac213ee55b967d37e29c622d7484f60fb7b8b154d3492920ec625dc4c912bd7",
                 "matches": true,
                 "bytes": 11623
               },
@@ -2061,7 +2061,7 @@
             },
             "qa_report": {
               "exists": true,
-              "sha256": "5d7c773343668aeb2aec6410db51c004fd4673f8e61990ed008d188e9df42d86",
+              "sha256": "a554d09c185e78e117b0496bec5cbd005651d5dd3bb69148a9faf851493c99d9",
               "member": "reports/swan-case-club-qa-report.json"
             }
           },
@@ -2073,55 +2073,55 @@
             "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/ship-report.json",
             "exists": true,
             "bytes": 12154,
-            "sha256": "e0f32b86d1316e90c6eae2ca1f774536e72b1fac23421355acb75ea3dc0a6811"
+            "sha256": "e0d6e6a89a96414b655f5bb6d8ddded4336bc7ce800b648885726a19401d815e"
           },
-          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T004026Z-ad01b9dba381.zip",
-          "release_zip_sha256": "8afbe721b67f7a0e310db641acd6b10947cd6a625d78951149f6e12205325c2d",
+          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T014422Z-ad01b9dba381.zip",
+          "release_zip_sha256": "f5240bdd25cf04518cf1ce5ad9deff6275220504085082ac86b65c2bedafad4b",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T004026Z-ad01b9dba381.zip",
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T014422Z-ad01b9dba381.zip",
             "exists": true,
-            "bytes": 241341,
-            "sha256": "8afbe721b67f7a0e310db641acd6b10947cd6a625d78951149f6e12205325c2d"
+            "bytes": 241348,
+            "sha256": "f5240bdd25cf04518cf1ce5ad9deff6275220504085082ac86b65c2bedafad4b"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T004026Z-ad01b9dba381.zip",
-          "verified_zip_sha256": "8afbe721b67f7a0e310db641acd6b10947cd6a625d78951149f6e12205325c2d"
+          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T014422Z-ad01b9dba381.zip",
+          "verified_zip_sha256": "f5240bdd25cf04518cf1ce5ad9deff6275220504085082ac86b65c2bedafad4b"
         }
       },
       {
         "name": "swanlight-ledger",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases",
-        "archive_count": 13,
-        "archive_bytes": 390324810,
+        "archive_count": 14,
+        "archive_bytes": 431501901,
         "soft_keep": 10,
-        "older_than_soft_keep": 3,
+        "older_than_soft_keep": 4,
         "oldest_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260710T120115Z-0f089aba4922.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T004035Z-8e1837b138cf.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T014431Z-eb09f3ee11b8.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/release-report.json",
           "exists": true,
           "bytes": 1262,
-          "sha256": "bea14780be72cbaeef6e0440f8df63ca305cfa116fd085955553a54469e7f754"
+          "sha256": "77769089209d181a7597c0f4af38e89d7b7c60429d8f22545db29158d0dade4e"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/release-verify-report.json",
           "exists": true,
           "bytes": 26536,
-          "sha256": "7d08d89c18947b6bda0fa9cbdbb974be39bb745a4336009bfecde583d4613d65"
+          "sha256": "75f5c60230c9aae682c20a7a04c15d8170852963ed7ca06b24071d929f97f422"
         },
         "notes": [
-          "3 older archive(s) exceed the soft keep count; no files were deleted."
+          "4 older archive(s) exceed the soft keep count; no files were deleted."
         ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T004035Z-8e1837b138cf.zip",
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T014431Z-eb09f3ee11b8.zip",
           "exists": true,
-          "bytes": 41180055,
-          "sha256": "6f5d949189a9ebf0fe4771635389262e0a6803f1bd8781384ff382719e0766ab"
+          "bytes": 41177091,
+          "sha256": "2553dcb490c835313b8b0839b7ffd923d121f4bc34f16daae88510ccbbc9024a"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T004035Z-8e1837b138cf.zip",
-          "sha256": "6f5d949189a9ebf0fe4771635389262e0a6803f1bd8781384ff382719e0766ab"
+          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T014431Z-eb09f3ee11b8.zip",
+          "sha256": "2553dcb490c835313b8b0839b7ffd923d121f4bc34f16daae88510ccbbc9024a"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger",
@@ -2169,8 +2169,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "30f33957dd1050a6b1d109f53f5c96da67cb941973f5c06acba5bad5f22a8e89",
-                "current_sha256": "30f33957dd1050a6b1d109f53f5c96da67cb941973f5c06acba5bad5f22a8e89",
+                "reported_sha256": "9272d705eb3b3c423d8d87d45e8da8809f26d96d680162b8fc8360077d85e9fa",
+                "current_sha256": "9272d705eb3b3c423d8d87d45e8da8809f26d96d680162b8fc8360077d85e9fa",
                 "matches": true,
                 "bytes": 14301
               },
@@ -2739,13 +2739,13 @@
             "audit": true
           },
           "project_sha256": "1b1ff31bdf658ec4a173da1d96d02f3d3b415a7197a544fe8001144b25ec385f",
-          "rom_sha256": "8e1837b138cf102a8bb8275a082438a9e3afb2504d2967b815eb0c5e4c3398c6",
-          "rom_md5": "0xe819e30d6affa3a365d335791ef1abc0",
+          "rom_sha256": "eb09f3ee11b84817c9d0bd956b9ee1e8ee576acd37650cfc170919fccba14797",
+          "rom_md5": "0x2d1446919506ef62ecc50b5265781bbd",
           "has_audit_rom_binding": true,
-          "audit_rom_sha256": "8e1837b138cf102a8bb8275a082438a9e3afb2504d2967b815eb0c5e4c3398c6",
+          "audit_rom_sha256": "eb09f3ee11b84817c9d0bd956b9ee1e8ee576acd37650cfc170919fccba14797",
           "manifest_files": 72,
           "manifest_project_sha256": "1b1ff31bdf658ec4a173da1d96d02f3d3b415a7197a544fe8001144b25ec385f",
-          "manifest_rom_checksum": "0xdd69",
+          "manifest_rom_checksum": "0xcd6c",
           "package_sources": {
             "readme": {
               "exists": true,
@@ -2759,7 +2759,7 @@
             },
             "qa_report": {
               "exists": true,
-              "sha256": "639f714308438b9acd01bd443461630d267b33da40caf35949427bd68a1053bd",
+              "sha256": "5cdd9e9093944aaa991d070d14b5e3d57053c8b2c22ca77fa3c051879f749875",
               "member": "reports/swanlight-ledger-qa-report.json"
             }
           },
@@ -2771,23 +2771,23 @@
             "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/ship-report.json",
             "exists": true,
             "bytes": 12191,
-            "sha256": "0b293b433d69d37261518f4ca1307dd62adb786f1d07cae50806b0fd015c7818"
+            "sha256": "d5aaaba7d107cfcb6263ffcdac75d3d32c9a441ae08861ac84146c674ff8af94"
           },
-          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T004035Z-8e1837b138cf.zip",
-          "release_zip_sha256": "6f5d949189a9ebf0fe4771635389262e0a6803f1bd8781384ff382719e0766ab",
+          "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T014431Z-eb09f3ee11b8.zip",
+          "release_zip_sha256": "2553dcb490c835313b8b0839b7ffd923d121f4bc34f16daae88510ccbbc9024a",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T004035Z-8e1837b138cf.zip",
+            "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T014431Z-eb09f3ee11b8.zip",
             "exists": true,
-            "bytes": 41180055,
-            "sha256": "6f5d949189a9ebf0fe4771635389262e0a6803f1bd8781384ff382719e0766ab"
+            "bytes": 41177091,
+            "sha256": "2553dcb490c835313b8b0839b7ffd923d121f4bc34f16daae88510ccbbc9024a"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T004035Z-8e1837b138cf.zip",
-          "verified_zip_sha256": "6f5d949189a9ebf0fe4771635389262e0a6803f1bd8781384ff382719e0766ab"
+          "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T014431Z-eb09f3ee11b8.zip",
+          "verified_zip_sha256": "2553dcb490c835313b8b0839b7ffd923d121f4bc34f16daae88510ccbbc9024a"
         }
       }
     ],
     "malformed_games": [],
-    "total_archives": 422,
-    "total_archive_bytes": 1431400897
+    "total_archives": 432,
+    "total_archive_bytes": 1591119053
   }
 }

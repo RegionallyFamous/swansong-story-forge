@@ -40,6 +40,10 @@ REQUIRED_SKILL_SNIPPETS = [
     "wscvn_sprite_family.py",
     "75.472",
     "measured loop period",
+    "Public Release Gates",
+    "every materially different ending",
+    "cartridge-label art",
+    "Treat physical hardware as a separate manual gate",
 ]
 REQUIRED_GRAPHICS_SNIPPETS = [
     "224x144",
@@ -53,6 +57,8 @@ REQUIRED_GRAPHICS_SNIPPETS = [
     "renderer-specific",
     "public domain",
     "selftest_wscvn_sprite_family.py",
+    "all-scene native review sheet",
+    "release-art proof",
 ]
 REQUIRED_LOCAL_WORKFLOW_SNIPPETS = [
     "doctor_wscvn_lab.py --build-games",
@@ -75,6 +81,9 @@ REQUIRED_LOCAL_WORKFLOW_SNIPPETS = [
     "Font provenance",
     "wscvn_sprite_family.py",
     "visual-novel-creator-lab-runtime.patch",
+    "make_signal_before_dawn_release_art.py",
+    "make_signal_before_dawn_native_review.py",
+    "playtest_signal_before_dawn_routes.py",
 ]
 REQUIRED_AUDIO_SNIPPETS = [
     "75.472 Hz",

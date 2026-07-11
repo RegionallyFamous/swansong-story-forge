@@ -20,6 +20,9 @@ RUNTIME_LOCAL = ROOT / "runtime-local"
 
 SCRIPT_NAMES = [
     "make_signal_before_dawn_slice.py",
+    "make_signal_before_dawn_native_review.py",
+    "make_signal_before_dawn_release_art.py",
+    "playtest_signal_before_dawn_routes.py",
     "check_wscvn_graphics_contract.py",
     "check_wscvn_audio_proof.py",
     "check_wscvn_text_contract.py",

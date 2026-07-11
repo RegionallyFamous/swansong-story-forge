@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-11T00:42:04.308196+00:00",
+  "generated_at_utc": "2026-07-11T01:45:41.201286+00:00",
   "errors": [],
   "cases": [
     {
@@ -27,8 +27,8 @@
       "facts": {
         "missing_source_tree_scripts": [],
         "extra_ship_scripts": [],
-        "source_tree_script_count": 56,
-        "ship_script_count": 56
+        "source_tree_script_count": 59,
+        "ship_script_count": 59
       }
     },
     {
@@ -115,15 +115,15 @@
       "errors": [],
       "facts": {
         "zip_facts": {
-          "release_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-ixq8tk7q/20260710T000000Z-signal.zip",
+          "release_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-w_lmvyjz/20260710T000000Z-signal.zip",
           "release_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc",
           "actual_zip": {
-            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-ixq8tk7q/20260710T000000Z-signal.zip",
+            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-w_lmvyjz/20260710T000000Z-signal.zip",
             "exists": true,
             "bytes": 14,
             "sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
           },
-          "verified_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-ixq8tk7q/20260710T000000Z-signal.zip",
+          "verified_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-w_lmvyjz/20260710T000000Z-signal.zip",
           "verified_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
         },
         "stale_errors": [
@@ -140,15 +140,15 @@
         "bridge_facts": {
           "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
           "build_mode": "full",
-          "release_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-4g5248uf/20260710T000000Z-signal.zip",
+          "release_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-a7pfr_bq/20260710T000000Z-signal.zip",
           "release_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc",
           "actual_zip": {
-            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-4g5248uf/20260710T000000Z-signal.zip",
+            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-a7pfr_bq/20260710T000000Z-signal.zip",
             "exists": true,
             "bytes": 14,
             "sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
           },
-          "verified_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-4g5248uf/20260710T000000Z-signal.zip",
+          "verified_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-a7pfr_bq/20260710T000000Z-signal.zip",
           "verified_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
         }
       }
@@ -176,10 +176,13 @@
           "check_wscvn_visual_contract.py",
           "doctor_signal_before_dawn_slice.py",
           "doctor_wscvn_lab.py",
+          "make_signal_before_dawn_native_review.py",
+          "make_signal_before_dawn_release_art.py",
           "make_signal_before_dawn_slice.py",
           "make_wscvn_game_review_sheets.py",
           "package_signal_before_dawn_slice.py",
           "package_wscvn_game.py",
+          "playtest_signal_before_dawn_routes.py",
           "render_wscvn_music_preview.py",
           "repro_signal_before_dawn_slice.py",
           "review_signal_before_dawn_visuals.py",

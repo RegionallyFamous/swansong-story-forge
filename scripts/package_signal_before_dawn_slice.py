@@ -18,7 +18,8 @@ ASSET_ROOT = ROOT / "assets" / "signal-before-dawn-slice"
 AUDIO_ROOT = ROOT / "audio" / "signal-before-dawn-slice"
 PROJECT = ROOT / "projects" / "signal-before-dawn-slice.wscvn.json"
 SKILL_MIRROR = ROOT / "skills" / "build-wonderswan-vn"
-README = ROOT / "README.md"
+PUBLIC_RELEASE_ROOT = ROOT / "release-materials" / "signal-before-dawn"
+RELEASE_ART_ROOT = ASSET_ROOT / "release"
 SPRITE_ART_DIRECTION = ROOT / "docs" / "sprite-art-direction.md"
 REUSABLE_SPRITE_WORKFLOW = ROOT / "docs" / "reusable-wonderswan-sprite-workflow.md"
 CROSS_CONSOLE_TEXT_RESEARCH = ROOT / "docs" / "cross-console-text-tooling-research.md"
@@ -27,6 +28,29 @@ RUNTIME_PATCH = ROOT / "runtime-patches" / "visual-novel-creator-lab-runtime.pat
 RELEASE_ROOT = ROOT / "releases" / "signal-before-dawn-slice"
 RELEASE_REPORT = ASSET_ROOT / "release-report.json"
 ART_ASSET_SECTIONS = ("backgrounds", "characters", "sources")
+ENDING_ROUTES = ("signal", "together", "hatch", "reply", "sunrise")
+
+PUBLIC_RELEASE_DOCS = {
+    f"docs/{name}": PUBLIC_RELEASE_ROOT / name
+    for name in ("README.md", "CREDITS.md", "LICENSES.md", "HARDWARE-TEST.md", "hardware-test-report.json")
+}
+RELEASE_ART_MEMBERS = {
+    "release-art/cover-art-v1.png": RELEASE_ART_ROOT / "cover-art-v1.png",
+    "release-art/cartridge-label-v1.png": RELEASE_ART_ROOT / "cartridge-label-v1.png",
+    "release-art/release-art-preview.png": RELEASE_ART_ROOT / "release-art-preview.png",
+}
+ENDING_CAPTURE_MEMBERS = {
+    f"preview/emulator-ending-{route}.png": ASSET_ROOT / f"emulator-ending-{route}.png"
+    for route in ENDING_ROUTES
+}
+SAVE_LOAD_CAPTURE_MEMBER = {
+    "preview/emulator-save-load.png": ASSET_ROOT / "emulator-save-load.png",
+}
+SUPPLEMENTAL_EVIDENCE = {
+    "preview/native-scene-review-sheet.png": ASSET_ROOT / "native-scene-review-sheet.png",
+    "reports/native-scene-review-report.json": ASSET_ROOT / "native-scene-review-report.json",
+    "reports/playthrough-manifest.json": ASSET_ROOT / "playthrough-manifest.json",
+}
 
 AUDITION_EVIDENCE = [
     "lune_base_approval.json",
@@ -76,6 +100,8 @@ REPORTS = {
     "reports/skill-mirror-guard-report.json": ASSET_ROOT / "skill-mirror-guard-report.json",
     "reports/signal-ship-gate-guard-report.json": ASSET_ROOT / "signal-ship-gate-guard-report.json",
     "reports/repro-report.json": ASSET_ROOT / "repro-report.json",
+    "reports/release-art-report.json": RELEASE_ART_ROOT / "release-art-report.json",
+    "reports/playthrough-report.json": ASSET_ROOT / "playthrough-report.json",
 }
 
 SKILL_FILES = [
@@ -121,6 +147,249 @@ def require_report_ok(path: Path, errors: list[str]) -> dict[str, Any]:
     if data.get("warnings"):
         errors.append(f"Report has warnings: {path}")
     return data
+
+
+def require_json_object(path: Path, errors: list[str], label: str) -> dict[str, Any]:
+    if not path.exists():
+        errors.append(f"Missing {label}: {path}")
+        return {}
+    try:
+        data = read_json(path)
+    except (OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
+        errors.append(f"Could not read {label}: {path}: {exc}")
+        return {}
+    if not isinstance(data, dict):
+        errors.append(f"{label} is not a JSON object: {path}")
+        return {}
+    return data
+
+
+def validate_file_record(record: Any, path: Path, errors: list[str], label: str) -> None:
+    if not isinstance(record, dict):
+        errors.append(f"{label} record is missing or is not an object")
+        return
+    if not path.is_file():
+        errors.append(f"Missing {label}: {path}")
+        return
+    recorded_path = record.get("path") or record.get("absolute_path") or record.get("image_path")
+    if not isinstance(recorded_path, str) or Path(recorded_path).name != path.name:
+        errors.append(f"{label} path does not identify {path.name}")
+    if record.get("bytes") != path.stat().st_size:
+        errors.append(f"{label} byte count is stale")
+    if record.get("sha256") != sha256(path):
+        errors.append(f"{label} sha256 is stale")
+
+
+def validate_release_art_evidence(errors: list[str]) -> None:
+    report_path = RELEASE_ART_ROOT / "release-art-report.json"
+    report = require_json_object(report_path, errors, "release art report")
+    if not report:
+        return
+    if report.get("ok") is not True:
+        errors.append("Release art report is not ok")
+    if report.get("physical_print_status") != "pending-real-cartridge-measurement":
+        errors.append("Release art report must keep physical print dimensions pending")
+
+    outputs = report.get("outputs") or {}
+    output_paths = {
+        "cover": RELEASE_ART_ROOT / "cover-art-v1.png",
+        "cartridge_label": RELEASE_ART_ROOT / "cartridge-label-v1.png",
+        "preview": RELEASE_ART_ROOT / "release-art-preview.png",
+    }
+    for key, path in output_paths.items():
+        validate_file_record(outputs.get(key), path, errors, f"release art {key}")
+
+    sources = report.get("sources") or {}
+    source_paths = {
+        "cover": ASSET_ROOT / "sources" / "cover_key_art_source_v1.png",
+        "cartridge_label": ASSET_ROOT / "sources" / "cartridge_label_source_v1.png",
+    }
+    for key, path in source_paths.items():
+        validate_file_record(sources.get(key), path, errors, f"release art {key} source")
+
+    text_contract = require_json_object(ASSET_ROOT / "text-contract-report.json", errors, "text contract report")
+    recorded_font_sha = ((report.get("font") or {}).get("sha256"))
+    contract_font_sha = (((text_contract.get("facts") or {}).get("font") or {}).get("sha256"))
+    if not recorded_font_sha or recorded_font_sha != contract_font_sha:
+        errors.append("Release art font sha256 does not match the text contract font")
+
+
+def validate_native_scene_evidence(errors: list[str]) -> None:
+    report = require_json_object(
+        ASSET_ROOT / "native-scene-review-report.json",
+        errors,
+        "native scene review report",
+    )
+    if not report:
+        return
+    if report.get("status") != "pass" or ((report.get("verification") or {}).get("passed")) is not True:
+        errors.append("Native scene review report does not record a passing review")
+    validate_file_record(
+        report.get("output"),
+        ASSET_ROOT / "native-scene-review-sheet.png",
+        errors,
+        "native scene review sheet",
+    )
+    validate_file_record(report.get("project"), PROJECT, errors, "native scene review project")
+    validate_file_record(
+        report.get("source_storyboard"),
+        ASSET_ROOT / "storyboard_sheet.png",
+        errors,
+        "native scene source storyboard",
+    )
+
+
+def validate_playthrough_evidence(build: dict[str, Any], errors: list[str]) -> None:
+    manifest_path = ASSET_ROOT / "playthrough-manifest.json"
+    report_path = ASSET_ROOT / "playthrough-report.json"
+    manifest = require_json_object(manifest_path, errors, "playthrough manifest")
+    report = require_json_object(report_path, errors, "playthrough report")
+    if not manifest or not report:
+        return
+    if report.get("ok") is not True or report.get("errors"):
+        errors.append("Playthrough report is not ok")
+    checks = report.get("checks")
+    if not isinstance(checks, dict) or not checks or not all(value is True for value in checks.values()):
+        errors.append("Playthrough report does not pass every recorded check")
+    validate_file_record(report.get("manifest"), manifest_path, errors, "playthrough manifest")
+
+    rom_path = Path(str((build.get("rom") or {}).get("path") or ""))
+    rom_sha = (build.get("rom") or {}).get("sha256")
+    rom_bytes = (build.get("rom") or {}).get("bytes", (build.get("rom") or {}).get("size_bytes"))
+    manifest_rom = manifest.get("rom") or {}
+    if manifest_rom.get("required_sha256") != rom_sha or manifest_rom.get("required_bytes") != rom_bytes:
+        errors.append("Playthrough manifest ROM facts do not match the full build")
+    validate_file_record(
+        ((report.get("runtime") or {}).get("final_rom")),
+        rom_path,
+        errors,
+        "playthrough final ROM",
+    )
+
+    manifest_routes = manifest.get("routes") or []
+    report_routes = report.get("routes") or []
+    manifest_by_id = {
+        route.get("route_id"): route for route in manifest_routes if isinstance(route, dict) and route.get("route_id")
+    }
+    report_by_id = {
+        route.get("route_id"): route for route in report_routes if isinstance(route, dict) and route.get("route_id")
+    }
+    expected_routes = set(ENDING_ROUTES)
+    if set(manifest_by_id) != expected_routes or len(manifest_routes) != len(ENDING_ROUTES):
+        errors.append("Playthrough manifest does not contain exactly the five required ending routes")
+    if set(report_by_id) != expected_routes or len(report_routes) != len(ENDING_ROUTES):
+        errors.append("Playthrough report does not contain exactly the five required ending routes")
+
+    for route_id in ENDING_ROUTES:
+        capture_path = ASSET_ROOT / f"emulator-ending-{route_id}.png"
+        manifest_route = manifest_by_id.get(route_id) or {}
+        report_route = report_by_id.get(route_id) or {}
+        capture = manifest_route.get("capture") or {}
+        approved_sha = capture.get("approved_sha256")
+        if not capture_path.exists():
+            errors.append(f"Missing {route_id} ending capture: {capture_path}")
+            continue
+        if approved_sha != sha256(capture_path):
+            errors.append(f"Playthrough manifest {route_id} capture sha256 is stale")
+        if ((manifest_route.get("manual_visual_review") or {}).get("status")) != "pass":
+            errors.append(f"Playthrough manifest {route_id} visual review is not passing")
+        if report_route.get("ok") is not True or report_route.get("errors"):
+            errors.append(f"Playthrough report route is not ok: {route_id}")
+        validate_file_record(
+            report_route.get("screenshot"),
+            capture_path,
+            errors,
+            f"playthrough {route_id} ending capture",
+        )
+        screenshot = report_route.get("screenshot") or {}
+        if screenshot.get("dimensions") != capture.get("approved_dimensions"):
+            errors.append(f"Playthrough {route_id} capture dimensions do not match the manifest")
+        visual_binding = report_route.get("manual_visual_review_binding") or {}
+        if visual_binding.get("status") != "pass" or visual_binding.get("approved_sha256") != approved_sha:
+            errors.append(f"Playthrough {route_id} manual visual review binding is stale")
+
+    manifest_save = manifest.get("save_load_smoke") or {}
+    report_save = report.get("save_load_smoke") or {}
+    if manifest_save.get("required_status") != "pass":
+        errors.append("Playthrough manifest does not require a passing save/load smoke case")
+    if report_save.get("status") != "pass" or report_save.get("ok") is not True:
+        errors.append("Playthrough save/load smoke case is not passing")
+    save_checks = report_save.get("checks")
+    if not isinstance(save_checks, dict) or not save_checks or not all(value is True for value in save_checks.values()):
+        errors.append("Playthrough save/load smoke case does not pass every recorded check")
+    save_capture_path = ASSET_ROOT / "emulator-save-load.png"
+    save_capture = manifest_save.get("capture") or {}
+    approved_save_sha = save_capture.get("approved_sha256")
+    if not save_capture_path.exists():
+        errors.append(f"Missing save/load capture: {save_capture_path}")
+    elif approved_save_sha != sha256(save_capture_path):
+        errors.append("Playthrough manifest save/load capture sha256 is stale")
+    validate_file_record(
+        report_save.get("screenshot"),
+        save_capture_path,
+        errors,
+        "playthrough save/load capture",
+    )
+    if (report_save.get("screenshot") or {}).get("dimensions") != save_capture.get("approved_dimensions"):
+        errors.append("Playthrough save/load capture dimensions do not match the manifest")
+    save_visual = report_save.get("manual_visual_review_binding") or {}
+    if save_visual.get("status") != "pass" or save_visual.get("approved_sha256") != approved_save_sha:
+        errors.append("Playthrough save/load visual review binding is stale")
+    slot = ((report_save.get("sram_session") or {}).get("slot_1_evidence") or {})
+    if slot.get("node") != "opening_watch" or slot.get("checksum_valid") is not True:
+        errors.append("Playthrough save/load SRAM slot does not prove a valid opening_watch save")
+
+
+def validate_pending_hardware_test(build: dict[str, Any], errors: list[str]) -> None:
+    path = PUBLIC_RELEASE_ROOT / "hardware-test-report.json"
+    report = require_json_object(path, errors, "hardware test report")
+    if not report:
+        return
+    if report.get("status") != "pending" or report.get("tested") is not False:
+        errors.append("Hardware test report must remain pending and untested")
+    expected_rom_sha = ((build.get("rom") or {}).get("sha256"))
+    if not expected_rom_sha or report.get("rom_sha256") != expected_rom_sha:
+        errors.append("Hardware test report ROM sha256 does not match the full build")
+    for key in ("tester", "tested_at_utc", "result"):
+        if report.get(key) is not None:
+            errors.append(f"Hardware test report must not invent {key}")
+    for section in ("device", "cartridge_or_flashcart"):
+        values = report.get(section)
+        if not isinstance(values, dict) or any(value is not None for value in values.values()):
+            errors.append(f"Hardware test report must leave {section} unrecorded")
+    expected_ids = [
+        "boot",
+        "controls",
+        "save-load",
+        "lcd-contrast-ghosting",
+        "all-five-endings",
+        "audio-balance",
+        "cartridge-flashcart-used",
+        "cartridge-label-recess-trim-bleed",
+    ]
+    checklist = report.get("checklist")
+    if not isinstance(checklist, list) or [item.get("id") for item in checklist if isinstance(item, dict)] != expected_ids:
+        errors.append("Hardware test report checklist is incomplete or out of order")
+        return
+    for item in checklist:
+        if item.get("status") != "pending" or item.get("passed") is not None or item.get("notes") is not None:
+            errors.append(f"Hardware test checklist item must remain pending and unclaimed: {item.get('id')}")
+
+
+def validate_release_materials(build: dict[str, Any], errors: list[str]) -> None:
+    for member, path in {
+        **PUBLIC_RELEASE_DOCS,
+        **RELEASE_ART_MEMBERS,
+        **ENDING_CAPTURE_MEMBERS,
+        **SAVE_LOAD_CAPTURE_MEMBER,
+        **SUPPLEMENTAL_EVIDENCE,
+    }.items():
+        if not path.exists():
+            errors.append(f"Missing release material for {member}: {path}")
+    validate_release_art_evidence(errors)
+    validate_native_scene_evidence(errors)
+    validate_playthrough_evidence(build, errors)
+    validate_pending_hardware_test(build, errors)
 
 
 def run_doctor() -> dict[str, Any]:
@@ -208,9 +477,13 @@ def copy_release_files(release_dir: Path, build: dict[str, Any]) -> list[Path]:
         "preview/emulator-sunrise-payoff-v1.png": ASSET_ROOT / "emulator-sunrise-payoff-v1.png",
         "preview/emulator-title-screen-v1.png": ASSET_ROOT / "emulator-title-screen-v1.png",
         "preview/emulator-title-screen-v2.png": ASSET_ROOT / "emulator-title-screen-v2.png",
+        **ENDING_CAPTURE_MEMBERS,
+        **SAVE_LOAD_CAPTURE_MEMBER,
+        **RELEASE_ART_MEMBERS,
+        **SUPPLEMENTAL_EVIDENCE,
         **art_asset_files(),
         "project/visual-contract.json": ASSET_ROOT / "visual-contract.json",
-        "docs/README.md": README,
+        **PUBLIC_RELEASE_DOCS,
         "docs/sprite-art-direction.md": SPRITE_ART_DIRECTION,
         "docs/reusable-wonderswan-sprite-workflow.md": REUSABLE_SPRITE_WORKFLOW,
         "docs/cross-console-text-tooling-research.md": CROSS_CONSOLE_TEXT_RESEARCH,
@@ -319,6 +592,7 @@ def main() -> int:
     if not rom_sha:
         errors.append("Build report does not include ROM sha256")
     validate_media_evidence(build, errors)
+    validate_release_materials(build, errors)
 
     if errors:
         payload = {

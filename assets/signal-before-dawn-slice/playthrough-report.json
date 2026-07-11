@@ -1,0 +1,1360 @@
+{
+  "ok": true,
+  "schema_version": 1,
+  "generated_at_utc": "2026-07-11T01:37:38.386228+00:00",
+  "errors": [],
+  "manifest": {
+    "absolute_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/playthrough-manifest.json",
+    "bytes": 20497,
+    "sha256": "8c7817d253c68cccc7e41e3693593dd634f7cde94a1ed9530cd72afff71f989f",
+    "path": "assets/signal-before-dawn-slice/playthrough-manifest.json"
+  },
+  "runtime": {
+    "final_rom": {
+      "absolute_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn-slice.wsc",
+      "bytes": 8388608,
+      "sha256": "773bc348619b760b6b782fb524191b35e2673a30465a9c3d2da3f38cd8fa7154",
+      "path": "runtime-local/signal-before-dawn-slice.wsc"
+    },
+    "temporary_execution_rom": {
+      "absolute_path": "/private/tmp/signal-before-dawn-playtest-ezam8525/signal-before-dawn-slice.wsc",
+      "bytes": 8388608,
+      "sha256": "773bc348619b760b6b782fb524191b35e2673a30465a9c3d2da3f38cd8fa7154",
+      "path": "/private/tmp/signal-before-dawn-playtest-ezam8525/signal-before-dawn-slice.wsc"
+    },
+    "capture_lua": {
+      "absolute_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/mesen_capture_wscvn.lua",
+      "bytes": 2277,
+      "sha256": "677f1205ea07f77cedb6868692f7ec508ed3254ba3c4aa3ae7a41341ea158460",
+      "path": "scripts/mesen_capture_wscvn.lua"
+    },
+    "mesen": {
+      "absolute_path": "/Applications/Mesen.app/Contents/MacOS/Mesen",
+      "bytes": 89751616,
+      "sha256": "ce4446a92096a024145e6ed2793cce8b489460bb3ac034cd9d1d77d96109fced",
+      "path": "/Applications/Mesen.app/Contents/MacOS/Mesen",
+      "version_query": "not used; this macOS build launches instead of returning for --version"
+    }
+  },
+  "routes": [
+    {
+      "route_id": "signal",
+      "ok": true,
+      "errors": [],
+      "story_path": [
+        "title",
+        "opening_watch",
+        "deck_open",
+        "lune_enters",
+        "first_choice",
+        "radio_tune",
+        "second_choice",
+        "route_check",
+        "signal_combo_check",
+        "lighthouse_signal",
+        "final_choice",
+        "beacon_answer",
+        "ending_signal",
+        "signal_coda"
+      ],
+      "decisions": [
+        "Tune the receiver",
+        "Go with this",
+        "Follow the light"
+      ],
+      "expected_coda": {
+        "node_id": "signal_coda",
+        "speaker": "Mira",
+        "dialogue": "Mira pockets the last flash. Somewhere below, a door unlocks."
+      },
+      "input_schedule": {
+        "press_duration_frames": 2,
+        "by_button": {
+          "a": [
+            60,
+            320,
+            620,
+            920,
+            1000,
+            1320,
+            1420,
+            1760,
+            1840,
+            2140,
+            2420
+          ],
+          "down": [
+            1360,
+            1380
+          ]
+        },
+        "events": [
+          {
+            "frame": 60,
+            "button": "A"
+          },
+          {
+            "frame": 320,
+            "button": "A"
+          },
+          {
+            "frame": 620,
+            "button": "A"
+          },
+          {
+            "frame": 920,
+            "button": "A"
+          },
+          {
+            "frame": 1000,
+            "button": "A"
+          },
+          {
+            "frame": 1320,
+            "button": "A"
+          },
+          {
+            "frame": 1360,
+            "button": "DOWN"
+          },
+          {
+            "frame": 1380,
+            "button": "DOWN"
+          },
+          {
+            "frame": 1420,
+            "button": "A"
+          },
+          {
+            "frame": 1760,
+            "button": "A"
+          },
+          {
+            "frame": 1840,
+            "button": "A"
+          },
+          {
+            "frame": 2140,
+            "button": "A"
+          },
+          {
+            "frame": 2420,
+            "button": "A"
+          }
+        ]
+      },
+      "capture_frame": 2800,
+      "process": {
+        "command": [
+          "/Applications/Mesen.app/Contents/MacOS/Mesen",
+          "--testRunner",
+          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/mesen_capture_wscvn.lua",
+          "/private/tmp/signal-before-dawn-playtest-ezam8525/signal-before-dawn-slice.wsc",
+          "--debug.scriptWindow.allowIoOsAccess=true",
+          "--timeout=10"
+        ],
+        "environment": {
+          "WSCVN_SCREENSHOT": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-ending-signal.png",
+          "WSCVN_CAPTURE_FRAME": "2800",
+          "WSCVN_PRESS_DURATION": "2",
+          "WSCVN_PRESS_A_FRAMES": "60,320,620,920,1000,1320,1420,1760,1840,2140,2420",
+          "WSCVN_PRESS_DOWN_FRAMES": "1360,1380"
+        },
+        "returncode": 0,
+        "timed_out": false,
+        "duration_seconds": 2.706186,
+        "stdout": "[WS] Uninitialized memory read: $01FC8\n",
+        "stderr": ""
+      },
+      "screenshot_freshly_written": true,
+      "screenshot": {
+        "absolute_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-ending-signal.png",
+        "bytes": 9408,
+        "sha256": "f7646db5683dc217e0aa85243e05259a5e3a6720efaef865bbd38daf74d19145",
+        "path": "assets/signal-before-dawn-slice/emulator-ending-signal.png",
+        "media_type": "image/png",
+        "mode": "RGB",
+        "dimensions": [
+          237,
+          144
+        ],
+        "raw_rgb_sha256": "16bdabff6a87663cac5932b79c8ab7270a4d939b672602e1a537eda38d7c243b",
+        "nonblank": {
+          "passed": true,
+          "method": "RGB color count plus grayscale range, variation, and dominant-color checks.",
+          "thresholds": {
+            "minimum_unique_rgb_colors": 16,
+            "minimum_luma_span": 64,
+            "minimum_luma_standard_deviation": 5.0,
+            "maximum_dominant_color_share": 0.98
+          },
+          "metrics": {
+            "unique_rgb_colors": 31,
+            "luma_min": 0,
+            "luma_max": 240,
+            "luma_span": 240,
+            "luma_mean": 46.466186,
+            "luma_standard_deviation": 57.186195,
+            "dominant_color_share": 0.230456
+          }
+        }
+      },
+      "manual_visual_review_binding": {
+        "status": "pass",
+        "method": "Exact PNG SHA-256 match to the manually inspected capture in the manifest.",
+        "approved_sha256": "f7646db5683dc217e0aa85243e05259a5e3a6720efaef865bbd38daf74d19145",
+        "observation": "Mira appears beside the lit lighthouse mechanism and the full Signal coda is visible.",
+        "visible_speaker": "Mira",
+        "visible_dialogue": "Mira pockets the last flash. Somewhere below, a door unlocks."
+      }
+    },
+    {
+      "route_id": "together",
+      "ok": true,
+      "errors": [],
+      "story_path": [
+        "title",
+        "opening_watch",
+        "deck_open",
+        "lune_enters",
+        "first_choice",
+        "radio_tune",
+        "second_choice",
+        "locker_second",
+        "third_choice",
+        "lune_third",
+        "route_check",
+        "signal_combo_check",
+        "signal_key_trust_check",
+        "all_clues",
+        "true_final_choice",
+        "together_answer",
+        "ending_together",
+        "together_coda"
+      ],
+      "decisions": [
+        "Tune the receiver",
+        "Try the brass key",
+        "Trust Lune",
+        "Answer together"
+      ],
+      "expected_coda": {
+        "node_id": "together_coda",
+        "speaker": "Lune",
+        "dialogue": "By sunrise, the ship has a new course and the sea remembers them."
+      },
+      "input_schedule": {
+        "press_duration_frames": 2,
+        "by_button": {
+          "a": [
+            60,
+            320,
+            620,
+            920,
+            1000,
+            1320,
+            1420,
+            1760,
+            1860,
+            2100,
+            2340,
+            2420,
+            2700,
+            2940
+          ]
+        },
+        "events": [
+          {
+            "frame": 60,
+            "button": "A"
+          },
+          {
+            "frame": 320,
+            "button": "A"
+          },
+          {
+            "frame": 620,
+            "button": "A"
+          },
+          {
+            "frame": 920,
+            "button": "A"
+          },
+          {
+            "frame": 1000,
+            "button": "A"
+          },
+          {
+            "frame": 1320,
+            "button": "A"
+          },
+          {
+            "frame": 1420,
+            "button": "A"
+          },
+          {
+            "frame": 1760,
+            "button": "A"
+          },
+          {
+            "frame": 1860,
+            "button": "A"
+          },
+          {
+            "frame": 2100,
+            "button": "A"
+          },
+          {
+            "frame": 2340,
+            "button": "A"
+          },
+          {
+            "frame": 2420,
+            "button": "A"
+          },
+          {
+            "frame": 2700,
+            "button": "A"
+          },
+          {
+            "frame": 2940,
+            "button": "A"
+          }
+        ]
+      },
+      "capture_frame": 3300,
+      "process": {
+        "command": [
+          "/Applications/Mesen.app/Contents/MacOS/Mesen",
+          "--testRunner",
+          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/mesen_capture_wscvn.lua",
+          "/private/tmp/signal-before-dawn-playtest-ezam8525/signal-before-dawn-slice.wsc",
+          "--debug.scriptWindow.allowIoOsAccess=true",
+          "--timeout=10"
+        ],
+        "environment": {
+          "WSCVN_SCREENSHOT": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-ending-together.png",
+          "WSCVN_CAPTURE_FRAME": "3300",
+          "WSCVN_PRESS_DURATION": "2",
+          "WSCVN_PRESS_A_FRAMES": "60,320,620,920,1000,1320,1420,1760,1860,2100,2340,2420,2700,2940"
+        },
+        "returncode": 0,
+        "timed_out": false,
+        "duration_seconds": 3.198647,
+        "stdout": "[WS] Uninitialized memory read: $01FC8\n",
+        "stderr": ""
+      },
+      "screenshot_freshly_written": true,
+      "screenshot": {
+        "absolute_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-ending-together.png",
+        "bytes": 8283,
+        "sha256": "6a47e913ba050d993705513be94193282ef896369a530d3d86e53e6dbdb1eeda",
+        "path": "assets/signal-before-dawn-slice/emulator-ending-together.png",
+        "media_type": "image/png",
+        "mode": "RGB",
+        "dimensions": [
+          237,
+          144
+        ],
+        "raw_rgb_sha256": "cbdfb7e2a4baccb8947650cb8245102c47f51a71288c7b2c85af91b34dcb8d82",
+        "nonblank": {
+          "passed": true,
+          "method": "RGB color count plus grayscale range, variation, and dominant-color checks.",
+          "thresholds": {
+            "minimum_unique_rgb_colors": 16,
+            "minimum_luma_span": 64,
+            "minimum_luma_standard_deviation": 5.0,
+            "maximum_dominant_color_share": 0.98
+          },
+          "metrics": {
+            "unique_rgb_colors": 33,
+            "luma_min": 0,
+            "luma_max": 240,
+            "luma_span": 240,
+            "luma_mean": 96.91025,
+            "luma_standard_deviation": 74.09737,
+            "dominant_color_share": 0.228991
+          }
+        }
+      },
+      "manual_visual_review_binding": {
+        "status": "pass",
+        "method": "Exact PNG SHA-256 match to the manually inspected capture in the manifest.",
+        "approved_sha256": "6a47e913ba050d993705513be94193282ef896369a530d3d86e53e6dbdb1eeda",
+        "observation": "Lune appears on the sunrise deck and the full Together coda is visible.",
+        "visible_speaker": "Lune",
+        "visible_dialogue": "By sunrise, the ship has a new course and the sea remembers them."
+      }
+    },
+    {
+      "route_id": "hatch",
+      "ok": true,
+      "errors": [],
+      "story_path": [
+        "title",
+        "opening_watch",
+        "deck_open",
+        "lune_enters",
+        "first_choice",
+        "locker",
+        "second_choice",
+        "route_check",
+        "key_combo_check",
+        "under_hatch",
+        "final_choice",
+        "hatch_room_wakes",
+        "ending_hatch",
+        "hatch_coda"
+      ],
+      "decisions": [
+        "Open the brass locker",
+        "Go with this",
+        "Unlock the hatch"
+      ],
+      "expected_coda": {
+        "node_id": "hatch_coda",
+        "speaker": "Lune",
+        "dialogue": "Lune steps in first. The machine writes tomorrow across the wall."
+      },
+      "input_schedule": {
+        "press_duration_frames": 2,
+        "by_button": {
+          "a": [
+            60,
+            320,
+            620,
+            920,
+            1000,
+            1320,
+            1420,
+            1760,
+            1840,
+            2140,
+            2420
+          ],
+          "down": [
+            960,
+            1360,
+            1380
+          ]
+        },
+        "events": [
+          {
+            "frame": 60,
+            "button": "A"
+          },
+          {
+            "frame": 320,
+            "button": "A"
+          },
+          {
+            "frame": 620,
+            "button": "A"
+          },
+          {
+            "frame": 920,
+            "button": "A"
+          },
+          {
+            "frame": 960,
+            "button": "DOWN"
+          },
+          {
+            "frame": 1000,
+            "button": "A"
+          },
+          {
+            "frame": 1320,
+            "button": "A"
+          },
+          {
+            "frame": 1360,
+            "button": "DOWN"
+          },
+          {
+            "frame": 1380,
+            "button": "DOWN"
+          },
+          {
+            "frame": 1420,
+            "button": "A"
+          },
+          {
+            "frame": 1760,
+            "button": "A"
+          },
+          {
+            "frame": 1840,
+            "button": "A"
+          },
+          {
+            "frame": 2140,
+            "button": "A"
+          },
+          {
+            "frame": 2420,
+            "button": "A"
+          }
+        ]
+      },
+      "capture_frame": 2800,
+      "process": {
+        "command": [
+          "/Applications/Mesen.app/Contents/MacOS/Mesen",
+          "--testRunner",
+          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/mesen_capture_wscvn.lua",
+          "/private/tmp/signal-before-dawn-playtest-ezam8525/signal-before-dawn-slice.wsc",
+          "--debug.scriptWindow.allowIoOsAccess=true",
+          "--timeout=10"
+        ],
+        "environment": {
+          "WSCVN_SCREENSHOT": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-ending-hatch.png",
+          "WSCVN_CAPTURE_FRAME": "2800",
+          "WSCVN_PRESS_DURATION": "2",
+          "WSCVN_PRESS_A_FRAMES": "60,320,620,920,1000,1320,1420,1760,1840,2140,2420",
+          "WSCVN_PRESS_DOWN_FRAMES": "960,1360,1380"
+        },
+        "returncode": 0,
+        "timed_out": false,
+        "duration_seconds": 2.64197,
+        "stdout": "[WS] Uninitialized memory read: $01FC8\n",
+        "stderr": ""
+      },
+      "screenshot_freshly_written": true,
+      "screenshot": {
+        "absolute_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-ending-hatch.png",
+        "bytes": 13040,
+        "sha256": "f2d74297a443ce4783760d8c7bc9ec8df5d27b3cbab1675492e6ff6ebdd08202",
+        "path": "assets/signal-before-dawn-slice/emulator-ending-hatch.png",
+        "media_type": "image/png",
+        "mode": "RGB",
+        "dimensions": [
+          237,
+          144
+        ],
+        "raw_rgb_sha256": "4e88fcf84b674833acd238ec2d6187128d103b5f79e1e107f24e80299a2e99d0",
+        "nonblank": {
+          "passed": true,
+          "method": "RGB color count plus grayscale range, variation, and dominant-color checks.",
+          "thresholds": {
+            "minimum_unique_rgb_colors": 16,
+            "minimum_luma_span": 64,
+            "minimum_luma_standard_deviation": 5.0,
+            "maximum_dominant_color_share": 0.98
+          },
+          "metrics": {
+            "unique_rgb_colors": 32,
+            "luma_min": 0,
+            "luma_max": 240,
+            "luma_span": 240,
+            "luma_mean": 53.835091,
+            "luma_standard_deviation": 57.121635,
+            "dominant_color_share": 0.22943
+          }
+        }
+      },
+      "manual_visual_review_binding": {
+        "status": "pass",
+        "method": "Exact PNG SHA-256 match to the manually inspected capture in the manifest.",
+        "approved_sha256": "f2d74297a443ce4783760d8c7bc9ec8df5d27b3cbab1675492e6ff6ebdd08202",
+        "observation": "Lune, the brass key, and the open hatch appear with the full Hatch coda.",
+        "visible_speaker": "Lune",
+        "visible_dialogue": "Lune steps in first. The machine writes tomorrow across the wall."
+      }
+    },
+    {
+      "route_id": "reply",
+      "ok": true,
+      "errors": [],
+      "story_path": [
+        "title",
+        "opening_watch",
+        "deck_open",
+        "lune_enters",
+        "first_choice",
+        "wake_lune",
+        "second_choice",
+        "route_check",
+        "shared_clue",
+        "final_choice",
+        "lune_reply",
+        "ending_lune",
+        "lune_coda"
+      ],
+      "decisions": [
+        "Wake Lune properly",
+        "Go with this",
+        "Let Lune answer"
+      ],
+      "expected_coda": {
+        "node_id": "lune_coda",
+        "speaker": "Lune",
+        "dialogue": "The answer repeats their names, softer each time, until dawn keeps it."
+      },
+      "input_schedule": {
+        "press_duration_frames": 2,
+        "by_button": {
+          "a": [
+            60,
+            320,
+            620,
+            920,
+            1000,
+            1320,
+            1420,
+            1760,
+            1840,
+            2140,
+            2420
+          ],
+          "down": [
+            950,
+            970,
+            1360,
+            1380
+          ]
+        },
+        "events": [
+          {
+            "frame": 60,
+            "button": "A"
+          },
+          {
+            "frame": 320,
+            "button": "A"
+          },
+          {
+            "frame": 620,
+            "button": "A"
+          },
+          {
+            "frame": 920,
+            "button": "A"
+          },
+          {
+            "frame": 950,
+            "button": "DOWN"
+          },
+          {
+            "frame": 970,
+            "button": "DOWN"
+          },
+          {
+            "frame": 1000,
+            "button": "A"
+          },
+          {
+            "frame": 1320,
+            "button": "A"
+          },
+          {
+            "frame": 1360,
+            "button": "DOWN"
+          },
+          {
+            "frame": 1380,
+            "button": "DOWN"
+          },
+          {
+            "frame": 1420,
+            "button": "A"
+          },
+          {
+            "frame": 1760,
+            "button": "A"
+          },
+          {
+            "frame": 1840,
+            "button": "A"
+          },
+          {
+            "frame": 2140,
+            "button": "A"
+          },
+          {
+            "frame": 2420,
+            "button": "A"
+          }
+        ]
+      },
+      "capture_frame": 2800,
+      "process": {
+        "command": [
+          "/Applications/Mesen.app/Contents/MacOS/Mesen",
+          "--testRunner",
+          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/mesen_capture_wscvn.lua",
+          "/private/tmp/signal-before-dawn-playtest-ezam8525/signal-before-dawn-slice.wsc",
+          "--debug.scriptWindow.allowIoOsAccess=true",
+          "--timeout=10"
+        ],
+        "environment": {
+          "WSCVN_SCREENSHOT": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-ending-reply.png",
+          "WSCVN_CAPTURE_FRAME": "2800",
+          "WSCVN_PRESS_DURATION": "2",
+          "WSCVN_PRESS_A_FRAMES": "60,320,620,920,1000,1320,1420,1760,1840,2140,2420",
+          "WSCVN_PRESS_DOWN_FRAMES": "950,970,1360,1380"
+        },
+        "returncode": 0,
+        "timed_out": false,
+        "duration_seconds": 2.637532,
+        "stdout": "[WS] Uninitialized memory read: $01FC8\n",
+        "stderr": ""
+      },
+      "screenshot_freshly_written": true,
+      "screenshot": {
+        "absolute_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-ending-reply.png",
+        "bytes": 9425,
+        "sha256": "2664a9f519c8c8469558d4a46a502b96b33532a6268c68b20f8888e01b6b821f",
+        "path": "assets/signal-before-dawn-slice/emulator-ending-reply.png",
+        "media_type": "image/png",
+        "mode": "RGB",
+        "dimensions": [
+          237,
+          144
+        ],
+        "raw_rgb_sha256": "0b473bfe2bde8e3dc12d7ab6812d8220945995655f49b050f9d730dd27d9d8e1",
+        "nonblank": {
+          "passed": true,
+          "method": "RGB color count plus grayscale range, variation, and dominant-color checks.",
+          "thresholds": {
+            "minimum_unique_rgb_colors": 16,
+            "minimum_luma_span": 64,
+            "minimum_luma_standard_deviation": 5.0,
+            "maximum_dominant_color_share": 0.98
+          },
+          "metrics": {
+            "unique_rgb_colors": 33,
+            "luma_min": 0,
+            "luma_max": 240,
+            "luma_span": 240,
+            "luma_mean": 88.885666,
+            "luma_standard_deviation": 74.439369,
+            "dominant_color_share": 0.226823
+          }
+        }
+      },
+      "manual_visual_review_binding": {
+        "status": "pass",
+        "method": "Exact PNG SHA-256 match to the manually inspected capture in the manifest.",
+        "approved_sha256": "2664a9f519c8c8469558d4a46a502b96b33532a6268c68b20f8888e01b6b821f",
+        "observation": "Lune appears at the sunrise rail and the full Reply coda is visible.",
+        "visible_speaker": "Lune",
+        "visible_dialogue": "The answer repeats their names, softer each time, until dawn keeps it."
+      }
+    },
+    {
+      "route_id": "sunrise",
+      "ok": true,
+      "errors": [],
+      "story_path": [
+        "title",
+        "opening_watch",
+        "deck_open",
+        "lune_enters",
+        "first_choice",
+        "quiet_deck",
+        "second_choice",
+        "route_check",
+        "sunrise_wait",
+        "ending_sunrise",
+        "sunrise_coda"
+      ],
+      "decisions": [
+        "Stay quiet and listen",
+        "Go with this"
+      ],
+      "expected_coda": {
+        "node_id": "sunrise_coda",
+        "speaker": "Mira",
+        "dialogue": "They leave the radio on. By noon, it will be quiet enough to miss."
+      },
+      "input_schedule": {
+        "press_duration_frames": 2,
+        "by_button": {
+          "a": [
+            60,
+            320,
+            620,
+            920,
+            1010,
+            1320,
+            1420,
+            1760,
+            2140
+          ],
+          "down": [
+            940,
+            960,
+            980,
+            1350,
+            1370,
+            1390
+          ]
+        },
+        "events": [
+          {
+            "frame": 60,
+            "button": "A"
+          },
+          {
+            "frame": 320,
+            "button": "A"
+          },
+          {
+            "frame": 620,
+            "button": "A"
+          },
+          {
+            "frame": 920,
+            "button": "A"
+          },
+          {
+            "frame": 940,
+            "button": "DOWN"
+          },
+          {
+            "frame": 960,
+            "button": "DOWN"
+          },
+          {
+            "frame": 980,
+            "button": "DOWN"
+          },
+          {
+            "frame": 1010,
+            "button": "A"
+          },
+          {
+            "frame": 1320,
+            "button": "A"
+          },
+          {
+            "frame": 1350,
+            "button": "DOWN"
+          },
+          {
+            "frame": 1370,
+            "button": "DOWN"
+          },
+          {
+            "frame": 1390,
+            "button": "DOWN"
+          },
+          {
+            "frame": 1420,
+            "button": "A"
+          },
+          {
+            "frame": 1760,
+            "button": "A"
+          },
+          {
+            "frame": 2140,
+            "button": "A"
+          }
+        ]
+      },
+      "capture_frame": 2600,
+      "process": {
+        "command": [
+          "/Applications/Mesen.app/Contents/MacOS/Mesen",
+          "--testRunner",
+          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/mesen_capture_wscvn.lua",
+          "/private/tmp/signal-before-dawn-playtest-ezam8525/signal-before-dawn-slice.wsc",
+          "--debug.scriptWindow.allowIoOsAccess=true",
+          "--timeout=10"
+        ],
+        "environment": {
+          "WSCVN_SCREENSHOT": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-ending-sunrise.png",
+          "WSCVN_CAPTURE_FRAME": "2600",
+          "WSCVN_PRESS_DURATION": "2",
+          "WSCVN_PRESS_A_FRAMES": "60,320,620,920,1010,1320,1420,1760,2140",
+          "WSCVN_PRESS_DOWN_FRAMES": "940,960,980,1350,1370,1390"
+        },
+        "returncode": 0,
+        "timed_out": false,
+        "duration_seconds": 2.423807,
+        "stdout": "[WS] Uninitialized memory read: $01FC8\n",
+        "stderr": ""
+      },
+      "screenshot_freshly_written": true,
+      "screenshot": {
+        "absolute_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-ending-sunrise.png",
+        "bytes": 7823,
+        "sha256": "7cba964cad3e0ec4d2b40a13e2e239baa04ccc4e3ed2fd03da5c7130442ab149",
+        "path": "assets/signal-before-dawn-slice/emulator-ending-sunrise.png",
+        "media_type": "image/png",
+        "mode": "RGB",
+        "dimensions": [
+          237,
+          144
+        ],
+        "raw_rgb_sha256": "bacb429f613a602ca9bb9ecdec13bd2a30a10a131b05fe4f787e7b3ce38cf835",
+        "nonblank": {
+          "passed": true,
+          "method": "RGB color count plus grayscale range, variation, and dominant-color checks.",
+          "thresholds": {
+            "minimum_unique_rgb_colors": 16,
+            "minimum_luma_span": 64,
+            "minimum_luma_standard_deviation": 5.0,
+            "maximum_dominant_color_share": 0.98
+          },
+          "metrics": {
+            "unique_rgb_colors": 34,
+            "luma_min": 0,
+            "luma_max": 240,
+            "luma_span": 240,
+            "luma_mean": 94.946935,
+            "luma_standard_deviation": 72.73023,
+            "dominant_color_share": 0.230485
+          }
+        }
+      },
+      "manual_visual_review_binding": {
+        "status": "pass",
+        "method": "Exact PNG SHA-256 match to the manually inspected capture in the manifest.",
+        "approved_sha256": "7cba964cad3e0ec4d2b40a13e2e239baa04ccc4e3ed2fd03da5c7130442ab149",
+        "observation": "Mira appears on the sunrise deck and the full Sunrise coda is visible.",
+        "visible_speaker": "Mira",
+        "visible_dialogue": "They leave the radio on. By noon, it will be quiet enough to miss."
+      }
+    }
+  ],
+  "save_load_smoke": {
+    "case_id": "save-load-slot-1",
+    "status": "pass",
+    "ok": true,
+    "pending_reasons": [],
+    "single_mesen_process": true,
+    "steps": [
+      {
+        "frame": 60,
+        "button": "A",
+        "action": "Begin a new game."
+      },
+      {
+        "frame": 320,
+        "button": "START",
+        "action": "Open the in-game menu on Final Watch."
+      },
+      {
+        "frame": 350,
+        "button": "A",
+        "action": "Choose Save Game, the default menu item."
+      },
+      {
+        "frame": 390,
+        "button": "A",
+        "action": "Write slot 1, the default save slot."
+      },
+      {
+        "frame": 550,
+        "button": "START",
+        "action": "Reopen the in-game menu after save confirmation."
+      },
+      {
+        "frame": 600,
+        "button": "DOWN",
+        "action": "Select Load Game."
+      },
+      {
+        "frame": 650,
+        "button": "A",
+        "action": "Open the load-slot overlay."
+      },
+      {
+        "frame": 720,
+        "button": "A",
+        "action": "Load slot 1 in the same Mesen process."
+      },
+      {
+        "frame": 1000,
+        "action": "Capture the restored Final Watch scene."
+      }
+    ],
+    "expected_saved_slot": {
+      "slot": 1,
+      "node_id": 1,
+      "node": "opening_watch",
+      "node_name": "Final Watch",
+      "save_magic": "0x5756",
+      "save_version": 4
+    },
+    "input_schedule": {
+      "press_duration_frames": 2,
+      "by_button": {
+        "a": [
+          60,
+          350,
+          390,
+          650,
+          720
+        ],
+        "down": [
+          600
+        ],
+        "start": [
+          320,
+          550
+        ]
+      },
+      "events": [
+        {
+          "frame": 60,
+          "button": "A"
+        },
+        {
+          "frame": 320,
+          "button": "START"
+        },
+        {
+          "frame": 350,
+          "button": "A"
+        },
+        {
+          "frame": 390,
+          "button": "A"
+        },
+        {
+          "frame": 550,
+          "button": "START"
+        },
+        {
+          "frame": 600,
+          "button": "DOWN"
+        },
+        {
+          "frame": 650,
+          "button": "A"
+        },
+        {
+          "frame": 720,
+          "button": "A"
+        }
+      ]
+    },
+    "capture_frame": 1000,
+    "process": {
+      "attempted": true,
+      "count": 1,
+      "command": [
+        "/Applications/Mesen.app/Contents/MacOS/Mesen",
+        "--testRunner",
+        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/mesen_capture_wscvn.lua",
+        "/private/tmp/signal-before-dawn-playtest-ezam8525/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.wsc",
+        "--debug.scriptWindow.allowIoOsAccess=true",
+        "--timeout=10"
+      ],
+      "environment": {
+        "WSCVN_SCREENSHOT": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-save-load.png",
+        "WSCVN_CAPTURE_FRAME": "1000",
+        "WSCVN_PRESS_DURATION": "2",
+        "WSCVN_PRESS_A_FRAMES": "60,350,390,650,720",
+        "WSCVN_PRESS_DOWN_FRAMES": "600",
+        "WSCVN_PRESS_START_FRAMES": "320,550"
+      },
+      "returncode": 0,
+      "timed_out": false,
+      "duration_seconds": 1.158981,
+      "stdout": "[WS] Uninitialized memory read: $01FC8\n",
+      "stderr": ""
+    },
+    "execution_rom": {
+      "absolute_path": "/private/tmp/signal-before-dawn-playtest-ezam8525/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.wsc",
+      "bytes": 8388608,
+      "sha256": "773bc348619b760b6b782fb524191b35e2673a30465a9c3d2da3f38cd8fa7154",
+      "path": "/private/tmp/signal-before-dawn-playtest-ezam8525/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.wsc"
+    },
+    "sram_session": {
+      "isolation_method": "fresh randomized execution-ROM basename",
+      "rom_basename": "signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.wsc",
+      "preexisting_scratch_paths": [],
+      "scratch_artifacts_recorded_before_cleanup": {
+        "save_ram": {
+          "absolute_path": "/Users/nick/Library/Application Support/MesenCE/Saves/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.sav",
+          "bytes": 262144,
+          "sha256": "0b6e4662cf8e3ee198d80885e00140f0945c379d2298c9925070c0f11d2f51b0",
+          "path": "/Users/nick/Library/Application Support/MesenCE/Saves/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.sav"
+        },
+        "internal_eeprom": {
+          "absolute_path": "/Users/nick/Library/Application Support/MesenCE/Saves/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.ieeprom",
+          "bytes": 2048,
+          "sha256": "2bda73dcf0c49b411e1bca22bac56eaa0d3114120b9d1d26240e46885d253fbf",
+          "path": "/Users/nick/Library/Application Support/MesenCE/Saves/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.ieeprom"
+        },
+        "debugger_code_data_log": {
+          "absolute_path": "/Users/nick/Library/Application Support/MesenCE/Debugger/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.cdl",
+          "bytes": 8388617,
+          "sha256": "34ef0e56df814c261a800fb7bb43e2973194ac6cff281552214e12f74fb999c3",
+          "path": "/Users/nick/Library/Application Support/MesenCE/Debugger/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.cdl"
+        }
+      },
+      "slot_1_evidence": {
+        "slot": 1,
+        "store_offset_bytes": 196608,
+        "slot_offset_bytes": 196616,
+        "magic": "0x5756",
+        "version": 4,
+        "node_id": 1,
+        "node": "opening_watch",
+        "node_name": "Final Watch",
+        "flag_count": 3,
+        "flags": [
+          0,
+          0,
+          0
+        ],
+        "stored_checksum": "0xf20a",
+        "calculated_checksum": "0xf20a",
+        "checksum_valid": true
+      },
+      "cleanup": {
+        "method": "move-to-temporary-run-directory",
+        "moved_paths": [
+          {
+            "source": "/Users/nick/Library/Application Support/MesenCE/Saves/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.sav",
+            "destination": "/private/tmp/signal-before-dawn-playtest-ezam8525/mesen-scratch-quarantine/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.sav"
+          },
+          {
+            "source": "/Users/nick/Library/Application Support/MesenCE/Saves/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.ieeprom",
+            "destination": "/private/tmp/signal-before-dawn-playtest-ezam8525/mesen-scratch-quarantine/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.ieeprom"
+          },
+          {
+            "source": "/Users/nick/Library/Application Support/MesenCE/Debugger/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.cdl",
+            "destination": "/private/tmp/signal-before-dawn-playtest-ezam8525/mesen-scratch-quarantine/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.cdl"
+          }
+        ],
+        "errors": [],
+        "remaining_paths": [],
+        "passed": true
+      }
+    },
+    "screenshot_freshly_written": true,
+    "screenshot": {
+      "absolute_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-save-load.png",
+      "bytes": 11552,
+      "sha256": "fe8bda49df42699ebb2bdb854077a672c515bea08c0e6f407d68464bcccec91b",
+      "path": "assets/signal-before-dawn-slice/emulator-save-load.png",
+      "media_type": "image/png",
+      "mode": "RGB",
+      "dimensions": [
+        237,
+        144
+      ],
+      "raw_rgb_sha256": "8ab9ede012d3ae13de7a7edda5d72be5836a65273ae8052977ef2456049bbbde",
+      "nonblank": {
+        "passed": true,
+        "method": "RGB color count plus grayscale range, variation, and dominant-color checks.",
+        "thresholds": {
+          "minimum_unique_rgb_colors": 16,
+          "minimum_luma_span": 64,
+          "minimum_luma_standard_deviation": 5.0,
+          "maximum_dominant_color_share": 0.98
+        },
+        "metrics": {
+          "unique_rgb_colors": 31,
+          "luma_min": 0,
+          "luma_max": 240,
+          "luma_span": 240,
+          "luma_mean": 49.560508,
+          "luma_standard_deviation": 58.076211,
+          "dominant_color_share": 0.237869
+        }
+      }
+    },
+    "manual_visual_review_binding": {
+      "status": "pass",
+      "method": "Exact PNG SHA-256 match to the manually inspected restored scene in the manifest.",
+      "approved_sha256": "fe8bda49df42699ebb2bdb854077a672c515bea08c0e6f407d68464bcccec91b",
+      "observation": "The restored Final Watch scene shows Mira on the moonlit deck with its full opening dialogue.",
+      "visible_speaker": "Mira",
+      "visible_dialogue": "Dawn ends Mira's final watch. If the signal is real, she has one hour."
+    },
+    "checks": {
+      "one_mesen_process": true,
+      "process_exited_zero": true,
+      "no_preexisting_matching_sram": true,
+      "slot_1_checksum_and_node_valid": true,
+      "screenshot_freshly_written": true,
+      "screenshot_nonblank": true,
+      "screenshot_matches_reviewed_hash": true,
+      "scratch_cleanup_passed": true
+    }
+  },
+  "distinctness": {
+    "file_sha256_by_route": {
+      "signal": "f7646db5683dc217e0aa85243e05259a5e3a6720efaef865bbd38daf74d19145",
+      "together": "6a47e913ba050d993705513be94193282ef896369a530d3d86e53e6dbdb1eeda",
+      "hatch": "f2d74297a443ce4783760d8c7bc9ec8df5d27b3cbab1675492e6ff6ebdd08202",
+      "reply": "2664a9f519c8c8469558d4a46a502b96b33532a6268c68b20f8888e01b6b821f",
+      "sunrise": "7cba964cad3e0ec4d2b40a13e2e239baa04ccc4e3ed2fd03da5c7130442ab149"
+    },
+    "raw_rgb_sha256_by_route": {
+      "signal": "16bdabff6a87663cac5932b79c8ab7270a4d939b672602e1a537eda38d7c243b",
+      "together": "cbdfb7e2a4baccb8947650cb8245102c47f51a71288c7b2c85af91b34dcb8d82",
+      "hatch": "4e88fcf84b674833acd238ec2d6187128d103b5f79e1e107f24e80299a2e99d0",
+      "reply": "0b473bfe2bde8e3dc12d7ab6812d8220945995655f49b050f9d730dd27d9d8e1",
+      "sunrise": "bacb429f613a602ca9bb9ecdec13bd2a30a10a131b05fe4f787e7b3ce38cf835"
+    },
+    "pairwise_pixel_comparisons": [
+      {
+        "routes": [
+          "signal",
+          "together"
+        ],
+        "comparable": true,
+        "dimensions": [
+          237,
+          144
+        ],
+        "differing_pixels": 31764,
+        "differing_pixel_share": 0.930731
+      },
+      {
+        "routes": [
+          "signal",
+          "hatch"
+        ],
+        "comparable": true,
+        "dimensions": [
+          237,
+          144
+        ],
+        "differing_pixels": 31775,
+        "differing_pixel_share": 0.931054
+      },
+      {
+        "routes": [
+          "signal",
+          "reply"
+        ],
+        "comparable": true,
+        "dimensions": [
+          237,
+          144
+        ],
+        "differing_pixels": 31754,
+        "differing_pixel_share": 0.930438
+      },
+      {
+        "routes": [
+          "signal",
+          "sunrise"
+        ],
+        "comparable": true,
+        "dimensions": [
+          237,
+          144
+        ],
+        "differing_pixels": 24077,
+        "differing_pixel_share": 0.705491
+      },
+      {
+        "routes": [
+          "together",
+          "hatch"
+        ],
+        "comparable": true,
+        "dimensions": [
+          237,
+          144
+        ],
+        "differing_pixels": 21277,
+        "differing_pixel_share": 0.623447
+      },
+      {
+        "routes": [
+          "together",
+          "reply"
+        ],
+        "comparable": true,
+        "dimensions": [
+          237,
+          144
+        ],
+        "differing_pixels": 9274,
+        "differing_pixel_share": 0.271742
+      },
+      {
+        "routes": [
+          "together",
+          "sunrise"
+        ],
+        "comparable": true,
+        "dimensions": [
+          237,
+          144
+        ],
+        "differing_pixels": 13502,
+        "differing_pixel_share": 0.395628
+      },
+      {
+        "routes": [
+          "hatch",
+          "reply"
+        ],
+        "comparable": true,
+        "dimensions": [
+          237,
+          144
+        ],
+        "differing_pixels": 24141,
+        "differing_pixel_share": 0.707366
+      },
+      {
+        "routes": [
+          "hatch",
+          "sunrise"
+        ],
+        "comparable": true,
+        "dimensions": [
+          237,
+          144
+        ],
+        "differing_pixels": 31822,
+        "differing_pixel_share": 0.932431
+      },
+      {
+        "routes": [
+          "reply",
+          "sunrise"
+        ],
+        "comparable": true,
+        "dimensions": [
+          237,
+          144
+        ],
+        "differing_pixels": 17660,
+        "differing_pixel_share": 0.517464
+      }
+    ]
+  },
+  "checks": {
+    "preflight_inputs_match_manifest": true,
+    "all_five_routes_executed": true,
+    "all_five_route_processes_exited_zero": true,
+    "all_five_route_screenshots_freshly_written": true,
+    "all_five_route_screenshots_nonblank": true,
+    "all_screenshot_file_hashes_distinct": true,
+    "all_screenshot_pixel_hashes_distinct": true,
+    "all_ten_screenshot_pairs_have_differing_pixels": true,
+    "all_five_route_visual_reviews_bound_by_exact_hash": true,
+    "save_load_status_pass": true,
+    "save_load_one_mesen_process": true,
+    "save_load_process_exited_zero": true,
+    "save_load_started_without_matching_sram": true,
+    "save_load_slot_1_checksum_and_node_valid": true,
+    "save_load_screenshot_freshly_written": true,
+    "save_load_screenshot_nonblank": true,
+    "save_load_visual_review_bound_by_exact_hash": true,
+    "save_load_scratch_cleanup_passed": true
+  },
+  "limitations": [
+    "The existing Lua capture API does not expose the current VN node ID. Route identity is established by the audited input schedule and an exact hash match to each manually reviewed visible coda.",
+    "The runner does not OCR screenshots. The visible speaker and dialogue records are human review notes bound to immutable screenshot SHA-256 values.",
+    "The restored save/load screenshot is visually identical to an ordinary Final Watch frame at the same global capture frame. Save/load proof therefore also requires a fresh random ROM basename, the one-process overlay schedule, and a checksum-valid slot-1 record for opening_watch parsed from Mesen's emitted save RAM.",
+    "This Mesen build writes save RAM under its global application-support folder even when given a temporary ROM. The runner records and then moves only scratch files carrying its unique random ROM basename into the temporary run directory.",
+    "Mesen emits an uninitialized-memory-read warning at $01FC8 for this ROM while still exiting successfully and producing deterministic captures.",
+    "Mesen's PNGs are 237x144 on this build; the report records the actual emulator output dimensions without cropping or resampling."
+  ]
+}

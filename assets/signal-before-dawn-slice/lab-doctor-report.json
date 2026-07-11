@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-11T00:40:36.983327+00:00",
+  "generated_at_utc": "2026-07-11T01:44:32.879527+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
-    "generated_at_utc": "2026-07-11T00:38:10.529377+00:00",
+    "generated_at_utc": "2026-07-11T01:42:06.956810+00:00",
     "deep": false,
     "build_games": true,
     "skip_signal": false,
@@ -45,7 +45,7 @@
               "backlight-bazaar"
             ],
             "returncode": 0,
-            "output_tail": "acklight-bazaar/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Backlight Bazaar\" \u2014 20 nodes, 6 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=backlight-bazaar\nrm -rf build/backlight-bazaar backlight-bazaar.wsc\n+ make NAME=backlight-bazaar\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/backlight-bazaar/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/backlight-bazaar/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/backlight-bazaar/backlight-bazaar_stage1.elf build/backlight-bazaar/src/main.o build/backlight-bazaar/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o backlight-bazaar.wsc --output-elf build/backlight-bazaar/backlight-bazaar.elf build/backlight-bazaar/backlight-bazaar_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 19:39 backlight-bazaar.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x4f9d\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py backlight-bazaar --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/projects/backlight-bazaar.wscvn.json --runtime /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/runtime-local --build-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_wscvn_game.py backlight-bazaar\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py backlight-bazaar --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T003944Z-36aaacd422ce.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py backlight-bazaar\nGame release verify report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/ship-report.json\nGame ship passed: backlight-bazaar\nRelease zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T003944Z-36aaacd422ce.zip"
+            "output_tail": "acklight-bazaar/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Backlight Bazaar\" \u2014 20 nodes, 6 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=backlight-bazaar\nrm -rf build/backlight-bazaar backlight-bazaar.wsc\n+ make NAME=backlight-bazaar\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/backlight-bazaar/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/backlight-bazaar/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/backlight-bazaar/backlight-bazaar_stage1.elf build/backlight-bazaar/src/main.o build/backlight-bazaar/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o backlight-bazaar.wsc --output-elf build/backlight-bazaar/backlight-bazaar.elf build/backlight-bazaar/backlight-bazaar_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 20:43 backlight-bazaar.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x4f9d\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py backlight-bazaar --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/projects/backlight-bazaar.wscvn.json --runtime /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/runtime-local --build-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_wscvn_game.py backlight-bazaar\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py backlight-bazaar --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T014341Z-36aaacd422ce.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py backlight-bazaar\nGame release verify report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/ship-report.json\nGame ship passed: backlight-bazaar\nRelease zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T014341Z-36aaacd422ce.zip"
           },
           "reports": {
             "build": {
@@ -54,7 +54,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:39:44.474523+00:00"
+              "generated_at_utc": "2026-07-11T01:43:41.623544+00:00"
             },
             "smoke": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/emulator-smoke-report.json",
@@ -70,7 +70,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:39:38.502980+00:00"
+              "generated_at_utc": "2026-07-11T01:43:35.635881+00:00"
             },
             "audit": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/game-audit-report.json",
@@ -78,7 +78,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:39:44.469525+00:00"
+              "generated_at_utc": "2026-07-11T01:43:41.619189+00:00"
             },
             "ship": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/ship-report.json",
@@ -86,7 +86,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:39:44.721954+00:00"
+              "generated_at_utc": "2026-07-11T01:43:41.848086+00:00"
             },
             "qa": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/backlight-bazaar-qa-report.json",
@@ -94,7 +94,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:39:38.257658+00:00"
+              "generated_at_utc": "2026-07-11T01:43:35.403231+00:00"
             },
             "release": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/release-report.json",
@@ -102,7 +102,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:39:44.624915+00:00"
+              "generated_at_utc": "2026-07-11T01:43:41.758398+00:00"
             },
             "release_verify": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/release-verify-report.json",
@@ -120,16 +120,16 @@
           "ship": {
             "exists": true,
             "ok": true,
-            "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T003944Z-36aaacd422ce.zip",
-            "release_zip_sha256": "5f4cfe8bc303254e32c489df158324be51224432a58c18886f4bfd633664b612",
+            "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T014341Z-36aaacd422ce.zip",
+            "release_zip_sha256": "c220e4a3fcbd0e49a6eeb9d533c27be9e7745865ab0f76e701b03f28cca5ac27",
             "actual_zip": {
-              "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T003944Z-36aaacd422ce.zip",
+              "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T014341Z-36aaacd422ce.zip",
               "exists": true,
-              "bytes": 239883,
-              "sha256": "5f4cfe8bc303254e32c489df158324be51224432a58c18886f4bfd633664b612"
+              "bytes": 239888,
+              "sha256": "c220e4a3fcbd0e49a6eeb9d533c27be9e7745865ab0f76e701b03f28cca5ac27"
             },
-            "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T003944Z-36aaacd422ce.zip",
-            "verified_zip_sha256": "5f4cfe8bc303254e32c489df158324be51224432a58c18886f4bfd633664b612"
+            "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T014341Z-36aaacd422ce.zip",
+            "verified_zip_sha256": "c220e4a3fcbd0e49a6eeb9d533c27be9e7745865ab0f76e701b03f28cca5ac27"
           },
           "release_package_command": {
             "name": "package",
@@ -140,7 +140,7 @@
             ],
             "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
             "returncode": 0,
-            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py backlight-bazaar --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T003944Z-36aaacd422ce.zip\nGame release packaging passed"
+            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py backlight-bazaar --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T014341Z-36aaacd422ce.zip\nGame release packaging passed"
           },
           "release_verify_command": {
             "name": "verify",
@@ -173,7 +173,7 @@
               "catalog-after-midnight"
             ],
             "returncode": 0,
-            "output_tail": "s/catalog-after-midnight/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Catalog After Midnight\" \u2014 26 nodes, 9 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=catalog-after-midnight\nrm -rf build/catalog-after-midnight catalog-after-midnight.wsc\n+ make NAME=catalog-after-midnight\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/catalog-after-midnight/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/catalog-after-midnight/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/catalog-after-midnight/catalog-after-midnight_stage1.elf build/catalog-after-midnight/src/main.o build/catalog-after-midnight/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o catalog-after-midnight.wsc --output-elf build/catalog-after-midnight/catalog-after-midnight.elf build/catalog-after-midnight/catalog-after-midnight_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 19:39 catalog-after-midnight.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x7309\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py catalog-after-midnight --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json --runtime /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/runtime-local --build-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_wscvn_game.py catalog-after-midnight\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py catalog-after-midnight --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T003951Z-1a31b5c94355.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py catalog-after-midnight\nGame release verify report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/ship-report.json\nGame ship passed: catalog-after-midnight\nRelease zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T003951Z-1a31b5c94355.zip"
+            "output_tail": "s/catalog-after-midnight/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Catalog After Midnight\" \u2014 26 nodes, 9 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=catalog-after-midnight\nrm -rf build/catalog-after-midnight catalog-after-midnight.wsc\n+ make NAME=catalog-after-midnight\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/catalog-after-midnight/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/catalog-after-midnight/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/catalog-after-midnight/catalog-after-midnight_stage1.elf build/catalog-after-midnight/src/main.o build/catalog-after-midnight/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o catalog-after-midnight.wsc --output-elf build/catalog-after-midnight/catalog-after-midnight.elf build/catalog-after-midnight/catalog-after-midnight_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 20:43 catalog-after-midnight.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x7309\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py catalog-after-midnight --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json --runtime /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/runtime-local --build-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_wscvn_game.py catalog-after-midnight\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py catalog-after-midnight --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T014348Z-1a31b5c94355.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py catalog-after-midnight\nGame release verify report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/ship-report.json\nGame ship passed: catalog-after-midnight\nRelease zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T014348Z-1a31b5c94355.zip"
           },
           "reports": {
             "build": {
@@ -182,7 +182,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:39:51.246203+00:00"
+              "generated_at_utc": "2026-07-11T01:43:48.257989+00:00"
             },
             "smoke": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/emulator-smoke-report.json",
@@ -198,7 +198,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:39:45.300009+00:00"
+              "generated_at_utc": "2026-07-11T01:43:42.383871+00:00"
             },
             "audit": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/game-audit-report.json",
@@ -206,7 +206,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:39:51.241339+00:00"
+              "generated_at_utc": "2026-07-11T01:43:48.253621+00:00"
             },
             "ship": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/ship-report.json",
@@ -214,7 +214,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:39:51.486919+00:00"
+              "generated_at_utc": "2026-07-11T01:43:48.479528+00:00"
             },
             "qa": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/catalog-after-midnight-qa-report.json",
@@ -222,7 +222,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:39:45.019557+00:00"
+              "generated_at_utc": "2026-07-11T01:43:42.128428+00:00"
             },
             "release": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/release-report.json",
@@ -230,7 +230,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:39:51.392165+00:00"
+              "generated_at_utc": "2026-07-11T01:43:48.391894+00:00"
             },
             "release_verify": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/release-verify-report.json",
@@ -248,16 +248,16 @@
           "ship": {
             "exists": true,
             "ok": true,
-            "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T003951Z-1a31b5c94355.zip",
-            "release_zip_sha256": "1912b33070ac3b230fa13672b217aed3d5505e93e9f6e7077249a99c48872322",
+            "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T014348Z-1a31b5c94355.zip",
+            "release_zip_sha256": "ccc8c7cd170e539e37b5e40345ff115ffe8a706a978ce5258111dde80091d63a",
             "actual_zip": {
-              "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T003951Z-1a31b5c94355.zip",
+              "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T014348Z-1a31b5c94355.zip",
               "exists": true,
-              "bytes": 284136,
-              "sha256": "1912b33070ac3b230fa13672b217aed3d5505e93e9f6e7077249a99c48872322"
+              "bytes": 284145,
+              "sha256": "ccc8c7cd170e539e37b5e40345ff115ffe8a706a978ce5258111dde80091d63a"
             },
-            "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T003951Z-1a31b5c94355.zip",
-            "verified_zip_sha256": "1912b33070ac3b230fa13672b217aed3d5505e93e9f6e7077249a99c48872322"
+            "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T014348Z-1a31b5c94355.zip",
+            "verified_zip_sha256": "ccc8c7cd170e539e37b5e40345ff115ffe8a706a978ce5258111dde80091d63a"
           },
           "release_package_command": {
             "name": "package",
@@ -268,7 +268,7 @@
             ],
             "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
             "returncode": 0,
-            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py catalog-after-midnight --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T003951Z-1a31b5c94355.zip\nGame release packaging passed"
+            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py catalog-after-midnight --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T014348Z-1a31b5c94355.zip\nGame release packaging passed"
           },
           "release_verify_command": {
             "name": "verify",
@@ -301,7 +301,7 @@
               "last-blue-spine"
             ],
             "returncode": 0,
-            "output_tail": "Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"The Last Blue Spine\" \u2014 17 nodes, 6 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=last-blue-spine\nrm -rf build/last-blue-spine last-blue-spine.wsc\n+ make NAME=last-blue-spine\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/last-blue-spine/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/last-blue-spine/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/last-blue-spine/last-blue-spine_stage1.elf build/last-blue-spine/src/main.o build/last-blue-spine/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o last-blue-spine.wsc --output-elf build/last-blue-spine/last-blue-spine.elf build/last-blue-spine/last-blue-spine_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 19:39 last-blue-spine.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local/last-blue-spine.wsc --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x8cbe\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py last-blue-spine --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/projects/last-blue-spine.wscvn.json --runtime /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local --build-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local/last-blue-spine.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_wscvn_game.py last-blue-spine\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py last-blue-spine --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T003958Z-22ffba49125c.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py last-blue-spine\nGame release verify report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/ship-report.json\nGame ship passed: last-blue-spine\nRelease zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T003958Z-22ffba49125c.zip"
+            "output_tail": "Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"The Last Blue Spine\" \u2014 17 nodes, 6 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=last-blue-spine\nrm -rf build/last-blue-spine last-blue-spine.wsc\n+ make NAME=last-blue-spine\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/last-blue-spine/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/last-blue-spine/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/last-blue-spine/last-blue-spine_stage1.elf build/last-blue-spine/src/main.o build/last-blue-spine/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o last-blue-spine.wsc --output-elf build/last-blue-spine/last-blue-spine.elf build/last-blue-spine/last-blue-spine_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 20:43 last-blue-spine.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local/last-blue-spine.wsc --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x8cbe\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py last-blue-spine --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/projects/last-blue-spine.wscvn.json --runtime /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local --build-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/runtime-local/last-blue-spine.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_wscvn_game.py last-blue-spine\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py last-blue-spine --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T014355Z-22ffba49125c.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py last-blue-spine\nGame release verify report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/ship-report.json\nGame ship passed: last-blue-spine\nRelease zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T014355Z-22ffba49125c.zip"
           },
           "reports": {
             "build": {
@@ -310,7 +310,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:39:58.093104+00:00"
+              "generated_at_utc": "2026-07-11T01:43:55.010349+00:00"
             },
             "smoke": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/emulator-smoke-report.json",
@@ -326,7 +326,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:39:52.180989+00:00"
+              "generated_at_utc": "2026-07-11T01:43:49.125820+00:00"
             },
             "audit": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/game-audit-report.json",
@@ -334,7 +334,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:39:58.088025+00:00"
+              "generated_at_utc": "2026-07-11T01:43:55.005748+00:00"
             },
             "ship": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/ship-report.json",
@@ -342,7 +342,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:39:58.506443+00:00"
+              "generated_at_utc": "2026-07-11T01:43:55.368953+00:00"
             },
             "qa": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/last-blue-spine-qa-report.json",
@@ -350,7 +350,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:39:51.887578+00:00"
+              "generated_at_utc": "2026-07-11T01:43:48.849641+00:00"
             },
             "release": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/release-report.json",
@@ -358,7 +358,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:39:58.359548+00:00"
+              "generated_at_utc": "2026-07-11T01:43:55.239887+00:00"
             },
             "release_verify": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/release-verify-report.json",
@@ -376,16 +376,16 @@
           "ship": {
             "exists": true,
             "ok": true,
-            "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T003958Z-22ffba49125c.zip",
-            "release_zip_sha256": "461ace47dc2544ef215714283274dcb4e038711adbdbf8ed771b88ec0d65c998",
+            "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T014355Z-22ffba49125c.zip",
+            "release_zip_sha256": "b7d83537e8db298108c490a28b5bbb34417d227c45d8f867d6ce330963abcb52",
             "actual_zip": {
-              "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T003958Z-22ffba49125c.zip",
+              "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T014355Z-22ffba49125c.zip",
               "exists": true,
-              "bytes": 4472187,
-              "sha256": "461ace47dc2544ef215714283274dcb4e038711adbdbf8ed771b88ec0d65c998"
+              "bytes": 4472194,
+              "sha256": "b7d83537e8db298108c490a28b5bbb34417d227c45d8f867d6ce330963abcb52"
             },
-            "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T003958Z-22ffba49125c.zip",
-            "verified_zip_sha256": "461ace47dc2544ef215714283274dcb4e038711adbdbf8ed771b88ec0d65c998"
+            "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T014355Z-22ffba49125c.zip",
+            "verified_zip_sha256": "b7d83537e8db298108c490a28b5bbb34417d227c45d8f867d6ce330963abcb52"
           },
           "release_package_command": {
             "name": "package",
@@ -396,7 +396,7 @@
             ],
             "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
             "returncode": 0,
-            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py last-blue-spine --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T003958Z-22ffba49125c.zip\nGame release packaging passed"
+            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py last-blue-spine --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T014355Z-22ffba49125c.zip\nGame release packaging passed"
           },
           "release_verify_command": {
             "name": "verify",
@@ -429,7 +429,7 @@
               "mono-cart-morning"
             ],
             "returncode": 0,
-            "output_tail": "son.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Mono Cart Morning\" \u2014 25 nodes, 9 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=mono-cart-morning\nrm -rf build/mono-cart-morning mono-cart-morning.wsc\n+ make NAME=mono-cart-morning\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/mono-cart-morning/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/mono-cart-morning/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/mono-cart-morning/mono-cart-morning_stage1.elf build/mono-cart-morning/src/main.o build/mono-cart-morning/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o mono-cart-morning.wsc --output-elf build/mono-cart-morning/mono-cart-morning.elf build/mono-cart-morning/mono-cart-morning_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 19:39 mono-cart-morning.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x100c\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py mono-cart-morning --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json --runtime /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local --build-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_wscvn_game.py mono-cart-morning\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py mono-cart-morning --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T004005Z-fa2107c30b7a.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py mono-cart-morning\nGame release verify report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/ship-report.json\nGame ship passed: mono-cart-morning\nRelease zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T004005Z-fa2107c30b7a.zip"
+            "output_tail": "son.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Mono Cart Morning\" \u2014 25 nodes, 9 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=mono-cart-morning\nrm -rf build/mono-cart-morning mono-cart-morning.wsc\n+ make NAME=mono-cart-morning\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/mono-cart-morning/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/mono-cart-morning/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/mono-cart-morning/mono-cart-morning_stage1.elf build/mono-cart-morning/src/main.o build/mono-cart-morning/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o mono-cart-morning.wsc --output-elf build/mono-cart-morning/mono-cart-morning.elf build/mono-cart-morning/mono-cart-morning_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 20:43 mono-cart-morning.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x100c\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py mono-cart-morning --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json --runtime /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local --build-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_wscvn_game.py mono-cart-morning\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py mono-cart-morning --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T014401Z-fa2107c30b7a.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py mono-cart-morning\nGame release verify report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/ship-report.json\nGame ship passed: mono-cart-morning\nRelease zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T014401Z-fa2107c30b7a.zip"
           },
           "reports": {
             "build": {
@@ -438,7 +438,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:05.048280+00:00"
+              "generated_at_utc": "2026-07-11T01:44:01.788450+00:00"
             },
             "smoke": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/emulator-smoke-report.json",
@@ -454,7 +454,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:39:59.123591+00:00"
+              "generated_at_utc": "2026-07-11T01:43:55.909125+00:00"
             },
             "audit": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/game-audit-report.json",
@@ -462,7 +462,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:05.043673+00:00"
+              "generated_at_utc": "2026-07-11T01:44:01.784146+00:00"
             },
             "ship": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/ship-report.json",
@@ -470,7 +470,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:05.280914+00:00"
+              "generated_at_utc": "2026-07-11T01:44:02.011184+00:00"
             },
             "qa": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/mono-cart-morning-qa-report.json",
@@ -478,7 +478,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:39:58.837803+00:00"
+              "generated_at_utc": "2026-07-11T01:43:55.654761+00:00"
             },
             "release": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/release-report.json",
@@ -486,7 +486,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:05.188222+00:00"
+              "generated_at_utc": "2026-07-11T01:44:01.923583+00:00"
             },
             "release_verify": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/release-verify-report.json",
@@ -504,16 +504,16 @@
           "ship": {
             "exists": true,
             "ok": true,
-            "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T004005Z-fa2107c30b7a.zip",
-            "release_zip_sha256": "381540e90b38b6c4dbc6391798c9eeda468aa9231638f0ac28d793a573a5587e",
+            "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T014401Z-fa2107c30b7a.zip",
+            "release_zip_sha256": "432a5f567d7dcdc56e6f108ba43127b4ef462313b490563c39322e2bbd6c3c6e",
             "actual_zip": {
-              "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T004005Z-fa2107c30b7a.zip",
+              "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T014401Z-fa2107c30b7a.zip",
               "exists": true,
-              "bytes": 297854,
-              "sha256": "381540e90b38b6c4dbc6391798c9eeda468aa9231638f0ac28d793a573a5587e"
+              "bytes": 297862,
+              "sha256": "432a5f567d7dcdc56e6f108ba43127b4ef462313b490563c39322e2bbd6c3c6e"
             },
-            "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T004005Z-fa2107c30b7a.zip",
-            "verified_zip_sha256": "381540e90b38b6c4dbc6391798c9eeda468aa9231638f0ac28d793a573a5587e"
+            "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T014401Z-fa2107c30b7a.zip",
+            "verified_zip_sha256": "432a5f567d7dcdc56e6f108ba43127b4ef462313b490563c39322e2bbd6c3c6e"
           },
           "release_package_command": {
             "name": "package",
@@ -524,7 +524,7 @@
             ],
             "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
             "returncode": 0,
-            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py mono-cart-morning --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T004005Z-fa2107c30b7a.zip\nGame release packaging passed"
+            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py mono-cart-morning --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T014401Z-fa2107c30b7a.zip\nGame release packaging passed"
           },
           "release_verify_command": {
             "name": "verify",
@@ -557,7 +557,7 @@
               "pocket-harbor"
             ],
             "returncode": 0,
-            "output_tail": "llow 14 (2027-10-15). Use get_flattened_data instead.\n  indexed = list(q.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Pocket Harbor\" \u2014 25 nodes, 9 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=pocket-harbor\nrm -rf build/pocket-harbor pocket-harbor.wsc\n+ make NAME=pocket-harbor\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/pocket-harbor/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/pocket-harbor/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/pocket-harbor/pocket-harbor_stage1.elf build/pocket-harbor/src/main.o build/pocket-harbor/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o pocket-harbor.wsc --output-elf build/pocket-harbor/pocket-harbor.elf build/pocket-harbor/pocket-harbor_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 19:40 pocket-harbor.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/runtime-local/pocket-harbor.wsc --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x4968\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py pocket-harbor --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/projects/pocket-harbor.wscvn.json --runtime /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/runtime-local --build-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/runtime-local/pocket-harbor.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_wscvn_game.py pocket-harbor\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py pocket-harbor --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T004012Z-c315831a2687.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py pocket-harbor\nGame release verify report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/ship-report.json\nGame ship passed: pocket-harbor\nRelease zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T004012Z-c315831a2687.zip"
+            "output_tail": "llow 14 (2027-10-15). Use get_flattened_data instead.\n  indexed = list(q.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Pocket Harbor\" \u2014 25 nodes, 9 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=pocket-harbor\nrm -rf build/pocket-harbor pocket-harbor.wsc\n+ make NAME=pocket-harbor\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/pocket-harbor/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/pocket-harbor/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/pocket-harbor/pocket-harbor_stage1.elf build/pocket-harbor/src/main.o build/pocket-harbor/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o pocket-harbor.wsc --output-elf build/pocket-harbor/pocket-harbor.elf build/pocket-harbor/pocket-harbor_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 20:44 pocket-harbor.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/runtime-local/pocket-harbor.wsc --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x4968\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py pocket-harbor --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/projects/pocket-harbor.wscvn.json --runtime /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/runtime-local --build-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/runtime-local/pocket-harbor.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_wscvn_game.py pocket-harbor\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py pocket-harbor --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T014408Z-c315831a2687.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py pocket-harbor\nGame release verify report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/ship-report.json\nGame ship passed: pocket-harbor\nRelease zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T014408Z-c315831a2687.zip"
           },
           "reports": {
             "build": {
@@ -566,7 +566,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:11.986437+00:00"
+              "generated_at_utc": "2026-07-11T01:44:08.590924+00:00"
             },
             "smoke": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/emulator-smoke-report.json",
@@ -582,7 +582,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:06.018126+00:00"
+              "generated_at_utc": "2026-07-11T01:44:02.712627+00:00"
             },
             "audit": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/game-audit-report.json",
@@ -590,7 +590,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:11.979077+00:00"
+              "generated_at_utc": "2026-07-11T01:44:08.586410+00:00"
             },
             "ship": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/ship-report.json",
@@ -598,7 +598,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:12.344986+00:00"
+              "generated_at_utc": "2026-07-11T01:44:08.933585+00:00"
             },
             "qa": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/pocket-harbor-qa-report.json",
@@ -606,7 +606,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:05.676072+00:00"
+              "generated_at_utc": "2026-07-11T01:44:02.392464+00:00"
             },
             "release": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/release-report.json",
@@ -614,7 +614,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:12.218375+00:00"
+              "generated_at_utc": "2026-07-11T01:44:08.810585+00:00"
             },
             "release_verify": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/release-verify-report.json",
@@ -632,16 +632,16 @@
           "ship": {
             "exists": true,
             "ok": true,
-            "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T004012Z-c315831a2687.zip",
-            "release_zip_sha256": "2054fc83785febb4a9ff1f00ca3a5ed37331f90f3e525a0c90ed67e0d4a24fec",
+            "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T014408Z-c315831a2687.zip",
+            "release_zip_sha256": "de3ba824499473ee2337858079d0b554a8630ad4ae89ee84e4a7aa53b1eee541",
             "actual_zip": {
-              "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T004012Z-c315831a2687.zip",
+              "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T014408Z-c315831a2687.zip",
               "exists": true,
-              "bytes": 3984418,
-              "sha256": "2054fc83785febb4a9ff1f00ca3a5ed37331f90f3e525a0c90ed67e0d4a24fec"
+              "bytes": 3984411,
+              "sha256": "de3ba824499473ee2337858079d0b554a8630ad4ae89ee84e4a7aa53b1eee541"
             },
-            "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T004012Z-c315831a2687.zip",
-            "verified_zip_sha256": "2054fc83785febb4a9ff1f00ca3a5ed37331f90f3e525a0c90ed67e0d4a24fec"
+            "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T014408Z-c315831a2687.zip",
+            "verified_zip_sha256": "de3ba824499473ee2337858079d0b554a8630ad4ae89ee84e4a7aa53b1eee541"
           },
           "release_package_command": {
             "name": "package",
@@ -652,7 +652,7 @@
             ],
             "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
             "returncode": 0,
-            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py pocket-harbor --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T004012Z-c315831a2687.zip\nGame release packaging passed"
+            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py pocket-harbor --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T014408Z-c315831a2687.zip\nGame release packaging passed"
           },
           "release_verify_command": {
             "name": "verify",
@@ -685,7 +685,7 @@
               "soft-click-sunday"
             ],
             "returncode": 0,
-            "output_tail": "son.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Soft Click Sunday\" \u2014 22 nodes, 9 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=soft-click-sunday\nrm -rf build/soft-click-sunday soft-click-sunday.wsc\n+ make NAME=soft-click-sunday\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/soft-click-sunday/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/soft-click-sunday/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/soft-click-sunday/soft-click-sunday_stage1.elf build/soft-click-sunday/src/main.o build/soft-click-sunday/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o soft-click-sunday.wsc --output-elf build/soft-click-sunday/soft-click-sunday.elf build/soft-click-sunday/soft-click-sunday_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 19:40 soft-click-sunday.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local/soft-click-sunday.wsc --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xa8be\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py soft-click-sunday --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json --runtime /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local --build-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local/soft-click-sunday.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_wscvn_game.py soft-click-sunday\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py soft-click-sunday --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T004019Z-f249ea33762f.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py soft-click-sunday\nGame release verify report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/ship-report.json\nGame ship passed: soft-click-sunday\nRelease zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T004019Z-f249ea33762f.zip"
+            "output_tail": "son.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Soft Click Sunday\" \u2014 22 nodes, 9 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=soft-click-sunday\nrm -rf build/soft-click-sunday soft-click-sunday.wsc\n+ make NAME=soft-click-sunday\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/soft-click-sunday/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/soft-click-sunday/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/soft-click-sunday/soft-click-sunday_stage1.elf build/soft-click-sunday/src/main.o build/soft-click-sunday/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o soft-click-sunday.wsc --output-elf build/soft-click-sunday/soft-click-sunday.elf build/soft-click-sunday/soft-click-sunday_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 20:44 soft-click-sunday.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local/soft-click-sunday.wsc --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xa8be\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py soft-click-sunday --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json --runtime /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local --build-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local/soft-click-sunday.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_wscvn_game.py soft-click-sunday\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py soft-click-sunday --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T014415Z-f249ea33762f.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py soft-click-sunday\nGame release verify report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/ship-report.json\nGame ship passed: soft-click-sunday\nRelease zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T014415Z-f249ea33762f.zip"
           },
           "reports": {
             "build": {
@@ -694,7 +694,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:19.122352+00:00"
+              "generated_at_utc": "2026-07-11T01:44:15.629865+00:00"
             },
             "smoke": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/emulator-smoke-report.json",
@@ -710,7 +710,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:13.124531+00:00"
+              "generated_at_utc": "2026-07-11T01:44:09.683037+00:00"
             },
             "audit": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/game-audit-report.json",
@@ -718,7 +718,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:19.117424+00:00"
+              "generated_at_utc": "2026-07-11T01:44:15.625164+00:00"
             },
             "ship": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/ship-report.json",
@@ -726,7 +726,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:19.476379+00:00"
+              "generated_at_utc": "2026-07-11T01:44:15.953584+00:00"
             },
             "qa": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/soft-click-sunday-qa-report.json",
@@ -734,7 +734,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:12.770410+00:00"
+              "generated_at_utc": "2026-07-11T01:44:09.353137+00:00"
             },
             "release": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/release-report.json",
@@ -742,7 +742,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:19.352365+00:00"
+              "generated_at_utc": "2026-07-11T01:44:15.841498+00:00"
             },
             "release_verify": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/release-verify-report.json",
@@ -760,16 +760,16 @@
           "ship": {
             "exists": true,
             "ok": true,
-            "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T004019Z-f249ea33762f.zip",
-            "release_zip_sha256": "65bb53c75280d5e0256a93983677297dae4d92321af15d1ccf062a3525feed2d",
+            "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T014415Z-f249ea33762f.zip",
+            "release_zip_sha256": "ddeeece304e0c0332e29ee7aa8f86edef0005b3a72e7af95af06910ee46e4474",
             "actual_zip": {
-              "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T004019Z-f249ea33762f.zip",
+              "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T014415Z-f249ea33762f.zip",
               "exists": true,
-              "bytes": 4436210,
-              "sha256": "65bb53c75280d5e0256a93983677297dae4d92321af15d1ccf062a3525feed2d"
+              "bytes": 4436222,
+              "sha256": "ddeeece304e0c0332e29ee7aa8f86edef0005b3a72e7af95af06910ee46e4474"
             },
-            "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T004019Z-f249ea33762f.zip",
-            "verified_zip_sha256": "65bb53c75280d5e0256a93983677297dae4d92321af15d1ccf062a3525feed2d"
+            "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T014415Z-f249ea33762f.zip",
+            "verified_zip_sha256": "ddeeece304e0c0332e29ee7aa8f86edef0005b3a72e7af95af06910ee46e4474"
           },
           "release_package_command": {
             "name": "package",
@@ -780,7 +780,7 @@
             ],
             "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
             "returncode": 0,
-            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py soft-click-sunday --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T004019Z-f249ea33762f.zip\nGame release packaging passed"
+            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py soft-click-sunday --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T014415Z-f249ea33762f.zip\nGame release packaging passed"
           },
           "release_verify_command": {
             "name": "verify",
@@ -813,7 +813,7 @@
               "swan-case-club"
             ],
             "returncode": 0,
-            "output_tail": "nstead.\n  indexed = list(q.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Swan Case Club\" \u2014 20 nodes, 6 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=swan-case-club\nrm -rf build/swan-case-club swan-case-club.wsc\n+ make NAME=swan-case-club\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/swan-case-club/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/swan-case-club/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/swan-case-club/swan-case-club_stage1.elf build/swan-case-club/src/main.o build/swan-case-club/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o swan-case-club.wsc --output-elf build/swan-case-club/swan-case-club.elf build/swan-case-club/swan-case-club_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 19:40 swan-case-club.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local/swan-case-club.wsc --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x21fa\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py swan-case-club --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/projects/swan-case-club.wscvn.json --runtime /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local --build-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local/swan-case-club.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_wscvn_game.py swan-case-club\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py swan-case-club --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T004026Z-ad01b9dba381.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py swan-case-club\nGame release verify report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/ship-report.json\nGame ship passed: swan-case-club\nRelease zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T004026Z-ad01b9dba381.zip"
+            "output_tail": "nstead.\n  indexed = list(q.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Swan Case Club\" \u2014 20 nodes, 6 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=swan-case-club\nrm -rf build/swan-case-club swan-case-club.wsc\n+ make NAME=swan-case-club\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/swan-case-club/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/swan-case-club/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/swan-case-club/swan-case-club_stage1.elf build/swan-case-club/src/main.o build/swan-case-club/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o swan-case-club.wsc --output-elf build/swan-case-club/swan-case-club.elf build/swan-case-club/swan-case-club_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 20:44 swan-case-club.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local/swan-case-club.wsc --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x21fa\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py swan-case-club --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/projects/swan-case-club.wscvn.json --runtime /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local --build-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local/swan-case-club.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_wscvn_game.py swan-case-club\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py swan-case-club --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T014422Z-ad01b9dba381.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py swan-case-club\nGame release verify report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/ship-report.json\nGame ship passed: swan-case-club\nRelease zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T014422Z-ad01b9dba381.zip"
           },
           "reports": {
             "build": {
@@ -822,7 +822,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:26.042968+00:00"
+              "generated_at_utc": "2026-07-11T01:44:22.340991+00:00"
             },
             "smoke": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/emulator-smoke-report.json",
@@ -838,7 +838,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:20.046187+00:00"
+              "generated_at_utc": "2026-07-11T01:44:16.452188+00:00"
             },
             "audit": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/game-audit-report.json",
@@ -846,7 +846,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:26.037891+00:00"
+              "generated_at_utc": "2026-07-11T01:44:22.336572+00:00"
             },
             "ship": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/ship-report.json",
@@ -854,7 +854,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:26.276604+00:00"
+              "generated_at_utc": "2026-07-11T01:44:22.561754+00:00"
             },
             "qa": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/swan-case-club-qa-report.json",
@@ -862,7 +862,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:19.776447+00:00"
+              "generated_at_utc": "2026-07-11T01:44:16.222534+00:00"
             },
             "release": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/release-report.json",
@@ -870,7 +870,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:26.184981+00:00"
+              "generated_at_utc": "2026-07-11T01:44:22.474661+00:00"
             },
             "release_verify": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/release-verify-report.json",
@@ -888,16 +888,16 @@
           "ship": {
             "exists": true,
             "ok": true,
-            "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T004026Z-ad01b9dba381.zip",
-            "release_zip_sha256": "8afbe721b67f7a0e310db641acd6b10947cd6a625d78951149f6e12205325c2d",
+            "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T014422Z-ad01b9dba381.zip",
+            "release_zip_sha256": "f5240bdd25cf04518cf1ce5ad9deff6275220504085082ac86b65c2bedafad4b",
             "actual_zip": {
-              "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T004026Z-ad01b9dba381.zip",
+              "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T014422Z-ad01b9dba381.zip",
               "exists": true,
-              "bytes": 241341,
-              "sha256": "8afbe721b67f7a0e310db641acd6b10947cd6a625d78951149f6e12205325c2d"
+              "bytes": 241348,
+              "sha256": "f5240bdd25cf04518cf1ce5ad9deff6275220504085082ac86b65c2bedafad4b"
             },
-            "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T004026Z-ad01b9dba381.zip",
-            "verified_zip_sha256": "8afbe721b67f7a0e310db641acd6b10947cd6a625d78951149f6e12205325c2d"
+            "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T014422Z-ad01b9dba381.zip",
+            "verified_zip_sha256": "f5240bdd25cf04518cf1ce5ad9deff6275220504085082ac86b65c2bedafad4b"
           },
           "release_package_command": {
             "name": "package",
@@ -908,7 +908,7 @@
             ],
             "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
             "returncode": 0,
-            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py swan-case-club --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T004026Z-ad01b9dba381.zip\nGame release packaging passed"
+            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py swan-case-club --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T014422Z-ad01b9dba381.zip\nGame release packaging passed"
           },
           "release_verify_command": {
             "name": "verify",
@@ -941,7 +941,7 @@
               "swanlight-ledger"
             ],
             "returncode": 0,
-            "output_tail": "nlight-ledger/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Swanlight Ledger\" \u2014 25 nodes, 0 flags, 7 tracks, 13 backgrounds, 12 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=swanlight-ledger\nrm -rf build/swanlight-ledger swanlight-ledger.wsc\n+ make NAME=swanlight-ledger\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/swanlight-ledger/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/swanlight-ledger/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/swanlight-ledger/swanlight-ledger_stage1.elf build/swanlight-ledger/src/main.o build/swanlight-ledger/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o swanlight-ledger.wsc --output-elf build/swanlight-ledger/swanlight-ledger.elf build/swanlight-ledger/swanlight-ledger_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 19:40 swanlight-ledger.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local/swanlight-ledger.wsc --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xdd69\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py swanlight-ledger --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json --runtime /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local --build-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local/swanlight-ledger.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_wscvn_game.py swanlight-ledger\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py swanlight-ledger --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T004035Z-8e1837b138cf.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py swanlight-ledger\nGame release verify report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/ship-report.json\nGame ship passed: swanlight-ledger\nRelease zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T004035Z-8e1837b138cf.zip"
+            "output_tail": "nlight-ledger/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Swanlight Ledger\" \u2014 25 nodes, 0 flags, 7 tracks, 13 backgrounds, 12 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=swanlight-ledger\nrm -rf build/swanlight-ledger swanlight-ledger.wsc\n+ make NAME=swanlight-ledger\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/swanlight-ledger/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/swanlight-ledger/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/swanlight-ledger/swanlight-ledger_stage1.elf build/swanlight-ledger/src/main.o build/swanlight-ledger/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o swanlight-ledger.wsc --output-elf build/swanlight-ledger/swanlight-ledger.elf build/swanlight-ledger/swanlight-ledger_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 20:44 swanlight-ledger.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local/swanlight-ledger.wsc --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xcd6c\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py swanlight-ledger --project /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json --runtime /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local --build-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local/swanlight-ledger.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_wscvn_game.py swanlight-ledger\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py swanlight-ledger --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T014431Z-eb09f3ee11b8.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py swanlight-ledger\nGame release verify report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/ship-report.json\nGame ship passed: swanlight-ledger\nRelease zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T014431Z-eb09f3ee11b8.zip"
           },
           "reports": {
             "build": {
@@ -950,7 +950,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:34.905790+00:00"
+              "generated_at_utc": "2026-07-11T01:44:30.996426+00:00"
             },
             "smoke": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/emulator-smoke-report.json",
@@ -966,7 +966,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:28.592592+00:00"
+              "generated_at_utc": "2026-07-11T01:44:24.739933+00:00"
             },
             "audit": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/game-audit-report.json",
@@ -974,7 +974,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:34.900363+00:00"
+              "generated_at_utc": "2026-07-11T01:44:30.991939+00:00"
             },
             "ship": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/ship-report.json",
@@ -982,7 +982,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:36.039445+00:00"
+              "generated_at_utc": "2026-07-11T01:44:31.994903+00:00"
             },
             "qa": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/swanlight-ledger-qa-report.json",
@@ -990,7 +990,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:27.854418+00:00"
+              "generated_at_utc": "2026-07-11T01:44:24.048697+00:00"
             },
             "release": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/release-report.json",
@@ -998,7 +998,7 @@
               "ok": true,
               "errors": 0,
               "warnings": 0,
-              "generated_at_utc": "2026-07-11T00:40:35.758776+00:00"
+              "generated_at_utc": "2026-07-11T01:44:31.743348+00:00"
             },
             "release_verify": {
               "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/release-verify-report.json",
@@ -1010,22 +1010,22 @@
             }
           },
           "freshness": {
-            "rom_sha256": "8e1837b138cf102a8bb8275a082438a9e3afb2504d2967b815eb0c5e4c3398c6",
-            "smoke_checksum": "0xdd69"
+            "rom_sha256": "eb09f3ee11b84817c9d0bd956b9ee1e8ee576acd37650cfc170919fccba14797",
+            "smoke_checksum": "0xcd6c"
           },
           "ship": {
             "exists": true,
             "ok": true,
-            "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T004035Z-8e1837b138cf.zip",
-            "release_zip_sha256": "6f5d949189a9ebf0fe4771635389262e0a6803f1bd8781384ff382719e0766ab",
+            "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T014431Z-eb09f3ee11b8.zip",
+            "release_zip_sha256": "2553dcb490c835313b8b0839b7ffd923d121f4bc34f16daae88510ccbbc9024a",
             "actual_zip": {
-              "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T004035Z-8e1837b138cf.zip",
+              "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T014431Z-eb09f3ee11b8.zip",
               "exists": true,
-              "bytes": 41180055,
-              "sha256": "6f5d949189a9ebf0fe4771635389262e0a6803f1bd8781384ff382719e0766ab"
+              "bytes": 41177091,
+              "sha256": "2553dcb490c835313b8b0839b7ffd923d121f4bc34f16daae88510ccbbc9024a"
             },
-            "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T004035Z-8e1837b138cf.zip",
-            "verified_zip_sha256": "6f5d949189a9ebf0fe4771635389262e0a6803f1bd8781384ff382719e0766ab"
+            "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T014431Z-eb09f3ee11b8.zip",
+            "verified_zip_sha256": "2553dcb490c835313b8b0839b7ffd923d121f4bc34f16daae88510ccbbc9024a"
           },
           "release_package_command": {
             "name": "package",
@@ -1036,7 +1036,7 @@
             ],
             "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab",
             "returncode": 0,
-            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py swanlight-ledger --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T004035Z-8e1837b138cf.zip\nGame release packaging passed"
+            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py swanlight-ledger --no-write\nGame release report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T014431Z-eb09f3ee11b8.zip\nGame release packaging passed"
           },
           "release_verify_command": {
             "name": "verify",
@@ -1065,7 +1065,7 @@
       "ok": true,
       "errors": 0,
       "warnings": 0,
-      "generated_at_utc": "2026-07-11T00:40:36.191445+00:00"
+      "generated_at_utc": "2026-07-11T01:44:32.141284+00:00"
     },
     "lab_status_report": {
       "path": "/private/tmp/wscvn-lab-doctor-status-report.json",
@@ -1073,15 +1073,15 @@
       "ok": true,
       "errors": 0,
       "warnings": 0,
-      "generated_at_utc": "2026-07-11T00:40:36.968817+00:00"
+      "generated_at_utc": "2026-07-11T01:44:32.867291+00:00"
     },
     "lab_status_index": {
       "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/CURRENT_RELEASES.md",
       "exists": true,
       "bytes": 8034,
-      "sha256": "f63dbca5f89b4d17925b22ecfa74dfbcc9cdb2704f4955086e239326b060fc57",
-      "expected_status_fingerprint": "37dae08ec951664e1d69b8c903be525855cfa0c0af2ed870b4484a2c7f9c217c",
-      "index_status_fingerprint": "37dae08ec951664e1d69b8c903be525855cfa0c0af2ed870b4484a2c7f9c217c",
+      "sha256": "73cd358a803c1578d35037f40f50eeb13299f56e3410928cd79168345e25aa46",
+      "expected_status_fingerprint": "d889330139273eefc2664d6c63ca5bc05d63512a51601c071436aaa6ea1367c5",
+      "index_status_fingerprint": "d889330139273eefc2664d6c63ca5bc05d63512a51601c071436aaa6ea1367c5",
       "fingerprint_matches": true
     }
   },
@@ -1111,7 +1111,7 @@
         "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_rom_smoke.py"
       ],
       "returncode": 0,
-      "output_tail": "[x] Mednafen not found: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-_wuc8rn3/fake-mednafen\n[x] ROM not found: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-_wuc8rn3/missing.wsc\nEmulator smoke report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-_wuc8rn3/missing-rom-report.json\nEmulator smoke report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-_wuc8rn3/explicit-scope.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x1234\nVisual verification not performed; no emulator screenshot proof was bound\nEmulator smoke report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-_wuc8rn3/screenshot-proof.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x1234\nEmulator screenshot proof bound; visual content was not reviewed by this smoke helper\nROM smoke guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/rom-smoke-guard-report.json\nROM smoke guard self-tests passed"
+      "output_tail": "[x] Mednafen not found: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-vtzr_yfh/fake-mednafen\n[x] ROM not found: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-vtzr_yfh/missing.wsc\nEmulator smoke report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-vtzr_yfh/missing-rom-report.json\nEmulator smoke report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-vtzr_yfh/explicit-scope.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x1234\nVisual verification not performed; no emulator screenshot proof was bound\nEmulator smoke report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-vtzr_yfh/screenshot-proof.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x1234\nEmulator screenshot proof bound; visual content was not reviewed by this smoke helper\nROM smoke guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/rom-smoke-guard-report.json\nROM smoke guard self-tests passed"
     },
     "game_builder_guard": {
       "name": "game_builder_guard",
@@ -1120,7 +1120,7 @@
         "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_game_builder.py"
       ],
       "returncode": 0,
-      "output_tail": "Game build report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-ftugbeo9/lab/games/fresh-game/reports/build-report.json\nGame build passed: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-ftugbeo9/lab/games/fresh-game/runtime-local/fresh-game.wsc\n[i] No asset builder found for font-game; using existing project JSON.\nGame build report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-ftugbeo9/font-lab/games/font-game/reports/build-report.json\nGame build passed: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-ftugbeo9/font-lab/games/font-game/runtime-local/font-game.wsc\nGame build report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-ftugbeo9/graphics-lab/games/graphics-game/reports/build-report.json\n[x] strict graphics contract failed\nGame builder guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/game-builder-guard-report.json\nGame builder guard self-tests passed"
+      "output_tail": "Game build report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-ldcd7pj5/lab/games/fresh-game/reports/build-report.json\nGame build passed: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-ldcd7pj5/lab/games/fresh-game/runtime-local/fresh-game.wsc\n[i] No asset builder found for font-game; using existing project JSON.\nGame build report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-ldcd7pj5/font-lab/games/font-game/reports/build-report.json\nGame build passed: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-ldcd7pj5/font-lab/games/font-game/runtime-local/font-game.wsc\nGame build report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-ldcd7pj5/graphics-lab/games/graphics-game/reports/build-report.json\n[x] strict graphics contract failed\nGame builder guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/game-builder-guard-report.json\nGame builder guard self-tests passed"
     },
     "game_readiness_guard": {
       "name": "game_readiness_guard",
@@ -1147,7 +1147,7 @@
         "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_game_ship.py"
       ],
       "returncode": 0,
-      "output_tail": "Game ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-qdjw_vg2/happy/games/sample-game/reports/ship-report.json\nGame ship passed: sample-game\nRelease zip: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-qdjw_vg2/happy/games/sample-game/releases/20260710T000000Z-abc123.zip\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-qdjw_vg2/fail-fast/games/sample-game/reports/ship-fail-report.json\n[x] Game ship command failed: package\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-qdjw_vg2/zip-mismatch/games/sample-game/reports/ship-mismatch-report.json\n[x] release verify zip sha256 does not match actual zip\n[x] release verify zip sha256 does not match release report\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-qdjw_vg2/missing-zip/games/sample-game/reports/ship-missing-zip-report.json\n[x] release zip is missing: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-qdjw_vg2/missing-zip/games/sample-game/releases/20260710T000000Z-abc123.zip\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-qdjw_vg2/stale-zip/games/sample-game/reports/ship-stale-zip-report.json\n[x] release report zip sha256 does not match actual zip\n[x] release verify zip sha256 does not match actual zip\nGame ship guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/game-ship-guard-report.json\nGame ship guard self-tests passed"
+      "output_tail": "Game ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-77wuihha/happy/games/sample-game/reports/ship-report.json\nGame ship passed: sample-game\nRelease zip: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-77wuihha/happy/games/sample-game/releases/20260710T000000Z-abc123.zip\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-77wuihha/fail-fast/games/sample-game/reports/ship-fail-report.json\n[x] Game ship command failed: package\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-77wuihha/zip-mismatch/games/sample-game/reports/ship-mismatch-report.json\n[x] release verify zip sha256 does not match actual zip\n[x] release verify zip sha256 does not match release report\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-77wuihha/missing-zip/games/sample-game/reports/ship-missing-zip-report.json\n[x] release zip is missing: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-77wuihha/missing-zip/games/sample-game/releases/20260710T000000Z-abc123.zip\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-77wuihha/stale-zip/games/sample-game/reports/ship-stale-zip-report.json\n[x] release report zip sha256 does not match actual zip\n[x] release verify zip sha256 does not match actual zip\nGame ship guard report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/game-ship-guard-report.json\nGame ship guard self-tests passed"
     },
     "game_audit_guard": {
       "name": "game_audit_guard",
@@ -1224,7 +1224,7 @@
         "/Users/nick/Documents/GitHub/wonderswan-vn-lab/CURRENT_RELEASES.md"
       ],
       "returncode": 0,
-      "output_tail": "Lab status report: /private/tmp/wscvn-lab-doctor-status-report.json\nLab ship index: /Users/nick/Documents/GitHub/wonderswan-vn-lab/CURRENT_RELEASES.md\nWSC VN lab status: ok\nGames: 8\nSignal release: /Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260711T003638Z-773bc348619b.zip\nbacklight-bazaar: 20 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 9.244/12.406\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T003944Z-36aaacd422ce.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x4f9d\ncatalog-after-midnight: 26 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 4.265/8.679\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T003951Z-1a31b5c94355.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x7309\nlast-blue-spine: 17 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 4.336/10.22\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T003958Z-22ffba49125c.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x8cbe\nmono-cart-morning: 25 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 4.468/8.278\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T004005Z-fa2107c30b7a.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x100c\npocket-harbor: 25 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 13.138/10.38\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T004012Z-c315831a2687.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x4968\nsoft-click-sunday: 22 nodes, 3 bg, 6 char frames, 4 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 9.215/12.459\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T004019Z-f249ea33762f.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0xa8be\nswan-case-club: 20 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 9.244/12.406\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T004026Z-ad01b9dba381.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x21fa\nswanlight-ledger: 25 nodes, 13 bg, 12 char frames, 3 endings\n  visuals: 27 source sheets, 4 sprite families, talk/blink min 1.978/7.535\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T004035Z-8e1837b138cf.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0xdd69"
+      "output_tail": "Lab status report: /private/tmp/wscvn-lab-doctor-status-report.json\nLab ship index: /Users/nick/Documents/GitHub/wonderswan-vn-lab/CURRENT_RELEASES.md\nWSC VN lab status: ok\nGames: 8\nSignal release: /Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260711T014027Z-773bc348619b.zip\nbacklight-bazaar: 20 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 9.244/12.406\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T014341Z-36aaacd422ce.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x4f9d\ncatalog-after-midnight: 26 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 4.265/8.679\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T014348Z-1a31b5c94355.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x7309\nlast-blue-spine: 17 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 4.336/10.22\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T014355Z-22ffba49125c.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x8cbe\nmono-cart-morning: 25 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 4.468/8.278\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T014401Z-fa2107c30b7a.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x100c\npocket-harbor: 25 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 13.138/10.38\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T014408Z-c315831a2687.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x4968\nsoft-click-sunday: 22 nodes, 3 bg, 6 char frames, 4 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 9.215/12.459\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T014415Z-f249ea33762f.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0xa8be\nswan-case-club: 20 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 9.244/12.406\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T014422Z-ad01b9dba381.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x21fa\nswanlight-ledger: 25 nodes, 13 bg, 12 char frames, 3 endings\n  visuals: 27 source sheets, 4 sprite families, talk/blink min 1.978/7.535\n  contact: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/releases/20260711T014431Z-eb09f3ee11b8.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0xcd6c"
     }
   }
 }

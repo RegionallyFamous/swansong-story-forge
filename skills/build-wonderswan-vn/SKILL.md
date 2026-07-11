@@ -204,6 +204,28 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
   blink frame in `char2Id`; talk-blink nodes use neutral/talk/blink in order;
   `{pause}` waits should blink instead of freezing the portrait.
 
+## Public Release Gates
+
+- Exercise every materially different ending in the compiled ROM, not only in
+  graph simulation. Keep the input schedules, final ROM hash, and distinct
+  nonblank emulator captures in a playthrough report.
+- Render every scene once at native `224x144` in an all-scene review sheet.
+  Labels belong outside the frame; bind every cell to the current project and
+  storyboard hashes and reject blank or duplicate renders.
+- Make cover and cartridge-label art as separate high-resolution compositions.
+  Generate the illustration without text, then add exact title/platform copy
+  deterministically with a documented font so release lettering cannot drift
+  or contain image-generation errors.
+- Ship concise controls, credits, asset/tool provenance, and licensing notes.
+  Do not invent a license or a more specific attribution than the source gives.
+- Treat physical hardware as a separate manual gate. If nobody has tested the
+  ROM on a real WonderSwan Color, say `pending` in structured release evidence;
+  never promote emulator results into a hardware claim. Check boot, controls,
+  save/load, LCD contrast and ghosting, all endings, and audio balance when a
+  device and flashcart are available.
+- Package cover/label masters, native review evidence, playthrough captures,
+  public-release docs, and the hardware status by hash alongside the ROM.
+
 ## Guardrails
 
 - Work with original/homebrew projects by default. Do not distribute commercial

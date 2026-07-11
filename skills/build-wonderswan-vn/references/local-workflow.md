@@ -222,6 +222,24 @@ drivers, and writes:
 /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-verify-report.json
 ```
 
+For the public-release layer, keep the final ROM fixed and generate the
+packaging and human-review evidence separately:
+
+```bash
+cd /Users/nick/Documents/GitHub/wonderswan-vn-lab
+python3 scripts/make_signal_before_dawn_release_art.py
+python3 scripts/make_signal_before_dawn_native_review.py
+python3 scripts/playtest_signal_before_dawn_routes.py
+```
+
+The release-art script preserves unlettered imagegen masters and adds exact
+title/platform text with the runtime font. The native review script binds all
+35 scenes at exact `224x144`. The playthrough script drives Mesen through all
+five endings and a same-session save/load smoke test, binding input schedules,
+captures, and the final ROM hash. None of those emulator checks is a physical
+hardware test: keep `release-materials/signal-before-dawn/hardware-test-report.json`
+at `pending` until a person records the actual console and flashcart.
+
 The emulator smoke gate must confirm `wswan(WonderSwan)` and matching recorded
 and real checksums from Mednafen output.
 
