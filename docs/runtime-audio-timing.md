@@ -5,11 +5,11 @@ if VBlank ran at 60 Hz. A default WonderSwan frame is 40,704 clocks at 3.072
 MHz, approximately 75.472 Hz. That made music about 25.8 percent too fast and
 stopped one-shot effects early.
 
-Apply the lab patch from the upstream repository root:
+Apply the Story Forge patch from the upstream repository root:
 
 ```bash
 git apply --unidiff-zero \
-  /path/to/wonderswan-vn-lab/runtime-patches/visual-novel-creator-lab-runtime.patch
+  /path/to/swansong-story-forge/runtime-patches/visual-novel-creator-story-forge-runtime.patch
 ```
 
 The patch uses an exact reduced accumulator for 16th-note tracker steps,

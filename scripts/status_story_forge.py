@@ -15,7 +15,7 @@ from wscvn_release_evidence import check_live_readiness_assets
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_REPORT = Path("/private/tmp/wscvn-lab-status-report.json")
+DEFAULT_REPORT = Path("/private/tmp/story-forge-status-report.json")
 DEFAULT_INDEX = ROOT / "CURRENT_RELEASES.md"
 MIN_CONTACT_SHEET_WIDTH = 224 * 2
 MIN_CONTACT_SHEET_HEIGHT = 144 * 2
@@ -1103,7 +1103,7 @@ def render_markdown_index(payload: dict[str, Any], root: Path) -> str:
             "## Regenerate",
             "",
             "```bash",
-            f"python3 {root / 'scripts' / 'status_wscvn_lab.py'} \\",
+            f"python3 {root / 'scripts' / 'status_story_forge.py'} \\",
             f"  --index {root / 'CURRENT_RELEASES.md'}",
             "```",
             "",
@@ -1155,7 +1155,7 @@ def check_markdown_index(path: Path, payload: dict[str, Any], root: Path) -> lis
 
 def print_summary(payload: dict[str, Any]) -> None:
     facts = payload["facts"]
-    print(f"WSC VN lab status: {'ok' if payload['ok'] else 'failed'}")
+    print(f"SwanSong Story Forge status: {'ok' if payload['ok'] else 'failed'}")
     print(f"Games: {facts['game_count']}")
     signal_zip = facts["signal"].get("current_zip", {}).get("path")
     print(f"Signal release: {signal_zip}")
@@ -1190,7 +1190,7 @@ def print_summary(payload: dict[str, Any]) -> None:
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Summarize current WSC VN lab release readiness without rebuilding.")
+    parser = argparse.ArgumentParser(description="Summarize current SwanSong Story Forge release readiness without rebuilding.")
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--report", type=Path, default=DEFAULT_REPORT)
     parser.add_argument(
@@ -1224,11 +1224,11 @@ def main() -> int:
     if not args.no_write:
         report = args.report.expanduser().resolve()
         write_json(report, payload)
-        print(f"Lab status report: {report}")
+        print(f"Story Forge status report: {report}")
     if args.index is not None:
         index = args.index.expanduser().resolve()
         write_markdown_index(index, payload, root)
-        print(f"Lab ship index: {index}")
+        print(f"Story Forge ship index: {index}")
     print_summary(payload)
     return 0 if payload["ok"] else 1
 

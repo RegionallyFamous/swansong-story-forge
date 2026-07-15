@@ -1,0 +1,1230 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-15T18:15:59.086449+00:00",
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "generated_at_utc": "2026-07-15T18:13:28.976907+00:00",
+    "deep": false,
+    "build_games": true,
+    "skip_signal": false,
+    "skip_games": false,
+    "tools": {
+      "wonderful_toolchain": "/opt/wonderful",
+      "python": "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "wf_pacman": "/opt/wonderful/bin/wf-pacman",
+      "wf_wswantool": "/opt/wonderful/bin/wf-wswantool",
+      "mednafen": "/opt/homebrew/bin/mednafen",
+      "runtime_local": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
+      "pillow_version": "12.3.0",
+      "target_wswan": {
+        "returncode": 0,
+        "output": "target-wswan 0.1.0-3"
+      }
+    },
+    "signal_doctor_report": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/doctor-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "generated_at_utc": null
+    },
+    "games": {
+      "count": 8,
+      "items": {
+        "backlight-bazaar": {
+          "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar",
+          "project": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/projects/backlight-bazaar.wscvn.json",
+          "project_count": 1,
+          "command": {
+            "name": "game-ship:backlight-bazaar",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/ship_wscvn_game.py",
+              "backlight-bazaar"
+            ],
+            "returncode": 0,
+            "output_tail": ": Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Backlight Bazaar\" \u2014 20 nodes, 6 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=backlight-bazaar\nrm -rf build/backlight-bazaar backlight-bazaar.wsc\n+ make NAME=backlight-bazaar\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/backlight-bazaar/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/backlight-bazaar/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/backlight-bazaar/backlight-bazaar_stage1.elf build/backlight-bazaar/src/main.o build/backlight-bazaar/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o backlight-bazaar.wsc --output-elf build/backlight-bazaar/backlight-bazaar.elf build/backlight-bazaar/backlight-bazaar_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 15 13:15 backlight-bazaar.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc --report /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x4f9d\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py backlight-bazaar --project /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/projects/backlight-bazaar.wscvn.json --runtime /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local --build-report /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/package_wscvn_game.py backlight-bazaar\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py backlight-bazaar --no-write\nGame release report: /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260715T181506Z-36aaacd422ce.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/verify_wscvn_game_release.py backlight-bazaar\nGame release verify report: /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/ship-report.json\nGame ship passed: backlight-bazaar\nRelease zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260715T181506Z-36aaacd422ce.zip"
+          },
+          "reports": {
+            "build": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/build-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:06.895291+00:00"
+            },
+            "smoke": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/emulator-smoke-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": null
+            },
+            "readiness": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/game-readiness-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:00.996471+00:00"
+            },
+            "audit": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/game-audit-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:06.890694+00:00"
+            },
+            "ship": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/ship-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:07.136131+00:00"
+            },
+            "qa": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/backlight-bazaar-qa-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:00.753779+00:00"
+            },
+            "release": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/release-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:07.041586+00:00"
+            },
+            "release_verify": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/release-verify-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": null
+            }
+          },
+          "freshness": {
+            "rom_sha256": "36aaacd422ce00e75ba53b3ab0d489cc17d26bd8b9a966b6bc44cf393ee1199d",
+            "smoke_checksum": "0x4f9d"
+          },
+          "ship": {
+            "exists": true,
+            "ok": true,
+            "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260715T181506Z-36aaacd422ce.zip",
+            "release_zip_sha256": "538dd4899bedd2df15c20194be0b1a95cb4d1f0b6102073fdf2b63f1ca7c2017",
+            "actual_zip": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260715T181506Z-36aaacd422ce.zip",
+              "exists": true,
+              "bytes": 239896,
+              "sha256": "538dd4899bedd2df15c20194be0b1a95cb4d1f0b6102073fdf2b63f1ca7c2017"
+            },
+            "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260715T181506Z-36aaacd422ce.zip",
+            "verified_zip_sha256": "538dd4899bedd2df15c20194be0b1a95cb4d1f0b6102073fdf2b63f1ca7c2017"
+          },
+          "release_package_command": {
+            "name": "package",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/package_wscvn_game.py",
+              "backlight-bazaar"
+            ],
+            "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge",
+            "returncode": 0,
+            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py backlight-bazaar --no-write\nGame release report: /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260715T181506Z-36aaacd422ce.zip\nGame release packaging passed"
+          },
+          "release_verify_command": {
+            "name": "verify",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/verify_wscvn_game_release.py",
+              "backlight-bazaar"
+            ],
+            "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge",
+            "returncode": 0,
+            "output_tail": "Game release verify report: /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/release-verify-report.json\nGame release verification passed"
+          },
+          "release_policy": {
+            "build_games": true,
+            "had_release_report_before_packaging": true,
+            "package_attempted": true,
+            "package_succeeded": true,
+            "verify_expected": true
+          }
+        },
+        "catalog-after-midnight": {
+          "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight",
+          "project": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json",
+          "project_count": 1,
+          "command": {
+            "name": "game-ship:catalog-after-midnight",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/ship_wscvn_game.py",
+              "catalog-after-midnight"
+            ],
+            "returncode": 0,
+            "output_tail": "ationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Catalog After Midnight\" \u2014 26 nodes, 9 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=catalog-after-midnight\nrm -rf build/catalog-after-midnight catalog-after-midnight.wsc\n+ make NAME=catalog-after-midnight\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/catalog-after-midnight/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/catalog-after-midnight/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/catalog-after-midnight/catalog-after-midnight_stage1.elf build/catalog-after-midnight/src/main.o build/catalog-after-midnight/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o catalog-after-midnight.wsc --output-elf build/catalog-after-midnight/catalog-after-midnight.elf build/catalog-after-midnight/catalog-after-midnight_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 15 13:15 catalog-after-midnight.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc --report /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x7309\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py catalog-after-midnight --project /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json --runtime /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local --build-report /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/package_wscvn_game.py catalog-after-midnight\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py catalog-after-midnight --no-write\nGame release report: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260715T181513Z-1a31b5c94355.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/verify_wscvn_game_release.py catalog-after-midnight\nGame release verify report: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/ship-report.json\nGame ship passed: catalog-after-midnight\nRelease zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260715T181513Z-1a31b5c94355.zip"
+          },
+          "reports": {
+            "build": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/build-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:13.602959+00:00"
+            },
+            "smoke": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/emulator-smoke-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": null
+            },
+            "readiness": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/game-readiness-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:07.709402+00:00"
+            },
+            "audit": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/game-audit-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:13.598533+00:00"
+            },
+            "ship": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/ship-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:13.846989+00:00"
+            },
+            "qa": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/catalog-after-midnight-qa-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:07.435712+00:00"
+            },
+            "release": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/release-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:13.750046+00:00"
+            },
+            "release_verify": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/release-verify-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": null
+            }
+          },
+          "freshness": {
+            "rom_sha256": "1a31b5c9435543c0d99d4c2c2c55170925285937e441ff537f507b31f2d74d37",
+            "smoke_checksum": "0x7309"
+          },
+          "ship": {
+            "exists": true,
+            "ok": true,
+            "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260715T181513Z-1a31b5c94355.zip",
+            "release_zip_sha256": "eac0e65d153ff4f387121f5e98b22ed981107568a7cfc145b0acb5d29b3a68c4",
+            "actual_zip": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260715T181513Z-1a31b5c94355.zip",
+              "exists": true,
+              "bytes": 284169,
+              "sha256": "eac0e65d153ff4f387121f5e98b22ed981107568a7cfc145b0acb5d29b3a68c4"
+            },
+            "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260715T181513Z-1a31b5c94355.zip",
+            "verified_zip_sha256": "eac0e65d153ff4f387121f5e98b22ed981107568a7cfc145b0acb5d29b3a68c4"
+          },
+          "release_package_command": {
+            "name": "package",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/package_wscvn_game.py",
+              "catalog-after-midnight"
+            ],
+            "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge",
+            "returncode": 0,
+            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py catalog-after-midnight --no-write\nGame release report: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260715T181513Z-1a31b5c94355.zip\nGame release packaging passed"
+          },
+          "release_verify_command": {
+            "name": "verify",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/verify_wscvn_game_release.py",
+              "catalog-after-midnight"
+            ],
+            "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge",
+            "returncode": 0,
+            "output_tail": "Game release verify report: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/release-verify-report.json\nGame release verification passed"
+          },
+          "release_policy": {
+            "build_games": true,
+            "had_release_report_before_packaging": true,
+            "package_attempted": true,
+            "package_succeeded": true,
+            "verify_expected": true
+          }
+        },
+        "last-blue-spine": {
+          "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine",
+          "project": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/projects/last-blue-spine.wscvn.json",
+          "project_count": 1,
+          "command": {
+            "name": "game-ship:last-blue-spine",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/ship_wscvn_game.py",
+              "last-blue-spine"
+            ],
+            "returncode": 0,
+            "output_tail": "s/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"The Last Blue Spine\" \u2014 17 nodes, 6 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=last-blue-spine\nrm -rf build/last-blue-spine last-blue-spine.wsc\n+ make NAME=last-blue-spine\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/last-blue-spine/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/last-blue-spine/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/last-blue-spine/last-blue-spine_stage1.elf build/last-blue-spine/src/main.o build/last-blue-spine/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o last-blue-spine.wsc --output-elf build/last-blue-spine/last-blue-spine.elf build/last-blue-spine/last-blue-spine_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 15 13:15 last-blue-spine.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/runtime-local/last-blue-spine.wsc --report /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x8cbe\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py last-blue-spine --project /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/projects/last-blue-spine.wscvn.json --runtime /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/runtime-local --build-report /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/runtime-local/last-blue-spine.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/package_wscvn_game.py last-blue-spine\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py last-blue-spine --no-write\nGame release report: /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260715T181520Z-22ffba49125c.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/verify_wscvn_game_release.py last-blue-spine\nGame release verify report: /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/ship-report.json\nGame ship passed: last-blue-spine\nRelease zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260715T181520Z-22ffba49125c.zip"
+          },
+          "reports": {
+            "build": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/build-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:20.440609+00:00"
+            },
+            "smoke": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/emulator-smoke-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": null
+            },
+            "readiness": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/game-readiness-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:14.532783+00:00"
+            },
+            "audit": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/game-audit-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:20.434500+00:00"
+            },
+            "ship": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/ship-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:20.862760+00:00"
+            },
+            "qa": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/last-blue-spine-qa-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:14.240462+00:00"
+            },
+            "release": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/release-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:20.713153+00:00"
+            },
+            "release_verify": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/release-verify-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": null
+            }
+          },
+          "freshness": {
+            "rom_sha256": "22ffba49125c5883a12f6cf0e1ecf1ac0d4c8feabdaece8f8ef1226725c24c9d",
+            "smoke_checksum": "0x8cbe"
+          },
+          "ship": {
+            "exists": true,
+            "ok": true,
+            "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260715T181520Z-22ffba49125c.zip",
+            "release_zip_sha256": "2b358a9b70deca353a320a056f0b151a227346e5cfca017641d79c7e93b79e05",
+            "actual_zip": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260715T181520Z-22ffba49125c.zip",
+              "exists": true,
+              "bytes": 4472213,
+              "sha256": "2b358a9b70deca353a320a056f0b151a227346e5cfca017641d79c7e93b79e05"
+            },
+            "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260715T181520Z-22ffba49125c.zip",
+            "verified_zip_sha256": "2b358a9b70deca353a320a056f0b151a227346e5cfca017641d79c7e93b79e05"
+          },
+          "release_package_command": {
+            "name": "package",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/package_wscvn_game.py",
+              "last-blue-spine"
+            ],
+            "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge",
+            "returncode": 0,
+            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py last-blue-spine --no-write\nGame release report: /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260715T181520Z-22ffba49125c.zip\nGame release packaging passed"
+          },
+          "release_verify_command": {
+            "name": "verify",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/verify_wscvn_game_release.py",
+              "last-blue-spine"
+            ],
+            "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge",
+            "returncode": 0,
+            "output_tail": "Game release verify report: /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/release-verify-report.json\nGame release verification passed"
+          },
+          "release_policy": {
+            "build_games": true,
+            "had_release_report_before_packaging": true,
+            "package_attempted": true,
+            "package_succeeded": true,
+            "verify_expected": true
+          }
+        },
+        "mono-cart-morning": {
+          "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning",
+          "project": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json",
+          "project_count": 1,
+          "command": {
+            "name": "game-ship:mono-cart-morning",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/ship_wscvn_game.py",
+              "mono-cart-morning"
+            ],
+            "returncode": 0,
+            "output_tail": "be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Mono Cart Morning\" \u2014 25 nodes, 9 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=mono-cart-morning\nrm -rf build/mono-cart-morning mono-cart-morning.wsc\n+ make NAME=mono-cart-morning\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/mono-cart-morning/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/mono-cart-morning/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/mono-cart-morning/mono-cart-morning_stage1.elf build/mono-cart-morning/src/main.o build/mono-cart-morning/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o mono-cart-morning.wsc --output-elf build/mono-cart-morning/mono-cart-morning.elf build/mono-cart-morning/mono-cart-morning_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 15 13:15 mono-cart-morning.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc --report /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x100c\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py mono-cart-morning --project /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json --runtime /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local --build-report /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/package_wscvn_game.py mono-cart-morning\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py mono-cart-morning --no-write\nGame release report: /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260715T181527Z-fa2107c30b7a.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/verify_wscvn_game_release.py mono-cart-morning\nGame release verify report: /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/ship-report.json\nGame ship passed: mono-cart-morning\nRelease zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260715T181527Z-fa2107c30b7a.zip"
+          },
+          "reports": {
+            "build": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/build-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:27.495929+00:00"
+            },
+            "smoke": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/emulator-smoke-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": null
+            },
+            "readiness": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/game-readiness-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:21.492718+00:00"
+            },
+            "audit": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/game-audit-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:27.491406+00:00"
+            },
+            "ship": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/ship-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:27.754497+00:00"
+            },
+            "qa": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/mono-cart-morning-qa-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:21.188136+00:00"
+            },
+            "release": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/release-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:27.651620+00:00"
+            },
+            "release_verify": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/release-verify-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": null
+            }
+          },
+          "freshness": {
+            "rom_sha256": "fa2107c30b7a9b8108a951e93aa5c5a9c21c22c5e9c331672cf7b71dc9e85ee3",
+            "smoke_checksum": "0x100c"
+          },
+          "ship": {
+            "exists": true,
+            "ok": true,
+            "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260715T181527Z-fa2107c30b7a.zip",
+            "release_zip_sha256": "8e83294cffbefd4279a18ba15af1445503a089b93d40a0cb2776b145ee9cb1a4",
+            "actual_zip": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260715T181527Z-fa2107c30b7a.zip",
+              "exists": true,
+              "bytes": 297876,
+              "sha256": "8e83294cffbefd4279a18ba15af1445503a089b93d40a0cb2776b145ee9cb1a4"
+            },
+            "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260715T181527Z-fa2107c30b7a.zip",
+            "verified_zip_sha256": "8e83294cffbefd4279a18ba15af1445503a089b93d40a0cb2776b145ee9cb1a4"
+          },
+          "release_package_command": {
+            "name": "package",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/package_wscvn_game.py",
+              "mono-cart-morning"
+            ],
+            "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge",
+            "returncode": 0,
+            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py mono-cart-morning --no-write\nGame release report: /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260715T181527Z-fa2107c30b7a.zip\nGame release packaging passed"
+          },
+          "release_verify_command": {
+            "name": "verify",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/verify_wscvn_game_release.py",
+              "mono-cart-morning"
+            ],
+            "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge",
+            "returncode": 0,
+            "output_tail": "Game release verify report: /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/release-verify-report.json\nGame release verification passed"
+          },
+          "release_policy": {
+            "build_games": true,
+            "had_release_report_before_packaging": true,
+            "package_attempted": true,
+            "package_succeeded": true,
+            "verify_expected": true
+          }
+        },
+        "pocket-harbor": {
+          "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor",
+          "project": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/projects/pocket-harbor.wscvn.json",
+          "project_count": 1,
+          "command": {
+            "name": "game-ship:pocket-harbor",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/ship_wscvn_game.py",
+              "pocket-harbor"
+            ],
+            "returncode": 0,
+            "output_tail": "ta())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Pocket Harbor\" \u2014 25 nodes, 9 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=pocket-harbor\nrm -rf build/pocket-harbor pocket-harbor.wsc\n+ make NAME=pocket-harbor\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/pocket-harbor/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/pocket-harbor/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/pocket-harbor/pocket-harbor_stage1.elf build/pocket-harbor/src/main.o build/pocket-harbor/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o pocket-harbor.wsc --output-elf build/pocket-harbor/pocket-harbor.elf build/pocket-harbor/pocket-harbor_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 15 13:15 pocket-harbor.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local/pocket-harbor.wsc --report /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x431a\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py pocket-harbor --project /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/projects/pocket-harbor.wscvn.json --runtime /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local --build-report /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local/pocket-harbor.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/package_wscvn_game.py pocket-harbor\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py pocket-harbor --no-write\nGame release report: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260715T181534Z-67a57f57eb9c.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/verify_wscvn_game_release.py pocket-harbor\nGame release verify report: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/ship-report.json\nGame ship passed: pocket-harbor\nRelease zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260715T181534Z-67a57f57eb9c.zip"
+          },
+          "reports": {
+            "build": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/build-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:34.481339+00:00"
+            },
+            "smoke": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/emulator-smoke-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": null
+            },
+            "readiness": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/game-readiness-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:28.544974+00:00"
+            },
+            "audit": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/game-audit-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:34.476838+00:00"
+            },
+            "ship": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/ship-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:34.819221+00:00"
+            },
+            "qa": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/pocket-harbor-qa-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:28.178934+00:00"
+            },
+            "release": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/release-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:34.698851+00:00"
+            },
+            "release_verify": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/release-verify-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": null
+            }
+          },
+          "freshness": {
+            "rom_sha256": "67a57f57eb9cd090d8fa07f71077b0eb4f640fcf9fb0a882bf4235133a4a2409",
+            "smoke_checksum": "0x431a"
+          },
+          "ship": {
+            "exists": true,
+            "ok": true,
+            "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260715T181534Z-67a57f57eb9c.zip",
+            "release_zip_sha256": "bb933116c0dc64aa96bbfec60d3fd88bcafa8f08c0f8ce1afdb99173b077a79a",
+            "actual_zip": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260715T181534Z-67a57f57eb9c.zip",
+              "exists": true,
+              "bytes": 3984469,
+              "sha256": "bb933116c0dc64aa96bbfec60d3fd88bcafa8f08c0f8ce1afdb99173b077a79a"
+            },
+            "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260715T181534Z-67a57f57eb9c.zip",
+            "verified_zip_sha256": "bb933116c0dc64aa96bbfec60d3fd88bcafa8f08c0f8ce1afdb99173b077a79a"
+          },
+          "release_package_command": {
+            "name": "package",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/package_wscvn_game.py",
+              "pocket-harbor"
+            ],
+            "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge",
+            "returncode": 0,
+            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py pocket-harbor --no-write\nGame release report: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260715T181534Z-67a57f57eb9c.zip\nGame release packaging passed"
+          },
+          "release_verify_command": {
+            "name": "verify",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/verify_wscvn_game_release.py",
+              "pocket-harbor"
+            ],
+            "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge",
+            "returncode": 0,
+            "output_tail": "Game release verify report: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/release-verify-report.json\nGame release verification passed"
+          },
+          "release_policy": {
+            "build_games": true,
+            "had_release_report_before_packaging": true,
+            "package_attempted": true,
+            "package_succeeded": true,
+            "verify_expected": true
+          }
+        },
+        "soft-click-sunday": {
+          "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday",
+          "project": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json",
+          "project_count": 1,
+          "command": {
+            "name": "game-ship:soft-click-sunday",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/ship_wscvn_game.py",
+              "soft-click-sunday"
+            ],
+            "returncode": 0,
+            "output_tail": "be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Soft Click Sunday\" \u2014 22 nodes, 9 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=soft-click-sunday\nrm -rf build/soft-click-sunday soft-click-sunday.wsc\n+ make NAME=soft-click-sunday\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/soft-click-sunday/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/soft-click-sunday/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/soft-click-sunday/soft-click-sunday_stage1.elf build/soft-click-sunday/src/main.o build/soft-click-sunday/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o soft-click-sunday.wsc --output-elf build/soft-click-sunday/soft-click-sunday.elf build/soft-click-sunday/soft-click-sunday_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 15 13:15 soft-click-sunday.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/runtime-local/soft-click-sunday.wsc --report /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xa8be\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py soft-click-sunday --project /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json --runtime /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/runtime-local --build-report /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/runtime-local/soft-click-sunday.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/package_wscvn_game.py soft-click-sunday\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py soft-click-sunday --no-write\nGame release report: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260715T181541Z-f249ea33762f.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/verify_wscvn_game_release.py soft-click-sunday\nGame release verify report: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/ship-report.json\nGame ship passed: soft-click-sunday\nRelease zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260715T181541Z-f249ea33762f.zip"
+          },
+          "reports": {
+            "build": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/build-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:41.459465+00:00"
+            },
+            "smoke": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/emulator-smoke-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": null
+            },
+            "readiness": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/game-readiness-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:35.555082+00:00"
+            },
+            "audit": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/game-audit-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:41.454909+00:00"
+            },
+            "ship": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/ship-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:41.804099+00:00"
+            },
+            "qa": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/soft-click-sunday-qa-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:35.222227+00:00"
+            },
+            "release": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/release-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:41.682814+00:00"
+            },
+            "release_verify": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/release-verify-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": null
+            }
+          },
+          "freshness": {
+            "rom_sha256": "f249ea33762f178a3bbca59b0fe302ffed23f96afd505473058fb13baaa3f7d3",
+            "smoke_checksum": "0xa8be"
+          },
+          "ship": {
+            "exists": true,
+            "ok": true,
+            "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260715T181541Z-f249ea33762f.zip",
+            "release_zip_sha256": "8c1fa42714aeb443a94c25353ed12e5aa17f0dfb899c4535302c7ada611fbb92",
+            "actual_zip": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260715T181541Z-f249ea33762f.zip",
+              "exists": true,
+              "bytes": 4436232,
+              "sha256": "8c1fa42714aeb443a94c25353ed12e5aa17f0dfb899c4535302c7ada611fbb92"
+            },
+            "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260715T181541Z-f249ea33762f.zip",
+            "verified_zip_sha256": "8c1fa42714aeb443a94c25353ed12e5aa17f0dfb899c4535302c7ada611fbb92"
+          },
+          "release_package_command": {
+            "name": "package",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/package_wscvn_game.py",
+              "soft-click-sunday"
+            ],
+            "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge",
+            "returncode": 0,
+            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py soft-click-sunday --no-write\nGame release report: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260715T181541Z-f249ea33762f.zip\nGame release packaging passed"
+          },
+          "release_verify_command": {
+            "name": "verify",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/verify_wscvn_game_release.py",
+              "soft-click-sunday"
+            ],
+            "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge",
+            "returncode": 0,
+            "output_tail": "Game release verify report: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/release-verify-report.json\nGame release verification passed"
+          },
+          "release_policy": {
+            "build_games": true,
+            "had_release_report_before_packaging": true,
+            "package_attempted": true,
+            "package_succeeded": true,
+            "verify_expected": true
+          }
+        },
+        "swan-case-club": {
+          "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club",
+          "project": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/projects/swan-case-club.wscvn.json",
+          "project_count": 1,
+          "command": {
+            "name": "game-ship:swan-case-club",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/ship_wscvn_game.py",
+              "swan-case-club"
+            ],
+            "returncode": 0,
+            "output_tail": "ory-forge/games/swan-case-club/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Swan Case Club\" \u2014 20 nodes, 6 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=swan-case-club\nrm -rf build/swan-case-club swan-case-club.wsc\n+ make NAME=swan-case-club\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/swan-case-club/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/swan-case-club/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/swan-case-club/swan-case-club_stage1.elf build/swan-case-club/src/main.o build/swan-case-club/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o swan-case-club.wsc --output-elf build/swan-case-club/swan-case-club.elf build/swan-case-club/swan-case-club_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 15 13:15 swan-case-club.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/swan-case-club.wsc --report /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x21fa\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py swan-case-club --project /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/projects/swan-case-club.wscvn.json --runtime /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local --build-report /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/swan-case-club.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/package_wscvn_game.py swan-case-club\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py swan-case-club --no-write\nGame release report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260715T181548Z-ad01b9dba381.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/verify_wscvn_game_release.py swan-case-club\nGame release verify report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/ship-report.json\nGame ship passed: swan-case-club\nRelease zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260715T181548Z-ad01b9dba381.zip"
+          },
+          "reports": {
+            "build": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/build-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:48.240796+00:00"
+            },
+            "smoke": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/emulator-smoke-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": null
+            },
+            "readiness": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/game-readiness-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:42.342789+00:00"
+            },
+            "audit": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/game-audit-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:48.236161+00:00"
+            },
+            "ship": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/ship-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:48.479745+00:00"
+            },
+            "qa": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/swan-case-club-qa-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:42.096530+00:00"
+            },
+            "release": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/release-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:48.385943+00:00"
+            },
+            "release_verify": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/release-verify-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": null
+            }
+          },
+          "freshness": {
+            "rom_sha256": "ad01b9dba38114c24b8e55049a8bbe0e61d6cc19fad6ec416fd8bb819247f88e",
+            "smoke_checksum": "0x21fa"
+          },
+          "ship": {
+            "exists": true,
+            "ok": true,
+            "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260715T181548Z-ad01b9dba381.zip",
+            "release_zip_sha256": "01290b476b4042b2dfc8a78b0ec28f477347a73bc3a1212c29b6d9f26e315c0e",
+            "actual_zip": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260715T181548Z-ad01b9dba381.zip",
+              "exists": true,
+              "bytes": 241363,
+              "sha256": "01290b476b4042b2dfc8a78b0ec28f477347a73bc3a1212c29b6d9f26e315c0e"
+            },
+            "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260715T181548Z-ad01b9dba381.zip",
+            "verified_zip_sha256": "01290b476b4042b2dfc8a78b0ec28f477347a73bc3a1212c29b6d9f26e315c0e"
+          },
+          "release_package_command": {
+            "name": "package",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/package_wscvn_game.py",
+              "swan-case-club"
+            ],
+            "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge",
+            "returncode": 0,
+            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py swan-case-club --no-write\nGame release report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260715T181548Z-ad01b9dba381.zip\nGame release packaging passed"
+          },
+          "release_verify_command": {
+            "name": "verify",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/verify_wscvn_game_release.py",
+              "swan-case-club"
+            ],
+            "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge",
+            "returncode": 0,
+            "output_tail": "Game release verify report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/release-verify-report.json\nGame release verification passed"
+          },
+          "release_policy": {
+            "build_games": true,
+            "had_release_report_before_packaging": true,
+            "package_attempted": true,
+            "package_succeeded": true,
+            "verify_expected": true
+          }
+        },
+        "swanlight-ledger": {
+          "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger",
+          "project": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json",
+          "project_count": 1,
+          "command": {
+            "name": "game-ship:swanlight-ledger",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/ship_wscvn_game.py",
+              "swanlight-ledger"
+            ],
+            "returncode": 0,
+            "output_tail": "Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Swanlight Ledger\" \u2014 25 nodes, 0 flags, 7 tracks, 13 backgrounds, 12 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root.\n+ make clean NAME=swanlight-ledger\nrm -rf build/swanlight-ledger swanlight-ledger.wsc\n+ make NAME=swanlight-ledger\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/swanlight-ledger/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/swanlight-ledger/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/swanlight-ledger/swanlight-ledger_stage1.elf build/swanlight-ledger/src/main.o build/swanlight-ledger/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o swanlight-ledger.wsc --output-elf build/swanlight-ledger/swanlight-ledger.elf build/swanlight-ledger/swanlight-ledger_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 15 13:15 swanlight-ledger.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/smoke_wscvn_rom.py /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/runtime-local/swanlight-ledger.wsc --report /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/emulator-smoke-report.json\nEmulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xa52d\nVisual verification not performed; no emulator screenshot proof was bound\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py swanlight-ledger --project /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json --runtime /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/runtime-local --build-report /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/build-report.json --smoke-report /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/emulator-smoke-report.json --readiness-report /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/game-readiness-report.json --report /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/game-audit-report.json\nGame audit report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/game-audit-report.json\nGame audit passed\nGame build report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/build-report.json\nGame build passed: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/runtime-local/swanlight-ledger.wsc\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/package_wscvn_game.py swanlight-ledger\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py swanlight-ledger --no-write\nGame release report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260715T181557Z-a52d99bb16e8.zip\nGame release packaging passed\n+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/verify_wscvn_game_release.py swanlight-ledger\nGame release verify report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/release-verify-report.json\nGame release verification passed\nGame ship report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/ship-report.json\nGame ship passed: swanlight-ledger\nRelease zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260715T181557Z-a52d99bb16e8.zip"
+          },
+          "reports": {
+            "build": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/build-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:57.075895+00:00"
+            },
+            "smoke": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/emulator-smoke-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": null
+            },
+            "readiness": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/game-readiness-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:50.778496+00:00"
+            },
+            "audit": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/game-audit-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:57.071307+00:00"
+            },
+            "ship": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/ship-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:58.133156+00:00"
+            },
+            "qa": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/swanlight-ledger-qa-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:50.040532+00:00"
+            },
+            "release": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/release-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": "2026-07-15T18:15:57.866380+00:00"
+            },
+            "release_verify": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/release-verify-report.json",
+              "exists": true,
+              "ok": true,
+              "errors": 0,
+              "warnings": 0,
+              "generated_at_utc": null
+            }
+          },
+          "freshness": {
+            "rom_sha256": "a52d99bb16e8cc3a0eb5f49d0663400bc862307cf7c32a1ba4127abef554d17a",
+            "smoke_checksum": "0xa52d"
+          },
+          "ship": {
+            "exists": true,
+            "ok": true,
+            "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260715T181557Z-a52d99bb16e8.zip",
+            "release_zip_sha256": "3e726baf77131b7841e7f3237ccf5a01441dc753b26f060081817347eeb723fc",
+            "actual_zip": {
+              "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260715T181557Z-a52d99bb16e8.zip",
+              "exists": true,
+              "bytes": 41172667,
+              "sha256": "3e726baf77131b7841e7f3237ccf5a01441dc753b26f060081817347eeb723fc"
+            },
+            "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260715T181557Z-a52d99bb16e8.zip",
+            "verified_zip_sha256": "3e726baf77131b7841e7f3237ccf5a01441dc753b26f060081817347eeb723fc"
+          },
+          "release_package_command": {
+            "name": "package",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/package_wscvn_game.py",
+              "swanlight-ledger"
+            ],
+            "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge",
+            "returncode": 0,
+            "output_tail": "+ /opt/homebrew/opt/python@3.14/bin/python3.14 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py swanlight-ledger --no-write\nGame release report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/release-report.json\nGame release package: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260715T181557Z-a52d99bb16e8.zip\nGame release packaging passed"
+          },
+          "release_verify_command": {
+            "name": "verify",
+            "cmd": [
+              "/opt/homebrew/opt/python@3.14/bin/python3.14",
+              "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/verify_wscvn_game_release.py",
+              "swanlight-ledger"
+            ],
+            "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge",
+            "returncode": 0,
+            "output_tail": "Game release verify report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/release-verify-report.json\nGame release verification passed"
+          },
+          "release_policy": {
+            "build_games": true,
+            "had_release_report_before_packaging": true,
+            "package_attempted": true,
+            "package_succeeded": true,
+            "verify_expected": true
+          }
+        }
+      }
+    },
+    "release_inventory_report": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/release-inventory-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "generated_at_utc": "2026-07-15T18:15:58.292200+00:00"
+    },
+    "forge_status_report": {
+      "path": "/private/tmp/story-forge-doctor-status-report.json",
+      "exists": true,
+      "ok": true,
+      "errors": 0,
+      "warnings": 0,
+      "generated_at_utc": "2026-07-15T18:15:59.074235+00:00"
+    },
+    "forge_status_index": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/CURRENT_RELEASES.md",
+      "exists": true,
+      "bytes": 8042,
+      "sha256": "d4c51917907b39ad18fcc98ddc04f724a658b32a8fb9e81aaf31f22b7e51d524",
+      "expected_status_fingerprint": "08c0136e7a2911986eb3935bdff7c119c4d9419b2bb610b13d53688d940db38b",
+      "index_status_fingerprint": "08c0136e7a2911986eb3935bdff7c119c4d9419b2bb610b13d53688d940db38b",
+      "fingerprint_matches": true
+    }
+  },
+  "commands": {
+    "source_tree": {
+      "name": "source_tree",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_signal_before_dawn_tree.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Source tree report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/source-tree-report.json\nSource tree check passed"
+    },
+    "sprite_family_guard": {
+      "name": "sprite_family_guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_sprite_family.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Sprite family guard report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/sprite-family-guard-report.json\nSprite family guard self-tests passed"
+    },
+    "rom_smoke_guard": {
+      "name": "rom_smoke_guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_rom_smoke.py"
+      ],
+      "returncode": 0,
+      "output_tail": "[x] Mednafen not found: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-g2rovn48/fake-mednafen\n[x] ROM not found: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-g2rovn48/missing.wsc\nEmulator smoke report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-g2rovn48/missing-rom-report.json\nEmulator smoke report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-g2rovn48/explicit-scope.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x1234\nVisual verification not performed; no emulator screenshot proof was bound\nEmulator smoke report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-g2rovn48/screenshot-proof.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x1234\nEmulator screenshot proof bound; visual content was not reviewed by this smoke helper\nROM smoke guard report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/rom-smoke-guard-report.json\nROM smoke guard self-tests passed"
+    },
+    "game_builder_guard": {
+      "name": "game_builder_guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_game_builder.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Game build report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-7cb1ajmn/lab/games/fresh-game/reports/build-report.json\nGame build passed: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-7cb1ajmn/lab/games/fresh-game/runtime-local/fresh-game.wsc\n[i] No asset builder found for font-game; using existing project JSON.\nGame build report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-7cb1ajmn/font-lab/games/font-game/reports/build-report.json\nGame build passed: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-7cb1ajmn/font-lab/games/font-game/runtime-local/font-game.wsc\nGame build report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-7cb1ajmn/graphics-lab/games/graphics-game/reports/build-report.json\n[x] strict graphics contract failed\nGame builder guard report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/game-builder-guard-report.json\nGame builder guard self-tests passed"
+    },
+    "game_readiness_guard": {
+      "name": "game_readiness_guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_game_readiness.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Game readiness guard report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/game-readiness-guard-report.json\nGame readiness guard self-tests passed"
+    },
+    "game_release_guard": {
+      "name": "game_release_guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_game_release.py"
+      ],
+      "returncode": 0,
+      "output_tail": "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/zipfile/__init__.py:1730: UserWarning: Duplicate name: 'rom/sample-game.wsc'\n  return self._open_to_write(zinfo, force_zip64=force_zip64)\nGame release guard report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/game-release-guard-report.json\nGame release guard self-tests passed"
+    },
+    "game_ship_guard": {
+      "name": "game_ship_guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_game_ship.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Game ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-eno09_2b/happy/games/sample-game/reports/ship-report.json\nGame ship passed: sample-game\nRelease zip: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-eno09_2b/happy/games/sample-game/releases/20260710T000000Z-abc123.zip\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-eno09_2b/fail-fast/games/sample-game/reports/ship-fail-report.json\n[x] Game ship command failed: package\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-eno09_2b/zip-mismatch/games/sample-game/reports/ship-mismatch-report.json\n[x] release verify zip sha256 does not match actual zip\n[x] release verify zip sha256 does not match release report\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-eno09_2b/missing-zip/games/sample-game/reports/ship-missing-zip-report.json\n[x] release zip is missing: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-eno09_2b/missing-zip/games/sample-game/releases/20260710T000000Z-abc123.zip\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-eno09_2b/stale-zip/games/sample-game/reports/ship-stale-zip-report.json\n[x] release report zip sha256 does not match actual zip\n[x] release verify zip sha256 does not match actual zip\nGame ship guard report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/game-ship-guard-report.json\nGame ship guard self-tests passed"
+    },
+    "game_audit_guard": {
+      "name": "game_audit_guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_game_audit.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Game audit guard report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/game-audit-guard-report.json\nGame audit guard self-tests passed"
+    },
+    "release_inventory_guard": {
+      "name": "release_inventory_guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_release_inventory.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Release inventory guard report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/release-inventory-guard-report.json\nRelease inventory guard self-tests passed"
+    },
+    "forge_status_guard": {
+      "name": "forge_status_guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_story_forge_status.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Story Forge status guard report: /private/tmp/story-forge-status-guard-report.json\nStory Forge status guard self-tests passed"
+    },
+    "signal_ship_gate_guard": {
+      "name": "signal_ship_gate_guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_signal_ship_gate.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Signal ship gate guard report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/signal-ship-gate-guard-report.json\nSignal ship gate guard self-tests passed"
+    },
+    "skill_mirror_live": {
+      "name": "skill-mirror-live",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_build_wonderswan_vn_skill.py",
+        "--require-installed-match"
+      ],
+      "returncode": 0,
+      "output_tail": "Skill mirror report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/skill-mirror-report.json\nSkill mirror check passed"
+    },
+    "signal_doctor": {
+      "name": "signal-doctor",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/doctor_signal_before_dawn_slice.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Doctor report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/doctor-report.json\nDoctor passed"
+    },
+    "release_inventory": {
+      "name": "release-inventory",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/audit_wscvn_releases.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Release inventory report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/release-inventory-report.json\nRelease inventory passed"
+    },
+    "forge_status": {
+      "name": "forge-status",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/status_story_forge.py",
+        "--report",
+        "/private/tmp/story-forge-doctor-status-report.json",
+        "--index",
+        "/Users/nick/Documents/GitHub/swansong-story-forge/CURRENT_RELEASES.md"
+      ],
+      "returncode": 0,
+      "output_tail": "Story Forge status report: /private/tmp/story-forge-doctor-status-report.json\nStory Forge ship index: /Users/nick/Documents/GitHub/swansong-story-forge/CURRENT_RELEASES.md\nSwanSong Story Forge status: ok\nGames: 8\nSignal release: /Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260715T180512Z-e4f99c8abbe9.zip\nbacklight-bazaar: 20 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 9.244/12.406\n  contact: /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260715T181506Z-36aaacd422ce.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x4f9d\ncatalog-after-midnight: 26 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 4.265/8.679\n  contact: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260715T181513Z-1a31b5c94355.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x7309\nlast-blue-spine: 17 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 4.336/10.22\n  contact: /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260715T181520Z-22ffba49125c.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x8cbe\nmono-cart-morning: 25 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 4.468/8.278\n  contact: /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260715T181527Z-fa2107c30b7a.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x100c\npocket-harbor: 25 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 13.138/10.38\n  contact: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260715T181534Z-67a57f57eb9c.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x431a\nsoft-click-sunday: 22 nodes, 3 bg, 6 char frames, 4 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 9.215/12.459\n  contact: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260715T181541Z-f249ea33762f.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0xa8be\nswan-case-club: 20 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 9.244/12.406\n  contact: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260715T181548Z-ad01b9dba381.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x21fa\nswanlight-ledger: 25 nodes, 13 bg, 12 char frames, 3 endings\n  visuals: 27 source sheets, 4 sprite families, talk/blink min 1.978/7.535\n  contact: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260715T181557Z-a52d99bb16e8.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0xa52d"
+    }
+  }
+}

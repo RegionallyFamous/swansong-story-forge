@@ -320,53 +320,53 @@ def main() -> int:
                 run_git_pollution_case(
                     checker,
                     name="expected-untracked-lab-file",
-                    status_output="?? wonderswan-vn-lab/README.md\n",
+                    status_output="?? swansong-story-forge/README.md\n",
                     expect_ok=True,
                 ),
                 run_git_pollution_case(
                     checker,
                     name="expected-untracked-current-releases-index",
-                    status_output="?? wonderswan-vn-lab/CURRENT_RELEASES.md\n",
+                    status_output="?? swansong-story-forge/CURRENT_RELEASES.md\n",
                     expect_ok=True,
                 ),
                 run_git_pollution_case(
                     checker,
                     name="expected-untracked-art-direction-doc",
-                    status_output="?? wonderswan-vn-lab/docs/sprite-art-direction.md\n",
+                    status_output="?? swansong-story-forge/docs/sprite-art-direction.md\n",
                     expect_ok=True,
                 ),
                 run_git_pollution_case(
                     checker,
                     name="expected-untracked-game-source-wrapper",
                     status_output=(
-                        "?? wonderswan-vn-lab/games/sample-game/README.md\n"
-                        "?? wonderswan-vn-lab/games/sample-game/build_sample_game.py\n"
+                        "?? swansong-story-forge/games/sample-game/README.md\n"
+                        "?? swansong-story-forge/games/sample-game/build_sample_game.py\n"
                     ),
                     expect_ok=True,
                 ),
                 run_git_pollution_case(
                     checker,
                     name="unignored-runtime-junk",
-                    status_output="?? wonderswan-vn-lab/runtime-local/tmp.o\n",
+                    status_output="?? swansong-story-forge/runtime-local/tmp.o\n",
                     expect_ok=False,
                     expected_error_text="Generated junk is unignored",
                 ),
                 run_git_pollution_case(
                     checker,
                     name="unexpected-untracked-file",
-                    status_output="?? wonderswan-vn-lab/assets/signal-before-dawn-slice/notes.txt\n",
+                    status_output="?? swansong-story-forge/assets/signal-before-dawn-slice/notes.txt\n",
                     expect_ok=False,
-                    expected_error_text="Unexpected untracked lab path",
+                    expected_error_text="Unexpected untracked Story Forge path",
                 ),
                 run_git_pollution_case(
                     checker,
                     name="expected-ignored-build-products",
                     status_output=(
-                        "!! wonderswan-vn-lab/runtime-local/\n"
-                        "!! wonderswan-vn-lab/releases/\n"
-                        "!! wonderswan-vn-lab/games/sample-game/reports/runtime-stale/\n"
-                        "!! wonderswan-vn-lab/games/sample-game/runtime-local/\n"
-                        "!! wonderswan-vn-lab/scripts/__pycache__/\n"
+                        "!! swansong-story-forge/runtime-local/\n"
+                        "!! swansong-story-forge/releases/\n"
+                        "!! swansong-story-forge/games/sample-game/reports/runtime-stale/\n"
+                        "!! swansong-story-forge/games/sample-game/runtime-local/\n"
+                        "!! swansong-story-forge/scripts/__pycache__/\n"
                     ),
                     expect_ok=True,
                 ),

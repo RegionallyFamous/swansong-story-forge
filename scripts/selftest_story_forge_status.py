@@ -13,14 +13,14 @@ from PIL import Image
 
 
 ROOT = Path(__file__).resolve().parents[1]
-STATUS_SCRIPT = ROOT / "scripts" / "status_wscvn_lab.py"
-REPORT = Path("/private/tmp/wscvn-lab-status-guard-report.json")
+STATUS_SCRIPT = ROOT / "scripts" / "status_story_forge.py"
+REPORT = Path("/private/tmp/story-forge-status-guard-report.json")
 
 
 def load_status_module():
-    spec = importlib.util.spec_from_file_location("status_wscvn_lab", STATUS_SCRIPT)
+    spec = importlib.util.spec_from_file_location("status_story_forge", STATUS_SCRIPT)
     if spec is None or spec.loader is None:
-        raise RuntimeError(f"Could not load lab status script: {STATUS_SCRIPT}")
+        raise RuntimeError(f"Could not load Story Forge status script: {STATUS_SCRIPT}")
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
@@ -104,7 +104,7 @@ def counts_for(project: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def prepare_ok_lab(root: Path) -> None:
+def prepare_ok_forge(root: Path) -> None:
     signal_root = root / "assets" / "signal-before-dawn-slice"
     signal_zip = root / "releases" / "signal-before-dawn-slice" / "20260101T000000Z-signal.zip"
     signal_sha = write_file(signal_zip, b"signal-zip")
@@ -470,14 +470,14 @@ def prepare_ok_lab(root: Path) -> None:
 
 def ok_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "ok"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     payload = module.build_status(root)
-    return {"name": "ok-lab-passes", "passed": payload["ok"] is True and payload["facts"]["game_count"] == 1, "errors": payload["errors"]}
+    return {"name": "ok-forge-passes", "passed": payload["ok"] is True and payload["facts"]["game_count"] == 1, "errors": payload["errors"]}
 
 
 def markdown_index_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "markdown-index"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     payload = module.build_status(root)
     index = root / "CURRENT_RELEASES.md"
     module.write_markdown_index(index, payload, root)
@@ -503,7 +503,7 @@ def markdown_index_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def stale_markdown_index_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "stale-markdown-index"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     payload = module.build_status(root)
     index = root / "CURRENT_RELEASES.md"
     module.write_markdown_index(index, payload, root)
@@ -519,7 +519,7 @@ def stale_markdown_index_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def stale_markdown_index_cli_report_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "stale-markdown-index-cli"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     payload = module.build_status(root)
     index = root / "CURRENT_RELEASES.md"
     module.write_markdown_index(index, payload, root)
@@ -566,7 +566,7 @@ def stale_markdown_index_cli_report_case(module, tmpdir: Path) -> dict[str, Any]
 
 def stale_zip_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "stale-zip"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     write_file(root / "games" / "sample-game" / "releases" / "20260102T000000Z-newer.zip", b"newer")
     payload = module.build_status(root)
     passed = payload["ok"] is False and any("latest zip by name" in error for error in payload["errors"])
@@ -575,7 +575,7 @@ def stale_zip_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def smoke_mismatch_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "smoke-mismatch"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     smoke = root / "games" / "sample-game" / "reports" / "emulator-smoke-report.json"
     data = json.loads(smoke.read_text(encoding="utf-8"))
     data["facts"]["real_checksum"] = "0xbeef"
@@ -587,7 +587,7 @@ def smoke_mismatch_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def stale_ship_report_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "stale-ship-report"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     ship = root / "games" / "sample-game" / "reports" / "ship-report.json"
     data = json.loads(ship.read_text(encoding="utf-8"))
     data["facts"]["release_zip_sha256"] = "stale"
@@ -599,7 +599,7 @@ def stale_ship_report_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def stale_signal_ship_report_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "stale-signal-ship-report"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     ship = root / "assets" / "signal-before-dawn-slice" / "ship-report.json"
     data = json.loads(ship.read_text(encoding="utf-8"))
     data["facts"]["release_zip_sha256"] = "stale"
@@ -611,7 +611,7 @@ def stale_signal_ship_report_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def missing_ship_actual_zip_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "missing-ship-actual-zip"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     ship = root / "games" / "sample-game" / "reports" / "ship-report.json"
     data = json.loads(ship.read_text(encoding="utf-8"))
     data["facts"].pop("actual_zip", None)
@@ -623,7 +623,7 @@ def missing_ship_actual_zip_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def stale_ship_actual_zip_bytes_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "stale-ship-actual-zip-bytes"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     ship = root / "games" / "sample-game" / "reports" / "ship-report.json"
     data = json.loads(ship.read_text(encoding="utf-8"))
     data["facts"]["actual_zip"]["bytes"] = 999
@@ -635,7 +635,7 @@ def stale_ship_actual_zip_bytes_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def missing_signal_ship_actual_zip_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "missing-signal-ship-actual-zip"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     ship = root / "assets" / "signal-before-dawn-slice" / "ship-report.json"
     data = json.loads(ship.read_text(encoding="utf-8"))
     data["facts"].pop("actual_zip", None)
@@ -647,7 +647,7 @@ def missing_signal_ship_actual_zip_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def stale_signal_ship_actual_zip_bytes_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "stale-signal-ship-actual-zip-bytes"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     ship = root / "assets" / "signal-before-dawn-slice" / "ship-report.json"
     data = json.loads(ship.read_text(encoding="utf-8"))
     data["facts"]["actual_zip"]["bytes"] = 999
@@ -659,7 +659,7 @@ def stale_signal_ship_actual_zip_bytes_case(module, tmpdir: Path) -> dict[str, A
 
 def warning_report_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "warning-report"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     readiness = root / "games" / "sample-game" / "reports" / "game-readiness-report.json"
     data = json.loads(readiness.read_text(encoding="utf-8"))
     data["warnings"] = ["review needs attention"]
@@ -671,7 +671,7 @@ def warning_report_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def missing_source_category_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "missing-source-category"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     readiness = root / "games" / "sample-game" / "reports" / "game-readiness-report.json"
     data = json.loads(readiness.read_text(encoding="utf-8"))
     data["facts"]["sources"]["background_source_count"] = 0
@@ -683,7 +683,7 @@ def missing_source_category_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def stale_source_metrics_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "stale-source-metrics"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     readiness = root / "games" / "sample-game" / "reports" / "game-readiness-report.json"
     data = json.loads(readiness.read_text(encoding="utf-8"))
     data["facts"]["sources"]["files"][0].pop("size", None)
@@ -695,7 +695,7 @@ def stale_source_metrics_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def stale_source_file_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "stale-source-file"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     source = root / "games" / "sample-game" / "assets" / "sources" / "backgrounds_imagegen_source.png"
     write_png(source, (224, 144), (200, 10, 10))
     payload = module.build_status(root)
@@ -705,7 +705,7 @@ def stale_source_file_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def missing_source_file_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "missing-source-file"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     source = root / "games" / "sample-game" / "assets" / "sources" / "characters_imagegen_source.png"
     source.rename(source.with_suffix(".missing"))
     payload = module.build_status(root)
@@ -715,7 +715,7 @@ def missing_source_file_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def stale_contact_sheet_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "stale-contact-sheet"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     contact = root / "games" / "sample-game" / "assets" / "contact_sheet.png"
     write_file(contact, b"changed-contact")
     payload = module.build_status(root)
@@ -725,7 +725,7 @@ def stale_contact_sheet_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def stale_review_sheet_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "stale-review-sheet"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     scene = root / "games" / "sample-game" / "assets" / "scene_preview_sheet.png"
     write_file(scene, b"changed-scene-preview")
     payload = module.build_status(root)
@@ -735,7 +735,7 @@ def stale_review_sheet_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def post_verify_runtime_asset_drift_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "post-verify-runtime-asset-drift"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     background = root / "games" / "sample-game" / "assets" / "backgrounds" / "room.png"
     write_file(background, b"changed-background-runtime")
     payload = module.build_status(root)
@@ -747,7 +747,7 @@ def post_verify_runtime_asset_drift_case(module, tmpdir: Path) -> dict[str, Any]
 
 def extra_live_asset_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "extra-live-asset"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     write_file(root / "games" / "sample-game" / "assets" / "sources" / "new_source.png", b"new-source-art")
     write_file(root / "games" / "sample-game" / "assets" / "backgrounds" / "new_bg.png", b"new-background")
     payload = module.build_status(root)
@@ -759,7 +759,7 @@ def extra_live_asset_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def stale_release_verify_assets_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "stale-release-verify-assets"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     verify = root / "games" / "sample-game" / "reports" / "release-verify-report.json"
     data = json.loads(verify.read_text(encoding="utf-8"))
     data["facts"].pop("readiness_assets", None)
@@ -771,7 +771,7 @@ def stale_release_verify_assets_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def missing_runtime_asset_verify_evidence_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "missing-runtime-asset-verify-evidence"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     verify = root / "games" / "sample-game" / "reports" / "release-verify-report.json"
     data = json.loads(verify.read_text(encoding="utf-8"))
     data["facts"]["readiness_assets"].pop("backgrounds", None)
@@ -783,7 +783,7 @@ def missing_runtime_asset_verify_evidence_case(module, tmpdir: Path) -> dict[str
 
 def missing_review_sheet_verify_evidence_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "missing-review-sheet-verify-evidence"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     verify = root / "games" / "sample-game" / "reports" / "release-verify-report.json"
     data = json.loads(verify.read_text(encoding="utf-8"))
     data["facts"]["readiness_assets"]["review_sheets"].pop("storyboard_sheet", None)
@@ -795,7 +795,7 @@ def missing_review_sheet_verify_evidence_case(module, tmpdir: Path) -> dict[str,
 
 def stale_release_summary_evidence_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "stale-release-summary-evidence"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     verify = root / "games" / "sample-game" / "reports" / "release-verify-report.json"
     data = json.loads(verify.read_text(encoding="utf-8"))
     data["facts"]["release_summary"] = {
@@ -811,7 +811,7 @@ def stale_release_summary_evidence_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def missing_release_binding_evidence_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "missing-release-binding-evidence"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     verify = root / "games" / "sample-game" / "reports" / "release-verify-report.json"
     data = json.loads(verify.read_text(encoding="utf-8"))
     data["facts"].pop("rom", None)
@@ -823,7 +823,7 @@ def missing_release_binding_evidence_case(module, tmpdir: Path) -> dict[str, Any
 
 def missing_manifest_artifact_binding_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "missing-manifest-artifact-binding"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     verify = root / "games" / "sample-game" / "reports" / "release-verify-report.json"
     data = json.loads(verify.read_text(encoding="utf-8"))
     data["facts"].pop("manifest_artifacts", None)
@@ -835,7 +835,7 @@ def missing_manifest_artifact_binding_case(module, tmpdir: Path) -> dict[str, An
 
 def incomplete_workspace_binding_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "incomplete-workspace-binding"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     verify = root / "games" / "sample-game" / "reports" / "release-verify-report.json"
     data = json.loads(verify.read_text(encoding="utf-8"))
     data["facts"]["current_workspace"]["checked"] = 2
@@ -847,7 +847,7 @@ def incomplete_workspace_binding_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def stale_counts_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "stale-counts"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     build = root / "games" / "sample-game" / "reports" / "build-report.json"
     data = json.loads(build.read_text(encoding="utf-8"))
     data["facts"]["project_counts"]["nodes"] = 999
@@ -859,7 +859,7 @@ def stale_counts_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def same_count_project_drift_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "same-count-project-drift"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     project = root / "games" / "sample-game" / "projects" / "sample-game.wscvn.json"
     data = json.loads(project.read_text(encoding="utf-8"))
     data["nodes"][1]["dialogue"] = "Small cart, bigger day."
@@ -871,7 +871,7 @@ def same_count_project_drift_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def missing_visual_source_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "missing-visual-source"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     readiness = root / "games" / "sample-game" / "reports" / "game-readiness-report.json"
     data = json.loads(readiness.read_text(encoding="utf-8"))
     data["facts"]["sources"] = {"count": 0, "files": []}
@@ -883,7 +883,7 @@ def missing_visual_source_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def visible_source_wrapper_git_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "visible-source-wrapper"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     subprocess.run(["git", "init"], cwd=root, stdout=subprocess.PIPE, stderr=subprocess.PIPE, check=True)
     write_file(
         root / ".gitignore",
@@ -895,7 +895,7 @@ def visible_source_wrapper_git_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def ignored_source_wrapper_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "ignored-source-wrapper"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     subprocess.run(["git", "init"], cwd=root, stdout=subprocess.PIPE, stderr=subprocess.PIPE, check=True)
     write_file(root / ".gitignore", b"games/\n")
     payload = module.build_status(root)
@@ -905,7 +905,7 @@ def ignored_source_wrapper_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def mismatched_game_project_name_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "mismatched-game-project-name"
-    prepare_ok_lab(root)
+    prepare_ok_forge(root)
     game_root = root / "games" / "sample-game"
     expected = game_root / "projects" / "sample-game.wscvn.json"
     expected.rename(game_root / "projects" / "wrong-name.wscvn.json")
@@ -926,7 +926,7 @@ def mismatched_game_project_name_case(module, tmpdir: Path) -> dict[str, Any]:
 
 def main() -> int:
     module = load_status_module()
-    with tempfile.TemporaryDirectory(prefix="wscvn-lab-status-") as tmp:
+    with tempfile.TemporaryDirectory(prefix="story-forge-status-") as tmp:
         tmpdir = Path(tmp)
         cases = [
             ok_case(module, tmpdir),
@@ -964,7 +964,7 @@ def main() -> int:
             ignored_source_wrapper_case(module, tmpdir),
             mismatched_game_project_name_case(module, tmpdir),
         ]
-    errors = [f"Lab status guard case failed: {case['name']}" for case in cases if not case["passed"]]
+    errors = [f"Story Forge status guard case failed: {case['name']}" for case in cases if not case["passed"]]
     payload = {
         "ok": not errors,
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
@@ -973,12 +973,12 @@ def main() -> int:
         "cases": cases,
     }
     write_json(REPORT, payload)
-    print(f"Lab status guard report: {REPORT}")
+    print(f"Story Forge status guard report: {REPORT}")
     if errors:
         for error in errors:
             print(f"[x] {error}")
         return 1
-    print("Lab status guard self-tests passed")
+    print("Story Forge status guard self-tests passed")
     return 0
 
 

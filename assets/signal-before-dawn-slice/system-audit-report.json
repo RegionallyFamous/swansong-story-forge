@@ -8,11 +8,11 @@
       "sha256": "ae104267326e1ebbf3153475f8061e17faa2319816022c42616d4ec5669e5a79"
     },
     "build_mode": "full",
-    "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
+    "runtime": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
     "rom": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn-slice.wsc",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/signal-before-dawn-slice.wsc",
       "size_bytes": 8388608,
-      "sha256": "773bc348619b760b6b782fb524191b35e2673a30465a9c3d2da3f38cd8fa7154"
+      "sha256": "e4f99c8abbe9f58fcd5a95b2b6e2f7ee5053e897a5564286b8eb5d7186997716"
     },
     "generated_header_counts": {
       "NUM_NODES": 46,
@@ -28,75 +28,75 @@
     },
     "toolchain": {
       "wonderful_toolchain": "/opt/wonderful",
-      "python_version": "3.14.5",
+      "python_version": "3.14.6",
       "pillow_version": "12.3.0"
     },
     "emulator_smoke": {
       "mednafen_version": "1.32.1",
       "module": "wswan(WonderSwan)",
       "rom_size_reported": "8192KiB",
-      "rom_md5": "0x925d4c18a9a8b253154a115d12682c39",
-      "recorded_checksum": "0xfec1",
-      "real_checksum": "0xfec1"
+      "rom_md5": "0xae0b7ce9b6210f95439e5f34b4a315df",
+      "recorded_checksum": "0xfc4b",
+      "real_checksum": "0xfc4b"
     },
     "contact_sheet": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/contact_sheet.png",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/contact_sheet.png",
       "width": 1000,
       "height": 2788,
       "sha256": "47f6b144f196fd048d9f5ceff3c4b094695e6acec57215cf19c8af9efe0e8e46"
     },
     "expression_audition_sheet": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/expression_audition_sheet.png",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/expression_audition_sheet.png",
       "width": 900,
       "height": 1748,
       "sha256": "5e2fda27a1291b956e2814e630cd02b332ca1e1a197fa2df78d52322094617f8"
     },
     "scene_preview_sheet": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/scene_preview_sheet.png",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/scene_preview_sheet.png",
       "width": 472,
       "height": 1920,
       "sha256": "111da417dcf6dbc72222f0f0e099bdf6c663a335bc86bc5402f19f75664f3e32"
     },
     "storyboard_sheet": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/storyboard_sheet.png",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/storyboard_sheet.png",
       "width": 934,
       "height": 5770,
       "sha256": "cf31b10e63419b7b08396674516139fa20c02c15f5681048bf9b304a78581752"
     },
     "font_proof_sheet": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/font-proof-sheet.png",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/font-proof-sheet.png",
       "width": 732,
       "height": 304,
       "sha256": "bc5f9b6ca90acc63cb66977ec6fb0c4af519a6e7459a7e56fbe737a1882c0c30"
     },
     "text_preview_sheet": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/text-preview-sheet.png",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/text-preview-sheet.png",
       "width": 930,
       "height": 1910,
       "sha256": "7aaa59d5378886beabc32d56e4a8813229acef0264dd9d06a0a4d16cc2ed4c31"
     },
     "text_contract_images": {
       "font_proof_sheet": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/font-proof-sheet.png",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/font-proof-sheet.png",
         "width": 732,
         "height": 304,
         "sha256": "bc5f9b6ca90acc63cb66977ec6fb0c4af519a6e7459a7e56fbe737a1882c0c30"
       },
       "text_preview_sheet": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/text-preview-sheet.png",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/text-preview-sheet.png",
         "width": 930,
         "height": 1910,
         "sha256": "7aaa59d5378886beabc32d56e4a8813229acef0264dd9d06a0a4d16cc2ed4c31"
       }
     },
     "visual_contract_source": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-contract.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/visual-contract.json",
       "sha256": "ad6cd0e54887d1f12ee431f913c4ef970d90f80e22fed8f08ef666e9a80c3eea",
       "schema_version": 1
     },
     "polish": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/polish-report.json",
-      "sha256": "62b0670ebf3a1765ac730bbc4adeaeaafa5c4b91c0961e44d70011ee460a64e4",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/polish-report.json",
+      "sha256": "8637860683dc9ea931c3a57b712ee39725bba8be637b4d9d8c0e15ffcf466cc7",
       "backgrounds": 8,
       "characters": 30,
       "constraints": {
@@ -122,8 +122,8 @@
       }
     },
     "runtime_visual_layout": {
-      "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
-      "main_c": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/main.c",
+      "runtime": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
+      "main_c": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/src/main.c",
       "defines": {
         "SCREEN_W": 28,
         "SCREEN_H": 18,

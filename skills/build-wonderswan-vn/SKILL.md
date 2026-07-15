@@ -7,7 +7,7 @@ description: Create, edit, convert, build, run, score, and visually polish Wonde
 
 ## Overview
 
-Use the upstream WSC VN Studio project format with the lab's repo-local,
+Use the upstream WSC VN Studio project format with the Story Forge's repo-local,
 polished `runtime-local/` to create original WonderSwan Color visual novels,
 convert `.wscvn.json` projects into generated C data, build `.wsc` ROMs with
 Wonderful Toolchain, and launch them in an emulator for testing.
@@ -57,9 +57,9 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
 8. Launch the resulting `.wsc` in Mesen or Mednafen. Verify that the emulator
    detected the WonderSwan module and that recorded and real checksums match
    when using Mednafen.
-9. For system health, prefer the lab doctor over ad hoc checks:
-   `doctor_wscvn_lab.py` for quick confidence, and
-   `doctor_wscvn_lab.py --build-games` before sharing game builds.
+9. For system health, prefer the Story Forge doctor over ad hoc checks:
+   `doctor_story_forge.py` for quick confidence, and
+   `doctor_story_forge.py --build-games` before sharing game builds.
 10. For `games/<slug>` builds, expect `game-readiness-report.json` to pass
    before compile; it is the portable starter-quality gate between raw assets
    and a ROM.
@@ -77,8 +77,8 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
   `sine`; the current runtime maps editor `noise` to square rather than true
   hardware noise.
 - Verify the runtime uses the WonderSwan's default ~75.472 Hz frame timing,
-  not a 60 Hz assumption. The lab patch under
-  `runtime-patches/visual-novel-creator-lab-runtime.patch` fixes tracker and
+  not a 60 Hz assumption. The Story Forge patch under
+  `runtime-patches/visual-novel-creator-story-forge-runtime.patch` fixes tracker and
   4 kHz PCM timing and prevents PCM text ticks from repeatedly stealing the
   score's channel 2 voice.
 - Change music at narrative pivots, not every node. Title, search, discovery,
@@ -130,7 +130,7 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
   read at 1x without redrawing the face, hair, clothing, prop, or silhouette.
   For alternate poses, use pose-specific mouth/eye coordinates and apply the
   same tested sprite offset in both production conversion and audition proof.
-  For lab game builders, use `scripts/wscvn_sprite_family.py` to enforce that
+  For Story Forge game builders, use `scripts/wscvn_sprite_family.py` to enforce that
   locked-master conversion instead of quantizing expression cells separately.
 - When validating a project JSON, pass both `--asset-root` and `--project` to
   the reusable graphics contract. It should catch missing references, wrong

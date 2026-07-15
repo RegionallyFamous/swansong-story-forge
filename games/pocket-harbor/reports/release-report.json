@@ -1,28 +1,28 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-11T01:44:08.810585+00:00",
+  "generated_at_utc": "2026-07-15T18:15:34.698851+00:00",
   "errors": [],
-  "release_id": "20260711T014408Z-c315831a2687",
-  "release_dir": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T014408Z-c315831a2687",
+  "release_id": "20260715T181534Z-67a57f57eb9c",
+  "release_dir": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260715T181534Z-67a57f57eb9c",
   "zip": {
-    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T014408Z-c315831a2687.zip",
-    "bytes": 3984411,
-    "sha256": "de3ba824499473ee2337858079d0b554a8630ad4ae89ee84e4a7aa53b1eee541"
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260715T181534Z-67a57f57eb9c.zip",
+    "bytes": 3984469,
+    "sha256": "bb933116c0dc64aa96bbfec60d3fd88bcafa8f08c0f8ce1afdb99173b077a79a"
   },
   "manifest": {
-    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T014408Z-c315831a2687/manifest.json",
-    "sha256": "e5382b8ef011660e55d9516d90b30182aab6b69ae1b06438a0551a2507472a7f",
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260715T181534Z-67a57f57eb9c/manifest.json",
+    "sha256": "04af1f4c849956ab610bdbbc18930aa32e76ea4f963c7beec50ea4b24eb3154a",
     "files": 31
   },
-  "rom_sha256": "c315831a2687c2315cf72cbbb6a053cbad6e2080e92bf863ab07a480314c1420",
+  "rom_sha256": "67a57f57eb9cd090d8fa07f71077b0eb4f640fcf9fb0a882bf4235133a4a2409",
   "audit": {
     "cmd": [
       "/opt/homebrew/opt/python@3.14/bin/python3.14",
-      "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py",
+      "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py",
       "pocket-harbor",
       "--no-write"
     ],
     "returncode": 0,
-    "output": "Game audit check: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/reports/game-audit-report.json\nGame audit passed"
+    "output": "Game audit check: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/game-audit-report.json\nGame audit passed"
   }
 }

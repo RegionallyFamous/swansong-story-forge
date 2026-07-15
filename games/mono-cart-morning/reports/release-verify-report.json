@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/releases/20260711T014401Z-fa2107c30b7a.zip",
-      "bytes": 297862,
-      "sha256": "432a5f567d7dcdc56e6f108ba43127b4ef462313b490563c39322e2bbd6c3c6e"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260715T181527Z-fa2107c30b7a.zip",
+      "bytes": 297876,
+      "sha256": "8e83294cffbefd4279a18ba15af1445503a089b93d40a0cb2776b145ee9cb1a4"
     },
     "entries": 32,
     "members": 32,
@@ -24,8 +24,8 @@
       "readme": {
         "member": "docs/README.md",
         "exists": true,
-        "bytes": 1713,
-        "sha256": "1b4962474364fbc73f591aeae79c16c382a7bd07b2a286324a9c1197b7f1bf73"
+        "bytes": 1749,
+        "sha256": "fe115a96838f8a73d63150610d59aa7ae28e6b9f9dce05ed708f53d6797600d2"
       },
       "asset_builder": {
         "member": "source/build_mono_cart_morning.py",
@@ -36,8 +36,8 @@
       "qa_report": {
         "member": "reports/mono-cart-morning-qa-report.json",
         "exists": true,
-        "bytes": 2811,
-        "sha256": "acbdc856b36b0eaadb9c403128504c7e25037eacb93f138a36921bb1dd305a79"
+        "bytes": 2823,
+        "sha256": "ed521a4b4baae5a123e65d958014466fae4df29f624cffb4523c93167ccc5a37"
       }
     },
     "runtime_inputs": {
@@ -99,7 +99,7 @@
       "duplicates": []
     },
     "current_workspace": {
-      "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning",
+      "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning",
       "checked": 31,
       "missing": [],
       "mismatches": [],
@@ -175,9 +175,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "3b0e09a21b03e31f3300a30c268470f54b7c57dfd31e54f3555791e5ebce5ba7",
+        "expected_sha256": "3325e79161e79f01c0ebb30b318657c3656c64d7efff10c832462851754de846",
         "exists": true,
-        "sha256": "3b0e09a21b03e31f3300a30c268470f54b7c57dfd31e54f3555791e5ebce5ba7"
+        "sha256": "3325e79161e79f01c0ebb30b318657c3656c64d7efff10c832462851754de846"
       },
       "packaged_source_count": 2,
       "backgrounds": {
@@ -270,7 +270,7 @@
       "present": true,
       "member": "reports/review-sheets-report.json",
       "project_file": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json",
         "bytes": 65337,
         "sha256": "16ec8a1916bfaa06c34b003080504a44911e8c926504bbd6f7a389754d26b770"
       },
@@ -301,7 +301,7 @@
         "end_lending"
       ],
       "font": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/src/font.h",
         "bytes": 5470,
         "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
         "member": "runtime/src/font.h",
@@ -309,7 +309,7 @@
         "packaged_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
       },
       "scene_preview_sheet": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/scene_preview_sheet.png",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/scene_preview_sheet.png",
         "bytes": 73301,
         "sha256": "0c5aa960588c27bebf588abd244d897540b2b1aa57423054e44f59aae7544cff",
         "member": "preview/scene_preview_sheet.png",
@@ -317,7 +317,7 @@
         "packaged_sha256": "0c5aa960588c27bebf588abd244d897540b2b1aa57423054e44f59aae7544cff"
       },
       "storyboard_sheet": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/assets/storyboard_sheet.png",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/storyboard_sheet.png",
         "bytes": 37033,
         "sha256": "ea2e400388911884e5dd82aa1f73920de948559ee44706db299418d3127f7ccf",
         "member": "preview/storyboard_sheet.png",
@@ -329,14 +329,14 @@
       "readiness": {
         "present": true,
         "member": "project/mono-cart-morning.wscvn.json",
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json",
         "bytes": 65337,
         "sha256": "16ec8a1916bfaa06c34b003080504a44911e8c926504bbd6f7a389754d26b770"
       },
       "audit": {
         "present": true,
         "member": "project/mono-cart-morning.wscvn.json",
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json",
         "bytes": 65337,
         "sha256": "16ec8a1916bfaa06c34b003080504a44911e8c926504bbd6f7a389754d26b770"
       }
@@ -344,7 +344,7 @@
     "audit_rom_binding": {
       "present": true,
       "member": "rom/mono-cart-morning.wsc",
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
       "bytes": 8388608,
       "sha256": "fa2107c30b7a9b8108a951e93aa5c5a9c21c22c5e9c331672cf7b71dc9e85ee3"
     },
@@ -352,14 +352,14 @@
       "project": {
         "present": true,
         "member": "project/mono-cart-morning.wscvn.json",
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json",
         "bytes": 65337,
         "sha256": "16ec8a1916bfaa06c34b003080504a44911e8c926504bbd6f7a389754d26b770"
       },
       "rom": {
         "present": true,
         "member": "rom/mono-cart-morning.wsc",
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "sha256": "fa2107c30b7a9b8108a951e93aa5c5a9c21c22c5e9c331672cf7b71dc9e85ee3",
         "md5": "0x55a822dd00996d52dd45db7dd0c442f0",
         "checksum": "0x100c"

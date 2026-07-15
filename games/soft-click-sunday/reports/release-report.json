@@ -1,28 +1,28 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-11T01:44:15.841498+00:00",
+  "generated_at_utc": "2026-07-15T18:15:41.682814+00:00",
   "errors": [],
-  "release_id": "20260711T014415Z-f249ea33762f",
-  "release_dir": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T014415Z-f249ea33762f",
+  "release_id": "20260715T181541Z-f249ea33762f",
+  "release_dir": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260715T181541Z-f249ea33762f",
   "zip": {
-    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T014415Z-f249ea33762f.zip",
-    "bytes": 4436222,
-    "sha256": "ddeeece304e0c0332e29ee7aa8f86edef0005b3a72e7af95af06910ee46e4474"
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260715T181541Z-f249ea33762f.zip",
+    "bytes": 4436232,
+    "sha256": "8c1fa42714aeb443a94c25353ed12e5aa17f0dfb899c4535302c7ada611fbb92"
   },
   "manifest": {
-    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/releases/20260711T014415Z-f249ea33762f/manifest.json",
-    "sha256": "50fbe7c1c705ddd8361d127f533e9fe4b62c17be2a583864477f7c90dde291b4",
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260715T181541Z-f249ea33762f/manifest.json",
+    "sha256": "a633d3801107c8cdf29d06839330847d55d3cbea5af56cc243645abb9de065a0",
     "files": 31
   },
   "rom_sha256": "f249ea33762f178a3bbca59b0fe302ffed23f96afd505473058fb13baaa3f7d3",
   "audit": {
     "cmd": [
       "/opt/homebrew/opt/python@3.14/bin/python3.14",
-      "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py",
+      "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py",
       "soft-click-sunday",
       "--no-write"
     ],
     "returncode": 0,
-    "output": "Game audit check: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/game-audit-report.json\nGame audit passed"
+    "output": "Game audit check: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/game-audit-report.json\nGame audit passed"
   }
 }

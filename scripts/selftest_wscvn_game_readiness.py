@@ -360,7 +360,7 @@ def make_fixture(
 
 def run_valid_case(readiness, tmpdir: Path) -> dict[str, Any]:
     lab, _paths = make_fixture(tmpdir / "valid")
-    rc, payload, report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, report = readiness.audit_readiness("sample-game", forge_root=lab)
     families = ((payload.get("facts") or {}).get("sprite_families") or {}).get("families") or []
     animation_metrics = families[0].get("talk_animation_change") if families else {}
     expected_metrics = {
@@ -387,7 +387,7 @@ def run_long_text_case(readiness, tmpdir: Path) -> dict[str, Any]:
     project = json.loads(paths["project"].read_text(encoding="utf-8"))
     project["nodes"][1]["dialogue"] = "x" * 101
     write_json(paths["project"], project)
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     return {
         "name": "long-text-fails",
         "passed": rc == 1 and any("101 chars" in error for error in payload.get("errors") or []),
@@ -400,7 +400,7 @@ def run_unsupported_title_char_case(readiness, tmpdir: Path) -> dict[str, Any]:
     project = json.loads(paths["project"].read_text(encoding="utf-8"))
     project["nodes"][0]["titleMain"] = "SAMPLE HEART ♥"
     write_json(paths["project"], project)
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     return {
         "name": "unsupported-title-char-fails",
         "passed": rc == 1 and any("unsupported character" in error for error in payload.get("errors") or []),
@@ -416,7 +416,7 @@ def run_choice_control_tag_case(readiness, tmpdir: Path) -> dict[str, Any]:
             node["prompt"] = "Pick{pause}a route."
             break
     write_json(paths["project"], project)
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     return {
         "name": "choice-control-tag-fails",
         "passed": rc == 1 and any("unsupported control tag" in error for error in payload.get("errors") or []),
@@ -432,7 +432,7 @@ def run_choice_prompt_too_long_case(readiness, tmpdir: Path) -> dict[str, Any]:
             node["prompt"] = "Which route should they choose?"
             break
     write_json(paths["project"], project)
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     return {
         "name": "choice-prompt-too-long-fails",
         "passed": rc == 1 and any("prompt is" in error for error in payload.get("errors") or []),
@@ -445,7 +445,7 @@ def run_dialogue_runtime_overflow_case(readiness, tmpdir: Path) -> dict[str, Any
     project = json.loads(paths["project"].read_text(encoding="utf-8"))
     project["nodes"][1]["dialogue"] = "abcdefghij " * 9
     write_json(paths["project"], project)
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     return {
         "name": "dialogue-runtime-overflow-fails",
         "passed": rc == 1 and any("wrapped lines" in error for error in payload.get("errors") or []),
@@ -480,7 +480,7 @@ def run_route_unreachable_ending_case(readiness, tmpdir: Path) -> dict[str, Any]
     project["nodes"].insert(-1, make_scene("scene_6", "end"))
     sync_qa_counts(paths, project)
     write_json(paths["project"], project)
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     return {
         "name": "route-unreachable-ending-fails",
         "passed": rc == 1 and any("not reachable by route simulation" in error for error in payload.get("errors") or []),
@@ -498,7 +498,7 @@ def run_never_visible_choice_case(readiness, tmpdir: Path) -> dict[str, Any]:
             break
     sync_qa_counts(paths, project)
     write_json(paths["project"], project)
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     return {
         "name": "never-visible-choice-fails",
         "passed": rc == 1 and any("never selectable by route simulation" in error for error in payload.get("errors") or []),
@@ -509,7 +509,7 @@ def run_never_visible_choice_case(readiness, tmpdir: Path) -> dict[str, Any]:
 def run_stale_asset_case(readiness, tmpdir: Path) -> dict[str, Any]:
     lab, paths = make_fixture(tmpdir / "stale-asset")
     write_sprite(paths["talk"], (187, 85, 85), mouth=True)
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     return {
         "name": "stale-asset-fails",
         "passed": rc == 1 and any("does not match local asset" in error for error in payload.get("errors") or []),
@@ -520,7 +520,7 @@ def run_stale_asset_case(readiness, tmpdir: Path) -> dict[str, Any]:
 def run_missing_background_source_case(readiness, tmpdir: Path) -> dict[str, Any]:
     lab, paths = make_fixture(tmpdir / "missing-background-source")
     paths["bg_source"].rename(paths["bg_source"].with_name("uncategorized_source.png"))
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     return {
         "name": "missing-background-source-fails",
         "passed": rc == 1 and any("No background source image" in error for error in payload.get("errors") or []),
@@ -531,7 +531,7 @@ def run_missing_background_source_case(readiness, tmpdir: Path) -> dict[str, Any
 def run_corrupt_source_png_case(readiness, tmpdir: Path) -> dict[str, Any]:
     lab, paths = make_fixture(tmpdir / "corrupt-source-png")
     paths["char_source"].write_bytes(b"not a png")
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     return {
         "name": "corrupt-source-png-fails",
         "passed": rc == 1 and any("Source image could not be opened" in error for error in payload.get("errors") or []),
@@ -542,7 +542,7 @@ def run_corrupt_source_png_case(readiness, tmpdir: Path) -> dict[str, Any]:
 def run_tiny_character_source_case(readiness, tmpdir: Path) -> dict[str, Any]:
     lab, paths = make_fixture(tmpdir / "tiny-character-source")
     write_sprite(paths["char_source"], (85, 153, 187), mouth=True)
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     return {
         "name": "tiny-character-source-fails",
         "passed": rc == 1 and any("Character source image is too small" in error for error in payload.get("errors") or []),
@@ -559,7 +559,7 @@ def run_identical_talk_frame_case(readiness, tmpdir: Path) -> dict[str, Any]:
             asset["dataUrl"] = data_url(paths["talk"])
             break
     write_json(paths["project"], project)
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     return {
         "name": "identical-talk-frame-fails",
         "passed": rc == 1
@@ -572,7 +572,7 @@ def run_whole_portrait_morph_case(readiness, tmpdir: Path) -> dict[str, Any]:
     lab, paths = make_fixture(tmpdir / "whole-portrait-morph")
     write_whole_portrait_morph(paths["talk"])
     update_character_data_url(paths["project"], "char_hero_talk", paths["talk"])
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     families = ((payload.get("facts") or {}).get("sprite_families") or {}).get("families") or []
     family = families[0] if families else {}
     metrics = family.get("talk_animation_change") or {}
@@ -611,7 +611,7 @@ def run_mismatched_sprite_family_case(readiness, tmpdir: Path) -> dict[str, Any]
         if node.get("type") == "scene" and node.get("char2Id"):
             node["char2Id"] = "char_other_talk"
     write_json(paths["project"], project)
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     return {
         "name": "mismatched-sprite-family-fails",
         "passed": rc == 1 and any("do not share one neutral/talk/blink family" in error for error in payload.get("errors") or []),
@@ -638,7 +638,7 @@ def run_soft_alpha_sprite_case(readiness, tmpdir: Path) -> dict[str, Any]:
     lab, paths = make_fixture(tmpdir / "soft-alpha-sprite")
     write_soft_alpha_sprite(paths["talk"])
     update_character_data_url(paths["project"], "char_hero_talk", paths["talk"])
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     return {
         "name": "soft-alpha-sprite-fails",
         "passed": rc == 1 and any("alpha must be binary" in error for error in payload.get("errors") or []),
@@ -651,7 +651,7 @@ def run_unsnapped_background_case(readiness, tmpdir: Path) -> dict[str, Any]:
     background = paths["root"] / "assets" / "backgrounds" / "room.png"
     write_background(background, (35, 68, 102))
     update_background_data_url(paths["project"], background)
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     return {
         "name": "unsnapped-background-fails",
         "passed": rc == 1 and any("RGB444-snapped" in error for error in payload.get("errors") or []),
@@ -663,7 +663,7 @@ def run_unsnapped_sprite_case(readiness, tmpdir: Path) -> dict[str, Any]:
     lab, paths = make_fixture(tmpdir / "unsnapped-sprite")
     write_sprite(paths["talk"], (86, 153, 187), mouth=True)
     update_character_data_url(paths["project"], "char_hero_talk", paths["talk"])
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     return {
         "name": "unsnapped-sprite-fails",
         "passed": rc == 1 and any("RGB444-snapped" in error for error in payload.get("errors") or []),
@@ -676,7 +676,7 @@ def run_bright_textbox_background_case(readiness, tmpdir: Path) -> dict[str, Any
         tmpdir / "bright-textbox-background",
         background_writer=write_bright_textbox_background,
     )
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     coverage = (payload.get("facts") or {}).get("background_readability") or {}
     backgrounds = coverage.get("backgrounds") or []
     return {
@@ -697,7 +697,7 @@ def run_noisy_textbox_background_case(readiness, tmpdir: Path) -> dict[str, Any]
         tmpdir / "noisy-textbox-background",
         background_writer=write_noisy_textbox_background,
     )
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     coverage = (payload.get("facts") or {}).get("background_readability") or {}
     backgrounds = coverage.get("backgrounds") or []
     return {
@@ -716,7 +716,7 @@ def run_noisy_textbox_background_case(readiness, tmpdir: Path) -> dict[str, Any]
 def run_tiny_contact_sheet_case(readiness, tmpdir: Path) -> dict[str, Any]:
     lab, paths = make_fixture(tmpdir / "tiny-contact-sheet")
     Image.new("RGB", (224, 144), (34, 34, 51)).save(paths["root"] / "assets" / "contact_sheet.png")
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     return {
         "name": "tiny-contact-sheet-fails",
         "passed": rc == 1 and any("Contact sheet is too small" in error for error in payload.get("errors") or []),
@@ -754,7 +754,7 @@ def run_blank_review_sheets_case(readiness, tmpdir: Path) -> dict[str, Any]:
     Image.new("RGB", (480, 320), (34, 34, 51)).save(paths["scene_sheet"])
     Image.new("RGB", (480, 160), (34, 34, 51)).save(paths["storyboard_sheet"])
     refresh_review_sheet_facts(paths)
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     return {
         "name": "blank-review-sheets-fail",
         "passed": rc == 1
@@ -769,7 +769,7 @@ def run_colorful_wrong_review_sheets_case(readiness, tmpdir: Path) -> dict[str, 
     write_review_sheet(paths["scene_sheet"], (480, 320))
     write_review_sheet(paths["storyboard_sheet"], (480, 160))
     refresh_review_sheet_facts(paths, refresh_cell_hashes=True)
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     return {
         "name": "colorful-wrong-review-sheets-fail",
         "passed": rc == 1
@@ -782,7 +782,7 @@ def run_colorful_wrong_review_sheets_case(readiness, tmpdir: Path) -> dict[str, 
 def run_missing_review_sheets_report_case(readiness, tmpdir: Path) -> dict[str, Any]:
     lab, paths = make_fixture(tmpdir / "missing-review-sheets-report")
     paths["review_report"].rename(paths["review_report"].with_name("review-sheets-report.missing"))
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     return {
         "name": "missing-review-sheets-report-fails",
         "passed": rc == 1 and any("Missing review sheets report" in error for error in payload.get("errors") or []),
@@ -793,7 +793,7 @@ def run_missing_review_sheets_report_case(readiness, tmpdir: Path) -> dict[str, 
 def run_stale_review_sheet_hash_case(readiness, tmpdir: Path) -> dict[str, Any]:
     lab, paths = make_fixture(tmpdir / "stale-review-sheet-hash")
     Image.new("RGB", (480, 320), (68, 17, 34)).save(paths["scene_sheet"])
-    rc, payload, _report = readiness.audit_readiness("sample-game", lab_root=lab)
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
     return {
         "name": "stale-review-sheet-hash-fails",
         "passed": rc == 1 and any("scene preview sheet sha256" in error for error in payload.get("errors") or []),

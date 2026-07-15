@@ -1,12 +1,12 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-11T01:44:15.629865+00:00",
+  "generated_at_utc": "2026-07-15T18:15:41.459465+00:00",
   "errors": [],
   "facts": {
     "slug": "soft-click-sunday",
-    "game_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday",
+    "game_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday",
     "project": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json",
       "bytes": 146050,
       "sha256": "08d9ab6055254285adbc390ab8f6489b48153200ec10e1617d076a0c4a55e59e"
     },
@@ -19,10 +19,10 @@
       "characters": 6,
       "sfx": 0
     },
-    "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local",
+    "runtime": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/runtime-local",
     "runtime_sync": {
-      "source": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
-      "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local",
+      "source": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
+      "runtime": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/runtime-local",
       "copied": [
         ".gitignore",
         "Makefile",
@@ -72,155 +72,155 @@
       "quarantined": [
         {
           "path": "src/game_data.h",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260711T014409895079Z/src/game_data.h",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/runtime-stale/20260715T181535760678Z/src/game_data.h",
           "kind": "file"
         },
         {
           "path": "src/game_data.c",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260711T014409895079Z/src/game_data.c",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/runtime-stale/20260715T181535760678Z/src/game_data.c",
           "kind": "file"
         },
         {
           "path": "soft-click-sunday.wsc",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260711T014409895079Z/soft-click-sunday.wsc",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/runtime-stale/20260715T181535760678Z/soft-click-sunday.wsc",
           "kind": "file"
         },
         {
           "path": "build/soft-click-sunday/src/main.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260711T014409895079Z/build/soft-click-sunday/src/main.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/runtime-stale/20260715T181535760678Z/build/soft-click-sunday/src/main.o",
           "kind": "file"
         },
         {
           "path": "build/soft-click-sunday/src/main.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260711T014409895079Z/build/soft-click-sunday/src/main.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/runtime-stale/20260715T181535760678Z/build/soft-click-sunday/src/main.d",
           "kind": "file"
         },
         {
           "path": "build/soft-click-sunday/src/game_data.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260711T014409895079Z/build/soft-click-sunday/src/game_data.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/runtime-stale/20260715T181535760678Z/build/soft-click-sunday/src/game_data.o",
           "kind": "file"
         },
         {
           "path": "build/soft-click-sunday/src/game_data.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260711T014409895079Z/build/soft-click-sunday/src/game_data.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/runtime-stale/20260715T181535760678Z/build/soft-click-sunday/src/game_data.d",
           "kind": "file"
         },
         {
           "path": "build/soft-click-sunday/soft-click-sunday_stage1.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260711T014409895079Z/build/soft-click-sunday/soft-click-sunday_stage1.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/runtime-stale/20260715T181535760678Z/build/soft-click-sunday/soft-click-sunday_stage1.elf",
           "kind": "file"
         },
         {
           "path": "build/soft-click-sunday/soft-click-sunday.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260711T014409895079Z/build/soft-click-sunday/soft-click-sunday.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/runtime-stale/20260715T181535760678Z/build/soft-click-sunday/soft-click-sunday.elf",
           "kind": "file"
         }
       ],
-      "quarantine_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/runtime-stale/20260711T014409895079Z"
+      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/runtime-stale/20260715T181535760678Z"
     },
-    "runtime_source": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
-    "asset_builder": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/build_soft_click_sunday.py",
+    "runtime_source": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
+    "asset_builder": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/build_soft_click_sunday.py",
     "name": "soft-click-sunday",
     "rom": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local/soft-click-sunday.wsc",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/runtime-local/soft-click-sunday.wsc",
       "bytes": 8388608,
       "sha256": "f249ea33762f178a3bbca59b0fe302ffed23f96afd505473058fb13baaa3f7d3"
     },
     "smoke_report": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/emulator-smoke-report.json",
-      "bytes": 1187,
-      "sha256": "0b4ca083d0435a66f8c0f89f88d0a61593296193dae069b4886714284786bdb6"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/emulator-smoke-report.json",
+      "bytes": 1190,
+      "sha256": "5b7c925e4d50a3f09e6b4a628977bda0bffe35dfc4e3231aa4c16b3633c841d9"
     },
     "readiness_report": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/game-readiness-report.json",
-      "bytes": 18875,
-      "sha256": "752e03a793b3fe1c1373cbaabc88ca79b0cb9a9016bafc8f4f15eb59f6d2c1b7"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/game-readiness-report.json",
+      "bytes": 18944,
+      "sha256": "bfe125882f1898ef9714b841821430d6cc8a2b2a454c2ce6969a1b3841fa81b4"
     },
     "graphics_contract_report": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/graphics-contract-report.json",
-      "bytes": 30324,
-      "sha256": "f4db161ecdb63a5e3bf49f76d642a99de1f681548819cf733055b00875ac95d6"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/graphics-contract-report.json",
+      "bytes": 30351,
+      "sha256": "b6c34c7eebd51582125cf31980fa0b253839001ecfd0f235c7d6099f842de17f"
     },
     "audit_report": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/game-audit-report.json",
-      "bytes": 2986,
-      "sha256": "a530c1e820f80b581804ed52d7fe5d06813b79f51a8af91a50b622d12b5bb3e8"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/game-audit-report.json",
+      "bytes": 3028,
+      "sha256": "5f724692548466bd5d170d741dfbf484c1a3d7bc71111949e0e25649c6e5b4db"
     },
     "commands": [
       {
         "name": "asset-builder",
         "cmd": [
           "/opt/homebrew/opt/python@3.14/bin/python3.14",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/build_soft_click_sunday.py"
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/build_soft_click_sunday.py"
         ],
-        "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday",
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday",
         "returncode": 0,
-        "output_tail": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/build_soft_click_sunday.py:131: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/build_soft_click_sunday.py:665: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/build_soft_click_sunday.py:666: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json\nWrote contact sheet: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/contact_sheet.png\nWrote QA report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/soft-click-sunday-qa-report.json"
+        "output_tail": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/build_soft_click_sunday.py:131: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/build_soft_click_sunday.py:665: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/build_soft_click_sunday.py:666: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json\nWrote contact sheet: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/assets/contact_sheet.png\nWrote QA report: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/soft-click-sunday-qa-report.json"
       },
       {
         "name": "review-sheets",
         "cmd": [
           "/opt/homebrew/opt/python@3.14/bin/python3.14",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/make_wscvn_game_review_sheets.py",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/make_wscvn_game_review_sheets.py",
           "soft-click-sunday",
           "--project",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json",
           "--asset-root",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/assets",
           "--report",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/review-sheets-report.json",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/review-sheets-report.json",
           "--font",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h"
+          "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/src/font.h"
         ],
-        "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday",
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday",
         "returncode": 0,
-        "output_tail": "Scene preview sheet: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/scene_preview_sheet.png\nStoryboard sheet: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets/storyboard_sheet.png\nReview sheets report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/review-sheets-report.json"
+        "output_tail": "Scene preview sheet: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/assets/scene_preview_sheet.png\nStoryboard sheet: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/assets/storyboard_sheet.png\nReview sheets report: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/review-sheets-report.json"
       },
       {
         "name": "readiness",
         "cmd": [
           "/opt/homebrew/opt/python@3.14/bin/python3.14",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_readiness.py",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py",
           "soft-click-sunday",
           "--project",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json",
           "--asset-root",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/assets",
           "--report",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/game-readiness-report.json"
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/game-readiness-report.json"
         ],
-        "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday",
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday",
         "returncode": 0,
-        "output_tail": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_readiness.py:206: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_readiness.py:207: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_readiness.py:209: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alpha_coverage = sum(1 for pixel in image.getdata() if pixel[3] > 0) / (image.width * image.height)\nGame readiness report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/game-readiness-report.json\n[i] Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.\nTechnical game readiness passed; aesthetic review remains separate"
+        "output_tail": "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:206: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:207: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\n/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:209: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alpha_coverage = sum(1 for pixel in image.getdata() if pixel[3] > 0) / (image.width * image.height)\nGame readiness report: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/game-readiness-report.json\n[i] Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.\nTechnical game readiness passed; aesthetic review remains separate"
       },
       {
         "name": "graphics-contract",
         "cmd": [
           "/opt/homebrew/opt/python@3.14/bin/python3.14",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_graphics_contract.py",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_graphics_contract.py",
           "--asset-root",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/assets",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/assets",
           "--project",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json",
           "--allow-missing-provenance",
           "--out",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/graphics-contract-report.json"
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/graphics-contract-report.json"
         ],
-        "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday",
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday",
         "returncode": 0,
-        "output_tail": "Graphics contract report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/graphics-contract-report.json\nGraphics contract passed"
+        "output_tail": "Graphics contract report: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/graphics-contract-report.json\nGraphics contract passed"
       },
       {
         "name": "convert",
         "cmd": [
           "make",
           "convert",
-          "JSON=/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json",
+          "JSON=/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json",
           "PY=/opt/homebrew/opt/python@3.14/bin/python3.14"
         ],
-        "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local",
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/convert_json.py \"/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json\" src/\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local/tools/convert_json.py:938: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  indexed = list(q.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Soft Click Sunday\" \u2014 22 nodes, 9 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root."
+        "output_tail": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/convert_json.py \"/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json\" src/\n/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/runtime-local/tools/convert_json.py:938: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  indexed = list(q.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Soft Click Sunday\" \u2014 22 nodes, 9 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root."
       },
       {
         "name": "clean",
@@ -229,7 +229,7 @@
           "clean",
           "NAME=soft-click-sunday"
         ],
-        "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local",
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/runtime-local",
         "returncode": 0,
         "output_tail": "rm -rf build/soft-click-sunday soft-click-sunday.wsc"
       },
@@ -239,45 +239,45 @@
           "make",
           "NAME=soft-click-sunday"
         ],
-        "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local",
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/soft-click-sunday/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/soft-click-sunday/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/soft-click-sunday/soft-click-sunday_stage1.elf build/soft-click-sunday/src/main.o build/soft-click-sunday/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o soft-click-sunday.wsc --output-elf build/soft-click-sunday/soft-click-sunday.elf build/soft-click-sunday/soft-click-sunday_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 10 20:44 soft-click-sunday.wsc"
+        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/soft-click-sunday/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/soft-click-sunday/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/soft-click-sunday/soft-click-sunday_stage1.elf build/soft-click-sunday/src/main.o build/soft-click-sunday/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o soft-click-sunday.wsc --output-elf build/soft-click-sunday/soft-click-sunday.elf build/soft-click-sunday/soft-click-sunday_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 15 13:15 soft-click-sunday.wsc"
       },
       {
         "name": "smoke",
         "cmd": [
           "/opt/homebrew/opt/python@3.14/bin/python3.14",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_wscvn_rom.py",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local/soft-click-sunday.wsc",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/smoke_wscvn_rom.py",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/runtime-local/soft-click-sunday.wsc",
           "--report",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/emulator-smoke-report.json"
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/emulator-smoke-report.json"
         ],
-        "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday",
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday",
         "returncode": 0,
-        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xa8be\nVisual verification not performed; no emulator screenshot proof was bound"
+        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xa8be\nVisual verification not performed; no emulator screenshot proof was bound"
       },
       {
         "name": "audit",
         "cmd": [
           "/opt/homebrew/opt/python@3.14/bin/python3.14",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py",
           "soft-click-sunday",
           "--project",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/projects/soft-click-sunday.wscvn.json",
           "--runtime",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/runtime-local",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/runtime-local",
           "--build-report",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/build-report.json",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/build-report.json",
           "--smoke-report",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/emulator-smoke-report.json",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/emulator-smoke-report.json",
           "--readiness-report",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/game-readiness-report.json",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/game-readiness-report.json",
           "--report",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/game-audit-report.json"
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/game-audit-report.json"
         ],
-        "cwd": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday",
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday",
         "returncode": 0,
-        "output_tail": "Game audit report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/soft-click-sunday/reports/game-audit-report.json\nGame audit passed"
+        "output_tail": "Game audit report: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/game-audit-report.json\nGame audit passed"
       }
     ]
   }

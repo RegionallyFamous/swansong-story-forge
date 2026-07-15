@@ -15,8 +15,8 @@
 
 - `python3 scripts/check_build_wonderswan_vn_skill.py --require-installed-match`
   passes after skill changes.
-- `python3 scripts/doctor_wscvn_lab.py --build-games` passes after workflow,
+- `python3 scripts/doctor_story_forge.py --build-games` passes after workflow,
   game, art, or release changes.
-- `python3 scripts/status_wscvn_lab.py --check-index CURRENT_RELEASES.md
+- `python3 scripts/status_story_forge.py --check-index CURRENT_RELEASES.md
   --no-write` passes after release evidence changes.
 - `git diff --check` passes.

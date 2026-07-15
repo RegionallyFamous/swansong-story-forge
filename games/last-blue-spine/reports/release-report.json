@@ -1,28 +1,28 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-11T01:43:55.239887+00:00",
+  "generated_at_utc": "2026-07-15T18:15:20.713153+00:00",
   "errors": [],
-  "release_id": "20260711T014355Z-22ffba49125c",
-  "release_dir": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T014355Z-22ffba49125c",
+  "release_id": "20260715T181520Z-22ffba49125c",
+  "release_dir": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260715T181520Z-22ffba49125c",
   "zip": {
-    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T014355Z-22ffba49125c.zip",
-    "bytes": 4472194,
-    "sha256": "b7d83537e8db298108c490a28b5bbb34417d227c45d8f867d6ce330963abcb52"
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260715T181520Z-22ffba49125c.zip",
+    "bytes": 4472213,
+    "sha256": "2b358a9b70deca353a320a056f0b151a227346e5cfca017641d79c7e93b79e05"
   },
   "manifest": {
-    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/releases/20260711T014355Z-22ffba49125c/manifest.json",
-    "sha256": "59a7b5658152e0470c101af9c73742638dbeca24a5a5107bba03a53ddb30d452",
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260715T181520Z-22ffba49125c/manifest.json",
+    "sha256": "7760b5a2a37ba05625aa2e1a16379182889df4cdb3d15e46729c41a6604b5e63",
     "files": 31
   },
   "rom_sha256": "22ffba49125c5883a12f6cf0e1ecf1ac0d4c8feabdaece8f8ef1226725c24c9d",
   "audit": {
     "cmd": [
       "/opt/homebrew/opt/python@3.14/bin/python3.14",
-      "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py",
+      "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py",
       "last-blue-spine",
       "--no-write"
     ],
     "returncode": 0,
-    "output": "Game audit check: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/last-blue-spine/reports/game-audit-report.json\nGame audit passed"
+    "output": "Game audit check: /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/game-audit-report.json\nGame audit passed"
   }
 }

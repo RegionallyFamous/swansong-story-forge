@@ -8,91 +8,91 @@ Use these paths and commands for Nick's current Mac setup.
 - WSC VN Creator checkout (editor, schema, and upstream comparison only):
   `/Users/nick/Documents/GitHub/Visual-Novel-Creator-for-Wonderswan`
 - Weirdo VN lab:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab`
+  `/Users/nick/Documents/GitHub/swansong-story-forge`
 - Polished runtime source and direct-build directory:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local`
 - Current graphics-first sample builder:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/build_swanlight_ledger.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/build_swanlight_ledger.py`
 - Current graphics-first sample project:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json`
 - Current graphics-first sample ROM:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/runtime-local/swanlight-ledger.wsc`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/runtime-local/swanlight-ledger.wsc`
 - Legacy asset-free proof project:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn.wscvn.json`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/projects/signal-before-dawn.wscvn.json`
 - Legacy asset-free proof ROM:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn.wsc`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/signal-before-dawn.wsc`
 - Current asset-backed slice project:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn-slice.wscvn.json`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/projects/signal-before-dawn-slice.wscvn.json`
 - Hardened slice build runner:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/build_signal_before_dawn_slice.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/build_signal_before_dawn_slice.py`
 - Hardened slice validator:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/validate_signal_before_dawn_slice.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/validate_signal_before_dawn_slice.py`
 - Reusable graphics contract checker:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_graphics_contract.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_graphics_contract.py`
 - Graphics contract guard selftest:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_graphics_contract.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_graphics_contract.py`
 - Reusable text/font contract checker:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_text_contract.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_text_contract.py`
 - Text/font contract guard selftest:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_text_contract.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_text_contract.py`
 - Reusable visual contract checker:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_visual_contract.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_visual_contract.py`
 - Visual contract guard selftest:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_visual_contract.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_visual_contract.py`
 - Reusable starter light-novel readiness checker:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_light_novel_readiness.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_light_novel_readiness.py`
 - Light-novel readiness guard selftest:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_light_novel_readiness.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_light_novel_readiness.py`
 - Sprite art-direction note:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/docs/sprite-art-direction.md`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/docs/sprite-art-direction.md`
 - Reusable sprite workflow:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/docs/reusable-wonderswan-sprite-workflow.md`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/docs/reusable-wonderswan-sprite-workflow.md`
 - Sprite audition tool:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/audition_wscvn_sprite_sheet.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/audition_wscvn_sprite_sheet.py`
 - Sprite audition approval tool:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/approve_wscvn_sprite_audition.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/approve_wscvn_sprite_audition.py`
 - Locked-master sprite-family helper:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/wscvn_sprite_family.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/wscvn_sprite_family.py`
 - Locked-master sprite-family selftest:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_sprite_family.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_sprite_family.py`
 - Sprite audition guard selftest:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_sprite_audition.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_sprite_audition.py`
 - Sprite approval guard selftest:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_sprite_approval.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_sprite_approval.py`
 - Skill mirror checker:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_build_wonderswan_vn_skill.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_build_wonderswan_vn_skill.py`
 - Skill mirror guard selftest:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_build_wonderswan_vn_skill.py`
-- Whole-lab doctor:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/doctor_wscvn_lab.py`
-- Read-only lab status reporter:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/status_wscvn_lab.py`
-- Lab status reporter guard selftest:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_wscvn_lab_status.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_build_wonderswan_vn_skill.py`
+- Whole-Story-Forge doctor:
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/doctor_story_forge.py`
+- Read-only Story Forge status reporter:
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/status_story_forge.py`
+- Story Forge status reporter guard selftest:
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_story_forge_status.py`
 - Cross-console text research note:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/docs/cross-console-text-tooling-research.md`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/docs/cross-console-text-tooling-research.md`
 - Hardened slice ship gate:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/ship_signal_before_dawn_slice.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/ship_signal_before_dawn_slice.py`
 - Signal ship gate ordering guard selftest:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_signal_ship_gate.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_signal_ship_gate.py`
 - Generic game build runner:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/build_wscvn_game.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/build_wscvn_game.py`
 - Generic game ship runner:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/ship_wscvn_game.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/ship_wscvn_game.py`
 - Generic game review-sheet generator:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/make_wscvn_game_review_sheets.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/make_wscvn_game_review_sheets.py`
 - Hardened ROM smoke tester:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_signal_before_dawn_rom.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/smoke_signal_before_dawn_rom.py`
 - Generic ROM smoke tester for any WSC VN:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_wscvn_rom.py`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/smoke_wscvn_rom.py`
 - Mednafen CLI:
   `/opt/homebrew/bin/mednafen`
 - Mesen app:
   `/Applications/Mesen.app`
 - Runtime audio timing patch:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-patches/visual-novel-creator-lab-runtime.patch`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/runtime-patches/visual-novel-creator-story-forge-runtime.patch`
 - Runtime timing rationale:
-  `/Users/nick/Documents/GitHub/wonderswan-vn-lab/docs/runtime-audio-timing.md`
+  `/Users/nick/Documents/GitHub/swansong-story-forge/docs/runtime-audio-timing.md`
 
 ## Verify Toolchain
 
@@ -161,7 +161,7 @@ git clone https://github.com/maskofsin/Visual-Novel-Creator-for-Wonderswan.git \
 ```
 
 Use that checkout for the browser editor, starter schema, and upstream
-comparison. Do not convert, build, package, or release there. The lab's
+comparison. Do not convert, build, package, or release there. The Story Forge's
 repo-local `runtime-local/` contains the polished runtime and is the build
 source of truth; never replace or bypass it with an unrelated upstream runtime.
 
@@ -177,7 +177,7 @@ For the current `Signal Before Dawn` asset-backed slice, prefer the hardened
 one-command pipeline:
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/build_signal_before_dawn_slice.py
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/build_signal_before_dawn_slice.py
 ```
 
 This regenerates assets/project JSON, validates source art/assets/project
@@ -189,44 +189,44 @@ smoke-tests the ROM in Mednafen with an isolated temporary config and dummy SDL
 drivers, and writes:
 
 ```text
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/qa-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/contact_sheet.png
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/expression_audition_sheet.png
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/scene_preview_sheet.png
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/storyboard_sheet.png
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/font-proof-sheet.png
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/text-preview-sheet.png
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/graphics-contract-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/text-contract-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-contract.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-contract-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-review-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/light-novel-readiness-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/polish-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/asset-provenance.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/source-tree-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/source-tree-guard-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/graphics-contract-guard-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/text-contract-guard-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-contract-guard-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/light-novel-readiness-guard-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/sprite-approval-guard-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/skill-mirror-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/skill-mirror-guard-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/signal-ship-gate-guard-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/audit-guard-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-smoke-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/build-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/repro-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-verify-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/qa-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/contact_sheet.png
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/expression_audition_sheet.png
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/scene_preview_sheet.png
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/storyboard_sheet.png
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/font-proof-sheet.png
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/text-preview-sheet.png
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/graphics-contract-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/text-contract-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/visual-contract.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/visual-contract-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/visual-review-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/light-novel-readiness-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/polish-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/asset-provenance.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/source-tree-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/source-tree-guard-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/graphics-contract-guard-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/text-contract-guard-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/visual-contract-guard-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/light-novel-readiness-guard-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/sprite-approval-guard-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/skill-mirror-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/skill-mirror-guard-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/signal-ship-gate-guard-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/audit-guard-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/emulator-smoke-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/build-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/repro-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/release-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/release-verify-report.json
 ```
 
 For the public-release layer, keep the final ROM fixed and generate the
 packaging and human-review evidence separately:
 
 ```bash
-cd /Users/nick/Documents/GitHub/wonderswan-vn-lab
+cd /Users/nick/Documents/GitHub/swansong-story-forge
 python3 scripts/make_signal_before_dawn_release_art.py
 python3 scripts/make_signal_before_dawn_native_review.py
 python3 scripts/playtest_signal_before_dawn_routes.py
@@ -247,7 +247,7 @@ For new games, prefer the generic smoke helper so each game writes its own
 report instead of overwriting the Signal slice evidence:
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/smoke_wscvn_rom.py \
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/smoke_wscvn_rom.py \
   /path/to/game.wsc \
   --report /path/to/game/reports/emulator-smoke-report.json
 ```
@@ -256,10 +256,10 @@ For complete `games/<slug>` projects, prefer the generic builder instead of
 manual runtime copying:
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/build_wscvn_game.py soft-click-sunday
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/build_wscvn_game.py soft-click-sunday
 ```
 
-Its runtime source defaults to the lab's `runtime-local/`. Keep that default
+Its runtime source defaults to the Story Forge's `runtime-local/`. Keep that default
 for builds and releases; do not pass an external checkout through
 `--runtime-source`. The builder's game-local mirror is disposable build state,
 while the repo-local polished runtime is the authoritative template.
@@ -268,9 +268,9 @@ After visually reviewing a real emulator PNG/JPEG, bind it without pretending
 the smoke helper reviewed the pixels:
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/build_wscvn_game.py \
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/build_wscvn_game.py \
   swanlight-ledger \
-  --screenshot /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/emulator-title-screen.png
+  --screenshot /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/emulator-title-screen.png
 ```
 
 The proven `Swanlight Ledger` graphics pattern is one independently composed
@@ -279,8 +279,8 @@ pose, one quantization pass per 96x128 master, and mechanical mouth/eye edits
 for talk/blink. Its contact sheet and runtime-faithful scene sheet are:
 
 ```text
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/contact_sheet.png
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/scene_preview_sheet.png
+/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/contact_sheet.png
+/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/scene_preview_sheet.png
 ```
 
 The second polish pass proved the story-rhythm pattern too: give each search
@@ -323,7 +323,7 @@ builder, plus needed source PNGs, into temporary game roots and requires each
 regenerated project JSON plus all asset PNGs to hash identically across two
 runs.
 
-The lab keeps only lightweight game source wrappers visible to normal git
+The Story Forge keeps only lightweight game source wrappers visible to normal git
 review: `games/<slug>/README.md` and `games/<slug>/build_<slug>.py`. Generated
 game payloads stay ignored under `assets/`, `projects/`, `reports/`,
 `releases/`, and `runtime-local/`, but release verification binds those ignored
@@ -343,7 +343,7 @@ entrypoint.
 The readiness report is:
 
 ```text
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/<slug>/reports/game-readiness-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/games/<slug>/reports/game-readiness-report.json
 ```
 
 It checks story reachability, route simulation through choices/flags/branches,
@@ -365,16 +365,16 @@ Use it as the portable "is this enough of a tiny VN?" gate for new games.
 Package and verify a game release after the builder passes:
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_wscvn_game.py \
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/package_wscvn_game.py \
   soft-click-sunday
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py \
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/verify_wscvn_game_release.py \
   soft-click-sunday
 ```
 
 For the normal shareable path, prefer the one-command game ship runner:
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/ship_wscvn_game.py \
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/ship_wscvn_game.py \
   soft-click-sunday
 ```
 
@@ -382,7 +382,7 @@ It rebuilds the game, packages the fresh release, verifies the zip against the
 current game tree, and writes:
 
 ```text
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/<slug>/reports/ship-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/games/<slug>/reports/ship-report.json
 ```
 
 When repeated proof runs have produced many ignored release zips, use the
@@ -390,12 +390,12 @@ non-destructive release inventory instead of guessing which archive is current
 or deleting old files:
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/audit_wscvn_releases.py
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/audit_wscvn_releases.py
 ```
 
 It checks that each current `release-report.json` points at the latest zip by
 name, that `release-verify-report.json` verifies the same zip, and that current
-Signal/game releases still match the live lab or `games/<slug>` tree. It also
+Signal/game releases still match the live Story Forge or `games/<slug>` tree. It also
 requires Signal and game `ship-report.json` files to bind the current release
 zip path, actual zip bytes/hash, and verified zip hash. For game releases, it
 requires the current release verifier to carry readiness asset evidence and the
@@ -453,7 +453,7 @@ Use `--archive-only` only when inspecting an old zip that is not expected to
 match the current workspace anymore:
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py \
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/verify_wscvn_game_release.py \
   soft-click-sunday \
   /path/to/old-release.zip \
   --archive-only
@@ -462,41 +462,41 @@ python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game
 It writes:
 
 ```text
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/<slug>/reports/release-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/<slug>/reports/release-verify-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/games/<slug>/reports/release-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/games/<slug>/reports/release-verify-report.json
 ```
 
 Use the read-only game audit when checking evidence without rewriting the game
 audit report:
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py \
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py \
   soft-click-sunday \
   --no-write
 ```
 
-Use the lab doctor when you want one current answer about the whole VN system:
+Use the Story Forge doctor when you want one current answer about the whole VN system:
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/doctor_wscvn_lab.py
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/doctor_story_forge.py
 ```
 
 It checks the Wonderful/Mednafen/Pillow environment, reusable guard scripts,
 the installed `build-wonderswan-vn` skill against the workspace mirror, the
 Signal vertical-slice doctor, every discovered `games/<slug>` project, and the
 release-inventory guard/audit that proves the current archives still carry
-visual evidence. It also runs the live read-only lab status check, so doctor
+visual evidence. It also runs the live read-only Story Forge status check, so doctor
 fails when the fast "what can ship right now?" answer would fail.
 
-Use the read-only lab status reporter when you want a fast "what can I ship
+Use the read-only Story Forge status reporter when you want a fast "what can I ship
 right now?" answer without rebuilding:
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/status_wscvn_lab.py \
-  --report /private/tmp/wscvn-lab-status-report.json
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/status_story_forge.py \
+  --report /private/tmp/story-forge-status-report.json
 ```
 
-Add `--index /Users/nick/Documents/GitHub/wonderswan-vn-lab/CURRENT_RELEASES.md`
+Add `--index /Users/nick/Documents/GitHub/swansong-story-forge/CURRENT_RELEASES.md`
 when you want a human-facing Markdown ship index with current ROMs, release
 zips, checksums, contact sheets, scene preview sheets, storyboard sheets, and
 visual-evidence proof lines. Each game entry also shows the live asset drift
@@ -514,14 +514,14 @@ live runtime/review/source asset hashes, source-art evidence including live
 source PNG existence/hash/openability/size, release-verify readiness-asset
 evidence, the release-summary
 visual-evidence contract, sprite-family acting deltas, and Mednafen checksum
-evidence. It does not build, package, delete archives, or write into the lab
-tree by default. The lab doctor refreshes `CURRENT_RELEASES.md` through this
+evidence. It does not build, package, delete archives, or write into the Story Forge
+tree by default. The Story Forge doctor refreshes `CURRENT_RELEASES.md` through this
 status step.
 
 Before sharing game builds, use the stronger mode:
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/doctor_wscvn_lab.py \
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/doctor_story_forge.py \
   --build-games
 ```
 
@@ -531,16 +531,16 @@ game gets a fresh ROM, package, release verification, and
 or verify an older release. `--deep` includes the same all-game ship behavior
 plus deeper Signal checks.
 
-The lab doctor writes:
+The Story Forge doctor writes:
 
 ```text
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/lab-doctor-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/story-forge-doctor-report.json
 ```
 
 Before calling a slice good enough to package, run:
 
 ```bash
-cd /Users/nick/Documents/GitHub/wonderswan-vn-lab
+cd /Users/nick/Documents/GitHub/swansong-story-forge
 PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/check_wscvn_graphics_contract.py \
   --asset-root assets/signal-before-dawn-slice \
   --project projects/signal-before-dawn-slice.wscvn.json
@@ -567,15 +567,15 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/ship_signal_before_dawn_slice.py
 The ship gate runs `selftest_signal_ship_gate.py` before packaging to prove the
 release order: prepackage Signal checks, source-tree guard, package,
 release-verify, release guard selftest, release-aware Signal doctor, then
-lab-wide build-games/status gates. This prevents the lab doctor/status step
+Story Forge-wide build-games/status gates. This prevents the Story Forge doctor/status step
 from failing on a stale Signal zip before the ship gate has had a chance to
-refresh it. The ship gate also runs `doctor_wscvn_lab.py --build-games` into
-`lab-doctor-build-games-report.json`, so the broad release gate proves every
+refresh it. The ship gate also runs `doctor_story_forge.py --build-games` into
+`story-forge-doctor-build-games-report.json`, so the broad release gate proves every
 discovered `games/<slug>` project can rebuild, package, and verify a fresh
 current-tree release.
 Signal ship reports also record the release zip path, byte size, and SHA-256
 under `facts.release_zip`, `facts.release_zip_sha256`, `facts.actual_zip`,
-`facts.verified_zip`, and `facts.verified_zip_sha256`. The lab status guard
+`facts.verified_zip`, and `facts.verified_zip_sha256`. The Story Forge status guard
 checks those fields against the current Signal release and verifier reports,
 matching the game ship-report evidence contract.
 
@@ -668,30 +668,30 @@ kinetic light novels can pass.
 The active workspace skill update lives at:
 
 ```text
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/skills/build-wonderswan-vn
+/Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn
 ```
 
 Validate it without modifying the installed skill:
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_build_wonderswan_vn_skill.py
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/selftest_build_wonderswan_vn_skill.py
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_build_wonderswan_vn_skill.py
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_build_wonderswan_vn_skill.py
 ```
 
 The report is written to:
 
 ```text
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/skill-mirror-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/skill-mirror-guard-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/skill-mirror-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/skill-mirror-guard-report.json
 ```
 
 Install it manually when the sandbox allows writing to `$HOME`:
 
 ```bash
 mkdir -p "$HOME/.codex/skills/build-wonderswan-vn"
-cp -R /Users/nick/Documents/GitHub/wonderswan-vn-lab/skills/build-wonderswan-vn/. \
+cp -R /Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn/. \
   "$HOME/.codex/skills/build-wonderswan-vn/"
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_build_wonderswan_vn_skill.py \
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_build_wonderswan_vn_skill.py \
   --require-installed-match
 ```
 
@@ -717,10 +717,10 @@ issue.
 Use a real path, not the placeholder `/path/to/...`.
 
 ```bash
-cd /Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local
+cd /Users/nick/Documents/GitHub/swansong-story-forge/runtime-local
 source /opt/wonderful/bin/wf-env
 
-make convert JSON=/Users/nick/Documents/GitHub/wonderswan-vn-lab/projects/signal-before-dawn.wscvn.json PY=$(which python3)
+make convert JSON=/Users/nick/Documents/GitHub/swansong-story-forge/projects/signal-before-dawn.wscvn.json PY=$(which python3)
 make NAME=signal-before-dawn
 ```
 
@@ -740,21 +740,21 @@ Try Mesen first for a normal app window:
 
 ```bash
 open -a /Applications/Mesen.app \
-  /Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn.wsc
+  /Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/signal-before-dawn.wsc
 ```
 
 If Mesen launches but does not visibly open the ROM, use Mednafen:
 
 ```bash
 /opt/homebrew/bin/mednafen \
-  /Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn.wsc
+  /Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/signal-before-dawn.wsc
 ```
 
 Mednafen should report `Using module: wswan(WonderSwan)`, the ROM size, and
 matching recorded/real checksums. Keep the foreground exec session alive while
 the user is testing. Press `F1` in Mednafen for help and `Esc` to quit.
 
-For a clean framebuffer proof from the compiled ROM, use the lab's headless
+For a clean framebuffer proof from the compiled ROM, use the Story Forge's headless
 Mesen script. It avoids capturing desktop chrome and works around macOS
 Documents-folder prompts:
 

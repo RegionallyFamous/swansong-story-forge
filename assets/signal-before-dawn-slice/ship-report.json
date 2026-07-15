@@ -1,53 +1,53 @@
 {
   "ok": true,
   "schema_version": 1,
-  "generated_at_utc": "2026-07-11T01:46:57.611141+00:00",
+  "generated_at_utc": "2026-07-15T18:13:23.705667+00:00",
   "errors": [],
   "commands": [
     {
       "name": "source-tree-check",
       "cmd": [
         "/opt/homebrew/opt/python@3.14/bin/python3.14",
-        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_signal_before_dawn_tree.py"
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_signal_before_dawn_tree.py"
       ],
       "returncode": 0,
-      "output_tail": "Source tree report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/source-tree-report.json\nSource tree check passed"
+      "output_tail": "Source tree report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/source-tree-report.json\nSource tree check passed"
     },
     {
       "name": "skill-mirror-check",
       "cmd": [
         "/opt/homebrew/opt/python@3.14/bin/python3.14",
-        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_build_wonderswan_vn_skill.py"
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_build_wonderswan_vn_skill.py"
       ],
       "returncode": 0,
-      "output_tail": "Skill mirror report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/skill-mirror-report.json\nSkill mirror check passed"
+      "output_tail": "Skill mirror report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/skill-mirror-report.json\nSkill mirror check passed"
     },
     {
       "name": "verify-release",
       "cmd": [
         "/opt/homebrew/opt/python@3.14/bin/python3.14",
-        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_release_signal_before_dawn_slice.py"
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/verify_release_signal_before_dawn_slice.py"
       ],
       "returncode": 0,
-      "output_tail": "Release verify report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-verify-report.json\nRelease verification passed"
+      "output_tail": "Release verify report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/release-verify-report.json\nRelease verification passed"
     },
     {
       "name": "release-inventory",
       "cmd": [
         "/opt/homebrew/opt/python@3.14/bin/python3.14",
-        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/audit_wscvn_releases.py"
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/audit_wscvn_releases.py"
       ],
       "returncode": 0,
-      "output_tail": "Release inventory report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-inventory-report.json\nRelease inventory passed"
+      "output_tail": "Release inventory report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/release-inventory-report.json\nRelease inventory passed"
     },
     {
       "name": "doctor-release",
       "cmd": [
         "/opt/homebrew/opt/python@3.14/bin/python3.14",
-        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/doctor_signal_before_dawn_slice.py"
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/doctor_signal_before_dawn_slice.py"
       ],
       "returncode": 0,
-      "output_tail": "Doctor report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/doctor-report.json\nDoctor passed"
+      "output_tail": "Doctor report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/doctor-report.json\nDoctor passed"
     },
     {
       "name": "git-diff-check",
@@ -62,7 +62,7 @@
   ],
   "reports": {
     "qa-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/qa-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/qa-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -70,7 +70,7 @@
       "build_mode": null
     },
     "emulator-smoke-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-smoke-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/emulator-smoke-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -78,7 +78,7 @@
       "build_mode": null
     },
     "emulator-audio-proof-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-audio-proof-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/emulator-audio-proof-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -86,7 +86,7 @@
       "build_mode": null
     },
     "soundtrack-preview-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/soundtrack-preview-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/soundtrack-preview-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -94,7 +94,7 @@
       "build_mode": null
     },
     "build-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/build-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/build-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -102,7 +102,7 @@
       "build_mode": "full"
     },
     "game-audit-guard-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/game-audit-guard-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/game-audit-guard-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -110,7 +110,7 @@
       "build_mode": null
     },
     "game-builder-guard-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/game-builder-guard-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/game-builder-guard-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -118,7 +118,7 @@
       "build_mode": null
     },
     "game-readiness-guard-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/game-readiness-guard-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/game-readiness-guard-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -126,7 +126,7 @@
       "build_mode": null
     },
     "game-release-guard-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/game-release-guard-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/game-release-guard-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -134,7 +134,7 @@
       "build_mode": null
     },
     "game-ship-guard-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/game-ship-guard-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/game-ship-guard-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -142,7 +142,7 @@
       "build_mode": null
     },
     "system-audit-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/system-audit-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/system-audit-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -150,7 +150,7 @@
       "build_mode": "full"
     },
     "audit-guard-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/audit-guard-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/audit-guard-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -158,7 +158,7 @@
       "build_mode": null
     },
     "graphics-contract-guard-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/graphics-contract-guard-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/graphics-contract-guard-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -166,7 +166,7 @@
       "build_mode": null
     },
     "graphics-contract-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/graphics-contract-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/graphics-contract-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -174,7 +174,7 @@
       "build_mode": null
     },
     "visual-contract-guard-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-contract-guard-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/visual-contract-guard-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -182,7 +182,7 @@
       "build_mode": null
     },
     "visual-contract-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-contract-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/visual-contract-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -190,7 +190,7 @@
       "build_mode": null
     },
     "text-contract-guard-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/text-contract-guard-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/text-contract-guard-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -198,7 +198,7 @@
       "build_mode": null
     },
     "text-contract-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/text-contract-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/text-contract-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -206,7 +206,7 @@
       "build_mode": null
     },
     "visual-review-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-review-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/visual-review-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -214,7 +214,7 @@
       "build_mode": null
     },
     "visual-review-guard-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/visual-review-guard-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/visual-review-guard-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -222,7 +222,7 @@
       "build_mode": null
     },
     "light-novel-readiness-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/light-novel-readiness-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/light-novel-readiness-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -230,7 +230,7 @@
       "build_mode": null
     },
     "light-novel-readiness-guard-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/light-novel-readiness-guard-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/light-novel-readiness-guard-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -238,7 +238,7 @@
       "build_mode": null
     },
     "polish-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/polish-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/polish-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -246,7 +246,7 @@
       "build_mode": null
     },
     "asset-provenance.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/asset-provenance.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/asset-provenance.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -254,7 +254,7 @@
       "build_mode": null
     },
     "source-tree-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/source-tree-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/source-tree-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -262,7 +262,7 @@
       "build_mode": null
     },
     "source-tree-guard-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/source-tree-guard-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/source-tree-guard-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -270,7 +270,7 @@
       "build_mode": null
     },
     "sprite-approval-guard-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/sprite-approval-guard-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/sprite-approval-guard-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -278,7 +278,7 @@
       "build_mode": null
     },
     "sprite-family-guard-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/sprite-family-guard-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/sprite-family-guard-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -286,7 +286,7 @@
       "build_mode": null
     },
     "skill-mirror-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/skill-mirror-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/skill-mirror-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -294,7 +294,7 @@
       "build_mode": null
     },
     "skill-mirror-guard-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/skill-mirror-guard-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/skill-mirror-guard-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -302,7 +302,7 @@
       "build_mode": null
     },
     "repro-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/repro-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/repro-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -310,7 +310,7 @@
       "build_mode": null
     },
     "doctor-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/doctor-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/doctor-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -318,7 +318,7 @@
       "build_mode": null
     },
     "release-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/release-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -326,7 +326,7 @@
       "build_mode": null
     },
     "release-inventory-guard-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-inventory-guard-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/release-inventory-guard-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -334,7 +334,7 @@
       "build_mode": null
     },
     "release-inventory-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-inventory-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/release-inventory-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -342,7 +342,7 @@
       "build_mode": null
     },
     "release-verify-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/release-verify-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/release-verify-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -350,7 +350,7 @@
       "build_mode": null
     },
     "rom-smoke-guard-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/rom-smoke-guard-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/rom-smoke-guard-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -358,7 +358,7 @@
       "build_mode": null
     },
     "signal-ship-gate-guard-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/signal-ship-gate-guard-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/signal-ship-gate-guard-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -366,23 +366,23 @@
       "build_mode": null
     },
     "guard-selftest-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/guard-selftest-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/guard-selftest-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
       "warnings": 0,
       "build_mode": null
     },
-    "lab-doctor-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/lab-doctor-report.json",
+    "story-forge-doctor-report.json": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/story-forge-doctor-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
-      "warnings": 0,
+      "warnings": 1,
       "build_mode": null
     },
-    "lab-doctor-build-games-report.json": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/lab-doctor-build-games-report.json",
+    "story-forge-doctor-build-games-report.json": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/story-forge-doctor-build-games-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,
@@ -390,21 +390,21 @@
       "build_mode": null
     }
   },
-  "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
-  "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260711T014533Z-773bc348619b.zip",
+  "runtime": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
+  "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260715T180512Z-e4f99c8abbe9.zip",
   "facts": {
-    "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
+    "runtime": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
     "build_mode": "full",
-    "release_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260711T014533Z-773bc348619b.zip",
-    "release_zip_sha256": "3ef9cf10825177af1f9452674580f2c568c90f5655bde250f680cf96ae1b5dec",
+    "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260715T180512Z-e4f99c8abbe9.zip",
+    "release_zip_sha256": "35e03420549b7a1a8f789249bf7294c95ec12937246e1cc84841ea5bbc6aab3f",
     "actual_zip": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260711T014533Z-773bc348619b.zip",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260715T180512Z-e4f99c8abbe9.zip",
       "exists": true,
-      "bytes": 52292783,
-      "sha256": "3ef9cf10825177af1f9452674580f2c568c90f5655bde250f680cf96ae1b5dec"
+      "bytes": 52274998,
+      "sha256": "35e03420549b7a1a8f789249bf7294c95ec12937246e1cc84841ea5bbc6aab3f"
     },
-    "verified_zip": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/releases/signal-before-dawn-slice/20260711T014533Z-773bc348619b.zip",
-    "verified_zip_sha256": "3ef9cf10825177af1f9452674580f2c568c90f5655bde250f680cf96ae1b5dec",
+    "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260715T180512Z-e4f99c8abbe9.zip",
+    "verified_zip_sha256": "35e03420549b7a1a8f789249bf7294c95ec12937246e1cc84841ea5bbc6aab3f",
     "build_games": true,
     "game_count": 8
   }

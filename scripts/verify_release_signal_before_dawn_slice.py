@@ -92,7 +92,7 @@ REQUIRED_MEMBERS = {
     "docs/reusable-wonderswan-sprite-workflow.md",
     "docs/cross-console-text-tooling-research.md",
     "docs/runtime-audio-timing.md",
-    "runtime-patches/visual-novel-creator-lab-runtime.patch",
+    "runtime-patches/visual-novel-creator-story-forge-runtime.patch",
     "skill/build-wonderswan-vn/SKILL.md",
     "skill/build-wonderswan-vn/agents/openai.yaml",
     "skill/build-wonderswan-vn/references/graphics-quality.md",
@@ -1140,7 +1140,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         "--no-current-check",
         action="store_true",
         help=(
-            "Verify only the zip internals, without comparing it to the current lab files. "
+            "Verify only the zip internals, without comparing it to the current Story Forge files. "
             "Defaults the report to /private/tmp so historical zip checks do not stale the live release report."
         ),
     )

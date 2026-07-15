@@ -1,29 +1,29 @@
 {
   "ok": true,
   "schema_version": 1,
-  "generated_at_utc": "2026-07-11T01:37:38.386228+00:00",
+  "generated_at_utc": "2026-07-15T18:01:29.545082+00:00",
   "errors": [],
   "manifest": {
-    "absolute_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/playthrough-manifest.json",
+    "absolute_path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/playthrough-manifest.json",
     "bytes": 20497,
-    "sha256": "8c7817d253c68cccc7e41e3693593dd634f7cde94a1ed9530cd72afff71f989f",
+    "sha256": "c36f281705c68700111b6c0c7fb3a7cffb4c943f46ef3793111865ade477d8af",
     "path": "assets/signal-before-dawn-slice/playthrough-manifest.json"
   },
   "runtime": {
     "final_rom": {
-      "absolute_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn-slice.wsc",
+      "absolute_path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/signal-before-dawn-slice.wsc",
       "bytes": 8388608,
-      "sha256": "773bc348619b760b6b782fb524191b35e2673a30465a9c3d2da3f38cd8fa7154",
+      "sha256": "e4f99c8abbe9f58fcd5a95b2b6e2f7ee5053e897a5564286b8eb5d7186997716",
       "path": "runtime-local/signal-before-dawn-slice.wsc"
     },
     "temporary_execution_rom": {
-      "absolute_path": "/private/tmp/signal-before-dawn-playtest-ezam8525/signal-before-dawn-slice.wsc",
+      "absolute_path": "/private/tmp/signal-before-dawn-playtest-c_gfz1j2/signal-before-dawn-slice.wsc",
       "bytes": 8388608,
-      "sha256": "773bc348619b760b6b782fb524191b35e2673a30465a9c3d2da3f38cd8fa7154",
-      "path": "/private/tmp/signal-before-dawn-playtest-ezam8525/signal-before-dawn-slice.wsc"
+      "sha256": "e4f99c8abbe9f58fcd5a95b2b6e2f7ee5053e897a5564286b8eb5d7186997716",
+      "path": "/private/tmp/signal-before-dawn-playtest-c_gfz1j2/signal-before-dawn-slice.wsc"
     },
     "capture_lua": {
-      "absolute_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/mesen_capture_wscvn.lua",
+      "absolute_path": "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/mesen_capture_wscvn.lua",
       "bytes": 2277,
       "sha256": "677f1205ea07f77cedb6868692f7ec508ed3254ba3c4aa3ae7a41341ea158460",
       "path": "scripts/mesen_capture_wscvn.lua"
@@ -148,13 +148,13 @@
         "command": [
           "/Applications/Mesen.app/Contents/MacOS/Mesen",
           "--testRunner",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/mesen_capture_wscvn.lua",
-          "/private/tmp/signal-before-dawn-playtest-ezam8525/signal-before-dawn-slice.wsc",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/mesen_capture_wscvn.lua",
+          "/private/tmp/signal-before-dawn-playtest-c_gfz1j2/signal-before-dawn-slice.wsc",
           "--debug.scriptWindow.allowIoOsAccess=true",
           "--timeout=10"
         ],
         "environment": {
-          "WSCVN_SCREENSHOT": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-ending-signal.png",
+          "WSCVN_SCREENSHOT": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/emulator-ending-signal.png",
           "WSCVN_CAPTURE_FRAME": "2800",
           "WSCVN_PRESS_DURATION": "2",
           "WSCVN_PRESS_A_FRAMES": "60,320,620,920,1000,1320,1420,1760,1840,2140,2420",
@@ -162,13 +162,13 @@
         },
         "returncode": 0,
         "timed_out": false,
-        "duration_seconds": 2.706186,
+        "duration_seconds": 2.665016,
         "stdout": "[WS] Uninitialized memory read: $01FC8\n",
         "stderr": ""
       },
       "screenshot_freshly_written": true,
       "screenshot": {
-        "absolute_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-ending-signal.png",
+        "absolute_path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/emulator-ending-signal.png",
         "bytes": 9408,
         "sha256": "f7646db5683dc217e0aa85243e05259a5e3a6720efaef865bbd38daf74d19145",
         "path": "assets/signal-before-dawn-slice/emulator-ending-signal.png",
@@ -327,26 +327,26 @@
         "command": [
           "/Applications/Mesen.app/Contents/MacOS/Mesen",
           "--testRunner",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/mesen_capture_wscvn.lua",
-          "/private/tmp/signal-before-dawn-playtest-ezam8525/signal-before-dawn-slice.wsc",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/mesen_capture_wscvn.lua",
+          "/private/tmp/signal-before-dawn-playtest-c_gfz1j2/signal-before-dawn-slice.wsc",
           "--debug.scriptWindow.allowIoOsAccess=true",
           "--timeout=10"
         ],
         "environment": {
-          "WSCVN_SCREENSHOT": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-ending-together.png",
+          "WSCVN_SCREENSHOT": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/emulator-ending-together.png",
           "WSCVN_CAPTURE_FRAME": "3300",
           "WSCVN_PRESS_DURATION": "2",
           "WSCVN_PRESS_A_FRAMES": "60,320,620,920,1000,1320,1420,1760,1860,2100,2340,2420,2700,2940"
         },
         "returncode": 0,
         "timed_out": false,
-        "duration_seconds": 3.198647,
+        "duration_seconds": 3.186777,
         "stdout": "[WS] Uninitialized memory read: $01FC8\n",
         "stderr": ""
       },
       "screenshot_freshly_written": true,
       "screenshot": {
-        "absolute_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-ending-together.png",
+        "absolute_path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/emulator-ending-together.png",
         "bytes": 8283,
         "sha256": "6a47e913ba050d993705513be94193282ef896369a530d3d86e53e6dbdb1eeda",
         "path": "assets/signal-before-dawn-slice/emulator-ending-together.png",
@@ -502,13 +502,13 @@
         "command": [
           "/Applications/Mesen.app/Contents/MacOS/Mesen",
           "--testRunner",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/mesen_capture_wscvn.lua",
-          "/private/tmp/signal-before-dawn-playtest-ezam8525/signal-before-dawn-slice.wsc",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/mesen_capture_wscvn.lua",
+          "/private/tmp/signal-before-dawn-playtest-c_gfz1j2/signal-before-dawn-slice.wsc",
           "--debug.scriptWindow.allowIoOsAccess=true",
           "--timeout=10"
         ],
         "environment": {
-          "WSCVN_SCREENSHOT": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-ending-hatch.png",
+          "WSCVN_SCREENSHOT": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/emulator-ending-hatch.png",
           "WSCVN_CAPTURE_FRAME": "2800",
           "WSCVN_PRESS_DURATION": "2",
           "WSCVN_PRESS_A_FRAMES": "60,320,620,920,1000,1320,1420,1760,1840,2140,2420",
@@ -516,13 +516,13 @@
         },
         "returncode": 0,
         "timed_out": false,
-        "duration_seconds": 2.64197,
+        "duration_seconds": 2.653031,
         "stdout": "[WS] Uninitialized memory read: $01FC8\n",
         "stderr": ""
       },
       "screenshot_freshly_written": true,
       "screenshot": {
-        "absolute_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-ending-hatch.png",
+        "absolute_path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/emulator-ending-hatch.png",
         "bytes": 13040,
         "sha256": "f2d74297a443ce4783760d8c7bc9ec8df5d27b3cbab1675492e6ff6ebdd08202",
         "path": "assets/signal-before-dawn-slice/emulator-ending-hatch.png",
@@ -682,13 +682,13 @@
         "command": [
           "/Applications/Mesen.app/Contents/MacOS/Mesen",
           "--testRunner",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/mesen_capture_wscvn.lua",
-          "/private/tmp/signal-before-dawn-playtest-ezam8525/signal-before-dawn-slice.wsc",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/mesen_capture_wscvn.lua",
+          "/private/tmp/signal-before-dawn-playtest-c_gfz1j2/signal-before-dawn-slice.wsc",
           "--debug.scriptWindow.allowIoOsAccess=true",
           "--timeout=10"
         ],
         "environment": {
-          "WSCVN_SCREENSHOT": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-ending-reply.png",
+          "WSCVN_SCREENSHOT": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/emulator-ending-reply.png",
           "WSCVN_CAPTURE_FRAME": "2800",
           "WSCVN_PRESS_DURATION": "2",
           "WSCVN_PRESS_A_FRAMES": "60,320,620,920,1000,1320,1420,1760,1840,2140,2420",
@@ -696,13 +696,13 @@
         },
         "returncode": 0,
         "timed_out": false,
-        "duration_seconds": 2.637532,
+        "duration_seconds": 2.640178,
         "stdout": "[WS] Uninitialized memory read: $01FC8\n",
         "stderr": ""
       },
       "screenshot_freshly_written": true,
       "screenshot": {
-        "absolute_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-ending-reply.png",
+        "absolute_path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/emulator-ending-reply.png",
         "bytes": 9425,
         "sha256": "2664a9f519c8c8469558d4a46a502b96b33532a6268c68b20f8888e01b6b821f",
         "path": "assets/signal-before-dawn-slice/emulator-ending-reply.png",
@@ -859,13 +859,13 @@
         "command": [
           "/Applications/Mesen.app/Contents/MacOS/Mesen",
           "--testRunner",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/mesen_capture_wscvn.lua",
-          "/private/tmp/signal-before-dawn-playtest-ezam8525/signal-before-dawn-slice.wsc",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/mesen_capture_wscvn.lua",
+          "/private/tmp/signal-before-dawn-playtest-c_gfz1j2/signal-before-dawn-slice.wsc",
           "--debug.scriptWindow.allowIoOsAccess=true",
           "--timeout=10"
         ],
         "environment": {
-          "WSCVN_SCREENSHOT": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-ending-sunrise.png",
+          "WSCVN_SCREENSHOT": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/emulator-ending-sunrise.png",
           "WSCVN_CAPTURE_FRAME": "2600",
           "WSCVN_PRESS_DURATION": "2",
           "WSCVN_PRESS_A_FRAMES": "60,320,620,920,1010,1320,1420,1760,2140",
@@ -873,13 +873,13 @@
         },
         "returncode": 0,
         "timed_out": false,
-        "duration_seconds": 2.423807,
+        "duration_seconds": 2.427135,
         "stdout": "[WS] Uninitialized memory read: $01FC8\n",
         "stderr": ""
       },
       "screenshot_freshly_written": true,
       "screenshot": {
-        "absolute_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-ending-sunrise.png",
+        "absolute_path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/emulator-ending-sunrise.png",
         "bytes": 7823,
         "sha256": "7cba964cad3e0ec4d2b40a13e2e239baa04ccc4e3ed2fd03da5c7130442ab149",
         "path": "assets/signal-before-dawn-slice/emulator-ending-sunrise.png",
@@ -1040,13 +1040,13 @@
       "command": [
         "/Applications/Mesen.app/Contents/MacOS/Mesen",
         "--testRunner",
-        "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/mesen_capture_wscvn.lua",
-        "/private/tmp/signal-before-dawn-playtest-ezam8525/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.wsc",
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/mesen_capture_wscvn.lua",
+        "/private/tmp/signal-before-dawn-playtest-c_gfz1j2/signal-before-dawn-save-load-signal-before-dawn-playtest-c_gfz1j2.wsc",
         "--debug.scriptWindow.allowIoOsAccess=true",
         "--timeout=10"
       ],
       "environment": {
-        "WSCVN_SCREENSHOT": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-save-load.png",
+        "WSCVN_SCREENSHOT": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/emulator-save-load.png",
         "WSCVN_CAPTURE_FRAME": "1000",
         "WSCVN_PRESS_DURATION": "2",
         "WSCVN_PRESS_A_FRAMES": "60,350,390,650,720",
@@ -1055,38 +1055,38 @@
       },
       "returncode": 0,
       "timed_out": false,
-      "duration_seconds": 1.158981,
+      "duration_seconds": 1.069921,
       "stdout": "[WS] Uninitialized memory read: $01FC8\n",
       "stderr": ""
     },
     "execution_rom": {
-      "absolute_path": "/private/tmp/signal-before-dawn-playtest-ezam8525/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.wsc",
+      "absolute_path": "/private/tmp/signal-before-dawn-playtest-c_gfz1j2/signal-before-dawn-save-load-signal-before-dawn-playtest-c_gfz1j2.wsc",
       "bytes": 8388608,
-      "sha256": "773bc348619b760b6b782fb524191b35e2673a30465a9c3d2da3f38cd8fa7154",
-      "path": "/private/tmp/signal-before-dawn-playtest-ezam8525/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.wsc"
+      "sha256": "e4f99c8abbe9f58fcd5a95b2b6e2f7ee5053e897a5564286b8eb5d7186997716",
+      "path": "/private/tmp/signal-before-dawn-playtest-c_gfz1j2/signal-before-dawn-save-load-signal-before-dawn-playtest-c_gfz1j2.wsc"
     },
     "sram_session": {
       "isolation_method": "fresh randomized execution-ROM basename",
-      "rom_basename": "signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.wsc",
+      "rom_basename": "signal-before-dawn-save-load-signal-before-dawn-playtest-c_gfz1j2.wsc",
       "preexisting_scratch_paths": [],
       "scratch_artifacts_recorded_before_cleanup": {
         "save_ram": {
-          "absolute_path": "/Users/nick/Library/Application Support/MesenCE/Saves/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.sav",
+          "absolute_path": "/Users/nick/Library/Application Support/MesenCE/Saves/signal-before-dawn-save-load-signal-before-dawn-playtest-c_gfz1j2.sav",
           "bytes": 262144,
           "sha256": "0b6e4662cf8e3ee198d80885e00140f0945c379d2298c9925070c0f11d2f51b0",
-          "path": "/Users/nick/Library/Application Support/MesenCE/Saves/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.sav"
+          "path": "/Users/nick/Library/Application Support/MesenCE/Saves/signal-before-dawn-save-load-signal-before-dawn-playtest-c_gfz1j2.sav"
         },
         "internal_eeprom": {
-          "absolute_path": "/Users/nick/Library/Application Support/MesenCE/Saves/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.ieeprom",
+          "absolute_path": "/Users/nick/Library/Application Support/MesenCE/Saves/signal-before-dawn-save-load-signal-before-dawn-playtest-c_gfz1j2.ieeprom",
           "bytes": 2048,
           "sha256": "2bda73dcf0c49b411e1bca22bac56eaa0d3114120b9d1d26240e46885d253fbf",
-          "path": "/Users/nick/Library/Application Support/MesenCE/Saves/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.ieeprom"
+          "path": "/Users/nick/Library/Application Support/MesenCE/Saves/signal-before-dawn-save-load-signal-before-dawn-playtest-c_gfz1j2.ieeprom"
         },
         "debugger_code_data_log": {
-          "absolute_path": "/Users/nick/Library/Application Support/MesenCE/Debugger/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.cdl",
+          "absolute_path": "/Users/nick/Library/Application Support/MesenCE/Debugger/signal-before-dawn-save-load-signal-before-dawn-playtest-c_gfz1j2.cdl",
           "bytes": 8388617,
-          "sha256": "34ef0e56df814c261a800fb7bb43e2973194ac6cff281552214e12f74fb999c3",
-          "path": "/Users/nick/Library/Application Support/MesenCE/Debugger/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.cdl"
+          "sha256": "43733d367e1dfa09dfee2518dba83c3a8208b57e448623c2803f3dea34d76fa3",
+          "path": "/Users/nick/Library/Application Support/MesenCE/Debugger/signal-before-dawn-save-load-signal-before-dawn-playtest-c_gfz1j2.cdl"
         }
       },
       "slot_1_evidence": {
@@ -1112,16 +1112,16 @@
         "method": "move-to-temporary-run-directory",
         "moved_paths": [
           {
-            "source": "/Users/nick/Library/Application Support/MesenCE/Saves/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.sav",
-            "destination": "/private/tmp/signal-before-dawn-playtest-ezam8525/mesen-scratch-quarantine/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.sav"
+            "source": "/Users/nick/Library/Application Support/MesenCE/Saves/signal-before-dawn-save-load-signal-before-dawn-playtest-c_gfz1j2.sav",
+            "destination": "/private/tmp/signal-before-dawn-playtest-c_gfz1j2/mesen-scratch-quarantine/signal-before-dawn-save-load-signal-before-dawn-playtest-c_gfz1j2.sav"
           },
           {
-            "source": "/Users/nick/Library/Application Support/MesenCE/Saves/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.ieeprom",
-            "destination": "/private/tmp/signal-before-dawn-playtest-ezam8525/mesen-scratch-quarantine/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.ieeprom"
+            "source": "/Users/nick/Library/Application Support/MesenCE/Saves/signal-before-dawn-save-load-signal-before-dawn-playtest-c_gfz1j2.ieeprom",
+            "destination": "/private/tmp/signal-before-dawn-playtest-c_gfz1j2/mesen-scratch-quarantine/signal-before-dawn-save-load-signal-before-dawn-playtest-c_gfz1j2.ieeprom"
           },
           {
-            "source": "/Users/nick/Library/Application Support/MesenCE/Debugger/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.cdl",
-            "destination": "/private/tmp/signal-before-dawn-playtest-ezam8525/mesen-scratch-quarantine/signal-before-dawn-save-load-signal-before-dawn-playtest-ezam8525.cdl"
+            "source": "/Users/nick/Library/Application Support/MesenCE/Debugger/signal-before-dawn-save-load-signal-before-dawn-playtest-c_gfz1j2.cdl",
+            "destination": "/private/tmp/signal-before-dawn-playtest-c_gfz1j2/mesen-scratch-quarantine/signal-before-dawn-save-load-signal-before-dawn-playtest-c_gfz1j2.cdl"
           }
         ],
         "errors": [],
@@ -1131,7 +1131,7 @@
     },
     "screenshot_freshly_written": true,
     "screenshot": {
-      "absolute_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/emulator-save-load.png",
+      "absolute_path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/emulator-save-load.png",
       "bytes": 11552,
       "sha256": "fe8bda49df42699ebb2bdb854077a672c515bea08c0e6f407d68464bcccec91b",
       "path": "assets/signal-before-dawn-slice/emulator-save-load.png",

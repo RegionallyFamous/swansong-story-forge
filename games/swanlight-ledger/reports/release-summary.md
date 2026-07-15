@@ -2,9 +2,9 @@
 
 - Slug: `swanlight-ledger`
 - ROM: `swanlight-ledger.wsc`
-- ROM SHA-256: `eb09f3ee11b84817c9d0bd956b9ee1e8ee576acd37650cfc170919fccba14797`
+- ROM SHA-256: `a52d99bb16e8cc3a0eb5f49d0663400bc862307cf7c32a1ba4127abef554d17a`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0xcd6c` / `0xcd6c`
+- Recorded/real checksum: `0xa52d` / `0xa52d`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
 

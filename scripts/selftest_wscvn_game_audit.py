@@ -218,7 +218,7 @@ def audit_sha(path: Path) -> str:
 
 def run_valid_case(audit, tmpdir: Path) -> dict[str, Any]:
     lab, paths = make_fixture(tmpdir / "valid")
-    rc, payload, report = audit.audit_game("sample-game", lab_root=lab)
+    rc, payload, report = audit.audit_game("sample-game", forge_root=lab)
     facts = payload.get("facts") or {}
     return {
         "name": "valid-game-audit",
@@ -235,7 +235,7 @@ def run_valid_case(audit, tmpdir: Path) -> dict[str, Any]:
 
 def run_header_drift_case(audit, tmpdir: Path) -> dict[str, Any]:
     lab, _paths = make_fixture(tmpdir / "header-drift", header_nodes=3)
-    rc, payload, _report = audit.audit_game("sample-game", lab_root=lab)
+    rc, payload, _report = audit.audit_game("sample-game", forge_root=lab)
     return {
         "name": "header-count-drift",
         "passed": rc == 1 and any("NUM_NODES" in error for error in payload.get("errors") or []),
@@ -245,7 +245,7 @@ def run_header_drift_case(audit, tmpdir: Path) -> dict[str, Any]:
 
 def run_smoke_rom_drift_case(audit, tmpdir: Path) -> dict[str, Any]:
     lab, _paths = make_fixture(tmpdir / "smoke-drift", smoke_rom="/tmp/wrong.wsc")
-    rc, payload, _report = audit.audit_game("sample-game", lab_root=lab)
+    rc, payload, _report = audit.audit_game("sample-game", forge_root=lab)
     return {
         "name": "smoke-rom-drift",
         "passed": rc == 1 and any("Smoke report ROM path" in error for error in payload.get("errors") or []),
@@ -258,7 +258,7 @@ def run_no_write_case(audit, tmpdir: Path) -> dict[str, Any]:
     report = paths["root"] / "reports" / "read-only-audit-report.json"
     rc, payload, returned_report = audit.audit_game(
         "sample-game",
-        lab_root=lab,
+        forge_root=lab,
         report=report,
         write_report=False,
     )

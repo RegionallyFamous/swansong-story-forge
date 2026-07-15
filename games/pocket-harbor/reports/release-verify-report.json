@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/releases/20260711T014408Z-c315831a2687.zip",
-      "bytes": 3984411,
-      "sha256": "de3ba824499473ee2337858079d0b554a8630ad4ae89ee84e4a7aa53b1eee541"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260715T181534Z-67a57f57eb9c.zip",
+      "bytes": 3984469,
+      "sha256": "bb933116c0dc64aa96bbfec60d3fd88bcafa8f08c0f8ce1afdb99173b077a79a"
     },
     "entries": 32,
     "members": 32,
@@ -24,20 +24,20 @@
       "readme": {
         "member": "docs/README.md",
         "exists": true,
-        "bytes": 657,
-        "sha256": "67b0980819071b7999fb1c1a621104acf94357fcde5ab3f841afe5da30b781ed"
+        "bytes": 665,
+        "sha256": "0d6f72fc84841e6b3046c59a18b2fefec1cc14ecbc48c6d0da403fe65d09a65e"
       },
       "asset_builder": {
         "member": "source/build_pocket_harbor.py",
         "exists": true,
-        "bytes": 28182,
-        "sha256": "366ff37cd335c412494a3338c6ffbd1df09e2fb686eafb827be67385deb1d67c"
+        "bytes": 28190,
+        "sha256": "4e39d5c684f1ec4b6e8088cab69689e4fd5051fe5991d1de4e50245f2eaf93e3"
       },
       "qa_report": {
         "member": "reports/pocket-harbor-qa-report.json",
         "exists": true,
-        "bytes": 2568,
-        "sha256": "0101edcb37eb190f5282ea37d36f8861c698073291a10bd513f64e324e1e7a7b"
+        "bytes": 2574,
+        "sha256": "cbed4adcaed03100ac85af6a7d1dc08f998db04696dfd244b3ff0056cb9a9449"
       }
     },
     "runtime_inputs": {
@@ -99,7 +99,7 @@
       "duplicates": []
     },
     "current_workspace": {
-      "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor",
+      "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor",
       "checked": 31,
       "missing": [],
       "mismatches": [],
@@ -175,9 +175,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "904d7f600846aef1238695f874cec762b09ab4b27c3c002762db80b171ce66ee",
+        "expected_sha256": "b16608762fed72eb1fece105aa432ee4cd4ac442cb7fadf378d36c4a64741490",
         "exists": true,
-        "sha256": "904d7f600846aef1238695f874cec762b09ab4b27c3c002762db80b171ce66ee"
+        "sha256": "b16608762fed72eb1fece105aa432ee4cd4ac442cb7fadf378d36c4a64741490"
       },
       "packaged_source_count": 2,
       "backgrounds": {
@@ -257,22 +257,22 @@
     },
     "project": {
       "member": "project/pocket-harbor.wscvn.json",
-      "bytes": 144836,
-      "sha256": "030317635dd49c0ca6aa191cd4a099eabff50f5015593cb4ea86a2c3b5817603"
+      "bytes": 144844,
+      "sha256": "05e2b8ecc054d7ed15ae7e2e1f5c071f235ee687fc5bdec1e27d4a7f85f277a3"
     },
     "rom": {
       "member": "rom/pocket-harbor.wsc",
       "bytes": 8388608,
-      "sha256": "c315831a2687c2315cf72cbbb6a053cbad6e2080e92bf863ab07a480314c1420",
-      "md5": "0xd61e706c3c5f81a3a0aa605fa141618b"
+      "sha256": "67a57f57eb9cd090d8fa07f71077b0eb4f640fcf9fb0a882bf4235133a4a2409",
+      "md5": "0xed62b82c22713b8acd1a5da2aacb1888"
     },
     "review_sheets_report": {
       "present": true,
       "member": "reports/review-sheets-report.json",
       "project_file": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/projects/pocket-harbor.wscvn.json",
-        "bytes": 144836,
-        "sha256": "030317635dd49c0ca6aa191cd4a099eabff50f5015593cb4ea86a2c3b5817603"
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/projects/pocket-harbor.wscvn.json",
+        "bytes": 144844,
+        "sha256": "05e2b8ecc054d7ed15ae7e2e1f5c071f235ee687fc5bdec1e27d4a7f85f277a3"
       },
       "nodes_rendered": 23,
       "preview_node_ids": [
@@ -301,7 +301,7 @@
         "end_market_runner"
       ],
       "font": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/src/font.h",
         "bytes": 5470,
         "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
         "member": "runtime/src/font.h",
@@ -309,7 +309,7 @@
         "packaged_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
       },
       "scene_preview_sheet": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/scene_preview_sheet.png",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/assets/scene_preview_sheet.png",
         "bytes": 212669,
         "sha256": "ce562c64a549a28a96310e763a1f612221502a83d337a94265c8145bc0d71847",
         "member": "preview/scene_preview_sheet.png",
@@ -317,7 +317,7 @@
         "packaged_sha256": "ce562c64a549a28a96310e763a1f612221502a83d337a94265c8145bc0d71847"
       },
       "storyboard_sheet": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/assets/storyboard_sheet.png",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/assets/storyboard_sheet.png",
         "bytes": 71068,
         "sha256": "97a1aa799795de02fb2305d4a4569e5f731e4cd4dc86341fcaa7ca4bfadd72c3",
         "member": "preview/storyboard_sheet.png",
@@ -329,40 +329,40 @@
       "readiness": {
         "present": true,
         "member": "project/pocket-harbor.wscvn.json",
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/projects/pocket-harbor.wscvn.json",
-        "bytes": 144836,
-        "sha256": "030317635dd49c0ca6aa191cd4a099eabff50f5015593cb4ea86a2c3b5817603"
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/projects/pocket-harbor.wscvn.json",
+        "bytes": 144844,
+        "sha256": "05e2b8ecc054d7ed15ae7e2e1f5c071f235ee687fc5bdec1e27d4a7f85f277a3"
       },
       "audit": {
         "present": true,
         "member": "project/pocket-harbor.wscvn.json",
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/projects/pocket-harbor.wscvn.json",
-        "bytes": 144836,
-        "sha256": "030317635dd49c0ca6aa191cd4a099eabff50f5015593cb4ea86a2c3b5817603"
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/projects/pocket-harbor.wscvn.json",
+        "bytes": 144844,
+        "sha256": "05e2b8ecc054d7ed15ae7e2e1f5c071f235ee687fc5bdec1e27d4a7f85f277a3"
       }
     },
     "audit_rom_binding": {
       "present": true,
       "member": "rom/pocket-harbor.wsc",
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/runtime-local/pocket-harbor.wsc",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local/pocket-harbor.wsc",
       "bytes": 8388608,
-      "sha256": "c315831a2687c2315cf72cbbb6a053cbad6e2080e92bf863ab07a480314c1420"
+      "sha256": "67a57f57eb9cd090d8fa07f71077b0eb4f640fcf9fb0a882bf4235133a4a2409"
     },
     "manifest_artifacts": {
       "project": {
         "present": true,
         "member": "project/pocket-harbor.wscvn.json",
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/projects/pocket-harbor.wscvn.json",
-        "bytes": 144836,
-        "sha256": "030317635dd49c0ca6aa191cd4a099eabff50f5015593cb4ea86a2c3b5817603"
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/projects/pocket-harbor.wscvn.json",
+        "bytes": 144844,
+        "sha256": "05e2b8ecc054d7ed15ae7e2e1f5c071f235ee687fc5bdec1e27d4a7f85f277a3"
       },
       "rom": {
         "present": true,
         "member": "rom/pocket-harbor.wsc",
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/pocket-harbor/runtime-local/pocket-harbor.wsc",
-        "sha256": "c315831a2687c2315cf72cbbb6a053cbad6e2080e92bf863ab07a480314c1420",
-        "md5": "0xd61e706c3c5f81a3a0aa605fa141618b",
-        "checksum": "0x4968"
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local/pocket-harbor.wsc",
+        "sha256": "67a57f57eb9cd090d8fa07f71077b0eb4f640fcf9fb0a882bf4235133a4a2409",
+        "md5": "0xed62b82c22713b8acd1a5da2aacb1888",
+        "checksum": "0x431a"
       }
     },
     "release_summary": {

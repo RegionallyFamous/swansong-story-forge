@@ -15,7 +15,7 @@ ASSET_ROOT = ROOT / "assets" / "signal-before-dawn-slice"
 REPORT = ASSET_ROOT / "game-release-guard-report.json"
 VERIFY_SCRIPT = ROOT / "scripts" / "verify_wscvn_game_release.py"
 PACKAGE_SCRIPT = ROOT / "scripts" / "package_wscvn_game.py"
-DOCTOR_SCRIPT = ROOT / "scripts" / "doctor_wscvn_lab.py"
+DOCTOR_SCRIPT = ROOT / "scripts" / "doctor_story_forge.py"
 RUNTIME_INPUT_DATA = {
     "runtime/src/main.c": b"runtime-main-c\n",
     "runtime/src/game_types.h": b"runtime-game-types\n",
@@ -47,7 +47,7 @@ def load_package():
 def load_doctor():
     spec = importlib.util.spec_from_file_location("lab_doctor", DOCTOR_SCRIPT)
     if spec is None or spec.loader is None:
-        raise RuntimeError(f"Could not load lab doctor: {DOCTOR_SCRIPT}")
+        raise RuntimeError(f"Could not load Story Forge doctor: {DOCTOR_SCRIPT}")
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
@@ -598,8 +598,8 @@ def run_doctor_release_policy_case(doctor) -> dict[str, Any]:
         "build-package-succeeded-verify": doctor.should_verify_game_release(True, False, True) is True,
         "normal-runs-release-inventory": doctor.should_run_release_inventory(False) is True,
         "skip-games-skips-release-inventory": doctor.should_run_release_inventory(True) is False,
-        "normal-runs-lab-status": doctor.should_run_lab_status(False) is True,
-        "skip-games-skips-lab-status": doctor.should_run_lab_status(True) is False,
+        "normal-runs-forge-status": doctor.should_run_forge_status(False) is True,
+        "skip-games-skips-forge-status": doctor.should_run_forge_status(True) is False,
     }
     return {
         "name": "doctor-build-mode-packages-every-game",

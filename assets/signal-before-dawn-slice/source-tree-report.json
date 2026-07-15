@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-11T01:45:41.008727+00:00",
+  "generated_at_utc": "2026-07-15T18:13:41.129484+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
@@ -29,16 +29,16 @@
         "lines": 16
       },
       "AGENTS.md": {
-        "bytes": 1082,
+        "bytes": 1086,
         "lines": 22
       },
       "CURRENT_RELEASES.md": {
-        "bytes": 8034,
+        "bytes": 8042,
         "lines": 140
       },
       "README.md": {
-        "bytes": 30546,
-        "lines": 632
+        "bytes": 6245,
+        "lines": 145
       },
       "audio/signal-before-dawn-slice/README.md": {
         "bytes": 1062,
@@ -49,11 +49,11 @@
         "lines": 106
       },
       "docs/reusable-wonderswan-sprite-workflow.md": {
-        "bytes": 17088,
+        "bytes": 17091,
         "lines": 369
       },
       "docs/runtime-audio-timing.md": {
-        "bytes": 1163,
+        "bytes": 1182,
         "lines": 28
       },
       "docs/sprite-art-direction.md": {
@@ -61,7 +61,7 @@
         "lines": 174
       },
       "games/backlight-bazaar/README.md": {
-        "bytes": 1475,
+        "bytes": 1499,
         "lines": 42
       },
       "games/backlight-bazaar/build_backlight_bazaar.py": {
@@ -70,7 +70,7 @@
         "python_ast": "ok"
       },
       "games/catalog-after-midnight/README.md": {
-        "bytes": 1742,
+        "bytes": 1778,
         "lines": 46
       },
       "games/catalog-after-midnight/build_catalog_after_midnight.py": {
@@ -79,7 +79,7 @@
         "python_ast": "ok"
       },
       "games/last-blue-spine/README.md": {
-        "bytes": 1593,
+        "bytes": 1629,
         "lines": 46
       },
       "games/last-blue-spine/build_last_blue_spine.py": {
@@ -88,7 +88,7 @@
         "python_ast": "ok"
       },
       "games/mono-cart-morning/README.md": {
-        "bytes": 1713,
+        "bytes": 1749,
         "lines": 47
       },
       "games/mono-cart-morning/build_mono_cart_morning.py": {
@@ -97,16 +97,16 @@
         "python_ast": "ok"
       },
       "games/pocket-harbor/README.md": {
-        "bytes": 657,
+        "bytes": 665,
         "lines": 27
       },
       "games/pocket-harbor/build_pocket_harbor.py": {
-        "bytes": 28182,
+        "bytes": 28190,
         "lines": 824,
         "python_ast": "ok"
       },
       "games/soft-click-sunday/README.md": {
-        "bytes": 1728,
+        "bytes": 1758,
         "lines": 49
       },
       "games/soft-click-sunday/build_soft_click_sunday.py": {
@@ -115,7 +115,7 @@
         "python_ast": "ok"
       },
       "games/swan-case-club/README.md": {
-        "bytes": 1678,
+        "bytes": 1702,
         "lines": 47
       },
       "games/swan-case-club/build_swan_case_club.py": {
@@ -164,7 +164,7 @@
         "json": "ok"
       },
       "scripts/approve_wscvn_sprite_audition.py": {
-        "bytes": 7369,
+        "bytes": 7374,
         "lines": 196,
         "python_ast": "ok"
       },
@@ -189,17 +189,17 @@
         "python_ast": "ok"
       },
       "scripts/build_wscvn_game.py": {
-        "bytes": 20698,
+        "bytes": 20701,
         "lines": 490,
         "python_ast": "ok"
       },
       "scripts/check_build_wonderswan_vn_skill.py": {
-        "bytes": 13554,
+        "bytes": 13574,
         "lines": 379,
         "python_ast": "ok"
       },
       "scripts/check_signal_before_dawn_tree.py": {
-        "bytes": 31299,
+        "bytes": 31348,
         "lines": 813,
         "python_ast": "ok"
       },
@@ -209,12 +209,12 @@
         "python_ast": "ok"
       },
       "scripts/check_wscvn_game_project.py": {
-        "bytes": 15824,
+        "bytes": 15828,
         "lines": 365,
         "python_ast": "ok"
       },
       "scripts/check_wscvn_game_readiness.py": {
-        "bytes": 63992,
+        "bytes": 63996,
         "lines": 1542,
         "python_ast": "ok"
       },
@@ -243,8 +243,8 @@
         "lines": 344,
         "python_ast": "ok"
       },
-      "scripts/doctor_wscvn_lab.py": {
-        "bytes": 25705,
+      "scripts/doctor_story_forge.py": {
+        "bytes": 25834,
         "lines": 612,
         "python_ast": "ok"
       },
@@ -269,7 +269,7 @@
         "python_ast": "ok"
       },
       "scripts/package_signal_before_dawn_slice.py": {
-        "bytes": 29804,
+        "bytes": 29820,
         "lines": 653,
         "python_ast": "ok"
       },
@@ -299,7 +299,7 @@
         "python_ast": "ok"
       },
       "scripts/selftest_build_wonderswan_vn_skill.py": {
-        "bytes": 9221,
+        "bytes": 9245,
         "lines": 258,
         "python_ast": "ok"
       },
@@ -314,7 +314,7 @@
         "python_ast": "ok"
       },
       "scripts/selftest_signal_before_dawn_tree_guards.py": {
-        "bytes": 13738,
+        "bytes": 13782,
         "lines": 394,
         "python_ast": "ok"
       },
@@ -324,12 +324,17 @@
         "python_ast": "ok"
       },
       "scripts/selftest_signal_ship_gate.py": {
-        "bytes": 12557,
+        "bytes": 12643,
         "lines": 307,
         "python_ast": "ok"
       },
+      "scripts/selftest_story_forge_status.py": {
+        "bytes": 44432,
+        "lines": 986,
+        "python_ast": "ok"
+      },
       "scripts/selftest_wscvn_game_audit.py": {
-        "bytes": 10454,
+        "bytes": 10462,
         "lines": 310,
         "python_ast": "ok"
       },
@@ -339,12 +344,12 @@
         "python_ast": "ok"
       },
       "scripts/selftest_wscvn_game_readiness.py": {
-        "bytes": 36392,
+        "bytes": 36442,
         "lines": 858,
         "python_ast": "ok"
       },
       "scripts/selftest_wscvn_game_release.py": {
-        "bytes": 64260,
+        "bytes": 64278,
         "lines": 1446,
         "python_ast": "ok"
       },
@@ -361,11 +366,6 @@
       "scripts/selftest_wscvn_graphics_contract.py": {
         "bytes": 23537,
         "lines": 535,
-        "python_ast": "ok"
-      },
-      "scripts/selftest_wscvn_lab_status.py": {
-        "bytes": 44320,
-        "lines": 986,
         "python_ast": "ok"
       },
       "scripts/selftest_wscvn_light_novel_readiness.py": {
@@ -414,7 +414,7 @@
         "python_ast": "ok"
       },
       "scripts/ship_signal_before_dawn_slice.py": {
-        "bytes": 20345,
+        "bytes": 20473,
         "lines": 465,
         "python_ast": "ok"
       },
@@ -424,8 +424,8 @@
         "python_ast": "ok"
       },
       "scripts/smoke_signal_before_dawn_rom.py": {
-        "bytes": 513,
-        "lines": 21,
+        "bytes": 666,
+        "lines": 22,
         "python_ast": "ok"
       },
       "scripts/smoke_wscvn_rom.py": {
@@ -433,8 +433,8 @@
         "lines": 263,
         "python_ast": "ok"
       },
-      "scripts/status_wscvn_lab.py": {
-        "bytes": 57649,
+      "scripts/status_story_forge.py": {
+        "bytes": 57689,
         "lines": 1237,
         "python_ast": "ok"
       },
@@ -444,7 +444,7 @@
         "python_ast": "ok"
       },
       "scripts/verify_release_signal_before_dawn_slice.py": {
-        "bytes": 55166,
+        "bytes": 55182,
         "lines": 1197,
         "python_ast": "ok"
       },
@@ -464,19 +464,19 @@
         "python_ast": "ok"
       },
       "skills/build-wonderswan-vn/SKILL.md": {
-        "bytes": 15901,
+        "bytes": 15945,
         "lines": 244
       },
       "skills/build-wonderswan-vn/references/audio-quality.md": {
-        "bytes": 6108,
+        "bytes": 6132,
         "lines": 145
       },
       "skills/build-wonderswan-vn/references/graphics-quality.md": {
-        "bytes": 13677,
+        "bytes": 13685,
         "lines": 241
       },
       "skills/build-wonderswan-vn/references/local-workflow.md": {
-        "bytes": 44548,
+        "bytes": 45045,
         "lines": 868
       },
       "skills/build-wonderswan-vn/references/visual-contract-template.json": {
@@ -491,7 +491,7 @@
       "forbidden_rules_absent": true
     },
     "game_source_wrappers": {
-      "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games",
+      "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games",
       "games": {
         "backlight-bazaar": {
           "readme": {
@@ -768,7 +768,7 @@
       },
       "auditions/lune_base_audition.json": {
         "exists": true,
-        "bytes": 5424
+        "bytes": 5433
       },
       "auditions/lune_base_audition.png": {
         "exists": true,
@@ -780,7 +780,7 @@
       },
       "auditions/lune_expression_audition.json": {
         "exists": true,
-        "bytes": 13644
+        "bytes": 13659
       },
       "auditions/lune_expression_audition.png": {
         "exists": true,
@@ -792,7 +792,7 @@
       },
       "auditions/lune_radio_pose_audition.json": {
         "exists": true,
-        "bytes": 5410
+        "bytes": 5419
       },
       "auditions/lune_radio_pose_audition.png": {
         "exists": true,
@@ -804,7 +804,7 @@
       },
       "auditions/mira_action_pose_audition.json": {
         "exists": true,
-        "bytes": 5407
+        "bytes": 5416
       },
       "auditions/mira_action_pose_audition.png": {
         "exists": true,
@@ -816,7 +816,7 @@
       },
       "auditions/mira_base_audition.json": {
         "exists": true,
-        "bytes": 5438
+        "bytes": 5447
       },
       "auditions/mira_base_audition.png": {
         "exists": true,
@@ -828,7 +828,7 @@
       },
       "auditions/mira_expression_audition.json": {
         "exists": true,
-        "bytes": 13712
+        "bytes": 13727
       },
       "auditions/mira_expression_audition.png": {
         "exists": true,
@@ -1266,7 +1266,7 @@
       },
       "assets/signal-before-dawn-slice/playthrough-report.json": {
         "exists": true,
-        "bytes": 41927
+        "bytes": 41991
       },
       "assets/signal-before-dawn-slice/release/cartridge-label-v1.png": {
         "exists": true,
@@ -1282,7 +1282,7 @@
       },
       "assets/signal-before-dawn-slice/release/release-art-report.json": {
         "exists": true,
-        "bytes": 2071
+        "bytes": 2089
       },
       "assets/signal-before-dawn-slice/sources/cartridge_label_source_v1.png": {
         "exists": true,
@@ -1351,11 +1351,71 @@
       "entries": [
         {
           "status": " M",
+          "path": "AGENTS.md"
+        },
+        {
+          "status": " M",
           "path": "CURRENT_RELEASES.md"
         },
         {
           "status": " M",
+          "path": "README.md"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/asset-provenance.json"
+        },
+        {
+          "status": " M",
           "path": "assets/signal-before-dawn-slice/audit-guard-report.json"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/auditions/lune_base_approval.json"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/auditions/lune_base_audition.json"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/auditions/lune_expression_approval.json"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/auditions/lune_expression_audition.json"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/auditions/lune_radio_pose_approval.json"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/auditions/lune_radio_pose_audition.json"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/auditions/mira_action_pose_approval.json"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/auditions/mira_action_pose_audition.json"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/auditions/mira_base_approval.json"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/auditions/mira_base_audition.json"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/auditions/mira_expression_approval.json"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/auditions/mira_expression_audition.json"
         },
         {
           "status": " M",
@@ -1364,6 +1424,14 @@
         {
           "status": " M",
           "path": "assets/signal-before-dawn-slice/doctor-report.json"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/emulator-audio-proof-report.json"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/emulator-smoke-report.json"
         },
         {
           "status": " M",
@@ -1399,15 +1467,27 @@
         },
         {
           "status": " M",
-          "path": "assets/signal-before-dawn-slice/lab-doctor-report.json"
-        },
-        {
-          "status": " M",
           "path": "assets/signal-before-dawn-slice/light-novel-readiness-guard-report.json"
         },
         {
           "status": " M",
           "path": "assets/signal-before-dawn-slice/light-novel-readiness-report.json"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/playthrough-manifest.json"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/playthrough-report.json"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/polish-report.json"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/qa-report.json"
         },
         {
           "status": " M",
@@ -1424,6 +1504,14 @@
         {
           "status": " M",
           "path": "assets/signal-before-dawn-slice/release-verify-report.json"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/release/release-art-report.json"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/repro-report.json"
         },
         {
           "status": " M",
@@ -1447,6 +1535,10 @@
         },
         {
           "status": " M",
+          "path": "assets/signal-before-dawn-slice/soundtrack-preview-report.json"
+        },
+        {
+          "status": " M",
           "path": "assets/signal-before-dawn-slice/source-tree-guard-report.json"
         },
         {
@@ -1460,6 +1552,18 @@
         {
           "status": " M",
           "path": "assets/signal-before-dawn-slice/sprite-family-guard-report.json"
+        },
+        {
+          "status": "RM",
+          "path": "assets/signal-before-dawn-slice/story-forge-doctor-build-games-report.json"
+        },
+        {
+          "status": "RM",
+          "path": "assets/signal-before-dawn-slice/story-forge-doctor-report.json"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/system-audit-report.json"
         },
         {
           "status": " M",
@@ -1487,11 +1591,31 @@
         },
         {
           "status": " M",
+          "path": "audio/signal-before-dawn-slice/00-dead_air-emulator-proof.wav"
+        },
+        {
+          "status": " M",
+          "path": "docs/reusable-wonderswan-sprite-workflow.md"
+        },
+        {
+          "status": " M",
+          "path": "docs/runtime-audio-timing.md"
+        },
+        {
+          "status": " M",
+          "path": "games/backlight-bazaar/README.md"
+        },
+        {
+          "status": " M",
           "path": "games/backlight-bazaar/reports/backlight-bazaar-qa-report.json"
         },
         {
           "status": " M",
           "path": "games/backlight-bazaar/reports/build-report.json"
+        },
+        {
+          "status": " M",
+          "path": "games/backlight-bazaar/reports/emulator-smoke-report.json"
         },
         {
           "status": " M",
@@ -1523,11 +1647,19 @@
         },
         {
           "status": " M",
+          "path": "games/catalog-after-midnight/README.md"
+        },
+        {
+          "status": " M",
           "path": "games/catalog-after-midnight/reports/build-report.json"
         },
         {
           "status": " M",
           "path": "games/catalog-after-midnight/reports/catalog-after-midnight-qa-report.json"
+        },
+        {
+          "status": " M",
+          "path": "games/catalog-after-midnight/reports/emulator-smoke-report.json"
         },
         {
           "status": " M",
@@ -1559,7 +1691,15 @@
         },
         {
           "status": " M",
+          "path": "games/last-blue-spine/README.md"
+        },
+        {
+          "status": " M",
           "path": "games/last-blue-spine/reports/build-report.json"
+        },
+        {
+          "status": " M",
+          "path": "games/last-blue-spine/reports/emulator-smoke-report.json"
         },
         {
           "status": " M",
@@ -1595,7 +1735,15 @@
         },
         {
           "status": " M",
+          "path": "games/mono-cart-morning/README.md"
+        },
+        {
+          "status": " M",
           "path": "games/mono-cart-morning/reports/build-report.json"
+        },
+        {
+          "status": " M",
+          "path": "games/mono-cart-morning/reports/emulator-smoke-report.json"
         },
         {
           "status": " M",
@@ -1631,7 +1779,23 @@
         },
         {
           "status": " M",
+          "path": "games/pocket-harbor/README.md"
+        },
+        {
+          "status": " M",
+          "path": "games/pocket-harbor/build_pocket_harbor.py"
+        },
+        {
+          "status": " M",
+          "path": "games/pocket-harbor/projects/pocket-harbor.wscvn.json"
+        },
+        {
+          "status": " M",
           "path": "games/pocket-harbor/reports/build-report.json"
+        },
+        {
+          "status": " M",
+          "path": "games/pocket-harbor/reports/emulator-smoke-report.json"
         },
         {
           "status": " M",
@@ -1655,6 +1819,10 @@
         },
         {
           "status": " M",
+          "path": "games/pocket-harbor/reports/release-summary.md"
+        },
+        {
+          "status": " M",
           "path": "games/pocket-harbor/reports/release-verify-report.json"
         },
         {
@@ -1667,7 +1835,15 @@
         },
         {
           "status": " M",
+          "path": "games/soft-click-sunday/README.md"
+        },
+        {
+          "status": " M",
           "path": "games/soft-click-sunday/reports/build-report.json"
+        },
+        {
+          "status": " M",
+          "path": "games/soft-click-sunday/reports/emulator-smoke-report.json"
         },
         {
           "status": " M",
@@ -1703,7 +1879,15 @@
         },
         {
           "status": " M",
+          "path": "games/swan-case-club/README.md"
+        },
+        {
+          "status": " M",
           "path": "games/swan-case-club/reports/build-report.json"
+        },
+        {
+          "status": " M",
+          "path": "games/swan-case-club/reports/emulator-smoke-report.json"
         },
         {
           "status": " M",
@@ -1743,6 +1927,10 @@
         },
         {
           "status": " M",
+          "path": "games/swanlight-ledger/reports/emulator-audio-proof-report.json"
+        },
+        {
+          "status": " M",
           "path": "games/swanlight-ledger/reports/emulator-smoke-report.json"
         },
         {
@@ -1779,7 +1967,31 @@
         },
         {
           "status": " M",
+          "path": "games/swanlight-ledger/reports/soundtrack-preview-report.json"
+        },
+        {
+          "status": " M",
           "path": "games/swanlight-ledger/reports/swanlight-ledger-qa-report.json"
+        },
+        {
+          "status": " M",
+          "path": "release-materials/signal-before-dawn/HARDWARE-TEST.md"
+        },
+        {
+          "status": " M",
+          "path": "release-materials/signal-before-dawn/hardware-test-report.json"
+        },
+        {
+          "status": "R ",
+          "path": "runtime-patches/visual-novel-creator-story-forge-runtime.patch"
+        },
+        {
+          "status": " M",
+          "path": "scripts/approve_wscvn_sprite_audition.py"
+        },
+        {
+          "status": " M",
+          "path": "scripts/build_wscvn_game.py"
         },
         {
           "status": " M",
@@ -1791,11 +2003,63 @@
         },
         {
           "status": " M",
+          "path": "scripts/check_wscvn_game_project.py"
+        },
+        {
+          "status": " M",
+          "path": "scripts/check_wscvn_game_readiness.py"
+        },
+        {
+          "status": "RM",
+          "path": "scripts/doctor_story_forge.py"
+        },
+        {
+          "status": " M",
           "path": "scripts/package_signal_before_dawn_slice.py"
         },
         {
           "status": " M",
+          "path": "scripts/playtest_signal_before_dawn_routes.py"
+        },
+        {
+          "status": " M",
+          "path": "scripts/selftest_build_wonderswan_vn_skill.py"
+        },
+        {
+          "status": " M",
+          "path": "scripts/selftest_signal_before_dawn_tree_guards.py"
+        },
+        {
+          "status": " M",
+          "path": "scripts/selftest_signal_ship_gate.py"
+        },
+        {
+          "status": "RM",
+          "path": "scripts/selftest_story_forge_status.py"
+        },
+        {
+          "status": " M",
+          "path": "scripts/selftest_wscvn_game_audit.py"
+        },
+        {
+          "status": " M",
+          "path": "scripts/selftest_wscvn_game_readiness.py"
+        },
+        {
+          "status": " M",
+          "path": "scripts/selftest_wscvn_game_release.py"
+        },
+        {
+          "status": " M",
           "path": "scripts/ship_signal_before_dawn_slice.py"
+        },
+        {
+          "status": " M",
+          "path": "scripts/smoke_signal_before_dawn_rom.py"
+        },
+        {
+          "status": "RM",
+          "path": "scripts/status_story_forge.py"
         },
         {
           "status": " M",
@@ -1807,107 +2071,15 @@
         },
         {
           "status": " M",
+          "path": "skills/build-wonderswan-vn/references/audio-quality.md"
+        },
+        {
+          "status": " M",
           "path": "skills/build-wonderswan-vn/references/graphics-quality.md"
         },
         {
           "status": " M",
           "path": "skills/build-wonderswan-vn/references/local-workflow.md"
-        },
-        {
-          "status": "??",
-          "path": "assets/signal-before-dawn-slice/emulator-ending-hatch.png"
-        },
-        {
-          "status": "??",
-          "path": "assets/signal-before-dawn-slice/emulator-ending-reply.png"
-        },
-        {
-          "status": "??",
-          "path": "assets/signal-before-dawn-slice/emulator-ending-signal.png"
-        },
-        {
-          "status": "??",
-          "path": "assets/signal-before-dawn-slice/emulator-ending-sunrise.png"
-        },
-        {
-          "status": "??",
-          "path": "assets/signal-before-dawn-slice/emulator-ending-together.png"
-        },
-        {
-          "status": "??",
-          "path": "assets/signal-before-dawn-slice/emulator-save-load.png"
-        },
-        {
-          "status": "??",
-          "path": "assets/signal-before-dawn-slice/native-scene-review-report.json"
-        },
-        {
-          "status": "??",
-          "path": "assets/signal-before-dawn-slice/native-scene-review-sheet.png"
-        },
-        {
-          "status": "??",
-          "path": "assets/signal-before-dawn-slice/playthrough-manifest.json"
-        },
-        {
-          "status": "??",
-          "path": "assets/signal-before-dawn-slice/playthrough-report.json"
-        },
-        {
-          "status": "??",
-          "path": "assets/signal-before-dawn-slice/release/cartridge-label-v1.png"
-        },
-        {
-          "status": "??",
-          "path": "assets/signal-before-dawn-slice/release/cover-art-v1.png"
-        },
-        {
-          "status": "??",
-          "path": "assets/signal-before-dawn-slice/release/release-art-preview.png"
-        },
-        {
-          "status": "??",
-          "path": "assets/signal-before-dawn-slice/release/release-art-report.json"
-        },
-        {
-          "status": "??",
-          "path": "assets/signal-before-dawn-slice/sources/cartridge_label_source_v1.png"
-        },
-        {
-          "status": "??",
-          "path": "assets/signal-before-dawn-slice/sources/cover_key_art_source_v1.png"
-        },
-        {
-          "status": "??",
-          "path": "release-materials/signal-before-dawn/CREDITS.md"
-        },
-        {
-          "status": "??",
-          "path": "release-materials/signal-before-dawn/HARDWARE-TEST.md"
-        },
-        {
-          "status": "??",
-          "path": "release-materials/signal-before-dawn/LICENSES.md"
-        },
-        {
-          "status": "??",
-          "path": "release-materials/signal-before-dawn/README.md"
-        },
-        {
-          "status": "??",
-          "path": "release-materials/signal-before-dawn/hardware-test-report.json"
-        },
-        {
-          "status": "??",
-          "path": "scripts/make_signal_before_dawn_native_review.py"
-        },
-        {
-          "status": "??",
-          "path": "scripts/make_signal_before_dawn_release_art.py"
-        },
-        {
-          "status": "??",
-          "path": "scripts/playtest_signal_before_dawn_routes.py"
         },
         {
           "status": "!!",

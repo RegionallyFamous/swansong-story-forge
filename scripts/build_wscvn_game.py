@@ -234,7 +234,7 @@ def write_report(path: Path, payload: dict[str, Any]) -> None:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Build a games/<slug> WSC VN in an isolated runtime copy.")
-    parser.add_argument("slug", help="Game folder under wonderswan-vn-lab/games")
+    parser.add_argument("slug", help="Game folder under swansong-story-forge/games")
     parser.add_argument("--project", type=Path, help="Project .wscvn.json. Defaults to games/<slug>/projects/<slug>.wscvn.json.")
     parser.add_argument("--name", help="ROM basename passed to make NAME=. Defaults to the project stem.")
     parser.add_argument("--runtime", type=Path, help="Game-local runtime. Defaults to games/<slug>/runtime-local.")

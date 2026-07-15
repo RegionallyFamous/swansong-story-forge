@@ -1395,7 +1395,7 @@ def check_qa_report(path: Path, project: Path, counts: dict[str, Any], errors: l
 def audit_readiness(
     slug: str,
     *,
-    lab_root: Path = ROOT,
+    forge_root: Path = ROOT,
     project: Path | None = None,
     asset_root: Path | None = None,
     qa_report: Path | None = None,
@@ -1403,7 +1403,7 @@ def audit_readiness(
     thresholds: dict[str, Any] | None = None,
 ) -> tuple[int, dict[str, Any], Path]:
     slug = validate_slug(slug)
-    game_root = lab_root / "games" / slug
+    game_root = forge_root / "games" / slug
     project = (project or game_root / "projects" / f"{slug}.wscvn.json").expanduser().resolve()
     asset_root = (asset_root or game_root / "assets").expanduser().resolve()
     qa_report = (qa_report or game_root / "reports" / f"{slug}-qa-report.json").expanduser().resolve()

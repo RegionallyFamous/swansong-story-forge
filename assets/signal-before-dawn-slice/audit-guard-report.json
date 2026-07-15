@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-11T01:46:16.513261+00:00",
+  "generated_at_utc": "2026-07-15T18:14:17.737664+00:00",
   "errors": [],
   "cases": [
     {
@@ -9,7 +9,7 @@
       "actual_ok": true,
       "passed": true,
       "returncode": 0,
-      "output_tail": "System audit report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/system-audit-report.json\nSystem audit passed"
+      "output_tail": "System audit report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/system-audit-report.json\nSystem audit passed"
     },
     {
       "name": "valid-contract",
@@ -21,7 +21,7 @@
       "warnings": [],
       "facts": {
         "polish": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-_srkh6p2/valid-contract/polish-report.json",
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-ruaw3_ug/valid-contract/polish-report.json",
           "sha256": "5488df7487799e1db30a543d68f45df336c070a83d15f0239748c24c62c9a584",
           "backgrounds": 0,
           "characters": 1,
@@ -40,8 +40,8 @@
           }
         },
         "runtime_visual_layout": {
-          "runtime": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-_srkh6p2/valid-contract/runtime",
-          "main_c": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-_srkh6p2/valid-contract/runtime/src/main.c",
+          "runtime": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-ruaw3_ug/valid-contract/runtime",
+          "main_c": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-ruaw3_ug/valid-contract/runtime/src/main.c",
           "defines": {
             "SCREEN_W": 28,
             "SCREEN_H": 18,
@@ -194,7 +194,7 @@
       "warnings": [],
       "facts": {
         "polish": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-_srkh6p2/textbox-drift/polish-report.json",
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-ruaw3_ug/textbox-drift/polish-report.json",
           "sha256": "429155e29b647de05d87512501c79c8e0ec99697c1e987e35a293485fa033868",
           "backgrounds": 0,
           "characters": 1,
@@ -213,8 +213,8 @@
           }
         },
         "runtime_visual_layout": {
-          "runtime": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-_srkh6p2/textbox-drift/runtime",
-          "main_c": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-_srkh6p2/textbox-drift/runtime/src/main.c",
+          "runtime": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-ruaw3_ug/textbox-drift/runtime",
+          "main_c": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-ruaw3_ug/textbox-drift/runtime/src/main.c",
           "defines": {
             "SCREEN_W": 28,
             "SCREEN_H": 18,
@@ -260,7 +260,7 @@
       "warnings": [],
       "facts": {
         "polish": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-_srkh6p2/speaker-y-drift/polish-report.json",
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-ruaw3_ug/speaker-y-drift/polish-report.json",
           "sha256": "39cba1c7ed1e68407292e5845120734003a528b0c5fa905b8d0f1fc0b1bf398e",
           "backgrounds": 0,
           "characters": 1,
@@ -279,8 +279,8 @@
           }
         },
         "runtime_visual_layout": {
-          "runtime": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-_srkh6p2/speaker-y-drift/runtime",
-          "main_c": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-_srkh6p2/speaker-y-drift/runtime/src/main.c",
+          "runtime": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-ruaw3_ug/speaker-y-drift/runtime",
+          "main_c": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-ruaw3_ug/speaker-y-drift/runtime/src/main.c",
           "defines": {
             "SCREEN_W": 28,
             "SCREEN_H": 18,
@@ -326,7 +326,7 @@
       "warnings": [],
       "facts": {
         "polish": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-_srkh6p2/preview-size-drift/polish-report.json",
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-ruaw3_ug/preview-size-drift/polish-report.json",
           "sha256": "5488df7487799e1db30a543d68f45df336c070a83d15f0239748c24c62c9a584",
           "backgrounds": 0,
           "characters": 1,
@@ -345,8 +345,8 @@
           }
         },
         "runtime_visual_layout": {
-          "runtime": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-_srkh6p2/preview-size-drift/runtime",
-          "main_c": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-_srkh6p2/preview-size-drift/runtime/src/main.c",
+          "runtime": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-ruaw3_ug/preview-size-drift/runtime",
+          "main_c": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-ruaw3_ug/preview-size-drift/runtime/src/main.c",
           "defines": {
             "SCREEN_W": 28,
             "SCREEN_H": 18,
@@ -392,7 +392,7 @@
       "warnings": [],
       "facts": {
         "polish": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-_srkh6p2/storyboard-size-drift/polish-report.json",
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-ruaw3_ug/storyboard-size-drift/polish-report.json",
           "sha256": "5488df7487799e1db30a543d68f45df336c070a83d15f0239748c24c62c9a584",
           "backgrounds": 0,
           "characters": 1,
@@ -411,8 +411,8 @@
           }
         },
         "runtime_visual_layout": {
-          "runtime": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-_srkh6p2/storyboard-size-drift/runtime",
-          "main_c": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-_srkh6p2/storyboard-size-drift/runtime/src/main.c",
+          "runtime": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-ruaw3_ug/storyboard-size-drift/runtime",
+          "main_c": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-ruaw3_ug/storyboard-size-drift/runtime/src/main.c",
           "defines": {
             "SCREEN_W": 28,
             "SCREEN_H": 18,
@@ -453,12 +453,12 @@
       "passed": true,
       "expected_error_text": "missing #define TBOX_H",
       "errors": [
-        "Runtime visual contract missing #define TBOX_H in /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-_srkh6p2/missing-runtime-define/runtime/src/main.c"
+        "Runtime visual contract missing #define TBOX_H in /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-ruaw3_ug/missing-runtime-define/runtime/src/main.c"
       ],
       "warnings": [],
       "facts": {
         "polish": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-_srkh6p2/missing-runtime-define/polish-report.json",
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-ruaw3_ug/missing-runtime-define/polish-report.json",
           "sha256": "5488df7487799e1db30a543d68f45df336c070a83d15f0239748c24c62c9a584",
           "backgrounds": 0,
           "characters": 1,
@@ -490,7 +490,7 @@
       "warnings": [],
       "facts": {
         "polish": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-_srkh6p2/portrait-framing-drift/polish-report.json",
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-ruaw3_ug/portrait-framing-drift/polish-report.json",
           "sha256": "7dff2aa29712ac8367e73f173dc9412cd91761347cc20649eff2b1e463e53f1d",
           "backgrounds": 0,
           "characters": 1,
@@ -509,8 +509,8 @@
           }
         },
         "runtime_visual_layout": {
-          "runtime": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-_srkh6p2/portrait-framing-drift/runtime",
-          "main_c": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-_srkh6p2/portrait-framing-drift/runtime/src/main.c",
+          "runtime": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-ruaw3_ug/portrait-framing-drift/runtime",
+          "main_c": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-audit-guard-ruaw3_ug/portrait-framing-drift/runtime/src/main.c",
           "defines": {
             "SCREEN_W": 28,
             "SCREEN_H": 18,

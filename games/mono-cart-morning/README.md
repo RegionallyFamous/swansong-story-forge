@@ -7,41 +7,41 @@ shared lending case.
 ## Build Assets And Project
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/build_mono_cart_morning.py
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/build_mono_cart_morning.py
 ```
 
 ## Build ROM
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/build_wscvn_game.py mono-cart-morning
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/build_wscvn_game.py mono-cart-morning
 ```
 
 Expected outputs:
 
 ```text
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/build-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/emulator-smoke-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/game-readiness-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/reports/game-audit-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json
+/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc
+/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/build-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/emulator-smoke-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/game-readiness-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/game-audit-report.json
 ```
 
 ## Open In Emulator
 
 ```bash
-open -a /Applications/Mesen.app /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc
+open -a /Applications/Mesen.app /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc
 ```
 
 ## Package / Share Release
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/ship_wscvn_game.py mono-cart-morning
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/ship_wscvn_game.py mono-cart-morning
 ```
 
 Manual fallback after a fresh build:
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_wscvn_game.py mono-cart-morning
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py mono-cart-morning
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/package_wscvn_game.py mono-cart-morning
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/verify_wscvn_game_release.py mono-cart-morning
 ```

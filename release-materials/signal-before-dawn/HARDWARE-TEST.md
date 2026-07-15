@@ -14,7 +14,7 @@ a hardware pass. The structured companion record is
 - Console model and identifier: not recorded
 - Cartridge or flashcart and firmware: not recorded
 - Pending test target ROM SHA-256:
-  `773bc348619b760b6b782fb524191b35e2673a30465a9c3d2da3f38cd8fa7154`
+  `e4f99c8abbe9f58fcd5a95b2b6e2f7ee5053e897a5564286b8eb5d7186997716`
 
 ## Checklist
 

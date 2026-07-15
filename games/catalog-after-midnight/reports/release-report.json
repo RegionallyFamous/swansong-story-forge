@@ -1,28 +1,28 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-11T01:43:48.391894+00:00",
+  "generated_at_utc": "2026-07-15T18:15:13.750046+00:00",
   "errors": [],
-  "release_id": "20260711T014348Z-1a31b5c94355",
-  "release_dir": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T014348Z-1a31b5c94355",
+  "release_id": "20260715T181513Z-1a31b5c94355",
+  "release_dir": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260715T181513Z-1a31b5c94355",
   "zip": {
-    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T014348Z-1a31b5c94355.zip",
-    "bytes": 284145,
-    "sha256": "ccc8c7cd170e539e37b5e40345ff115ffe8a706a978ce5258111dde80091d63a"
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260715T181513Z-1a31b5c94355.zip",
+    "bytes": 284169,
+    "sha256": "eac0e65d153ff4f387121f5e98b22ed981107568a7cfc145b0acb5d29b3a68c4"
   },
   "manifest": {
-    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T014348Z-1a31b5c94355/manifest.json",
-    "sha256": "b0f29e1d90a390efc23d4fb06de7fc92803b8ff583c330fd245031c16d7b0f3d",
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260715T181513Z-1a31b5c94355/manifest.json",
+    "sha256": "a19f30b1896643f5dda8a270b336462ea3c95f5b8e335057e43ca072703366cf",
     "files": 31
   },
   "rom_sha256": "1a31b5c9435543c0d99d4c2c2c55170925285937e441ff537f507b31f2d74d37",
   "audit": {
     "cmd": [
       "/opt/homebrew/opt/python@3.14/bin/python3.14",
-      "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py",
+      "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py",
       "catalog-after-midnight",
       "--no-write"
     ],
     "returncode": 0,
-    "output": "Game audit check: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/game-audit-report.json\nGame audit passed"
+    "output": "Game audit check: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/game-audit-report.json\nGame audit passed"
   }
 }

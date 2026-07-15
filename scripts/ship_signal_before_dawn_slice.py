@@ -46,7 +46,7 @@ SCRIPT_NAMES = [
     "audit_signal_before_dawn_slice.py",
     "repro_signal_before_dawn_slice.py",
     "doctor_signal_before_dawn_slice.py",
-    "doctor_wscvn_lab.py",
+    "doctor_story_forge.py",
     "package_signal_before_dawn_slice.py",
     "make_wscvn_game_review_sheets.py",
     "review_signal_before_dawn_visuals.py",
@@ -62,7 +62,7 @@ SCRIPT_NAMES = [
     "selftest_wscvn_game_readiness.py",
     "selftest_wscvn_game_release.py",
     "selftest_wscvn_game_ship.py",
-    "selftest_wscvn_lab_status.py",
+    "selftest_story_forge_status.py",
     "selftest_wscvn_release_inventory.py",
     "selftest_signal_ship_gate.py",
     "selftest_wscvn_graphics_contract.py",
@@ -75,7 +75,7 @@ SCRIPT_NAMES = [
     "selftest_wscvn_sprite_family.py",
     "selftest_wscvn_rom_smoke.py",
     "ship_signal_before_dawn_slice.py",
-    "status_wscvn_lab.py",
+    "status_story_forge.py",
     "wscvn_release_evidence.py",
     "wscvn_sprite_family.py",
 ]
@@ -120,14 +120,14 @@ EVIDENCE_REPORTS = [
     "rom-smoke-guard-report.json",
     "signal-ship-gate-guard-report.json",
     "guard-selftest-report.json",
-    "lab-doctor-report.json",
-    "lab-doctor-build-games-report.json",
+    "story-forge-doctor-report.json",
+    "story-forge-doctor-build-games-report.json",
 ]
 
 ALLOWED_EVIDENCE_WARNINGS = {
     "doctor-report.json": {"Release checks skipped"},
-    "lab-doctor-report.json": {"Signal doctor skipped"},
-    "lab-doctor-build-games-report.json": {"Signal doctor skipped"},
+    "story-forge-doctor-report.json": {"Signal doctor skipped"},
+    "story-forge-doctor-build-games-report.json": {"Signal doctor skipped"},
 }
 
 
@@ -297,7 +297,7 @@ def build_commands(env: dict[str, str], script_paths: list[str]) -> list[tuple[s
             60,
         ),
         ("game-audit-guard", [sys.executable, str(ROOT / "scripts" / "selftest_wscvn_game_audit.py")], env, 60),
-        ("lab-status-guard", [sys.executable, str(ROOT / "scripts" / "selftest_wscvn_lab_status.py")], env, 60),
+        ("forge-status-guard", [sys.executable, str(ROOT / "scripts" / "selftest_story_forge_status.py")], env, 60),
         ("signal-ship-gate-guard", [sys.executable, str(ROOT / "scripts" / "selftest_signal_ship_gate.py")], env, 60),
         ("doctor-prepackage", [sys.executable, str(ROOT / "scripts" / "doctor_signal_before_dawn_slice.py"), "--skip-release"], env, 120),
         ("source-tree-check", [sys.executable, str(ROOT / "scripts" / "check_signal_before_dawn_tree.py")], env, 60),
@@ -307,27 +307,27 @@ def build_commands(env: dict[str, str], script_paths: list[str]) -> list[tuple[s
         ("guard-selftest", [sys.executable, str(ROOT / "scripts" / "selftest_signal_before_dawn_guards.py")], env, 60),
         ("doctor-release", [sys.executable, str(ROOT / "scripts" / "doctor_signal_before_dawn_slice.py")], env, 160),
         (
-            "lab-doctor-build-games",
+            "story-forge-doctor-build-games",
             [
                 sys.executable,
-                str(ROOT / "scripts" / "doctor_wscvn_lab.py"),
+                str(ROOT / "scripts" / "doctor_story_forge.py"),
                 "--build-games",
                 "--skip-signal",
                 "--report",
-                str(ASSET_ROOT / "lab-doctor-build-games-report.json"),
+                str(ASSET_ROOT / "story-forge-doctor-build-games-report.json"),
             ],
             env,
             420,
         ),
-        ("lab-doctor", [sys.executable, str(ROOT / "scripts" / "doctor_wscvn_lab.py"), "--skip-signal"], env, 240),
+        ("story-forge-doctor", [sys.executable, str(ROOT / "scripts" / "doctor_story_forge.py"), "--skip-signal"], env, 240),
         ("release-inventory", [sys.executable, str(ROOT / "scripts" / "audit_wscvn_releases.py")], env, 60),
         (
-            "lab-status",
+            "forge-status",
             [
                 sys.executable,
-                str(ROOT / "scripts" / "status_wscvn_lab.py"),
+                str(ROOT / "scripts" / "status_story_forge.py"),
                 "--report",
-                "/private/tmp/wscvn-lab-status-report.json",
+                "/private/tmp/story-forge-status-report.json",
             ],
             env,
             60,
@@ -413,21 +413,21 @@ def main() -> int:
     if release_rom_sha and verify_rom_sha and release_rom_sha != verify_rom_sha:
         errors.append("Release verify ROM sha256 does not match release report")
 
-    lab_build_games = read_json(ASSET_ROOT / "lab-doctor-build-games-report.json") or {}
-    lab_facts = lab_build_games.get("facts") or {}
+    forge_build_games = read_json(ASSET_ROOT / "story-forge-doctor-build-games-report.json") or {}
+    lab_facts = forge_build_games.get("facts") or {}
     if lab_facts.get("build_games") is not True:
-        errors.append("Build-games lab doctor report does not record build_games=true")
+        errors.append("Build-games Story Forge doctor report does not record build_games=true")
     game_items = ((lab_facts.get("games") or {}).get("items") or {})
     if not game_items:
-        errors.append("Build-games lab doctor report has no discovered games")
+        errors.append("Build-games Story Forge doctor report has no discovered games")
     for slug, item in game_items.items():
         policy = item.get("release_policy") or {}
         if policy.get("package_attempted") is not True:
-            errors.append(f"{slug}: build-games lab doctor did not attempt release packaging")
+            errors.append(f"{slug}: build-games Story Forge doctor did not attempt release packaging")
         if policy.get("package_succeeded") is not True:
-            errors.append(f"{slug}: build-games lab doctor did not record successful release packaging")
+            errors.append(f"{slug}: build-games Story Forge doctor did not record successful release packaging")
         if policy.get("verify_expected") is not True:
-            errors.append(f"{slug}: build-games lab doctor did not expect release verification")
+            errors.append(f"{slug}: build-games Story Forge doctor did not expect release verification")
         if (item.get("release_package_command") or {}).get("returncode") != 0:
             errors.append(f"{slug}: build-games release package command did not pass")
         if (item.get("release_verify_command") or {}).get("returncode") != 0:

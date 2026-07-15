@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-11T00:26:52.708883+00:00",
-  "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
+  "generated_at_utc": "2026-07-15T17:58:19.232799+00:00",
+  "runtime": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
   "errors": [],
   "source_reproducible": true,
   "rom_converter_deterministic": false,
@@ -91,7 +91,7 @@
         "src/game_data.h": "f426295fd51d73d5fc4f294fc2730dff7faf9330a50b9a9280b5b97dc7e78f89"
       },
       "stage1_elf": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/build/signal-before-dawn-slice/signal-before-dawn-slice_stage1.elf",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/build/signal-before-dawn-slice/signal-before-dawn-slice_stage1.elf",
         "bytes": 783936,
         "sha256": "f2c7a244f82a764ce0f2398ddf559a6925484bb2e68c6ea0e32fac2889e71b60"
       },
@@ -108,16 +108,16 @@
         "NUM_CHAR_ASSETS": 30
       },
       "rom": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn-slice.wsc",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/signal-before-dawn-slice.wsc",
         "size_bytes": 8388608,
-        "sha256": "300fec7a85cdbaa001572d09d31a85de6f511177e06fe273570e99bd4b7aa900",
-        "disk_sha256": "300fec7a85cdbaa001572d09d31a85de6f511177e06fe273570e99bd4b7aa900"
+        "sha256": "988da653466a8c83ad60ab63d0b715be942fd3eb6d98a909597cae63a165239d",
+        "disk_sha256": "988da653466a8c83ad60ab63d0b715be942fd3eb6d98a909597cae63a165239d"
       },
       "emulator": {
         "module": "wswan(WonderSwan)",
-        "rom_md5": "0x01cf81ce05052a479c6533bc82b55c9f",
-        "recorded_checksum": "0x2977",
-        "real_checksum": "0x2977"
+        "rom_md5": "0x4be6c981bd255169c36b4f11a0961481",
+        "recorded_checksum": "0xffa6",
+        "real_checksum": "0xffa6"
       },
       "report_ok": {
         "build": true,
@@ -209,7 +209,7 @@
         "src/game_data.h": "f426295fd51d73d5fc4f294fc2730dff7faf9330a50b9a9280b5b97dc7e78f89"
       },
       "stage1_elf": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/build/signal-before-dawn-slice/signal-before-dawn-slice_stage1.elf",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/build/signal-before-dawn-slice/signal-before-dawn-slice_stage1.elf",
         "bytes": 783936,
         "sha256": "f2c7a244f82a764ce0f2398ddf559a6925484bb2e68c6ea0e32fac2889e71b60"
       },
@@ -226,16 +226,16 @@
         "NUM_CHAR_ASSETS": 30
       },
       "rom": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/signal-before-dawn-slice.wsc",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/signal-before-dawn-slice.wsc",
         "size_bytes": 8388608,
-        "sha256": "773bc348619b760b6b782fb524191b35e2673a30465a9c3d2da3f38cd8fa7154",
-        "disk_sha256": "773bc348619b760b6b782fb524191b35e2673a30465a9c3d2da3f38cd8fa7154"
+        "sha256": "e4f99c8abbe9f58fcd5a95b2b6e2f7ee5053e897a5564286b8eb5d7186997716",
+        "disk_sha256": "e4f99c8abbe9f58fcd5a95b2b6e2f7ee5053e897a5564286b8eb5d7186997716"
       },
       "emulator": {
         "module": "wswan(WonderSwan)",
-        "rom_md5": "0x925d4c18a9a8b253154a115d12682c39",
-        "recorded_checksum": "0xfec1",
-        "real_checksum": "0xfec1"
+        "rom_md5": "0xae0b7ce9b6210f95439e5f34b4a315df",
+        "recorded_checksum": "0xfc4b",
+        "real_checksum": "0xfc4b"
       },
       "report_ok": {
         "build": true,

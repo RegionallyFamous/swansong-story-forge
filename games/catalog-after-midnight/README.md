@@ -6,41 +6,41 @@ closing repair shop's box of WonderSwan games.
 ## Build Assets And Project
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/build_catalog_after_midnight.py
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/build_catalog_after_midnight.py
 ```
 
 ## Build ROM
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/build_wscvn_game.py catalog-after-midnight
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/build_wscvn_game.py catalog-after-midnight
 ```
 
 Expected outputs:
 
 ```text
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/build-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/emulator-smoke-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/game-readiness-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/reports/game-audit-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json
+/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc
+/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/build-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/emulator-smoke-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/game-readiness-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/game-audit-report.json
 ```
 
 ## Open In Emulator
 
 ```bash
-open -a /Applications/Mesen.app /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc
+open -a /Applications/Mesen.app /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc
 ```
 
 ## Package / Share Release
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/ship_wscvn_game.py catalog-after-midnight
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/ship_wscvn_game.py catalog-after-midnight
 ```
 
 Manual fallback after a fresh build:
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/package_wscvn_game.py catalog-after-midnight
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/verify_wscvn_game_release.py catalog-after-midnight
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/package_wscvn_game.py catalog-after-midnight
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/verify_wscvn_game_release.py catalog-after-midnight
 ```

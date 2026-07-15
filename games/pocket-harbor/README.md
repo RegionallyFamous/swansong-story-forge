@@ -4,7 +4,7 @@
 collectors, Ren and Mina, hunting for a small, meaningful game on a rainy shop
 day.
 
-Build from the lab root:
+Build from the Story Forge root:
 
 ```bash
 python3 scripts/build_wscvn_game.py pocket-harbor

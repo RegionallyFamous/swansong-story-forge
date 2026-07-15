@@ -115,7 +115,7 @@ def covered_output_records(paths: list[str]) -> list[dict[str, str]]:
         try:
             rel_parts = path.resolve().relative_to(ROOT).parts
         except ValueError:
-            raise SystemExit(f"Covered output must live under the VN lab root: {path}") from None
+            raise SystemExit(f"Covered output must live under the Story Forge root: {path}") from None
         if len(rel_parts) < 4 or rel_parts[0] != "assets" or rel_parts[-2] != "characters":
             raise SystemExit(f"Covered output must be a generated character PNG under assets/.../characters/: {path}")
         if record_path in seen:

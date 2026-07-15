@@ -117,7 +117,7 @@ the source first.
 Use the generic audition script before wiring a sheet into a project:
 
 ```bash
-cd /Users/nick/Documents/GitHub/wonderswan-vn-lab
+cd /Users/nick/Documents/GitHub/swansong-story-forge
 
 python3 scripts/audition_wscvn_sprite_sheet.py \
   --sheet-kind expression \

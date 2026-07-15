@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-11T01:42:16.085412+00:00",
+  "generated_at_utc": "2026-07-15T18:13:38.373560+00:00",
   "errors": [],
   "cases": [
     {
@@ -17,8 +17,8 @@
         "build-package-succeeded-verify": true,
         "normal-runs-release-inventory": true,
         "skip-games-skips-release-inventory": true,
-        "normal-runs-lab-status": true,
-        "skip-games-skips-lab-status": true
+        "normal-runs-forge-status": true,
+        "skip-games-skips-forge-status": true
       }
     },
     {
@@ -34,7 +34,7 @@
       "name": "doctor-status-index-fingerprint",
       "passed": true,
       "errors": [
-        "Lab status index fingerprint does not match status report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-release-nhdvvamm/doctor-index/CURRENT_RELEASES.md"
+        "Story Forge status index fingerprint does not match status report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-release-m8gsqbxb/doctor-index/CURRENT_RELEASES.md"
       ]
     },
     {

@@ -393,7 +393,7 @@ def make_nodes() -> list[dict[str, Any]]:
             "booth_glass",
             "Clear Cart",
             "Ren",
-            "A clear WonderSwan cart waits near the tester.{pause}The label is worn, but bright.",
+            "A clear WonderSwan cart waits near the tester.{pause}The Story Forgeel is worn, but bright.",
             "first_choice",
             "bg_rain_counter",
             pos="right",

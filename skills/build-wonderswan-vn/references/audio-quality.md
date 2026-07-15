@@ -25,11 +25,11 @@ the current tracker step after the effect ends.
 A default WonderSwan frame is 40,704 clocks at 3.072 MHz, approximately
 75.472 Hz. Never advance tracker or PCM lifetimes using a 60 Hz assumption.
 That error makes every cue about 25.8 percent too fast and truncates one-shot
-effects. The lab's proven runtime correction is:
+effects. The Story Forge's proven runtime correction is:
 
 ```bash
 git apply --unidiff-zero \
-  runtime-patches/visual-novel-creator-lab-runtime.patch
+  runtime-patches/visual-novel-creator-story-forge-runtime.patch
 ```
 
 The corrected tracker accumulator adds `bpm * 106` units each frame and steps
@@ -85,7 +85,7 @@ unresolved clashes at a loop boundary usually are not.
 
 ## Clean Emulator Frames
 
-Mesen 2 exposes a headless Lua test runner. The lab script can capture a clean
+Mesen 2 exposes a headless Lua test runner. The Story Forge script can capture a clean
 224x144 console framebuffer without desktop chrome or macOS file dialogs:
 
 ```bash

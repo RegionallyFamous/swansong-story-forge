@@ -1,14 +1,14 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-11T01:44:24.739933+00:00",
+  "generated_at_utc": "2026-07-15T18:15:50.778496+00:00",
   "readiness_scope": "Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.",
   "errors": [],
   "warnings": [],
   "facts": {
     "slug": "swanlight-ledger",
-    "game_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger",
-    "project": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json",
-    "asset_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets",
+    "game_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger",
+    "project": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json",
+    "asset_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets",
     "thresholds": {
       "min_nodes": 8,
       "min_scene_nodes": 5,
@@ -47,7 +47,7 @@
       "max_route_states": 5000
     },
     "project_file": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json",
       "bytes": 352004,
       "sha256": "1b1ff31bdf658ec4a173da1d96d02f3d3b415a7197a544fe8001144b25ec385f"
     },
@@ -155,7 +155,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 1.0,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/book_cart.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/backgrounds/book_cart.png",
         "local_sha256": "8b2f8c224cfb96f5e86932b9acd288d6ad964149b4221abc9d5851997c51c7ce"
       },
       {
@@ -171,7 +171,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 1.0,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/end_archive.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/backgrounds/end_archive.png",
         "local_sha256": "2012b856f7a2b1d73827ed473494c14a2074b8f016a89ea01b01b7b7dce8c9c3"
       },
       {
@@ -187,7 +187,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 1.0,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/end_play.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/backgrounds/end_play.png",
         "local_sha256": "a2c49713613787ee1738e05e427e7336b8f4f301f2ee851a2f4b425fb1c6d668"
       },
       {
@@ -203,7 +203,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 1.0,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/end_share.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/backgrounds/end_share.png",
         "local_sha256": "00900bb0cd052f8a11b712add1c914cecc99a37fe6276922019c429c65580149"
       },
       {
@@ -219,7 +219,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 1.0,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/found_map.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/backgrounds/found_map.png",
         "local_sha256": "83eaba95ac6f6ac13b08c8ffe1ac119a547899e09fde5f9e028cf6523f3bda19"
       },
       {
@@ -235,7 +235,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 1.0,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/home_shelf.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/backgrounds/home_shelf.png",
         "local_sha256": "7bf129dad9086738530f621c8063561693bcd8df00137ce6357a9012f8fb9e4f"
       },
       {
@@ -251,7 +251,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 1.0,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/library_sale.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/backgrounds/library_sale.png",
         "local_sha256": "84162c0fe9c08850fc08f6d077448c00fea7bdcb7da2dd60b4fd7a6f4192ef99"
       },
       {
@@ -267,7 +267,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 1.0,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/library_sort.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/backgrounds/library_sort.png",
         "local_sha256": "ff4567b6e2f1d21945c3314154a0771b8012b286849306b447d6361eb606ccc4"
       },
       {
@@ -283,7 +283,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 1.0,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/lost_box.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/backgrounds/lost_box.png",
         "local_sha256": "5e48a16b305114344bca75e0ff058deace601a5c1fe5fae6263d07505efc0019"
       },
       {
@@ -299,7 +299,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 1.0,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/staff_desk.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/backgrounds/staff_desk.png",
         "local_sha256": "85e36b86d0e3aa79d1322650ef073385f8f40eaa579f30a5e07f9691491ff3f5"
       },
       {
@@ -315,7 +315,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 1.0,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/test_blue.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/backgrounds/test_blue.png",
         "local_sha256": "af773ebf24f682840b3255d1d4ec62aeb509dfb003f2d5e01e19884ed9486787"
       },
       {
@@ -331,7 +331,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 1.0,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/test_table.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/backgrounds/test_table.png",
         "local_sha256": "274d31fb48f2c60f8bcb8af3dea528b0f2e1092f593185a33160cd8855a3f489"
       },
       {
@@ -347,7 +347,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 1.0,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/backgrounds/title.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/backgrounds/title.png",
         "local_sha256": "4ed714b9dfbb0ded38eb1b30ca6e1abe1dd032ad185e7214c05c2f0ec50bb284"
       }
     ],
@@ -365,7 +365,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 0.6845,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/emi_blink.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/characters/emi_blink.png",
         "local_sha256": "0e4e43522a56806776df5fd335e8f9482d6591ed5a3b5ee7cf6882d874b50db8"
       },
       {
@@ -381,7 +381,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 0.6712,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/emi_hope_blink.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/characters/emi_hope_blink.png",
         "local_sha256": "098daea76198d80900192164032dd39f3d0b4d14d78f7f8a878d4e67cb7a87b0"
       },
       {
@@ -397,7 +397,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 0.6712,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/emi_hope_neutral.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/characters/emi_hope_neutral.png",
         "local_sha256": "c56a945bc9c6472f41b74cbfbaa57d96b9807c5f0beb9c8ff5ec09ba06604798"
       },
       {
@@ -413,7 +413,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 0.6712,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/emi_hope_talk.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/characters/emi_hope_talk.png",
         "local_sha256": "76129975973acf4e60a92101028657c5dd6eb49705560e2953af981df9ae46b4"
       },
       {
@@ -429,7 +429,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 0.6845,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/emi_neutral.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/characters/emi_neutral.png",
         "local_sha256": "3b7a0e2f50dac7c0d1fbfc7ea1eb5aff990e278b59f73f67f66b8a8cea487750"
       },
       {
@@ -445,7 +445,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 0.6845,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/emi_talk.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/characters/emi_talk.png",
         "local_sha256": "f741c4f28fdea2899552b86824bce7ea47bba79f3392034df76c6f5288037f79"
       },
       {
@@ -461,7 +461,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 0.6982,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/kai_blink.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/characters/kai_blink.png",
         "local_sha256": "ebc751441660a77e74783f1126215a3ff06f6dab0554c5c282d9e22ca29ecb72"
       },
       {
@@ -477,7 +477,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 0.6982,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/kai_neutral.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/characters/kai_neutral.png",
         "local_sha256": "1219a11df059c41492c4a681586207af32526e947637e2c13bf85aa89cd4e252"
       },
       {
@@ -493,7 +493,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 0.6982,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/kai_talk.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/characters/kai_talk.png",
         "local_sha256": "542fe04bba8bcc98ebf087ec7b0983b806608bf5553135f859331a89db91fbf4"
       },
       {
@@ -509,7 +509,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 0.6593,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/kai_warm_blink.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/characters/kai_warm_blink.png",
         "local_sha256": "84d6d1a890c8c9d45118efd5add2ef13a53000694cb0a36e814a11ba6c51570e"
       },
       {
@@ -525,7 +525,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 0.6593,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/kai_warm_neutral.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/characters/kai_warm_neutral.png",
         "local_sha256": "10f8336f437590279c8921e9ee5f760ef771a2d88e248482f893bbf11534037f"
       },
       {
@@ -541,7 +541,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 0.6593,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/characters/kai_warm_talk.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/characters/kai_warm_talk.png",
         "local_sha256": "c07a9cd5dafdd30177a7ee6187c63a76a96e2ac373ad64f7b5dbbab2b3cff371"
       }
     ],
@@ -859,13 +859,13 @@
       ]
     },
     "sources": {
-      "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources",
+      "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources",
       "count": 27,
       "background_source_count": 18,
       "character_source_count": 2,
       "files": [
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/backgrounds_concept_v1.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/backgrounds_concept_v1.png",
           "bytes": 1753504,
           "sha256": "6e984d9328ae24d829909d08727c8e75f181009bcfbf7de9db0b18ce3b2d84df",
           "categories": [
@@ -878,7 +878,7 @@
           "mode": "RGB"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/backgrounds_source.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/backgrounds_source.png",
           "bytes": 650349,
           "sha256": "073549064ebfd0642cb0379310f7cc84f8ad99bb2baf49bfbbd0e1ef81678937",
           "categories": [
@@ -891,7 +891,7 @@
           "mode": "RGB"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_book_cart_source_v3.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/bg_book_cart_source_v3.png",
           "bytes": 1847976,
           "sha256": "3edf55523bf06a845cfd4ab3143316b24c3dda45c6733ceb1ee62a4150ef137a",
           "categories": [
@@ -904,7 +904,7 @@
           "mode": "RGB"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_end_archive_source_v2.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/bg_end_archive_source_v2.png",
           "bytes": 1723549,
           "sha256": "7534be2a4797061964bd8425342216ad36fc0fa31ee0f3a673c6b29479fe9a34",
           "categories": [
@@ -917,7 +917,7 @@
           "mode": "RGB"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_end_archive_source_v3.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/bg_end_archive_source_v3.png",
           "bytes": 1745803,
           "sha256": "d92fa5919a06bc01aa25229a810523f6a96a8a21d1d914fef63afb69a52cb760",
           "categories": [
@@ -930,7 +930,7 @@
           "mode": "RGB"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_end_play_source_v2.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/bg_end_play_source_v2.png",
           "bytes": 2024973,
           "sha256": "0870b69191666dd0841fa579ceff790b6183ec2f2157b661d2c6ff9f00b6435f",
           "categories": [
@@ -943,7 +943,7 @@
           "mode": "RGB"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_end_play_source_v3.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/bg_end_play_source_v3.png",
           "bytes": 2087324,
           "sha256": "d57571ea1ac16375a1cab806296ed455db6bf26bb8369715549dcd4cdb81930d",
           "categories": [
@@ -956,7 +956,7 @@
           "mode": "RGB"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_end_share_source_v2.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/bg_end_share_source_v2.png",
           "bytes": 1800609,
           "sha256": "4979ff4409ef2110206d82c0e85f5445e1c44c1f411389431fc892a5aea99252",
           "categories": [
@@ -969,7 +969,7 @@
           "mode": "RGB"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_end_share_source_v3.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/bg_end_share_source_v3.png",
           "bytes": 2019522,
           "sha256": "e54a689d763d9b4f416a4dd513354a20d9eede3ed6cb86860775fd990258a039",
           "categories": [
@@ -982,7 +982,7 @@
           "mode": "RGB"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_found_map_source_v2.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/bg_found_map_source_v2.png",
           "bytes": 1867350,
           "sha256": "08df9136d2d0152a81edfaaca522a35b2f84891129b817e2b326d21814126f17",
           "categories": [
@@ -995,7 +995,7 @@
           "mode": "RGB"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_home_shelf_source_v2.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/bg_home_shelf_source_v2.png",
           "bytes": 1600490,
           "sha256": "1418cbd8c27f6b063c28617aed609940acee73ccbf310e33ed76bc93b6340447",
           "categories": [
@@ -1008,7 +1008,7 @@
           "mode": "RGB"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_library_sale_source_v2.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/bg_library_sale_source_v2.png",
           "bytes": 1825241,
           "sha256": "82c1a171ef002299c7022f10e878fb6e6c0f87da71f17611594af2e6f29c4209",
           "categories": [
@@ -1021,7 +1021,7 @@
           "mode": "RGB"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_library_sort_source_v3.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/bg_library_sort_source_v3.png",
           "bytes": 2036637,
           "sha256": "530349855e9b0127b5fb9ffbdb38bf5cb3a452f9748f51d7f790892a1bf3cb6b",
           "categories": [
@@ -1034,7 +1034,7 @@
           "mode": "RGB"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_lost_box_source_v3.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/bg_lost_box_source_v3.png",
           "bytes": 1946675,
           "sha256": "e81b57b05ab6f9feb99ec9c337a6280b8093e63cd512cebaefc70a31e6432ec5",
           "categories": [
@@ -1047,7 +1047,7 @@
           "mode": "RGB"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_staff_desk_source_v3.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/bg_staff_desk_source_v3.png",
           "bytes": 1884632,
           "sha256": "0d22eed9c4a8efb1e6b10e46071bf6b6fa4785f25baff2e3b39b4b61913eb3c0",
           "categories": [
@@ -1060,7 +1060,7 @@
           "mode": "RGB"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_test_blue_source_v2.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/bg_test_blue_source_v2.png",
           "bytes": 1870716,
           "sha256": "2dbe583473621ca6dac80c29734c23fce22d953d0ddc9490d25fc384691c24a3",
           "categories": [
@@ -1073,7 +1073,7 @@
           "mode": "RGB"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_test_table_source_v2.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/bg_test_table_source_v2.png",
           "bytes": 1759943,
           "sha256": "a74c8ae001d8d9874afa9cd7224965535584395b3c0ae9553dbc7ca496a29a28",
           "categories": [
@@ -1086,7 +1086,7 @@
           "mode": "RGB"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/bg_title_source_v2.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/bg_title_source_v2.png",
           "bytes": 1559498,
           "sha256": "03065108d448fadfde1bf4ef2c786a47408f712c9fc31230f19d595b69825934",
           "categories": [
@@ -1099,7 +1099,7 @@
           "mode": "RGB"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/characters_concept_v1.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/characters_concept_v1.png",
           "bytes": 1864316,
           "sha256": "1e77b54f8943607d3aea20f31eb43fc1be0f2068fcc9aba76886cab65047dcc4",
           "categories": [
@@ -1112,7 +1112,7 @@
           "mode": "RGB"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/characters_source.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/characters_source.png",
           "bytes": 23128,
           "sha256": "e42456a3de6d8e369fb31fe0cf9168366879c94364fa4f5e23a247cb18a76606",
           "categories": [
@@ -1125,7 +1125,7 @@
           "mode": "RGBA"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/emi_base_master_source_v2.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/emi_base_master_source_v2.png",
           "bytes": 231799,
           "sha256": "2ed1e3d3007d1ccdcb44461a15395a0c55bebb6259a53703dd713fde9d641217",
           "categories": [],
@@ -1136,7 +1136,7 @@
           "mode": "RGBA"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/emi_hope_master_keyed_source_v2.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/emi_hope_master_keyed_source_v2.png",
           "bytes": 1169491,
           "sha256": "13e0a10e7841a0f268cd5bd4e41dc278c7da46792953ee7b8d7070c180f0b4d4",
           "categories": [],
@@ -1147,7 +1147,7 @@
           "mode": "RGBA"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/emi_hope_master_source_v2.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/emi_hope_master_source_v2.png",
           "bytes": 1567015,
           "sha256": "fb3d136fca347338369e1a5c0b5289663a197696b217937930ea4e39116a658a",
           "categories": [],
@@ -1158,7 +1158,7 @@
           "mode": "RGB"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/kai_base_master_source_v2.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/kai_base_master_source_v2.png",
           "bytes": 263510,
           "sha256": "fc88ce288eee2e71a744c03c7ca774d5db3af8a451a171f6e3360150f7a42446",
           "categories": [],
@@ -1169,7 +1169,7 @@
           "mode": "RGBA"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/kai_warm_master_keyed_source_v2.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/kai_warm_master_keyed_source_v2.png",
           "bytes": 1460716,
           "sha256": "df5b563afd8d40c01e276c2039fd4ad04cedb43a3ad51c2c0cea7812d0625bd7",
           "categories": [],
@@ -1180,7 +1180,7 @@
           "mode": "RGBA"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/kai_warm_master_source_v2.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/kai_warm_master_source_v2.png",
           "bytes": 1748604,
           "sha256": "ee2094852113f6dd26955117c4329e0bd37a7546d5a5e641e9cf598ec8f1e3db",
           "categories": [],
@@ -1191,7 +1191,7 @@
           "mode": "RGB"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/sources/references/wonderswan-color-blue-reference-public-domain.jpg",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources/references/wonderswan-color-blue-reference-public-domain.jpg",
           "bytes": 120559,
           "sha256": "67897be58c4b16c7317c277eaebf348d4bdbab0b1c3a015caee8d6bb15d741bc",
           "categories": [],
@@ -1204,7 +1204,7 @@
       ]
     },
     "contact_sheet": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/contact_sheet.png",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/contact_sheet.png",
       "exists": true,
       "bytes": 196278,
       "sha256": "f99fd0e1c56f9e08f8ad9a614e9b60352a2f0f89a3f7c0e8f8f07a249f42e385",
@@ -1216,7 +1216,7 @@
     },
     "review_sheets": {
       "scene_preview_sheet": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/scene_preview_sheet.png",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/scene_preview_sheet.png",
         "exists": true,
         "bytes": 252060,
         "sha256": "0f674d6cbf4899b7067523068986aa2f087e6ace5a1a5ea20858fdb8faeb0894",
@@ -1229,7 +1229,7 @@
         "luma_stddev": 53.125
       },
       "storyboard_sheet": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/assets/storyboard_sheet.png",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/storyboard_sheet.png",
         "exists": true,
         "bytes": 98205,
         "sha256": "55f15339294d7347d516b4b1b2482d5ee03f1450ac0f743dd1238c23febf3fca",
@@ -1242,20 +1242,20 @@
         "luma_stddev": 50.704
       },
       "report": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/review-sheets-report.json",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/review-sheets-report.json",
         "exists": true,
-        "bytes": 14301,
-        "sha256": "9272d705eb3b3c423d8d87d45e8da8809f26d96d680162b8fc8360077d85e9fa",
+        "bytes": 14319,
+        "sha256": "008bf48870b36fbce1299ce1e4399bc63d73029050f23385db4f8e78ac7b6a13",
         "ok": true,
         "review_sheet_schema_version": 2,
         "font": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/src/font.h",
           "exists": true,
           "bytes": 5470,
           "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
         },
         "project_file": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json",
           "exists": true,
           "bytes": 352004,
           "sha256": "1b1ff31bdf658ec4a173da1d96d02f3d3b415a7197a544fe8001144b25ec385f"
@@ -1301,7 +1301,7 @@
       }
     },
     "qa_report": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swanlight-ledger/reports/swanlight-ledger-qa-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/swanlight-ledger-qa-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,

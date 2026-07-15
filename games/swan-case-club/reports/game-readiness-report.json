@@ -1,14 +1,14 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-11T01:44:16.452188+00:00",
+  "generated_at_utc": "2026-07-15T18:15:42.342789+00:00",
   "readiness_scope": "Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.",
   "errors": [],
   "warnings": [],
   "facts": {
     "slug": "swan-case-club",
-    "game_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club",
-    "project": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/projects/swan-case-club.wscvn.json",
-    "asset_root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets",
+    "game_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club",
+    "project": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/projects/swan-case-club.wscvn.json",
+    "asset_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets",
     "thresholds": {
       "min_nodes": 8,
       "min_scene_nodes": 5,
@@ -47,7 +47,7 @@
       "max_route_states": 5000
     },
     "project_file": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/projects/swan-case-club.wscvn.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/projects/swan-case-club.wscvn.json",
       "bytes": 52287,
       "sha256": "5b0e681c5bbb816be432a9cb069571ec04c3818fc70804a7e38b0dc74a06c667"
     },
@@ -152,7 +152,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 1.0,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/backgrounds/market_stall.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/backgrounds/market_stall.png",
         "local_sha256": "ef03ae2001b8a059abe7f5857d5ef1a47ccb87785bd79a8498328e5ec714b66c"
       },
       {
@@ -168,7 +168,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 1.0,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/backgrounds/rooftop_swap.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/backgrounds/rooftop_swap.png",
         "local_sha256": "b916eb8c8891619c5bdd892cc1980561f3db2052fb757cc7d2a305d106994b94"
       },
       {
@@ -184,7 +184,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 1.0,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/backgrounds/tram_shelf.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/backgrounds/tram_shelf.png",
         "local_sha256": "95622ce2751389c2d6b4c76219952a320cd6a262f6f5776b69028997e782a08d"
       }
     ],
@@ -202,7 +202,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 0.5884,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/characters/mina_blink.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/characters/mina_blink.png",
         "local_sha256": "e59ab3b830464da47f9e4c5afcbc455fb5e91c8458e157e758cd0ff9fe85d990"
       },
       {
@@ -218,7 +218,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 0.5884,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/characters/mina_neutral.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/characters/mina_neutral.png",
         "local_sha256": "99d4ea98c57b1d400d23c885b5eaef94e7dcfa79019c1f5486405a01d461f849"
       },
       {
@@ -234,7 +234,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 0.5884,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/characters/mina_talk.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/characters/mina_talk.png",
         "local_sha256": "326f89c16834040e41741022a79e43a018203daad99dbbbaadd320d231bcc4e2"
       },
       {
@@ -250,7 +250,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 0.5754,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/characters/ren_blink.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/characters/ren_blink.png",
         "local_sha256": "bf2924da9b5739519f4b0e2419bdc70377e1bee08823ce5fe5574cf7cb9cb88a"
       },
       {
@@ -266,7 +266,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 0.5754,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/characters/ren_neutral.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/characters/ren_neutral.png",
         "local_sha256": "59916d7778fc52565a693737fcbc76937dff5977306f3a4d414b991a03f85299"
       },
       {
@@ -282,7 +282,7 @@
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 0.5754,
-        "local_path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/characters/ren_talk.png",
+        "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/characters/ren_talk.png",
         "local_sha256": "b0c39f97cace55e947f8ea502ecd1c0eb6a0c967efaa0f37884e5577bcbb3a2d"
       }
     ],
@@ -438,13 +438,13 @@
       ]
     },
     "sources": {
-      "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/sources",
+      "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/sources",
       "count": 2,
       "background_source_count": 1,
       "character_source_count": 1,
       "files": [
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/sources/backgrounds_source.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/sources/backgrounds_source.png",
           "bytes": 5182,
           "sha256": "8618cf6a70c0fe2a330e66b16ee0ab4c16a5d14d87e55a87f25dcf915eb86852",
           "categories": [
@@ -457,7 +457,7 @@
           "mode": "RGB"
         },
         {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/sources/characters_source.png",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/sources/characters_source.png",
           "bytes": 19582,
           "sha256": "4e0a10e5debbbb742601f6004c0b63dfe33df34eafb89597f2e9ddf9ad029957",
           "categories": [
@@ -472,7 +472,7 @@
       ]
     },
     "contact_sheet": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/contact_sheet.png",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/contact_sheet.png",
       "exists": true,
       "bytes": 13933,
       "sha256": "e551094ca9b412e867e79ebd24eccb176959f5d3c5de704b93757ed38706a66e",
@@ -484,7 +484,7 @@
     },
     "review_sheets": {
       "scene_preview_sheet": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/scene_preview_sheet.png",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/scene_preview_sheet.png",
         "exists": true,
         "bytes": 52603,
         "sha256": "804370e54e7661d480d834786dc772e10acd7973faa8800ac8236809d6708bc7",
@@ -497,7 +497,7 @@
         "luma_stddev": 48.498
       },
       "storyboard_sheet": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/assets/storyboard_sheet.png",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/storyboard_sheet.png",
         "exists": true,
         "bytes": 26485,
         "sha256": "e209f63484feb9d1d70fc8fd6fbfe81f799798c31d2c3f321efa17324f280d68",
@@ -510,20 +510,20 @@
         "luma_stddev": 46.828
       },
       "report": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/review-sheets-report.json",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/review-sheets-report.json",
         "exists": true,
-        "bytes": 11623,
-        "sha256": "4ac213ee55b967d37e29c622d7484f60fb7b8b154d3492920ec625dc4c912bd7",
+        "bytes": 11641,
+        "sha256": "74f80cccf86718e0e0a47f5b86aea34d8cc2090e3b17ac64ed6514476fdbb8ff",
         "ok": true,
         "review_sheet_schema_version": 2,
         "font": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/src/font.h",
           "exists": true,
           "bytes": 5470,
           "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
         },
         "project_file": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/projects/swan-case-club.wscvn.json",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/projects/swan-case-club.wscvn.json",
           "exists": true,
           "bytes": 52287,
           "sha256": "5b0e681c5bbb816be432a9cb069571ec04c3818fc70804a7e38b0dc74a06c667"
@@ -564,7 +564,7 @@
       }
     },
     "qa_report": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/swan-case-club-qa-report.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/swan-case-club-qa-report.json",
       "exists": true,
       "ok": true,
       "errors": 0,

@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-11T01:45:55.417574+00:00",
+  "generated_at_utc": "2026-07-15T18:13:56.061588+00:00",
   "errors": [],
   "cases": [
     {
@@ -9,7 +9,7 @@
       "actual_ok": true,
       "passed": true,
       "returncode": 0,
-      "output_tail": "Text contract report: /Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/text-contract-report.json\nText contract passed"
+      "output_tail": "Text contract report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/text-contract-report.json\nText contract passed"
     },
     {
       "name": "valid-fixture",
@@ -18,7 +18,7 @@
       "passed": true,
       "expected_error_text": "",
       "returncode": 0,
-      "output_tail": "Text contract report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-text-contract-lxb_m2w8/valid-fixture-assets/text-contract-report.json\nText contract passed",
+      "output_tail": "Text contract report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-text-contract-d60bmx9a/valid-fixture-assets/text-contract-report.json\nText contract passed",
       "errors": []
     },
     {
@@ -28,7 +28,7 @@
       "passed": true,
       "expected_error_text": "wraps to",
       "returncode": 1,
-      "output_tail": "Text contract report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-text-contract-lxb_m2w8/long-dialogue-wrap-assets/text-contract-report.json\n[x] scene_ok block 1: wraps to 5 lines, quality max 3",
+      "output_tail": "Text contract report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-text-contract-d60bmx9a/long-dialogue-wrap-assets/text-contract-report.json\n[x] scene_ok block 1: wraps to 5 lines, quality max 3",
       "errors": [
         "scene_ok block 1: wraps to 5 lines, quality max 3"
       ]
@@ -40,7 +40,7 @@
       "passed": true,
       "expected_error_text": "word length",
       "returncode": 1,
-      "output_tail": "Text contract report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-text-contract-lxb_m2w8/long-word-assets/text-contract-report.json\n[x] scene_ok block 1: word length 34 exceeds text width 26",
+      "output_tail": "Text contract report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-text-contract-d60bmx9a/long-word-assets/text-contract-report.json\n[x] scene_ok block 1: word length 34 exceeds text width 26",
       "errors": [
         "scene_ok block 1: word length 34 exceeds text width 26"
       ]
@@ -52,7 +52,7 @@
       "passed": true,
       "expected_error_text": "choice prompt",
       "returncode": 1,
-      "output_tail": "Text contract report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-text-contract-lxb_m2w8/long-choice-prompt-assets/text-contract-report.json\n[x] choice_ok: choice prompt is 36 chars, max 26",
+      "output_tail": "Text contract report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-text-contract-d60bmx9a/long-choice-prompt-assets/text-contract-report.json\n[x] choice_ok: choice prompt is 36 chars, max 26",
       "errors": [
         "choice_ok: choice prompt is 36 chars, max 26"
       ]
@@ -64,7 +64,7 @@
       "passed": true,
       "expected_error_text": "choice label",
       "returncode": 1,
-      "output_tail": "Text contract report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-text-contract-lxb_m2w8/long-choice-label-assets/text-contract-report.json\n[x] choice_ok: choice label 'Open the very old brass locker' is 30 chars, max 22",
+      "output_tail": "Text contract report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-text-contract-d60bmx9a/long-choice-label-assets/text-contract-report.json\n[x] choice_ok: choice label 'Open the very old brass locker' is 30 chars, max 22",
       "errors": [
         "choice_ok: choice label 'Open the very old brass locker' is 30 chars, max 22"
       ]
@@ -76,7 +76,7 @@
       "passed": true,
       "expected_error_text": "unsupported control tag",
       "returncode": 1,
-      "output_tail": "Text contract report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-text-contract-lxb_m2w8/unknown-tag-assets/text-contract-report.json\n[x] scene_ok: unsupported control tag '{shake}'",
+      "output_tail": "Text contract report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-text-contract-d60bmx9a/unknown-tag-assets/text-contract-report.json\n[x] scene_ok: unsupported control tag '{shake}'",
       "errors": [
         "scene_ok: unsupported control tag '{shake}'"
       ]
@@ -88,7 +88,7 @@
       "passed": true,
       "expected_error_text": "unsupported character",
       "returncode": 1,
-      "output_tail": "Text contract report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-text-contract-lxb_m2w8/non-ascii-assets/text-contract-report.json\n[x] scene_ok: unsupported character '\u2014' U+2014",
+      "output_tail": "Text contract report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-text-contract-d60bmx9a/non-ascii-assets/text-contract-report.json\n[x] scene_ok: unsupported character '\u2014' U+2014",
       "errors": [
         "scene_ok: unsupported character '\u2014' U+2014"
       ]
@@ -100,7 +100,7 @@
       "passed": true,
       "expected_error_text": "U+007F",
       "returncode": 1,
-      "output_tail": "Text contract report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-text-contract-lxb_m2w8/del-char-assets/text-contract-report.json\n[x] scene_ok: unsupported character '\\x7f' U+007F",
+      "output_tail": "Text contract report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-text-contract-d60bmx9a/del-char-assets/text-contract-report.json\n[x] scene_ok: unsupported character '\\x7f' U+007F",
       "errors": [
         "scene_ok: unsupported character '\\x7f' U+007F"
       ]
@@ -112,7 +112,7 @@
       "passed": true,
       "expected_error_text": "U+0009",
       "returncode": 1,
-      "output_tail": "Text contract report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-text-contract-lxb_m2w8/tab-char-assets/text-contract-report.json\n[x] choice_ok: unsupported character '\\t' U+0009",
+      "output_tail": "Text contract report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-text-contract-d60bmx9a/tab-char-assets/text-contract-report.json\n[x] choice_ok: unsupported character '\\t' U+0009",
       "errors": [
         "choice_ok: unsupported character '\\t' U+0009"
       ]

@@ -11,7 +11,7 @@ and neutral/talk/blink character families.
 ## Build Assets And Project
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/build_swan_case_club.py
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/build_swan_case_club.py
 ```
 
 ## Build ROM
@@ -21,27 +21,27 @@ copies the shared runtime into a game-local runtime, builds the ROM, and writes
 the smoke/audit reports without overwriting Signal's generated evidence.
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/build_wscvn_game.py swan-case-club
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/build_wscvn_game.py swan-case-club
 ```
 
 The build is considered good only after the readiness, smoke, build, and audit
 reports are `ok: true`:
 
 ```text
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/build-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/emulator-smoke-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/game-readiness-report.json
-/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/game-audit-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/build-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/emulator-smoke-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/game-readiness-report.json
+/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/game-audit-report.json
 ```
 
 ## Open In Emulator
 
 ```bash
-open -a /Applications/Mesen.app /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/runtime-local/swan-case-club.wsc
+open -a /Applications/Mesen.app /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/swan-case-club.wsc
 ```
 
 ## Package / Share Release
 
 ```bash
-python3 /Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/ship_wscvn_game.py swan-case-club
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/ship_wscvn_game.py swan-case-club
 ```

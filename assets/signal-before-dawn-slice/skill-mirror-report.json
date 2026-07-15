@@ -3,43 +3,43 @@
   "errors": [],
   "warnings": [],
   "facts": {
-    "generated_at_utc": "2026-07-11T01:47:54.856679+00:00",
+    "generated_at_utc": "2026-07-15T18:16:11.987108+00:00",
     "mirror": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/skills/build-wonderswan-vn",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn",
       "exists": true,
       "files": {
         "SKILL.md": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/skills/build-wonderswan-vn/SKILL.md",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn/SKILL.md",
           "exists": true,
-          "bytes": 15901,
-          "sha256": "a9784a1e7e10e6a24163ee078d91835d3f4556545c481ff5d4ae1bd5cffa8c72"
+          "bytes": 15945,
+          "sha256": "8fed0c7f598af8dcedcc13278f3881fd4c0179012ae0ea20d58f05db1e62dcef"
         },
         "agents/openai.yaml": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/skills/build-wonderswan-vn/agents/openai.yaml",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn/agents/openai.yaml",
           "exists": true,
           "bytes": 234,
           "sha256": "c54310c128b33e1e504450a4300f854981fe997823a91f3210f7071ccac5b647"
         },
         "references/audio-quality.md": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/skills/build-wonderswan-vn/references/audio-quality.md",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn/references/audio-quality.md",
           "exists": true,
-          "bytes": 6108,
-          "sha256": "d7a59d71b7d6715a175cc96d23cbada08bfbd1613d511a7f4ce041abb1073d6f"
+          "bytes": 6132,
+          "sha256": "acb460a8457438520b0f16912c75d5d9b882c1f85a5b4c172f4d409c977181c1"
         },
         "references/graphics-quality.md": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/skills/build-wonderswan-vn/references/graphics-quality.md",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn/references/graphics-quality.md",
           "exists": true,
-          "bytes": 13677,
-          "sha256": "70403a5dd121262581aa62a93b75a1705c2b40507a554e0315a61c15760be2c6"
+          "bytes": 13685,
+          "sha256": "53a1fa6ecde6af2a64b908c84ffb5a97b9b828f300fc7195880b58c5be69f403"
         },
         "references/local-workflow.md": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/skills/build-wonderswan-vn/references/local-workflow.md",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn/references/local-workflow.md",
           "exists": true,
-          "bytes": 44548,
-          "sha256": "e0b874ef32e540b34584e95f3de08bca2c0a4ca21769b3f1bb5a0c129334dc50"
+          "bytes": 45045,
+          "sha256": "5b55fb1afb1d54b6fa596c7f39f3bb714d3c589796793da0e24f3a82d18875cb"
         },
         "references/visual-contract-template.json": {
-          "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/skills/build-wonderswan-vn/references/visual-contract-template.json",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn/references/visual-contract-template.json",
           "exists": true,
           "bytes": 1257,
           "sha256": "c40b52e09311b77bcae1217d8ba6ffa98a6080a722b809eb3f11a41185c76fcc"
@@ -54,22 +54,22 @@
       "lines": 244
     },
     "openai_yaml": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/skills/build-wonderswan-vn/agents/openai.yaml"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn/agents/openai.yaml"
     },
     "graphics_quality": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/skills/build-wonderswan-vn/references/graphics-quality.md",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn/references/graphics-quality.md",
       "lines": 241
     },
     "local_workflow": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/skills/build-wonderswan-vn/references/local-workflow.md",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn/references/local-workflow.md",
       "lines": 868
     },
     "audio_quality": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/skills/build-wonderswan-vn/references/audio-quality.md",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn/references/audio-quality.md",
       "lines": 145
     },
     "visual_contract_template": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/skills/build-wonderswan-vn/references/visual-contract-template.json",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn/references/visual-contract-template.json",
       "valid_json": true,
       "schema_version": 1
     },
@@ -87,7 +87,7 @@
       ],
       "checked_file_count": 6,
       "differences": [],
-      "install_command": "mkdir -p \"/Users/nick/.codex/skills/build-wonderswan-vn\" && cp -R \"/Users/nick/Documents/GitHub/wonderswan-vn-lab/skills/build-wonderswan-vn/.\" \"/Users/nick/.codex/skills/build-wonderswan-vn/\" && python3 \"/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_build_wonderswan_vn_skill.py\" --require-installed-match",
+      "install_command": "mkdir -p \"/Users/nick/.codex/skills/build-wonderswan-vn\" && cp -R \"/Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn/.\" \"/Users/nick/.codex/skills/build-wonderswan-vn/\" && python3 \"/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_build_wonderswan_vn_skill.py\" --require-installed-match",
       "installed_files": [
         "SKILL.md",
         "agents/openai.yaml",

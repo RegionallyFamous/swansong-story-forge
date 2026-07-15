@@ -2,9 +2,9 @@
 
 - Slug: `pocket-harbor`
 - ROM: `pocket-harbor.wsc`
-- ROM SHA-256: `c315831a2687c2315cf72cbbb6a053cbad6e2080e92bf863ab07a480314c1420`
+- ROM SHA-256: `67a57f57eb9cd090d8fa07f71077b0eb4f640fcf9fb0a882bf4235133a4a2409`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0x4968` / `0x4968`
+- Recorded/real checksum: `0x431a` / `0x431a`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
 

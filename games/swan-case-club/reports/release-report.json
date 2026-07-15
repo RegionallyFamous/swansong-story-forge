@@ -1,28 +1,28 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-11T01:44:22.474661+00:00",
+  "generated_at_utc": "2026-07-15T18:15:48.385943+00:00",
   "errors": [],
-  "release_id": "20260711T014422Z-ad01b9dba381",
-  "release_dir": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T014422Z-ad01b9dba381",
+  "release_id": "20260715T181548Z-ad01b9dba381",
+  "release_dir": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260715T181548Z-ad01b9dba381",
   "zip": {
-    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T014422Z-ad01b9dba381.zip",
-    "bytes": 241348,
-    "sha256": "f5240bdd25cf04518cf1ce5ad9deff6275220504085082ac86b65c2bedafad4b"
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260715T181548Z-ad01b9dba381.zip",
+    "bytes": 241363,
+    "sha256": "01290b476b4042b2dfc8a78b0ec28f477347a73bc3a1212c29b6d9f26e315c0e"
   },
   "manifest": {
-    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/releases/20260711T014422Z-ad01b9dba381/manifest.json",
-    "sha256": "47ac524d217e4e9dc75d5d4bec9500de070c3a171c2790a1b598361a0b3edb05",
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260715T181548Z-ad01b9dba381/manifest.json",
+    "sha256": "4f3138f37b059e38b282c4c5772ab3b190841ae786c3411f331de6f2fc660e5b",
     "files": 31
   },
   "rom_sha256": "ad01b9dba38114c24b8e55049a8bbe0e61d6cc19fad6ec416fd8bb819247f88e",
   "audit": {
     "cmd": [
       "/opt/homebrew/opt/python@3.14/bin/python3.14",
-      "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py",
+      "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py",
       "swan-case-club",
       "--no-write"
     ],
     "returncode": 0,
-    "output": "Game audit check: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/swan-case-club/reports/game-audit-report.json\nGame audit passed"
+    "output": "Game audit check: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/game-audit-report.json\nGame audit passed"
   }
 }

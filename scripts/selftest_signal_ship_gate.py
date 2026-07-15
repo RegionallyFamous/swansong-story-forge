@@ -96,7 +96,7 @@ def main() -> int:
         "package_signal_before_dawn_slice.py",
         "verify_release_signal_before_dawn_slice.py",
         "doctor_signal_before_dawn_slice.py",
-        "doctor_wscvn_lab.py",
+        "doctor_story_forge.py",
     }
     missing_scripts = sorted(required_scripts - set(ship.SCRIPT_NAMES))
     add_case(
@@ -127,8 +127,8 @@ def main() -> int:
         "release-verify-report.json",
         "guard-selftest-report.json",
         "signal-ship-gate-guard-report.json",
-        "lab-doctor-build-games-report.json",
-        "lab-doctor-report.json",
+        "story-forge-doctor-build-games-report.json",
+        "story-forge-doctor-report.json",
     }
     missing_reports = sorted(required_reports - set(ship.EVIDENCE_REPORTS))
     add_case(
@@ -148,10 +148,10 @@ def main() -> int:
         "verify-release",
         "guard-selftest",
         "doctor-release",
-        "lab-doctor-build-games",
-        "lab-doctor",
+        "story-forge-doctor-build-games",
+        "story-forge-doctor",
         "release-inventory",
-        "lab-status",
+        "forge-status",
         "py-syntax",
         "git-diff-check",
     ]
@@ -181,19 +181,19 @@ def main() -> int:
         doctor_release=release_cmd,
     )
 
-    lab_build_cmd = cmds.get("lab-doctor-build-games") or []
-    lab_build_errors = []
+    forge_build_cmd = cmds.get("story-forge-doctor-build-games") or []
+    forge_build_errors = []
     for required_arg in ("--build-games", "--skip-signal", "--report"):
-        if required_arg not in lab_build_cmd:
-            lab_build_errors.append(f"lab-doctor-build-games is missing {required_arg}")
-    if not any(str(arg).endswith("lab-doctor-build-games-report.json") for arg in lab_build_cmd):
-        lab_build_errors.append("lab-doctor-build-games does not write the expected report")
+        if required_arg not in forge_build_cmd:
+            forge_build_errors.append(f"story-forge-doctor-build-games is missing {required_arg}")
+    if not any(str(arg).endswith("story-forge-doctor-build-games-report.json") for arg in forge_build_cmd):
+        forge_build_errors.append("story-forge-doctor-build-games does not write the expected report")
     add_case(
         cases,
         "lab-build-games-command-shape",
-        not lab_build_errors,
-        lab_build_errors,
-        lab_doctor_build_games=lab_build_cmd,
+        not forge_build_errors,
+        forge_build_errors,
+        lab_doctor_build_games=forge_build_cmd,
     )
 
     with tempfile.TemporaryDirectory(prefix="signal-ship-zip-facts-") as tmp:

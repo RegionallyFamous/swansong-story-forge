@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/releases/20260711T014348Z-1a31b5c94355.zip",
-      "bytes": 284145,
-      "sha256": "ccc8c7cd170e539e37b5e40345ff115ffe8a706a978ce5258111dde80091d63a"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260715T181513Z-1a31b5c94355.zip",
+      "bytes": 284169,
+      "sha256": "eac0e65d153ff4f387121f5e98b22ed981107568a7cfc145b0acb5d29b3a68c4"
     },
     "entries": 32,
     "members": 32,
@@ -24,8 +24,8 @@
       "readme": {
         "member": "docs/README.md",
         "exists": true,
-        "bytes": 1742,
-        "sha256": "84ff2b44ff8556264254803b0dea6b5b2a04b8955f414dd1a4c0aec8551cccfb"
+        "bytes": 1778,
+        "sha256": "c5d10b6ba073b1edd86512a2a2d920232fb60030cc0efdd38824fffc5af1be13"
       },
       "asset_builder": {
         "member": "source/build_catalog_after_midnight.py",
@@ -36,8 +36,8 @@
       "qa_report": {
         "member": "reports/catalog-after-midnight-qa-report.json",
         "exists": true,
-        "bytes": 2880,
-        "sha256": "5e06748d94c65e15bdc2f2f1ebe5548d8bd2d58883100d23fc105b465f457b1c"
+        "bytes": 2892,
+        "sha256": "f9d3b7ebd02f60747ee1c357e4408cbaabb1c75c1dd66026ec0064b27030f310"
       }
     },
     "runtime_inputs": {
@@ -99,7 +99,7 @@
       "duplicates": []
     },
     "current_workspace": {
-      "root": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight",
+      "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight",
       "checked": 31,
       "missing": [],
       "mismatches": [],
@@ -175,9 +175,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "eddf3b759b854672e68ca5d7c6e7a7af0e120bc92465f13b81a695240e063567",
+        "expected_sha256": "24e8a4c3448a9fbc5d9459c81e1668234bc0770e47df90d2cec46870aa0b4705",
         "exists": true,
-        "sha256": "eddf3b759b854672e68ca5d7c6e7a7af0e120bc92465f13b81a695240e063567"
+        "sha256": "24e8a4c3448a9fbc5d9459c81e1668234bc0770e47df90d2cec46870aa0b4705"
       },
       "packaged_source_count": 2,
       "backgrounds": {
@@ -270,7 +270,7 @@
       "present": true,
       "member": "reports/review-sheets-report.json",
       "project_file": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json",
         "bytes": 65380,
         "sha256": "ec49ab473b663b9f193394d551fb6776df924f7dd88c57a53b75ade1d5275039"
       },
@@ -302,7 +302,7 @@
         "end_lending"
       ],
       "font": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local/src/font.h",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/src/font.h",
         "bytes": 5470,
         "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
         "member": "runtime/src/font.h",
@@ -310,7 +310,7 @@
         "packaged_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
       },
       "scene_preview_sheet": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/scene_preview_sheet.png",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/scene_preview_sheet.png",
         "bytes": 66397,
         "sha256": "05f9c6a46ed84b578a83aa5255e3c56f2e8ba86998735cf9f62bec5cad602608",
         "member": "preview/scene_preview_sheet.png",
@@ -318,7 +318,7 @@
         "packaged_sha256": "05f9c6a46ed84b578a83aa5255e3c56f2e8ba86998735cf9f62bec5cad602608"
       },
       "storyboard_sheet": {
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/assets/storyboard_sheet.png",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/storyboard_sheet.png",
         "bytes": 33657,
         "sha256": "9e524614935241c08f4c930b11ac10fb07a178b58f5e47bcf31180953c03813d",
         "member": "preview/storyboard_sheet.png",
@@ -330,14 +330,14 @@
       "readiness": {
         "present": true,
         "member": "project/catalog-after-midnight.wscvn.json",
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json",
         "bytes": 65380,
         "sha256": "ec49ab473b663b9f193394d551fb6776df924f7dd88c57a53b75ade1d5275039"
       },
       "audit": {
         "present": true,
         "member": "project/catalog-after-midnight.wscvn.json",
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json",
         "bytes": 65380,
         "sha256": "ec49ab473b663b9f193394d551fb6776df924f7dd88c57a53b75ade1d5275039"
       }
@@ -345,7 +345,7 @@
     "audit_rom_binding": {
       "present": true,
       "member": "rom/catalog-after-midnight.wsc",
-      "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
       "bytes": 8388608,
       "sha256": "1a31b5c9435543c0d99d4c2c2c55170925285937e441ff537f507b31f2d74d37"
     },
@@ -353,14 +353,14 @@
       "project": {
         "present": true,
         "member": "project/catalog-after-midnight.wscvn.json",
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json",
         "bytes": 65380,
         "sha256": "ec49ab473b663b9f193394d551fb6776df924f7dd88c57a53b75ade1d5275039"
       },
       "rom": {
         "present": true,
         "member": "rom/catalog-after-midnight.wsc",
-        "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
         "sha256": "1a31b5c9435543c0d99d4c2c2c55170925285937e441ff537f507b31f2d74d37",
         "md5": "0x36ff0cea435f0478e17fefe0f29ec4de",
         "checksum": "0x7309"

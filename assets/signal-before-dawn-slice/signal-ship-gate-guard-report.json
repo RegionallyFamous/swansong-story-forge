@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-11T01:45:41.201286+00:00",
+  "generated_at_utc": "2026-07-15T18:13:41.335712+00:00",
   "errors": [],
   "cases": [
     {
@@ -53,10 +53,10 @@
           "verify-release",
           "guard-selftest",
           "doctor-release",
-          "lab-doctor-build-games",
-          "lab-doctor",
+          "story-forge-doctor-build-games",
+          "story-forge-doctor",
           "release-inventory",
-          "lab-status",
+          "forge-status",
           "py-syntax",
           "git-diff-check"
         ],
@@ -69,10 +69,10 @@
           "verify-release": 25,
           "guard-selftest": 26,
           "doctor-release": 27,
-          "lab-doctor-build-games": 28,
-          "lab-doctor": 29,
+          "story-forge-doctor-build-games": 28,
+          "story-forge-doctor": 29,
           "release-inventory": 30,
-          "lab-status": 31,
+          "forge-status": 31,
           "py-syntax": 32,
           "git-diff-check": 33
         }
@@ -85,12 +85,12 @@
       "facts": {
         "doctor_prepackage": [
           "/opt/homebrew/opt/python@3.14/bin/python3.14",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/doctor_signal_before_dawn_slice.py",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/doctor_signal_before_dawn_slice.py",
           "--skip-release"
         ],
         "doctor_release": [
           "/opt/homebrew/opt/python@3.14/bin/python3.14",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/doctor_signal_before_dawn_slice.py"
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/doctor_signal_before_dawn_slice.py"
         ]
       }
     },
@@ -101,11 +101,11 @@
       "facts": {
         "lab_doctor_build_games": [
           "/opt/homebrew/opt/python@3.14/bin/python3.14",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/doctor_wscvn_lab.py",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/doctor_story_forge.py",
           "--build-games",
           "--skip-signal",
           "--report",
-          "/Users/nick/Documents/GitHub/wonderswan-vn-lab/assets/signal-before-dawn-slice/lab-doctor-build-games-report.json"
+          "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/story-forge-doctor-build-games-report.json"
         ]
       }
     },
@@ -115,15 +115,15 @@
       "errors": [],
       "facts": {
         "zip_facts": {
-          "release_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-w_lmvyjz/20260710T000000Z-signal.zip",
+          "release_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-igaj1yb1/20260710T000000Z-signal.zip",
           "release_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc",
           "actual_zip": {
-            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-w_lmvyjz/20260710T000000Z-signal.zip",
+            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-igaj1yb1/20260710T000000Z-signal.zip",
             "exists": true,
             "bytes": 14,
             "sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
           },
-          "verified_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-w_lmvyjz/20260710T000000Z-signal.zip",
+          "verified_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-igaj1yb1/20260710T000000Z-signal.zip",
           "verified_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
         },
         "stale_errors": [
@@ -138,17 +138,17 @@
       "errors": [],
       "facts": {
         "bridge_facts": {
-          "runtime": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/runtime-local",
+          "runtime": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
           "build_mode": "full",
-          "release_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-a7pfr_bq/20260710T000000Z-signal.zip",
+          "release_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-5n3ie43y/20260710T000000Z-signal.zip",
           "release_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc",
           "actual_zip": {
-            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-a7pfr_bq/20260710T000000Z-signal.zip",
+            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-5n3ie43y/20260710T000000Z-signal.zip",
             "exists": true,
             "bytes": 14,
             "sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
           },
-          "verified_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-a7pfr_bq/20260710T000000Z-signal.zip",
+          "verified_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-5n3ie43y/20260710T000000Z-signal.zip",
           "verified_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
         }
       }
@@ -175,7 +175,7 @@
           "check_wscvn_text_contract.py",
           "check_wscvn_visual_contract.py",
           "doctor_signal_before_dawn_slice.py",
-          "doctor_wscvn_lab.py",
+          "doctor_story_forge.py",
           "make_signal_before_dawn_native_review.py",
           "make_signal_before_dawn_release_art.py",
           "make_signal_before_dawn_slice.py",
@@ -192,13 +192,13 @@
           "selftest_signal_before_dawn_tree_guards.py",
           "selftest_signal_before_dawn_visual_review_guards.py",
           "selftest_signal_ship_gate.py",
+          "selftest_story_forge_status.py",
           "selftest_wscvn_game_audit.py",
           "selftest_wscvn_game_builder.py",
           "selftest_wscvn_game_readiness.py",
           "selftest_wscvn_game_release.py",
           "selftest_wscvn_game_ship.py",
           "selftest_wscvn_graphics_contract.py",
-          "selftest_wscvn_lab_status.py",
           "selftest_wscvn_light_novel_readiness.py",
           "selftest_wscvn_release_inventory.py",
           "selftest_wscvn_rom_smoke.py",
@@ -212,7 +212,7 @@
           "ship_wscvn_game.py",
           "smoke_signal_before_dawn_rom.py",
           "smoke_wscvn_rom.py",
-          "status_wscvn_lab.py",
+          "status_story_forge.py",
           "validate_signal_before_dawn_slice.py",
           "verify_release_signal_before_dawn_slice.py",
           "verify_wscvn_game_release.py",
@@ -223,7 +223,7 @@
     }
   ],
   "facts": {
-    "ship_script": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/ship_signal_before_dawn_slice.py",
+    "ship_script": "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/ship_signal_before_dawn_slice.py",
     "command_names": [
       "pre-source-tree-check",
       "skill-mirror-check",
@@ -244,7 +244,7 @@
       "game-ship-guard",
       "release-inventory-guard",
       "game-audit-guard",
-      "lab-status-guard",
+      "forge-status-guard",
       "signal-ship-gate-guard",
       "doctor-prepackage",
       "source-tree-check",
@@ -253,10 +253,10 @@
       "verify-release",
       "guard-selftest",
       "doctor-release",
-      "lab-doctor-build-games",
-      "lab-doctor",
+      "story-forge-doctor-build-games",
+      "story-forge-doctor",
       "release-inventory",
-      "lab-status",
+      "forge-status",
       "py-syntax",
       "git-diff-check"
     ],

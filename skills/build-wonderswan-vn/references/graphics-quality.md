@@ -80,7 +80,7 @@ Generate source art for the final handheld use:
    master is not approved until the neutral face, open mouth, closed eyes, and
    any held prop all read at 96x128.
 
-Lab sample builders should pass their prepared neutral/talk/blink source cells
+Story Forge sample builders should pass their prepared neutral/talk/blink source cells
 through `scripts/wscvn_sprite_family.py`. It quantizes the neutral master once,
 locks RGB444 colors and alpha, and imports only the mouth or eye regions from
 the other cells. Run `scripts/selftest_wscvn_sprite_family.py` after changing

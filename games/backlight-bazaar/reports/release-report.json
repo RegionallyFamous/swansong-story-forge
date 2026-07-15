@@ -1,28 +1,28 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-11T01:43:41.758398+00:00",
+  "generated_at_utc": "2026-07-15T18:15:07.041586+00:00",
   "errors": [],
-  "release_id": "20260711T014341Z-36aaacd422ce",
-  "release_dir": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T014341Z-36aaacd422ce",
+  "release_id": "20260715T181506Z-36aaacd422ce",
+  "release_dir": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260715T181506Z-36aaacd422ce",
   "zip": {
-    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T014341Z-36aaacd422ce.zip",
-    "bytes": 239888,
-    "sha256": "c220e4a3fcbd0e49a6eeb9d533c27be9e7745865ab0f76e701b03f28cca5ac27"
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260715T181506Z-36aaacd422ce.zip",
+    "bytes": 239896,
+    "sha256": "538dd4899bedd2df15c20194be0b1a95cb4d1f0b6102073fdf2b63f1ca7c2017"
   },
   "manifest": {
-    "path": "/Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/releases/20260711T014341Z-36aaacd422ce/manifest.json",
-    "sha256": "6a0a7732c73f997a06f7f0620238d194d794a67e3c86a760044b1722483813e6",
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260715T181506Z-36aaacd422ce/manifest.json",
+    "sha256": "1db16438e243cbc7543b46aede6e54f7d80e81b2f984f9c00cb4e73327ded952",
     "files": 31
   },
   "rom_sha256": "36aaacd422ce00e75ba53b3ab0d489cc17d26bd8b9a966b6bc44cf393ee1199d",
   "audit": {
     "cmd": [
       "/opt/homebrew/opt/python@3.14/bin/python3.14",
-      "/Users/nick/Documents/GitHub/wonderswan-vn-lab/scripts/check_wscvn_game_project.py",
+      "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py",
       "backlight-bazaar",
       "--no-write"
     ],
     "returncode": 0,
-    "output": "Game audit check: /Users/nick/Documents/GitHub/wonderswan-vn-lab/games/backlight-bazaar/reports/game-audit-report.json\nGame audit passed"
+    "output": "Game audit check: /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/game-audit-report.json\nGame audit passed"
   }
 }

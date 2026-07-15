@@ -175,8 +175,8 @@ EXPECTED_REPORTS = [
     "graphics-contract-guard-report.json",
     "graphics-contract-report.json",
     "guard-selftest-report.json",
-    "lab-doctor-build-games-report.json",
-    "lab-doctor-report.json",
+    "story-forge-doctor-build-games-report.json",
+    "story-forge-doctor-report.json",
     "light-novel-readiness-guard-report.json",
     "light-novel-readiness-report.json",
     "polish-report.json",
@@ -240,7 +240,7 @@ EXPECTED_SCRIPT_FILES = [
     "scripts/check_wscvn_graphics_contract.py",
     "scripts/check_signal_before_dawn_tree.py",
     "scripts/doctor_signal_before_dawn_slice.py",
-    "scripts/doctor_wscvn_lab.py",
+    "scripts/doctor_story_forge.py",
     "scripts/make_signal_before_dawn_slice.py",
     "scripts/make_signal_before_dawn_native_review.py",
     "scripts/make_signal_before_dawn_release_art.py",
@@ -262,7 +262,7 @@ EXPECTED_SCRIPT_FILES = [
     "scripts/selftest_wscvn_game_audit.py",
     "scripts/selftest_wscvn_game_readiness.py",
     "scripts/selftest_wscvn_game_release.py",
-    "scripts/selftest_wscvn_lab_status.py",
+    "scripts/selftest_story_forge_status.py",
     "scripts/selftest_wscvn_light_novel_readiness.py",
     "scripts/selftest_wscvn_text_contract.py",
     "scripts/selftest_wscvn_visual_contract.py",
@@ -277,7 +277,7 @@ EXPECTED_SCRIPT_FILES = [
     "scripts/ship_wscvn_game.py",
     "scripts/smoke_signal_before_dawn_rom.py",
     "scripts/smoke_wscvn_rom.py",
-    "scripts/status_wscvn_lab.py",
+    "scripts/status_story_forge.py",
     "scripts/validate_signal_before_dawn_slice.py",
     "scripts/verify_release_signal_before_dawn_slice.py",
     "scripts/verify_wscvn_game_release.py",
@@ -331,7 +331,7 @@ EXPECTED_UNTRACKED_FILES = (
     | {f"assets/signal-before-dawn-slice/{name}" for name in EXPECTED_REPORTS}
     | set(EXPECTED_AUDIO_FILES)
     | EXPECTED_PUBLIC_RELEASE_FILES
-    | {"runtime-patches/visual-novel-creator-lab-runtime.patch"}
+    | {"runtime-patches/visual-novel-creator-story-forge-runtime.patch"}
 )
 IGNORED_GENERATED_PATHS = {
     "assets/signal-before-dawn-slice/latest-build.log",
@@ -560,7 +560,7 @@ def check_game_builder_project_timestamps(path: Path, errors: list[str]) -> dict
 def check_gitignore(errors: list[str]) -> dict[str, Any]:
     path = ROOT / ".gitignore"
     if not path.exists():
-        errors.append("Missing wonderswan-vn-lab/.gitignore")
+        errors.append("Missing swansong-story-forge/.gitignore")
         return {"exists": False}
     lines = set(path.read_text(encoding="utf-8").splitlines())
     missing = sorted(REQUIRED_GITIGNORE_LINES - lines)
@@ -745,9 +745,9 @@ def check_git_pollution(errors: list[str], warnings: list[str]) -> dict[str, Any
     for path in sorted(unignored_generated_junk):
         errors.append(f"Generated junk is unignored: {path}")
     for path in sorted(unexpected_untracked):
-        errors.append(f"Unexpected untracked lab path: {path}")
+        errors.append(f"Unexpected untracked Story Forge path: {path}")
     for path in sorted(unexpected_ignored):
-        warnings.append(f"Unexpected ignored lab path: {path}")
+        warnings.append(f"Unexpected ignored Story Forge path: {path}")
 
     facts.update(
         {

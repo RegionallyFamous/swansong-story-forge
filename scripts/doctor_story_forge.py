@@ -17,10 +17,10 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 REPO_ROOT = ROOT
 ASSET_ROOT = ROOT / "assets" / "signal-before-dawn-slice"
-REPORT = ASSET_ROOT / "lab-doctor-report.json"
+REPORT = ASSET_ROOT / "story-forge-doctor-report.json"
 MEDNAFEN = Path("/opt/homebrew/bin/mednafen")
-LAB_STATUS_REPORT = Path("/private/tmp/wscvn-lab-doctor-status-report.json")
-LAB_STATUS_INDEX = ROOT / "CURRENT_RELEASES.md"
+FORGE_STATUS_REPORT = Path("/private/tmp/story-forge-doctor-status-report.json")
+FORGE_STATUS_INDEX = ROOT / "CURRENT_RELEASES.md"
 
 CORE_GUARDS = [
     ("source_tree", "check_signal_before_dawn_tree.py"),
@@ -32,13 +32,13 @@ CORE_GUARDS = [
     ("game_ship_guard", "selftest_wscvn_game_ship.py"),
     ("game_audit_guard", "selftest_wscvn_game_audit.py"),
     ("release_inventory_guard", "selftest_wscvn_release_inventory.py"),
-    ("lab_status_guard", "selftest_wscvn_lab_status.py"),
+    ("forge_status_guard", "selftest_story_forge_status.py"),
     ("signal_ship_gate_guard", "selftest_signal_ship_gate.py"),
 ]
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Run a lab-level health check for the WSC VN workflow.")
+    parser = argparse.ArgumentParser(description="Run a Story Forge-wide health check for the WSC VN workflow.")
     parser.add_argument("--build-games", action="store_true", help="Rebuild, smoke-test, package, and verify every games/<slug> project.")
     parser.add_argument("--deep", action="store_true", help="Run deep Signal checks and rebuild, package, and verify all game projects.")
     parser.add_argument("--skip-signal", action="store_true", help="Skip the Signal vertical-slice doctor.")
@@ -130,21 +130,21 @@ def markdown_index_summary(index: Path, status_report: Path, errors: list[str]) 
         "fingerprint_matches": False,
     }
     if not index.exists():
-        errors.append(f"Lab status index is missing: {index}")
+        errors.append(f"Story Forge status index is missing: {index}")
         return summary
     text = index.read_text(encoding="utf-8")
     match = re.search(r"^- Status fingerprint: `([^`]+)`$", text, flags=re.MULTILINE)
     if match:
         summary["index_status_fingerprint"] = match.group(1)
     else:
-        errors.append(f"Lab status index is missing its status fingerprint: {index}")
+        errors.append(f"Story Forge status index is missing its status fingerprint: {index}")
         return summary
     if not expected_fingerprint:
-        errors.append(f"Lab status report is missing status_fingerprint: {status_report}")
+        errors.append(f"Story Forge status report is missing status_fingerprint: {status_report}")
         return summary
     summary["fingerprint_matches"] = summary["index_status_fingerprint"] == expected_fingerprint
     if not summary["fingerprint_matches"]:
-        errors.append(f"Lab status index fingerprint does not match status report: {index}")
+        errors.append(f"Story Forge status index fingerprint does not match status report: {index}")
     return summary
 
 
@@ -376,7 +376,7 @@ def should_run_release_inventory(skip_games: bool) -> bool:
     return not skip_games
 
 
-def should_run_lab_status(skip_games: bool) -> bool:
+def should_run_forge_status(skip_games: bool) -> bool:
     return not skip_games
 
 
@@ -497,7 +497,7 @@ def main() -> int:
         result = run_command(name, [sys.executable, str(ROOT / "scripts" / script)], env=env, timeout=90)
         commands[name] = result
         if result["returncode"] != 0:
-            errors.append(f"Lab guard failed: {name}")
+            errors.append(f"Story Forge guard failed: {name}")
 
     result = run_command(
         "skill-mirror-live",
@@ -558,32 +558,32 @@ def main() -> int:
     else:
         warnings.append("Release inventory audit skipped with game project checks")
 
-    if should_run_lab_status(args.skip_games):
+    if should_run_forge_status(args.skip_games):
         result = run_command(
-            "lab-status",
+            "forge-status",
             [
                 sys.executable,
-                str(ROOT / "scripts" / "status_wscvn_lab.py"),
+                str(ROOT / "scripts" / "status_story_forge.py"),
                 "--report",
-                str(LAB_STATUS_REPORT),
+                str(FORGE_STATUS_REPORT),
                 "--index",
-                str(LAB_STATUS_INDEX),
+                str(FORGE_STATUS_INDEX),
             ],
             env=env,
             timeout=120,
         )
-        commands["lab_status"] = result
+        commands["forge_status"] = result
         if result["returncode"] != 0:
-            errors.append("Lab status check failed")
-        facts["lab_status_report"] = check_report_ok(
-            LAB_STATUS_REPORT,
+            errors.append("Story Forge status check failed")
+        facts["forge_status_report"] = check_report_ok(
+            FORGE_STATUS_REPORT,
             errors,
             warnings,
-            "lab status",
+            "Story Forge status",
         )
-        facts["lab_status_index"] = markdown_index_summary(LAB_STATUS_INDEX, LAB_STATUS_REPORT, errors)
+        facts["forge_status_index"] = markdown_index_summary(FORGE_STATUS_INDEX, FORGE_STATUS_REPORT, errors)
     else:
-        warnings.append("Lab status check skipped with game project checks")
+        warnings.append("Story Forge status check skipped with game project checks")
 
     payload = {
         "ok": not errors,
@@ -594,7 +594,7 @@ def main() -> int:
         "commands": commands,
     }
     write_report(report, payload)
-    print(f"Lab doctor report: {report}")
+    print(f"Story Forge doctor report: {report}")
     if warnings:
         print(f"Warnings: {len(warnings)}")
         for warning in warnings:
@@ -604,7 +604,7 @@ def main() -> int:
         for error in errors:
             print(f"  [x] {error}")
         return 1
-    print("Lab doctor passed")
+    print("Story Forge doctor passed")
     return 0
 
 

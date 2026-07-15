@@ -207,7 +207,7 @@ def check_readiness_report(report: dict[str, Any], *, project: Path, counts: dic
 def audit_game(
     slug: str,
     *,
-    lab_root: Path = ROOT,
+    forge_root: Path = ROOT,
     project: Path | None = None,
     runtime: Path | None = None,
     build_report: Path | None = None,
@@ -218,7 +218,7 @@ def audit_game(
     write_report: bool = True,
 ) -> tuple[int, dict[str, Any], Path]:
     slug = validate_slug(slug)
-    game_root = lab_root / "games" / slug
+    game_root = forge_root / "games" / slug
     project = (project or game_root / "projects" / f"{slug}.wscvn.json").expanduser().resolve()
     runtime = (runtime or game_root / "runtime-local").expanduser().resolve()
     name = default_name_for_project(project)

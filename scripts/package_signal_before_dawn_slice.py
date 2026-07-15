@@ -24,7 +24,7 @@ SPRITE_ART_DIRECTION = ROOT / "docs" / "sprite-art-direction.md"
 REUSABLE_SPRITE_WORKFLOW = ROOT / "docs" / "reusable-wonderswan-sprite-workflow.md"
 CROSS_CONSOLE_TEXT_RESEARCH = ROOT / "docs" / "cross-console-text-tooling-research.md"
 RUNTIME_AUDIO_TIMING = ROOT / "docs" / "runtime-audio-timing.md"
-RUNTIME_PATCH = ROOT / "runtime-patches" / "visual-novel-creator-lab-runtime.patch"
+RUNTIME_PATCH = ROOT / "runtime-patches" / "visual-novel-creator-story-forge-runtime.patch"
 RELEASE_ROOT = ROOT / "releases" / "signal-before-dawn-slice"
 RELEASE_REPORT = ASSET_ROOT / "release-report.json"
 ART_ASSET_SECTIONS = ("backgrounds", "characters", "sources")
@@ -488,7 +488,7 @@ def copy_release_files(release_dir: Path, build: dict[str, Any]) -> list[Path]:
         "docs/reusable-wonderswan-sprite-workflow.md": REUSABLE_SPRITE_WORKFLOW,
         "docs/cross-console-text-tooling-research.md": CROSS_CONSOLE_TEXT_RESEARCH,
         "docs/runtime-audio-timing.md": RUNTIME_AUDIO_TIMING,
-        "runtime-patches/visual-novel-creator-lab-runtime.patch": RUNTIME_PATCH,
+        "runtime-patches/visual-novel-creator-story-forge-runtime.patch": RUNTIME_PATCH,
         **{f"skill/build-wonderswan-vn/{name}": SKILL_MIRROR / name for name in SKILL_FILES},
         **{f"auditions/{name}": ASSET_ROOT / "auditions" / name for name in AUDITION_EVIDENCE},
         **{f"audio/{name}": AUDIO_ROOT / name for name in AUDIO_EVIDENCE},

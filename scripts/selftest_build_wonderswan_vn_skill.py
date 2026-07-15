@@ -125,7 +125,7 @@ def missing_skill_routing_case(case_dir: Path) -> dict[str, Any]:
 def missing_local_workflow_release_proof_case(case_dir: Path) -> dict[str, Any]:
     mirror = copy_mirror(case_dir)
     workflow = mirror / "references" / "local-workflow.md"
-    text = workflow.read_text(encoding="utf-8").replace("lab-doctor-build-games-report.json", "lab-doctor-report.json")
+    text = workflow.read_text(encoding="utf-8").replace("story-forge-doctor-build-games-report.json", "story-forge-doctor-report.json")
     workflow.write_text(text, encoding="utf-8")
     report = case_dir / "report.json"
     result = run_checker(mirror, case_dir / "not-installed", report)
@@ -133,7 +133,7 @@ def missing_local_workflow_release_proof_case(case_dir: Path) -> dict[str, Any]:
         "missing-local-workflow-release-proof",
         result,
         False,
-        expected_text="local-workflow.md missing required snippet: lab-doctor-build-games-report.json",
+        expected_text="local-workflow.md missing required snippet: story-forge-doctor-build-games-report.json",
         report=report,
     )
 
