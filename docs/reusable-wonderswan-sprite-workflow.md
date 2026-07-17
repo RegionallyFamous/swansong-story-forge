@@ -40,15 +40,23 @@ Wonderful target headers under `/opt/wonderful/target/wswan`.
 
 ## Source Sheet Contract
 
-Generate character source as a three-frame sheet on flat `#00ff00`:
+Generate character source as one master pose or a three-mood sheet on flat
+`#00ff00`:
 
-1. Frame 1: neutral or mood base.
-2. Frame 2: talking or a second mood.
-3. Frame 3: blink or a third mood.
+1. Frame 1: base mood master.
+2. Frame 2: optional second mood master.
+3. Frame 3: optional third mood master.
 
-Every frame must keep the same camera, scale, pose, costume, lighting, and head
-placement. A sheet that changes the face angle between frames usually creates
-animation jitter after conversion.
+Every mood master must keep a controlled camera, scale, costume, and lighting.
+Talking and blinking are never separate ImageGen frames. Derive them locally
+from each selected master after fitting and palette locking, so a generated
+face-angle change cannot become animation jitter.
+
+For mechanical characters, talking is a compact sensor or comm-light pulse,
+not a painted mouth. Use tight authored masks and color-connected sensor seeds
+on the locked neutral frame, recoloring only those components with an existing
+sampled palette color. Broad horizontal face/visor bars are always a failed
+frame even if the pixel-delta guard happens to pass.
 
 Good source sheets have:
 
@@ -64,10 +72,9 @@ Good source sheets have:
 Base character sheet:
 
 ```text
-Original WonderSwan Color visual novel character sprite sheet, flat #00ff00
-background for chroma key, three frames left to right: neutral, talking,
-blink. Same character, same pose, same camera, same scale, same lighting in
-all frames. 1990s handheld pixel-art VN portrait, 96x128 final sprite target,
+Original WonderSwan Color visual novel character master, flat #00ff00
+background for chroma key, one neutral pose with open eyes and a relaxed closed
+mouth. 1990s handheld pixel-art VN portrait, 96x128 final sprite target,
 large readable eyes, graphic mouth shapes, crisp pixel clusters, dark colored
 outline, limited 15-color sprite palette feel, strong hair silhouette, simple
 collar silhouette, bust portrait, no text, no labels, no panel borders, no
@@ -154,9 +161,21 @@ jitter.
 Use `--sheet-kind base` for a normal character base sheet. It inspects the
 first source column as the neutral pose and derives talk/blink locally, which
 prevents source-sheet pose drift from becoming animation shimmer. Use
-`--sheet-kind expression` for mood sheets. Use `--sheet-kind animation` only
-when a project deliberately wants to ship all three source columns as the
-runtime animation frames and is willing to fail on silhouette drift.
+`--sheet-kind expression` for mood sheets. Do not use independently generated
+columns as runtime neutral/talk/blink animation frames.
+
+For integration evidence, assemble the exact final 96x128 neutral, talk, and
+blink PNGs into one three-column strip and use `--sheet-kind animation
+--runtime-ready`. Runtime-ready mode reads each final column byte-for-byte; it
+does not recrop, resize, or requantize a proxy. After visually inspecting that
+sheet at native and nearest-neighbor scale, use the refresh helpers to bind the
+current files:
+
+```bash
+python3 scripts/refresh_wscvn_asset_provenance.py <slug>
+python3 scripts/refresh_wscvn_sprite_auditions.py <slug> --approve \
+  --reviewer codex --notes "Exact runtime family inspected at 1x and enlarged."
+```
 
 For before/after comparisons, pass multiple sources:
 
@@ -336,9 +355,13 @@ In project generators, keep these as data entries, not hard-coded branches. A
 new face should get a small mouth profile with an anchor, clear box, dark
 points, and warm points that can be auditioned against its source sheet.
 
-Blink profiles are similar. The eyes should close clearly without repainting
-the whole upper face. A blink that only changes two pixels is invisible; a
-blink that repaints hair fringe creates shimmer.
+Blink profiles are stricter. Human eyes use compact one-pixel eyelid arcs
+inside actual eye apertures. Mechanical eyes use tight, per-design mono-eye,
+dual-eye, or visor masks. Never reuse fixed face rectangles. Current gates
+allow no alpha change, no changed pixel outside the approved eye/sensor band,
+no more than 240 changed pixels, and no more than 18 pixels of vertical change.
+Inspect at native 1x: the metrics prevent morphing but cannot decide whether an
+eyelid is attractive.
 
 ## Good Enough Before Integration
 

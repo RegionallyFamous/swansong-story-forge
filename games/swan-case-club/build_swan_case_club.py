@@ -13,7 +13,8 @@ from PIL import Image, ImageDraw
 
 LAB_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(LAB_ROOT / "scripts"))
-from wscvn_sprite_family import build_locked_sprite_family
+from wscvn_text_layout import normalize_project_text
+from wscvn_sprite_family import build_locked_sprite_family, derive_human_blink
 
 
 GAME_ROOT = Path(__file__).resolve().parent
@@ -410,7 +411,19 @@ def crop_characters() -> dict[str, Path]:
             )
             for col in range(3)
         ]
-        family = build_locked_sprite_family(*prepared)
+        # ImageGen supplies one locked pose master. Talking copies only the
+        # mouth patch; blinking is derived from neutral so the face cannot jump.
+        family = build_locked_sprite_family(
+            prepared[0],
+            prepared[1],
+            prepared[0],
+            blink_regions=(),
+        )
+        family["blink"] = derive_human_blink(
+            family["neutral"],
+            eye_regions=((30, 39, 43, 49), (53, 39, 66, 49)),
+            skin_points=((48, 55), (48, 55)),
+        )
         for frame in frames:
             final = family[frame]
             path = CHAR_ROOT / f"{name}_{frame}.png"
@@ -603,7 +616,7 @@ def make_track() -> dict[str, Any]:
     return {"id": "track_swan_case_club", "name": "Case Club Chime", "bpm": 108, "v": 1, "channels": [ch1, ch2, ch3, ch4]}
 
 
-def make_nodes() -> list[dict[str, Any]]:
+def make_nodes_legacy() -> list[dict[str, Any]]:
     title = node_base("title", "title", "Title Screen")
     title.update(
         {
@@ -820,6 +833,70 @@ def make_nodes() -> list[dict[str, Any]]:
     ]
 
 
+def make_nodes() -> list[dict[str, Any]]:
+    """Expand the club hunt into a complete meeting with callbacks and breathing room."""
+    texture = [
+        "Rain beads on the tram window while the white clamshell shines under the club's blue lamp.",
+        "The index cards smell faintly of pencil, plastic sleeves, and noodles eaten over old listings.",
+        "A tiny case latch snaps nearby, and both members look up as if attendance were called.",
+        "The club melody skips through four bright notes, serious about nothing except returning on time.",
+        "Market lanterns trail across the wet roof, giving every scratched shell a brief gold edge.",
+        "The test unit's tired button accepts another press and rewards it with one brave blue pixel.",
+        "A duplicate puzzle cart waits in Ren's bag, suddenly heavier now that a fair trade is possible.",
+    ]
+    bond = [
+        "Mina quotes the first club rule; Ren supplies the forgotten exception and earns a reluctant smile.",
+        "Their lunch-money joke returns, but beneath it sits a promise never to make collecting hurt.",
+        "Ren knows Mina's catalog shorthand; Mina has adopted his habit of asking for stories.",
+        "They leave a silence after Satou's name, treating an old save as presence rather than spooky trivia.",
+        "Neither member owns the club; every good decision is simply another line in their shared index.",
+    ]
+    stakes = [
+        "Comet Post can complete a wish list, yet Satou's ninety-nine hours resist becoming decoration.",
+        "The seller's story changes the conversation from winning a grail to accepting responsibility.",
+        "Preserving, trading, and copying notes protect different things, so no choice stays harmless.",
+        "The last tram approaches, turning inspection into the club's first difficult vote.",
+        "A perfect case would be easy to admire; an honest club record must explain what they changed.",
+        "The rooftop conclusion will echo the first inspection, proving which evidence they truly valued.",
+    ]
+    phases = [
+        "They begin with the visible facts, refusing to let the wish list speak louder than the object.",
+        "Then one detail complicates the rule and calls an earlier club joke back with new meaning.",
+        "Finally they pause long enough to hear both excitement and responsibility in the same small click.",
+    ]
+    ending_payoffs = {
+        "rooftop_archive": "Mina sleeves Satou's save beside a blue archive card marked PRESERVED, NOT OWNED.",
+        "rooftop_trade": "Ren watches the duplicate leave in a new pocket and adds FAIR TABLE to the club index.",
+        "rooftop_notes": "Mina opens the club log to Ren's copied passwords and a blank line for the next game.",
+    }
+    pivots = {"case_opens", "tram_test", "save_file", "rooftop_archive", "rooftop_trade", "rooftop_notes"}
+    out: list[dict[str, Any]]=[]; serial=0
+    for node in make_nodes_legacy():
+        if node.get("type") != "scene": out.append(node); continue
+        old_next=node["next"]; source=[p for p in node.get("dialogue","").split("{pause}") if p]
+        for slot in range(3):
+            clone=dict(node); clone["id"]=node["id"] if slot==0 else f"{node['id']}__beat{slot+1}"
+            clone["name"]=node["name"] if slot==0 else f"{node['name']} - {'Discussion' if slot==1 else 'Club Note'}"
+            clone["next"]=f"{node['id']}__beat{slot+2}" if slot<2 else old_next
+            anchor=(source[slot] if slot<len(source)
+                    else "The club's practical question has become personal enough to require an honest vote.")
+            pages=(anchor,texture[serial%7],bond[serial%5],stakes[serial%6],phases[slot])
+            if old_next == "end" and slot == 2:
+                # SwanSong captures the settled final page of the final scene.
+                # Keep each ending's authored payoff last so separate endings
+                # cannot converge on the same shared cadence paragraph.
+                pages=(*pages[1:], ending_payoffs[node["id"]])
+            if any(len(p)>100 for p in pages):
+                raise ValueError(f"long-form page exceeds limit in {clone['id']}: {max(pages, key=len)}")
+            clone["dialogue"]="{pause}".join(pages)
+            if slot:
+                clone["sceneFlagOps"]=[]; clone["musicAction"]="keep"; clone["musicTrack"]=""
+            elif node["id"] in pivots:
+                clone["musicAction"]="change"; clone["musicTrack"]="track_swan_case_club"
+            out.append(clone); serial+=1
+    return out
+
+
 def make_project(backgrounds: dict[str, Path], characters: dict[str, Path]) -> dict[str, Any]:
     created, modified = project_timestamps()
     bg_names = {
@@ -1002,7 +1079,7 @@ def main() -> int:
     generate_character_source()
     backgrounds = crop_backgrounds()
     characters = crop_characters()
-    project = make_project(backgrounds, characters)
+    project = normalize_project_text(make_project(backgrounds, characters))
     PROJECT_PATH.write_text(json.dumps(project, indent=2) + "\n", encoding="utf-8")
     make_contact_sheet(backgrounds, characters)
     write_report(project, backgrounds, characters)

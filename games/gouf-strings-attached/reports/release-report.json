@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-17T02:46:43.582134+00:00",
+  "errors": [],
+  "release_id": "20260717T024643Z-1aa677e61c4c",
+  "release_dir": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/releases/20260717T024643Z-1aa677e61c4c",
+  "zip": {
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/releases/20260717T024643Z-1aa677e61c4c.zip",
+    "bytes": 14180027,
+    "sha256": "9e2522e9e9dbb379e36addf856080b2be077e69c4fd92dda3d092c5d9b809634"
+  },
+  "manifest": {
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/releases/20260717T024643Z-1aa677e61c4c/manifest.json",
+    "sha256": "7b6cddd57ec84db14f402e5e5facdb55bfe0cb3454262cc422216fc3f30ac093",
+    "files": 44
+  },
+  "rom_sha256": "1aa677e61c4c3a41586f6964a7819d1cda59bf22aac0f15dd1549c43e0671c1f",
+  "audit": {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py",
+      "gouf-strings-attached",
+      "--no-write"
+    ],
+    "returncode": 0,
+    "output": "Game audit check: /Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/reports/game-audit-report.json\nGame audit passed"
+  }
+}

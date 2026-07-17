@@ -79,6 +79,13 @@ emulator proof should be clearly non-silent, remain below clipping, and usually
 land near `-36..-18 dBFS` RMS and `-18..-3 dBFS` peak. These ranges are review
 guidance, not automatic mastering targets.
 
+The compiled-ROM release gate also reads SwanSong's normalized native audio
+ABI on every exhaustive route. Require finite stereo 48 kHz batches, reject a
+clipped-sample share above 0.1%, reject silence when the project defines audio,
+and retain `assets/swansong-playthrough/route-N-audio.wav` by hash. Keep the
+Mednafen recording as independent proof; it does not replace this player-native
+stream check.
+
 Check harmony step by step. Sparse retro voices make accidental semitone
 collisions unusually obvious. Major sevenths and suspensions may be deliberate;
 unresolved clashes at a loop boundary usually are not.

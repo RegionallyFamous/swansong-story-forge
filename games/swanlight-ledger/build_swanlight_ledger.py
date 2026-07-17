@@ -3,12 +3,19 @@ from __future__ import annotations
 
 import base64
 import json
+import sys
 from collections import deque
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 from PIL import Image, ImageDraw
+
+
+LAB_ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(LAB_ROOT / "scripts"))
+from wscvn_text_layout import normalize_project_text
+from wscvn_sprite_family import derive_human_blink
 
 
 GAME_ROOT = Path(__file__).resolve().parent
@@ -66,7 +73,6 @@ CHARACTER_SPECS = [
         "target_h": 128,
         "skin": (47, 58),
         "eyes": [(31, 43, 40, 50), (54, 43, 63, 50)],
-        "blink_y": 47,
         "mouth": (40, 58, 54, 65),
         "mouth_y": 61,
         "source_mouth_open": False,
@@ -78,7 +84,6 @@ CHARACTER_SPECS = [
         "target_h": 122,
         "skin": (48, 61),
         "eyes": [(30, 47, 42, 56), (53, 47, 65, 56)],
-        "blink_y": 52,
         "mouth": (40, 63, 57, 70),
         "mouth_y": 67,
         "source_mouth_open": False,
@@ -91,7 +96,6 @@ CHARACTER_SPECS = [
         "target_h": 149,
         "skin": (47, 47),
         "eyes": [(31, 35, 40, 44), (53, 35, 62, 44)],
-        "blink_y": 40,
         "mouth": (39, 50, 54, 57),
         "mouth_y": 53,
         "source_mouth_open": True,
@@ -104,7 +108,6 @@ CHARACTER_SPECS = [
         "target_h": 128,
         "skin": (48, 47),
         "eyes": [(30, 35, 43, 44), (52, 35, 65, 44)],
-        "blink_y": 40,
         "mouth": (40, 49, 57, 56),
         "mouth_y": 52,
         "source_mouth_open": True,
@@ -634,14 +637,11 @@ def derive_character_frames(master: Image.Image, spec: dict[str, Any]) -> dict[s
         )
         draw.line((center_x - 2, mouth_y + 2, center_x + 2, mouth_y + 2), fill=mouth_accent + (255,))
 
-    blink = neutral.copy()
-    draw = ImageDraw.Draw(blink)
-    for eye_box in spec["eyes"]:
-        draw.rectangle(tuple(eye_box), fill=skin + (255,))
-        draw.line(
-            (eye_box[0] + 1, int(spec["blink_y"]), eye_box[2] - 1, int(spec["blink_y"])),
-            fill=ink + (255,),
-        )
+    blink = derive_human_blink(
+        neutral,
+        eye_regions=(tuple(box) for box in spec["eyes"]),
+        skin_points=(tuple(spec["skin"]), tuple(spec["skin"])),
+    )
     return {"neutral": neutral, "talk": talk, "blink": blink}
 
 
@@ -939,7 +939,7 @@ def make_tracks() -> list[dict[str, Any]]:
     ]
 
 
-def make_nodes() -> list[dict[str, Any]]:
+def make_nodes_legacy() -> list[dict[str, Any]]:
     title = node_base("title", "title", "Title Screen")
     title.update(
         {
@@ -1246,6 +1246,66 @@ def make_nodes() -> list[dict[str, Any]]:
     ]
 
 
+def make_nodes() -> list[dict[str, Any]]:
+    """Double each authored ledger scene with a consequential, quieter second beat."""
+    texture = [
+        "Library rain whispers against the high windows while carts wait among atlases and donated mysteries.",
+        "The silver-index melody leaves generous space between notes, like a librarian walking soft aisles.",
+        "Blue light from the test unit touches the paper list without hiding its old pencil pressure.",
+        "A book cart wheel complains once, then rolls on with the dignity of a veteran expedition.",
+        "At home, the lamp makes every clear sleeve glow while the storm settles into a distant tap.",
+        "The tiny tide motif returns in another instrument, familiar enough to bind sale, search, and shelf.",
+        "Kai holds the found paper by its edges; Emi reads the creases before reading the words.",
+    ]
+    bond = [
+        "Emi trusts systems, Kai trusts accidents, and the ledger becomes useful only when it records both.",
+        "Their running joke about rescued books returns, now attached to hardware that can answer back.",
+        "Neither rushes to complete the other's sentence; the missing page has made silence feel evidential.",
+        "Kai notices when Emi's careful voice turns personal and answers without making it awkward.",
+        "Emi adds Kai's observation beside her own instead of correcting it into a single official version.",
+    ]
+    stakes = [
+        "The blank square is not missing merchandise; it marks a person who expected someone to return.",
+        "Choosing a search route changes which witness they trust and which details reach the final ledger.",
+        "The blue cart may be complete enough to sell, yet its handwritten promise asks for a living answer.",
+        "Sleeving, playing, and sharing preserve different truths, so care cannot stay a vague compliment.",
+        "The shelf closes tonight, but its final cyan line can point toward another collector.",
+        "Every clue makes it harder to treat the box as a lucky bargain instead of an obligation.",
+    ]
+    turns = [
+        "They first state the evidence plainly, protecting the small fact from the larger story they want.",
+        "Then they revisit the moment in quiet, connecting it to an earlier clue and the choice ahead.",
+    ]
+    rituals = [
+        "Emi dates the observation; Kai sketches the object beside it, preserving fact and feeling together.",
+        "They compare the handwriting with earlier labels, careful not to turn resemblance into certainty.",
+        "A dry cloth, fresh batteries, and two quiet minutes become their shared ritual of attention.",
+        "Kai reads the line aloud once; Emi records what changes when a private note has witnesses.",
+        "They leave a deliberate blank beneath the clue, room for whoever understands the next part.",
+        "The ledger records the failed guess too, because a useful trail includes honest wrong turns.",
+        "Emi checks the cart number twice while Kai traces where the paper has softened from handling.",
+        "Before moving on, they name one question the evidence answers and one it still refuses.",
+        "Their notes distinguish what they saw, what they heard, and what they merely hope is true.",
+    ]
+    out: list[dict[str, Any]]=[]; serial=0
+    for node in make_nodes_legacy():
+        if node.get("type") != "scene": out.append(node); continue
+        old_next=node["next"]; source=[p for p in node.get("dialogue","").split("{pause}") if p]
+        for slot in range(2):
+            clone=dict(node); clone["id"]=node["id"] if slot==0 else f"{node['id']}__afterbeat"
+            clone["name"]=node["name"] if slot==0 else f"{node['name']} - Ledger Afterbeat"
+            clone["next"]=f"{node['id']}__afterbeat" if slot==0 else old_next
+            anchor=source[slot] if slot<len(source) else turns[slot]
+            pages=(anchor,texture[serial%7],bond[serial%5],stakes[serial%6],rituals[serial%9],turns[slot])
+            if any(len(p)>100 for p in pages): raise ValueError(f"long-form page exceeds limit in {clone['id']}: {max(pages,key=len)}")
+            clone["dialogue"]="{pause}".join(pages)
+            if slot:
+                clone["sceneFlagOps"]=[]; clone["musicAction"]="keep"; clone["musicTrack"]=""
+                clone["transition"]="none"
+            out.append(clone); serial+=1
+    return out
+
+
 def make_project(backgrounds: dict[str, Path], characters: dict[str, Path]) -> dict[str, Any]:
     created, modified = project_timestamps()
     bg_names = {asset_id: name for asset_id, name, _filename in BACKGROUND_SPECS}
@@ -1493,7 +1553,7 @@ def main() -> int:
     generate_character_source()
     backgrounds = crop_backgrounds()
     characters = crop_characters()
-    project = make_project(backgrounds, characters)
+    project = normalize_project_text(make_project(backgrounds, characters))
     PROJECT_PATH.write_text(json.dumps(project, indent=2) + "\n", encoding="utf-8")
     make_contact_sheet(backgrounds, characters)
     write_report(project, backgrounds, characters)

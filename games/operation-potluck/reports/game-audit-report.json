@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-17T02:46:50.838137+00:00",
+  "errors": [],
+  "facts": {
+    "slug": "operation-potluck",
+    "game_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck",
+    "project": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/projects/operation-potluck.wscvn.json",
+    "runtime": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/runtime-local",
+    "rom": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/runtime-local/operation-potluck.wsc",
+    "header": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/runtime-local/src/game_data.h",
+    "build_report": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/build-report.json",
+    "smoke_report": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/emulator-smoke-report.json",
+    "readiness_report": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/game-readiness-report.json",
+    "qa_report": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/operation-potluck-qa-report.json",
+    "project_counts": {
+      "name": "Operation Potluck",
+      "nodes": 44,
+      "flags": 0,
+      "tracks": 4,
+      "backgrounds": 5,
+      "characters": 3,
+      "sfx": 0
+    },
+    "header_counts": {
+      "NUM_NODES": 44,
+      "NUM_FLAGS": 0,
+      "NUM_CYG_SONGS": 0,
+      "NUM_CYG_SFX": 0,
+      "NUM_TRACKS": 4,
+      "NUM_SFX": 0,
+      "NUM_BG_ASSETS": 5,
+      "NUM_FG_ASSETS": 0,
+      "NUM_FG_ANIM_PATCHES": 1,
+      "NUM_CHAR_ASSETS": 3
+    },
+    "project_file": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/projects/operation-potluck.wscvn.json",
+      "bytes": 165823,
+      "sha256": "0feb25428b8494bbce65efb8157c054b7c907ae749ef608007083d717c84c7d8"
+    },
+    "rom_file": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/runtime-local/operation-potluck.wsc",
+      "bytes": 8388608,
+      "sha256": "ae63225eee61ba1dd14cb6908bc3f022072f5b636320ff073d4d2aa18b1801ef"
+    },
+    "smoke_report_file": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/emulator-smoke-report.json",
+      "bytes": 1190,
+      "sha256": "7c1f390c082c145af11119d6c8b41dcff887c6550e824fa6a5000a88b26843c4"
+    },
+    "readiness_report_file": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/game-readiness-report.json",
+      "bytes": 20516,
+      "sha256": "f52ebba607fe6aaa30205533e99ab06914ce898607b747d5ae129770f05a8526"
+    },
+    "qa_report_file": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/operation-potluck-qa-report.json",
+      "bytes": 5153,
+      "sha256": "5961de76897b2f249e0f9d46554f20bd9826a249ff6611c73fac100e360d487e"
+    }
+  }
+}

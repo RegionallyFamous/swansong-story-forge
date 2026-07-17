@@ -14,6 +14,7 @@ from typing import Any, Callable
 
 ROOT = Path(__file__).resolve().parents[1]
 BUILD_SCRIPT = ROOT / "scripts" / "build_wscvn_game.py"
+PLAYTEST_SCRIPT = ROOT / "scripts" / "playtest_wscvn_swansong.py"
 PACKAGE_SCRIPT = ROOT / "scripts" / "package_wscvn_game.py"
 VERIFY_SCRIPT = ROOT / "scripts" / "verify_wscvn_game_release.py"
 SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
@@ -54,12 +55,17 @@ def ship_steps(
     slug: str,
     python: str = sys.executable,
     screenshot: Path | None = None,
+    swansong_dylib: Path | None = None,
 ) -> list[tuple[str, list[str]]]:
     build = [python, str(BUILD_SCRIPT), slug]
     if screenshot is not None:
         build.extend(["--screenshot", str(screenshot)])
+    playtest = [python, str(PLAYTEST_SCRIPT), slug, "--route", "all"]
+    if swansong_dylib is not None:
+        playtest.extend(["--dylib", str(swansong_dylib)])
     return [
         ("build", build),
+        ("swansong-playthrough", playtest),
         ("package", [python, str(PACKAGE_SCRIPT), slug]),
         ("verify", [python, str(VERIFY_SCRIPT), slug]),
     ]
@@ -107,6 +113,7 @@ def collect_report_summaries(root: Path, slug: str) -> dict[str, Any]:
         "readiness": summarize_report(reports / "game-readiness-report.json"),
         "smoke": summarize_report(reports / "emulator-smoke-report.json"),
         "audit": summarize_report(reports / "game-audit-report.json"),
+        "swansong_playthrough": summarize_report(reports / "swansong-playthrough-report.json"),
         "release": summarize_report(reports / "release-report.json"),
         "release_verify": summarize_report(reports / "release-verify-report.json"),
     }
@@ -174,6 +181,7 @@ def run_ship(
     root: Path = ROOT,
     report: Path | None = None,
     screenshot: Path | None = None,
+    swansong_dylib: Path | None = None,
     runner: Runner = run_command,
 ) -> int:
     slug = validate_slug(slug)
@@ -185,14 +193,21 @@ def run_ship(
         "slug": slug,
         "game_root": str(game),
         "emulator_screenshot": str(screenshot) if screenshot is not None else None,
+        "swansong_dylib": str(swansong_dylib) if swansong_dylib is not None else None,
     }
 
     if not game.exists():
         errors.append(f"Game root not found: {game}")
     if screenshot is not None and not screenshot.is_file():
         errors.append(f"Emulator screenshot not found: {screenshot}")
+    if swansong_dylib is not None and not swansong_dylib.is_file():
+        errors.append(f"SwanSong engine dylib not found: {swansong_dylib}")
     if not errors:
-        for name, cmd in ship_steps(slug, screenshot=screenshot):
+        for name, cmd in ship_steps(
+            slug,
+            screenshot=screenshot,
+            swansong_dylib=swansong_dylib,
+        ):
             result = runner(name, cmd, root)
             commands.append(result)
             if result.get("returncode") != 0:
@@ -226,10 +241,11 @@ def run_ship(
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Build, package, and verify a games/<slug> WSC VN release.")
+    parser = argparse.ArgumentParser(description="Build, exhaustively play in SwanSong, package, and verify a games/<slug> WSC VN release.")
     parser.add_argument("slug")
     parser.add_argument("--report", type=Path)
     parser.add_argument("--screenshot", type=Path, help="Real-emulator PNG/JPEG to bind through build, package, and verification.")
+    parser.add_argument("--swansong-dylib", type=Path, help="Engine dylib from the exact SwanSong app build to test.")
     return parser.parse_args()
 
 
@@ -238,7 +254,13 @@ def main() -> int:
     try:
         report = args.report.expanduser().resolve() if args.report else None
         screenshot = args.screenshot.expanduser().resolve() if args.screenshot else None
-        return run_ship(args.slug, report=report, screenshot=screenshot)
+        swansong_dylib = args.swansong_dylib.expanduser().resolve() if args.swansong_dylib else None
+        return run_ship(
+            args.slug,
+            report=report,
+            screenshot=screenshot,
+            swansong_dylib=swansong_dylib,
+        )
     except Exception as exc:
         print(f"[x] {exc}")
         return 2

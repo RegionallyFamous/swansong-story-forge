@@ -1,0 +1,46 @@
+# Eleven Bento Emergency Release Summary
+
+- Slug: `eleven-bento-emergency`
+- ROM: `eleven-bento-emergency.wsc`
+- ROM SHA-256: `053b5f6fe1805e7bfa05b89723ff36ecd93140d0eb882b6154ca742fe5b76fee`
+- Mednafen module: `wswan(WonderSwan)`
+- Recorded/real checksum: `0x6a1d` / `0x6a1d`
+- Visual verification by smoke helper: not performed (no pixels observed)
+- Emulator screenshot proof: not bound
+- SwanSong compiled-route playthrough: pass (4 routes; app 0.2.0 build 3)
+
+## Content
+
+- Nodes: 37 (33 scenes)
+- Speakers: Aerial, Darilbalde, Lunch Monitor, Mechanic, Narrator, SYSTEM
+- Route endings: bento_c4, bento_d4
+- Unselectable choice targets: none
+- Route states explored: 37
+- Max dialogue block: 98 characters
+
+## Visuals
+
+- Backgrounds: 4
+- Character frames: 3
+- Hard sprite alpha: yes
+- Textbox luma mean range: 117.168-194.757
+- Textbox luma noise range: 36.071-72.054
+
+## Visual Evidence
+
+- Contact sheet: `contact_sheet.png` (478x510)
+- Contact sheet SHA-256: `77daec17f9bd9e229ea7e1ddfbb50768badeddad005a5d66943f9898c298fea0`
+- Scene preview sheet: `scene_preview_sheet.png` (712x2050)
+- Scene preview sheet SHA-256: `f3fb4ad6447d126f28979910b49c7b1853f30bbe0dd799da50f04336f917100e`
+- Storyboard sheet: `storyboard_sheet.png` (488x872)
+- Storyboard sheet SHA-256: `c4087b68368c3d8cbf169f03eadb459e4547c29fe4b5dbfce9791816e43a19b2`
+- SwanSong ending captures: route-1-ending.png, route-2-ending.png, route-3-ending.png, route-4-ending.png
+- Source PNGs: 6 (background 4, character 2)
+
+## Gates
+
+- Build report: pass
+- Boot/checksum smoke report: pass
+- Readiness report: pass
+- Game audit before packaging: pass
+- SwanSong route playthrough: pass

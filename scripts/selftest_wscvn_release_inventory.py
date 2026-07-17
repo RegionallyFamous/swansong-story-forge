@@ -429,6 +429,33 @@ def stale_signal_ship_report_case(auditor, tmpdir: Path) -> dict[str, Any]:
     }
 
 
+def pending_signal_ship_transaction_case(auditor, tmpdir: Path) -> dict[str, Any]:
+    prepare_signal_release(tmpdir, current_name="20260103T000000Z-current.zip")
+    ship_report = tmpdir / "assets" / "signal-before-dawn-slice" / "ship-report.json"
+    data = json.loads(ship_report.read_text(encoding="utf-8"))
+    data["ok"] = False
+    data["errors"] = ["previous transaction failed"]
+    write_json(ship_report, data)
+    strict = auditor.audit_releases(tmpdir, soft_keep=10)
+    transactional = auditor.audit_releases(
+        tmpdir,
+        soft_keep=10,
+        allow_pending_signal_ship=True,
+    )
+    target = transactional["facts"]["targets"][0]
+    passed = (
+        strict["ok"] is False
+        and transactional["ok"] is True
+        and target["ship_evidence"].get("pending_allowed") is True
+    )
+    return {
+        "name": "pending-signal-ship-transaction-allows-status-only-drift",
+        "passed": passed,
+        "strict_errors": strict["errors"],
+        "transaction_errors": transactional["errors"],
+    }
+
+
 def missing_signal_ship_actual_zip_case(auditor, tmpdir: Path) -> dict[str, Any]:
     prepare_signal_release(tmpdir, current_name="20260103T000000Z-current.zip")
     ship_report = tmpdir / "assets" / "signal-before-dawn-slice" / "ship-report.json"
@@ -709,6 +736,7 @@ def main() -> int:
         cases.append(stale_release_report_case(auditor, Path(tmp) / "stale"))
         cases.append(current_workspace_mismatch_case(auditor, Path(tmp) / "workspace-mismatch"))
         cases.append(stale_signal_ship_report_case(auditor, Path(tmp) / "signal-stale-ship"))
+        cases.append(pending_signal_ship_transaction_case(auditor, Path(tmp) / "signal-pending-transaction"))
         cases.append(missing_signal_ship_actual_zip_case(auditor, Path(tmp) / "signal-missing-actual-zip"))
         cases.append(stale_signal_ship_actual_zip_bytes_case(auditor, Path(tmp) / "signal-stale-actual-zip-bytes"))
         cases.append(current_game_release_case(auditor, Path(tmp) / "game-ok"))

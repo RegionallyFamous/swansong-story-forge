@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-15T18:15:07.907358+00:00",
+  "generated_at_utc": "2026-07-17T02:43:17.654750+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
@@ -34,6 +34,12 @@
         68,
         72
       ],
+      "blink_eye_band": [
+        24,
+        20,
+        72,
+        58
+      ],
       "face_visible_colors_min": 4,
       "face_luma_stddev_min": 18.0,
       "animation_frames": [
@@ -47,11 +53,13 @@
         "talk-blink"
       ],
       "min_talk_frame_pixel_delta": 18,
-      "min_blink_frame_pixel_delta": 18,
+      "min_blink_frame_pixel_delta": 8,
       "min_talk_face_pixel_delta": 18,
-      "min_blink_face_pixel_delta": 18,
+      "min_blink_face_pixel_delta": 8,
       "max_animation_alpha_changed": 0,
       "max_animation_bbox_area": 1200,
+      "max_blink_changed_pixels": 240,
+      "max_blink_changed_bbox_height": 18,
       "max_frame_center_drift": 0.04,
       "max_frame_scale_drift": 0.08,
       "min_scene_sprite_bg_luma_delta": 50.0,
@@ -115,7 +123,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.547,
         "darkest_visible_luma": 0.0,
-        "visible_luma_stddev": 60.09,
+        "visible_luma_stddev": 62.27,
         "face_detail": {
           "box": [
             28,
@@ -123,8 +131,8 @@
             68,
             72
           ],
-          "visible_colors": 13,
-          "luma_stddev": 66.57
+          "visible_colors": 12,
+          "luma_stddev": 68.8
         },
         "green_fringe_pixels": 0,
         "alpha_components": {
@@ -133,7 +141,7 @@
           "largest_component_share": 1.0,
           "tiny_component_count": 0
         },
-        "sha256": "560c6d847585e1be2c632db9dc53d913c9afc95ba1485ed5f4d3ba97349846ea"
+        "sha256": "37cb33fb68bf342a44a07f534ebe451b4df03c14d48ce8e53f90ffe8e8b8e8ed"
       },
       "characters/miki_neutral.png": {
         "kind": "character",
@@ -232,7 +240,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.5559,
         "darkest_visible_luma": 0.0,
-        "visible_luma_stddev": 68.14,
+        "visible_luma_stddev": 69.47,
         "face_detail": {
           "box": [
             28,
@@ -241,7 +249,7 @@
             72
           ],
           "visible_colors": 9,
-          "luma_stddev": 64.64
+          "luma_stddev": 66.38
         },
         "green_fringe_pixels": 0,
         "alpha_components": {
@@ -250,7 +258,7 @@
           "largest_component_share": 1.0,
           "tiny_component_count": 0
         },
-        "sha256": "50b3c20057e3b8e02fa69f6671b806ee333c55386b1b8eca9522ce81a3d8a48e"
+        "sha256": "17510e044e05f73438d01a868c86a533205cbb3a75cefa310969004e310a21d4"
       },
       "characters/nao_neutral.png": {
         "kind": "character",
@@ -428,27 +436,28 @@
             "alpha_center_drift": 0.0,
             "alpha_scale_drift": 0.0,
             "delta_from_neutral": {
-              "changed_pixels": 220,
+              "changed_pixels": 204,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
-                28,
-                43,
-                68,
-                53
+                30,
+                39,
+                66,
+                49
               ],
-              "changed_bbox_area": 400
+              "changed_bbox_area": 360
             },
             "face_delta_from_neutral": {
-              "changed_pixels": 220,
+              "changed_pixels": 204,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
-                0,
-                7,
-                40,
-                17
+                6,
+                19,
+                42,
+                29
               ],
-              "changed_bbox_area": 400
-            }
+              "changed_bbox_area": 360
+            },
+            "outside_eye_band_changed_pixels": 0
           }
         }
       },
@@ -548,39 +557,64 @@
             "alpha_center_drift": 0.0,
             "alpha_scale_drift": 0.0,
             "delta_from_neutral": {
-              "changed_pixels": 222,
+              "changed_pixels": 204,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
-                28,
-                43,
-                68,
-                53
+                30,
+                39,
+                66,
+                49
               ],
-              "changed_bbox_area": 400
+              "changed_bbox_area": 360
             },
             "face_delta_from_neutral": {
-              "changed_pixels": 222,
+              "changed_pixels": 204,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
-                0,
-                7,
-                40,
-                17
+                6,
+                19,
+                42,
+                29
               ],
-              "changed_bbox_area": 400
-            }
+              "changed_bbox_area": 360
+            },
+            "outside_eye_band_changed_pixels": 0
           }
         }
       }
     },
     "sprite_approvals": {
       "audition_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/auditions",
-      "approval_count": 0,
-      "covered_output_count": 0,
-      "covered_outputs": {},
+      "approval_count": 1,
+      "covered_output_count": 6,
+      "covered_outputs": {
+        "characters/miki_blink.png": {
+          "approval": "games/catalog-after-midnight/assets/auditions/catalog-after-midnight-runtime_approval.json",
+          "sha256": "37cb33fb68bf342a44a07f534ebe451b4df03c14d48ce8e53f90ffe8e8b8e8ed"
+        },
+        "characters/miki_neutral.png": {
+          "approval": "games/catalog-after-midnight/assets/auditions/catalog-after-midnight-runtime_approval.json",
+          "sha256": "1b8752004bc388a3142b33c3371b62bc90913b82346f87bd6b4845a9f3f44bc6"
+        },
+        "characters/miki_talk.png": {
+          "approval": "games/catalog-after-midnight/assets/auditions/catalog-after-midnight-runtime_approval.json",
+          "sha256": "89763909d902c3f3729968aed2367644e0a415809becad59f30d650185f94c9f"
+        },
+        "characters/nao_blink.png": {
+          "approval": "games/catalog-after-midnight/assets/auditions/catalog-after-midnight-runtime_approval.json",
+          "sha256": "17510e044e05f73438d01a868c86a533205cbb3a75cefa310969004e310a21d4"
+        },
+        "characters/nao_neutral.png": {
+          "approval": "games/catalog-after-midnight/assets/auditions/catalog-after-midnight-runtime_approval.json",
+          "sha256": "7b95aef2bbed6547601b6170c94fef9d2761705cb07ab9725e7a730cbf97db26"
+        },
+        "characters/nao_talk.png": {
+          "approval": "games/catalog-after-midnight/assets/auditions/catalog-after-midnight-runtime_approval.json",
+          "sha256": "f804853c88807d27431f6c1a11334097fd8975f316f3120c8c0c36b6f2d3c024"
+        }
+      },
       "missing_outputs": [],
-      "skipped": true,
-      "skip_reason": "auditions directory is missing and missing provenance is allowed"
+      "skipped": false
     },
     "project": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json",
@@ -639,14 +673,14 @@
         }
       },
       "scene_wiring": {
-        "scene_count": 20,
-        "animated_scene_count": 20,
-        "character_reference_count": 60,
-        "background_reference_count": 20,
-        "scene_visual_count": 20,
+        "scene_count": 40,
+        "animated_scene_count": 40,
+        "character_reference_count": 120,
+        "background_reference_count": 40,
+        "scene_visual_count": 40,
         "scenes": [
           {
-            "id": "closing_light",
+            "id": "cam01",
             "bgImageId": "bg_repair_counter",
             "charId": "char_nao_neutral",
             "char2Id": "char_nao_talk",
@@ -663,7 +697,7 @@
             "background_detail_under_sprite": 6.99
           },
           {
-            "id": "forgotten_box",
+            "id": "cam02",
             "bgImageId": "bg_repair_counter",
             "charId": "char_miki_neutral",
             "char2Id": "char_miki_talk",
@@ -680,7 +714,7 @@
             "background_detail_under_sprite": 12.51
           },
           {
-            "id": "first_boot",
+            "id": "cam03",
             "bgImageId": "bg_repair_counter",
             "charId": "char_nao_neutral",
             "char2Id": "char_nao_talk",
@@ -697,24 +731,7 @@
             "background_detail_under_sprite": 6.99
           },
           {
-            "id": "sort_labels",
-            "bgImageId": "bg_back_shelf",
-            "charId": "char_nao_neutral",
-            "char2Id": "char_nao_talk",
-            "char3Id": "char_nao_blink",
-            "charPos": "left",
-            "char2Pos": "none",
-            "charAnim": "talk-blink",
-            "animation_body": "nao",
-            "expected_char2Id": "char_nao_talk",
-            "expected_char3Id": "char_nao_blink",
-            "position": "left",
-            "sampled_visible_pixels": 3191,
-            "sprite_bg_luma_delta": 58.97,
-            "background_detail_under_sprite": 31.14
-          },
-          {
-            "id": "sort_boots",
+            "id": "cam04",
             "bgImageId": "bg_repair_counter",
             "charId": "char_miki_neutral",
             "char2Id": "char_miki_talk",
@@ -731,8 +748,8 @@
             "background_detail_under_sprite": 12.51
           },
           {
-            "id": "sort_names",
-            "bgImageId": "bg_back_shelf",
+            "id": "cam05",
+            "bgImageId": "bg_repair_counter",
             "charId": "char_nao_neutral",
             "char2Id": "char_nao_talk",
             "char3Id": "char_nao_blink",
@@ -744,11 +761,11 @@
             "expected_char3Id": "char_nao_blink",
             "position": "left",
             "sampled_visible_pixels": 3191,
-            "sprite_bg_luma_delta": 58.97,
-            "background_detail_under_sprite": 31.14
+            "sprite_bg_luma_delta": 59.32,
+            "background_detail_under_sprite": 6.99
           },
           {
-            "id": "child_name",
+            "id": "cam06",
             "bgImageId": "bg_back_shelf",
             "charId": "char_miki_neutral",
             "char2Id": "char_miki_talk",
@@ -765,7 +782,7 @@
             "background_detail_under_sprite": 41.27
           },
           {
-            "id": "sealed_case",
+            "id": "cam07",
             "bgImageId": "bg_back_shelf",
             "charId": "char_nao_neutral",
             "char2Id": "char_nao_talk",
@@ -782,58 +799,7 @@
             "background_detail_under_sprite": 31.14
           },
           {
-            "id": "keep_sealed",
-            "bgImageId": "bg_back_shelf",
-            "charId": "char_nao_neutral",
-            "char2Id": "char_nao_talk",
-            "char3Id": "char_nao_blink",
-            "charPos": "left",
-            "char2Pos": "none",
-            "charAnim": "talk-blink",
-            "animation_body": "nao",
-            "expected_char2Id": "char_nao_talk",
-            "expected_char3Id": "char_nao_blink",
-            "position": "left",
-            "sampled_visible_pixels": 3191,
-            "sprite_bg_luma_delta": 58.97,
-            "background_detail_under_sprite": 31.14
-          },
-          {
-            "id": "open_test",
-            "bgImageId": "bg_repair_counter",
-            "charId": "char_miki_neutral",
-            "char2Id": "char_miki_talk",
-            "char3Id": "char_miki_blink",
-            "charPos": "right",
-            "char2Pos": "none",
-            "charAnim": "talk-blink",
-            "animation_body": "miki",
-            "expected_char2Id": "char_miki_talk",
-            "expected_char3Id": "char_miki_blink",
-            "position": "right",
-            "sampled_visible_pixels": 3250,
-            "sprite_bg_luma_delta": 51.2,
-            "background_detail_under_sprite": 12.51
-          },
-          {
-            "id": "photo_first",
-            "bgImageId": "bg_repair_counter",
-            "charId": "char_nao_neutral",
-            "char2Id": "char_nao_talk",
-            "char3Id": "char_nao_blink",
-            "charPos": "left",
-            "char2Pos": "none",
-            "charAnim": "talk-blink",
-            "animation_body": "nao",
-            "expected_char2Id": "char_nao_talk",
-            "expected_char3Id": "char_nao_blink",
-            "position": "left",
-            "sampled_visible_pixels": 3191,
-            "sprite_bg_luma_delta": 59.32,
-            "background_detail_under_sprite": 6.99
-          },
-          {
-            "id": "missing_line",
+            "id": "cam08",
             "bgImageId": "bg_back_shelf",
             "charId": "char_miki_neutral",
             "char2Id": "char_miki_talk",
@@ -850,8 +816,8 @@
             "background_detail_under_sprite": 41.27
           },
           {
-            "id": "last_search",
-            "bgImageId": "bg_back_shelf",
+            "id": "cam_method_labels",
+            "bgImageId": "bg_repair_counter",
             "charId": "char_nao_neutral",
             "char2Id": "char_nao_talk",
             "char3Id": "char_nao_blink",
@@ -863,96 +829,11 @@
             "expected_char3Id": "char_nao_blink",
             "position": "left",
             "sampled_visible_pixels": 3191,
-            "sprite_bg_luma_delta": 58.97,
-            "background_detail_under_sprite": 31.14
+            "sprite_bg_luma_delta": 59.32,
+            "background_detail_under_sprite": 6.99
           },
           {
-            "id": "last_train",
-            "bgImageId": "bg_last_train",
-            "charId": "char_miki_neutral",
-            "char2Id": "char_miki_talk",
-            "char3Id": "char_miki_blink",
-            "charPos": "right",
-            "char2Pos": "none",
-            "charAnim": "talk-blink",
-            "animation_body": "miki",
-            "expected_char2Id": "char_miki_talk",
-            "expected_char3Id": "char_miki_blink",
-            "position": "right",
-            "sampled_visible_pixels": 3250,
-            "sprite_bg_luma_delta": 51.41,
-            "background_detail_under_sprite": 29.48
-          },
-          {
-            "id": "make_shelf",
-            "bgImageId": "bg_last_train",
-            "charId": "char_nao_neutral",
-            "char2Id": "char_nao_talk",
-            "char3Id": "char_nao_blink",
-            "charPos": "left",
-            "char2Pos": "none",
-            "charAnim": "talk-blink",
-            "animation_body": "nao",
-            "expected_char2Id": "char_nao_talk",
-            "expected_char3Id": "char_nao_blink",
-            "position": "left",
-            "sampled_visible_pixels": 3191,
-            "sprite_bg_luma_delta": 53.17,
-            "background_detail_under_sprite": 28.83
-          },
-          {
-            "id": "make_log",
-            "bgImageId": "bg_last_train",
-            "charId": "char_miki_neutral",
-            "char2Id": "char_miki_talk",
-            "char3Id": "char_miki_blink",
-            "charPos": "right",
-            "char2Pos": "none",
-            "charAnim": "talk-blink",
-            "animation_body": "miki",
-            "expected_char2Id": "char_miki_talk",
-            "expected_char3Id": "char_miki_blink",
-            "position": "right",
-            "sampled_visible_pixels": 3250,
-            "sprite_bg_luma_delta": 51.41,
-            "background_detail_under_sprite": 29.48
-          },
-          {
-            "id": "make_lending",
-            "bgImageId": "bg_last_train",
-            "charId": "char_nao_neutral",
-            "char2Id": "char_nao_talk",
-            "char3Id": "char_nao_blink",
-            "charPos": "left",
-            "char2Pos": "none",
-            "charAnim": "talk-blink",
-            "animation_body": "nao",
-            "expected_char2Id": "char_nao_talk",
-            "expected_char3Id": "char_nao_blink",
-            "position": "left",
-            "sampled_visible_pixels": 3191,
-            "sprite_bg_luma_delta": 53.17,
-            "background_detail_under_sprite": 28.83
-          },
-          {
-            "id": "end_shelf",
-            "bgImageId": "bg_back_shelf",
-            "charId": "char_nao_neutral",
-            "char2Id": "char_nao_talk",
-            "char3Id": "char_nao_blink",
-            "charPos": "left",
-            "char2Pos": "none",
-            "charAnim": "talk-blink",
-            "animation_body": "nao",
-            "expected_char2Id": "char_nao_talk",
-            "expected_char3Id": "char_nao_blink",
-            "position": "left",
-            "sampled_visible_pixels": 3191,
-            "sprite_bg_luma_delta": 58.97,
-            "background_detail_under_sprite": 31.14
-          },
-          {
-            "id": "end_log",
+            "id": "cam_method_boots",
             "bgImageId": "bg_repair_counter",
             "charId": "char_miki_neutral",
             "char2Id": "char_miki_talk",
@@ -969,7 +850,500 @@
             "background_detail_under_sprite": 12.51
           },
           {
-            "id": "end_lending",
+            "id": "cam_method_names",
+            "bgImageId": "bg_repair_counter",
+            "charId": "char_nao_neutral",
+            "char2Id": "char_nao_talk",
+            "char3Id": "char_nao_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "nao",
+            "expected_char2Id": "char_nao_talk",
+            "expected_char3Id": "char_nao_blink",
+            "position": "left",
+            "sampled_visible_pixels": 3191,
+            "sprite_bg_luma_delta": 59.32,
+            "background_detail_under_sprite": 6.99
+          },
+          {
+            "id": "cam09",
+            "bgImageId": "bg_repair_counter",
+            "charId": "char_miki_neutral",
+            "char2Id": "char_miki_talk",
+            "char3Id": "char_miki_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "miki",
+            "expected_char2Id": "char_miki_talk",
+            "expected_char3Id": "char_miki_blink",
+            "position": "right",
+            "sampled_visible_pixels": 3250,
+            "sprite_bg_luma_delta": 51.2,
+            "background_detail_under_sprite": 12.51
+          },
+          {
+            "id": "cam10",
+            "bgImageId": "bg_repair_counter",
+            "charId": "char_nao_neutral",
+            "char2Id": "char_nao_talk",
+            "char3Id": "char_nao_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "nao",
+            "expected_char2Id": "char_nao_talk",
+            "expected_char3Id": "char_nao_blink",
+            "position": "left",
+            "sampled_visible_pixels": 3191,
+            "sprite_bg_luma_delta": 59.32,
+            "background_detail_under_sprite": 6.99
+          },
+          {
+            "id": "cam11",
+            "bgImageId": "bg_back_shelf",
+            "charId": "char_miki_neutral",
+            "char2Id": "char_miki_talk",
+            "char3Id": "char_miki_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "miki",
+            "expected_char2Id": "char_miki_talk",
+            "expected_char3Id": "char_miki_blink",
+            "position": "right",
+            "sampled_visible_pixels": 3250,
+            "sprite_bg_luma_delta": 58.8,
+            "background_detail_under_sprite": 41.27
+          },
+          {
+            "id": "cam12",
+            "bgImageId": "bg_back_shelf",
+            "charId": "char_nao_neutral",
+            "char2Id": "char_nao_talk",
+            "char3Id": "char_nao_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "nao",
+            "expected_char2Id": "char_nao_talk",
+            "expected_char3Id": "char_nao_blink",
+            "position": "left",
+            "sampled_visible_pixels": 3191,
+            "sprite_bg_luma_delta": 58.97,
+            "background_detail_under_sprite": 31.14
+          },
+          {
+            "id": "cam13",
+            "bgImageId": "bg_back_shelf",
+            "charId": "char_miki_neutral",
+            "char2Id": "char_miki_talk",
+            "char3Id": "char_miki_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "miki",
+            "expected_char2Id": "char_miki_talk",
+            "expected_char3Id": "char_miki_blink",
+            "position": "right",
+            "sampled_visible_pixels": 3250,
+            "sprite_bg_luma_delta": 58.8,
+            "background_detail_under_sprite": 41.27
+          },
+          {
+            "id": "cam14",
+            "bgImageId": "bg_back_shelf",
+            "charId": "char_nao_neutral",
+            "char2Id": "char_nao_talk",
+            "char3Id": "char_nao_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "nao",
+            "expected_char2Id": "char_nao_talk",
+            "expected_char3Id": "char_nao_blink",
+            "position": "left",
+            "sampled_visible_pixels": 3191,
+            "sprite_bg_luma_delta": 58.97,
+            "background_detail_under_sprite": 31.14
+          },
+          {
+            "id": "cam15",
+            "bgImageId": "bg_back_shelf",
+            "charId": "char_miki_neutral",
+            "char2Id": "char_miki_talk",
+            "char3Id": "char_miki_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "miki",
+            "expected_char2Id": "char_miki_talk",
+            "expected_char3Id": "char_miki_blink",
+            "position": "right",
+            "sampled_visible_pixels": 3250,
+            "sprite_bg_luma_delta": 58.8,
+            "background_detail_under_sprite": 41.27
+          },
+          {
+            "id": "cam16",
+            "bgImageId": "bg_back_shelf",
+            "charId": "char_nao_neutral",
+            "char2Id": "char_nao_talk",
+            "char3Id": "char_nao_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "nao",
+            "expected_char2Id": "char_nao_talk",
+            "expected_char3Id": "char_nao_blink",
+            "position": "left",
+            "sampled_visible_pixels": 3191,
+            "sprite_bg_luma_delta": 58.97,
+            "background_detail_under_sprite": 31.14
+          },
+          {
+            "id": "cam17",
+            "bgImageId": "bg_last_train",
+            "charId": "char_miki_neutral",
+            "char2Id": "char_miki_talk",
+            "char3Id": "char_miki_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "miki",
+            "expected_char2Id": "char_miki_talk",
+            "expected_char3Id": "char_miki_blink",
+            "position": "right",
+            "sampled_visible_pixels": 3250,
+            "sprite_bg_luma_delta": 51.41,
+            "background_detail_under_sprite": 29.48
+          },
+          {
+            "id": "cam18",
+            "bgImageId": "bg_last_train",
+            "charId": "char_nao_neutral",
+            "char2Id": "char_nao_talk",
+            "char3Id": "char_nao_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "nao",
+            "expected_char2Id": "char_nao_talk",
+            "expected_char3Id": "char_nao_blink",
+            "position": "left",
+            "sampled_visible_pixels": 3191,
+            "sprite_bg_luma_delta": 53.17,
+            "background_detail_under_sprite": 28.83
+          },
+          {
+            "id": "cam19",
+            "bgImageId": "bg_last_train",
+            "charId": "char_miki_neutral",
+            "char2Id": "char_miki_talk",
+            "char3Id": "char_miki_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "miki",
+            "expected_char2Id": "char_miki_talk",
+            "expected_char3Id": "char_miki_blink",
+            "position": "right",
+            "sampled_visible_pixels": 3250,
+            "sprite_bg_luma_delta": 51.41,
+            "background_detail_under_sprite": 29.48
+          },
+          {
+            "id": "cam20",
+            "bgImageId": "bg_last_train",
+            "charId": "char_nao_neutral",
+            "char2Id": "char_nao_talk",
+            "char3Id": "char_nao_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "nao",
+            "expected_char2Id": "char_nao_talk",
+            "expected_char3Id": "char_nao_blink",
+            "position": "left",
+            "sampled_visible_pixels": 3191,
+            "sprite_bg_luma_delta": 53.17,
+            "background_detail_under_sprite": 28.83
+          },
+          {
+            "id": "cam21",
+            "bgImageId": "bg_last_train",
+            "charId": "char_miki_neutral",
+            "char2Id": "char_miki_talk",
+            "char3Id": "char_miki_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "miki",
+            "expected_char2Id": "char_miki_talk",
+            "expected_char3Id": "char_miki_blink",
+            "position": "right",
+            "sampled_visible_pixels": 3250,
+            "sprite_bg_luma_delta": 51.41,
+            "background_detail_under_sprite": 29.48
+          },
+          {
+            "id": "cam22",
+            "bgImageId": "bg_last_train",
+            "charId": "char_nao_neutral",
+            "char2Id": "char_nao_talk",
+            "char3Id": "char_nao_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "nao",
+            "expected_char2Id": "char_nao_talk",
+            "expected_char3Id": "char_nao_blink",
+            "position": "left",
+            "sampled_visible_pixels": 3191,
+            "sprite_bg_luma_delta": 53.17,
+            "background_detail_under_sprite": 28.83
+          },
+          {
+            "id": "cam23",
+            "bgImageId": "bg_last_train",
+            "charId": "char_miki_neutral",
+            "char2Id": "char_miki_talk",
+            "char3Id": "char_miki_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "miki",
+            "expected_char2Id": "char_miki_talk",
+            "expected_char3Id": "char_miki_blink",
+            "position": "right",
+            "sampled_visible_pixels": 3250,
+            "sprite_bg_luma_delta": 51.41,
+            "background_detail_under_sprite": 29.48
+          },
+          {
+            "id": "cam24",
+            "bgImageId": "bg_last_train",
+            "charId": "char_nao_neutral",
+            "char2Id": "char_nao_talk",
+            "char3Id": "char_nao_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "nao",
+            "expected_char2Id": "char_nao_talk",
+            "expected_char3Id": "char_nao_blink",
+            "position": "left",
+            "sampled_visible_pixels": 3191,
+            "sprite_bg_luma_delta": 53.17,
+            "background_detail_under_sprite": 28.83
+          },
+          {
+            "id": "cam25",
+            "bgImageId": "bg_last_train",
+            "charId": "char_miki_neutral",
+            "char2Id": "char_miki_talk",
+            "char3Id": "char_miki_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "miki",
+            "expected_char2Id": "char_miki_talk",
+            "expected_char3Id": "char_miki_blink",
+            "position": "right",
+            "sampled_visible_pixels": 3250,
+            "sprite_bg_luma_delta": 51.41,
+            "background_detail_under_sprite": 29.48
+          },
+          {
+            "id": "cam_case_sealed",
+            "bgImageId": "bg_last_train",
+            "charId": "char_nao_neutral",
+            "char2Id": "char_nao_talk",
+            "char3Id": "char_nao_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "nao",
+            "expected_char2Id": "char_nao_talk",
+            "expected_char3Id": "char_nao_blink",
+            "position": "left",
+            "sampled_visible_pixels": 3191,
+            "sprite_bg_luma_delta": 53.17,
+            "background_detail_under_sprite": 28.83
+          },
+          {
+            "id": "cam_case_open",
+            "bgImageId": "bg_last_train",
+            "charId": "char_miki_neutral",
+            "char2Id": "char_miki_talk",
+            "char3Id": "char_miki_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "miki",
+            "expected_char2Id": "char_miki_talk",
+            "expected_char3Id": "char_miki_blink",
+            "position": "right",
+            "sampled_visible_pixels": 3250,
+            "sprite_bg_luma_delta": 51.41,
+            "background_detail_under_sprite": 29.48
+          },
+          {
+            "id": "cam_case_photo",
+            "bgImageId": "bg_last_train",
+            "charId": "char_nao_neutral",
+            "char2Id": "char_nao_talk",
+            "char3Id": "char_nao_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "nao",
+            "expected_char2Id": "char_nao_talk",
+            "expected_char3Id": "char_nao_blink",
+            "position": "left",
+            "sampled_visible_pixels": 3191,
+            "sprite_bg_luma_delta": 53.17,
+            "background_detail_under_sprite": 28.83
+          },
+          {
+            "id": "cam_end_sealed_labels",
+            "bgImageId": "bg_last_train",
+            "charId": "char_nao_neutral",
+            "char2Id": "char_nao_talk",
+            "char3Id": "char_nao_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "nao",
+            "expected_char2Id": "char_nao_talk",
+            "expected_char3Id": "char_nao_blink",
+            "position": "left",
+            "sampled_visible_pixels": 3191,
+            "sprite_bg_luma_delta": 53.17,
+            "background_detail_under_sprite": 28.83
+          },
+          {
+            "id": "cam_end_sealed_boots",
+            "bgImageId": "bg_last_train",
+            "charId": "char_miki_neutral",
+            "char2Id": "char_miki_talk",
+            "char3Id": "char_miki_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "miki",
+            "expected_char2Id": "char_miki_talk",
+            "expected_char3Id": "char_miki_blink",
+            "position": "right",
+            "sampled_visible_pixels": 3250,
+            "sprite_bg_luma_delta": 51.41,
+            "background_detail_under_sprite": 29.48
+          },
+          {
+            "id": "cam_end_sealed_names",
+            "bgImageId": "bg_last_train",
+            "charId": "char_nao_neutral",
+            "char2Id": "char_nao_talk",
+            "char3Id": "char_nao_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "nao",
+            "expected_char2Id": "char_nao_talk",
+            "expected_char3Id": "char_nao_blink",
+            "position": "left",
+            "sampled_visible_pixels": 3191,
+            "sprite_bg_luma_delta": 53.17,
+            "background_detail_under_sprite": 28.83
+          },
+          {
+            "id": "cam_end_open_labels",
+            "bgImageId": "bg_last_train",
+            "charId": "char_miki_neutral",
+            "char2Id": "char_miki_talk",
+            "char3Id": "char_miki_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "miki",
+            "expected_char2Id": "char_miki_talk",
+            "expected_char3Id": "char_miki_blink",
+            "position": "right",
+            "sampled_visible_pixels": 3250,
+            "sprite_bg_luma_delta": 51.41,
+            "background_detail_under_sprite": 29.48
+          },
+          {
+            "id": "cam_end_open_boots",
+            "bgImageId": "bg_last_train",
+            "charId": "char_miki_neutral",
+            "char2Id": "char_miki_talk",
+            "char3Id": "char_miki_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "miki",
+            "expected_char2Id": "char_miki_talk",
+            "expected_char3Id": "char_miki_blink",
+            "position": "right",
+            "sampled_visible_pixels": 3250,
+            "sprite_bg_luma_delta": 51.41,
+            "background_detail_under_sprite": 29.48
+          },
+          {
+            "id": "cam_end_open_names",
+            "bgImageId": "bg_last_train",
+            "charId": "char_nao_neutral",
+            "char2Id": "char_nao_talk",
+            "char3Id": "char_nao_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "nao",
+            "expected_char2Id": "char_nao_talk",
+            "expected_char3Id": "char_nao_blink",
+            "position": "left",
+            "sampled_visible_pixels": 3191,
+            "sprite_bg_luma_delta": 53.17,
+            "background_detail_under_sprite": 28.83
+          },
+          {
+            "id": "cam_end_photo_labels",
+            "bgImageId": "bg_last_train",
+            "charId": "char_nao_neutral",
+            "char2Id": "char_nao_talk",
+            "char3Id": "char_nao_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "nao",
+            "expected_char2Id": "char_nao_talk",
+            "expected_char3Id": "char_nao_blink",
+            "position": "left",
+            "sampled_visible_pixels": 3191,
+            "sprite_bg_luma_delta": 53.17,
+            "background_detail_under_sprite": 28.83
+          },
+          {
+            "id": "cam_end_photo_boots",
+            "bgImageId": "bg_last_train",
+            "charId": "char_miki_neutral",
+            "char2Id": "char_miki_talk",
+            "char3Id": "char_miki_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "miki",
+            "expected_char2Id": "char_miki_talk",
+            "expected_char3Id": "char_miki_blink",
+            "position": "right",
+            "sampled_visible_pixels": 3250,
+            "sprite_bg_luma_delta": 51.41,
+            "background_detail_under_sprite": 29.48
+          },
+          {
+            "id": "cam_end_photo_names",
             "bgImageId": "bg_last_train",
             "charId": "char_nao_neutral",
             "char2Id": "char_nao_talk",
@@ -988,35 +1362,35 @@
         ],
         "lowest_sprite_bg_contrast": [
           {
-            "id": "end_log",
+            "id": "cam02",
             "background": "bg_repair_counter",
             "character": "char_miki_neutral",
             "position": "right",
             "sprite_bg_luma_delta": 51.2
           },
           {
-            "id": "forgotten_box",
+            "id": "cam04",
             "background": "bg_repair_counter",
             "character": "char_miki_neutral",
             "position": "right",
             "sprite_bg_luma_delta": 51.2
           },
           {
-            "id": "open_test",
+            "id": "cam09",
             "background": "bg_repair_counter",
             "character": "char_miki_neutral",
             "position": "right",
             "sprite_bg_luma_delta": 51.2
           },
           {
-            "id": "sort_boots",
+            "id": "cam_method_boots",
             "background": "bg_repair_counter",
             "character": "char_miki_neutral",
             "position": "right",
             "sprite_bg_luma_delta": 51.2
           },
           {
-            "id": "last_train",
+            "id": "cam17",
             "background": "bg_last_train",
             "character": "char_miki_neutral",
             "position": "right",
@@ -1025,39 +1399,39 @@
         ],
         "busiest_sprite_lanes": [
           {
-            "id": "child_name",
+            "id": "cam06",
             "background": "bg_back_shelf",
             "character": "char_miki_neutral",
             "position": "right",
             "background_detail_under_sprite": 41.27
           },
           {
-            "id": "missing_line",
+            "id": "cam08",
             "background": "bg_back_shelf",
             "character": "char_miki_neutral",
             "position": "right",
             "background_detail_under_sprite": 41.27
           },
           {
-            "id": "end_shelf",
+            "id": "cam11",
             "background": "bg_back_shelf",
-            "character": "char_nao_neutral",
-            "position": "left",
-            "background_detail_under_sprite": 31.14
+            "character": "char_miki_neutral",
+            "position": "right",
+            "background_detail_under_sprite": 41.27
           },
           {
-            "id": "keep_sealed",
+            "id": "cam13",
             "background": "bg_back_shelf",
-            "character": "char_nao_neutral",
-            "position": "left",
-            "background_detail_under_sprite": 31.14
+            "character": "char_miki_neutral",
+            "position": "right",
+            "background_detail_under_sprite": 41.27
           },
           {
-            "id": "last_search",
+            "id": "cam15",
             "background": "bg_back_shelf",
-            "character": "char_nao_neutral",
-            "position": "left",
-            "background_detail_under_sprite": 31.14
+            "character": "char_miki_neutral",
+            "position": "right",
+            "background_detail_under_sprite": 41.27
           }
         ]
       }
@@ -1066,8 +1440,8 @@
       "backgrounds": 3,
       "characters": 6,
       "sprite_families": 2,
-      "sprite_approval_outputs": 0,
-      "provenance_outputs": 0
+      "sprite_approval_outputs": 6,
+      "provenance_outputs": 9
     }
   }
 }

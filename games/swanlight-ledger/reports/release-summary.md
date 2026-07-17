@@ -2,20 +2,21 @@
 
 - Slug: `swanlight-ledger`
 - ROM: `swanlight-ledger.wsc`
-- ROM SHA-256: `a52d99bb16e8cc3a0eb5f49d0663400bc862307cf7c32a1ba4127abef554d17a`
+- ROM SHA-256: `a5cbcbec277648099cf2aac986bfacc535a4a9a07ee60c629b8ac69b53f6d3bc`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0xa52d` / `0xa52d`
+- Recorded/real checksum: `0xfd79` / `0xfd79`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
+- SwanSong compiled-route playthrough: pass (9 routes; app 0.2.0 build 3)
 
 ## Content
 
-- Nodes: 25 (21 scenes)
+- Nodes: 46 (42 scenes)
 - Speakers: Emi, Kai
-- Route endings: end_archive, end_play, end_share
+- Route endings: end_archive__afterbeat, end_play__afterbeat, end_share__afterbeat
 - Unselectable choice targets: none
-- Route states explored: 25
-- Max dialogue block: 72 characters
+- Route states explored: 46
+- Max dialogue block: 99 characters
 
 ## Visuals
 
@@ -28,11 +29,12 @@
 ## Visual Evidence
 
 - Contact sheet: `contact_sheet.png` (712x1182)
-- Contact sheet SHA-256: `f99fd0e1c56f9e08f8ad9a614e9b60352a2f0f89a3f7c0e8f8f07a249f42e385`
-- Scene preview sheet: `scene_preview_sheet.png` (712x1370)
-- Scene preview sheet SHA-256: `0f674d6cbf4899b7067523068986aa2f087e6ace5a1a5ea20858fdb8faeb0894`
-- Storyboard sheet: `storyboard_sheet.png` (488x584)
-- Storyboard sheet SHA-256: `55f15339294d7347d516b4b1b2482d5ee03f1450ac0f743dd1238c23febf3fca`
+- Contact sheet SHA-256: `83e34412e4d7976e13764a363cd1b298018578ab0bf77ba0952ad2e02a0af8bd`
+- Scene preview sheet: `scene_preview_sheet.png` (712x2560)
+- Scene preview sheet SHA-256: `f7f6c593021f2956657fb66496d0cdc528e9a21fe512b7b54a5446bff7e113f6`
+- Storyboard sheet: `storyboard_sheet.png` (488x1160)
+- Storyboard sheet SHA-256: `467a540d5ef34f05566335808345933085db11052bca7e50324ca70212e844ad`
+- SwanSong ending captures: route-1-ending.png, route-2-ending.png, route-3-ending.png, route-4-ending.png, route-5-ending.png, route-6-ending.png, route-7-ending.png, route-8-ending.png, route-9-ending.png
 - Source PNGs: 27 (background 18, character 2)
 
 ## Gates
@@ -41,3 +43,4 @@
 - Boot/checksum smoke report: pass
 - Readiness report: pass
 - Game audit before packaging: pass
+- SwanSong route playthrough: pass

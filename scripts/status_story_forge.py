@@ -484,9 +484,10 @@ def verify_ship_links(
     ship_report_path: Path,
     release_fact: dict[str, Any],
     errors: list[str],
+    allow_pending: bool = False,
 ) -> dict[str, Any]:
     ship_report = read_json(ship_report_path, errors, f"{name} ship report")
-    if ship_report:
+    if ship_report and not allow_pending:
         ok_report(ship_report, errors, f"{name} ship report")
     ship_facts = ship_report.get("facts") or {}
     ship_release_zip = safe_path(ship_facts.get("release_zip"))
@@ -507,6 +508,7 @@ def verify_ship_links(
         "actual_zip": actual_zip,
         "verified_zip": str(ship_verified_zip) if ship_verified_zip else None,
         "verified_zip_sha256": ship_verified_sha,
+        "pending_allowed": allow_pending,
     }
     if ship_release_zip is None:
         errors.append(f"{name}: ship report does not record a release zip path")
@@ -532,7 +534,12 @@ def verify_ship_links(
     return fact
 
 
-def status_signal(root: Path, errors: list[str]) -> dict[str, Any]:
+def status_signal(
+    root: Path,
+    errors: list[str],
+    *,
+    allow_pending_ship: bool = False,
+) -> dict[str, Any]:
     name = "signal-before-dawn-slice"
     asset_root = root / "assets" / name
     fact = verify_release_links(
@@ -551,6 +558,7 @@ def status_signal(root: Path, errors: list[str]) -> dict[str, Any]:
         ship_report_path=asset_root / "ship-report.json",
         release_fact=fact,
         errors=errors,
+        allow_pending=allow_pending_ship,
     )
     return fact
 
@@ -664,7 +672,12 @@ def visual_evidence(readiness: dict[str, Any], errors: list[str], slug: str) -> 
         errors.append(f"{slug}: readiness report has no background source coverage")
     if character_source_count < 1:
         errors.append(f"{slug}: readiness report has no character source coverage")
-    source_files = [file for file in sources.get("files", []) if isinstance(file, dict)]
+    source_files = [
+        file
+        for file in sources.get("files", [])
+        if isinstance(file, dict)
+        and Path(str(file.get("path") or "")).suffix.lower() in {".png", ".jpg", ".jpeg"}
+    ]
     source_file_facts: list[dict[str, Any]] = []
     for index, source in enumerate(source_files, start=1):
         path = safe_path(source.get("path"))
@@ -959,10 +972,10 @@ def status_fingerprint(payload: dict[str, Any]) -> str:
     return hashlib.sha256(encoded).hexdigest()
 
 
-def build_status(root: Path) -> dict[str, Any]:
+def build_status(root: Path, *, allow_pending_signal_ship: bool = False) -> dict[str, Any]:
     errors: list[str] = []
     warnings: list[str] = []
-    signal = status_signal(root, errors)
+    signal = status_signal(root, errors, allow_pending_ship=allow_pending_signal_ship)
     discovery = game_project_discovery(root, errors)
     games = {slug: status_game(root, slug, errors) for slug in discovery["slugs"]}
     if not games:
@@ -978,6 +991,7 @@ def build_status(root: Path) -> dict[str, Any]:
             "game_discovery": discovery,
             "games": games,
             "game_count": len(games),
+            "allow_pending_signal_ship": allow_pending_signal_ship,
         },
     }
     payload["status_fingerprint"] = status_fingerprint(payload)
@@ -1206,13 +1220,21 @@ def parse_args() -> argparse.Namespace:
         help="Fail if an existing Markdown ship index does not match current status.",
     )
     parser.add_argument("--no-write", action="store_true", help="Print status without writing the JSON report.")
+    parser.add_argument(
+        "--allow-pending-signal-ship",
+        action="store_true",
+        help=(
+            "Allow a previous non-green Signal ship status while still validating its release-zip bindings. "
+            "This is only for the Signal ship transaction that will replace that report."
+        ),
+    )
     return parser.parse_args()
 
 
 def main() -> int:
     args = parse_args()
     root = args.root.expanduser().resolve()
-    payload = build_status(root)
+    payload = build_status(root, allow_pending_signal_ship=args.allow_pending_signal_ship)
     if args.check_index is not None:
         index = args.check_index.expanduser().resolve()
         index_check = markdown_index_check(index, payload, root)

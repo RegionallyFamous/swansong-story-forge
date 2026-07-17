@@ -1,18 +1,18 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-15T18:15:57.075895+00:00",
+  "generated_at_utc": "2026-07-17T02:50:16.353195+00:00",
   "errors": [],
   "facts": {
     "slug": "swanlight-ledger",
     "game_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger",
     "project": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json",
-      "bytes": 352004,
-      "sha256": "1b1ff31bdf658ec4a173da1d96d02f3d3b415a7197a544fe8001144b25ec385f"
+      "bytes": 399756,
+      "sha256": "cad2417a61471855a397098cfdb700864a6d4dc75d39155d4bd33c2b08342875"
     },
     "project_counts": {
       "name": "Swanlight Ledger",
-      "nodes": 25,
+      "nodes": 46,
       "flags": 0,
       "tracks": 7,
       "backgrounds": 13,
@@ -45,6 +45,18 @@
         "wfconfig.toml"
       ],
       "skipped": [
+        "build/game/game.elf",
+        "build/game/game_stage1.elf",
+        "build/game/src/game_data.d",
+        "build/game/src/game_data.o",
+        "build/game/src/main.d",
+        "build/game/src/main.o",
+        "build/runtime-feature-smoke/runtime-feature-smoke.elf",
+        "build/runtime-feature-smoke/runtime-feature-smoke_stage1.elf",
+        "build/runtime-feature-smoke/src/game_data.d",
+        "build/runtime-feature-smoke/src/game_data.o",
+        "build/runtime-feature-smoke/src/main.d",
+        "build/runtime-feature-smoke/src/main.o",
         "build/signal-before-dawn/signal-before-dawn.elf",
         "build/signal-before-dawn/signal-before-dawn_stage1.elf",
         "build/signal-before-dawn/src/game_data.d",
@@ -63,6 +75,8 @@
         "build/soft-click-sunday/src/game_data.o",
         "build/soft-click-sunday/src/main.d",
         "build/soft-click-sunday/src/main.o",
+        "game.wsc",
+        "runtime-feature-smoke.wsc",
         "signal-before-dawn-slice.wsc",
         "signal-before-dawn.wsc",
         "soft-click-sunday.wsc",
@@ -72,51 +86,51 @@
       "quarantined": [
         {
           "path": "swanlight-ledger.wsc",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/runtime-stale/20260715T181551114741Z/swanlight-ledger.wsc",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/runtime-stale/20260717T025010201048Z/swanlight-ledger.wsc",
           "kind": "file"
         },
         {
           "path": "src/game_data.h",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/runtime-stale/20260715T181551114741Z/src/game_data.h",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/runtime-stale/20260717T025010201048Z/src/game_data.h",
           "kind": "file"
         },
         {
           "path": "src/game_data.c",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/runtime-stale/20260715T181551114741Z/src/game_data.c",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/runtime-stale/20260717T025010201048Z/src/game_data.c",
           "kind": "file"
         },
         {
           "path": "build/swanlight-ledger/swanlight-ledger_stage1.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/runtime-stale/20260715T181551114741Z/build/swanlight-ledger/swanlight-ledger_stage1.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/runtime-stale/20260717T025010201048Z/build/swanlight-ledger/swanlight-ledger_stage1.elf",
           "kind": "file"
         },
         {
           "path": "build/swanlight-ledger/swanlight-ledger.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/runtime-stale/20260715T181551114741Z/build/swanlight-ledger/swanlight-ledger.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/runtime-stale/20260717T025010201048Z/build/swanlight-ledger/swanlight-ledger.elf",
           "kind": "file"
         },
         {
           "path": "build/swanlight-ledger/src/main.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/runtime-stale/20260715T181551114741Z/build/swanlight-ledger/src/main.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/runtime-stale/20260717T025010201048Z/build/swanlight-ledger/src/main.o",
           "kind": "file"
         },
         {
           "path": "build/swanlight-ledger/src/main.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/runtime-stale/20260715T181551114741Z/build/swanlight-ledger/src/main.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/runtime-stale/20260717T025010201048Z/build/swanlight-ledger/src/main.d",
           "kind": "file"
         },
         {
           "path": "build/swanlight-ledger/src/game_data.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/runtime-stale/20260715T181551114741Z/build/swanlight-ledger/src/game_data.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/runtime-stale/20260717T025010201048Z/build/swanlight-ledger/src/game_data.o",
           "kind": "file"
         },
         {
           "path": "build/swanlight-ledger/src/game_data.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/runtime-stale/20260715T181551114741Z/build/swanlight-ledger/src/game_data.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/runtime-stale/20260717T025010201048Z/build/swanlight-ledger/src/game_data.d",
           "kind": "file"
         }
       ],
-      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/runtime-stale/20260715T181551114741Z"
+      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/runtime-stale/20260717T025010201048Z"
     },
     "runtime_source": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
     "asset_builder": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/build_swanlight_ledger.py",
@@ -124,27 +138,27 @@
     "rom": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/runtime-local/swanlight-ledger.wsc",
       "bytes": 8388608,
-      "sha256": "a52d99bb16e8cc3a0eb5f49d0663400bc862307cf7c32a1ba4127abef554d17a"
+      "sha256": "a5cbcbec277648099cf2aac986bfacc535a4a9a07ee60c629b8ac69b53f6d3bc"
     },
     "smoke_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/emulator-smoke-report.json",
       "bytes": 1188,
-      "sha256": "da538e74cd95ca4e4044e6e31440144d4b9490427fb3699df27e2586a9b6abb5"
+      "sha256": "ed28f97e594d02eaaa361a602898e9c402f26ccd5f8b180ded8a152edf98720f"
     },
     "readiness_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/game-readiness-report.json",
-      "bytes": 43886,
-      "sha256": "93470b3f1b9316c725e2bc19d052f933c15427a81984afe2f4bc9d8df36e1726"
+      "bytes": 47566,
+      "sha256": "44a5e66902a0614345a5f6d2d0c16df8372f522b07edf870069417f9e0733027"
     },
     "graphics_contract_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/graphics-contract-report.json",
-      "bytes": 49341,
-      "sha256": "a86e5d2a31221dab048ce75bd61b9ab26605fe8f2909f7430641a8f0ed966bac"
+      "bytes": 63457,
+      "sha256": "cfb07f2e602d4e7673a4d57ecbe8c45ce8065016ee536b307700c2addb3cd0cd"
     },
     "audit_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/game-audit-report.json",
       "bytes": 3010,
-      "sha256": "3ced04446cdf3f8dc0d2d35eefc92912ba207a567d777aae81fa83583199d00a"
+      "sha256": "9a90f847c54badc948f009f0bb6171a8b04e345e80cf74cb59447d665777a0e0"
     },
     "commands": [
       {
@@ -155,7 +169,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger",
         "returncode": 0,
-        "output_tail": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/build_swanlight_ledger.py:520: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  data = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/build_swanlight_ledger.py:562: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  palette = sorted(set(out.getdata()))\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/build_swanlight_ledger.py:594: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  return sorted({pixel[:3] for pixel in image.convert(\"RGBA\").getdata() if pixel[3]})\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/build_swanlight_ledger.py:1292: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/build_swanlight_ledger.py:1293: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json\nWrote contact sheet: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/contact_sheet.png\nWrote QA report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/swanlight-ledger-qa-report.json"
+        "output_tail": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/build_swanlight_ledger.py:523: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  data = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/build_swanlight_ledger.py:565: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  palette = sorted(set(out.getdata()))\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/build_swanlight_ledger.py:597: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  return sorted({pixel[:3] for pixel in image.convert(\"RGBA\").getdata() if pixel[3]})\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/build_swanlight_ledger.py:1352: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/build_swanlight_ledger.py:1353: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json\nWrote contact sheet: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/contact_sheet.png\nWrote QA report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/swanlight-ledger-qa-report.json"
       },
       {
         "name": "review-sheets",
@@ -191,7 +205,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger",
         "returncode": 0,
-        "output_tail": "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:206: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:207: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\n/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:209: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alpha_coverage = sum(1 for pixel in image.getdata() if pixel[3] > 0) / (image.width * image.height)\nGame readiness report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/game-readiness-report.json\n[i] Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.\nTechnical game readiness passed; aesthetic review remains separate"
+        "output_tail": "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:219: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:220: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\n/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:222: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alpha_coverage = sum(1 for pixel in image.getdata() if pixel[3] > 0) / (image.width * image.height)\nGame readiness report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/game-readiness-report.json\n[i] Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.\nTechnical game readiness passed; aesthetic review remains separate"
       },
       {
         "name": "graphics-contract",
@@ -220,7 +234,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/convert_json.py \"/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json\" src/\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/runtime-local/tools/convert_json.py:938: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  indexed = list(q.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Swanlight Ledger\" \u2014 25 nodes, 0 flags, 7 tracks, 13 backgrounds, 12 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root."
+        "output_tail": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/convert_json.py \"/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json\" src/\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/runtime-local/tools/convert_json.py:938: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  indexed = list(q.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Swanlight Ledger\" \u2014 46 nodes, 0 flags, 7 tracks, 13 backgrounds, 12 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root."
       },
       {
         "name": "clean",
@@ -241,7 +255,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/swanlight-ledger/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/swanlight-ledger/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/swanlight-ledger/swanlight-ledger_stage1.elf build/swanlight-ledger/src/main.o build/swanlight-ledger/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o swanlight-ledger.wsc --output-elf build/swanlight-ledger/swanlight-ledger.elf build/swanlight-ledger/swanlight-ledger_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 15 13:15 swanlight-ledger.wsc"
+        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/swanlight-ledger/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/swanlight-ledger/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/swanlight-ledger/swanlight-ledger_stage1.elf build/swanlight-ledger/src/main.o build/swanlight-ledger/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o swanlight-ledger.wsc --output-elf build/swanlight-ledger/swanlight-ledger.elf build/swanlight-ledger/swanlight-ledger_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 16 21:50 swanlight-ledger.wsc"
       },
       {
         "name": "smoke",
@@ -254,7 +268,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger",
         "returncode": 0,
-        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xa52d\nVisual verification not performed; no emulator screenshot proof was bound"
+        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xfd79\nVisual verification not performed; no emulator screenshot proof was bound"
       },
       {
         "name": "audit",

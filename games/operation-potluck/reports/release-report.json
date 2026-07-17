@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-17T02:47:41.687244+00:00",
+  "errors": [],
+  "release_id": "20260717T024741Z-ae63225eee61",
+  "release_dir": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/releases/20260717T024741Z-ae63225eee61",
+  "zip": {
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/releases/20260717T024741Z-ae63225eee61.zip",
+    "bytes": 11810824,
+    "sha256": "7c53bb3485dec1451fa287765b660267b2c8daae29f0de586cf4299f04a4c842"
+  },
+  "manifest": {
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/releases/20260717T024741Z-ae63225eee61/manifest.json",
+    "sha256": "ceea434d0489d38e61f0542ccfb14a0d4ce94c7ccef7b516829bd346f62b90cb",
+    "files": 44
+  },
+  "rom_sha256": "ae63225eee61ba1dd14cb6908bc3f022072f5b636320ff073d4d2aa18b1801ef",
+  "audit": {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py",
+      "operation-potluck",
+      "--no-write"
+    ],
+    "returncode": 0,
+    "output": "Game audit check: /Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/game-audit-report.json\nGame audit passed"
+  }
+}

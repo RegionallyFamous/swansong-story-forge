@@ -8,7 +8,13 @@ from typing import Any
 
 from PIL import Image, ImageChops, ImageDraw
 
-from wscvn_sprite_family import build_locked_sprite_family
+from wscvn_sprite_family import (
+    build_locked_sprite_family,
+    derive_human_blink,
+    derive_mechanical_blink,
+    derive_mechanical_talk,
+    quantize_master,
+)
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -95,6 +101,60 @@ def main() -> int:
         errors.append("Talk changes escaped the locked mouth region")
     if any(not (28 <= x < 68 and 38 <= y < 53) for x, y in blink_changes):
         errors.append("Blink changes escaped the locked eye regions")
+
+    derived_human = derive_human_blink(
+        master,
+        eye_regions=((28, 37, 43, 51), (53, 37, 68, 51)),
+        skin_points=((48, 55), (48, 55)),
+    )
+    human_changes = changed_points(master, derived_human)
+    facts["derived_human_blink_changed_pixels"] = len(human_changes)
+    if len(human_changes) < 18:
+        errors.append("Derived human blink does not contain enough visible eye change")
+    if any(not (28 <= x < 68 and 37 <= y < 51) for x, y in human_changes):
+        errors.append("Derived human blink escaped the compact eye apertures")
+    if alpha_bytes(derived_human) != alpha_bytes(master):
+        errors.append("Derived human blink changes alpha")
+
+    mechanical_source = Image.new("RGBA", (96, 128), (0, 0, 0, 0))
+    mechanical_draw = ImageDraw.Draw(mechanical_source)
+    mechanical_draw.rectangle((12, 20, 84, 127), fill=(34, 34, 51, 255))
+    mechanical_draw.rectangle((29, 34, 67, 46), fill=(17, 17, 34, 255))
+    mechanical_draw.rectangle((34, 37, 45, 42), fill=(68, 204, 238, 255))
+    mechanical_draw.rectangle((51, 37, 62, 42), fill=(68, 204, 238, 255))
+    mechanical_master = quantize_master(mechanical_source)
+    mechanical_regions = ((34, 37, 46, 43), (51, 37, 63, 43))
+    derived_mechanical = derive_mechanical_blink(
+        mechanical_master,
+        eye_regions=mechanical_regions,
+        sensor_points=((38, 39), (55, 39)),
+        socket_points=((33, 39), (50, 39)),
+    )
+    mechanical_changes = changed_points(mechanical_master, derived_mechanical)
+    facts["derived_mechanical_blink_changed_pixels"] = len(mechanical_changes)
+    if len(mechanical_changes) < 18:
+        errors.append("Derived mechanical blink does not contain enough visible sensor change")
+    if any(not any(left <= x < right and top <= y < bottom for left, top, right, bottom in mechanical_regions) for x, y in mechanical_changes):
+        errors.append("Derived mechanical blink escaped the authored sensor masks")
+    if alpha_bytes(derived_mechanical) != alpha_bytes(mechanical_master):
+        errors.append("Derived mechanical blink changes alpha")
+
+    derived_mechanical_talk = derive_mechanical_talk(
+        mechanical_master,
+        sensor_regions=mechanical_regions,
+        sensor_points=((38, 39), (55, 39)),
+        pulse_points=((14, 108), (14, 108)),
+    )
+    mechanical_talk_changes = changed_points(mechanical_master, derived_mechanical_talk)
+    facts["derived_mechanical_talk_changed_pixels"] = len(mechanical_talk_changes)
+    if len(mechanical_talk_changes) < 18:
+        errors.append("Derived mechanical talk does not contain enough visible sensor change")
+    if len(mechanical_talk_changes) > 240:
+        errors.append("Derived mechanical talk changes too many sensor pixels")
+    if any(not any(left <= x < right and top <= y < bottom for left, top, right, bottom in mechanical_regions) for x, y in mechanical_talk_changes):
+        errors.append("Derived mechanical talk escaped the authored sensor masks")
+    if alpha_bytes(derived_mechanical_talk) != alpha_bytes(mechanical_master):
+        errors.append("Derived mechanical talk changes alpha")
 
     payload = {
         "ok": not errors,

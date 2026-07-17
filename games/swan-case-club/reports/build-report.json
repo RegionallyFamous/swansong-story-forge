@@ -1,18 +1,18 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-15T18:15:48.240796+00:00",
+  "generated_at_utc": "2026-07-17T02:47:53.861271+00:00",
   "errors": [],
   "facts": {
     "slug": "swan-case-club",
     "game_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club",
     "project": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/projects/swan-case-club.wscvn.json",
-      "bytes": 52287,
-      "sha256": "5b0e681c5bbb816be432a9cb069571ec04c3818fc70804a7e38b0dc74a06c667"
+      "bytes": 112197,
+      "sha256": "30aeec060d81d43a848cba255cc1cae9bf96a7d4f9e51f296dc120dfff64016e"
     },
     "project_counts": {
       "name": "Swan Case Club",
-      "nodes": 20,
+      "nodes": 52,
       "flags": 6,
       "tracks": 1,
       "backgrounds": 3,
@@ -45,6 +45,18 @@
         "wfconfig.toml"
       ],
       "skipped": [
+        "build/game/game.elf",
+        "build/game/game_stage1.elf",
+        "build/game/src/game_data.d",
+        "build/game/src/game_data.o",
+        "build/game/src/main.d",
+        "build/game/src/main.o",
+        "build/runtime-feature-smoke/runtime-feature-smoke.elf",
+        "build/runtime-feature-smoke/runtime-feature-smoke_stage1.elf",
+        "build/runtime-feature-smoke/src/game_data.d",
+        "build/runtime-feature-smoke/src/game_data.o",
+        "build/runtime-feature-smoke/src/main.d",
+        "build/runtime-feature-smoke/src/main.o",
         "build/signal-before-dawn/signal-before-dawn.elf",
         "build/signal-before-dawn/signal-before-dawn_stage1.elf",
         "build/signal-before-dawn/src/game_data.d",
@@ -63,6 +75,8 @@
         "build/soft-click-sunday/src/game_data.o",
         "build/soft-click-sunday/src/main.d",
         "build/soft-click-sunday/src/main.o",
+        "game.wsc",
+        "runtime-feature-smoke.wsc",
         "signal-before-dawn-slice.wsc",
         "signal-before-dawn.wsc",
         "soft-click-sunday.wsc",
@@ -72,51 +86,51 @@
       "quarantined": [
         {
           "path": "swan-case-club.wsc",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/runtime-stale/20260715T181542547944Z/swan-case-club.wsc",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/runtime-stale/20260717T024748121292Z/swan-case-club.wsc",
           "kind": "file"
         },
         {
           "path": "src/game_data.h",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/runtime-stale/20260715T181542547944Z/src/game_data.h",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/runtime-stale/20260717T024748121292Z/src/game_data.h",
           "kind": "file"
         },
         {
           "path": "src/game_data.c",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/runtime-stale/20260715T181542547944Z/src/game_data.c",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/runtime-stale/20260717T024748121292Z/src/game_data.c",
           "kind": "file"
         },
         {
           "path": "build/swan-case-club/swan-case-club_stage1.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/runtime-stale/20260715T181542547944Z/build/swan-case-club/swan-case-club_stage1.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/runtime-stale/20260717T024748121292Z/build/swan-case-club/swan-case-club_stage1.elf",
           "kind": "file"
         },
         {
           "path": "build/swan-case-club/swan-case-club.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/runtime-stale/20260715T181542547944Z/build/swan-case-club/swan-case-club.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/runtime-stale/20260717T024748121292Z/build/swan-case-club/swan-case-club.elf",
           "kind": "file"
         },
         {
           "path": "build/swan-case-club/src/main.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/runtime-stale/20260715T181542547944Z/build/swan-case-club/src/main.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/runtime-stale/20260717T024748121292Z/build/swan-case-club/src/main.o",
           "kind": "file"
         },
         {
           "path": "build/swan-case-club/src/main.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/runtime-stale/20260715T181542547944Z/build/swan-case-club/src/main.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/runtime-stale/20260717T024748121292Z/build/swan-case-club/src/main.d",
           "kind": "file"
         },
         {
           "path": "build/swan-case-club/src/game_data.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/runtime-stale/20260715T181542547944Z/build/swan-case-club/src/game_data.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/runtime-stale/20260717T024748121292Z/build/swan-case-club/src/game_data.o",
           "kind": "file"
         },
         {
           "path": "build/swan-case-club/src/game_data.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/runtime-stale/20260715T181542547944Z/build/swan-case-club/src/game_data.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/runtime-stale/20260717T024748121292Z/build/swan-case-club/src/game_data.d",
           "kind": "file"
         }
       ],
-      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/runtime-stale/20260715T181542547944Z"
+      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/runtime-stale/20260717T024748121292Z"
     },
     "runtime_source": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
     "asset_builder": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/build_swan_case_club.py",
@@ -124,27 +138,27 @@
     "rom": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/swan-case-club.wsc",
       "bytes": 8388608,
-      "sha256": "ad01b9dba38114c24b8e55049a8bbe0e61d6cc19fad6ec416fd8bb819247f88e"
+      "sha256": "24cdd3a45bf862679d4c111b8b1ef5545c4e5a587268bc247e3c93c9d34035ad"
     },
     "smoke_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/emulator-smoke-report.json",
       "bytes": 1184,
-      "sha256": "affc15eed4222406a6413fcf3d998153acb6c565bcf4c9c3405eb129fa16b134"
+      "sha256": "4656b385105b4b5789a0be64291f47b9fa5abc1f4d7e19e3b44837444226b361"
     },
     "readiness_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/game-readiness-report.json",
-      "bytes": 18429,
-      "sha256": "af7d8ae37fea4803b895e8e5c57cb32db2ea3684110d556f493c2be1316493df"
+      "bytes": 22257,
+      "sha256": "04940c98bf18303413d17e9552608814f497bbcb307126cd43251f8ce23d85f8"
     },
     "graphics_contract_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/graphics-contract-report.json",
-      "bytes": 30269,
-      "sha256": "8fb594f101adb6af3d750ff312b8cf46d3262fb2698b34974723c4800c72742e"
+      "bytes": 52486,
+      "sha256": "e634be7be6cd3d56037ff6326aec4068139b30b282933ff51e1404567cac7bfc"
     },
     "audit_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/game-audit-report.json",
-      "bytes": 2961,
-      "sha256": "aeb7f564778efafbe5b558049bb98dfc5814206c1fad0e4dd553270cc91f2595"
+      "bytes": 2962,
+      "sha256": "0d6910e4d407671ef234a124ca244ecc3f68470bc1dfe961d1e38fdf9acad1bf"
     },
     "commands": [
       {
@@ -155,7 +169,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club",
         "returncode": 0,
-        "output_tail": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/build_swan_case_club.py:388: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/build_swan_case_club.py:880: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/build_swan_case_club.py:881: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/projects/swan-case-club.wscvn.json\nWrote contact sheet: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/contact_sheet.png\nWrote QA report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/swan-case-club-qa-report.json"
+        "output_tail": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/build_swan_case_club.py:389: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/build_swan_case_club.py:957: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/build_swan_case_club.py:958: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/projects/swan-case-club.wscvn.json\nWrote contact sheet: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/contact_sheet.png\nWrote QA report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/swan-case-club-qa-report.json"
       },
       {
         "name": "review-sheets",
@@ -191,7 +205,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club",
         "returncode": 0,
-        "output_tail": "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:206: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:207: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\n/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:209: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alpha_coverage = sum(1 for pixel in image.getdata() if pixel[3] > 0) / (image.width * image.height)\nGame readiness report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/game-readiness-report.json\n[i] Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.\nTechnical game readiness passed; aesthetic review remains separate"
+        "output_tail": "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:219: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:220: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\n/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:222: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alpha_coverage = sum(1 for pixel in image.getdata() if pixel[3] > 0) / (image.width * image.height)\nGame readiness report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/game-readiness-report.json\n[i] Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.\nTechnical game readiness passed; aesthetic review remains separate"
       },
       {
         "name": "graphics-contract",
@@ -220,7 +234,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/convert_json.py \"/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/projects/swan-case-club.wscvn.json\" src/\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/tools/convert_json.py:938: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  indexed = list(q.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Swan Case Club\" \u2014 20 nodes, 6 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root."
+        "output_tail": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/convert_json.py \"/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/projects/swan-case-club.wscvn.json\" src/\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/tools/convert_json.py:938: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  indexed = list(q.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Swan Case Club\" \u2014 52 nodes, 6 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root."
       },
       {
         "name": "clean",
@@ -241,7 +255,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/swan-case-club/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/swan-case-club/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/swan-case-club/swan-case-club_stage1.elf build/swan-case-club/src/main.o build/swan-case-club/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o swan-case-club.wsc --output-elf build/swan-case-club/swan-case-club.elf build/swan-case-club/swan-case-club_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 15 13:15 swan-case-club.wsc"
+        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/swan-case-club/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/swan-case-club/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/swan-case-club/swan-case-club_stage1.elf build/swan-case-club/src/main.o build/swan-case-club/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o swan-case-club.wsc --output-elf build/swan-case-club/swan-case-club.elf build/swan-case-club/swan-case-club_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 16 21:47 swan-case-club.wsc"
       },
       {
         "name": "smoke",
@@ -254,7 +268,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club",
         "returncode": 0,
-        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x21fa\nVisual verification not performed; no emulator screenshot proof was bound"
+        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xe4bd\nVisual verification not performed; no emulator screenshot proof was bound"
       },
       {
         "name": "audit",

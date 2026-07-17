@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-17T02:45:48.167612+00:00",
+  "errors": [],
+  "release_id": "20260717T024547Z-a9aecf008049",
+  "release_dir": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/releases/20260717T024547Z-a9aecf008049",
+  "zip": {
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/releases/20260717T024547Z-a9aecf008049.zip",
+    "bytes": 12954214,
+    "sha256": "ea95af85d89383a1d8f6e743f08ca9b3479816d3e3d3dca3c381befcea76f43e"
+  },
+  "manifest": {
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/releases/20260717T024547Z-a9aecf008049/manifest.json",
+    "sha256": "d673bffa2980a740fae117b0893117f7c6dd3163ea6bf42341adbd12d8cf3681",
+    "files": 44
+  },
+  "rom_sha256": "a9aecf008049c06df252b581b817acec06831aa39b66e3e8e7e11d77b7c88773",
+  "audit": {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py",
+      "four-part-errand-run",
+      "--no-write"
+    ],
+    "returncode": 0,
+    "output": "Game audit check: /Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/reports/game-audit-report.json\nGame audit passed"
+  }
+}

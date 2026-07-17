@@ -32,6 +32,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TOOL_PROVENANCE_PATHS = [
     ROOT / "scripts" / "audition_wscvn_sprite_sheet.py",
     ROOT / "scripts" / "make_signal_before_dawn_slice.py",
+    ROOT / "scripts" / "wscvn_sprite_family.py",
 ]
 FRAME_NAMES = ("neutral", "talk", "blink")
 SHEET_BG = (18, 22, 30, 255)
@@ -110,6 +111,14 @@ def parse_args() -> argparse.Namespace:
             "base derives talk/blink overlays from the first source column; "
             "expression derives talk/blink overlays from each source column; "
             "animation treats the first three columns as neutral/talk/blink. Default: expression."
+        ),
+    )
+    parser.add_argument(
+        "--runtime-ready",
+        action="store_true",
+        help=(
+            "For animation sheets, inspect already-converted 96x128 runtime frames byte-for-byte "
+            "instead of independently cropping and requantizing each column."
         ),
     )
     parser.add_argument("--out", required=True, type=Path, help="Output PNG audition sheet path.")
@@ -347,6 +356,7 @@ def make_animation_auditions(
     sources: list[SourceSpec],
     labels: list[str],
     offset: tuple[int, int],
+    runtime_ready: bool,
 ) -> list[FrameAudition]:
     if len(labels) != 3:
         raise SystemExit("--sheet-kind animation requires exactly three labels: neutral,talk,blink")
@@ -355,7 +365,12 @@ def make_animation_auditions(
         sheet = Image.open(source.path).convert("RGBA")
         boxes = [source_cell_box(sheet, index, len(labels)) for index in range(3)]
         cells = [sheet.crop(box) for box in boxes]
-        neutral, talk, blink = [offset_sprite(imagegen_image_to_sprite(cell), offset) for cell in cells]
+        if runtime_ready:
+            if any(cell.size != (CHAR_W, CHAR_H) for cell in cells):
+                raise SystemExit("--runtime-ready animation cells must each be exactly 96x128")
+            neutral, talk, blink = [offset_sprite(cell.copy(), offset) for cell in cells]
+        else:
+            neutral, talk, blink = [offset_sprite(imagegen_image_to_sprite(cell), offset) for cell in cells]
         auditions.append(
             FrameAudition(
                 source_label=source.label,
@@ -413,11 +428,14 @@ def make_auditions(
     character: str,
     sheet_kind: str,
     offset: tuple[int, int],
+    runtime_ready: bool,
 ) -> list[FrameAudition]:
     if sheet_kind == "base":
         return make_base_auditions(sources, labels, character, offset)
     if sheet_kind == "animation":
-        return make_animation_auditions(sources, labels, offset)
+        return make_animation_auditions(sources, labels, offset, runtime_ready)
+    if runtime_ready:
+        raise SystemExit("--runtime-ready is only valid with --sheet-kind animation")
     return make_expression_auditions(sources, labels, character, offset)
 
 
@@ -1035,6 +1053,7 @@ def write_report(
         "schema_version": 1,
         "character": args.character,
         "sheet_kind": args.sheet_kind,
+        "runtime_ready": bool(args.runtime_ready),
         "sprite_offset": [args.offset_x, args.offset_y],
         "labels": labels,
         "scale": args.scale,
@@ -1068,6 +1087,7 @@ def main() -> None:
         args.character,
         args.sheet_kind,
         (args.offset_x, args.offset_y),
+        args.runtime_ready,
     )
     frame_reports = [frame_report(audition) for audition in auditions]
     quality_summary = attach_quality(frame_reports, quality_thresholds(args))

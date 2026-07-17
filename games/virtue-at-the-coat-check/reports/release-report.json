@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-17T02:53:13.822185+00:00",
+  "errors": [],
+  "release_id": "20260717T025313Z-45fc81172a06",
+  "release_dir": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/releases/20260717T025313Z-45fc81172a06",
+  "zip": {
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/releases/20260717T025313Z-45fc81172a06.zip",
+    "bytes": 12882850,
+    "sha256": "e8e248b3c55f12a94f5cf581724268836ce88511b63434e52f841af3f6d7d457"
+  },
+  "manifest": {
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/releases/20260717T025313Z-45fc81172a06/manifest.json",
+    "sha256": "035d282d57cd553e66d99d06f0fe2fd5ac765af510697877ad1852d648095828",
+    "files": 44
+  },
+  "rom_sha256": "45fc81172a066f8234cb25b87aac8e7073c519bd6c55e76b4db8e5b37c3f8256",
+  "audit": {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py",
+      "virtue-at-the-coat-check",
+      "--no-write"
+    ],
+    "returncode": 0,
+    "output": "Game audit check: /Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/reports/game-audit-report.json\nGame audit passed"
+  }
+}

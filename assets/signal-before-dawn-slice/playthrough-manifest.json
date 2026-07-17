@@ -5,7 +5,7 @@
   "rom": {
     "path": "runtime-local/signal-before-dawn-slice.wsc",
     "required_bytes": 8388608,
-    "required_sha256": "e4f99c8abbe9f58fcd5a95b2b6e2f7ee5053e897a5564286b8eb5d7186997716"
+    "required_sha256": "8b18d4d20bb3d0b306151979b52518b8b569425ab06c376498c0fddf599a29e5"
   },
   "capture_runtime": {
     "runner": "scripts/playtest_signal_before_dawn_routes.py",
@@ -69,7 +69,7 @@
           237,
           144
         ],
-        "approved_sha256": "f7646db5683dc217e0aa85243e05259a5e3a6720efaef865bbd38daf74d19145"
+        "approved_sha256": "214b1aa1147a894da0bec479bd6d7d9e55985e185d7771306b824dd60bad4547"
       },
       "input_schedule": {
         "press_duration_frames": 2,
@@ -149,7 +149,7 @@
       },
       "manual_visual_review": {
         "status": "pass",
-        "reviewed_on": "2026-07-10",
+        "reviewed_on": "2026-07-16",
         "method": "Human inspection of the exact PNG bound by approved_sha256.",
         "observation": "Mira appears beside the lit lighthouse mechanism and the full Signal coda is visible.",
         "visible_speaker": "Mira",
@@ -196,7 +196,7 @@
           237,
           144
         ],
-        "approved_sha256": "6a47e913ba050d993705513be94193282ef896369a530d3d86e53e6dbdb1eeda"
+        "approved_sha256": "c49a5705871de630d456660bb9f67b3d2e6ea9021f74b92d1a516cdbeb82eb62"
       },
       "input_schedule": {
         "press_duration_frames": 2,
@@ -279,7 +279,7 @@
       },
       "manual_visual_review": {
         "status": "pass",
-        "reviewed_on": "2026-07-10",
+        "reviewed_on": "2026-07-16",
         "method": "Human inspection of the exact PNG bound by approved_sha256.",
         "observation": "Lune appears on the sunrise deck and the full Together coda is visible.",
         "visible_speaker": "Lune",
@@ -321,7 +321,7 @@
           237,
           144
         ],
-        "approved_sha256": "f2d74297a443ce4783760d8c7bc9ec8df5d27b3cbab1675492e6ff6ebdd08202"
+        "approved_sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575"
       },
       "input_schedule": {
         "press_duration_frames": 2,
@@ -406,7 +406,7 @@
       },
       "manual_visual_review": {
         "status": "pass",
-        "reviewed_on": "2026-07-10",
+        "reviewed_on": "2026-07-16",
         "method": "Human inspection of the exact PNG bound by approved_sha256.",
         "observation": "Lune, the brass key, and the open hatch appear with the full Hatch coda.",
         "visible_speaker": "Lune",
@@ -447,7 +447,7 @@
           237,
           144
         ],
-        "approved_sha256": "2664a9f519c8c8469558d4a46a502b96b33532a6268c68b20f8888e01b6b821f"
+        "approved_sha256": "e710cccc76f2910a50177d34d36595e903f6e2b51f2602e696afcd11e86422e4"
       },
       "input_schedule": {
         "press_duration_frames": 2,
@@ -466,8 +466,8 @@
             2420
           ],
           "down": [
-            950,
-            970,
+            960,
+            980,
             1360,
             1380
           ]
@@ -490,11 +490,11 @@
             "button": "A"
           },
           {
-            "frame": 950,
+            "frame": 960,
             "button": "DOWN"
           },
           {
-            "frame": 970,
+            "frame": 980,
             "button": "DOWN"
           },
           {
@@ -537,7 +537,7 @@
       },
       "manual_visual_review": {
         "status": "pass",
-        "reviewed_on": "2026-07-10",
+        "reviewed_on": "2026-07-16",
         "method": "Human inspection of the exact PNG bound by approved_sha256.",
         "observation": "Lune appears at the sunrise rail and the full Reply coda is visible.",
         "visible_speaker": "Lune",
@@ -575,7 +575,7 @@
           237,
           144
         ],
-        "approved_sha256": "7cba964cad3e0ec4d2b40a13e2e239baa04ccc4e3ed2fd03da5c7130442ab149"
+        "approved_sha256": "e0b2d12c7400afcd0d91439b708c598d4b7c360195bac00ffddb3653125e9df3"
       },
       "input_schedule": {
         "press_duration_frames": 2,
@@ -585,19 +585,19 @@
             320,
             620,
             920,
-            1010,
+            1020,
             1320,
             1420,
             1760,
             2140
           ],
           "down": [
-            940,
             960,
             980,
-            1350,
-            1370,
-            1390
+            1000,
+            1360,
+            1380,
+            1400
           ]
         },
         "events": [
@@ -618,10 +618,6 @@
             "button": "A"
           },
           {
-            "frame": 940,
-            "button": "DOWN"
-          },
-          {
             "frame": 960,
             "button": "DOWN"
           },
@@ -630,7 +626,11 @@
             "button": "DOWN"
           },
           {
-            "frame": 1010,
+            "frame": 1000,
+            "button": "DOWN"
+          },
+          {
+            "frame": 1020,
             "button": "A"
           },
           {
@@ -638,15 +638,15 @@
             "button": "A"
           },
           {
-            "frame": 1350,
+            "frame": 1360,
             "button": "DOWN"
           },
           {
-            "frame": 1370,
+            "frame": 1380,
             "button": "DOWN"
           },
           {
-            "frame": 1390,
+            "frame": 1400,
             "button": "DOWN"
           },
           {
@@ -665,7 +665,7 @@
       },
       "manual_visual_review": {
         "status": "pass",
-        "reviewed_on": "2026-07-10",
+        "reviewed_on": "2026-07-16",
         "method": "Human inspection of the exact PNG bound by approved_sha256.",
         "observation": "Mira appears on the sunrise deck and the full Sunrise coda is visible.",
         "visible_speaker": "Mira",
@@ -733,7 +733,7 @@
       "node": "opening_watch",
       "node_name": "Final Watch",
       "save_magic": "0x5756",
-      "save_version": 4
+      "save_version": 5
     },
     "input_schedule": {
       "press_duration_frames": 2,
@@ -795,11 +795,11 @@
         237,
         144
       ],
-      "approved_sha256": "fe8bda49df42699ebb2bdb854077a672c515bea08c0e6f407d68464bcccec91b"
+      "approved_sha256": "44e123b652ac58d00b5a18723457997ece84738e415119c4c3c59f78deb8a335"
     },
     "manual_visual_review": {
       "status": "pass",
-      "reviewed_on": "2026-07-10",
+      "reviewed_on": "2026-07-16",
       "method": "Human inspection of the exact PNG bound by approved_sha256.",
       "observation": "The restored Final Watch scene shows Mira on the moonlit deck with its full opening dialogue.",
       "visible_speaker": "Mira",

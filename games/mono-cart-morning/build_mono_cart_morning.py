@@ -13,7 +13,8 @@ from PIL import Image, ImageDraw
 
 LAB_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(LAB_ROOT / "scripts"))
-from wscvn_sprite_family import build_locked_sprite_family
+from wscvn_text_layout import normalize_project_text
+from wscvn_sprite_family import build_locked_sprite_family, derive_human_blink
 
 
 GAME_ROOT = Path(__file__).resolve().parent
@@ -449,7 +450,19 @@ def crop_characters() -> dict[str, Path]:
         ]
         crop_box = alpha_bbox(keyed[0])
         prepared = [fit_sprite(cell, crop_box) for cell in keyed]
-        family = build_locked_sprite_family(*prepared)
+        # ImageGen supplies one locked pose master. Talking copies only the
+        # mouth patch; blinking is derived from neutral so the face cannot jump.
+        family = build_locked_sprite_family(
+            prepared[0],
+            prepared[1],
+            prepared[0],
+            blink_regions=(),
+        )
+        family["blink"] = derive_human_blink(
+            family["neutral"],
+            eye_regions=((30, 39, 43, 49), (53, 39, 66, 49)),
+            skin_points=((48, 55), (48, 55)),
+        )
         for frame in frames:
             final = family[frame]
             path = CHAR_ROOT / f"{name}_{frame}.png"
@@ -622,7 +635,7 @@ def make_track() -> dict[str, Any]:
     return {"id": "track_mono_morning", "name": "Mono Morning", "bpm": 112, "v": 1, "channels": [ch1, ch2, ch3, ch4]}
 
 
-def make_nodes() -> list[dict[str, Any]]:
+def make_nodes_legacy() -> list[dict[str, Any]]:
     title = node_base("title", "title", "Title Screen")
     title.update(
         {
@@ -895,6 +908,72 @@ def make_nodes() -> list[dict[str, Any]]:
     ]
 
 
+def make_nodes() -> list[dict[str, Any]]:
+    """Expand every authored beat into observation, escalation, and quiet payoff."""
+    legacy = make_nodes_legacy()
+    texture = [
+        "Dawn slides across the market tarps, making even common gray cartridges look newly discovered.",
+        "The mono test screen rolls through soft gray bands before settling into a stubborn little image.",
+        "A seller counts batteries into pairs while the first train announces itself beyond the stalls.",
+        "Loose cases click in their crate whenever somebody passes, a pocket-sized morning percussion.",
+        "Coffee steam briefly fogs the glass display and turns every printed price into a rumor.",
+        "The cheerful market motif returns, its square-wave notes bouncing between metal shutters and rails.",
+        "Jun's paper checklist already carries fingerprints, crossed prices, and one hopeful empty line.",
+    ]
+    bond = [
+        "Jun wants an orderly shelf; Sora wants proof that every cart can still surprise somebody.",
+        "They tease each other's rules, then quietly use both whenever a difficult object reaches the table.",
+        "Neither says how much these mornings matter, but both arrived before sunrise without complaining.",
+        "Their oldest callback is simple: one checks the pins while the other remembers the former owner.",
+        "A joke about buying labels returns, softer now that the unlabeled cart has become personal.",
+    ]
+    stakes = [
+        "What looked like a cheap haul now carries a route, an owner, and a promise about future play.",
+        "The budget remains small, so every yes must also explain which tempting object receives a no.",
+        "A complete shelf would be pleasant; a fair morning will be much harder and more memorable.",
+        "Each new clue points toward platform two, tightening the mystery as the departure board advances.",
+        "They slow down before deciding, because rescue is only generous when the rescued thing has choices.",
+        "The mystery cart keeps refusing easy value, asking instead what kind of collectors they will become.",
+    ]
+    phases = [
+        "First they name what they can prove, leaving price-guide guesses outside the conversation.",
+        "Then the detail complicates the morning and makes their earlier collector rule feel less complete.",
+        "Finally they let the moment breathe, hearing the quiet cost and the possible kindness together.",
+    ]
+    pivots = {"aisle_open", "list_inside", "platform_meet", "make_shelf", "make_log", "make_lending",
+              "end_shelf", "end_log", "end_lending"}
+    expanded: list[dict[str, Any]] = []
+    serial = 0
+    for node in legacy:
+        if node.get("type") != "scene":
+            expanded.append(node)
+            continue
+        original_next = node["next"]
+        source_parts = [p for p in node.get("dialogue", "").split("{pause}") if p]
+        for slot in range(3):
+            clone = dict(node)
+            clone["id"] = node["id"] if slot == 0 else f"{node['id']}__beat{slot + 1}"
+            clone["name"] = node["name"] if slot == 0 else f"{node['name']} - {'Turn' if slot == 1 else 'Afterbeat'}"
+            clone["next"] = f"{node['id']}__beat{slot + 2}" if slot < 2 else original_next
+            anchor = (source_parts[slot] if slot < len(source_parts)
+                      else "The practical question has become personal enough that they must answer it together.")
+            pages = (anchor, texture[serial % len(texture)], bond[serial % len(bond)],
+                     stakes[serial % len(stakes)], phases[slot])
+            if any(len(page) > 100 for page in pages):
+                raise ValueError(f"long-form page exceeds 100 characters in {clone['id']}")
+            clone["dialogue"] = "{pause}".join(pages)
+            if slot > 0:
+                clone["sceneFlagOps"] = []
+                clone["musicAction"] = "keep"
+                clone["musicTrack"] = ""
+            elif node["id"] in pivots:
+                clone["musicAction"] = "change"
+                clone["musicTrack"] = "track_mono_morning"
+            expanded.append(clone)
+            serial += 1
+    return expanded
+
+
 def make_project(backgrounds: dict[str, Path], characters: dict[str, Path]) -> dict[str, Any]:
     created, modified = project_timestamps()
     bg_names = {
@@ -1103,7 +1182,7 @@ def main() -> int:
     generate_character_source()
     backgrounds = crop_backgrounds()
     characters = crop_characters()
-    project = make_project(backgrounds, characters)
+    project = normalize_project_text(make_project(backgrounds, characters))
     PROJECT_PATH.write_text(json.dumps(project, indent=2) + "\n", encoding="utf-8")
     make_contact_sheet(backgrounds, characters)
     write_report(project, backgrounds, characters)

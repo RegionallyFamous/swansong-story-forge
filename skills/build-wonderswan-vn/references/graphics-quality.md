@@ -26,7 +26,24 @@ still weak.
 
 ## Source Art Rules
 
-Generate source art for the final handheld use:
+Generate all new production source art with the built-in ImageGen tool for the
+final handheld use. This is a hard art-direction rule, not a preference:
+
+- Use ImageGen for character masters, backgrounds, title illustrations,
+  cinematic inserts, covers, cartridge-label illustrations, and pictorial
+  replacement assets. Do not create them with PIL drawing commands,
+  procedural geometry, code-painted pixels, SVG/vector primitives, or other
+  programmer-art substitutes.
+- Allow deterministic code only after an ImageGen or preserved user-supplied
+  master exists: background removal, crop, resize, palette reduction, RGB444
+  snapping, tile conversion, layout assembly, exact lettering/UI, localized
+  mouth/eye edits, and proof-sheet generation.
+- If ImageGen is unavailable or an output is not good enough, stop or iterate
+  with ImageGen. Do not silently downgrade to procedural art to keep the build
+  moving.
+- Save the selected high-resolution output with a versioned source filename.
+  Record the ImageGen tool, final prompt, file path, and SHA-256 in provenance
+  before accepting a derived runtime asset.
 
 - Generate one strong high-resolution master for each body/pose or emotional
   variant. Do not ask imagegen for separate neutral/talk/blink drawings; even
@@ -66,25 +83,41 @@ Generate source art for the final handheld use:
    transparent index zero. Treat that palette and binary alpha mask as locked.
 3. Copy the quantized master for neutral, talk, and blink. Use only colors
    already in the master palette.
-4. Change talk inside the mouth box only. Change blink inside the eye band
-   only; preserve glasses frames when present. Never re-quantize each variant
-   independently.
+4. Change talk inside the mouth box only. Derive blink from neutral rather than
+   importing a separately generated expression cell. For people, use a compact
+   one-pixel eyelid arc inside the actual eye apertures and preserve glasses
+   frames. Pass one explicit opaque skin sample point per eye region; do not
+   infer a face-wide fill. For robots, author tight per-character mono-eye,
+   dual-eye, or visor masks plus sensor and socket sample points, and darken
+   only the connected sensor component; never flip a generic pair of face
+   rectangles. Never re-quantize each variant independently.
    Use the smallest mouth that reads at 1x. Do not enlarge it into a black
    shouting oval merely to satisfy a whole-face average-delta threshold; tune
    the technical minimum around visibly useful native-size animation.
 5. Require identical alpha and silhouette across the family. Technical
    animation changes should remain inside the face, with changed-region share
    at most 0.10, global changed-pixel share at most 0.08, and outside-face
-   changed-pixel share at most 0.01.
+   changed-pixel share at most 0.01. Blink has the stricter current bounds of
+   no more than 240 changed pixels, no more than 18 pixels of vertical change,
+   and zero changed pixels outside the approved eye/sensor band.
 6. Inspect all frames together at 1x and enlarged with nearest-neighbor. The
    master is not approved until the neutral face, open mouth, closed eyes, and
    any held prop all read at 96x128.
 
-Story Forge sample builders should pass their prepared neutral/talk/blink source cells
-through `scripts/wscvn_sprite_family.py`. It quantizes the neutral master once,
-locks RGB444 colors and alpha, and imports only the mouth or eye regions from
-the other cells. Run `scripts/selftest_wscvn_sprite_family.py` after changing
-that helper.
+Story Forge builders should pass their prepared neutral master and talk source
+through `scripts/wscvn_sprite_family.py`, then call `derive_human_blink` or
+`derive_mechanical_blink` on the locked neutral. The helper quantizes the
+neutral master once and locks RGB444 colors and alpha. Do not use an
+independently ImageGen-authored blink cell even when one exists on an older
+source sheet. Run `scripts/selftest_wscvn_sprite_family.py` after changing the
+helper.
+
+For a mechanical family, also build talk with `derive_mechanical_talk` from
+that locked neutral. Supply tight, character-specific sensor regions, one
+sensor seed per region, and an opaque sample point for the desired existing
+palette pulse color. The helper flood-fills only each connected sensor
+component. Reject fixed mouth/visor boxes, broad black or white face bars,
+alpha changes, and any talk delta outside the authored masks.
 
 Treat each alternate pose as its own locked family: derive neutral/talk/blink
 from one pose master, but define eye clear/lid geometry and mouth coordinates
@@ -124,6 +157,11 @@ runtime framing offset during audition, pass the same values through
 
 Scratch auditions may write to `/private/tmp`, but approved evidence must live
 under `assets/<game>/auditions`.
+
+For a runtime family, assemble the exact checked-in 96x128 neutral/talk/blink
+PNGs into one horizontal strip and pass `--runtime-ready`. That mode measures
+the three columns byte-for-byte; it must not crop, resize, or requantize them.
+Approve that report only after native-size and nearest-neighbor inspection.
 
 ```bash
 python3 scripts/audition_wscvn_sprite_sheet.py \
@@ -190,8 +228,8 @@ verification, because an unverified extra source sheet, runtime asset, SFX, or
 preview sheet means the current release no longer represents the game tree.
 
 The fastest human check is distance. If speaker, mood, and eye direction are
-not obvious at a glance, regenerate or redraw the source art before touching
-build tooling.
+not obvious at a glance, regenerate or edit the source art with ImageGen before
+touching build tooling. Do not replace it with scripted drawing.
 
 ## Text And Fonts
 

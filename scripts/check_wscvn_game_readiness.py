@@ -14,6 +14,8 @@ from typing import Any
 
 from PIL import Image, ImageChops, ImageStat
 
+from wscvn_route_plans import enumerate_route_plans
+
 
 ROOT = Path(__file__).resolve().parents[1]
 REVIEW_SHEETS_SCRIPT = ROOT / "scripts" / "make_wscvn_game_review_sheets.py"
@@ -39,6 +41,8 @@ READINESS_SCOPE = (
 DEFAULT_THRESHOLDS = {
     "min_nodes": 8,
     "min_scene_nodes": 5,
+    "min_route_scene_beats": 25,
+    "min_route_words": 1800,
     "min_staged_scenes": 4,
     "min_backgrounds_used": 1,
     "min_speakers": 1,
@@ -66,11 +70,15 @@ DEFAULT_THRESHOLDS = {
     "max_title_chars": 26,
     "max_title_menu_label_chars": 18,
     "min_talk_face_delta": 1.5,
-    "min_blink_face_delta": 7.0,
+    "min_blink_face_delta": 0.0,
+    "min_blink_changed_pixels": 8,
     "max_family_alpha_delta": 0.16,
     "max_animation_changed_region_share": 0.10,
     "max_animation_global_changed_share": 0.08,
     "max_animation_outside_face_changed_share": 0.01,
+    "max_blink_changed_pixels": 240,
+    "max_blink_changed_bbox_height": 18,
+    "max_blink_outside_eye_band_pixels": 0,
     "max_route_states": 5000,
 }
 
@@ -94,6 +102,11 @@ def find_text_issues(text: str, *, allow_known_tags: bool) -> list[str]:
 
 def visible_text(text: str) -> str:
     return TAG_RE.sub("", text)
+
+
+def countable_dialogue_text(text: str) -> str:
+    """Remove controls while treating a page pause as a semantic word break."""
+    return TAG_RE.sub("", text.replace("{pause}", " "))
 
 
 def runtime_wrapped_line_count(text: str, *, max_cols: int) -> tuple[int, int]:
@@ -603,6 +616,55 @@ def check_routes(project: dict[str, Any], errors: list[str], thresholds: dict[st
     }
 
 
+def check_route_pacing(project: dict[str, Any], errors: list[str], thresholds: dict[str, Any]) -> dict[str, Any]:
+    plans, planning_errors = enumerate_route_plans(
+        project,
+        maximum_routes=256,
+        maximum_states=int(thresholds.get("max_route_states", 5000)),
+    )
+    for error in planning_errors:
+        if error not in errors:
+            errors.append(error)
+    by_id = {str(node.get("id")): node for node in project.get("nodes") or [] if node.get("id")}
+    min_beats = int(thresholds["min_route_scene_beats"])
+    min_words = int(thresholds["min_route_words"])
+    routes: list[dict[str, Any]] = []
+    for plan in plans:
+        scene_ids = [
+            node_id
+            for node_id in plan.graph_nodes
+            if str((by_id.get(node_id) or {}).get("type") or "") == "scene"
+        ]
+        dialogue = " ".join(
+            str((by_id.get(node_id) or {}).get("dialogue") or (by_id.get(node_id) or {}).get("text") or "")
+            for node_id in scene_ids
+        )
+        word_count = len(re.findall(r"[A-Za-z0-9]+(?:'[A-Za-z0-9]+)?", countable_dialogue_text(dialogue)))
+        route_fact = {
+            "route_id": plan.route_id,
+            "label": plan.label,
+            "ending_node": plan.ending_node,
+            "scene_beats": len(scene_ids),
+            "words": word_count,
+            "estimated_minutes_at_140_wpm": round(word_count / 140.0, 2),
+        }
+        routes.append(route_fact)
+        if len(scene_ids) < min_beats:
+            errors.append(
+                f"{plan.route_id} ({plan.label}) has {len(scene_ids)} scene beats, expected at least {min_beats}"
+            )
+        if word_count < min_words:
+            errors.append(
+                f"{plan.route_id} ({plan.label}) has {word_count} dialogue words, expected at least {min_words}"
+            )
+    return {
+        "minimum_scene_beats": min_beats,
+        "minimum_words": min_words,
+        "estimated_reading_wpm": 140,
+        "routes": routes,
+    }
+
+
 def check_text(nodes: list[dict[str, Any]], errors: list[str], thresholds: dict[str, Any]) -> dict[str, Any]:
     blocks = 0
     max_block = 0
@@ -718,6 +780,26 @@ def check_story(project: dict[str, Any], errors: list[str], thresholds: dict[str
     speakers = sorted({str(node.get("speaker")) for node in staged if node.get("speaker")})
     backgrounds_used = sorted({str(node.get("bgImageId")) for node in nodes if node.get("bgImageId")})
     endings = [node for node in scene_nodes if node.get("next") == "end"]
+    ending_capture_signatures: dict[tuple[str, ...], list[str]] = {}
+    for node in endings:
+        dialogue = str(node.get("dialogue") or node.get("text") or "")
+        terminal_page = dialogue.split("{pause}")[-1].strip()
+        signature = (
+            terminal_page,
+            str(node.get("speaker") or ""),
+            str(node.get("bgImageId") or ""),
+            str(node.get("charId") or ""),
+            str(node.get("charPos") or ""),
+            str(node.get("tbStyle") or project.get("defaultTbStyle") or ""),
+            str(node.get("particles") or ""),
+            str(node.get("screenFx") or ""),
+        )
+        ending_capture_signatures.setdefault(signature, []).append(str(node.get("id") or ""))
+    duplicate_ending_capture_groups = sorted(
+        sorted(node_ids)
+        for node_ids in ending_capture_signatures.values()
+        if len(node_ids) > 1
+    )
     animated_share = len(animated) / len(staged) if staged else 0.0
 
     if len(nodes) < thresholds["min_nodes"]:
@@ -743,6 +825,11 @@ def check_story(project: dict[str, Any], errors: list[str], thresholds: dict[str
         errors.append(f"Project has unreachable nodes: {', '.join(missing[:8])}")
     if not endings:
         errors.append("Project has no scene ending that reaches the end node")
+    for node_ids in duplicate_ending_capture_groups:
+        errors.append(
+            "Ending scenes converge on the same terminal page and visual state: "
+            + ", ".join(node_ids)
+        )
 
     return {
         "nodes": len(nodes),
@@ -753,6 +840,7 @@ def check_story(project: dict[str, Any], errors: list[str], thresholds: dict[str
         "speakers": speakers,
         "backgrounds_used": backgrounds_used,
         "ending_scenes": [node.get("id") for node in endings],
+        "duplicate_ending_capture_groups": duplicate_ending_capture_groups,
         "reachable_nodes": len(reachable),
         "start_node": start,
     }
@@ -787,6 +875,27 @@ def mean_luma_delta(a: Image.Image, b: Image.Image, box: tuple[int, int, int, in
 def alpha_delta_share(a: Image.Image, b: Image.Image) -> float:
     diff = ImageChops.difference(a.getchannel("A"), b.getchannel("A"))
     return sum(1 for value in image_pixels(diff) if value > 0) / (a.width * a.height)
+
+
+def changed_pixels_outside_box(
+    neutral: Image.Image,
+    variant: Image.Image,
+    box: tuple[int, int, int, int],
+) -> int:
+    if neutral.size != variant.size:
+        return 0
+    left, top, right, bottom = box
+    outside = 0
+    for index, (neutral_px, variant_px) in enumerate(
+        zip(image_pixels(neutral.convert("RGBA")), image_pixels(variant.convert("RGBA")), strict=True)
+    ):
+        if neutral_px == variant_px or (neutral_px[3] == 0 and variant_px[3] == 0):
+            continue
+        x = index % neutral.width
+        y = index // neutral.width
+        if not (left <= x < right and top <= y < bottom):
+            outside += 1
+    return outside
 
 
 def animation_change_metrics(
@@ -894,8 +1003,10 @@ def check_sprite_families(project: dict[str, Any], errors: list[str], thresholds
     assets = {str(asset.get("id")): asset for asset in (project.get("assets") or {}).get("characters") or []}
     nodes = project.get("nodes") or []
     face_box = (24, 32, 72, 76)
+    eye_band = (24, 20, 72, 58)
     facts: dict[str, Any] = {
         "face_box": list(face_box),
+        "blink_eye_band": list(eye_band),
         "animated_nodes_checked": 0,
         "families": [],
     }
@@ -950,6 +1061,7 @@ def check_sprite_families(project: dict[str, Any], errors: list[str], thresholds
         blink_alpha_delta = alpha_delta_share(neutral, blink)
         talk_change = animation_change_metrics(neutral, talk, face_box)
         blink_change = animation_change_metrics(neutral, blink, face_box)
+        blink_outside_eye_band = changed_pixels_outside_box(neutral, blink, eye_band)
         fact = {
             "neutral": neutral_id,
             "talk": talk_id,
@@ -960,6 +1072,7 @@ def check_sprite_families(project: dict[str, Any], errors: list[str], thresholds
             "blink_alpha_delta": round(blink_alpha_delta, 4),
             "talk_animation_change": talk_change,
             "blink_animation_change": blink_change,
+            "blink_outside_eye_band_changed_pixels": blink_outside_eye_band,
         }
         facts["families"].append(fact)
         if talk_face_delta < thresholds["min_talk_face_delta"]:
@@ -972,6 +1085,11 @@ def check_sprite_families(project: dict[str, Any], errors: list[str], thresholds
                 f"{blink_id} face luma delta {blink_face_delta:.2f} is below the technical blink-frame minimum "
                 f"{thresholds['min_blink_face_delta']:.2f}"
             )
+        if int(blink_change["changed_pixels"]) < int(thresholds["min_blink_changed_pixels"]):
+            errors.append(
+                f"{blink_id} changes {blink_change['changed_pixels']} pixels, min "
+                f"{thresholds['min_blink_changed_pixels']} for a visible blink"
+            )
         if talk_alpha_delta > thresholds["max_family_alpha_delta"]:
             errors.append(
                 f"{talk_id} alpha delta {talk_alpha_delta:.3f} is too large for the same sprite family"
@@ -982,6 +1100,22 @@ def check_sprite_families(project: dict[str, Any], errors: list[str], thresholds
             )
         check_animation_change_limits(talk_id, talk_change, errors, thresholds)
         check_animation_change_limits(blink_id, blink_change, errors, thresholds)
+        blink_bbox = blink_change.get("changed_bbox")
+        blink_bbox_height = int(blink_bbox[3] - blink_bbox[1]) if blink_bbox else 0
+        if int(blink_change["changed_pixels"]) > int(thresholds["max_blink_changed_pixels"]):
+            errors.append(
+                f"{blink_id} changes {blink_change['changed_pixels']} pixels, max "
+                f"{thresholds['max_blink_changed_pixels']}; derive a compact eye mask from neutral"
+            )
+        if blink_bbox_height > int(thresholds["max_blink_changed_bbox_height"]):
+            errors.append(
+                f"{blink_id} change height is {blink_bbox_height}, max "
+                f"{thresholds['max_blink_changed_bbox_height']}"
+            )
+        if blink_outside_eye_band > int(thresholds["max_blink_outside_eye_band_pixels"]):
+            errors.append(
+                f"{blink_id} changes {blink_outside_eye_band} pixels outside the eye/sensor band"
+            )
 
     return facts
 
@@ -1069,6 +1203,15 @@ def source_image_fact(path: Path, categories: list[str], errors: list[str], thre
     return fact
 
 
+def source_file_fact(path: Path) -> dict[str, Any]:
+    return {
+        "path": str(path),
+        "bytes": path.stat().st_size,
+        "sha256": sha256(path),
+        "categories": [],
+    }
+
+
 def check_sources(
     asset_root: Path,
     errors: list[str],
@@ -1077,19 +1220,17 @@ def check_sources(
 ) -> dict[str, Any]:
     source_root = asset_root / "sources"
     source_suffixes = {".png", ".jpg", ".jpeg"}
-    sources = (
-        sorted(path for path in source_root.rglob("*") if path.is_file() and path.suffix.lower() in source_suffixes)
-        if source_root.exists()
-        else []
-    )
+    source_files = sorted(path for path in source_root.rglob("*") if path.is_file()) if source_root.exists() else []
+    sources = [path for path in source_files if path.suffix.lower() in source_suffixes]
     if len(sources) < thresholds["min_sources"]:
         errors.append(f"Found {len(sources)} source images, expected at least {thresholds['min_sources']}")
-    files = [
-        source_image_fact(path, source_categories(path), errors, thresholds)
+    image_files = {
+        path: source_image_fact(path, source_categories(path), errors, thresholds)
         for path in sources
-    ]
-    background_sources = [file for file in files if "background" in file["categories"]]
-    character_sources = [file for file in files if "character" in file["categories"]]
+    }
+    files = [image_files.get(path) or source_file_fact(path) for path in source_files]
+    background_sources = [file for file in image_files.values() if "background" in file["categories"]]
+    character_sources = [file for file in image_files.values() if "character" in file["categories"]]
     assets = (project or {}).get("assets") or {}
     require_categories = bool(thresholds.get("require_source_categories", True))
     if require_categories and assets.get("backgrounds") and not background_sources:
@@ -1099,6 +1240,7 @@ def check_sources(
     return {
         "root": str(source_root),
         "count": len(sources),
+        "packaged_file_count": len(source_files),
         "background_source_count": len(background_sources),
         "character_source_count": len(character_sources),
         "files": files,
@@ -1437,6 +1579,7 @@ def audit_readiness(
         assets = project_data.get("assets") or {}
         facts["story"] = check_story(project_data, errors, active_thresholds)
         facts["routes"] = check_routes(project_data, errors, active_thresholds)
+        facts["route_pacing"] = check_route_pacing(project_data, errors, active_thresholds)
         facts["text"] = check_text(project_data.get("nodes") or [], errors, active_thresholds)
         facts["backgrounds"] = [
             check_embedded_asset(asset, asset_root=asset_root, kind="background", errors=errors, warnings=warnings)

@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-17T02:44:33.979804+00:00",
+  "errors": [],
+  "release_id": "20260717T024433Z-053b5f6fe180",
+  "release_dir": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/releases/20260717T024433Z-053b5f6fe180",
+  "zip": {
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/releases/20260717T024433Z-053b5f6fe180.zip",
+    "bytes": 13973340,
+    "sha256": "fdf78257a3383147231acabc5948e67a4d864ca4eb4401fa4f104de19bbda563"
+  },
+  "manifest": {
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/releases/20260717T024433Z-053b5f6fe180/manifest.json",
+    "sha256": "821056e931179605323234fa59f912ca155ec40adc10ae2392dbd466e2f6fbcd",
+    "files": 44
+  },
+  "rom_sha256": "053b5f6fe1805e7bfa05b89723ff36ecd93140d0eb882b6154ca742fe5b76fee",
+  "audit": {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py",
+      "eleven-bento-emergency",
+      "--no-write"
+    ],
+    "returncode": 0,
+    "output": "Game audit check: /Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/game-audit-report.json\nGame audit passed"
+  }
+}

@@ -24,6 +24,9 @@ REQUIRED_FILES = [
     "references/visual-contract-template.json",
 ]
 REQUIRED_SKILL_SNIPPETS = [
+    "Mandatory ImageGen Policy",
+    "Never replace ImageGen with scripted PIL drawing",
+    "If ImageGen is unavailable",
     "references/local-workflow.md",
     "references/graphics-quality.md",
     "Visual Quality Gates",
@@ -42,10 +45,23 @@ REQUIRED_SKILL_SNIPPETS = [
     "measured loop period",
     "Public Release Gates",
     "every materially different ending",
+    "Emulator And Debugging Roles",
+    "SwanSong is the primary progression test",
+    "stall-watchdog",
+    "--route all",
+    "normalized audio stream",
+    "save-state raster replay",
+    "SwanSongRouteRunner",
+    "check-player-input.sh",
+    "Runtime save schema 5",
+    "explicit project/ROM/evidence/report paths",
     "cartridge-label art",
     "Treat physical hardware as a separate manual gate",
 ]
 REQUIRED_GRAPHICS_SNIPPETS = [
+    "hard art-direction rule",
+    "Do not create them with PIL drawing commands",
+    "Record the ImageGen tool, final prompt",
     "224x144",
     "96x128",
     "RGB444",
@@ -61,9 +77,12 @@ REQUIRED_GRAPHICS_SNIPPETS = [
     "release-art proof",
 ]
 REQUIRED_LOCAL_WORKFLOW_SNIPPETS = [
+    "Mandatory ImageGen Art Workflow",
+    "Asset-builder scripts",
+    "If ImageGen is unavailable",
     "doctor_story_forge.py --build-games",
     "audit_wscvn_releases.py",
-    "story-forge-doctor-build-games-report.json",
+    "do not rebuild long-form game routes sequentially inside the Signal release",
     "--archive-only",
     "current game tree",
     "games/<slug>/README.md",
@@ -84,6 +103,14 @@ REQUIRED_LOCAL_WORKFLOW_SNIPPETS = [
     "make_signal_before_dawn_release_art.py",
     "make_signal_before_dawn_native_review.py",
     "playtest_signal_before_dawn_routes.py",
+    "playtest_wscvn_swansong.py",
+    "selftest_wscvn_swansong_node_order.py",
+    "--name signal-before-dawn-slice",
+    "--stall-frames",
+    "SwanSong is the primary player-compatibility gate",
+    "exhaustive routes",
+    "short native",
+    "Accessibility",
 ]
 REQUIRED_AUDIO_SNIPPETS = [
     "75.472 Hz",
@@ -93,6 +120,8 @@ REQUIRED_AUDIO_SNIPPETS = [
     "Channel 2",
     "measured repeat period",
     "without another rebuild",
+    "normalized native audio",
+    "route-N-audio.wav",
 ]
 IGNORED_FILE_NAMES = {".DS_Store"}
 IGNORED_FILE_SUFFIXES = {".pyc", ".pyo", ".tmp", ".temp", ".swp"}
@@ -212,8 +241,10 @@ def validate_openai_yaml(mirror: Path, errors: list[str]) -> dict[str, Any]:
         return facts
     required = [
         'display_name: "Build WonderSwan VN"',
-        'short_description: "Create, polish, build, and test WSC VNs"',
+        'short_description: "Build ImageGen-first WonderSwan visual novels"',
         'default_prompt: "Use $build-wonderswan-vn',
+        "exhaustive SwanSong route, input, audio, save-state",
+        "restart-persistence",
     ]
     for snippet in required:
         if snippet not in text:

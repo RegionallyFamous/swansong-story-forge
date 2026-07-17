@@ -23,6 +23,8 @@ SCRIPT_NAMES = [
     "make_signal_before_dawn_native_review.py",
     "make_signal_before_dawn_release_art.py",
     "playtest_signal_before_dawn_routes.py",
+    "playtest_wscvn_swansong.py",
+    "wscvn_route_plans.py",
     "check_wscvn_graphics_contract.py",
     "check_wscvn_audio_proof.py",
     "check_wscvn_text_contract.py",
@@ -51,6 +53,7 @@ SCRIPT_NAMES = [
     "make_wscvn_game_review_sheets.py",
     "review_signal_before_dawn_visuals.py",
     "render_wscvn_music_preview.py",
+    "refresh_signal_before_dawn_hardware_test.py",
     "verify_release_signal_before_dawn_slice.py",
     "selftest_signal_before_dawn_guards.py",
     "selftest_signal_before_dawn_audit_guards.py",
@@ -121,13 +124,12 @@ EVIDENCE_REPORTS = [
     "signal-ship-gate-guard-report.json",
     "guard-selftest-report.json",
     "story-forge-doctor-report.json",
-    "story-forge-doctor-build-games-report.json",
+    "swansong-playthrough-report.json",
 ]
 
 ALLOWED_EVIDENCE_WARNINGS = {
     "doctor-report.json": {"Release checks skipped"},
     "story-forge-doctor-report.json": {"Signal doctor skipped"},
-    "story-forge-doctor-build-games-report.json": {"Signal doctor skipped"},
 }
 
 
@@ -278,6 +280,85 @@ def build_commands(env: dict[str, str], script_paths: list[str]) -> list[tuple[s
         ("skill-mirror-guard", [sys.executable, str(ROOT / "scripts" / "selftest_build_wonderswan_vn_skill.py")], env, 60),
         ("full-build", [sys.executable, str(ROOT / "scripts" / "build_signal_before_dawn_slice.py")], env, 120),
         ("repro", [sys.executable, str(ROOT / "scripts" / "repro_signal_before_dawn_slice.py")], env, 240),
+        (
+            "soundtrack-preview",
+            [
+                sys.executable,
+                str(ROOT / "scripts" / "render_wscvn_music_preview.py"),
+                "--project",
+                str(ROOT / "projects" / "signal-before-dawn-slice.wscvn.json"),
+                "--out-dir",
+                str(ROOT / "audio" / "signal-before-dawn-slice"),
+                "--report",
+                str(ASSET_ROOT / "soundtrack-preview-report.json"),
+                "--sample-rate",
+                "22050",
+                "--loops",
+                "2",
+            ],
+            env,
+            120,
+        ),
+        (
+            "audio-proof-bind",
+            [
+                sys.executable,
+                str(ROOT / "scripts" / "check_wscvn_audio_proof.py"),
+                "--wav",
+                str(ROOT / "audio" / "signal-before-dawn-slice" / "00-dead_air-emulator-proof.wav"),
+                "--project",
+                str(ROOT / "projects" / "signal-before-dawn-slice.wscvn.json"),
+                "--rom",
+                str(RUNTIME_LOCAL / "signal-before-dawn-slice.wsc"),
+                "--track",
+                "track_dead_air",
+                "--loops",
+                "2",
+                "--report",
+                str(ASSET_ROOT / "emulator-audio-proof-report.json"),
+            ],
+            env,
+            120,
+        ),
+        (
+            "native-scene-review",
+            [sys.executable, str(ROOT / "scripts" / "make_signal_before_dawn_native_review.py")],
+            env,
+            120,
+        ),
+        (
+            "pending-hardware-bind",
+            [sys.executable, str(ROOT / "scripts" / "refresh_signal_before_dawn_hardware_test.py")],
+            env,
+            60,
+        ),
+        (
+            "swansong-playthrough",
+            [
+                sys.executable,
+                str(ROOT / "scripts" / "playtest_wscvn_swansong.py"),
+                "--name",
+                "signal-before-dawn-slice",
+                "--project",
+                str(ROOT / "projects" / "signal-before-dawn-slice.wscvn.json"),
+                "--rom",
+                str(RUNTIME_LOCAL / "signal-before-dawn-slice.wsc"),
+                "--evidence-root",
+                str(ASSET_ROOT / "swansong-playthrough"),
+                "--report",
+                str(ASSET_ROOT / "swansong-playthrough-report.json"),
+                "--route",
+                "all",
+            ],
+            env,
+            900,
+        ),
+        (
+            "mesen-visual-playthrough",
+            [sys.executable, str(ROOT / "scripts" / "playtest_signal_before_dawn_routes.py")],
+            env,
+            240,
+        ),
         ("audit-guard", [sys.executable, str(ROOT / "scripts" / "selftest_signal_before_dawn_audit_guards.py")], env, 60),
         ("graphics-contract-guard", [sys.executable, str(ROOT / "scripts" / "selftest_wscvn_graphics_contract.py")], env, 60),
         ("text-contract-guard", [sys.executable, str(ROOT / "scripts" / "selftest_wscvn_text_contract.py")], env, 60),
@@ -306,21 +387,17 @@ def build_commands(env: dict[str, str], script_paths: list[str]) -> list[tuple[s
         ("verify-release", [sys.executable, str(ROOT / "scripts" / "verify_release_signal_before_dawn_slice.py")], env, 60),
         ("guard-selftest", [sys.executable, str(ROOT / "scripts" / "selftest_signal_before_dawn_guards.py")], env, 60),
         ("doctor-release", [sys.executable, str(ROOT / "scripts" / "doctor_signal_before_dawn_slice.py")], env, 160),
+        ("story-forge-doctor", [sys.executable, str(ROOT / "scripts" / "doctor_story_forge.py"), "--skip-signal"], env, 240),
         (
-            "story-forge-doctor-build-games",
+            "release-inventory",
             [
                 sys.executable,
-                str(ROOT / "scripts" / "doctor_story_forge.py"),
-                "--build-games",
-                "--skip-signal",
-                "--report",
-                str(ASSET_ROOT / "story-forge-doctor-build-games-report.json"),
+                str(ROOT / "scripts" / "audit_wscvn_releases.py"),
+                "--allow-pending-signal-ship",
             ],
             env,
-            420,
+            60,
         ),
-        ("story-forge-doctor", [sys.executable, str(ROOT / "scripts" / "doctor_story_forge.py"), "--skip-signal"], env, 240),
-        ("release-inventory", [sys.executable, str(ROOT / "scripts" / "audit_wscvn_releases.py")], env, 60),
         (
             "forge-status",
             [
@@ -353,7 +430,16 @@ def finalize_commands(env: dict[str, str]) -> list[tuple[str, list[str], dict[st
         ("source-tree-check", [sys.executable, str(ROOT / "scripts" / "check_signal_before_dawn_tree.py")], env, 60),
         ("skill-mirror-check", [sys.executable, str(ROOT / "scripts" / "check_build_wonderswan_vn_skill.py")], env, 60),
         ("verify-release", [sys.executable, str(ROOT / "scripts" / "verify_release_signal_before_dawn_slice.py")], env, 60),
-        ("release-inventory", [sys.executable, str(ROOT / "scripts" / "audit_wscvn_releases.py")], env, 60),
+        (
+            "release-inventory",
+            [
+                sys.executable,
+                str(ROOT / "scripts" / "audit_wscvn_releases.py"),
+                "--allow-pending-signal-ship",
+            ],
+            env,
+            60,
+        ),
         ("doctor-release", [sys.executable, str(ROOT / "scripts" / "doctor_signal_before_dawn_slice.py")], env, 160),
         ("git-diff-check", ["git", "diff", "--check"], env, 60),
     ]
@@ -413,30 +499,31 @@ def main() -> int:
     if release_rom_sha and verify_rom_sha and release_rom_sha != verify_rom_sha:
         errors.append("Release verify ROM sha256 does not match release report")
 
-    forge_build_games = read_json(ASSET_ROOT / "story-forge-doctor-build-games-report.json") or {}
-    lab_facts = forge_build_games.get("facts") or {}
-    if lab_facts.get("build_games") is not True:
-        errors.append("Build-games Story Forge doctor report does not record build_games=true")
+    story_forge_doctor = read_json(ASSET_ROOT / "story-forge-doctor-report.json") or {}
+    lab_facts = story_forge_doctor.get("facts") or {}
+    if lab_facts.get("skip_signal") is not True:
+        errors.append("Read-only Story Forge doctor report does not record skip_signal=true")
+    if lab_facts.get("build_games") is not False:
+        errors.append("Signal shipping must not rebuild the independent game fleet")
     game_items = ((lab_facts.get("games") or {}).get("items") or {})
     if not game_items:
-        errors.append("Build-games Story Forge doctor report has no discovered games")
+        errors.append("Read-only Story Forge doctor report has no discovered games")
     for slug, item in game_items.items():
-        policy = item.get("release_policy") or {}
-        if policy.get("package_attempted") is not True:
-            errors.append(f"{slug}: build-games Story Forge doctor did not attempt release packaging")
-        if policy.get("package_succeeded") is not True:
-            errors.append(f"{slug}: build-games Story Forge doctor did not record successful release packaging")
-        if policy.get("verify_expected") is not True:
-            errors.append(f"{slug}: build-games Story Forge doctor did not expect release verification")
-        if (item.get("release_package_command") or {}).get("returncode") != 0:
-            errors.append(f"{slug}: build-games release package command did not pass")
+        if (item.get("command") or {}).get("returncode") != 0:
+            errors.append(f"{slug}: read-only Story Forge game audit did not pass")
         if (item.get("release_verify_command") or {}).get("returncode") != 0:
-            errors.append(f"{slug}: build-games release verify command did not pass")
+            errors.append(f"{slug}: read-only Story Forge release verification did not pass")
+        ship = item.get("ship") or {}
+        if ship.get("exists") is not True or ship.get("ok") is not True:
+            errors.append(f"{slug}: current game ship report is missing or not green")
+        if not (ship.get("actual_zip") or {}).get("exists"):
+            errors.append(f"{slug}: current game release zip is missing")
 
     facts = {
         "runtime": str(RUNTIME_LOCAL),
         "build_mode": build.get("build_mode"),
         **release_zip_fact,
+        "fleet_validation": "read-only-current-releases",
         "build_games": lab_facts.get("build_games"),
         "game_count": len(game_items),
     }

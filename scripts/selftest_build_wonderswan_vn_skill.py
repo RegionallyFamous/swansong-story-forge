@@ -122,10 +122,29 @@ def missing_skill_routing_case(case_dir: Path) -> dict[str, Any]:
     )
 
 
+def missing_imagegen_policy_case(case_dir: Path) -> dict[str, Any]:
+    mirror = copy_mirror(case_dir)
+    skill = mirror / "SKILL.md"
+    text = skill.read_text(encoding="utf-8").replace("Mandatory ImageGen Policy", "Visual Asset Policy")
+    skill.write_text(text, encoding="utf-8")
+    report = case_dir / "report.json"
+    result = run_checker(mirror, case_dir / "not-installed", report)
+    return case_result(
+        "missing-imagegen-policy",
+        result,
+        False,
+        expected_text="SKILL.md missing required routing/content snippet: Mandatory ImageGen Policy",
+        report=report,
+    )
+
+
 def missing_local_workflow_release_proof_case(case_dir: Path) -> dict[str, Any]:
     mirror = copy_mirror(case_dir)
     workflow = mirror / "references" / "local-workflow.md"
-    text = workflow.read_text(encoding="utf-8").replace("story-forge-doctor-build-games-report.json", "story-forge-doctor-report.json")
+    text = workflow.read_text(encoding="utf-8").replace(
+        "do not rebuild long-form game routes sequentially inside the Signal release",
+        "rebuild every game inside the Signal release",
+    )
     workflow.write_text(text, encoding="utf-8")
     report = case_dir / "report.json"
     result = run_checker(mirror, case_dir / "not-installed", report)
@@ -133,7 +152,10 @@ def missing_local_workflow_release_proof_case(case_dir: Path) -> dict[str, Any]:
         "missing-local-workflow-release-proof",
         result,
         False,
-        expected_text="local-workflow.md missing required snippet: story-forge-doctor-build-games-report.json",
+        expected_text=(
+            "local-workflow.md missing required snippet: do not rebuild long-form game routes "
+            "sequentially inside the Signal release"
+        ),
         report=report,
     )
 
@@ -215,6 +237,7 @@ CASES: list[tuple[str, Callable[[Path], dict[str, Any]]]] = [
     ("installed-match", installed_match_case),
     ("missing-graphics-reference", missing_graphics_reference_case),
     ("missing-skill-routing", missing_skill_routing_case),
+    ("missing-imagegen-policy", missing_imagegen_policy_case),
     ("missing-local-workflow-release-proof", missing_local_workflow_release_proof_case),
     ("invalid-visual-contract-template", invalid_visual_contract_template_case),
     ("installed-mismatch-strict", installed_mismatch_strict_case),

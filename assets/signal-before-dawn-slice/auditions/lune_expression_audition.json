@@ -2,6 +2,7 @@
   "schema_version": 1,
   "character": "lune",
   "sheet_kind": "expression",
+  "runtime_ready": false,
   "sprite_offset": [
     0,
     0
@@ -16,11 +17,15 @@
   "tool_provenance": [
     {
       "path": "scripts/audition_wscvn_sprite_sheet.py",
-      "sha256": "ee4ce1260197c0e54fbeb8de8d22d82a0468c0b4861bb3bcef96f61c453071cc"
+      "sha256": "06f204ed6bb586a2a642c26271481240ac5bd26645c0335dd0a3e2e7f6068cba"
     },
     {
       "path": "scripts/make_signal_before_dawn_slice.py",
-      "sha256": "0733b750ba26a31f91e3befad301f4705683f6cc09cd17369367d30fcf4de296"
+      "sha256": "c48f872b41a2bbe0310229ffd35ed4786096e7d886595f950605efcf622afc90"
+    },
+    {
+      "path": "scripts/wscvn_sprite_family.py",
+      "sha256": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
     }
   ],
   "quality": {
@@ -164,34 +169,34 @@
         },
         "blink": {
           "full": {
-            "changed_pixels": 63,
-            "changed_pixel_ratio": 0.005126953125,
+            "changed_pixels": 67,
+            "changed_pixel_ratio": 0.005452473958333333,
             "alpha_changed_pixels": 0,
-            "changed_visible_pixels": 63,
-            "changed_visible_ratio": 0.012225887832330681,
+            "changed_visible_pixels": 67,
+            "changed_visible_ratio": 0.013002134678827867,
             "changed_bbox": [
               36,
-              46,
+              45,
               64,
               51
             ],
-            "changed_bbox_area": 140,
-            "mean_abs_rgba_delta": 0.535400390625
+            "changed_bbox_area": 168,
+            "mean_abs_rgba_delta": 0.58831787109375
           },
           "face": {
-            "changed_pixels": 63,
-            "changed_pixel_ratio": 0.04375,
+            "changed_pixels": 67,
+            "changed_pixel_ratio": 0.04652777777777778,
             "alpha_changed_pixels": 0,
-            "changed_visible_pixels": 63,
-            "changed_visible_ratio": 0.04375,
+            "changed_visible_pixels": 67,
+            "changed_visible_ratio": 0.04652777777777778,
             "changed_bbox": [
               8,
-              10,
+              9,
               36,
               15
             ],
-            "changed_bbox_area": 140,
-            "mean_abs_rgba_delta": 4.56875
+            "changed_bbox_area": 168,
+            "mean_abs_rgba_delta": 5.0203125
           }
         }
       },
@@ -308,34 +313,34 @@
         },
         "blink": {
           "full": {
-            "changed_pixels": 65,
-            "changed_pixel_ratio": 0.005289713541666667,
+            "changed_pixels": 70,
+            "changed_pixel_ratio": 0.005696614583333333,
             "alpha_changed_pixels": 0,
-            "changed_visible_pixels": 65,
-            "changed_visible_ratio": 0.012594458438287154,
+            "changed_visible_pixels": 70,
+            "changed_visible_ratio": 0.013563262933540012,
             "changed_bbox": [
               36,
-              46,
+              45,
               64,
               51
             ],
-            "changed_bbox_area": 140,
-            "mean_abs_rgba_delta": 0.5274454752604166
+            "changed_bbox_area": 168,
+            "mean_abs_rgba_delta": 0.5941975911458334
           },
           "face": {
-            "changed_pixels": 65,
-            "changed_pixel_ratio": 0.04513888888888889,
+            "changed_pixels": 70,
+            "changed_pixel_ratio": 0.04861111111111111,
             "alpha_changed_pixels": 0,
-            "changed_visible_pixels": 65,
-            "changed_visible_ratio": 0.04513888888888889,
+            "changed_visible_pixels": 70,
+            "changed_visible_ratio": 0.04861111111111111,
             "changed_bbox": [
               8,
-              10,
+              9,
               36,
               15
             ],
-            "changed_bbox_area": 140,
-            "mean_abs_rgba_delta": 4.500868055555555
+            "changed_bbox_area": 168,
+            "mean_abs_rgba_delta": 5.070486111111111
           }
         }
       },
@@ -460,34 +465,34 @@
         },
         "blink": {
           "full": {
-            "changed_pixels": 67,
-            "changed_pixel_ratio": 0.005452473958333333,
+            "changed_pixels": 68,
+            "changed_pixel_ratio": 0.005533854166666667,
             "alpha_changed_pixels": 0,
-            "changed_visible_pixels": 67,
-            "changed_visible_ratio": 0.012677388836329235,
+            "changed_visible_pixels": 68,
+            "changed_visible_ratio": 0.012866603595080416,
             "changed_bbox": [
               36,
-              46,
+              45,
               64,
               51
             ],
-            "changed_bbox_area": 140,
-            "mean_abs_rgba_delta": 0.52294921875
+            "changed_bbox_area": 168,
+            "mean_abs_rgba_delta": 0.5461222330729166
           },
           "face": {
-            "changed_pixels": 67,
-            "changed_pixel_ratio": 0.04652777777777778,
+            "changed_pixels": 68,
+            "changed_pixel_ratio": 0.04722222222222222,
             "alpha_changed_pixels": 0,
-            "changed_visible_pixels": 67,
-            "changed_visible_ratio": 0.04652777777777778,
+            "changed_visible_pixels": 68,
+            "changed_visible_ratio": 0.04722222222222222,
             "changed_bbox": [
               8,
-              10,
+              9,
               36,
               15
             ],
-            "changed_bbox_area": 140,
-            "mean_abs_rgba_delta": 4.4625
+            "changed_bbox_area": 168,
+            "mean_abs_rgba_delta": 4.660243055555555
           }
         }
       },

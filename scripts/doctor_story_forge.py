@@ -25,6 +25,8 @@ FORGE_STATUS_INDEX = ROOT / "CURRENT_RELEASES.md"
 CORE_GUARDS = [
     ("source_tree", "check_signal_before_dawn_tree.py"),
     ("sprite_family_guard", "selftest_wscvn_sprite_family.py"),
+    ("transition_continuity_guard", "selftest_wscvn_transition_continuity.py"),
+    ("swansong_stale_evidence_guard", "selftest_wscvn_swansong_stale_evidence.py"),
     ("rom_smoke_guard", "selftest_wscvn_rom_smoke.py"),
     ("game_builder_guard", "selftest_wscvn_game_builder.py"),
     ("game_readiness_guard", "selftest_wscvn_game_readiness.py"),
@@ -540,9 +542,12 @@ def main() -> int:
             warnings.append("No games/<slug> projects found")
 
     if should_run_release_inventory(args.skip_games):
+        inventory_cmd = [sys.executable, str(ROOT / "scripts" / "audit_wscvn_releases.py")]
+        if args.skip_signal:
+            inventory_cmd.append("--allow-pending-signal-ship")
         result = run_command(
             "release-inventory",
-            [sys.executable, str(ROOT / "scripts" / "audit_wscvn_releases.py")],
+            inventory_cmd,
             env=env,
             timeout=120,
         )
@@ -559,16 +564,19 @@ def main() -> int:
         warnings.append("Release inventory audit skipped with game project checks")
 
     if should_run_forge_status(args.skip_games):
+        status_cmd = [
+            sys.executable,
+            str(ROOT / "scripts" / "status_story_forge.py"),
+            "--report",
+            str(FORGE_STATUS_REPORT),
+            "--index",
+            str(FORGE_STATUS_INDEX),
+        ]
+        if args.skip_signal:
+            status_cmd.append("--allow-pending-signal-ship")
         result = run_command(
             "forge-status",
-            [
-                sys.executable,
-                str(ROOT / "scripts" / "status_story_forge.py"),
-                "--report",
-                str(FORGE_STATUS_REPORT),
-                "--index",
-                str(FORGE_STATUS_INDEX),
-            ],
+            status_cmd,
             env=env,
             timeout=120,
         )

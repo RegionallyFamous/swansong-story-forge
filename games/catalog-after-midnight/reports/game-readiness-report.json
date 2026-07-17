@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-15T18:15:07.709402+00:00",
+  "generated_at_utc": "2026-07-17T02:43:17.342360+00:00",
   "readiness_scope": "Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.",
   "errors": [],
   "warnings": [],
@@ -12,6 +12,8 @@
     "thresholds": {
       "min_nodes": 8,
       "min_scene_nodes": 5,
+      "min_route_scene_beats": 25,
+      "min_route_words": 1800,
       "min_staged_scenes": 4,
       "min_backgrounds_used": 1,
       "min_speakers": 1,
@@ -39,32 +41,36 @@
       "max_title_chars": 26,
       "max_title_menu_label_chars": 18,
       "min_talk_face_delta": 1.5,
-      "min_blink_face_delta": 7.0,
+      "min_blink_face_delta": 0.0,
+      "min_blink_changed_pixels": 8,
       "max_family_alpha_delta": 0.16,
       "max_animation_changed_region_share": 0.1,
       "max_animation_global_changed_share": 0.08,
       "max_animation_outside_face_changed_share": 0.01,
+      "max_blink_changed_pixels": 240,
+      "max_blink_changed_bbox_height": 18,
+      "max_blink_outside_eye_band_pixels": 0,
       "max_route_states": 5000
     },
     "project_file": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json",
-      "bytes": 65380,
-      "sha256": "ec49ab473b663b9f193394d551fb6776df924f7dd88c57a53b75ade1d5275039"
+      "bytes": 105266,
+      "sha256": "7f5ebccfbfcc413e61bf2b5d82c55b9e1195256c7be9b56f6dadbdc3f00bf342"
     },
     "project_counts": {
       "name": "Catalog After Midnight",
-      "nodes": 26,
-      "flags": 9,
+      "nodes": 47,
+      "flags": 6,
       "tracks": 1,
       "backgrounds": 3,
       "characters": 6,
       "sfx": 0
     },
     "story": {
-      "nodes": 26,
-      "scene_nodes": 20,
-      "staged_scenes": 20,
-      "animated_staged_scenes": 20,
+      "nodes": 47,
+      "scene_nodes": 40,
+      "staged_scenes": 40,
+      "animated_staged_scenes": 40,
       "animated_staged_share": 1.0,
       "speakers": [
         "Miki",
@@ -76,71 +82,160 @@
         "bg_repair_counter"
       ],
       "ending_scenes": [
-        "end_shelf",
-        "end_log",
-        "end_lending"
+        "cam_end_sealed_labels",
+        "cam_end_sealed_boots",
+        "cam_end_sealed_names",
+        "cam_end_open_labels",
+        "cam_end_open_boots",
+        "cam_end_open_names",
+        "cam_end_photo_labels",
+        "cam_end_photo_boots",
+        "cam_end_photo_names"
       ],
-      "reachable_nodes": 26,
+      "duplicate_ending_capture_groups": [],
+      "reachable_nodes": 47,
       "start_node": "title"
     },
     "routes": {
       "initial_flags": {
-        "catalog_score": 0,
-        "future_lending": 0,
-        "future_log": 0,
-        "future_shelf": 0,
-        "gift_score": 0,
-        "opened_case": 0,
-        "photo_case": 0,
-        "play_score": 0,
-        "sealed_case": 0
+        "case_open": 0,
+        "case_photo": 0,
+        "case_sealed": 0,
+        "method_boots": 0,
+        "method_labels": 0,
+        "method_names": 0
       },
-      "states_explored": 170,
+      "states_explored": 103,
       "truncated": false,
-      "route_reachable_nodes": 26,
+      "route_reachable_nodes": 47,
       "route_reachable_ending_scenes": [
-        "end_lending",
-        "end_log",
-        "end_shelf"
+        "cam_end_open_boots",
+        "cam_end_open_labels",
+        "cam_end_open_names",
+        "cam_end_photo_boots",
+        "cam_end_photo_labels",
+        "cam_end_photo_names",
+        "cam_end_sealed_boots",
+        "cam_end_sealed_labels",
+        "cam_end_sealed_names"
       ],
       "route_unreachable_ending_scenes": [],
       "choice_targets": [
-        "keep_sealed",
-        "make_lending",
-        "make_log",
-        "make_shelf",
-        "open_test",
-        "photo_first",
-        "sort_boots",
-        "sort_labels",
-        "sort_names"
+        "cam_case_open",
+        "cam_case_photo",
+        "cam_case_sealed",
+        "cam_method_boots",
+        "cam_method_labels",
+        "cam_method_names"
       ],
       "selectable_choice_targets": [
-        "keep_sealed",
-        "make_lending",
-        "make_log",
-        "make_shelf",
-        "open_test",
-        "photo_first",
-        "sort_boots",
-        "sort_labels",
-        "sort_names"
+        "cam_case_open",
+        "cam_case_photo",
+        "cam_case_sealed",
+        "cam_method_boots",
+        "cam_method_labels",
+        "cam_method_names"
       ],
       "unselectable_choice_targets": [],
       "branch_targets_taken": [
-        "end_lending",
-        "end_log",
-        "end_shelf"
+        "cam_end_open_boots",
+        "cam_end_open_labels",
+        "cam_end_open_names",
+        "cam_end_photo_boots",
+        "cam_end_photo_labels",
+        "cam_end_photo_names",
+        "cam_end_sealed_boots",
+        "cam_end_sealed_labels",
+        "cam_end_sealed_names"
+      ]
+    },
+    "route_pacing": {
+      "minimum_scene_beats": 25,
+      "minimum_words": 1800,
+      "estimated_reading_wpm": 140,
+      "routes": [
+        {
+          "route_id": "route-1",
+          "label": "Document labels / Keep it sealed",
+          "ending_node": "end",
+          "scene_beats": 28,
+          "words": 1918,
+          "estimated_minutes_at_140_wpm": 13.7
+        },
+        {
+          "route_id": "route-2",
+          "label": "Document labels / Open and test",
+          "ending_node": "end",
+          "scene_beats": 28,
+          "words": 1914,
+          "estimated_minutes_at_140_wpm": 13.67
+        },
+        {
+          "route_id": "route-3",
+          "label": "Document labels / Photo, then open",
+          "ending_node": "end",
+          "scene_beats": 28,
+          "words": 1914,
+          "estimated_minutes_at_140_wpm": 13.67
+        },
+        {
+          "route_id": "route-4",
+          "label": "Boot every cart / Keep it sealed",
+          "ending_node": "end",
+          "scene_beats": 28,
+          "words": 1921,
+          "estimated_minutes_at_140_wpm": 13.72
+        },
+        {
+          "route_id": "route-5",
+          "label": "Boot every cart / Open and test",
+          "ending_node": "end",
+          "scene_beats": 28,
+          "words": 1919,
+          "estimated_minutes_at_140_wpm": 13.71
+        },
+        {
+          "route_id": "route-6",
+          "label": "Boot every cart / Photo, then open",
+          "ending_node": "end",
+          "scene_beats": 28,
+          "words": 1915,
+          "estimated_minutes_at_140_wpm": 13.68
+        },
+        {
+          "route_id": "route-7",
+          "label": "Read every name / Keep it sealed",
+          "ending_node": "end",
+          "scene_beats": 28,
+          "words": 1918,
+          "estimated_minutes_at_140_wpm": 13.7
+        },
+        {
+          "route_id": "route-8",
+          "label": "Read every name / Open and test",
+          "ending_node": "end",
+          "scene_beats": 28,
+          "words": 1917,
+          "estimated_minutes_at_140_wpm": 13.69
+        },
+        {
+          "route_id": "route-9",
+          "label": "Read every name / Photo, then open",
+          "ending_node": "end",
+          "scene_beats": 28,
+          "words": 1914,
+          "estimated_minutes_at_140_wpm": 13.67
+        }
       ]
     },
     "text": {
-      "blocks": 42,
-      "max_pause_block_chars": 53,
-      "choice_labels": 9,
-      "max_choice_label_chars": 15,
-      "max_choice_prompt_chars": 19,
-      "max_dialogue_page_lines": 3,
-      "max_dialogue_word_chars": 12,
+      "blocks": 202,
+      "max_pause_block_chars": 95,
+      "choice_labels": 6,
+      "max_choice_label_chars": 16,
+      "max_choice_prompt_chars": 20,
+      "max_dialogue_page_lines": 4,
+      "max_dialogue_word_chars": 14,
       "title_nodes": 1,
       "title_menu_items": 2,
       "max_title_chars": 22,
@@ -205,7 +300,7 @@
       {
         "id": "char_miki_blink",
         "orig_name": "miki_blink.png",
-        "embedded_sha256": "560c6d847585e1be2c632db9dc53d913c9afc95ba1485ed5f4d3ba97349846ea",
+        "embedded_sha256": "37cb33fb68bf342a44a07f534ebe451b4df03c14d48ce8e53f90ffe8e8b8e8ed",
         "size": [
           96,
           128
@@ -216,7 +311,7 @@
         "rgb444_snapped": true,
         "alpha_coverage": 0.4836,
         "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/characters/miki_blink.png",
-        "local_sha256": "560c6d847585e1be2c632db9dc53d913c9afc95ba1485ed5f4d3ba97349846ea"
+        "local_sha256": "37cb33fb68bf342a44a07f534ebe451b4df03c14d48ce8e53f90ffe8e8b8e8ed"
       },
       {
         "id": "char_miki_neutral",
@@ -253,7 +348,7 @@
       {
         "id": "char_nao_blink",
         "orig_name": "nao_blink.png",
-        "embedded_sha256": "50b3c20057e3b8e02fa69f6671b806ee333c55386b1b8eca9522ce81a3d8a48e",
+        "embedded_sha256": "17510e044e05f73438d01a868c86a533205cbb3a75cefa310969004e310a21d4",
         "size": [
           96,
           128
@@ -264,7 +359,7 @@
         "rgb444_snapped": true,
         "alpha_coverage": 0.4671,
         "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/characters/nao_blink.png",
-        "local_sha256": "50b3c20057e3b8e02fa69f6671b806ee333c55386b1b8eca9522ce81a3d8a48e"
+        "local_sha256": "17510e044e05f73438d01a868c86a533205cbb3a75cefa310969004e310a21d4"
       },
       {
         "id": "char_nao_neutral",
@@ -344,14 +439,20 @@
         72,
         76
       ],
-      "animated_nodes_checked": 20,
+      "blink_eye_band": [
+        24,
+        20,
+        72,
+        58
+      ],
+      "animated_nodes_checked": 40,
       "families": [
         {
           "neutral": "char_miki_neutral",
           "talk": "char_miki_talk",
           "blink": "char_miki_blink",
           "talk_face_delta": 4.462,
-          "blink_face_delta": 8.679,
+          "blink_face_delta": 9.627,
           "talk_alpha_delta": 0.0,
           "blink_alpha_delta": 0.0,
           "talk_animation_change": {
@@ -380,29 +481,30 @@
               96,
               128
             ],
-            "changed_pixels": 220,
+            "changed_pixels": 204,
             "changed_bbox": [
-              28,
-              43,
-              68,
-              53
+              30,
+              39,
+              66,
+              49
             ],
-            "changed_bbox_area": 400,
-            "changed_region_share": 0.032552,
-            "global_changed_share": 0.017904,
-            "face_changed_pixels": 220,
-            "face_changed_share": 0.104167,
+            "changed_bbox_area": 360,
+            "changed_region_share": 0.029297,
+            "global_changed_share": 0.016602,
+            "face_changed_pixels": 204,
+            "face_changed_share": 0.096591,
             "outside_face_pixels": 10176,
             "outside_face_changed_pixels": 0,
             "outside_face_changed_share": 0.0
-          }
+          },
+          "blink_outside_eye_band_changed_pixels": 0
         },
         {
           "neutral": "char_nao_neutral",
           "talk": "char_nao_talk",
           "blink": "char_nao_blink",
           "talk_face_delta": 4.265,
-          "blink_face_delta": 8.985,
+          "blink_face_delta": 9.76,
           "talk_alpha_delta": 0.0,
           "blink_alpha_delta": 0.0,
           "talk_animation_change": {
@@ -431,28 +533,30 @@
               96,
               128
             ],
-            "changed_pixels": 222,
+            "changed_pixels": 204,
             "changed_bbox": [
-              28,
-              43,
-              68,
-              53
+              30,
+              39,
+              66,
+              49
             ],
-            "changed_bbox_area": 400,
-            "changed_region_share": 0.032552,
-            "global_changed_share": 0.018066,
-            "face_changed_pixels": 222,
-            "face_changed_share": 0.105114,
+            "changed_bbox_area": 360,
+            "changed_region_share": 0.029297,
+            "global_changed_share": 0.016602,
+            "face_changed_pixels": 204,
+            "face_changed_share": 0.096591,
             "outside_face_pixels": 10176,
             "outside_face_changed_pixels": 0,
             "outside_face_changed_share": 0.0
-          }
+          },
+          "blink_outside_eye_band_changed_pixels": 0
         }
       ]
     },
     "sources": {
       "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/sources",
       "count": 2,
+      "packaged_file_count": 2,
       "background_source_count": 1,
       "character_source_count": 1,
       "files": [
@@ -487,8 +591,8 @@
     "contact_sheet": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/contact_sheet.png",
       "exists": true,
-      "bytes": 28913,
-      "sha256": "7cf316927feb7ce4855cc79d04623adda96656f2b8745e9062244ddb48d0c973",
+      "bytes": 28781,
+      "sha256": "3e085fb5f930a7caa1968615ac331d2efd845ba11cac2d704003ea081b646887",
       "size": [
         712,
         658
@@ -499,34 +603,34 @@
       "scene_preview_sheet": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/scene_preview_sheet.png",
         "exists": true,
-        "bytes": 66397,
-        "sha256": "05f9c6a46ed84b578a83aa5255e3c56f2e8ba86998735cf9f62bec5cad602608",
+        "bytes": 134134,
+        "sha256": "de7e44f495bb8d54ed4028c18d6e5a5fcc2daefd427a20fe5d6b4e1a3fea8a4d",
         "size": [
           712,
-          1370
+          2560
         ],
         "mode": "RGB",
-        "unique_colors": 261,
-        "luma_stddev": 48.582
+        "unique_colors": 271,
+        "luma_stddev": 52.916
       },
       "storyboard_sheet": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/storyboard_sheet.png",
         "exists": true,
-        "bytes": 33657,
-        "sha256": "9e524614935241c08f4c930b11ac10fb07a178b58f5e47bcf31180953c03813d",
+        "bytes": 63912,
+        "sha256": "0e698eda0c6a6dbefe3224c95b8d485e6797d5cb9af7399248fdcdbfaad6aa49",
         "size": [
           488,
-          584
+          1064
         ],
         "mode": "RGB",
-        "unique_colors": 259,
-        "luma_stddev": 46.317
+        "unique_colors": 269,
+        "luma_stddev": 49.725
       },
       "report": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/review-sheets-report.json",
         "exists": true,
-        "bytes": 14263,
-        "sha256": "24e8a4c3448a9fbc5d9459c81e1668234bc0770e47df90d2cec46870aa0b4705",
+        "bytes": 24093,
+        "sha256": "7758e1a4081837a893cbec5c7cf67bdb1c39e287384f19a8d9182af3e4d0f585",
         "ok": true,
         "review_sheet_schema_version": 2,
         "font": {
@@ -538,45 +642,64 @@
         "project_file": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json",
           "exists": true,
-          "bytes": 65380,
-          "sha256": "ec49ab473b663b9f193394d551fb6776df924f7dd88c57a53b75ade1d5275039"
+          "bytes": 105266,
+          "sha256": "7f5ebccfbfcc413e61bf2b5d82c55b9e1195256c7be9b56f6dadbdc3f00bf342"
         },
-        "nodes_rendered": 24,
+        "nodes_rendered": 43,
         "preview_node_ids": [
           "title",
-          "closing_light",
-          "forgotten_box",
-          "first_boot",
-          "sort_choice",
-          "sort_labels",
-          "sort_boots",
-          "sort_names",
-          "child_name",
-          "sealed_case",
-          "case_choice",
-          "keep_sealed",
-          "open_test",
-          "photo_first",
-          "missing_line",
-          "last_search",
-          "last_train",
-          "future_choice",
-          "make_shelf",
-          "make_log",
-          "make_lending",
-          "end_shelf",
-          "end_log",
-          "end_lending"
+          "cam01",
+          "cam02",
+          "cam03",
+          "cam04",
+          "cam05",
+          "cam06",
+          "cam07",
+          "cam08",
+          "cam_choice_method",
+          "cam_method_labels",
+          "cam_method_boots",
+          "cam_method_names",
+          "cam09",
+          "cam10",
+          "cam11",
+          "cam12",
+          "cam13",
+          "cam14",
+          "cam15",
+          "cam16",
+          "cam17",
+          "cam18",
+          "cam19",
+          "cam20",
+          "cam21",
+          "cam22",
+          "cam23",
+          "cam24",
+          "cam25",
+          "cam_choice_case",
+          "cam_case_sealed",
+          "cam_case_open",
+          "cam_case_photo",
+          "cam_end_sealed_labels",
+          "cam_end_sealed_boots",
+          "cam_end_sealed_names",
+          "cam_end_open_labels",
+          "cam_end_open_boots",
+          "cam_end_open_names",
+          "cam_end_photo_labels",
+          "cam_end_photo_boots",
+          "cam_end_photo_names"
         ],
         "rendered_cells": {
           "schema_version": 2,
           "scene_preview_cells": {
-            "reported": 24,
-            "expected": 24
+            "reported": 43,
+            "expected": 43
           },
           "storyboard_cells": {
-            "reported": 24,
-            "expected": 24
+            "reported": 43,
+            "expected": 43
           }
         }
       }

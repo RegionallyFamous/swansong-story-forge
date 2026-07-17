@@ -147,6 +147,7 @@ REQUIRED_MEMBERS = {
     "reports/native-scene-review-report.json",
     "reports/playthrough-manifest.json",
     "reports/playthrough-report.json",
+    "reports/swansong-playthrough-report.json",
 }
 
 
@@ -942,6 +943,7 @@ def verify_zip(zip_path: Path, *, check_current: bool = True) -> tuple[list[str]
             "reports/repro-report.json",
             "reports/release-art-report.json",
             "reports/playthrough-report.json",
+            "reports/swansong-playthrough-report.json",
         ]:
             if report_name not in names:
                 continue

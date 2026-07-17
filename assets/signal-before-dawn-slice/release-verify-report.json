@@ -3,24 +3,24 @@
   "errors": [],
   "facts": {
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260715T180512Z-e4f99c8abbe9.zip",
-      "bytes": 52274998,
-      "sha256": "35e03420549b7a1a8f789249bf7294c95ec12937246e1cc84841ea5bbc6aab3f"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260717T032543Z-8b18d4d20bb3.zip",
+      "bytes": 52715295,
+      "sha256": "7a65b32a07faafb87d81d918db74bf162a34f4d95ef4a158c683127f35f91ff7"
     },
-    "entries": 168,
-    "members": 168,
+    "entries": 169,
+    "members": 169,
     "duplicate_members": [],
     "unsafe_members": [],
     "manifest": {
       "schema_version": 1,
       "title": "Signal Before Dawn: Vertical Slice",
       "build_mode": "full",
-      "files": 167,
+      "files": 168,
       "duplicate_paths": []
     },
     "current_workspace": {
       "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-      "checked": 167,
+      "checked": 168,
       "missing": [],
       "mismatches": [],
       "stable_report_diffs": [
@@ -162,8 +162,8 @@
         "project": {
           "member": "project/signal-before-dawn-slice.wscvn.json",
           "exists": true,
-          "bytes": 474324,
-          "sha256": "ae104267326e1ebbf3153475f8061e17faa2319816022c42616d4ec5669e5a79"
+          "bytes": 474460,
+          "sha256": "12e91e46f011e49043a3e43bfc58674c37b7c66c6a6af76bb1baf653bf1d2480"
         },
         "storyboard": {
           "member": "preview/storyboard_sheet.png",
@@ -183,8 +183,8 @@
           "signal": {
             "member": "preview/emulator-ending-signal.png",
             "exists": true,
-            "bytes": 9408,
-            "sha256": "f7646db5683dc217e0aa85243e05259a5e3a6720efaef865bbd38daf74d19145",
+            "bytes": 9460,
+            "sha256": "214b1aa1147a894da0bec479bd6d7d9e55985e185d7771306b824dd60bad4547",
             "size": [
               237,
               144
@@ -193,8 +193,8 @@
           "together": {
             "member": "preview/emulator-ending-together.png",
             "exists": true,
-            "bytes": 8283,
-            "sha256": "6a47e913ba050d993705513be94193282ef896369a530d3d86e53e6dbdb1eeda",
+            "bytes": 8331,
+            "sha256": "c49a5705871de630d456660bb9f67b3d2e6ea9021f74b92d1a516cdbeb82eb62",
             "size": [
               237,
               144
@@ -203,8 +203,8 @@
           "hatch": {
             "member": "preview/emulator-ending-hatch.png",
             "exists": true,
-            "bytes": 13040,
-            "sha256": "f2d74297a443ce4783760d8c7bc9ec8df5d27b3cbab1675492e6ff6ebdd08202",
+            "bytes": 13090,
+            "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
             "size": [
               237,
               144
@@ -213,8 +213,8 @@
           "reply": {
             "member": "preview/emulator-ending-reply.png",
             "exists": true,
-            "bytes": 9425,
-            "sha256": "2664a9f519c8c8469558d4a46a502b96b33532a6268c68b20f8888e01b6b821f",
+            "bytes": 9475,
+            "sha256": "e710cccc76f2910a50177d34d36595e903f6e2b51f2602e696afcd11e86422e4",
             "size": [
               237,
               144
@@ -223,8 +223,8 @@
           "sunrise": {
             "member": "preview/emulator-ending-sunrise.png",
             "exists": true,
-            "bytes": 7823,
-            "sha256": "7cba964cad3e0ec4d2b40a13e2e239baa04ccc4e3ed2fd03da5c7130442ab149",
+            "bytes": 7873,
+            "sha256": "e0b2d12c7400afcd0d91439b708c598d4b7c360195bac00ffddb3653125e9df3",
             "size": [
               237,
               144
@@ -254,20 +254,20 @@
         "manifest_file": {
           "member": "reports/playthrough-manifest.json",
           "exists": true,
-          "bytes": 20497,
-          "sha256": "c36f281705c68700111b6c0c7fb3a7cffb4c943f46ef3793111865ade477d8af"
+          "bytes": 20499,
+          "sha256": "5538d3e9ec8c5e51cddbe6f28e086d631a3b9c05fe1b4982e2d2860010fd2987"
         },
         "rom": {
           "member": "rom/signal-before-dawn-slice.wsc",
           "exists": true,
           "bytes": 8388608,
-          "sha256": "e4f99c8abbe9f58fcd5a95b2b6e2f7ee5053e897a5564286b8eb5d7186997716"
+          "sha256": "8b18d4d20bb3d0b306151979b52518b8b569425ab06c376498c0fddf599a29e5"
         },
         "save_load": {
           "member": "preview/emulator-save-load.png",
           "exists": true,
-          "bytes": 11552,
-          "sha256": "fe8bda49df42699ebb2bdb854077a672c515bea08c0e6f407d68464bcccec91b",
+          "bytes": 11601,
+          "sha256": "44e123b652ac58d00b5a18723457997ece84738e415119c4c3c59f78deb8a335",
           "size": [
             237,
             144
@@ -278,17 +278,17 @@
         "member": "docs/hardware-test-report.json",
         "status": "pending",
         "tested": false,
-        "rom_sha256": "e4f99c8abbe9f58fcd5a95b2b6e2f7ee5053e897a5564286b8eb5d7186997716"
+        "rom_sha256": "8b18d4d20bb3d0b306151979b52518b8b569425ab06c376498c0fddf599a29e5"
       }
     },
     "rom": {
       "bytes": 8388608,
-      "sha256": "e4f99c8abbe9f58fcd5a95b2b6e2f7ee5053e897a5564286b8eb5d7186997716",
-      "md5": "0xae0b7ce9b6210f95439e5f34b4a315df"
+      "sha256": "8b18d4d20bb3d0b306151979b52518b8b569425ab06c376498c0fddf599a29e5",
+      "md5": "0x37d950dd97e2b4de039039287f990c3e"
     },
     "project": {
-      "bytes": 474324,
-      "sha256": "ae104267326e1ebbf3153475f8061e17faa2319816022c42616d4ec5669e5a79"
+      "bytes": 474460,
+      "sha256": "12e91e46f011e49043a3e43bfc58674c37b7c66c6a6af76bb1baf653bf1d2480"
     },
     "text_contract_images": {
       "font_proof_sheet": {

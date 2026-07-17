@@ -102,6 +102,7 @@ REPORTS = {
     "reports/repro-report.json": ASSET_ROOT / "repro-report.json",
     "reports/release-art-report.json": RELEASE_ART_ROOT / "release-art-report.json",
     "reports/playthrough-report.json": ASSET_ROOT / "playthrough-report.json",
+    "reports/swansong-playthrough-report.json": ASSET_ROOT / "swansong-playthrough-report.json",
 }
 
 SKILL_FILES = [
@@ -340,6 +341,39 @@ def validate_playthrough_evidence(build: dict[str, Any], errors: list[str]) -> N
         errors.append("Playthrough save/load SRAM slot does not prove a valid opening_watch save")
 
 
+def validate_swansong_playthrough_evidence(build: dict[str, Any], errors: list[str]) -> None:
+    path = ASSET_ROOT / "swansong-playthrough-report.json"
+    report = require_json_object(path, errors, "SwanSong playthrough report")
+    if not report:
+        return
+    if report.get("schema") != "wscvn-swansong-playthrough-v2":
+        errors.append("SwanSong playthrough report schema is not v2")
+    if report.get("ok") is not True or report.get("errors"):
+        errors.append("SwanSong playthrough report is not ok")
+    coverage = report.get("route_coverage") or {}
+    if coverage.get("complete") is not True or coverage.get("tested") != coverage.get("discovered"):
+        errors.append("SwanSong playthrough coverage is incomplete")
+    routes = report.get("routes") or []
+    if len(routes) != coverage.get("discovered") or any(route.get("ok") is not True for route in routes):
+        errors.append("SwanSong playthrough routes are incomplete or failing")
+    if ((report.get("persistence_test") or {}).get("ok")) is not True:
+        errors.append("SwanSong restart persistence test is not passing")
+    build_rom = build.get("rom") or {}
+    expected_sha = build_rom.get("sha256")
+    for route in routes:
+        if ((route.get("rom") or {}).get("sha256")) != expected_sha:
+            errors.append("SwanSong route ROM sha256 does not match the full build")
+            break
+        audio = route.get("audio_evidence") or {}
+        if audio.get("errors") or audio.get("nonfinite_samples"):
+            errors.append("SwanSong route audio evidence is invalid")
+            break
+        state = route.get("save_state_replay")
+        if state is not None and state.get("ok") is not True:
+            errors.append("SwanSong save-state replay is not passing")
+            break
+
+
 def validate_pending_hardware_test(build: dict[str, Any], errors: list[str]) -> None:
     path = PUBLIC_RELEASE_ROOT / "hardware-test-report.json"
     report = require_json_object(path, errors, "hardware test report")
@@ -389,6 +423,7 @@ def validate_release_materials(build: dict[str, Any], errors: list[str]) -> None
     validate_release_art_evidence(errors)
     validate_native_scene_evidence(errors)
     validate_playthrough_evidence(build, errors)
+    validate_swansong_playthrough_evidence(build, errors)
     validate_pending_hardware_test(build, errors)
 
 

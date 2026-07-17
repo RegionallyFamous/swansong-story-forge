@@ -1,0 +1,789 @@
+{
+  "ok": true,
+  "errors": [],
+  "facts": {
+    "mode": "normal",
+    "zip": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/releases/20260717T025313Z-45fc81172a06.zip",
+      "bytes": 12882850,
+      "sha256": "e8e248b3c55f12a94f5cf581724268836ce88511b63434e52f841af3f6d7d457"
+    },
+    "entries": 45,
+    "members": 45,
+    "duplicate_members": [],
+    "unsafe_members": [],
+    "manifest": {
+      "schema_version": 1,
+      "slug": "virtue-at-the-coat-check",
+      "title": "Virtue at the Coat Check",
+      "files": 44,
+      "runtime_inputs": 6,
+      "emulator_screenshot": false
+    },
+    "package_sources": {
+      "readme": {
+        "member": "docs/README.md",
+        "exists": true,
+        "bytes": 1424,
+        "sha256": "3ab8748df043e51fe7c6960aa81760a5fc4325868df743933ca48670bd3c7d61"
+      },
+      "asset_builder": {
+        "member": "source/build_virtue_at_the_coat_check.py",
+        "exists": true,
+        "bytes": 22783,
+        "sha256": "413680629946312a7eddd6d30405a515a2dca5558a4de6d4ec3d2ad022922a57"
+      },
+      "qa_report": {
+        "member": "reports/virtue-at-the-coat-check-qa-report.json",
+        "exists": true,
+        "bytes": 1604,
+        "sha256": "fe2d79d0df291bc814113663cbd0151c7ed2906ae5c63f3d2b95724d1e9818e4"
+      }
+    },
+    "runtime_inputs": {
+      "present": true,
+      "expected_count": 6,
+      "files": [
+        {
+          "member": "runtime/src/main.c",
+          "exists": true,
+          "bytes": 105459,
+          "sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b",
+          "manifest_bytes": 105459,
+          "manifest_sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b"
+        },
+        {
+          "member": "runtime/src/game_types.h",
+          "exists": true,
+          "bytes": 6635,
+          "sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b",
+          "manifest_bytes": 6635,
+          "manifest_sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b"
+        },
+        {
+          "member": "runtime/src/font.h",
+          "exists": true,
+          "bytes": 5470,
+          "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
+          "manifest_bytes": 5470,
+          "manifest_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+        },
+        {
+          "member": "runtime/tools/convert_json.py",
+          "exists": true,
+          "bytes": 88024,
+          "sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb",
+          "manifest_bytes": 88024,
+          "manifest_sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb"
+        },
+        {
+          "member": "runtime/Makefile",
+          "exists": true,
+          "bytes": 3590,
+          "sha256": "e0f41fd8922c00e79ef5ba123fb44cb423060cb80f0bed1c0d11c72068ee6fcd",
+          "manifest_bytes": 3590,
+          "manifest_sha256": "e0f41fd8922c00e79ef5ba123fb44cb423060cb80f0bed1c0d11c72068ee6fcd"
+        },
+        {
+          "member": "runtime/wfconfig.toml",
+          "exists": true,
+          "bytes": 169,
+          "sha256": "c0aaecc791cee419c8141f203f50a712fc3021bc869f77fa818218b78a175c78",
+          "manifest_bytes": 169,
+          "manifest_sha256": "c0aaecc791cee419c8141f203f50a712fc3021bc869f77fa818218b78a175c78"
+        }
+      ],
+      "count": 6,
+      "missing": [],
+      "extra": [],
+      "duplicates": []
+    },
+    "current_workspace": {
+      "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check",
+      "checked": 44,
+      "missing": [],
+      "mismatches": [],
+      "stable_report_diffs": [],
+      "unmapped": [],
+      "extra_current": []
+    },
+    "reports": {
+      "build": true,
+      "smoke": true,
+      "readiness": true,
+      "audit": true,
+      "swansong_playthrough": true,
+      "review_sheets": true
+    },
+    "smoke_verification": {
+      "result_scope": "boot-and-checksum",
+      "boot": {
+        "performed": true,
+        "passed": true,
+        "method": "headless-mednafen-startup-metadata",
+        "pixels_observed": false
+      },
+      "checksum": {
+        "performed": true,
+        "passed": true,
+        "method": "mednafen-recorded-vs-real-checksum"
+      },
+      "visual": {
+        "performed": false,
+        "passed": null,
+        "status": "not-performed",
+        "pixels_observed": false,
+        "proof_bound": false,
+        "screenshot": null
+      },
+      "proof_bound": false
+    },
+    "swansong_playthrough": {
+      "schema": "wscvn-swansong-playthrough-v2",
+      "app": {
+        "path": "/Applications/SwanSong.app",
+        "version": "0.2.0",
+        "build": "3",
+        "bundle_identifier": "com.regionallyfamous.swansong"
+      },
+      "route_count": 4,
+      "routes": [
+        {
+          "route_index": 0,
+          "member": "evidence/swansong-playthrough/route-1-ending.png",
+          "ok": true,
+          "expected_nodes": [
+            "virtue_title",
+            "virtue_01",
+            "virtue_02",
+            "virtue_03",
+            "virtue_04",
+            "virtue_05",
+            "virtue_06",
+            "virtue_07",
+            "virtue_08",
+            "virtue_09",
+            "virtue_10",
+            "virtue_method",
+            "virtue_ticket_1",
+            "virtue_ticket_2",
+            "virtue_11",
+            "virtue_12",
+            "virtue_13",
+            "virtue_14",
+            "virtue_15",
+            "virtue_16",
+            "virtue_17",
+            "virtue_18",
+            "virtue_19",
+            "virtue_20",
+            "virtue_21",
+            "virtue_22",
+            "virtue_23",
+            "virtue_24",
+            "virtue_25",
+            "virtue_26",
+            "virtue_27",
+            "virtue_28",
+            "virtue_choice",
+            "virtue_a1",
+            "virtue_a2",
+            "virtue_a3",
+            "virtue_a4",
+            "end"
+          ],
+          "observed_nodes": [
+            "virtue_title",
+            "virtue_01",
+            "virtue_02",
+            "virtue_03",
+            "virtue_04",
+            "virtue_05",
+            "virtue_06",
+            "virtue_07",
+            "virtue_08",
+            "virtue_09",
+            "virtue_10",
+            "virtue_method",
+            "virtue_ticket_1",
+            "virtue_ticket_2",
+            "virtue_11",
+            "virtue_12",
+            "virtue_13",
+            "virtue_14",
+            "virtue_15",
+            "virtue_16",
+            "virtue_17",
+            "virtue_18",
+            "virtue_19",
+            "virtue_20",
+            "virtue_21",
+            "virtue_22",
+            "virtue_23",
+            "virtue_24",
+            "virtue_25",
+            "virtue_26",
+            "virtue_27",
+            "virtue_28",
+            "virtue_choice",
+            "virtue_a1",
+            "virtue_a2",
+            "virtue_a3",
+            "virtue_a4",
+            "end"
+          ],
+          "bytes": 12230,
+          "sha256": "9416e42a9e45cade0be749e52e885837f6973f51c910b342b7697957e309a774",
+          "node_id": "virtue_a4",
+          "audio_member": "evidence/swansong-playthrough/route-1-audio.wav"
+        },
+        {
+          "route_index": 1,
+          "member": "evidence/swansong-playthrough/route-2-ending.png",
+          "ok": true,
+          "expected_nodes": [
+            "virtue_title",
+            "virtue_01",
+            "virtue_02",
+            "virtue_03",
+            "virtue_04",
+            "virtue_05",
+            "virtue_06",
+            "virtue_07",
+            "virtue_08",
+            "virtue_09",
+            "virtue_10",
+            "virtue_method",
+            "virtue_ticket_1",
+            "virtue_ticket_2",
+            "virtue_11",
+            "virtue_12",
+            "virtue_13",
+            "virtue_14",
+            "virtue_15",
+            "virtue_16",
+            "virtue_17",
+            "virtue_18",
+            "virtue_19",
+            "virtue_20",
+            "virtue_21",
+            "virtue_22",
+            "virtue_23",
+            "virtue_24",
+            "virtue_25",
+            "virtue_26",
+            "virtue_27",
+            "virtue_28",
+            "virtue_choice",
+            "virtue_b1",
+            "virtue_b2",
+            "virtue_b3",
+            "virtue_b4",
+            "end"
+          ],
+          "observed_nodes": [
+            "virtue_title",
+            "virtue_01",
+            "virtue_02",
+            "virtue_03",
+            "virtue_04",
+            "virtue_05",
+            "virtue_06",
+            "virtue_07",
+            "virtue_08",
+            "virtue_09",
+            "virtue_10",
+            "virtue_method",
+            "virtue_ticket_1",
+            "virtue_ticket_2",
+            "virtue_11",
+            "virtue_12",
+            "virtue_13",
+            "virtue_14",
+            "virtue_15",
+            "virtue_16",
+            "virtue_17",
+            "virtue_18",
+            "virtue_19",
+            "virtue_20",
+            "virtue_21",
+            "virtue_22",
+            "virtue_23",
+            "virtue_24",
+            "virtue_25",
+            "virtue_26",
+            "virtue_27",
+            "virtue_28",
+            "virtue_choice",
+            "virtue_b1",
+            "virtue_b2",
+            "virtue_b3",
+            "virtue_b4",
+            "end"
+          ],
+          "bytes": 21098,
+          "sha256": "65620dca989e9e5db0a36072068da7a0c020ce42328b8b839de73870e0a242ea",
+          "node_id": "virtue_b4",
+          "audio_member": "evidence/swansong-playthrough/route-2-audio.wav"
+        },
+        {
+          "route_index": 2,
+          "member": "evidence/swansong-playthrough/route-3-ending.png",
+          "ok": true,
+          "expected_nodes": [
+            "virtue_title",
+            "virtue_01",
+            "virtue_02",
+            "virtue_03",
+            "virtue_04",
+            "virtue_05",
+            "virtue_06",
+            "virtue_07",
+            "virtue_08",
+            "virtue_09",
+            "virtue_10",
+            "virtue_method",
+            "virtue_map_1",
+            "virtue_map_2",
+            "virtue_11",
+            "virtue_12",
+            "virtue_13",
+            "virtue_14",
+            "virtue_15",
+            "virtue_16",
+            "virtue_17",
+            "virtue_18",
+            "virtue_19",
+            "virtue_20",
+            "virtue_21",
+            "virtue_22",
+            "virtue_23",
+            "virtue_24",
+            "virtue_25",
+            "virtue_26",
+            "virtue_27",
+            "virtue_28",
+            "virtue_choice",
+            "virtue_a1",
+            "virtue_a2",
+            "virtue_a3",
+            "virtue_a4",
+            "end"
+          ],
+          "observed_nodes": [
+            "virtue_title",
+            "virtue_01",
+            "virtue_02",
+            "virtue_03",
+            "virtue_04",
+            "virtue_05",
+            "virtue_06",
+            "virtue_07",
+            "virtue_08",
+            "virtue_09",
+            "virtue_10",
+            "virtue_method",
+            "virtue_map_1",
+            "virtue_map_2",
+            "virtue_11",
+            "virtue_12",
+            "virtue_13",
+            "virtue_14",
+            "virtue_15",
+            "virtue_16",
+            "virtue_17",
+            "virtue_18",
+            "virtue_19",
+            "virtue_20",
+            "virtue_21",
+            "virtue_22",
+            "virtue_23",
+            "virtue_24",
+            "virtue_25",
+            "virtue_26",
+            "virtue_27",
+            "virtue_28",
+            "virtue_choice",
+            "virtue_a1",
+            "virtue_a2",
+            "virtue_a3",
+            "virtue_a4",
+            "end"
+          ],
+          "bytes": 12230,
+          "sha256": "9416e42a9e45cade0be749e52e885837f6973f51c910b342b7697957e309a774",
+          "node_id": "virtue_a4",
+          "audio_member": "evidence/swansong-playthrough/route-3-audio.wav"
+        },
+        {
+          "route_index": 3,
+          "member": "evidence/swansong-playthrough/route-4-ending.png",
+          "ok": true,
+          "expected_nodes": [
+            "virtue_title",
+            "virtue_01",
+            "virtue_02",
+            "virtue_03",
+            "virtue_04",
+            "virtue_05",
+            "virtue_06",
+            "virtue_07",
+            "virtue_08",
+            "virtue_09",
+            "virtue_10",
+            "virtue_method",
+            "virtue_map_1",
+            "virtue_map_2",
+            "virtue_11",
+            "virtue_12",
+            "virtue_13",
+            "virtue_14",
+            "virtue_15",
+            "virtue_16",
+            "virtue_17",
+            "virtue_18",
+            "virtue_19",
+            "virtue_20",
+            "virtue_21",
+            "virtue_22",
+            "virtue_23",
+            "virtue_24",
+            "virtue_25",
+            "virtue_26",
+            "virtue_27",
+            "virtue_28",
+            "virtue_choice",
+            "virtue_b1",
+            "virtue_b2",
+            "virtue_b3",
+            "virtue_b4",
+            "end"
+          ],
+          "observed_nodes": [
+            "virtue_title",
+            "virtue_01",
+            "virtue_02",
+            "virtue_03",
+            "virtue_04",
+            "virtue_05",
+            "virtue_06",
+            "virtue_07",
+            "virtue_08",
+            "virtue_09",
+            "virtue_10",
+            "virtue_method",
+            "virtue_map_1",
+            "virtue_map_2",
+            "virtue_11",
+            "virtue_12",
+            "virtue_13",
+            "virtue_14",
+            "virtue_15",
+            "virtue_16",
+            "virtue_17",
+            "virtue_18",
+            "virtue_19",
+            "virtue_20",
+            "virtue_21",
+            "virtue_22",
+            "virtue_23",
+            "virtue_24",
+            "virtue_25",
+            "virtue_26",
+            "virtue_27",
+            "virtue_28",
+            "virtue_choice",
+            "virtue_b1",
+            "virtue_b2",
+            "virtue_b3",
+            "virtue_b4",
+            "end"
+          ],
+          "bytes": 21098,
+          "sha256": "65620dca989e9e5db0a36072068da7a0c020ce42328b8b839de73870e0a242ea",
+          "node_id": "virtue_b4",
+          "audio_member": "evidence/swansong-playthrough/route-4-audio.wav"
+        }
+      ]
+    },
+    "readiness_assets": {
+      "contact_sheet": {
+        "member": "preview/contact_sheet.png",
+        "expected_sha256": "eb7ca79131416273e475f0b1779ae759e55e1274181552b8ddc10f0fa408a4b5",
+        "exists": true,
+        "sha256": "eb7ca79131416273e475f0b1779ae759e55e1274181552b8ddc10f0fa408a4b5"
+      },
+      "review_sheets": {
+        "scene_preview_sheet": {
+          "member": "preview/scene_preview_sheet.png",
+          "expected_sha256": "50941d647f21c80aa6c4b6d0815698b0724b1d955cd3570f91d39ff5afe788b5",
+          "exists": true,
+          "sha256": "50941d647f21c80aa6c4b6d0815698b0724b1d955cd3570f91d39ff5afe788b5"
+        },
+        "storyboard_sheet": {
+          "member": "preview/storyboard_sheet.png",
+          "expected_sha256": "454d7ce4f845ca932406880fd41ec6aaa84322eec0165e63cc18ed1522ba847f",
+          "exists": true,
+          "sha256": "454d7ce4f845ca932406880fd41ec6aaa84322eec0165e63cc18ed1522ba847f"
+        }
+      },
+      "sources": [
+        {
+          "member": "assets/sources/background_ending_a_imagegen_v1.png",
+          "expected_sha256": "55b921320c77ff476d21251ffdb98e668e78a6901d13f3db92f44578c51e8fa3",
+          "exists": true,
+          "sha256": "55b921320c77ff476d21251ffdb98e668e78a6901d13f3db92f44578c51e8fa3"
+        },
+        {
+          "member": "assets/sources/background_ending_b_imagegen_v1.png",
+          "expected_sha256": "74aa61b6a8c49ee62fa61b7dbfd550366c9a788b1a2aedc89b0138fb37bf6700",
+          "exists": true,
+          "sha256": "74aa61b6a8c49ee62fa61b7dbfd550366c9a788b1a2aedc89b0138fb37bf6700"
+        },
+        {
+          "member": "assets/sources/background_main_imagegen_v1.png",
+          "expected_sha256": "cdd5c0db676a24db42200e35a8dd326961118f3076f82e33862d43443a1e6162",
+          "exists": true,
+          "sha256": "cdd5c0db676a24db42200e35a8dd326961118f3076f82e33862d43443a1e6162"
+        },
+        {
+          "member": "assets/sources/background_title_imagegen_v1.png",
+          "expected_sha256": "b3114a2812cafac533e70557cba568251203e1af4aada4d543e7ae7085526a6d",
+          "exists": true,
+          "sha256": "b3114a2812cafac533e70557cba568251203e1af4aada4d543e7ae7085526a6d"
+        },
+        {
+          "member": "assets/sources/character_master_cutout_imagegen_v1.png",
+          "expected_sha256": "99c37da247cc0cd512e55f96c57602defbe4772a220c3e13d62a5d9b02aed2cc",
+          "exists": true,
+          "sha256": "99c37da247cc0cd512e55f96c57602defbe4772a220c3e13d62a5d9b02aed2cc"
+        },
+        {
+          "member": "assets/sources/character_master_imagegen_v1.png",
+          "expected_sha256": "e1bcef86fa1428ce7974cd353d20ae8b994129c209d064621c004034287fc0e2",
+          "exists": true,
+          "sha256": "e1bcef86fa1428ce7974cd353d20ae8b994129c209d064621c004034287fc0e2"
+        },
+        {
+          "member": "assets/sources/game_spec.json",
+          "expected_sha256": "9222aa883b7216b00702cc1487b1386bfea75ac664348c245f24d3c55f43f737",
+          "exists": true,
+          "sha256": "9222aa883b7216b00702cc1487b1386bfea75ac664348c245f24d3c55f43f737"
+        },
+        {
+          "member": "assets/sources/imagegen-prompts-v1.md",
+          "expected_sha256": "a3b80dc175cd4f53fb4c0dd4e1923b9a1dd84461791e7ef48168e0381863d5ea",
+          "exists": true,
+          "sha256": "a3b80dc175cd4f53fb4c0dd4e1923b9a1dd84461791e7ef48168e0381863d5ea"
+        }
+      ],
+      "extra_sources": [],
+      "review_sheets_report": {
+        "member": "reports/review-sheets-report.json",
+        "expected_sha256": "5b17222559e564b832cf00300d7f9d10f6d895cbc9aa98c4d381f09302d97a16",
+        "exists": true,
+        "sha256": "5b17222559e564b832cf00300d7f9d10f6d895cbc9aa98c4d381f09302d97a16"
+      },
+      "packaged_source_count": 8,
+      "backgrounds": {
+        "count": 4,
+        "files": [
+          {
+            "member": "assets/backgrounds/bg_title.png",
+            "expected_sha256": "7f04e2685e997fec2aba43f31cd0d5a8d6adbcc6d6b5c8f725f3203d101993a7",
+            "exists": true,
+            "sha256": "7f04e2685e997fec2aba43f31cd0d5a8d6adbcc6d6b5c8f725f3203d101993a7"
+          },
+          {
+            "member": "assets/backgrounds/bg_main.png",
+            "expected_sha256": "e4f18c722268fe0e1b4f6e7fb4f70a2fd17c37f200e603838690c09bd8fdb32d",
+            "exists": true,
+            "sha256": "e4f18c722268fe0e1b4f6e7fb4f70a2fd17c37f200e603838690c09bd8fdb32d"
+          },
+          {
+            "member": "assets/backgrounds/bg_end_a.png",
+            "expected_sha256": "a193831f10e84c190af22b33e88f2402539517b795b4c46197087fbbbc7ddb4c",
+            "exists": true,
+            "sha256": "a193831f10e84c190af22b33e88f2402539517b795b4c46197087fbbbc7ddb4c"
+          },
+          {
+            "member": "assets/backgrounds/bg_end_b.png",
+            "expected_sha256": "3f099d4959034e70a5c121f560bef9f6b10b44ca669ce057ba91337028144639",
+            "exists": true,
+            "sha256": "3f099d4959034e70a5c121f560bef9f6b10b44ca669ce057ba91337028144639"
+          }
+        ],
+        "packaged_count": 4,
+        "extra_members": []
+      },
+      "characters": {
+        "count": 3,
+        "files": [
+          {
+            "member": "assets/characters/virtue_neutral.png",
+            "expected_sha256": "b16564ddb94403482195f6ec5e34f7fbac854d571918e8b7d06e7128106204b9",
+            "exists": true,
+            "sha256": "b16564ddb94403482195f6ec5e34f7fbac854d571918e8b7d06e7128106204b9"
+          },
+          {
+            "member": "assets/characters/virtue_talk.png",
+            "expected_sha256": "ef05e56e68df978f4905253031350ef0a794f31ed6bb6ee72c16faaab259f8e0",
+            "exists": true,
+            "sha256": "ef05e56e68df978f4905253031350ef0a794f31ed6bb6ee72c16faaab259f8e0"
+          },
+          {
+            "member": "assets/characters/virtue_blink.png",
+            "expected_sha256": "929721052cffd49a7ceff9e7b648167b911254c15a68b60b6f506890557bd848",
+            "exists": true,
+            "sha256": "929721052cffd49a7ceff9e7b648167b911254c15a68b60b6f506890557bd848"
+          }
+        ],
+        "packaged_count": 3,
+        "extra_members": []
+      },
+      "sfx": {
+        "count": 0,
+        "files": [],
+        "packaged_count": 0,
+        "extra_members": []
+      }
+    },
+    "project": {
+      "member": "project/virtue-at-the-coat-check.wscvn.json",
+      "bytes": 172517,
+      "sha256": "33a3c613441c696c5793039edd0ba10f0c64abbb35eb33f523bb0386091245dd"
+    },
+    "rom": {
+      "member": "rom/virtue-at-the-coat-check.wsc",
+      "bytes": 8388608,
+      "sha256": "45fc81172a066f8234cb25b87aac8e7073c519bd6c55e76b4db8e5b37c3f8256",
+      "md5": "0xf7e9cb4be00818347db5caf5d0006196"
+    },
+    "review_sheets_report": {
+      "present": true,
+      "member": "reports/review-sheets-report.json",
+      "project_file": {
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/projects/virtue-at-the-coat-check.wscvn.json",
+        "bytes": 172517,
+        "sha256": "33a3c613441c696c5793039edd0ba10f0c64abbb35eb33f523bb0386091245dd"
+      },
+      "nodes_rendered": 43,
+      "preview_node_ids": [
+        "virtue_title",
+        "virtue_01",
+        "virtue_02",
+        "virtue_03",
+        "virtue_04",
+        "virtue_05",
+        "virtue_06",
+        "virtue_07",
+        "virtue_08",
+        "virtue_09",
+        "virtue_10",
+        "virtue_method",
+        "virtue_ticket_1",
+        "virtue_ticket_2",
+        "virtue_map_1",
+        "virtue_map_2",
+        "virtue_11",
+        "virtue_12",
+        "virtue_13",
+        "virtue_14",
+        "virtue_15",
+        "virtue_16",
+        "virtue_17",
+        "virtue_18",
+        "virtue_19",
+        "virtue_20",
+        "virtue_21",
+        "virtue_22",
+        "virtue_23",
+        "virtue_24",
+        "virtue_25",
+        "virtue_26",
+        "virtue_27",
+        "virtue_28",
+        "virtue_choice",
+        "virtue_a1",
+        "virtue_a2",
+        "virtue_a3",
+        "virtue_a4",
+        "virtue_b1",
+        "virtue_b2",
+        "virtue_b3",
+        "virtue_b4"
+      ],
+      "font": {
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/src/font.h",
+        "bytes": 5470,
+        "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
+        "member": "runtime/src/font.h",
+        "packaged_bytes": 5470,
+        "packaged_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+      },
+      "scene_preview_sheet": {
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/assets/scene_preview_sheet.png",
+        "bytes": 293563,
+        "sha256": "50941d647f21c80aa6c4b6d0815698b0724b1d955cd3570f91d39ff5afe788b5",
+        "member": "preview/scene_preview_sheet.png",
+        "packaged_bytes": 293563,
+        "packaged_sha256": "50941d647f21c80aa6c4b6d0815698b0724b1d955cd3570f91d39ff5afe788b5"
+      },
+      "storyboard_sheet": {
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/assets/storyboard_sheet.png",
+        "bytes": 96403,
+        "sha256": "454d7ce4f845ca932406880fd41ec6aaa84322eec0165e63cc18ed1522ba847f",
+        "member": "preview/storyboard_sheet.png",
+        "packaged_bytes": 96403,
+        "packaged_sha256": "454d7ce4f845ca932406880fd41ec6aaa84322eec0165e63cc18ed1522ba847f"
+      }
+    },
+    "project_report_bindings": {
+      "readiness": {
+        "present": true,
+        "member": "project/virtue-at-the-coat-check.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/projects/virtue-at-the-coat-check.wscvn.json",
+        "bytes": 172517,
+        "sha256": "33a3c613441c696c5793039edd0ba10f0c64abbb35eb33f523bb0386091245dd"
+      },
+      "audit": {
+        "present": true,
+        "member": "project/virtue-at-the-coat-check.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/projects/virtue-at-the-coat-check.wscvn.json",
+        "bytes": 172517,
+        "sha256": "33a3c613441c696c5793039edd0ba10f0c64abbb35eb33f523bb0386091245dd"
+      }
+    },
+    "audit_rom_binding": {
+      "present": true,
+      "member": "rom/virtue-at-the-coat-check.wsc",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/runtime-local/virtue-at-the-coat-check.wsc",
+      "bytes": 8388608,
+      "sha256": "45fc81172a066f8234cb25b87aac8e7073c519bd6c55e76b4db8e5b37c3f8256"
+    },
+    "manifest_artifacts": {
+      "project": {
+        "present": true,
+        "member": "project/virtue-at-the-coat-check.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/projects/virtue-at-the-coat-check.wscvn.json",
+        "bytes": 172517,
+        "sha256": "33a3c613441c696c5793039edd0ba10f0c64abbb35eb33f523bb0386091245dd"
+      },
+      "rom": {
+        "present": true,
+        "member": "rom/virtue-at-the-coat-check.wsc",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/runtime-local/virtue-at-the-coat-check.wsc",
+        "sha256": "45fc81172a066f8234cb25b87aac8e7073c519bd6c55e76b4db8e5b37c3f8256",
+        "md5": "0xf7e9cb4be00818347db5caf5d0006196",
+        "checksum": "0xf427"
+      }
+    },
+    "release_summary": {
+      "lines": 46,
+      "expected_lines": 34,
+      "visual_evidence_lines": 8,
+      "has_visual_evidence": true,
+      "missing_expected_lines": []
+    }
+  }
+}

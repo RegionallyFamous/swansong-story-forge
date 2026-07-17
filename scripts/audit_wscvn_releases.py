@@ -379,8 +379,12 @@ def ship_report_evidence(
     release_sha256: str,
     verify_zip: dict[str, Any],
     errors: list[str],
+    allow_pending: bool = False,
 ) -> dict[str, Any]:
-    evidence: dict[str, Any] = {"report": file_fact(ship_report)}
+    evidence: dict[str, Any] = {
+        "report": file_fact(ship_report),
+        "pending_allowed": allow_pending,
+    }
     if not ship_report.exists():
         errors.append(f"{name}: ship report is missing: {ship_report}")
         return evidence
@@ -389,9 +393,9 @@ def ship_report_evidence(
     except Exception as exc:
         errors.append(f"{name}: ship report is invalid JSON: {exc}")
         return evidence
-    if ship_data.get("ok") is not True:
+    if not allow_pending and ship_data.get("ok") is not True:
         errors.append(f"{name}: ship report is not ok")
-    if ship_data.get("errors"):
+    if not allow_pending and ship_data.get("errors"):
         errors.append(f"{name}: ship report has errors")
 
     facts = ship_data.get("facts") if isinstance(ship_data.get("facts"), dict) else {}
@@ -440,6 +444,7 @@ def target_fact(
     soft_keep: int,
     game_root: Path | None = None,
     ship_report: Path | None = None,
+    allow_pending_ship: bool = False,
 ) -> tuple[dict[str, Any], list[str]]:
     errors: list[str] = []
     zips = sorted(release_root.glob("*.zip")) if release_root.exists() else []
@@ -552,6 +557,7 @@ def target_fact(
             release_sha256=current_sha,
             verify_zip=verify_zip,
             errors=errors,
+            allow_pending=allow_pending_ship,
         )
     return fact, errors
 
@@ -622,7 +628,13 @@ def discover_game_release_targets(root: Path, soft_keep: int, errors: list[str])
     return targets, malformed
 
 
-def discover_targets(root: Path, soft_keep: int, errors: list[str]) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+def discover_targets(
+    root: Path,
+    soft_keep: int,
+    errors: list[str],
+    *,
+    allow_pending_signal_ship: bool = False,
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     targets = [
         {
             "name": "signal-before-dawn-slice",
@@ -631,6 +643,7 @@ def discover_targets(root: Path, soft_keep: int, errors: list[str]) -> tuple[lis
             "release_report": root / "assets" / "signal-before-dawn-slice" / "release-report.json",
             "verify_report": root / "assets" / "signal-before-dawn-slice" / "release-verify-report.json",
             "ship_report": root / "assets" / "signal-before-dawn-slice" / "ship-report.json",
+            "allow_pending_ship": allow_pending_signal_ship,
             "soft_keep": soft_keep,
         }
     ]
@@ -639,10 +652,20 @@ def discover_targets(root: Path, soft_keep: int, errors: list[str]) -> tuple[lis
     return targets, malformed
 
 
-def audit_releases(root: Path, soft_keep: int) -> dict[str, Any]:
+def audit_releases(
+    root: Path,
+    soft_keep: int,
+    *,
+    allow_pending_signal_ship: bool = False,
+) -> dict[str, Any]:
     errors: list[str] = []
     targets: list[dict[str, Any]] = []
-    discovered_targets, malformed_games = discover_targets(root, soft_keep, errors)
+    discovered_targets, malformed_games = discover_targets(
+        root,
+        soft_keep,
+        errors,
+        allow_pending_signal_ship=allow_pending_signal_ship,
+    )
     for target in discovered_targets:
         fact, target_errors = target_fact(**target)
         targets.append(fact)
@@ -655,6 +678,7 @@ def audit_releases(root: Path, soft_keep: int) -> dict[str, Any]:
         "facts": {
             "root": str(root),
             "soft_keep": soft_keep,
+            "allow_pending_signal_ship": allow_pending_signal_ship,
             "targets": targets,
             "malformed_games": malformed_games,
             "total_archives": sum(target.get("archive_count", 0) for target in targets),
@@ -668,6 +692,14 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--report", type=Path, default=REPORT)
     parser.add_argument("--soft-keep", type=int, default=DEFAULT_SOFT_KEEP)
+    parser.add_argument(
+        "--allow-pending-signal-ship",
+        action="store_true",
+        help=(
+            "Allow a previous non-green Signal ship status while still validating all recorded release-zip bindings. "
+            "This is only for the Signal ship transaction that will replace that report."
+        ),
+    )
     return parser.parse_args()
 
 
@@ -675,7 +707,11 @@ def main() -> int:
     args = parse_args()
     root = args.root.expanduser().resolve()
     report = args.report.expanduser().resolve()
-    payload = audit_releases(root, max(1, args.soft_keep))
+    payload = audit_releases(
+        root,
+        max(1, args.soft_keep),
+        allow_pending_signal_ship=args.allow_pending_signal_ship,
+    )
     write_json(report, payload)
     print(f"Release inventory report: {report}")
     if payload["errors"]:

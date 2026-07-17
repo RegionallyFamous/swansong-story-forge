@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-15T18:13:38.188033+00:00",
+  "generated_at_utc": "2026-07-17T03:31:27.018183+00:00",
   "errors": [],
   "cases": [
     {
@@ -31,6 +31,46 @@
       "readiness_scope": "Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality."
     },
     {
+      "name": "short-route-fails-finished-story-floor",
+      "passed": true,
+      "errors": [
+        "route-1 (Left) has 4 scene beats, expected at least 25",
+        "route-1 (Left) has 20 dialogue words, expected at least 1800",
+        "route-2 (Right) has 4 scene beats, expected at least 25",
+        "route-2 (Right) has 20 dialogue words, expected at least 1800"
+      ],
+      "route_pacing": [
+        {
+          "route_id": "route-1",
+          "label": "Left",
+          "ending_node": "end",
+          "scene_beats": 4,
+          "words": 20,
+          "estimated_minutes_at_140_wpm": 0.14
+        },
+        {
+          "route_id": "route-2",
+          "label": "Right",
+          "ending_node": "end",
+          "scene_beats": 4,
+          "words": 20,
+          "estimated_minutes_at_140_wpm": 0.14
+        }
+      ]
+    },
+    {
+      "name": "duplicate-ending-capture-signature-fails",
+      "passed": true,
+      "errors": [
+        "Ending scenes converge on the same terminal page and visual state: scene_4, scene_5",
+        "Review sheets report project sha256 does not match current project",
+        "Review sheets report scene preview sheet cell 6 image_sha256 does not match current render",
+        "scene preview sheet cell 6 pixels do not match current project/font render",
+        "Review sheets report storyboard sheet cell 6 image_sha256 does not match current render",
+        "storyboard sheet cell 6 pixels do not match current project/font render"
+      ]
+    },
+    {
       "name": "long-text-fails",
       "passed": true,
       "errors": [
@@ -47,6 +87,10 @@
       "name": "unsupported-title-char-fails",
       "passed": true,
       "errors": [
+        "route-1 (Left) has 4 scene beats, expected at least 25",
+        "route-1 (Left) has 20 dialogue words, expected at least 1800",
+        "route-2 (Right) has 4 scene beats, expected at least 25",
+        "route-2 (Right) has 20 dialogue words, expected at least 1800",
         "title titleMain: unsupported character '\u2665' U+2665",
         "Review sheets report project sha256 does not match current project",
         "Review sheets report scene preview sheet cell 0 image_sha256 does not match current render",
@@ -59,6 +103,10 @@
       "name": "choice-control-tag-fails",
       "passed": true,
       "errors": [
+        "route-1 (Left) has 4 scene beats, expected at least 25",
+        "route-1 (Left) has 20 dialogue words, expected at least 1800",
+        "route-2 (Right) has 4 scene beats, expected at least 25",
+        "route-2 (Right) has 20 dialogue words, expected at least 1800",
         "choice_1 prompt: unsupported control tag '{pause}'",
         "Review sheets report project sha256 does not match current project",
         "Review sheets report scene preview sheet cell 4 image_sha256 does not match current render",
@@ -71,6 +119,10 @@
       "name": "choice-prompt-too-long-fails",
       "passed": true,
       "errors": [
+        "route-1 (Left) has 4 scene beats, expected at least 25",
+        "route-1 (Left) has 20 dialogue words, expected at least 1800",
+        "route-2 (Right) has 4 scene beats, expected at least 25",
+        "route-2 (Right) has 20 dialogue words, expected at least 1800",
         "choice_1 prompt is 31 chars, expected <= 26",
         "Review sheets report project sha256 does not match current project",
         "Review sheets report scene preview sheet cell 4 image_sha256 does not match current render",
@@ -83,6 +135,10 @@
       "name": "dialogue-runtime-overflow-fails",
       "passed": true,
       "errors": [
+        "route-1 (Left) has 4 scene beats, expected at least 25",
+        "route-1 (Left) has 25 dialogue words, expected at least 1800",
+        "route-2 (Right) has 4 scene beats, expected at least 25",
+        "route-2 (Right) has 25 dialogue words, expected at least 1800",
         "scene_1 dialogue block needs 5 wrapped lines, expected <= 4 before a pause",
         "Review sheets report project sha256 does not match current project",
         "Review sheets report scene preview sheet cell 1 image_sha256 does not match current render",
@@ -96,6 +152,10 @@
       "passed": true,
       "errors": [
         "Ending scene 'scene_6' is not reachable by route simulation",
+        "route-1 (Left) has 4 scene beats, expected at least 25",
+        "route-1 (Left) has 20 dialogue words, expected at least 1800",
+        "route-2 (Right) has 4 scene beats, expected at least 25",
+        "route-2 (Right) has 20 dialogue words, expected at least 1800",
         "Review sheets report project sha256 does not match current project",
         "Review sheets report node count does not match current project",
         "Review sheets report preview node IDs do not match current project",
@@ -109,6 +169,8 @@
       "errors": [
         "Ending scene 'scene_5' is not reachable by route simulation",
         "Choice target 'scene_5' is never selectable by route simulation",
+        "route-1 (Left) has 4 scene beats, expected at least 25",
+        "route-1 (Left) has 20 dialogue words, expected at least 1800",
         "Review sheets report project sha256 does not match current project"
       ]
     },
@@ -116,6 +178,10 @@
       "name": "stale-asset-fails",
       "passed": true,
       "errors": [
+        "route-1 (Left) has 4 scene beats, expected at least 25",
+        "route-1 (Left) has 20 dialogue words, expected at least 1800",
+        "route-2 (Right) has 4 scene beats, expected at least 25",
+        "route-2 (Right) has 20 dialogue words, expected at least 1800",
         "char_hero_talk embedded dataUrl does not match local asset file"
       ]
     },
@@ -123,6 +189,10 @@
       "name": "missing-background-source-fails",
       "passed": true,
       "errors": [
+        "route-1 (Left) has 4 scene beats, expected at least 25",
+        "route-1 (Left) has 20 dialogue words, expected at least 1800",
+        "route-2 (Right) has 4 scene beats, expected at least 25",
+        "route-2 (Right) has 20 dialogue words, expected at least 1800",
         "No background source image found; add a source file named for background/scene/location art"
       ]
     },
@@ -130,20 +200,32 @@
       "name": "corrupt-source-png-fails",
       "passed": true,
       "errors": [
-        "Source image could not be opened: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-readiness-dyrlbufs/corrupt-source-png/lab/games/sample-game/assets/sources/hero_source.png: cannot identify image file '/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-readiness-dyrlbufs/corrupt-source-png/lab/games/sample-game/assets/sources/hero_source.png'"
+        "route-1 (Left) has 4 scene beats, expected at least 25",
+        "route-1 (Left) has 20 dialogue words, expected at least 1800",
+        "route-2 (Right) has 4 scene beats, expected at least 25",
+        "route-2 (Right) has 20 dialogue words, expected at least 1800",
+        "Source image could not be opened: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-readiness-qaw_e_7u/corrupt-source-png/lab/games/sample-game/assets/sources/hero_source.png: cannot identify image file '/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-readiness-qaw_e_7u/corrupt-source-png/lab/games/sample-game/assets/sources/hero_source.png'"
       ]
     },
     {
       "name": "tiny-character-source-fails",
       "passed": true,
       "errors": [
-        "Character source image is too small: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-readiness-dyrlbufs/tiny-character-source/lab/games/sample-game/assets/sources/hero_source.png is 96x128, expected at least 288x128"
+        "route-1 (Left) has 4 scene beats, expected at least 25",
+        "route-1 (Left) has 20 dialogue words, expected at least 1800",
+        "route-2 (Right) has 4 scene beats, expected at least 25",
+        "route-2 (Right) has 20 dialogue words, expected at least 1800",
+        "Character source image is too small: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-readiness-qaw_e_7u/tiny-character-source/lab/games/sample-game/assets/sources/hero_source.png is 96x128, expected at least 288x128"
       ]
     },
     {
       "name": "identical-talk-frame-fails",
       "passed": true,
       "errors": [
+        "route-1 (Left) has 4 scene beats, expected at least 25",
+        "route-1 (Left) has 20 dialogue words, expected at least 1800",
+        "route-2 (Right) has 4 scene beats, expected at least 25",
+        "route-2 (Right) has 20 dialogue words, expected at least 1800",
         "char_hero_talk face luma delta 0.00 is below the technical talk-frame minimum 1.50",
         "Review sheets report project sha256 does not match current project"
       ]
@@ -152,6 +234,10 @@
       "name": "whole-portrait-morph-fails-locality-limits",
       "passed": true,
       "errors": [
+        "route-1 (Left) has 4 scene beats, expected at least 25",
+        "route-1 (Left) has 20 dialogue words, expected at least 1800",
+        "route-2 (Right) has 4 scene beats, expected at least 25",
+        "route-2 (Right) has 20 dialogue words, expected at least 1800",
         "char_hero_talk technical animation changed-region share is 0.4267, max 0.1000; talk/blink changes must remain localized to the face",
         "char_hero_talk technical animation global changed-pixel share is 0.3560, max 0.0800; talk/blink changes must remain localized to the face",
         "char_hero_talk technical animation outside-face changed-pixel share is 0.2353, max 0.0100; talk/blink changes must remain localized to the face",
@@ -184,6 +270,10 @@
       "name": "mismatched-sprite-family-fails",
       "passed": true,
       "errors": [
+        "route-1 (Left) has 4 scene beats, expected at least 25",
+        "route-1 (Left) has 20 dialogue words, expected at least 1800",
+        "route-2 (Right) has 4 scene beats, expected at least 25",
+        "route-2 (Right) has 20 dialogue words, expected at least 1800",
         "scene_1 sprite frames do not share one neutral/talk/blink family",
         "scene_2 sprite frames do not share one neutral/talk/blink family",
         "scene_3 sprite frames do not share one neutral/talk/blink family",
@@ -196,6 +286,10 @@
       "name": "soft-alpha-sprite-fails",
       "passed": true,
       "errors": [
+        "route-1 (Left) has 4 scene beats, expected at least 25",
+        "route-1 (Left) has 20 dialogue words, expected at least 1800",
+        "route-2 (Right) has 4 scene beats, expected at least 25",
+        "route-2 (Right) has 20 dialogue words, expected at least 1800",
         "char_hero_talk character alpha must be binary 0/255 for WSC sprites",
         "char_hero_talk technical animation changed-region share is 0.2890, max 0.1000; talk/blink changes must remain localized to the face",
         "Review sheets report project sha256 does not match current project"
@@ -205,6 +299,10 @@
       "name": "unsnapped-background-fails",
       "passed": true,
       "errors": [
+        "route-1 (Left) has 4 scene beats, expected at least 25",
+        "route-1 (Left) has 20 dialogue words, expected at least 1800",
+        "route-2 (Right) has 4 scene beats, expected at least 25",
+        "route-2 (Right) has 20 dialogue words, expected at least 1800",
         "bg_room colors must be RGB444-snapped for WonderSwan Color",
         "Review sheets report project sha256 does not match current project",
         "Review sheets report scene preview sheet cell 0 image_sha256 does not match current render",
@@ -237,6 +335,10 @@
       "name": "unsnapped-sprite-fails",
       "passed": true,
       "errors": [
+        "route-1 (Left) has 4 scene beats, expected at least 25",
+        "route-1 (Left) has 20 dialogue words, expected at least 1800",
+        "route-2 (Right) has 4 scene beats, expected at least 25",
+        "route-2 (Right) has 20 dialogue words, expected at least 1800",
         "char_hero_talk colors must be RGB444-snapped for WonderSwan Color",
         "char_hero_talk technical animation changed-region share is 0.3772, max 0.1000; talk/blink changes must remain localized to the face",
         "char_hero_talk technical animation global changed-pixel share is 0.2841, max 0.0800; talk/blink changes must remain localized to the face",
@@ -308,13 +410,21 @@
       "name": "tiny-contact-sheet-fails",
       "passed": true,
       "errors": [
-        "Contact sheet is too small: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-readiness-dyrlbufs/tiny-contact-sheet/lab/games/sample-game/assets/contact_sheet.png is 224x144, expected at least 448x288"
+        "route-1 (Left) has 4 scene beats, expected at least 25",
+        "route-1 (Left) has 20 dialogue words, expected at least 1800",
+        "route-2 (Right) has 4 scene beats, expected at least 25",
+        "route-2 (Right) has 20 dialogue words, expected at least 1800",
+        "Contact sheet is too small: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-readiness-qaw_e_7u/tiny-contact-sheet/lab/games/sample-game/assets/contact_sheet.png is 224x144, expected at least 448x288"
       ]
     },
     {
       "name": "blank-review-sheets-fail",
       "passed": true,
       "errors": [
+        "route-1 (Left) has 4 scene beats, expected at least 25",
+        "route-1 (Left) has 20 dialogue words, expected at least 1800",
+        "route-2 (Right) has 4 scene beats, expected at least 25",
+        "route-2 (Right) has 20 dialogue words, expected at least 1800",
         "scene preview sheet has only 1 colors, expected at least 16 for a reviewable sheet",
         "scene preview sheet luma stddev 0.00 is too low for a reviewable sheet",
         "storyboard sheet has only 1 colors, expected at least 16 for a reviewable sheet",
@@ -339,6 +449,10 @@
       "name": "colorful-wrong-review-sheets-fail",
       "passed": true,
       "errors": [
+        "route-1 (Left) has 4 scene beats, expected at least 25",
+        "route-1 (Left) has 20 dialogue words, expected at least 1800",
+        "route-2 (Right) has 4 scene beats, expected at least 25",
+        "route-2 (Right) has 20 dialogue words, expected at least 1800",
         "Review sheets report scene preview sheet cell 0 image_sha256 does not match current render",
         "scene preview sheet cell 0 pixels do not match current project/font render",
         "Review sheets report scene preview sheet cell 1 image_sha256 does not match current render",
@@ -373,13 +487,21 @@
       "name": "missing-review-sheets-report-fails",
       "passed": true,
       "errors": [
-        "Missing review sheets report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-readiness-dyrlbufs/missing-review-sheets-report/lab/games/sample-game/reports/review-sheets-report.json"
+        "route-1 (Left) has 4 scene beats, expected at least 25",
+        "route-1 (Left) has 20 dialogue words, expected at least 1800",
+        "route-2 (Right) has 4 scene beats, expected at least 25",
+        "route-2 (Right) has 20 dialogue words, expected at least 1800",
+        "Missing review sheets report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-readiness-qaw_e_7u/missing-review-sheets-report/lab/games/sample-game/reports/review-sheets-report.json"
       ]
     },
     {
       "name": "stale-review-sheet-hash-fails",
       "passed": true,
       "errors": [
+        "route-1 (Left) has 4 scene beats, expected at least 25",
+        "route-1 (Left) has 20 dialogue words, expected at least 1800",
+        "route-2 (Right) has 4 scene beats, expected at least 25",
+        "route-2 (Right) has 20 dialogue words, expected at least 1800",
         "scene preview sheet has only 1 colors, expected at least 16 for a reviewable sheet",
         "scene preview sheet luma stddev 0.00 is too low for a reviewable sheet",
         "Review sheets report scene preview sheet byte count does not match current file",

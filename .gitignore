@@ -6,6 +6,7 @@ releases/
 games/*/releases/
 games/*/runtime-local/
 games/*/reports/runtime-stale/
+assets/signal-before-dawn-slice/runtime-stale/
 games/*/reports/latest-build.log
 games/*/assets/latest-build.log
 assets/signal-before-dawn-slice/latest-build.log
@@ -14,3 +15,7 @@ assets/signal-before-dawn-slice/latest-build.log
 *.wsc
 *.ws
 .DS_Store
+tools/catalog-signer/.build/
+*.ed25519-private
+*.ed25519-private.*
+*.private.b64

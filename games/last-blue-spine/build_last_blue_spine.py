@@ -13,7 +13,8 @@ from PIL import Image, ImageDraw
 
 LAB_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(LAB_ROOT / "scripts"))
-from wscvn_sprite_family import build_locked_sprite_family
+from wscvn_text_layout import normalize_project_text
+from wscvn_sprite_family import build_locked_sprite_family, derive_human_blink
 
 
 GAME_ROOT = Path(__file__).resolve().parent
@@ -180,7 +181,22 @@ def crop_characters() -> dict[str, Path]:
         ]
         crop_box = alpha_bbox(keyed[0])
         prepared = [fit_sprite(cell, crop_box) for cell in keyed]
-        family = build_locked_sprite_family(*prepared)
+        # ImageGen supplies one locked pose master. Talking copies only the
+        # mouth patch; blinking is derived from neutral so the face cannot jump.
+        family = build_locked_sprite_family(
+            prepared[0],
+            prepared[1],
+            prepared[0],
+            blink_regions=(),
+        )
+        blink_specs = {
+            "aya": (((35, 38, 44, 47), (54, 38, 63, 47)), ((48, 49), (48, 49))),
+            "ren": (((38, 30, 48, 39), (56, 29, 66, 38)), ((50, 42), (50, 42))),
+        }
+        eye_regions, skin_points = blink_specs[name]
+        family["blink"] = derive_human_blink(
+            family["neutral"], eye_regions=eye_regions, skin_points=skin_points
+        )
         for frame in frames:
             final = family[frame]
             path = CHAR_ROOT / f"{name}_{frame}.png"
@@ -349,7 +365,7 @@ def make_track() -> dict[str, Any]:
     return {"id": "track_blue_spine", "name": "Blue Spine Chime", "bpm": 110, "v": 1, "channels": [ch1, ch2, ch3, ch4]}
 
 
-def make_nodes() -> list[dict[str, Any]]:
+def make_nodes_legacy() -> list[dict[str, Any]]:
     title = node_base("title", "title", "Title Screen")
     title.update(
         {
@@ -529,6 +545,101 @@ def make_nodes() -> list[dict[str, Any]]:
     ]
 
 
+def make_nodes() -> list[dict[str, Any]]:
+    world = {
+        "bg_shelf_room": "The market shelves rise around them, crowded with blue spines, handwritten prices, and soft dust.",
+        "bg_test_counter": "The test counter smells of warm batteries while its old mono screen waits for a small miracle.",
+        "bg_station_swap": "Afternoon light crosses the station table, and each arriving train rattles the loose plastic cases.",
+    }
+    cadence = [
+        "The bright swap-day tune returns to its opening four notes, turning caution into a pleasant rhythm.",
+        "Aya checks the list again, not because she forgot, but because anticipation enjoys a tiny ceremony.",
+        "Ren leaves both hands visible near the table; good trades begin before anyone names a price.",
+        "Around them, collectors compare scratches, stories, and impossible memories of old bargains.",
+        "A case snaps shut nearby, crisp as punctuation at the end of somebody else's successful hunt.",
+    ]
+    patience = [
+        "They have learned that a complete shelf means little if completing it makes the afternoon smaller.",
+        "Every clue deserves time to be wrong before either of them turns it into a convenient legend.",
+        "The blue row matters because people carried it here, one bus ride and careful sleeve at a time.",
+        "Neither collector wants perfection badly enough to erase the hands that kept the game alive.",
+        "The next decision will change the cart's future, so they practice saying their reasons aloud.",
+        "For a moment, the hunt becomes quiet enough for friendship to show through the price talk.",
+        "A tiny title can hold a long journey when somebody bothers to remember where it traveled.",
+    ]
+    beat = 0
+    def paged(*parts: str) -> str:
+        if any(len(x) > 100 for x in parts):
+            raise ValueError(f"dialogue page exceeds 100 characters: {max(parts, key=len)}")
+        return "{pause}".join(parts)
+    def ls(node_id: str, name: str, speaker: str, parts: tuple[str, str], nxt: str, bg: str,
+           *, flag_ops: list[dict[str, Any]] | None = None, ending: bool = False) -> dict[str, Any]:
+        nonlocal beat
+        text = paged(*parts, world[bg], cadence[beat % 5], patience[beat % 7]); beat += 1
+        pivot = node_id in {"lbs01", "lbs09", "lbs17"} or ending
+        return scene(node_id, name, speaker, text, nxt, bg, pos="left" if speaker == "Aya" else "right",
+                     particles="stars" if bg == "bg_station_swap" else "dust", screen_fx="none" if ending else "scanline",
+                     music_action="change" if pivot else "keep", music_track="track_blue_spine" if pivot else "",
+                     flag_ops=flag_ops)
+    title = node_base("title", "title", "Title Screen")
+    title.update({"bgImageId":"bg_shelf_room","tbStyle":"none","particles":"dust","screenFx":"scanline",
+                  "next":"lbs01","titleMain":"THE LAST BLUE SPINE","titleSub":"A gentle swap-day story",
+                  "titleMenu":"Begin|Load","musicAction":"change","musicTrack":"track_blue_spine"})
+    beats = [
+        ("lbs01","Shutters Yawn","Ren",("Swap day begins before the shutters finish yawning, and the best tables hide in back.","If the last blue spine is here, it will be under cables, not posing beside the glass."),"bg_shelf_room"),
+        ("lbs02","The Empty Slot","Aya",("I brought the shelf card so we remember the exact gap instead of buying another almost-match.","That empty space has followed us through six markets and one famously terrible online auction."),"bg_shelf_room"),
+        ("lbs03","Why Blue","Ren",("You started this row because the first cart arrived with your grandmother's train tickets inside.","Completing it is not a contest; it is a way of giving those tickets a neighborhood."),"bg_shelf_room"),
+        ("lbs04","Low Tables","Aya",("The expensive stalls display perfect boxes, but the low table has manuals softened by actual hands.","I would rather meet a worn game with a history than a flawless object with a guard."),"bg_shelf_room"),
+        ("lbs05","Three Candidates","Ren",("Faded loose cart, near-mint box, and manual pouch with one blue corner showing.","All three could fill the slot, but only one may carry the story we came to honor."),"bg_shelf_room"),
+        ("lbs06","Pencil Boss","Aya",("The pouch contains boss tips in careful pencil and a note saying trade fairly at the station.","Whoever wrote this expected the manual to travel farther than the person who owned it."),"bg_shelf_room"),
+        ("lbs07","First Test","Ren",("Before we decide what looks rare, we decide what evidence deserves our first attention.","A shell, a box, and a manual can each tell the truth from a different direction."),"bg_test_counter"),
+        ("lbs08","Aya's Rule","Aya",("Let us choose one lead and follow it properly instead of sampling every rumor until it agrees.","The first check will shape the offer we make when the station trader finally arrives."),"bg_test_counter"),
+        ("lbs09","Clean Board","Ren",("Whichever lead we followed, the board is clean and the battery tab was replaced carefully.","A tiny mark near the contacts matches the crescent drawn beside the manual's station note."),"bg_test_counter"),
+        ("lbs10","Next Owner","Aya",("The cart boots to one save named NEXT OWNER and a star map missing its final point.","That is either wonderfully polite game design or a message hidden by a patient collector."),"bg_test_counter"),
+        ("lbs11","Three Stations","Ren",("The star map matches three stations, each with a time scribbled inside the manual cover.","Our seller says an older woman tested the cart here every summer and never sold it."),"bg_test_counter"),
+        ("lbs12","The Summer Table","Aya",("She lent it to new collectors, then asked them to leave one note before returning it.","The worn label is not neglect; it is the visible mileage of a small traveling library."),"bg_shelf_room"),
+        ("lbs13","A Near-Mint Decoy","Ren",("The perfect boxed copy belongs to the same title, donated only to fund today's swap room.","Its owner wants the played cart to find someone who understands why it stayed loose."),"bg_shelf_room"),
+        ("lbs14","Lunch Money","Aya",("The asking price is fair, but paying cash would leave a younger buyer short on batteries.","I can trade my duplicate puzzle cart instead, if we stop treating duplicates as security blankets."),"bg_shelf_room"),
+        ("lbs15","Platform Two","Ren",("The manual's final note points to platform two, where the former keeper waits beside a thermos.","She recognizes the crescent immediately and asks what we noticed before asking what we offer."),"bg_station_swap"),
+        ("lbs16","Mrs. Imai","Aya",("Mrs. Imai says the next owner must add a star without erasing any previous route.","She cares less about our shelf than whether we can make room for someone after us."),"bg_station_swap"),
+        ("lbs17","Her First WonderSwan","Ren",("She bought the cart after missing her train and played until the next service arrived.","Every later note came from another stranded traveler invited to borrow the little blue world."),"bg_station_swap"),
+        ("lbs18","The Final Point","Aya",("The missing star belongs to this station today; the save has been waiting for our decision.","Booting, reading, or trading can each honor the route, but none leaves it unchanged."),"bg_station_swap"),
+        ("lbs19","Gentle Terms","Ren",("Mrs. Imai asks for no premium, only a fair exchange and a written promise to share.","The hunt suddenly feels less like victory than being handed a warm cup on a platform."),"bg_station_swap"),
+        ("lbs20","The Blue Sentence","Aya",("At home, the shelf row finally forms its tiny blue sentence beneath grandmother's tickets.","The last word does not look like an ending; it looks like a place to begin reading."),"bg_shelf_room"),
+        ("lbs21","Fresh Sleeve","Ren",("We fit a soft sleeve without cleaning away the crescent or the honest wear around it.","Preservation means protecting use, not polishing every object until nobody appears to have lived."),"bg_shelf_room"),
+        ("lbs22","One More Rule","Aya",("The star map waits on the test screen while I decide what promise enters the shelf card.","This last move will say whether the collection keeps, remembers, or circulates its luck."),"bg_test_counter"),
+    ]
+    nodes: list[dict[str, Any]]=[title]
+    for i,r in enumerate(beats[:8]):
+        nid,name,sp,parts,bg=r; nodes.append(ls(nid,name,sp,parts,beats[i+1][0] if i<7 else "lbs_choice_one",bg))
+    nodes.append(choice("lbs_choice_one","First Check","What does Aya inspect first?",[
+        {"text":"Faded loose cart","target":"lbs_first_loose","flagOps":[set_flag("first_loose")],"condition":""},
+        {"text":"Near-mint box","target":"lbs_first_box","flagOps":[set_flag("first_box")],"condition":""},
+        {"text":"Manual pouch","target":"lbs_first_manual","flagOps":[set_flag("first_manual")],"condition":""}],"lbs_first_manual"))
+    first=[
+        ("lbs_first_loose","Honest Wear","Aya",("The faded loose cart carries the crescent mark and wear from hundreds of careful insertions.","Choosing use over shine helps Mrs. Imai trust that we understand the traveling route."),"first_loose"),
+        ("lbs_first_box","Perfect Decoy","Ren",("The near-mint box contains a donation note pointing us back toward the played loose copy.","Choosing condition first teaches us that perfection can be evidence without being the destination."),"first_box"),
+        ("lbs_first_manual","Paper Route","Aya",("The manual pouch reveals the station times, pencil bosses, and the crescent ownership mark.","Choosing paper first lets the former keepers speak before the hardware gives us its answer."),"first_manual")]
+    for nid,name,sp,parts,flag in first: nodes.append(ls(nid,name,sp,parts,"lbs09","bg_shelf_room",flag_ops=[set_flag(flag)]))
+    for j,r in enumerate(beats[8:]):
+        nid,name,sp,parts,bg=r; nodes.append(ls(nid,name,sp,parts,beats[8+j+1][0] if j+1<len(beats[8:]) else "lbs_choice_two",bg))
+    nodes.append(choice("lbs_choice_two","Honor the Find","What promise does Aya make?",[
+        {"text":"Boot it now","target":"lbs_boot","flagOps":[set_flag("ending_boot")],"condition":""},
+        {"text":"Read the save","target":"lbs_read","flagOps":[set_flag("ending_read")],"condition":""},
+        {"text":"Offer the trade","target":"lbs_trade","flagOps":[set_flag("ending_trade")],"condition":""}],"lbs_trade"))
+    routes=[
+        ("lbs_boot","Mint Green","Aya",("I boot the cart with Mrs. Imai present, and the final star blooms mint green.","Our first choice supplied the clue; this choice turns it into a shared, audible moment."),"lbs_end_boot"),
+        ("lbs_read","All the Notes","Ren",("We read every save note aloud before adding the station date and Aya's promise.","The shelf receives not only a cart, but the full chain of people who carried it."),"lbs_end_read"),
+        ("lbs_trade","Fair Exchange","Aya",("I trade the duplicate puzzle cart, keeping lunch money and sending another game outward.","The blue spine comes home because the collection learned how to release something first."),"lbs_end_trade")]
+    for nid,name,sp,parts,nxt in routes: nodes.append(ls(nid,name,sp,parts,nxt,"bg_station_swap"))
+    endings=[
+        ("lbs_end_boot","Blue Chime","Ren",("The title chime answers from the completed row, bright enough to reach the next room.","A shelf that can still be played never has to mistake completion for silence.")),
+        ("lbs_end_read","Next Owner","Aya",("The last note says found at summer swap, kept with care, ready for another traveler.","My blue sentence ends with a comma, exactly where Mrs. Imai hoped it would.")),
+        ("lbs_end_trade","Fair Shelf","Ren",("The duplicate finds a delighted owner before our train arrives, balancing the whole afternoon.","Aya fills the final slot without making the world outside her shelf any poorer."))]
+    for nid,name,sp,parts in endings: nodes.append(ls(nid,f"Good End: {name}",sp,parts,"end","bg_station_swap",ending=True))
+    nodes.append(end_node()); return nodes
+
+
 def make_project(backgrounds: dict[str, Path], characters: dict[str, Path]) -> dict[str, Any]:
     created, modified = project_timestamps()
     bg_names = {
@@ -557,12 +668,12 @@ def make_project(backgrounds: dict[str, Path], characters: dict[str, Path]) -> d
         "startNodeId": "title",
         "nodes": make_nodes(),
         "flags": [
-            {"name": "saw_faded", "initial": 0},
-            {"name": "saw_mint", "initial": 0},
-            {"name": "saw_manual", "initial": 0},
-            {"name": "booted_cart", "initial": 0},
-            {"name": "found_save", "initial": 0},
-            {"name": "made_trade", "initial": 0},
+            {"name": "first_loose", "initial": 0},
+            {"name": "first_box", "initial": 0},
+            {"name": "first_manual", "initial": 0},
+            {"name": "ending_boot", "initial": 0},
+            {"name": "ending_read", "initial": 0},
+            {"name": "ending_trade", "initial": 0},
         ],
         "tracks": [make_track()],
         "assets": {
@@ -715,7 +826,7 @@ def main() -> int:
         raise FileNotFoundError("Missing source art: " + ", ".join(missing))
     backgrounds = crop_backgrounds()
     characters = crop_characters()
-    project = make_project(backgrounds, characters)
+    project = normalize_project_text(make_project(backgrounds, characters))
     PROJECT_PATH.write_text(json.dumps(project, indent=2) + "\n", encoding="utf-8")
     make_contact_sheet(backgrounds, characters)
     write_report(project, backgrounds, characters)

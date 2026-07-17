@@ -364,6 +364,7 @@ def main() -> int:
                     status_output=(
                         "!! swansong-story-forge/runtime-local/\n"
                         "!! swansong-story-forge/releases/\n"
+                        "!! swansong-story-forge/assets/signal-before-dawn-slice/runtime-stale/\n"
                         "!! swansong-story-forge/games/sample-game/reports/runtime-stale/\n"
                         "!! swansong-story-forge/games/sample-game/runtime-local/\n"
                         "!! swansong-story-forge/scripts/__pycache__/\n"

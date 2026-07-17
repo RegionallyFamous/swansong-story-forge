@@ -1,0 +1,298 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-17T02:52:13.439038+00:00",
+  "errors": [],
+  "facts": {
+    "slug": "three-coats-of-white",
+    "game_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white",
+    "project": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/projects/three-coats-of-white.wscvn.json",
+      "bytes": 163278,
+      "sha256": "a3b659a62343d6fa79b74cd4f0fede6faa749b11635b784d53ca303e463ffef9"
+    },
+    "project_counts": {
+      "name": "Three Coats of White",
+      "nodes": 44,
+      "flags": 0,
+      "tracks": 4,
+      "backgrounds": 4,
+      "characters": 3,
+      "sfx": 0
+    },
+    "runtime": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/runtime-local",
+    "runtime_sync": {
+      "source": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
+      "runtime": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/runtime-local",
+      "copied": [
+        ".gitignore",
+        "Makefile",
+        "README.md",
+        "music/.gitkeep",
+        "src/font.h",
+        "src/game_types.h",
+        "src/main.c",
+        "third_party/README.md",
+        "tools/analyze_vnds.py",
+        "tools/convert_json.py",
+        "tools/convert_nscripter_proof.py",
+        "tools/convert_vnds_proof.py",
+        "tools/extract_nsa.py",
+        "tools/gen_ambient_sfx.py",
+        "tools/gen_cygnals_menu_fur.py",
+        "tools/saveload_bg.png",
+        "tools/selftest_choice_visuals.py",
+        "tools/wsc_image_prep.py",
+        "wfconfig.toml"
+      ],
+      "skipped": [
+        "build/game/game.elf",
+        "build/game/game_stage1.elf",
+        "build/game/src/game_data.d",
+        "build/game/src/game_data.o",
+        "build/game/src/main.d",
+        "build/game/src/main.o",
+        "build/runtime-feature-smoke/runtime-feature-smoke.elf",
+        "build/runtime-feature-smoke/runtime-feature-smoke_stage1.elf",
+        "build/runtime-feature-smoke/src/game_data.d",
+        "build/runtime-feature-smoke/src/game_data.o",
+        "build/runtime-feature-smoke/src/main.d",
+        "build/runtime-feature-smoke/src/main.o",
+        "build/signal-before-dawn/signal-before-dawn.elf",
+        "build/signal-before-dawn/signal-before-dawn_stage1.elf",
+        "build/signal-before-dawn/src/game_data.d",
+        "build/signal-before-dawn/src/game_data.o",
+        "build/signal-before-dawn/src/main.d",
+        "build/signal-before-dawn/src/main.o",
+        "build/signal-before-dawn-slice/signal-before-dawn-slice.elf",
+        "build/signal-before-dawn-slice/signal-before-dawn-slice_stage1.elf",
+        "build/signal-before-dawn-slice/src/game_data.d",
+        "build/signal-before-dawn-slice/src/game_data.o",
+        "build/signal-before-dawn-slice/src/main.d",
+        "build/signal-before-dawn-slice/src/main.o",
+        "build/soft-click-sunday/soft-click-sunday.elf",
+        "build/soft-click-sunday/soft-click-sunday_stage1.elf",
+        "build/soft-click-sunday/src/game_data.d",
+        "build/soft-click-sunday/src/game_data.o",
+        "build/soft-click-sunday/src/main.d",
+        "build/soft-click-sunday/src/main.o",
+        "game.wsc",
+        "runtime-feature-smoke.wsc",
+        "signal-before-dawn-slice.wsc",
+        "signal-before-dawn.wsc",
+        "soft-click-sunday.wsc",
+        "src/game_data.c",
+        "src/game_data.h"
+      ],
+      "quarantined": [
+        {
+          "path": "three-coats-of-white.wsc",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/runtime-stale/20260717T025207669472Z/three-coats-of-white.wsc",
+          "kind": "file"
+        },
+        {
+          "path": "src/game_data.h",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/runtime-stale/20260717T025207669472Z/src/game_data.h",
+          "kind": "file"
+        },
+        {
+          "path": "src/game_data.c",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/runtime-stale/20260717T025207669472Z/src/game_data.c",
+          "kind": "file"
+        },
+        {
+          "path": "build/three-coats-of-white/three-coats-of-white_stage1.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/runtime-stale/20260717T025207669472Z/build/three-coats-of-white/three-coats-of-white_stage1.elf",
+          "kind": "file"
+        },
+        {
+          "path": "build/three-coats-of-white/three-coats-of-white.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/runtime-stale/20260717T025207669472Z/build/three-coats-of-white/three-coats-of-white.elf",
+          "kind": "file"
+        },
+        {
+          "path": "build/three-coats-of-white/src/main.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/runtime-stale/20260717T025207669472Z/build/three-coats-of-white/src/main.o",
+          "kind": "file"
+        },
+        {
+          "path": "build/three-coats-of-white/src/main.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/runtime-stale/20260717T025207669472Z/build/three-coats-of-white/src/main.d",
+          "kind": "file"
+        },
+        {
+          "path": "build/three-coats-of-white/src/game_data.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/runtime-stale/20260717T025207669472Z/build/three-coats-of-white/src/game_data.o",
+          "kind": "file"
+        },
+        {
+          "path": "build/three-coats-of-white/src/game_data.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/runtime-stale/20260717T025207669472Z/build/three-coats-of-white/src/game_data.d",
+          "kind": "file"
+        }
+      ],
+      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/runtime-stale/20260717T025207669472Z"
+    },
+    "runtime_source": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
+    "asset_builder": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/build_three_coats_of_white.py",
+    "name": "three-coats-of-white",
+    "rom": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/runtime-local/three-coats-of-white.wsc",
+      "bytes": 8388608,
+      "sha256": "1e3458509d8bdd855966b6437c355e058f76fae80c95c910713c904951b07aaa"
+    },
+    "smoke_report": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/emulator-smoke-report.json",
+      "bytes": 1196,
+      "sha256": "bd67cb8dd82d4bfd7c7747416632289359803156f3dd1db9abd595e394134343"
+    },
+    "readiness_report": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/game-readiness-report.json",
+      "bytes": 20056,
+      "sha256": "ce08b27316b62be04de1d1001b6561a22176fff0a67c54ea9922d6b1c3047f45"
+    },
+    "graphics_contract_report": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/graphics-contract-report.json",
+      "bytes": 38300,
+      "sha256": "ec139a1f1e76e4c7d1d3c7ed18c1c3a71f564d63c81d8a890c515c310457c625"
+    },
+    "audit_report": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/game-audit-report.json",
+      "bytes": 3094,
+      "sha256": "af5180d36b5f06bd54117e7e2ba208f68674ff8c9ad01754fd17ab4c16ac8bbc"
+    },
+    "commands": [
+      {
+        "name": "asset-builder",
+        "cmd": [
+          "/opt/homebrew/opt/python@3.14/bin/python3.14",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/build_three_coats_of_white.py"
+        ],
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white",
+        "returncode": 0,
+        "output_tail": "Wrote project: /Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/projects/three-coats-of-white.wscvn.json\nWrote contact sheet: /Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/assets/contact_sheet.png\nWrote QA report: /Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/three-coats-of-white-qa-report.json"
+      },
+      {
+        "name": "review-sheets",
+        "cmd": [
+          "/opt/homebrew/opt/python@3.14/bin/python3.14",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/make_wscvn_game_review_sheets.py",
+          "three-coats-of-white",
+          "--project",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/projects/three-coats-of-white.wscvn.json",
+          "--asset-root",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/assets",
+          "--report",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/review-sheets-report.json",
+          "--font",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/src/font.h"
+        ],
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white",
+        "returncode": 0,
+        "output_tail": "Scene preview sheet: /Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/assets/scene_preview_sheet.png\nStoryboard sheet: /Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/assets/storyboard_sheet.png\nReview sheets report: /Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/review-sheets-report.json"
+      },
+      {
+        "name": "readiness",
+        "cmd": [
+          "/opt/homebrew/opt/python@3.14/bin/python3.14",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py",
+          "three-coats-of-white",
+          "--project",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/projects/three-coats-of-white.wscvn.json",
+          "--asset-root",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/assets",
+          "--report",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/game-readiness-report.json"
+        ],
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white",
+        "returncode": 0,
+        "output_tail": "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:219: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:220: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\n/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:222: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alpha_coverage = sum(1 for pixel in image.getdata() if pixel[3] > 0) / (image.width * image.height)\nGame readiness report: /Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/game-readiness-report.json\n[i] Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.\nTechnical game readiness passed; aesthetic review remains separate"
+      },
+      {
+        "name": "graphics-contract",
+        "cmd": [
+          "/opt/homebrew/opt/python@3.14/bin/python3.14",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_graphics_contract.py",
+          "--asset-root",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/assets",
+          "--project",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/projects/three-coats-of-white.wscvn.json",
+          "--allow-missing-provenance",
+          "--out",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/graphics-contract-report.json"
+        ],
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white",
+        "returncode": 0,
+        "output_tail": "Graphics contract report: /Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/graphics-contract-report.json\nGraphics contract passed"
+      },
+      {
+        "name": "convert",
+        "cmd": [
+          "make",
+          "convert",
+          "JSON=/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/projects/three-coats-of-white.wscvn.json",
+          "PY=/opt/homebrew/opt/python@3.14/bin/python3.14"
+        ],
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/runtime-local",
+        "returncode": 0,
+        "output_tail": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/convert_json.py \"/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/projects/three-coats-of-white.wscvn.json\" src/\n/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/runtime-local/tools/convert_json.py:938: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  indexed = list(q.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Three Coats of White\" \u2014 44 nodes, 0 flags, 4 tracks, 4 backgrounds, 3 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root."
+      },
+      {
+        "name": "clean",
+        "cmd": [
+          "make",
+          "clean",
+          "NAME=three-coats-of-white"
+        ],
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/runtime-local",
+        "returncode": 0,
+        "output_tail": "rm -rf build/three-coats-of-white three-coats-of-white.wsc"
+      },
+      {
+        "name": "build",
+        "cmd": [
+          "make",
+          "NAME=three-coats-of-white"
+        ],
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/runtime-local",
+        "returncode": 0,
+        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/three-coats-of-white/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/three-coats-of-white/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/three-coats-of-white/three-coats-of-white_stage1.elf build/three-coats-of-white/src/main.o build/three-coats-of-white/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o three-coats-of-white.wsc --output-elf build/three-coats-of-white/three-coats-of-white.elf build/three-coats-of-white/three-coats-of-white_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 16 21:52 three-coats-of-white.wsc"
+      },
+      {
+        "name": "smoke",
+        "cmd": [
+          "/opt/homebrew/opt/python@3.14/bin/python3.14",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/smoke_wscvn_rom.py",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/runtime-local/three-coats-of-white.wsc",
+          "--report",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/emulator-smoke-report.json"
+        ],
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white",
+        "returncode": 0,
+        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x1630\nVisual verification not performed; no emulator screenshot proof was bound"
+      },
+      {
+        "name": "audit",
+        "cmd": [
+          "/opt/homebrew/opt/python@3.14/bin/python3.14",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py",
+          "three-coats-of-white",
+          "--project",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/projects/three-coats-of-white.wscvn.json",
+          "--runtime",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/runtime-local",
+          "--build-report",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/build-report.json",
+          "--smoke-report",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/emulator-smoke-report.json",
+          "--readiness-report",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/game-readiness-report.json",
+          "--report",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/game-audit-report.json"
+        ],
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white",
+        "returncode": 0,
+        "output_tail": "Game audit report: /Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/game-audit-report.json\nGame audit passed"
+      }
+    ]
+  }
+}

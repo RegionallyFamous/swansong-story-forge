@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-17T02:54:01.315718+00:00",
+  "errors": [],
+  "release_id": "20260717T025400Z-a893ca3e352a",
+  "release_dir": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/releases/20260717T025400Z-a893ca3e352a",
+  "zip": {
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/releases/20260717T025400Z-a893ca3e352a.zip",
+    "bytes": 12330211,
+    "sha256": "d3939c0558f12df11f54cebd7fabef875e1168cc906610fd644a0bfeaea310bd"
+  },
+  "manifest": {
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/releases/20260717T025400Z-a893ca3e352a/manifest.json",
+    "sha256": "01b73d596df6dc1df4ae17af5cb70a6263ef627fb354b29e12b4ddf84a29ecde",
+    "files": 44
+  },
+  "rom_sha256": "a893ca3e352ac6c2ae9114bdd1c06dead9af02bfc47ff458155391b478a22f56",
+  "audit": {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py",
+      "zgok-wraps-a-present",
+      "--no-write"
+    ],
+    "returncode": 0,
+    "output": "Game audit check: /Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/reports/game-audit-report.json\nGame audit passed"
+  }
+}

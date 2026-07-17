@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-15T18:13:43.817377+00:00",
+  "generated_at_utc": "2026-07-17T03:29:27.373468+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
@@ -26,7 +26,7 @@
         900,
         1748
       ],
-      "bytes": 109799
+      "bytes": 110332
     },
     "thresholds": {
       "text_cols": 26,
@@ -240,15 +240,15 @@
           "bbox_area": 28
         },
         "blink": {
-          "pixels_changed": 34,
+          "pixels_changed": 36,
           "alpha_changed": 0,
           "bbox": [
             30,
-            44,
+            43,
             47,
-            49
+            50
           ],
-          "bbox_area": 85
+          "bbox_area": 119
         }
       },
       "mira_worried": {
@@ -264,15 +264,15 @@
           "bbox_area": 35
         },
         "blink": {
-          "pixels_changed": 49,
+          "pixels_changed": 52,
           "alpha_changed": 0,
           "bbox": [
             37,
-            46,
+            45,
             64,
             51
           ],
-          "bbox_area": 135
+          "bbox_area": 162
         }
       },
       "lune_radio": {
@@ -288,15 +288,15 @@
           "bbox_area": 35
         },
         "blink": {
-          "pixels_changed": 68,
+          "pixels_changed": 67,
           "alpha_changed": 0,
           "bbox": [
             30,
-            44,
+            43,
             50,
             50
           ],
-          "bbox_area": 120
+          "bbox_area": 140
         }
       },
       "mira_resolved": {
@@ -312,15 +312,15 @@
           "bbox_area": 35
         },
         "blink": {
-          "pixels_changed": 51,
+          "pixels_changed": 53,
           "alpha_changed": 0,
           "bbox": [
             37,
-            46,
+            45,
             64,
             51
           ],
-          "bbox_area": 135
+          "bbox_area": 162
         }
       },
       "lune_alert": {
@@ -336,15 +336,15 @@
           "bbox_area": 45
         },
         "blink": {
-          "pixels_changed": 63,
+          "pixels_changed": 67,
           "alpha_changed": 0,
           "bbox": [
             36,
-            46,
+            45,
             64,
             51
           ],
-          "bbox_area": 140
+          "bbox_area": 168
         }
       },
       "lune_resolved": {
@@ -360,15 +360,15 @@
           "bbox_area": 45
         },
         "blink": {
-          "pixels_changed": 67,
+          "pixels_changed": 68,
           "alpha_changed": 0,
           "bbox": [
             36,
-            46,
+            45,
             64,
             51
           ],
-          "bbox_area": 140
+          "bbox_area": 168
         }
       },
       "lune_warm": {
@@ -384,15 +384,15 @@
           "bbox_area": 45
         },
         "blink": {
-          "pixels_changed": 65,
+          "pixels_changed": 70,
           "alpha_changed": 0,
           "bbox": [
             36,
-            46,
+            45,
             64,
             51
           ],
-          "bbox_area": 140
+          "bbox_area": 168
         }
       },
       "mira_smile": {
@@ -408,15 +408,15 @@
           "bbox_area": 35
         },
         "blink": {
-          "pixels_changed": 51,
+          "pixels_changed": 52,
           "alpha_changed": 0,
           "bbox": [
             37,
-            46,
+            45,
             64,
             51
           ],
-          "bbox_area": 135
+          "bbox_area": 162
         }
       }
     },

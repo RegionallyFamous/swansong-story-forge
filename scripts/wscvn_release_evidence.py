@@ -27,6 +27,8 @@ def current_path_for_member(game_root: Path, member: str) -> Path | None:
         return game_root / rest[0]
     if section == "assets":
         return game_root / "assets" / Path(*rest)
+    if section == "evidence" and len(rest) == 2 and rest[0] == "swansong-playthrough":
+        return game_root / "assets" / "swansong-playthrough" / rest[1]
     if section == "preview" and len(rest) == 1 and rest[0] in {
         "contact_sheet.png",
         "scene_preview_sheet.png",
@@ -54,11 +56,16 @@ def live_packageable_asset_members(game_root: Path) -> set[str]:
 def live_packageable_members(game_root: Path) -> set[str]:
     slug = game_root.name
     members = set(live_packageable_asset_members(game_root))
+    playthrough_root = game_root / "assets" / "swansong-playthrough"
+    if playthrough_root.exists():
+        for path in sorted(item for item in playthrough_root.glob("route-*-*") if item.is_file()):
+            members.add(f"evidence/swansong-playthrough/{path.name}")
     for member, path in (
         ("reports/build-report.json", game_root / "reports" / "build-report.json"),
         ("reports/emulator-smoke-report.json", game_root / "reports" / "emulator-smoke-report.json"),
         ("reports/game-readiness-report.json", game_root / "reports" / "game-readiness-report.json"),
         ("reports/game-audit-report.json", game_root / "reports" / "game-audit-report.json"),
+        ("reports/swansong-playthrough-report.json", game_root / "reports" / "swansong-playthrough-report.json"),
         (f"reports/{slug}-qa-report.json", game_root / "reports" / f"{slug}-qa-report.json"),
         ("reports/release-summary.md", game_root / "reports" / "release-summary.md"),
         ("docs/README.md", game_root / "README.md"),

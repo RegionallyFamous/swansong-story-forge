@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ASSET_ROOT = ROOT / "assets" / "signal-before-dawn-slice"
 REPORT = ASSET_ROOT / "source-tree-report.json"
 
-SKIP_PARTS = {"assets", "runtime-local", "releases", "games", "__pycache__"}
+SKIP_PARTS = {"assets", "runtime-local", "releases", "games", "__pycache__", ".build"}
 TEXT_SUFFIXES = {".json", ".md", ".py", ".toml"}
 TEXT_NAMES = {".gitignore"}
 REQUIRED_GITIGNORE_LINES = {
@@ -23,6 +23,7 @@ REQUIRED_GITIGNORE_LINES = {
     "games/*/releases/",
     "games/*/runtime-local/",
     "games/*/reports/runtime-stale/",
+    "assets/signal-before-dawn-slice/runtime-stale/",
     "games/*/reports/latest-build.log",
     "games/*/assets/latest-build.log",
     "assets/signal-before-dawn-slice/latest-build.log",
@@ -175,8 +176,8 @@ EXPECTED_REPORTS = [
     "graphics-contract-guard-report.json",
     "graphics-contract-report.json",
     "guard-selftest-report.json",
-    "story-forge-doctor-build-games-report.json",
     "story-forge-doctor-report.json",
+    "swansong-playthrough-report.json",
     "light-novel-readiness-guard-report.json",
     "light-novel-readiness-report.json",
     "polish-report.json",
@@ -248,9 +249,11 @@ EXPECTED_SCRIPT_FILES = [
     "scripts/package_wscvn_game.py",
     "scripts/package_signal_before_dawn_slice.py",
     "scripts/playtest_signal_before_dawn_routes.py",
+    "scripts/playtest_wscvn_swansong.py",
     "scripts/repro_signal_before_dawn_slice.py",
     "scripts/review_signal_before_dawn_visuals.py",
     "scripts/render_wscvn_music_preview.py",
+    "scripts/refresh_signal_before_dawn_hardware_test.py",
     "scripts/selftest_signal_before_dawn_audit_guards.py",
     "scripts/selftest_signal_before_dawn_guards.py",
     "scripts/selftest_signal_ship_gate.py",
@@ -282,6 +285,7 @@ EXPECTED_SCRIPT_FILES = [
     "scripts/verify_release_signal_before_dawn_slice.py",
     "scripts/verify_wscvn_game_release.py",
     "scripts/wscvn_release_evidence.py",
+    "scripts/wscvn_route_plans.py",
     "scripts/wscvn_sprite_family.py",
 ]
 EXPECTED_AUDIO_FILES = [
@@ -334,7 +338,10 @@ EXPECTED_UNTRACKED_FILES = (
     | {"runtime-patches/visual-novel-creator-story-forge-runtime.patch"}
 )
 IGNORED_GENERATED_PATHS = {
+    ".DS_Store",
     "assets/signal-before-dawn-slice/latest-build.log",
+    "assets/signal-before-dawn-slice/runtime-stale/",
+    "games/*/.DS_Store",
     "games/*/assets/latest-build.log",
     "games/*/reports/latest-build.log",
     "games/*/reports/runtime-stale/",
@@ -342,6 +349,7 @@ IGNORED_GENERATED_PATHS = {
     "games/*/runtime-local/",
     "releases/",
     "runtime-local/",
+    "tools/catalog-signer/.build/",
     "**/__pycache__/",
 }
 GENERATED_JUNK_SUFFIXES = {".pyc", ".pyo", ".tmp", ".temp", ".log", ".o", ".elf", ".wsc"}
@@ -446,6 +454,23 @@ def is_allowed_pycache_rmtree(path: Path, call: ast.Call, function_stack: list[s
     return 'for cache_dir in ROOT.rglob("__pycache__"):' in text
 
 
+def is_allowed_catalog_atomic_temp_unlink(
+    path: Path,
+    call: ast.Call,
+    function_stack: list[str],
+    text: str,
+) -> bool:
+    if rel(path) != "scripts/build_public_catalog.py":
+        return False
+    if function_stack[-1:] != ["write_catalog"]:
+        return False
+    if dotted_call_name(call.func) != "temporary.unlink":
+        return False
+    if call.args or call.keywords:
+        return False
+    return 'temporary = output.with_name(f".{output.name}.{os.getpid()}.tmp")' in text
+
+
 class DeleteCallVisitor(ast.NodeVisitor):
     def __init__(self, path: Path, text: str, errors: list[str]) -> None:
         self.path = path
@@ -467,7 +492,14 @@ class DeleteCallVisitor(ast.NodeVisitor):
         call_name = dotted_call_name(node.func)
         attr_name = node.func.attr if isinstance(node.func, ast.Attribute) else ""
         risky = call_name in DELETE_FUNC_NAMES or attr_name in DELETE_ATTR_NAMES
-        if risky and not is_allowed_pycache_rmtree(self.path, node, self.function_stack, self.text):
+        allowed = is_allowed_pycache_rmtree(self.path, node, self.function_stack, self.text)
+        allowed = allowed or is_allowed_catalog_atomic_temp_unlink(
+            self.path,
+            node,
+            self.function_stack,
+            self.text,
+        )
+        if risky and not allowed:
             self.errors.append(f"{rel(self.path)}:{node.lineno} uses a risky delete operation: {call_name}")
         self.generic_visit(node)
 
@@ -790,7 +822,10 @@ def main() -> int:
             "expected_visual_assets": check_expected_assets(errors),
             "expected_public_release_files": check_expected_public_release_files(errors),
             "git_pollution": check_git_pollution(errors, warnings),
-            "delete_policy": "Only __pycache__ cleanup is allowed; generated images are preserved.",
+            "delete_policy": (
+                "Only __pycache__ cleanup and the catalog writer's exact atomic temporary-file "
+                "cleanup are allowed; generated images are preserved."
+            ),
         },
     }
     payload["ok"] = not errors

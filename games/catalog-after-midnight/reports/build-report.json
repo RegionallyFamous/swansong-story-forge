@@ -1,19 +1,19 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-15T18:15:13.602959+00:00",
+  "generated_at_utc": "2026-07-17T02:43:23.541732+00:00",
   "errors": [],
   "facts": {
     "slug": "catalog-after-midnight",
     "game_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight",
     "project": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json",
-      "bytes": 65380,
-      "sha256": "ec49ab473b663b9f193394d551fb6776df924f7dd88c57a53b75ade1d5275039"
+      "bytes": 105266,
+      "sha256": "7f5ebccfbfcc413e61bf2b5d82c55b9e1195256c7be9b56f6dadbdc3f00bf342"
     },
     "project_counts": {
       "name": "Catalog After Midnight",
-      "nodes": 26,
-      "flags": 9,
+      "nodes": 47,
+      "flags": 6,
       "tracks": 1,
       "backgrounds": 3,
       "characters": 6,
@@ -45,6 +45,18 @@
         "wfconfig.toml"
       ],
       "skipped": [
+        "build/game/game.elf",
+        "build/game/game_stage1.elf",
+        "build/game/src/game_data.d",
+        "build/game/src/game_data.o",
+        "build/game/src/main.d",
+        "build/game/src/main.o",
+        "build/runtime-feature-smoke/runtime-feature-smoke.elf",
+        "build/runtime-feature-smoke/runtime-feature-smoke_stage1.elf",
+        "build/runtime-feature-smoke/src/game_data.d",
+        "build/runtime-feature-smoke/src/game_data.o",
+        "build/runtime-feature-smoke/src/main.d",
+        "build/runtime-feature-smoke/src/main.o",
         "build/signal-before-dawn/signal-before-dawn.elf",
         "build/signal-before-dawn/signal-before-dawn_stage1.elf",
         "build/signal-before-dawn/src/game_data.d",
@@ -63,6 +75,8 @@
         "build/soft-click-sunday/src/game_data.o",
         "build/soft-click-sunday/src/main.d",
         "build/soft-click-sunday/src/main.o",
+        "game.wsc",
+        "runtime-feature-smoke.wsc",
         "signal-before-dawn-slice.wsc",
         "signal-before-dawn.wsc",
         "soft-click-sunday.wsc",
@@ -72,51 +86,51 @@
       "quarantined": [
         {
           "path": "src/game_data.h",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260715T181507915147Z/src/game_data.h",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260717T024317665025Z/src/game_data.h",
           "kind": "file"
         },
         {
           "path": "src/game_data.c",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260715T181507915147Z/src/game_data.c",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260717T024317665025Z/src/game_data.c",
           "kind": "file"
         },
         {
           "path": "catalog-after-midnight.wsc",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260715T181507915147Z/catalog-after-midnight.wsc",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260717T024317665025Z/catalog-after-midnight.wsc",
           "kind": "file"
         },
         {
           "path": "build/catalog-after-midnight/src/main.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260715T181507915147Z/build/catalog-after-midnight/src/main.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260717T024317665025Z/build/catalog-after-midnight/src/main.o",
           "kind": "file"
         },
         {
           "path": "build/catalog-after-midnight/src/main.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260715T181507915147Z/build/catalog-after-midnight/src/main.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260717T024317665025Z/build/catalog-after-midnight/src/main.d",
           "kind": "file"
         },
         {
           "path": "build/catalog-after-midnight/src/game_data.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260715T181507915147Z/build/catalog-after-midnight/src/game_data.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260717T024317665025Z/build/catalog-after-midnight/src/game_data.o",
           "kind": "file"
         },
         {
           "path": "build/catalog-after-midnight/src/game_data.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260715T181507915147Z/build/catalog-after-midnight/src/game_data.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260717T024317665025Z/build/catalog-after-midnight/src/game_data.d",
           "kind": "file"
         },
         {
           "path": "build/catalog-after-midnight/catalog-after-midnight_stage1.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260715T181507915147Z/build/catalog-after-midnight/catalog-after-midnight_stage1.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260717T024317665025Z/build/catalog-after-midnight/catalog-after-midnight_stage1.elf",
           "kind": "file"
         },
         {
           "path": "build/catalog-after-midnight/catalog-after-midnight.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260715T181507915147Z/build/catalog-after-midnight/catalog-after-midnight.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260717T024317665025Z/build/catalog-after-midnight/catalog-after-midnight.elf",
           "kind": "file"
         }
       ],
-      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260715T181507915147Z"
+      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260717T024317665025Z"
     },
     "runtime_source": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
     "asset_builder": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/build_catalog_after_midnight.py",
@@ -124,27 +138,27 @@
     "rom": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
       "bytes": 8388608,
-      "sha256": "1a31b5c9435543c0d99d4c2c2c55170925285937e441ff537f507b31f2d74d37"
+      "sha256": "1cb337e3e18357dbaa250a05b6deda7a869830975ec3aadd2d64608c0f636e92"
     },
     "smoke_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/emulator-smoke-report.json",
       "bytes": 1200,
-      "sha256": "0afcb38be74f14426e2a65c0de2def80acb51180301cba5f3778b5e48c070e09"
+      "sha256": "9e31638c5cc7a1161ec9152d5bb79cd64fcf2ca0ed50a926689f33352d95140f"
     },
     "readiness_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/game-readiness-report.json",
-      "bytes": 18998,
-      "sha256": "d089774f44329c178a4bd7001c7f3c82aa210c21980a0f30e9487df342b9185f"
+      "bytes": 22788,
+      "sha256": "057160a36a63b0dcf3e39d8b05e11f1be3db31532ea4408a46ee2af5cc0d41a0"
     },
     "graphics_contract_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/graphics-contract-report.json",
-      "bytes": 32851,
-      "sha256": "7ebc6909d05f626c65531ad17b81675e32fa757ae5bd480938f13f06c95a322c"
+      "bytes": 47190,
+      "sha256": "2f9685d35a8da43410af78489cf82839363b6367b06e3537aa57f67e30727a64"
     },
     "audit_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/game-audit-report.json",
-      "bytes": 3137,
-      "sha256": "32fe4352a05e2b99f6711cbd52a60af76fca8312097ee541b71cd5f2f93f026b"
+      "bytes": 3138,
+      "sha256": "ff8324e09e3060f4231f7dd183fc50d0e18385ad0d95d8c9c327eb5207cc2f3f"
     },
     "commands": [
       {
@@ -155,7 +169,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight",
         "returncode": 0,
-        "output_tail": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/build_catalog_after_midnight.py:401: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/build_catalog_after_midnight.py:158: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/build_catalog_after_midnight.py:159: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote source art: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/sources/backgrounds_imagegen_source.png\nWrote source art: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/sources/characters_imagegen_source.png\nWrote project: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json\nWrote contact sheet: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/contact_sheet.png\nWrote QA report: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/catalog-after-midnight-qa-report.json"
+        "output_tail": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/build_catalog_after_midnight.py:402: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/build_catalog_after_midnight.py:159: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/build_catalog_after_midnight.py:160: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote source art: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/sources/backgrounds_imagegen_source.png\nWrote source art: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/sources/characters_imagegen_source.png\nWrote project: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json\nWrote contact sheet: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/contact_sheet.png\nWrote QA report: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/catalog-after-midnight-qa-report.json"
       },
       {
         "name": "review-sheets",
@@ -191,7 +205,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight",
         "returncode": 0,
-        "output_tail": "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:206: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:207: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\n/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:209: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alpha_coverage = sum(1 for pixel in image.getdata() if pixel[3] > 0) / (image.width * image.height)\nGame readiness report: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/game-readiness-report.json\n[i] Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.\nTechnical game readiness passed; aesthetic review remains separate"
+        "output_tail": "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:219: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:220: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\n/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:222: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alpha_coverage = sum(1 for pixel in image.getdata() if pixel[3] > 0) / (image.width * image.height)\nGame readiness report: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/game-readiness-report.json\n[i] Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.\nTechnical game readiness passed; aesthetic review remains separate"
       },
       {
         "name": "graphics-contract",
@@ -220,7 +234,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/convert_json.py \"/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json\" src/\n/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/tools/convert_json.py:938: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  indexed = list(q.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Catalog After Midnight\" \u2014 26 nodes, 9 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root."
+        "output_tail": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/convert_json.py \"/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json\" src/\n/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/tools/convert_json.py:938: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  indexed = list(q.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Catalog After Midnight\" \u2014 47 nodes, 6 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root."
       },
       {
         "name": "clean",
@@ -241,7 +255,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/catalog-after-midnight/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/catalog-after-midnight/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/catalog-after-midnight/catalog-after-midnight_stage1.elf build/catalog-after-midnight/src/main.o build/catalog-after-midnight/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o catalog-after-midnight.wsc --output-elf build/catalog-after-midnight/catalog-after-midnight.elf build/catalog-after-midnight/catalog-after-midnight_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 15 13:15 catalog-after-midnight.wsc"
+        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/catalog-after-midnight/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/catalog-after-midnight/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/catalog-after-midnight/catalog-after-midnight_stage1.elf build/catalog-after-midnight/src/main.o build/catalog-after-midnight/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o catalog-after-midnight.wsc --output-elf build/catalog-after-midnight/catalog-after-midnight.elf build/catalog-after-midnight/catalog-after-midnight_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 16 21:43 catalog-after-midnight.wsc"
       },
       {
         "name": "smoke",
@@ -254,7 +268,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight",
         "returncode": 0,
-        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x7309\nVisual verification not performed; no emulator screenshot proof was bound"
+        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x3258\nVisual verification not performed; no emulator screenshot proof was bound"
       },
       {
         "name": "audit",

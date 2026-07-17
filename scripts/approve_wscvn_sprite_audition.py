@@ -41,6 +41,7 @@ def expected_tool_provenance() -> dict[str, str]:
     paths = [
         ROOT / "scripts" / "audition_wscvn_sprite_sheet.py",
         ROOT / "scripts" / "make_signal_before_dawn_slice.py",
+        ROOT / "scripts" / "wscvn_sprite_family.py",
     ]
     return {portable_path(path): file_sha256(path) for path in paths}
 
@@ -116,8 +117,18 @@ def covered_output_records(paths: list[str]) -> list[dict[str, str]]:
             rel_parts = path.resolve().relative_to(ROOT).parts
         except ValueError:
             raise SystemExit(f"Covered output must live under the Story Forge root: {path}") from None
-        if len(rel_parts) < 4 or rel_parts[0] != "assets" or rel_parts[-2] != "characters":
-            raise SystemExit(f"Covered output must be a generated character PNG under assets/.../characters/: {path}")
+        is_root_asset = len(rel_parts) >= 4 and rel_parts[0] == "assets" and rel_parts[-2] == "characters"
+        is_game_asset = (
+            len(rel_parts) >= 5
+            and rel_parts[0] == "games"
+            and rel_parts[2] == "assets"
+            and rel_parts[-2] == "characters"
+        )
+        if not (is_root_asset or is_game_asset):
+            raise SystemExit(
+                f"Covered output must be a generated character PNG under assets/.../characters/ "
+                f"or games/<slug>/assets/characters/: {path}"
+            )
         if record_path in seen:
             raise SystemExit(f"Covered output was listed more than once: {record_path}")
         seen.add(record_path)
@@ -161,6 +172,7 @@ def approval_payload(args: argparse.Namespace) -> dict[str, Any]:
         "notes": args.notes,
         "character": report.get("character"),
         "sheet_kind": report.get("sheet_kind"),
+        "runtime_ready": bool(report.get("runtime_ready")),
         "labels": report.get("labels") or [],
         "tool_provenance": tool_rows,
         "quality": {

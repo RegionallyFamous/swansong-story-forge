@@ -2,20 +2,21 @@
 
 - Slug: `soft-click-sunday`
 - ROM: `soft-click-sunday.wsc`
-- ROM SHA-256: `f249ea33762f178a3bbca59b0fe302ffed23f96afd505473058fb13baaa3f7d3`
+- ROM SHA-256: `601cc1fcb52a88eb8cf6e1209cd316e83684c1577dbc375b807e63ba95d982ed`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0xa8be` / `0xa8be`
+- Recorded/real checksum: `0xf81e` / `0xf81e`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
+- SwanSong compiled-route playthrough: pass (18 routes; app 0.2.0 build 3)
 
 ## Content
 
-- Nodes: 22 (16 scenes)
+- Nodes: 74 (68 scenes)
 - Speakers: Mina, Niko
-- Route endings: end_archive, end_caretaker, end_next_rain, end_shelf_song
+- Route endings: end_archive__beat4, end_caretaker__beat4, end_next_rain__beat4, end_shelf_song__beat4
 - Unselectable choice targets: none
-- Route states explored: 69
-- Max dialogue block: 48 characters
+- Route states explored: 327
+- Max dialogue block: 99 characters
 
 ## Visuals
 
@@ -28,11 +29,12 @@
 ## Visual Evidence
 
 - Contact sheet: `contact_sheet.png` (712x486)
-- Contact sheet SHA-256: `7674fc70e2872e86c0a7520b2ed107211bf265278aff3a94f74820fadf3e3d05`
-- Scene preview sheet: `scene_preview_sheet.png` (712x1200)
-- Scene preview sheet SHA-256: `75b4ef0cd5c262cc3367a8f28ce3d8f1d333b05262918e67b259b9ee03996e14`
-- Storyboard sheet: `storyboard_sheet.png` (488x488)
-- Storyboard sheet SHA-256: `6d5f8db304885d4bffc060a98ae8cc3b56ac4e162e3b2c8fe9790f9d65ad916c`
+- Contact sheet SHA-256: `a9112973e8dd772ca414c6f785a31d79c52722c26facde78d7dd056704bf0b91`
+- Scene preview sheet: `scene_preview_sheet.png` (712x4090)
+- Scene preview sheet SHA-256: `841c536697aa90c6bdc302cd4a2b6fcbc68821b5b8a145ab01818cc254ab3353`
+- Storyboard sheet: `storyboard_sheet.png` (488x1736)
+- Storyboard sheet SHA-256: `33e8e47cec7ffcec4aee2ddd65f3209789bc11da3c13a6aa662c239ddd1d3fd1`
+- SwanSong ending captures: route-1-ending.png, route-2-ending.png, route-3-ending.png, route-4-ending.png, route-5-ending.png, route-6-ending.png, route-7-ending.png, route-8-ending.png, route-9-ending.png, route-10-ending.png, route-11-ending.png, route-12-ending.png, route-13-ending.png, route-14-ending.png, route-15-ending.png, route-16-ending.png, route-17-ending.png, route-18-ending.png
 - Source PNGs: 2 (background 1, character 1)
 
 ## Gates
@@ -41,3 +43,4 @@
 - Boot/checksum smoke report: pass
 - Readiness report: pass
 - Game audit before packaging: pass
+- SwanSong route playthrough: pass

@@ -13,7 +13,8 @@ from PIL import Image, ImageDraw
 
 LAB_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(LAB_ROOT / "scripts"))
-from wscvn_sprite_family import build_locked_sprite_family
+from wscvn_text_layout import normalize_project_text
+from wscvn_sprite_family import build_locked_sprite_family, derive_human_blink
 
 
 GAME_ROOT = Path(__file__).resolve().parent
@@ -180,7 +181,22 @@ def crop_characters() -> dict[str, Path]:
         ]
         crop_box = alpha_bbox(keyed[0])
         prepared = [fit_sprite(cell, crop_box) for cell in keyed]
-        family = build_locked_sprite_family(*prepared)
+        # ImageGen supplies one locked pose master. Talking copies only the
+        # mouth patch; blinking is derived from neutral so the face cannot jump.
+        family = build_locked_sprite_family(
+            prepared[0],
+            prepared[1],
+            prepared[0],
+            blink_regions=(),
+        )
+        blink_specs = {
+            "mina": (((27, 32, 39, 42), (50, 31, 62, 42)), ((46, 47), (46, 47))),
+            "ren": (((34, 33, 45, 44), (56, 33, 67, 44)), ((50, 49), (50, 49))),
+        }
+        eye_regions, skin_points = blink_specs[name]
+        family["blink"] = derive_human_blink(
+            family["neutral"], eye_regions=eye_regions, skin_points=skin_points
+        )
         for frame in frames:
             final = family[frame]
             path = CHAR_ROOT / f"{name}_{frame}.png"
@@ -349,7 +365,7 @@ def make_track() -> dict[str, Any]:
     return {"id": "track_pocket_harbor", "name": "Pocket Harbor", "bpm": 106, "v": 1, "channels": [ch1, ch2, ch3, ch4]}
 
 
-def make_nodes() -> list[dict[str, Any]]:
+def make_nodes_legacy() -> list[dict[str, Any]]:
     title = node_base("title", "title", "Title Screen")
     title.update(
         {
@@ -621,6 +637,69 @@ def make_nodes() -> list[dict[str, Any]]:
     ]
 
 
+def make_nodes() -> list[dict[str, Any]]:
+    """Turn each harbor-market moment into a three-beat character scene."""
+    texture = [
+        "Rain taps the awning in uneven measures while carts under glass glow like harbor lamps.",
+        "The tester's small speaker crackles, clears its throat, and finds the market tune again.",
+        "A bus sighs at the curb, carrying wet umbrellas and three more determined collectors.",
+        "Price stickers curl at their corners, softened by years of fingers lifting them hopefully.",
+        "The clear shell catches Mina's reflection beside Ren's, making the mystery briefly look shared.",
+        "Somebody rings the closing bell once for practice, and every shopper pretends not to hear.",
+        "Warm shop light turns the rain beyond the door into a blue, moving curtain.",
+    ]
+    bond = [
+        "Mina teaches with rules, but Ren notices she always makes exceptions for a generous reason.",
+        "Ren's nervous joke recalls their first market, when asking one price required three rehearsals.",
+        "They disagree about rarity without making the disagreement larger than the person holding it.",
+        "Their old signal returns: two taps on the case means stop dreaming and check the contacts.",
+        "Neither says mentor or student; the growing ease between them makes the labels unnecessary.",
+    ]
+    stakes = [
+        "The clear cart matters less with every clue, while the meaning of Ren's first cart grows.",
+        "A trade can move two collections forward, but only if nobody's attachment becomes invisible.",
+        "The younger buyer nearby turns a private bargain into a test of what this market is for.",
+        "Closing time approaches, forcing Ren to choose care over the pleasant safety of more research.",
+        "Every option costs something real: money, a duplicate, an untouched memory, or extra courage.",
+        "The evening will end with a shelf card, but its honest wording depends on what happens now.",
+    ]
+    phases = [
+        "They begin by separating what the object proves from everything the rumor wants to add.",
+        "The next detail changes the bargain and calls an earlier collector rule back into question.",
+        "They take a quieter beat, letting gratitude and reluctance exist without canceling each other.",
+    ]
+    ending_payoffs = {
+        "end_first_cart": "Ren labels the shelf FIRST CART GLOW and leaves the rare slot open for another rainy hunt.",
+        "end_archive": "Ren files proof, story, and test notes under ARCHIVE SHELF, then adds one empty card.",
+        "end_market_runner": "Mina hands Ren the closing bell; his new card reads MARKET RUNNER - NEXT MONTH.",
+    }
+    pivots = {"market_open", "seller_trade", "last_call", "shelf_home", "end_first_cart", "end_archive", "end_market_runner"}
+    out: list[dict[str, Any]] = []
+    serial = 0
+    for node in make_nodes_legacy():
+        if node.get("type") != "scene": out.append(node); continue
+        old_next = node["next"]; source = [p for p in node.get("dialogue", "").split("{pause}") if p]
+        for slot in range(3):
+            clone = dict(node); clone["id"] = node["id"] if slot == 0 else f"{node['id']}__beat{slot+1}"
+            clone["name"] = node["name"] if slot == 0 else f"{node['name']} - {'Turn' if slot == 1 else 'Quiet Beat'}"
+            clone["next"] = f"{node['id']}__beat{slot+2}" if slot < 2 else old_next
+            anchor = (source[slot] if slot < len(source)
+                      else "The practical question has become personal enough that Ren must answer it honestly.")
+            pages = (anchor, texture[serial % 7], bond[serial % 5], stakes[serial % 6], phases[slot])
+            if old_next == "end" and slot == 2:
+                # The live ending proof captures the settled final page. End
+                # on branch-specific payoff text, not shared cadence prose.
+                pages = (*pages[1:], ending_payoffs[node["id"]])
+            if any(len(page) > 100 for page in pages): raise ValueError(f"long-form page exceeds limit in {clone['id']}")
+            clone["dialogue"] = "{pause}".join(pages)
+            if slot:
+                clone["sceneFlagOps"] = []; clone["musicAction"] = "keep"; clone["musicTrack"] = ""
+            elif node["id"] in pivots:
+                clone["musicAction"] = "change"; clone["musicTrack"] = "track_pocket_harbor"
+            out.append(clone); serial += 1
+    return out
+
+
 def make_project(backgrounds: dict[str, Path], characters: dict[str, Path]) -> dict[str, Any]:
     created, modified = project_timestamps()
     bg_names = {
@@ -810,7 +889,7 @@ def main() -> int:
         raise FileNotFoundError("Missing source art: " + ", ".join(missing))
     backgrounds = crop_backgrounds()
     characters = crop_characters()
-    project = make_project(backgrounds, characters)
+    project = normalize_project_text(make_project(backgrounds, characters))
     PROJECT_PATH.write_text(json.dumps(project, indent=2) + "\n", encoding="utf-8")
     make_contact_sheet(backgrounds, characters)
     write_report(project, backgrounds, characters)

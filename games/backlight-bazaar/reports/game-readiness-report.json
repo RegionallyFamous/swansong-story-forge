@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-15T18:15:00.996471+00:00",
+  "generated_at_utc": "2026-07-17T02:43:17.308518+00:00",
   "readiness_scope": "Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.",
   "errors": [],
   "warnings": [],
@@ -12,6 +12,8 @@
     "thresholds": {
       "min_nodes": 8,
       "min_scene_nodes": 5,
+      "min_route_scene_beats": 25,
+      "min_route_words": 1800,
       "min_staged_scenes": 4,
       "min_backgrounds_used": 1,
       "min_speakers": 1,
@@ -39,21 +41,25 @@
       "max_title_chars": 26,
       "max_title_menu_label_chars": 18,
       "min_talk_face_delta": 1.5,
-      "min_blink_face_delta": 7.0,
+      "min_blink_face_delta": 0.0,
+      "min_blink_changed_pixels": 8,
       "max_family_alpha_delta": 0.16,
       "max_animation_changed_region_share": 0.1,
       "max_animation_global_changed_share": 0.08,
       "max_animation_outside_face_changed_share": 0.01,
+      "max_blink_changed_pixels": 240,
+      "max_blink_changed_bbox_height": 18,
+      "max_blink_outside_eye_band_pixels": 0,
       "max_route_states": 5000
     },
     "project_file": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/projects/backlight-bazaar.wscvn.json",
-      "bytes": 52125,
-      "sha256": "75e0e274f656d459fbe2240883d4c42e43c4400fef67fa92b67967da75a7b0bb"
+      "bytes": 99576,
+      "sha256": "0fc9b3c3018a9aeb3fbc2bc5bf474e2019e633efc032d2b47ca44d548d921c89"
     },
     "project_counts": {
       "name": "Backlight Bazaar",
-      "nodes": 20,
+      "nodes": 44,
       "flags": 6,
       "tracks": 1,
       "backgrounds": 3,
@@ -61,10 +67,10 @@
       "sfx": 0
     },
     "story": {
-      "nodes": 20,
-      "scene_nodes": 16,
-      "staged_scenes": 16,
-      "animated_staged_scenes": 16,
+      "nodes": 44,
+      "scene_nodes": 37,
+      "staged_scenes": 37,
+      "animated_staged_scenes": 37,
       "animated_staged_share": 1.0,
       "speakers": [
         "Mina",
@@ -76,61 +82,163 @@
         "bg_tram_shelf"
       ],
       "ending_scenes": [
-        "rooftop_preserve",
-        "rooftop_new",
-        "rooftop_notes"
+        "bb_end_preserve_contacts",
+        "bb_end_preserve_memory",
+        "bb_end_preserve_paper",
+        "bb_end_begin_contacts",
+        "bb_end_begin_memory",
+        "bb_end_begin_paper",
+        "bb_end_copy_contacts",
+        "bb_end_copy_memory",
+        "bb_end_copy_paper"
       ],
-      "reachable_nodes": 20,
+      "duplicate_ending_capture_groups": [],
+      "reachable_nodes": 44,
       "start_node": "title"
     },
     "routes": {
       "initial_flags": {
-        "clean_contacts": 0,
-        "copied_notes": 0,
-        "found_map": 0,
-        "heard_owner": 0,
-        "preserved_save": 0,
-        "started_new": 0
+        "method_contacts": 0,
+        "method_memory": 0,
+        "method_paper": 0,
+        "save_begin": 0,
+        "save_copy": 0,
+        "save_preserve": 0
       },
-      "states_explored": 48,
+      "states_explored": 76,
       "truncated": false,
-      "route_reachable_nodes": 20,
+      "route_reachable_nodes": 44,
       "route_reachable_ending_scenes": [
-        "rooftop_new",
-        "rooftop_notes",
-        "rooftop_preserve"
+        "bb_end_begin_contacts",
+        "bb_end_begin_memory",
+        "bb_end_begin_paper",
+        "bb_end_copy_contacts",
+        "bb_end_copy_memory",
+        "bb_end_copy_paper",
+        "bb_end_preserve_contacts",
+        "bb_end_preserve_memory",
+        "bb_end_preserve_paper"
       ],
       "route_unreachable_ending_scenes": [],
       "choice_targets": [
-        "ask_owner",
-        "copy_notes",
-        "inspect_contacts",
-        "look_manual",
-        "new_file",
-        "preserve_save"
+        "bb_first_contacts",
+        "bb_first_memory",
+        "bb_first_paper",
+        "bb_save_begin",
+        "bb_save_copy",
+        "bb_save_preserve"
       ],
       "selectable_choice_targets": [
-        "ask_owner",
-        "copy_notes",
-        "inspect_contacts",
-        "look_manual",
-        "new_file",
-        "preserve_save"
+        "bb_first_contacts",
+        "bb_first_memory",
+        "bb_first_paper",
+        "bb_save_begin",
+        "bb_save_copy",
+        "bb_save_preserve"
       ],
       "unselectable_choice_targets": [],
-      "branch_targets_taken": []
+      "branch_targets_taken": [
+        "bb_end_begin_contacts",
+        "bb_end_begin_memory",
+        "bb_end_begin_paper",
+        "bb_end_copy_contacts",
+        "bb_end_copy_memory",
+        "bb_end_copy_paper",
+        "bb_end_preserve_contacts",
+        "bb_end_preserve_memory",
+        "bb_end_preserve_paper"
+      ]
+    },
+    "route_pacing": {
+      "minimum_scene_beats": 25,
+      "minimum_words": 1800,
+      "estimated_reading_wpm": 140,
+      "routes": [
+        {
+          "route_id": "route-1",
+          "label": "Study contacts / Preserve the route",
+          "ending_node": "end",
+          "scene_beats": 25,
+          "words": 1999,
+          "estimated_minutes_at_140_wpm": 14.28
+        },
+        {
+          "route_id": "route-2",
+          "label": "Study contacts / Begin together",
+          "ending_node": "end",
+          "scene_beats": 25,
+          "words": 2002,
+          "estimated_minutes_at_140_wpm": 14.3
+        },
+        {
+          "route_id": "route-3",
+          "label": "Study contacts / Copy the map",
+          "ending_node": "end",
+          "scene_beats": 25,
+          "words": 1994,
+          "estimated_minutes_at_140_wpm": 14.24
+        },
+        {
+          "route_id": "route-4",
+          "label": "Ask the vendor / Preserve the route",
+          "ending_node": "end",
+          "scene_beats": 25,
+          "words": 2000,
+          "estimated_minutes_at_140_wpm": 14.29
+        },
+        {
+          "route_id": "route-5",
+          "label": "Ask the vendor / Begin together",
+          "ending_node": "end",
+          "scene_beats": 25,
+          "words": 2006,
+          "estimated_minutes_at_140_wpm": 14.33
+        },
+        {
+          "route_id": "route-6",
+          "label": "Ask the vendor / Copy the map",
+          "ending_node": "end",
+          "scene_beats": 25,
+          "words": 2000,
+          "estimated_minutes_at_140_wpm": 14.29
+        },
+        {
+          "route_id": "route-7",
+          "label": "Follow the papers / Preserve the route",
+          "ending_node": "end",
+          "scene_beats": 25,
+          "words": 1998,
+          "estimated_minutes_at_140_wpm": 14.27
+        },
+        {
+          "route_id": "route-8",
+          "label": "Follow the papers / Begin together",
+          "ending_node": "end",
+          "scene_beats": 25,
+          "words": 1999,
+          "estimated_minutes_at_140_wpm": 14.28
+        },
+        {
+          "route_id": "route-9",
+          "label": "Follow the papers / Copy the map",
+          "ending_node": "end",
+          "scene_beats": 25,
+          "words": 2006,
+          "estimated_minutes_at_140_wpm": 14.33
+        }
+      ]
     },
     "text": {
-      "blocks": 34,
-      "max_pause_block_chars": 43,
+      "blocks": 224,
+      "max_pause_block_chars": 87,
       "choice_labels": 6,
-      "max_choice_label_chars": 14,
-      "max_choice_prompt_chars": 23,
-      "max_dialogue_page_lines": 2,
-      "max_dialogue_word_chars": 11,
+      "max_choice_label_chars": 18,
+      "max_choice_prompt_chars": 25,
+      "max_dialogue_page_lines": 4,
+      "max_dialogue_word_chars": 12,
       "title_nodes": 1,
       "title_menu_items": 2,
-      "max_title_chars": 21,
+      "max_title_chars": 23,
       "max_title_menu_label_chars": 5,
       "text_issue_count": 0,
       "supported_char_range": [
@@ -192,7 +300,7 @@
       {
         "id": "char_mina_blink",
         "orig_name": "mina_blink.png",
-        "embedded_sha256": "e59ab3b830464da47f9e4c5afcbc455fb5e91c8458e157e758cd0ff9fe85d990",
+        "embedded_sha256": "7d8db07c9d9a4c0f535ccb6b057caab506710b929ede457f542bb02a65b1d743",
         "size": [
           96,
           128
@@ -203,7 +311,7 @@
         "rgb444_snapped": true,
         "alpha_coverage": 0.5884,
         "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/assets/characters/mina_blink.png",
-        "local_sha256": "e59ab3b830464da47f9e4c5afcbc455fb5e91c8458e157e758cd0ff9fe85d990"
+        "local_sha256": "7d8db07c9d9a4c0f535ccb6b057caab506710b929ede457f542bb02a65b1d743"
       },
       {
         "id": "char_mina_neutral",
@@ -240,7 +348,7 @@
       {
         "id": "char_ren_blink",
         "orig_name": "ren_blink.png",
-        "embedded_sha256": "bf2924da9b5739519f4b0e2419bdc70377e1bee08823ce5fe5574cf7cb9cb88a",
+        "embedded_sha256": "316a75dca97318b3eb944b4e2c2590c01de024bb0f06024d675b6a61512493ec",
         "size": [
           96,
           128
@@ -251,7 +359,7 @@
         "rgb444_snapped": true,
         "alpha_coverage": 0.5754,
         "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/assets/characters/ren_blink.png",
-        "local_sha256": "bf2924da9b5739519f4b0e2419bdc70377e1bee08823ce5fe5574cf7cb9cb88a"
+        "local_sha256": "316a75dca97318b3eb944b4e2c2590c01de024bb0f06024d675b6a61512493ec"
       },
       {
         "id": "char_ren_neutral",
@@ -331,14 +439,20 @@
         72,
         76
       ],
-      "animated_nodes_checked": 16,
+      "blink_eye_band": [
+        24,
+        20,
+        72,
+        58
+      ],
+      "animated_nodes_checked": 37,
       "families": [
         {
           "neutral": "char_mina_neutral",
           "talk": "char_mina_talk",
           "blink": "char_mina_blink",
           "talk_face_delta": 9.244,
-          "blink_face_delta": 12.406,
+          "blink_face_delta": 8.616,
           "talk_alpha_delta": 0.0,
           "blink_alpha_delta": 0.0,
           "talk_animation_change": {
@@ -367,29 +481,30 @@
               96,
               128
             ],
-            "changed_pixels": 288,
+            "changed_pixels": 186,
             "changed_bbox": [
-              28,
-              38,
-              68,
+              30,
+              39,
+              66,
               49
             ],
-            "changed_bbox_area": 440,
-            "changed_region_share": 0.035807,
-            "global_changed_share": 0.023438,
-            "face_changed_pixels": 288,
-            "face_changed_share": 0.136364,
+            "changed_bbox_area": 360,
+            "changed_region_share": 0.029297,
+            "global_changed_share": 0.015137,
+            "face_changed_pixels": 186,
+            "face_changed_share": 0.088068,
             "outside_face_pixels": 10176,
             "outside_face_changed_pixels": 0,
             "outside_face_changed_share": 0.0
-          }
+          },
+          "blink_outside_eye_band_changed_pixels": 0
         },
         {
           "neutral": "char_ren_neutral",
           "talk": "char_ren_talk",
           "blink": "char_ren_blink",
           "talk_face_delta": 9.244,
-          "blink_face_delta": 12.406,
+          "blink_face_delta": 9.23,
           "talk_alpha_delta": 0.0,
           "blink_alpha_delta": 0.0,
           "talk_animation_change": {
@@ -418,28 +533,30 @@
               96,
               128
             ],
-            "changed_pixels": 288,
+            "changed_pixels": 194,
             "changed_bbox": [
-              28,
-              38,
-              68,
+              30,
+              39,
+              66,
               49
             ],
-            "changed_bbox_area": 440,
-            "changed_region_share": 0.035807,
-            "global_changed_share": 0.023438,
-            "face_changed_pixels": 288,
-            "face_changed_share": 0.136364,
+            "changed_bbox_area": 360,
+            "changed_region_share": 0.029297,
+            "global_changed_share": 0.015788,
+            "face_changed_pixels": 194,
+            "face_changed_share": 0.091856,
             "outside_face_pixels": 10176,
             "outside_face_changed_pixels": 0,
             "outside_face_changed_share": 0.0
-          }
+          },
+          "blink_outside_eye_band_changed_pixels": 0
         }
       ]
     },
     "sources": {
       "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/assets/sources",
       "count": 2,
+      "packaged_file_count": 2,
       "background_source_count": 1,
       "character_source_count": 1,
       "files": [
@@ -474,8 +591,8 @@
     "contact_sheet": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/assets/contact_sheet.png",
       "exists": true,
-      "bytes": 13933,
-      "sha256": "e551094ca9b412e867e79ebd24eccb176959f5d3c5de704b93757ed38706a66e",
+      "bytes": 14090,
+      "sha256": "6ffb21c4e5d9fc0fad83fd2eb8177558804b6ca8c2d04d3653a6ed4a6f92ba69",
       "size": [
         712,
         486
@@ -486,34 +603,34 @@
       "scene_preview_sheet": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/assets/scene_preview_sheet.png",
         "exists": true,
-        "bytes": 51799,
-        "sha256": "87f4cdaf456ac0d0600f54b09c0dfc9f1760650cbd57b4d82a070716d264ff11",
+        "bytes": 122728,
+        "sha256": "2a083fcadc37978df1682046a32c920d3384d8cda13f5a8c6e733e2502b19dc3",
         "size": [
           712,
-          1200
+          2390
         ],
         "mode": "RGB",
-        "unique_colors": 253,
-        "luma_stddev": 47.198
+        "unique_colors": 265,
+        "luma_stddev": 55.607
       },
       "storyboard_sheet": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/assets/storyboard_sheet.png",
         "exists": true,
-        "bytes": 25864,
-        "sha256": "1471dfab7adaac6c5034854d8400e5475bb117455cff681d54fbbbaaebcb7747",
+        "bytes": 58001,
+        "sha256": "eae316098e4d52cc7cd63b28069d6b78a8a0118e28b8322c85017b4f01e396b5",
         "size": [
           488,
-          488
+          968
         ],
         "mode": "RGB",
-        "unique_colors": 250,
-        "luma_stddev": 45.665
+        "unique_colors": 265,
+        "luma_stddev": 52.648
       },
       "report": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/review-sheets-report.json",
         "exists": true,
-        "bytes": 11666,
-        "sha256": "4454fac6923a478c69d607c1d79a64b29f87558d824d1244738ce8cc361610af",
+        "bytes": 22453,
+        "sha256": "e57114673f879b70b31f674c20f200ebf9eba2b98a72a3193e6fe11c8633ac14",
         "ok": true,
         "review_sheet_schema_version": 2,
         "font": {
@@ -525,40 +642,61 @@
         "project_file": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/projects/backlight-bazaar.wscvn.json",
           "exists": true,
-          "bytes": 52125,
-          "sha256": "75e0e274f656d459fbe2240883d4c42e43c4400fef67fa92b67967da75a7b0bb"
+          "bytes": 99576,
+          "sha256": "0fc9b3c3018a9aeb3fbc2bc5bf474e2019e633efc032d2b47ca44d548d921c89"
         },
-        "nodes_rendered": 19,
+        "nodes_rendered": 40,
         "preview_node_ids": [
           "title",
-          "stall_arrival",
-          "glass_case",
-          "shared_list",
-          "odd_cart_found",
-          "choice_inspect",
-          "inspect_contacts",
-          "ask_owner",
-          "look_manual",
-          "title_reveal",
-          "tram_test",
-          "save_file",
-          "choice_save",
-          "preserve_save",
-          "new_file",
-          "copy_notes",
-          "rooftop_preserve",
-          "rooftop_new",
-          "rooftop_notes"
+          "bb01",
+          "bb02",
+          "bb03",
+          "bb04",
+          "bb05",
+          "bb06",
+          "bb07",
+          "bb08",
+          "bb09",
+          "bb10",
+          "bb11",
+          "bb12",
+          "bb13",
+          "bb14",
+          "bb15",
+          "bb16",
+          "bb17",
+          "bb_choice_one",
+          "bb_first_contacts",
+          "bb_first_memory",
+          "bb_first_paper",
+          "bb18",
+          "bb19",
+          "bb20",
+          "bb21",
+          "bb22",
+          "bb_choice_two",
+          "bb_save_preserve",
+          "bb_save_begin",
+          "bb_save_copy",
+          "bb_end_preserve_contacts",
+          "bb_end_preserve_memory",
+          "bb_end_preserve_paper",
+          "bb_end_begin_contacts",
+          "bb_end_begin_memory",
+          "bb_end_begin_paper",
+          "bb_end_copy_contacts",
+          "bb_end_copy_memory",
+          "bb_end_copy_paper"
         ],
         "rendered_cells": {
           "schema_version": 2,
           "scene_preview_cells": {
-            "reported": 19,
-            "expected": 19
+            "reported": 40,
+            "expected": 40
           },
           "storyboard_cells": {
-            "reported": 19,
-            "expected": 19
+            "reported": 40,
+            "expected": 40
           }
         }
       }

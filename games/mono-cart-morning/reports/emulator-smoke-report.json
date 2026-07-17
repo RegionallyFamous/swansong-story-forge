@@ -5,9 +5,9 @@
     "mednafen_version": "1.32.1",
     "module": "wswan(WonderSwan)",
     "rom_size_reported": "8192KiB",
-    "rom_md5": "0x55a822dd00996d52dd45db7dd0c442f0",
-    "recorded_checksum": "0x100c",
-    "real_checksum": "0x100c"
+    "rom_md5": "0x9d4b562a6f29a54213fb2a6300165932",
+    "recorded_checksum": "0xf5dd",
+    "real_checksum": "0xf5dd"
   },
   "verification": {
     "boot": {
@@ -33,5 +33,5 @@
   "result_scope": "boot-and-checksum",
   "exit_mode": "metadata-timeout-terminated",
   "rom": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
-  "output_excerpt": "Starting Mednafen 1.32.1\n  Using module: wswan(WonderSwan)\n   ROM:       8192KiB\n   ROM MD5:   0x55a822dd00996d52dd45db7dd0c442f0\n   Recorded Checksum:  0x100c\n   Real Checksum:      0x100c"
+  "output_excerpt": "Starting Mednafen 1.32.1\n  Using module: wswan(WonderSwan)\n   ROM:       8192KiB\n   ROM MD5:   0x9d4b562a6f29a54213fb2a6300165932\n   Recorded Checksum:  0xf5dd\n   Real Checksum:      0xf5dd"
 }

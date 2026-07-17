@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-15T18:13:30.045625+00:00",
+  "generated_at_utc": "2026-07-17T03:28:58.964854+00:00",
   "errors": [],
   "cases": [
     {
@@ -28,8 +28,8 @@
       "payload": {
         "ok": false,
         "errors": [
-          "Mednafen not found: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-g2rovn48/fake-mednafen",
-          "ROM not found: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-g2rovn48/missing.wsc"
+          "Mednafen not found: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-8bb6ldwv/fake-mednafen",
+          "ROM not found: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-8bb6ldwv/missing.wsc"
         ],
         "facts": {},
         "verification": {
@@ -54,7 +54,7 @@
           }
         },
         "result_scope": "boot-and-checksum",
-        "rom": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-g2rovn48/missing.wsc",
+        "rom": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-8bb6ldwv/missing.wsc",
         "output_excerpt": ""
       }
     },
@@ -95,7 +95,7 @@
         "pixels_observed": false,
         "proof_bound": true,
         "screenshot": {
-          "path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-g2rovn48/real-emulator.png",
+          "path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-8bb6ldwv/real-emulator.png",
           "bytes": 28,
           "sha256": "8530bb8639bc36ddde38d94985679a146d72be5bd7d66fbffb5ce30d51aaa745",
           "media_type": "image/png"

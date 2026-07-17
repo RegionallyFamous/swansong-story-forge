@@ -15,6 +15,8 @@ from pathlib import Path
 
 from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageOps, ImageStat
 
+from wscvn_sprite_family import derive_human_blink
+
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "assets" / "signal-before-dawn-slice"
@@ -261,32 +263,18 @@ POSE_ANIMATION_PROFILES = {
     "mira_action": {
         "mouth_anchor": (38, 54),
         "mouth_clear": (35, 52, 42, 57),
-        "eyes": [
-            {
-                "clear": (30, 45, 36, 49),
-                "lid": [(31, 47), (32, 48), (33, 48), (34, 47)],
-            },
-            {
-                "clear": (40, 44, 47, 49),
-                "lid": [(41, 47), (42, 48), (43, 48), (44, 47), (45, 46)],
-            },
-        ],
+        "eye_regions": [(30, 44, 36, 50), (40, 43, 47, 50)],
+        "skin_points": [(38, 52), (38, 52)],
     },
     "lune_radio": {
         "mouth_anchor": (37, 58),
         "mouth_clear": (34, 56, 41, 61),
-        "eyes": [
-            {
-                "clear": (30, 44, 38, 50),
-                "lid": [(31, 47), (32, 48), (33, 48), (34, 48), (35, 47), (36, 46)],
-            },
-            {
-                "clear": (41, 44, 50, 50),
-                "lid": [(42, 46), (43, 47), (44, 48), (45, 48), (46, 47), (47, 46), (48, 45)],
-            },
-        ],
+        "eye_regions": [(30, 43, 38, 50), (41, 43, 50, 50)],
+        "skin_points": [(38, 52), (38, 52)],
     },
 }
+SIGNAL_FACE_EYE_REGIONS = ((36, 45, 45, 51), (55, 45, 64, 51))
+SIGNAL_FACE_SKIN_POINTS = ((39, 52), (39, 52))
 SCENE_ART_DIRECTION = {
     "opening_watch": {"mood": "action", "pos": "right"},
     "deck_open": {"mood": "worried", "pos": "right"},
@@ -1080,20 +1068,6 @@ def mouth_anchor(img: Image.Image) -> tuple[int, int]:
     return (48, 63)
 
 
-def paint_closed_eyes(
-    img: Image.Image,
-    skin: tuple[int, int, int, int],
-    dark: tuple[int, int, int, int],
-    warm: tuple[int, int, int, int],
-) -> None:
-    paint_opaque_rect(img, (36, 46, 45, 50), skin)
-    paint_opaque_rect(img, (55, 46, 64, 50), skin)
-    left_lid = [(37, 48), (38, 49), (39, 49), (40, 49), (41, 49), (42, 48)]
-    right_lid = [(57, 48), (58, 49), (59, 49), (60, 49), (61, 49), (62, 48)]
-    paint_opaque_points(img, left_lid + right_lid, dark)
-    paint_opaque_points(img, [(39, 50), (60, 50)], warm)
-
-
 def paint_pose_talk_mouth(
     img: Image.Image,
     profile: dict,
@@ -1125,17 +1099,6 @@ def paint_pose_talk_mouth(
     paint_opaque_points(img, [(mouth_x - 1, mouth_y), (mouth_x, mouth_y), (mouth_x + 1, mouth_y)], warm)
 
 
-def paint_pose_closed_eyes(
-    img: Image.Image,
-    profile: dict,
-    skin: tuple[int, int, int, int],
-    dark: tuple[int, int, int, int],
-) -> None:
-    for eye in profile["eyes"]:
-        paint_opaque_rect(img, tuple(eye["clear"]), skin)
-        paint_opaque_points(img, [tuple(point) for point in eye["lid"]], dark)
-
-
 def derive_character_frame(base: Image.Image, frame: str, character: str | None = None) -> Image.Image:
     img = base.copy().convert("RGBA")
     pose_profile = POSE_ANIMATION_PROFILES.get(str(character or ""))
@@ -1151,7 +1114,11 @@ def derive_character_frame(base: Image.Image, frame: str, character: str | None 
         if frame == "talk":
             paint_pose_talk_mouth(img, pose_profile, skin, dark, warm)
         elif frame == "blink":
-            paint_pose_closed_eyes(img, pose_profile, skin, dark)
+            img = derive_human_blink(
+                img,
+                eye_regions=pose_profile["eye_regions"],
+                skin_points=pose_profile["skin_points"],
+            )
         return img
 
     if character == "mira":
@@ -1166,7 +1133,6 @@ def derive_character_frame(base: Image.Image, frame: str, character: str | None 
     )
     skin = nearest_visible_color(img, skin[:3])
     mouth_shadow = nearest_visible_color(img, (112, 64, 52))
-    eyelid = nearest_visible_color(img, (58, 50, 72))
     warm = nearest_visible_color(img, (238, 166, 150))
     if frame == "talk":
         if character in TALK_MOUTH_PROFILES:
@@ -1174,7 +1140,11 @@ def derive_character_frame(base: Image.Image, frame: str, character: str | None 
         else:
             paint_open_mouth(img, mouth_x, mouth_y, skin, mouth_shadow, warm)
     elif frame == "blink":
-        paint_closed_eyes(img, skin, eyelid, warm)
+        img = derive_human_blink(
+            img,
+            eye_regions=SIGNAL_FACE_EYE_REGIONS,
+            skin_points=SIGNAL_FACE_SKIN_POINTS,
+        )
     return img
 
 

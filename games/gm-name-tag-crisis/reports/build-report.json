@@ -1,0 +1,298 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-17T02:44:41.502414+00:00",
+  "errors": [],
+  "facts": {
+    "slug": "gm-name-tag-crisis",
+    "game_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis",
+    "project": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json",
+      "bytes": 169587,
+      "sha256": "46d4e7a13de85cd90a8b0af609f83d8009909eef72863343fdd5cfebe12e04bf"
+    },
+    "project_counts": {
+      "name": "The GM Name-Tag Crisis",
+      "nodes": 37,
+      "flags": 0,
+      "tracks": 4,
+      "backgrounds": 4,
+      "characters": 3,
+      "sfx": 0
+    },
+    "runtime": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/runtime-local",
+    "runtime_sync": {
+      "source": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
+      "runtime": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/runtime-local",
+      "copied": [
+        ".gitignore",
+        "Makefile",
+        "README.md",
+        "music/.gitkeep",
+        "src/font.h",
+        "src/game_types.h",
+        "src/main.c",
+        "third_party/README.md",
+        "tools/analyze_vnds.py",
+        "tools/convert_json.py",
+        "tools/convert_nscripter_proof.py",
+        "tools/convert_vnds_proof.py",
+        "tools/extract_nsa.py",
+        "tools/gen_ambient_sfx.py",
+        "tools/gen_cygnals_menu_fur.py",
+        "tools/saveload_bg.png",
+        "tools/selftest_choice_visuals.py",
+        "tools/wsc_image_prep.py",
+        "wfconfig.toml"
+      ],
+      "skipped": [
+        "build/game/game.elf",
+        "build/game/game_stage1.elf",
+        "build/game/src/game_data.d",
+        "build/game/src/game_data.o",
+        "build/game/src/main.d",
+        "build/game/src/main.o",
+        "build/runtime-feature-smoke/runtime-feature-smoke.elf",
+        "build/runtime-feature-smoke/runtime-feature-smoke_stage1.elf",
+        "build/runtime-feature-smoke/src/game_data.d",
+        "build/runtime-feature-smoke/src/game_data.o",
+        "build/runtime-feature-smoke/src/main.d",
+        "build/runtime-feature-smoke/src/main.o",
+        "build/signal-before-dawn/signal-before-dawn.elf",
+        "build/signal-before-dawn/signal-before-dawn_stage1.elf",
+        "build/signal-before-dawn/src/game_data.d",
+        "build/signal-before-dawn/src/game_data.o",
+        "build/signal-before-dawn/src/main.d",
+        "build/signal-before-dawn/src/main.o",
+        "build/signal-before-dawn-slice/signal-before-dawn-slice.elf",
+        "build/signal-before-dawn-slice/signal-before-dawn-slice_stage1.elf",
+        "build/signal-before-dawn-slice/src/game_data.d",
+        "build/signal-before-dawn-slice/src/game_data.o",
+        "build/signal-before-dawn-slice/src/main.d",
+        "build/signal-before-dawn-slice/src/main.o",
+        "build/soft-click-sunday/soft-click-sunday.elf",
+        "build/soft-click-sunday/soft-click-sunday_stage1.elf",
+        "build/soft-click-sunday/src/game_data.d",
+        "build/soft-click-sunday/src/game_data.o",
+        "build/soft-click-sunday/src/main.d",
+        "build/soft-click-sunday/src/main.o",
+        "game.wsc",
+        "runtime-feature-smoke.wsc",
+        "signal-before-dawn-slice.wsc",
+        "signal-before-dawn.wsc",
+        "soft-click-sunday.wsc",
+        "src/game_data.c",
+        "src/game_data.h"
+      ],
+      "quarantined": [
+        {
+          "path": "src/game_data.h",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/runtime-stale/20260717T024435690574Z/src/game_data.h",
+          "kind": "file"
+        },
+        {
+          "path": "src/game_data.c",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/runtime-stale/20260717T024435690574Z/src/game_data.c",
+          "kind": "file"
+        },
+        {
+          "path": "gm-name-tag-crisis.wsc",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/runtime-stale/20260717T024435690574Z/gm-name-tag-crisis.wsc",
+          "kind": "file"
+        },
+        {
+          "path": "build/gm-name-tag-crisis/src/main.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/runtime-stale/20260717T024435690574Z/build/gm-name-tag-crisis/src/main.o",
+          "kind": "file"
+        },
+        {
+          "path": "build/gm-name-tag-crisis/src/main.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/runtime-stale/20260717T024435690574Z/build/gm-name-tag-crisis/src/main.d",
+          "kind": "file"
+        },
+        {
+          "path": "build/gm-name-tag-crisis/src/game_data.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/runtime-stale/20260717T024435690574Z/build/gm-name-tag-crisis/src/game_data.o",
+          "kind": "file"
+        },
+        {
+          "path": "build/gm-name-tag-crisis/src/game_data.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/runtime-stale/20260717T024435690574Z/build/gm-name-tag-crisis/src/game_data.d",
+          "kind": "file"
+        },
+        {
+          "path": "build/gm-name-tag-crisis/gm-name-tag-crisis_stage1.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/runtime-stale/20260717T024435690574Z/build/gm-name-tag-crisis/gm-name-tag-crisis_stage1.elf",
+          "kind": "file"
+        },
+        {
+          "path": "build/gm-name-tag-crisis/gm-name-tag-crisis.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/runtime-stale/20260717T024435690574Z/build/gm-name-tag-crisis/gm-name-tag-crisis.elf",
+          "kind": "file"
+        }
+      ],
+      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/runtime-stale/20260717T024435690574Z"
+    },
+    "runtime_source": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
+    "asset_builder": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/build_gm_name_tag_crisis.py",
+    "name": "gm-name-tag-crisis",
+    "rom": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/runtime-local/gm-name-tag-crisis.wsc",
+      "bytes": 8388608,
+      "sha256": "54fe6dca8de21944a2d23ea31ae52f1b423dfed185a0c2180b277daa9d9ed134"
+    },
+    "smoke_report": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/emulator-smoke-report.json",
+      "bytes": 1192,
+      "sha256": "61d17c0da483165800cdef151d451fcea693147488f52166429e26fa7b371d1f"
+    },
+    "readiness_report": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/game-readiness-report.json",
+      "bytes": 19815,
+      "sha256": "c0e5f35e1620237e85f5f87cb1a606d6cbbd8fa9906e4be3bc87ea0a40868c3f"
+    },
+    "graphics_contract_report": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/graphics-contract-report.json",
+      "bytes": 33402,
+      "sha256": "9914f8e35e2d63a646fbf42a2a33d5df08011360e2fd5e891b265b538b561253"
+    },
+    "audit_report": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/game-audit-report.json",
+      "bytes": 3054,
+      "sha256": "40e5b743c4733d84fc8aa8a56f4dc334b276fae50f3c15f9d12f2c80d755e6cb"
+    },
+    "commands": [
+      {
+        "name": "asset-builder",
+        "cmd": [
+          "/opt/homebrew/opt/python@3.14/bin/python3.14",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/build_gm_name_tag_crisis.py"
+        ],
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis",
+        "returncode": 0,
+        "output_tail": "Wrote project: /Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json\nWrote contact sheet: /Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/assets/contact_sheet.png\nWrote QA report: /Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/gm-name-tag-crisis-qa-report.json"
+      },
+      {
+        "name": "review-sheets",
+        "cmd": [
+          "/opt/homebrew/opt/python@3.14/bin/python3.14",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/make_wscvn_game_review_sheets.py",
+          "gm-name-tag-crisis",
+          "--project",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json",
+          "--asset-root",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/assets",
+          "--report",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/review-sheets-report.json",
+          "--font",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/src/font.h"
+        ],
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis",
+        "returncode": 0,
+        "output_tail": "Scene preview sheet: /Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/assets/scene_preview_sheet.png\nStoryboard sheet: /Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/assets/storyboard_sheet.png\nReview sheets report: /Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/review-sheets-report.json"
+      },
+      {
+        "name": "readiness",
+        "cmd": [
+          "/opt/homebrew/opt/python@3.14/bin/python3.14",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py",
+          "gm-name-tag-crisis",
+          "--project",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json",
+          "--asset-root",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/assets",
+          "--report",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/game-readiness-report.json"
+        ],
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis",
+        "returncode": 0,
+        "output_tail": "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:219: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:220: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\n/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_readiness.py:222: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alpha_coverage = sum(1 for pixel in image.getdata() if pixel[3] > 0) / (image.width * image.height)\nGame readiness report: /Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/game-readiness-report.json\n[i] Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.\nTechnical game readiness passed; aesthetic review remains separate"
+      },
+      {
+        "name": "graphics-contract",
+        "cmd": [
+          "/opt/homebrew/opt/python@3.14/bin/python3.14",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_graphics_contract.py",
+          "--asset-root",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/assets",
+          "--project",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json",
+          "--allow-missing-provenance",
+          "--out",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/graphics-contract-report.json"
+        ],
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis",
+        "returncode": 0,
+        "output_tail": "Graphics contract report: /Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/graphics-contract-report.json\nGraphics contract passed"
+      },
+      {
+        "name": "convert",
+        "cmd": [
+          "make",
+          "convert",
+          "JSON=/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json",
+          "PY=/opt/homebrew/opt/python@3.14/bin/python3.14"
+        ],
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/runtime-local",
+        "returncode": 0,
+        "output_tail": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/convert_json.py \"/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json\" src/\n/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/runtime-local/tools/convert_json.py:938: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  indexed = list(q.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"The GM Name-Tag Crisis\" \u2014 37 nodes, 0 flags, 4 tracks, 4 backgrounds, 3 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root."
+      },
+      {
+        "name": "clean",
+        "cmd": [
+          "make",
+          "clean",
+          "NAME=gm-name-tag-crisis"
+        ],
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/runtime-local",
+        "returncode": 0,
+        "output_tail": "rm -rf build/gm-name-tag-crisis gm-name-tag-crisis.wsc"
+      },
+      {
+        "name": "build",
+        "cmd": [
+          "make",
+          "NAME=gm-name-tag-crisis"
+        ],
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/runtime-local",
+        "returncode": 0,
+        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/gm-name-tag-crisis/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/gm-name-tag-crisis/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/gm-name-tag-crisis/gm-name-tag-crisis_stage1.elf build/gm-name-tag-crisis/src/main.o build/gm-name-tag-crisis/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o gm-name-tag-crisis.wsc --output-elf build/gm-name-tag-crisis/gm-name-tag-crisis.elf build/gm-name-tag-crisis/gm-name-tag-crisis_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 16 21:44 gm-name-tag-crisis.wsc"
+      },
+      {
+        "name": "smoke",
+        "cmd": [
+          "/opt/homebrew/opt/python@3.14/bin/python3.14",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/smoke_wscvn_rom.py",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/runtime-local/gm-name-tag-crisis.wsc",
+          "--report",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/emulator-smoke-report.json"
+        ],
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis",
+        "returncode": 0,
+        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xaaca\nVisual verification not performed; no emulator screenshot proof was bound"
+      },
+      {
+        "name": "audit",
+        "cmd": [
+          "/opt/homebrew/opt/python@3.14/bin/python3.14",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py",
+          "gm-name-tag-crisis",
+          "--project",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json",
+          "--runtime",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/runtime-local",
+          "--build-report",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/build-report.json",
+          "--smoke-report",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/emulator-smoke-report.json",
+          "--readiness-report",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/game-readiness-report.json",
+          "--report",
+          "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/game-audit-report.json"
+        ],
+        "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis",
+        "returncode": 0,
+        "output_tail": "Game audit report: /Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/game-audit-report.json\nGame audit passed"
+      }
+    ]
+  }
+}

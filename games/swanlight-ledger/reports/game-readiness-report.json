@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-15T18:15:50.778496+00:00",
+  "generated_at_utc": "2026-07-17T02:50:09.713660+00:00",
   "readiness_scope": "Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.",
   "errors": [],
   "warnings": [],
@@ -12,6 +12,8 @@
     "thresholds": {
       "min_nodes": 8,
       "min_scene_nodes": 5,
+      "min_route_scene_beats": 25,
+      "min_route_words": 1800,
       "min_staged_scenes": 4,
       "min_backgrounds_used": 1,
       "min_speakers": 1,
@@ -39,21 +41,25 @@
       "max_title_chars": 26,
       "max_title_menu_label_chars": 18,
       "min_talk_face_delta": 1.5,
-      "min_blink_face_delta": 7.0,
+      "min_blink_face_delta": 0.0,
+      "min_blink_changed_pixels": 8,
       "max_family_alpha_delta": 0.16,
       "max_animation_changed_region_share": 0.1,
       "max_animation_global_changed_share": 0.08,
       "max_animation_outside_face_changed_share": 0.01,
+      "max_blink_changed_pixels": 240,
+      "max_blink_changed_bbox_height": 18,
+      "max_blink_outside_eye_band_pixels": 0,
       "max_route_states": 5000
     },
     "project_file": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json",
-      "bytes": 352004,
-      "sha256": "1b1ff31bdf658ec4a173da1d96d02f3d3b415a7197a544fe8001144b25ec385f"
+      "bytes": 399756,
+      "sha256": "cad2417a61471855a397098cfdb700864a6d4dc75d39155d4bd33c2b08342875"
     },
     "project_counts": {
       "name": "Swanlight Ledger",
-      "nodes": 25,
+      "nodes": 46,
       "flags": 0,
       "tracks": 7,
       "backgrounds": 13,
@@ -61,10 +67,10 @@
       "sfx": 0
     },
     "story": {
-      "nodes": 25,
-      "scene_nodes": 21,
-      "staged_scenes": 13,
-      "animated_staged_scenes": 13,
+      "nodes": 46,
+      "scene_nodes": 42,
+      "staged_scenes": 26,
+      "animated_staged_scenes": 26,
       "animated_staged_share": 1.0,
       "speakers": [
         "Emi",
@@ -86,22 +92,23 @@
         "bg_title"
       ],
       "ending_scenes": [
-        "end_archive",
-        "end_play",
-        "end_share"
+        "end_archive__afterbeat",
+        "end_play__afterbeat",
+        "end_share__afterbeat"
       ],
-      "reachable_nodes": 25,
+      "duplicate_ending_capture_groups": [],
+      "reachable_nodes": 46,
       "start_node": "title"
     },
     "routes": {
       "initial_flags": {},
-      "states_explored": 25,
+      "states_explored": 46,
       "truncated": false,
-      "route_reachable_nodes": 25,
+      "route_reachable_nodes": 46,
       "route_reachable_ending_scenes": [
-        "end_archive",
-        "end_play",
-        "end_share"
+        "end_archive__afterbeat",
+        "end_play__afterbeat",
+        "end_share__afterbeat"
       ],
       "route_unreachable_ending_scenes": [],
       "choice_targets": [
@@ -123,13 +130,92 @@
       "unselectable_choice_targets": [],
       "branch_targets_taken": []
     },
+    "route_pacing": {
+      "minimum_scene_beats": 25,
+      "minimum_words": 1800,
+      "estimated_reading_wpm": 140,
+      "routes": [
+        {
+          "route_id": "route-1",
+          "label": "Book cart / Sleeve it",
+          "ending_node": "end",
+          "scene_beats": 26,
+          "words": 2207,
+          "estimated_minutes_at_140_wpm": 15.76
+        },
+        {
+          "route_id": "route-2",
+          "label": "Book cart / Play it",
+          "ending_node": "end",
+          "scene_beats": 26,
+          "words": 2212,
+          "estimated_minutes_at_140_wpm": 15.8
+        },
+        {
+          "route_id": "route-3",
+          "label": "Book cart / Share it",
+          "ending_node": "end",
+          "scene_beats": 26,
+          "words": 2216,
+          "estimated_minutes_at_140_wpm": 15.83
+        },
+        {
+          "route_id": "route-4",
+          "label": "Lost box / Sleeve it",
+          "ending_node": "end",
+          "scene_beats": 26,
+          "words": 2204,
+          "estimated_minutes_at_140_wpm": 15.74
+        },
+        {
+          "route_id": "route-5",
+          "label": "Lost box / Play it",
+          "ending_node": "end",
+          "scene_beats": 26,
+          "words": 2209,
+          "estimated_minutes_at_140_wpm": 15.78
+        },
+        {
+          "route_id": "route-6",
+          "label": "Lost box / Share it",
+          "ending_node": "end",
+          "scene_beats": 26,
+          "words": 2213,
+          "estimated_minutes_at_140_wpm": 15.81
+        },
+        {
+          "route_id": "route-7",
+          "label": "Staff desk / Sleeve it",
+          "ending_node": "end",
+          "scene_beats": 26,
+          "words": 2206,
+          "estimated_minutes_at_140_wpm": 15.76
+        },
+        {
+          "route_id": "route-8",
+          "label": "Staff desk / Play it",
+          "ending_node": "end",
+          "scene_beats": 26,
+          "words": 2211,
+          "estimated_minutes_at_140_wpm": 15.79
+        },
+        {
+          "route_id": "route-9",
+          "label": "Staff desk / Share it",
+          "ending_node": "end",
+          "scene_beats": 26,
+          "words": 2215,
+          "estimated_minutes_at_140_wpm": 15.82
+        }
+      ]
+    },
     "text": {
-      "blocks": 44,
-      "max_pause_block_chars": 72,
+      "blocks": 338,
+      "max_pause_block_chars": 99,
       "choice_labels": 6,
       "max_choice_label_chars": 10,
       "max_choice_prompt_chars": 21,
-      "max_dialogue_page_lines": 3,
+      "max_dialogue_page_lines": 4,
       "max_dialogue_word_chars": 13,
       "title_nodes": 1,
       "title_menu_items": 2,
@@ -355,7 +441,7 @@
       {
         "id": "char_emi_blink",
         "orig_name": "emi_blink.png",
-        "embedded_sha256": "0e4e43522a56806776df5fd335e8f9482d6591ed5a3b5ee7cf6882d874b50db8",
+        "embedded_sha256": "c8fb533b72914ac257d71f465de380763ad84bcd643e8b90ad97a83147c13045",
         "size": [
           96,
           128
@@ -366,12 +452,12 @@
         "rgb444_snapped": true,
         "alpha_coverage": 0.6845,
         "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/characters/emi_blink.png",
-        "local_sha256": "0e4e43522a56806776df5fd335e8f9482d6591ed5a3b5ee7cf6882d874b50db8"
+        "local_sha256": "c8fb533b72914ac257d71f465de380763ad84bcd643e8b90ad97a83147c13045"
       },
       {
         "id": "char_emi_hope_blink",
         "orig_name": "emi_hope_blink.png",
-        "embedded_sha256": "098daea76198d80900192164032dd39f3d0b4d14d78f7f8a878d4e67cb7a87b0",
+        "embedded_sha256": "6cb680fc6d1e2e421d561c257b7fde2a8963aedebc31e01d84be8470d6cac1ab",
         "size": [
           96,
           128
@@ -382,7 +468,7 @@
         "rgb444_snapped": true,
         "alpha_coverage": 0.6712,
         "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/characters/emi_hope_blink.png",
-        "local_sha256": "098daea76198d80900192164032dd39f3d0b4d14d78f7f8a878d4e67cb7a87b0"
+        "local_sha256": "6cb680fc6d1e2e421d561c257b7fde2a8963aedebc31e01d84be8470d6cac1ab"
       },
       {
         "id": "char_emi_hope_neutral",
@@ -451,7 +537,7 @@
       {
         "id": "char_kai_blink",
         "orig_name": "kai_blink.png",
-        "embedded_sha256": "ebc751441660a77e74783f1126215a3ff06f6dab0554c5c282d9e22ca29ecb72",
+        "embedded_sha256": "5477a96b50a04eb418d35322cf7c7eb484dac6fbf4d39b11f8930c6a0ef227af",
         "size": [
           96,
           128
@@ -462,7 +548,7 @@
         "rgb444_snapped": true,
         "alpha_coverage": 0.6982,
         "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/characters/kai_blink.png",
-        "local_sha256": "ebc751441660a77e74783f1126215a3ff06f6dab0554c5c282d9e22ca29ecb72"
+        "local_sha256": "5477a96b50a04eb418d35322cf7c7eb484dac6fbf4d39b11f8930c6a0ef227af"
       },
       {
         "id": "char_kai_neutral",
@@ -499,7 +585,7 @@
       {
         "id": "char_kai_warm_blink",
         "orig_name": "kai_warm_blink.png",
-        "embedded_sha256": "84d6d1a890c8c9d45118efd5add2ef13a53000694cb0a36e814a11ba6c51570e",
+        "embedded_sha256": "647184f486b872f1829473718760e9bc87fc7c31cdc77058957840b3d9578536",
         "size": [
           96,
           128
@@ -510,7 +596,7 @@
         "rgb444_snapped": true,
         "alpha_coverage": 0.6593,
         "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/characters/kai_warm_blink.png",
-        "local_sha256": "84d6d1a890c8c9d45118efd5add2ef13a53000694cb0a36e814a11ba6c51570e"
+        "local_sha256": "647184f486b872f1829473718760e9bc87fc7c31cdc77058957840b3d9578536"
       },
       {
         "id": "char_kai_warm_neutral",
@@ -650,14 +736,20 @@
         72,
         76
       ],
-      "animated_nodes_checked": 13,
+      "blink_eye_band": [
+        24,
+        20,
+        72,
+        58
+      ],
+      "animated_nodes_checked": 26,
       "families": [
         {
           "neutral": "char_emi_hope_neutral",
           "talk": "char_emi_hope_talk",
           "blink": "char_emi_hope_blink",
           "talk_face_delta": 1.979,
-          "blink_face_delta": 8.516,
+          "blink_face_delta": 7.071,
           "talk_alpha_delta": 0.0,
           "blink_alpha_delta": 0.0,
           "talk_animation_change": {
@@ -686,29 +778,30 @@
               96,
               128
             ],
-            "changed_pixels": 155,
+            "changed_pixels": 130,
             "changed_bbox": [
               31,
               35,
-              63,
+              62,
               44
             ],
-            "changed_bbox_area": 288,
-            "changed_region_share": 0.023438,
-            "global_changed_share": 0.012614,
-            "face_changed_pixels": 155,
-            "face_changed_share": 0.07339,
+            "changed_bbox_area": 279,
+            "changed_region_share": 0.022705,
+            "global_changed_share": 0.010579,
+            "face_changed_pixels": 130,
+            "face_changed_share": 0.061553,
             "outside_face_pixels": 10176,
             "outside_face_changed_pixels": 0,
             "outside_face_changed_share": 0.0
-          }
+          },
+          "blink_outside_eye_band_changed_pixels": 0
         },
         {
           "neutral": "char_emi_neutral",
           "talk": "char_emi_talk",
           "blink": "char_emi_blink",
           "talk_face_delta": 4.973,
-          "blink_face_delta": 7.535,
+          "blink_face_delta": 5.945,
           "talk_alpha_delta": 0.0,
           "blink_alpha_delta": 0.0,
           "talk_animation_change": {
@@ -737,29 +830,30 @@
               96,
               128
             ],
-            "changed_pixels": 140,
+            "changed_pixels": 99,
             "changed_bbox": [
               31,
               43,
-              64,
-              51
+              63,
+              50
             ],
-            "changed_bbox_area": 264,
-            "changed_region_share": 0.021484,
-            "global_changed_share": 0.011393,
-            "face_changed_pixels": 140,
-            "face_changed_share": 0.066288,
+            "changed_bbox_area": 224,
+            "changed_region_share": 0.018229,
+            "global_changed_share": 0.008057,
+            "face_changed_pixels": 99,
+            "face_changed_share": 0.046875,
             "outside_face_pixels": 10176,
             "outside_face_changed_pixels": 0,
             "outside_face_changed_share": 0.0
-          }
+          },
+          "blink_outside_eye_band_changed_pixels": 0
         },
         {
           "neutral": "char_kai_neutral",
           "talk": "char_kai_talk",
           "blink": "char_kai_blink",
           "talk_face_delta": 4.806,
-          "blink_face_delta": 10.94,
+          "blink_face_delta": 5.95,
           "talk_alpha_delta": 0.0,
           "blink_alpha_delta": 0.0,
           "talk_animation_change": {
@@ -788,29 +882,30 @@
               96,
               128
             ],
-            "changed_pixels": 169,
+            "changed_pixels": 90,
             "changed_bbox": [
               30,
               47,
-              66,
-              57
+              63,
+              56
             ],
-            "changed_bbox_area": 360,
-            "changed_region_share": 0.029297,
-            "global_changed_share": 0.013753,
-            "face_changed_pixels": 169,
-            "face_changed_share": 0.080019,
+            "changed_bbox_area": 297,
+            "changed_region_share": 0.02417,
+            "global_changed_share": 0.007324,
+            "face_changed_pixels": 90,
+            "face_changed_share": 0.042614,
             "outside_face_pixels": 10176,
             "outside_face_changed_pixels": 0,
             "outside_face_changed_share": 0.0
-          }
+          },
+          "blink_outside_eye_band_changed_pixels": 0
         },
         {
           "neutral": "char_kai_warm_neutral",
           "talk": "char_kai_warm_talk",
           "blink": "char_kai_warm_blink",
           "talk_face_delta": 1.978,
-          "blink_face_delta": 8.927,
+          "blink_face_delta": 6.072,
           "talk_alpha_delta": 0.0,
           "blink_alpha_delta": 0.0,
           "talk_animation_change": {
@@ -839,28 +934,30 @@
               96,
               128
             ],
-            "changed_pixels": 171,
+            "changed_pixels": 113,
             "changed_bbox": [
               30,
               35,
-              66,
-              45
+              65,
+              44
             ],
-            "changed_bbox_area": 360,
-            "changed_region_share": 0.029297,
-            "global_changed_share": 0.013916,
-            "face_changed_pixels": 171,
-            "face_changed_share": 0.080966,
+            "changed_bbox_area": 315,
+            "changed_region_share": 0.025635,
+            "global_changed_share": 0.009196,
+            "face_changed_pixels": 113,
+            "face_changed_share": 0.053504,
             "outside_face_pixels": 10176,
             "outside_face_changed_pixels": 0,
             "outside_face_changed_share": 0.0
-          }
+          },
+          "blink_outside_eye_band_changed_pixels": 0
         }
       ]
     },
     "sources": {
       "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/sources",
       "count": 27,
+      "packaged_file_count": 27,
       "background_source_count": 18,
       "character_source_count": 2,
       "files": [
@@ -1206,8 +1303,8 @@
     "contact_sheet": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/contact_sheet.png",
       "exists": true,
-      "bytes": 196278,
-      "sha256": "f99fd0e1c56f9e08f8ad9a614e9b60352a2f0f89a3f7c0e8f8f07a249f42e385",
+      "bytes": 196379,
+      "sha256": "83e34412e4d7976e13764a363cd1b298018578ab0bf77ba0952ad2e02a0af8bd",
       "size": [
         712,
         1182
@@ -1218,34 +1315,34 @@
       "scene_preview_sheet": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/scene_preview_sheet.png",
         "exists": true,
-        "bytes": 252060,
-        "sha256": "0f674d6cbf4899b7067523068986aa2f087e6ace5a1a5ea20858fdb8faeb0894",
+        "bytes": 391022,
+        "sha256": "f7f6c593021f2956657fb66496d0cdc528e9a21fe512b7b54a5446bff7e113f6",
         "size": [
           712,
-          1370
+          2560
         ],
         "mode": "RGB",
         "unique_colors": 340,
-        "luma_stddev": 53.125
+        "luma_stddev": 53.879
       },
       "storyboard_sheet": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/storyboard_sheet.png",
         "exists": true,
-        "bytes": 98205,
-        "sha256": "55f15339294d7347d516b4b1b2482d5ee03f1450ac0f743dd1238c23febf3fca",
+        "bytes": 146670,
+        "sha256": "467a540d5ef34f05566335808345933085db11052bca7e50324ca70212e844ad",
         "size": [
           488,
-          584
+          1160
         ],
         "mode": "RGB",
         "unique_colors": 340,
-        "luma_stddev": 50.704
+        "luma_stddev": 50.052
       },
       "report": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/review-sheets-report.json",
         "exists": true,
-        "bytes": 14319,
-        "sha256": "008bf48870b36fbce1299ce1e4399bc63d73029050f23385db4f8e78ac7b6a13",
+        "bytes": 26048,
+        "sha256": "d177c14aa403c4d4142a62f072b3c6e34c1421c0d2f8b3b1062d3b2831fa1c95",
         "ok": true,
         "review_sheet_schema_version": 2,
         "font": {
@@ -1257,45 +1354,66 @@
         "project_file": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/projects/swanlight-ledger.wscvn.json",
           "exists": true,
-          "bytes": 352004,
-          "sha256": "1b1ff31bdf658ec4a173da1d96d02f3d3b415a7197a544fe8001144b25ec385f"
+          "bytes": 399756,
+          "sha256": "cad2417a61471855a397098cfdb700864a6d4dc75d39155d4bd33c2b08342875"
         },
-        "nodes_rendered": 24,
+        "nodes_rendered": 45,
         "preview_node_ids": [
           "title",
           "sale_opens",
+          "sale_opens__afterbeat",
           "book_bin",
+          "book_bin__afterbeat",
           "first_sort",
+          "first_sort__afterbeat",
           "manual_shadow",
+          "manual_shadow__afterbeat",
           "handwritten_list",
+          "handwritten_list__afterbeat",
           "test_table",
+          "test_table__afterbeat",
           "blue_boot",
+          "blue_boot__afterbeat",
           "choice_search",
           "search_book_cart",
+          "search_book_cart__afterbeat",
           "found_page_books",
+          "found_page_books__afterbeat",
           "search_lost_box",
+          "search_lost_box__afterbeat",
           "found_page_lost",
+          "found_page_lost__afterbeat",
           "search_staff_desk",
+          "search_staff_desk__afterbeat",
           "found_page_clerk",
+          "found_page_clerk__afterbeat",
           "paper_save",
+          "paper_save__afterbeat",
           "home_arrival",
+          "home_arrival__afterbeat",
           "choice_care",
           "preserve_page",
+          "preserve_page__afterbeat",
           "play_first",
+          "play_first__afterbeat",
           "share_note",
+          "share_note__afterbeat",
           "end_archive",
+          "end_archive__afterbeat",
           "end_play",
-          "end_share"
+          "end_play__afterbeat",
+          "end_share",
+          "end_share__afterbeat"
         ],
         "rendered_cells": {
           "schema_version": 2,
           "scene_preview_cells": {
-            "reported": 24,
-            "expected": 24
+            "reported": 45,
+            "expected": 45
           },
           "storyboard_cells": {
-            "reported": 24,
-            "expected": 24
+            "reported": 45,
+            "expected": 45
           }
         }
       }

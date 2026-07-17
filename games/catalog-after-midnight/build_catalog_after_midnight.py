@@ -13,7 +13,8 @@ from PIL import Image, ImageDraw
 
 LAB_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(LAB_ROOT / "scripts"))
-from wscvn_sprite_family import build_locked_sprite_family
+from wscvn_text_layout import normalize_project_text
+from wscvn_sprite_family import build_locked_sprite_family, derive_human_blink
 
 
 GAME_ROOT = Path(__file__).resolve().parent
@@ -447,7 +448,19 @@ def crop_characters() -> dict[str, Path]:
         ]
         crop_box = alpha_bbox(keyed[0])
         prepared = [fit_sprite(cell, crop_box) for cell in keyed]
-        family = build_locked_sprite_family(*prepared)
+        # ImageGen supplies one locked pose master. Talking copies only the
+        # mouth patch; blinking is derived from neutral so the face cannot jump.
+        family = build_locked_sprite_family(
+            prepared[0],
+            prepared[1],
+            prepared[0],
+            blink_regions=(),
+        )
+        family["blink"] = derive_human_blink(
+            family["neutral"],
+            eye_regions=((30, 39, 43, 49), (53, 39, 66, 49)),
+            skin_points=((48, 55), (48, 55)),
+        )
         for frame in frames:
             final = family[frame]
             path = CHAR_ROOT / f"{name}_{frame}.png"
@@ -620,7 +633,7 @@ def make_track() -> dict[str, Any]:
     return {"id": "track_midnight_catalog", "name": "Midnight Catalog", "bpm": 104, "v": 1, "channels": [ch1, ch2, ch3, ch4]}
 
 
-def make_nodes() -> list[dict[str, Any]]:
+def make_nodes_legacy() -> list[dict[str, Any]]:
     title = node_base("title", "title", "Title Screen")
     title.update(
         {
@@ -903,6 +916,145 @@ def make_nodes() -> list[dict[str, Any]]:
     ]
 
 
+def make_nodes() -> list[dict[str, Any]]:
+    """A full midnight shift with two choices and nine distinct conclusions."""
+    world = {
+        "bg_repair_counter": "The repair lamp quietly warms the counter while rain turns the front glass into silver static.",
+        "bg_back_shelf": "Behind the shop, crowded shelves lean close enough to trade their paper smells.",
+        "bg_last_train": "The last train hums under them, carrying the catalog toward a pale morning.",
+    }
+    cadence = [
+        "The shop clock advances with a click much louder than its tiny hands deserve.",
+        "A four-note melody returns, playful enough to keep the late hour from becoming solemn.",
+        "Miki slides an empty sleeve across the counter like dealing a very careful card.",
+        "Nao writes the time in the margin; midnight deserves accurate witnesses.",
+        "Plastic cases settle in the box with soft clicks, each one a modest arrival.",
+        "The test unit glows blue, then dims, as if breathing between borrowed lives.",
+        "Outside, one bicycle crosses the rain and leaves the whole street quiet again.",
+        "They pause before the next item, letting the previous story keep its shape.",
+    ]
+    patience = [
+        "A catalog can count objects, but tonight they want it to remember decisions too.",
+        "Neither of them confuses perfect packaging with proof that a game was loved.",
+        "The box grows lighter while its history grows pleasantly difficult to carry.",
+        "Every method reveals something and hides something else; that is why they compare notes.",
+        "They agree that care should leave evidence without sanding away every human trace.",
+        "What began as overtime now feels like being trusted with a very small archive.",
+        "The train deadline remains real, but rushing would make the work meaningless.",
+        "By morning, the carts need a future, not merely a cleaner description of their past.",
+    ]
+    beat_index = 0
+
+    def paged(*blocks: str) -> str:
+        if any(len(block) > 100 for block in blocks):
+            raise ValueError("dialogue page exceeds 100 characters")
+        return "{pause}".join(blocks)
+
+    def long_scene(node_id: str, name: str, speaker: str, blocks: tuple[str, str], next_id: str,
+                   bg: str, *, pos: str, flag_ops: list[dict[str, Any]] | None = None,
+                   ending: bool = False) -> dict[str, Any]:
+        nonlocal beat_index
+        common = (world[bg], cadence[beat_index % 8], patience[beat_index % 8])
+        # Finish each ending on its authored consequence so route captures do
+        # not collapse when the cadence cycle repeats on the ninth ending.
+        text = paged(*(common + blocks if ending else blocks + common))
+        pivot = node_id in {"cam01", "cam09", "cam17"} or ending
+        beat_index += 1
+        return scene(node_id, name, speaker, text, next_id, bg, pos=pos,
+                     particles="rain" if bg != "bg_back_shelf" else "dust",
+                     screen_fx="none" if ending else "scanline",
+                     music_action="change" if pivot else "keep",
+                     music_track="track_midnight_catalog" if pivot else "", flag_ops=flag_ops)
+
+    title = node_base("title", "title", "Title Screen")
+    title.update({"bgImageId": "bg_repair_counter", "tbStyle": "none", "particles": "rain",
+                  "screenFx": "scanline", "next": "cam01", "titleMain": "CATALOG AFTER MIDNIGHT",
+                  "titleSub": "One box, many former owners", "titleMenu": "Begin|Load",
+                  "musicAction": "change", "musicTrack": "track_midnight_catalog"})
+    pre = [
+        ("cam01", "Closing Light", "Nao", ("The repair shop looks smaller after midnight, as if the shelves finally exhaled.", "One forgotten donation box remains, and the rain has erased our excuse to leave."), "bg_repair_counter", "left"),
+        ("cam02", "The Heavy Box", "Miki", ("Careful with that corner; half these carts survived worse hands than ours.", "The other half may be surviving on optimism, old tape, and extremely polite dust."), "bg_repair_counter", "right"),
+        ("cam03", "Donation Card", "Nao", ("The card says library club, summer years, return what still works.", "No donor name appears, only a train time and a blue thumbprint beside it."), "bg_repair_counter", "left"),
+        ("cam04", "First Wake", "Miki", ("The first cart clicks, then wakes with a title chime far too cheerful for 12:14.", "Its save list holds six names, each followed by the same unfinished summer."), "bg_repair_counter", "right"),
+        ("cam05", "Six Owners", "Nao", ("Yui, Mari, Ken, Toma, Rei, and someone who signed only with a star.", "These are not inventory marks; this box belonged to a small rotating club."), "bg_repair_counter", "left"),
+        ("cam06", "The Old Binder", "Miki", ("I found the shop binder from that year, with one page torn cleanly from the rings.", "The remaining notes praise a lending box that always returned heavier with stories."), "bg_back_shelf", "right"),
+        ("cam07", "Method Matters", "Nao", ("If we catalog labels first, we preserve order before tired batteries confuse us.", "If we boot or read names first, we may preserve a truer kind of sequence."), "bg_back_shelf", "left"),
+        ("cam08", "First Rule", "Miki", ("Choose our rule now, while the box is still a mystery and not a project.", "The method will decide what we call damage, evidence, and a reason to keep going."), "bg_back_shelf", "right"),
+    ]
+    mid = [
+        ("cam09", "Silver Yui", "Miki", ("A sun-faded puzzle cart says YUI in silver pen under the peeling sticker.", "Its save says next summer, which turned out to be a promise the box kept alone."), "bg_repair_counter", "right"),
+        ("cam10", "Shared Scores", "Nao", ("Every title has six scores, never one dominant player and never a blank owner.", "They passed each cart around until everyone left a small, imperfect record."), "bg_repair_counter", "left"),
+        ("cam11", "Bent Manual", "Miki", ("A bent manual contains train sketches, snack rankings, and one excellent boss complaint.", "The softest part of the collection is also the part no price guide can measure."), "bg_back_shelf", "right"),
+        ("cam12", "Repair Note", "Nao", ("Mari replaced this battery and wrote, do not erase Toma even if the checksum complains.", "The repair was technical, but the reason for it was entirely about friendship."), "bg_back_shelf", "left"),
+        ("cam13", "The Club Route", "Miki", ("The six names match stops on the late train, one member joining at each station.", "By the terminal they had traded every cart and written one line in the binder."), "bg_back_shelf", "right"),
+        ("cam14", "Missing Page", "Nao", ("The torn page probably listed the final rotation and what became of the club.", "Without it, the box is accurate only until the moment accuracy matters most."), "bg_back_shelf", "left"),
+        ("cam15", "Under the Foam", "Miki", ("Lift the tray: there is a sealed case beneath it, wrapped in a timetable.", "The title is hidden, but six silver initials circle the unopened edge."), "bg_back_shelf", "right"),
+        ("cam16", "Perfect and Silent", "Nao", ("Opening it would end one kind of perfection and begin a much noisier truth.", "Leaving it sealed would preserve the club's last agreement without explaining it."), "bg_back_shelf", "left"),
+        ("cam17", "Train Time", "Miki", ("The donation card's train leaves in twenty minutes, and the sealed case lists that platform.", "Either coincidence has excellent typography, or the box expects one final rotation."), "bg_last_train", "right"),
+        ("cam18", "Platform Locker", "Nao", ("At platform four, locker six opens with the club's six initials in order.", "Inside waits the missing binder page, dry, flat, and addressed to the next catalogers."), "bg_last_train", "left"),
+        ("cam19", "Next Catalogers", "Miki", ("That is us, apparently; I hoped adulthood would come with less dramatic paperwork.", "The page asks us to test the box, keep the names, and choose how it travels."), "bg_last_train", "right"),
+        ("cam20", "Why It Closed", "Nao", ("The club ended when their library lost its room, not because the friends fell apart.", "They packed one perfect copy as a future starting bell for another shared shelf."), "bg_last_train", "left"),
+        ("cam21", "Nine Minutes", "Miki", ("We have nine minutes before our train and enough battery for exactly one decision.", "Whatever we do, the box will become a museum, a play log, or a lending route."), "bg_last_train", "right"),
+        ("cam22", "The Sealed Bell", "Nao", ("Now the case is not merchandise; it is a bell handed forward by six absent players.", "We can keep it sealed, open it, or photograph the promise before choosing both."), "bg_last_train", "left"),
+        ("cam23", "Six Margins", "Miki", ("The missing page leaves six blank margins, one beside every former member's name.", "They were not omissions; the club reserved space for strangers who might continue the route."), "bg_last_train", "right"),
+        ("cam24", "Nao's First Loan", "Nao", ("My first borrowed game came home late because I feared admitting that I had loved it.", "A patient librarian renewed it and taught me that care can include an honest delay."), "bg_last_train", "left"),
+        ("cam25", "The Seventh Margin", "Miki", ("We write our shop date in the seventh margin before touching the seal or power switch.", "Whatever ritual follows, the record will say two tired people accepted responsibility together."), "bg_last_train", "right"),
+    ]
+    nodes: list[dict[str, Any]] = [title]
+    for i, r in enumerate(pre):
+        node_id, name, speaker, blocks, bg, pos = r
+        nodes.append(long_scene(node_id, name, speaker, blocks, pre[i + 1][0] if i + 1 < len(pre) else "cam_choice_method", bg, pos=pos))
+    nodes.append(choice("cam_choice_method", "Catalog Rule", "What comes first?", [
+        {"text": "Document labels", "target": "cam_method_labels", "flagOps": [set_flag("method_labels")], "condition": ""},
+        {"text": "Boot every cart", "target": "cam_method_boots", "flagOps": [set_flag("method_boots")], "condition": ""},
+        {"text": "Read every name", "target": "cam_method_names", "flagOps": [set_flag("method_names")], "condition": ""},
+    ], "cam_method_labels"))
+    method = [
+        ("cam_method_labels", "Honest Shells", "Nao", ("We log sun fade, replacement screws, and tape without grading away their usefulness.", "The label order reveals that each owner repaired the cart received from another."), "method_labels"),
+        ("cam_method_boots", "Blue Parade", "Miki", ("We boot every cart, and their title screens form a six-part color sequence.", "The sequence spells a locker code through icons no paper catalog would notice."), "method_boots"),
+        ("cam_method_names", "Silver Roll Call", "Nao", ("We read every hidden name before cleaning anything that might erase a letter.", "The order matches train stops and restores the club route from human evidence."), "method_names"),
+    ]
+    for node_id, name, speaker, blocks, flag_name in method:
+        nodes.append(long_scene(node_id, name, speaker, blocks, "cam09", "bg_repair_counter", pos="left" if speaker == "Nao" else "right", flag_ops=[set_flag(flag_name)]))
+    for i, r in enumerate(mid):
+        node_id, name, speaker, blocks, bg, pos = r
+        nodes.append(long_scene(node_id, name, speaker, blocks, mid[i + 1][0] if i + 1 < len(mid) else "cam_choice_case", bg, pos=pos))
+    nodes.append(choice("cam_choice_case", "Case Ritual", "How should the bell be handled?", [
+        {"text": "Keep it sealed", "target": "cam_case_sealed", "flagOps": [set_flag("case_sealed")], "condition": ""},
+        {"text": "Open and test", "target": "cam_case_open", "flagOps": [set_flag("case_open")], "condition": ""},
+        {"text": "Photo, then open", "target": "cam_case_photo", "flagOps": [set_flag("case_photo")], "condition": ""},
+    ], "cam_case_photo"))
+    case_routes = [
+        ("cam_case_sealed", "A Quiet Bell", "Nao", ("I record every edge and leave the seal whole, choosing a traveling museum box.", "The club's last game remains silent, but its six names begin speaking elsewhere."), "cam_branch_sealed"),
+        ("cam_case_open", "The Plastic Sigh", "Miki", ("The plastic sighs, the screen crackles, and a bright club anthem fills the train.", "We start a shared play log, imperfect now and wonderfully alive again."), "cam_branch_open"),
+        ("cam_case_photo", "Proof and Play", "Nao", ("We photograph the seal, then open carefully and save every ribbon and label.", "The box becomes a lending archive with proof of what changed and why."), "cam_branch_photo"),
+    ]
+    for node_id, name, speaker, blocks, target in case_routes:
+        nodes.append(long_scene(node_id, name, speaker, blocks, target, "bg_last_train", pos="left" if speaker == "Nao" else "right"))
+    for suffix in ("sealed", "open", "photo"):
+        nodes.append(branch(f"cam_branch_{suffix}", "Method Payoff", [
+            {"flag": "method_labels", "op": "==", "value": 1, "target": f"cam_end_{suffix}_labels"},
+            {"flag": "method_boots", "op": "==", "value": 1, "target": f"cam_end_{suffix}_boots"},
+            {"flag": "method_names", "op": "==", "value": 1, "target": f"cam_end_{suffix}_names"},
+        ], f"cam_end_{suffix}_labels"))
+    endings = {
+        "cam_end_sealed_labels": ("Traveling Museum", "Nao", "Our condition cards make the unopened box useful without pretending silence is play.", "Each host library adds a date, and the six-owner sequence remains intact."),
+        "cam_end_sealed_boots": ("Blue Sequence", "Miki", "We preserve the sealed bell but tour the six playable carts in their recovered order.", "Every title chime leads toward the quiet seventh case like a respectful countdown."),
+        "cam_end_sealed_names": ("Silver Roll Call", "Nao", "The sealed case rests beside six enlarged name cards, never reduced to market value.", "At every stop, a new club reads the old roll before adding its own."),
+        "cam_end_open_labels": ("Living Catalog", "Miki", "The opened anthem joins a catalog that records every repaired edge and honest scar.", "Nothing is mint, everything works, and the midnight box finally exhales."),
+        "cam_end_open_boots": ("Play Log Dawn", "Miki", "We play all seven in sequence and write one unruly line after every title screen.", "The first says tested at 4:12; the second says laughed before the train moved."),
+        "cam_end_open_names": ("Seventh Name", "Nao", "After opening, we keep the six saves and add the shop as a seventh careful owner.", "The box returns to lending with its human order protected inside every case."),
+        "cam_end_photo_labels": ("Proof Box", "Nao", "Before each loan, the archive shows exactly what was sealed, opened, and repaired.", "Care becomes visible labor instead of a claim printed on a grading label."),
+        "cam_end_photo_boots": ("Borrowed Anthem", "Miki", "The photographed seal travels with a test log and the newly audible club anthem.", "Borrowers return the box with scores, jokes, and batteries that are never quite full."),
+        "cam_end_photo_names": ("Next Summer", "Nao", "We place Yui's silver promise first and invite six new names onto a removable card.", "The old writing stays untouched while next summer finally receives an answer."),
+    }
+    for node_id, (name, speaker, a, b) in endings.items():
+        nodes.append(long_scene(node_id, f"Good End: {name}", speaker, (a, b), "end", "bg_last_train",
+                                pos="left" if speaker == "Nao" else "right", ending=True))
+    nodes.append(end_node())
+    return nodes
+
+
 def make_project(backgrounds: dict[str, Path], characters: dict[str, Path]) -> dict[str, Any]:
     created, modified = project_timestamps()
     bg_names = {
@@ -931,15 +1083,12 @@ def make_project(backgrounds: dict[str, Path], characters: dict[str, Path]) -> d
         "startNodeId": "title",
         "nodes": make_nodes(),
         "flags": [
-            {"name": "catalog_score", "initial": 0},
-            {"name": "play_score", "initial": 0},
-            {"name": "gift_score", "initial": 0},
-            {"name": "sealed_case", "initial": 0},
-            {"name": "opened_case", "initial": 0},
-            {"name": "photo_case", "initial": 0},
-            {"name": "future_shelf", "initial": 0},
-            {"name": "future_log", "initial": 0},
-            {"name": "future_lending", "initial": 0},
+            {"name": "method_labels", "initial": 0},
+            {"name": "method_boots", "initial": 0},
+            {"name": "method_names", "initial": 0},
+            {"name": "case_sealed", "initial": 0},
+            {"name": "case_open", "initial": 0},
+            {"name": "case_photo", "initial": 0},
         ],
         "tracks": [make_track()],
         "assets": {
@@ -1111,7 +1260,7 @@ def main() -> int:
     generate_character_source()
     backgrounds = crop_backgrounds()
     characters = crop_characters()
-    project = make_project(backgrounds, characters)
+    project = normalize_project_text(make_project(backgrounds, characters))
     PROJECT_PATH.write_text(json.dumps(project, indent=2) + "\n", encoding="utf-8")
     make_contact_sheet(backgrounds, characters)
     write_report(project, backgrounds, characters)

@@ -1,22 +1,27 @@
 {
   "schema_version": 1,
   "approval_type": "wscvn_sprite_audition_approval",
-  "approved_at": "2026-07-11T00:08:37+00:00",
+  "approved_at": "2026-07-17T02:39:41+00:00",
   "reviewer": "codex",
-  "notes": "Approved Mira worried action pose with receiver and pose-specific face animation.",
+  "notes": "Reapproved current compact eye-band blink derivation after exact runtime audition inspection.",
   "character": "mira_action",
   "sheet_kind": "expression",
+  "runtime_ready": false,
   "labels": [
     "action"
   ],
   "tool_provenance": [
     {
       "path": "scripts/audition_wscvn_sprite_sheet.py",
-      "sha256": "ee4ce1260197c0e54fbeb8de8d22d82a0468c0b4861bb3bcef96f61c453071cc"
+      "sha256": "06f204ed6bb586a2a642c26271481240ac5bd26645c0335dd0a3e2e7f6068cba"
     },
     {
       "path": "scripts/make_signal_before_dawn_slice.py",
-      "sha256": "0733b750ba26a31f91e3befad301f4705683f6cc09cd17369367d30fcf4de296"
+      "sha256": "c48f872b41a2bbe0310229ffd35ed4786096e7d886595f950605efcf622afc90"
+    },
+    {
+      "path": "scripts/wscvn_sprite_family.py",
+      "sha256": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
     }
   ],
   "quality": {
@@ -46,11 +51,11 @@
   },
   "audition_report": {
     "path": "assets/signal-before-dawn-slice/auditions/mira_action_pose_audition.json",
-    "sha256": "3e53660e6f4d8f8a8552af7980b4d357fbfdd67620b52ec4ab7d59d42f046a9c"
+    "sha256": "630860bae7d57bce55ff5523f05c4411ca62f0c950e46c81d785ec206e410925"
   },
   "audition_png": {
     "path": "assets/signal-before-dawn-slice/auditions/mira_action_pose_audition.png",
-    "sha256": "65edbd2aac7793e4aab1436feeed2b6b5c878f6eb2bd87490999d4796d065933"
+    "sha256": "1611012bd26ff5b37f91a7befe0ef95bedd4375ece94f3af10fb2f2485a7f9c2"
   },
   "sources": [
     {
@@ -70,7 +75,7 @@
     },
     {
       "path": "assets/signal-before-dawn-slice/characters/mira_action_blink.png",
-      "sha256": "e02875ffc9dbdfc442f28b34996ea11061c1c9cac6f7c3143ca3840a133aaaf1"
+      "sha256": "ac424da267704f6fc40cf5f28ede0f75d4d08b793afa41231829f10db16054d5"
     }
   ]
 }

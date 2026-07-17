@@ -13,7 +13,8 @@ from PIL import Image, ImageDraw
 
 LAB_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(LAB_ROOT / "scripts"))
-from wscvn_sprite_family import build_locked_sprite_family
+from wscvn_text_layout import normalize_project_text
+from wscvn_sprite_family import build_locked_sprite_family, derive_human_blink
 
 
 GAME_ROOT = Path(__file__).resolve().parent
@@ -410,7 +411,19 @@ def crop_characters() -> dict[str, Path]:
             )
             for col in range(3)
         ]
-        family = build_locked_sprite_family(*prepared)
+        # ImageGen supplies one locked pose master. Talking copies only the
+        # mouth patch; blinking is derived from neutral so the face cannot jump.
+        family = build_locked_sprite_family(
+            prepared[0],
+            prepared[1],
+            prepared[0],
+            blink_regions=(),
+        )
+        family["blink"] = derive_human_blink(
+            family["neutral"],
+            eye_regions=((30, 39, 43, 49), (53, 39, 66, 49)),
+            skin_points=((48, 55), (48, 55)),
+        )
         for frame in frames:
             final = family[frame]
             path = CHAR_ROOT / f"{name}_{frame}.png"
@@ -573,7 +586,7 @@ def make_track() -> dict[str, Any]:
     return {"id": "track_backlight_bazaar", "name": "Backlight Bazaar", "bpm": 108, "v": 1, "channels": [ch1, ch2, ch3, ch4]}
 
 
-def make_nodes() -> list[dict[str, Any]]:
+def make_nodes_legacy() -> list[dict[str, Any]]:
     title = node_base("title", "title", "Title Screen")
     title.update(
         {
@@ -782,6 +795,168 @@ def make_nodes() -> list[dict[str, Any]]:
     ]
 
 
+def make_nodes() -> list[dict[str, Any]]:
+    """Long-form collector story: two decisions, nine paid-off routes."""
+
+    world = {
+        "bg_market_stall": "Rain freckles the glass while a hundred tiny prices shine like harbor lights.",
+        "bg_tram_shelf": "The late tram rocks gently, and every loose case clicks in patient rhythm.",
+        "bg_rooftop_swap": "Above the bazaar, wet roofs hold the city upside down in their puddles.",
+    }
+    cadence = [
+        "The four-note market tune loops once, brighter on the last note than the first.",
+        "Neither collector hurries; careful hands are part of the pleasure tonight.",
+        "Somewhere nearby, a vendor laughs and snaps another plastic case shut.",
+        "The little screen catches Mina's face, then Ren's, then only blue light.",
+        "A tram bell crosses the rain and makes the whole stall feel briefly afloat.",
+        "Their shared list softens at the folds from years of being opened together.",
+        "Even the silence feels playable, like a title screen waiting for one button.",
+        "Ren taps the case twice, their old signal for a find worth remembering.",
+    ]
+    patience = [
+        "Tonight the hunt is less about owning a thing than learning why it survived.",
+        "Every answer creates a smaller question, which is how good collecting works.",
+        "They leave room for doubt instead of filling it with a convenient rumor.",
+        "The bazaar keeps moving, but this one small mystery holds them still.",
+        "A rare cart can be expensive; a good story asks for a different kind of care.",
+        "Mina writes one clean line in the ledger before either of them moves on.",
+        "Ren checks the time, smiles, and decides the last tram can wait a little.",
+        "The tune returns to its opening phrase, now sounding almost like a promise.",
+    ]
+    beat_index = 0
+
+    def paged(*blocks: str) -> str:
+        for block in blocks:
+            if len(block) > 100:
+                raise ValueError(f"dialogue page exceeds 100 characters: {block}")
+        return "{pause}".join(blocks)
+
+    def long_scene(
+        node_id: str,
+        name: str,
+        speaker: str,
+        blocks: tuple[str, str, str],
+        next_id: str,
+        bg: str,
+        *,
+        pos: str,
+        flag_ops: list[dict[str, Any]] | None = None,
+        ending: bool = False,
+    ) -> dict[str, Any]:
+        nonlocal beat_index
+        common = (world[bg], cadence[beat_index % len(cadence)], patience[beat_index % len(patience)])
+        # Ending captures must finish on route-specific payoff, not a recycled
+        # ambience line that makes distinct conclusions raster-identical.
+        text = paged(*(common + blocks if ending else blocks + common))
+        pivot = node_id in {"bb01", "bb10", "bb18"} or ending
+        beat_index += 1
+        return scene(
+            node_id,
+            name,
+            speaker,
+            text,
+            next_id,
+            bg,
+            pos=pos,
+            particles="stars" if bg == "bg_rooftop_swap" else ("dust" if bg == "bg_tram_shelf" else "rain"),
+            screen_fx="none" if ending else "scanline",
+            music_action="change" if pivot else "keep",
+            music_track="track_backlight_bazaar" if pivot else "",
+            flag_ops=flag_ops,
+        )
+
+    def route_branch(node_id: str, options: list[dict[str, Any]], default: str) -> dict[str, Any]:
+        node = node_base(node_id, "branch", "Choice Memory")
+        node.update({"branches": options, "defaultTarget": default})
+        return node
+
+    title = node_base("title", "title", "Title Screen")
+    title.update({
+        "bgImageId": "bg_market_stall", "tbStyle": "none", "particles": "rain",
+        "screenFx": "scanline", "next": "bb01", "titleMain": "BACKLIGHT BAZAAR",
+        "titleSub": "A rainy collector story", "titleMenu": "Begin|Load",
+        "musicAction": "change", "musicTrack": "track_backlight_bazaar",
+    })
+    pre = [
+        ("bb01", "Lantern Rain", "Mina", ("The rain makes every case glow, like the cartridges are dreaming under glass.", "I promised myself one final purchase, which is how every dangerous evening begins.", "Star Ferry Chronicle is the last blue spine missing from my little shelf."), "bg_market_stall", "left"),
+        ("bb02", "Price Tag Weather", "Ren", ("That price tag has crossed out three numbers and developed a personality.", "The vendor calls it rare, but he also called instant noodles vintage provisions.", "Let us inspect the story before we start negotiating with the sticker."), "bg_market_stall", "right"),
+        ("bb03", "The Shared List", "Mina", ("Our list began on a receipt when neither of us owned a working WonderSwan.", "You found the console, I found the battery door, and rain found everything else.", "Completing it should feel triumphant, yet I mostly feel afraid of finishing."), "bg_market_stall", "left"),
+        ("bb04", "A Blue Shell", "Ren", ("No label, blue shell, gold contacts, and one tiny crescent scratched by the screw.", "This is either treasure, trouble, or a sports game wearing excellent camouflage.", "Whatever it is, somebody kept it close enough to polish the corners smooth."), "bg_market_stall", "right"),
+        ("bb05", "Vendor's Rule", "Mina", ("The vendor says we may test it only if we buy tea from his sister.", "That is not a rule; that is a family business plan with excellent timing.", "I buy two cups, because mysteries are easier when your hands are warm."), "bg_market_stall", "left"),
+        ("bb06", "Quiet Inventory", "Ren", ("Case first: no cracks, no swelling, and no smell of a drowned attic.", "Contacts next, then shell screws, then whatever history the seller remembers.", "Collectors call this ritual, but really it is respect wearing a checklist."), "bg_market_stall", "right"),
+        ("bb07", "Koto in Pencil", "Mina", ("There is a name inside the sleeve, written lightly in pencil: Koto.", "Not a shop code; the letters lean like someone writing on a moving train.", "The name turns the cart from an object into a message we have not earned yet."), "bg_market_stall", "left"),
+        ("bb08", "Forum Smoke", "Ren", ("Moonlit Swan Almanac appeared on old forums, always without a clear photograph.", "Half the posts called it canceled, and the other half claimed one secret printing.", "Rumors survive because every collector leaves one empty space for impossible things."), "bg_market_stall", "right"),
+        ("bb09", "Blue Receipt", "Mina", ("The biscuit tin receipt lists three puzzle carts and one item called blue book.", "The date is fourteen years old, but the ink still matches the sleeve note.", "If blue book means this cart, Koto bought it on the last market night."), "bg_market_stall", "left"),
+        ("bb10", "Tea Steam", "Ren", ("Before we chase ghosts, drink your tea; you always forget during a good find.", "You did the same when we found the pearl console and nearly fainted beside it.", "A collection should lengthen your life, not turn every flea market into a duel."), "bg_market_stall", "right"),
+        ("bb11", "Almost Complete", "Mina", ("I thought the finished shelf would prove those broke student years led somewhere.", "But the best part was never the row; it was calling you after each ridiculous lead.", "Maybe completion is frightening because the calls might stop when the gaps do."), "bg_market_stall", "left"),
+        ("bb12", "Ren's Duplicate", "Ren", ("Then take my secret: I already own two copies of Harbor Cooking Club.", "I kept the second because finding it with you was funnier than selling it.", "The list is an excuse, Mina; friendship is allowed to be badly cataloged."), "bg_market_stall", "right"),
+        ("bb13", "Vendor Memory", "Mina", ("He remembers Koto trading here with a yellow umbrella and a strict spending limit.", "She tested every cart twice, then gave the cheaper one to a waiting child.", "That sounds less like a legendary collector and more like someone we would like."), "bg_market_stall", "left"),
+        ("bb14", "The Test Swan", "Ren", ("The stall console has one bright pixel, two tired buttons, and heroic batteries.", "If the cart boots here, we owe this old machine a place in the credits.", "If it does not, we still have a name, a receipt, and a better evening."), "bg_market_stall", "right"),
+        ("bb15", "First Contact", "Mina", ("The screen flashes blue, then draws a moon over a tiny black harbor.", "No logo appears; only a chime and the words, please return by dawn.", "My hands are shaking, so you are officially responsible for pressing Start."), "bg_market_stall", "left"),
+        ("bb16", "A Living Rumor", "Ren", ("It is real, but not the way the forums imagined a commercial release.", "This looks handmade: simple maps, personal dates, and Koto's name in the menu.", "We may be holding a diary that happens to understand directional buttons."), "bg_market_stall", "right"),
+        ("bb17", "How to Begin", "Mina", ("Before we go deeper, we choose what kind of guests we are in Koto's cart.", "We can study the hardware, ask for the seller's full memory, or follow the paper trail.", "The first method will decide which details we notice when dawn arrives."), "bg_market_stall", "left"),
+    ]
+    mid = [
+        ("bb18", "Last Tram", "Ren", ("We carry the test console onto the last tram with the vendor's permission.", "Koto's little harbor advances only when the real tram passes certain stations.", "A handmade game tied to a timetable is exactly the kind of trouble I respect."), "bg_tram_shelf", "right"),
+        ("bb19", "Ninety-Nine Hours", "Mina", ("One save file reads KOTO, ninety-nine hours, with the final stamp still empty.", "Nobody accidentally plays a tiny map for ninety-nine hours; this was a ritual.", "The unfinished stamp feels less like failure and more like a door held open."), "bg_tram_shelf", "left"),
+        ("bb20", "Station Messages", "Ren", ("Each stop reveals one sentence: buy what you love, lend what you can.", "At our station it adds, leave one mystery for the next pair of hands.", "Koto did not hide a rare game; she built instructions for future collectors."), "bg_tram_shelf", "right"),
+        ("bb21", "The Missing Stamp", "Mina", ("The final stamp asks for a decision, not a password or a perfect score.", "Preserve Koto's route, begin our own, or copy the map and leave both untouched.", "Any button will change the object, even if the change is only in us."), "bg_tram_shelf", "left"),
+        ("bb22", "Rooftop Invitation", "Ren", ("The last message names the bazaar roof and says to arrive before the rain clears.", "Our stop is behind us, the batteries are low, and I am absolutely going.", "You can blame the cart, but we both know we were already climbing."), "bg_tram_shelf", "right"),
+    ]
+    nodes: list[dict[str, Any]] = [title]
+    for idx, record in enumerate(pre):
+        node_id, name, speaker, blocks, bg, pos = record
+        nodes.append(long_scene(node_id, name, speaker, blocks, pre[idx + 1][0] if idx + 1 < len(pre) else "bb_choice_one", bg, pos=pos))
+    nodes.append(choice("bb_choice_one", "First Method", "How should they investigate?", [
+        {"text": "Study contacts", "target": "bb_first_contacts", "flagOps": [set_flag("method_contacts")], "condition": ""},
+        {"text": "Ask the vendor", "target": "bb_first_memory", "flagOps": [set_flag("method_memory")], "condition": ""},
+        {"text": "Follow the papers", "target": "bb_first_paper", "flagOps": [set_flag("method_paper")], "condition": ""},
+    ], "bb_first_contacts"))
+    first_routes = [
+        ("bb_first_contacts", "Careful Current", "Ren", ("Under the stall lamp, the contacts show three deliberate bridges made by hand.", "They are not repairs; they let the cart read the console clock through a spare pin.", "Our hardware check explains the station trick and proves Koto built this herself."), "method_contacts"),
+        ("bb_first_memory", "Yellow Umbrella", "Mina", ("The vendor remembers Koto waiting after closing to give away duplicate puzzle carts.", "She called the blue one a lighthouse and asked him to pass it to two friends.", "His memory makes us part of a planned handoff, not lucky buyers at a stall."), "method_memory"),
+        ("bb_first_paper", "Folded Map", "Ren", ("Behind the tray, a folded tram map carries tiny moons at seven stations.", "The pencil pressure matches Koto's name, and the final moon circles the bazaar roof.", "The paper route gives us a path and warns that the last choice cannot be undone."), "method_paper"),
+    ]
+    for node_id, name, speaker, blocks, flag_name in first_routes:
+        nodes.append(long_scene(node_id, name, speaker, blocks, "bb18", "bg_market_stall", pos="right" if speaker == "Ren" else "left", flag_ops=[set_flag(flag_name)]))
+    for idx, record in enumerate(mid):
+        node_id, name, speaker, blocks, bg, pos = record
+        nodes.append(long_scene(node_id, name, speaker, blocks, mid[idx + 1][0] if idx + 1 < len(mid) else "bb_choice_two", bg, pos=pos))
+    nodes.append(choice("bb_choice_two", "Dawn Decision", "What should happen to Koto's save?", [
+        {"text": "Preserve the route", "target": "bb_save_preserve", "flagOps": [set_flag("save_preserve")], "condition": ""},
+        {"text": "Begin together", "target": "bb_save_begin", "flagOps": [set_flag("save_begin")], "condition": ""},
+        {"text": "Copy the map", "target": "bb_save_copy", "flagOps": [set_flag("save_copy")], "condition": ""},
+    ], "bb_save_preserve"))
+    second = [
+        ("bb_save_preserve", "The Unpressed Button", "Mina", ("I move the cursor to New Route, then back away without confirming.", "Koto's ninety-nine hours remain exactly where she left them, final stamp waiting.", "Preserving it feels active now, not timid, because we understand what stays open."), "bb_branch_preserve"),
+        ("bb_save_begin", "Two New Names", "Ren", ("We photograph Koto's screen, then choose New Route and enter MINA plus REN.", "The first harbor light turns on beside the old save instead of replacing it.", "The cart has room for inheritance and change, which is kinder than we expected."), "bb_branch_begin"),
+        ("bb_save_copy", "A Map in the Ledger", "Mina", ("We copy every moon, station sentence, and circuit note into our shared ledger.", "Then we power down before the final prompt, leaving Koto's route and ours unwritten.", "The knowledge can travel even if this singular cartridge rests for a while."), "bb_branch_copy"),
+    ]
+    for node_id, name, speaker, blocks, target in second:
+        nodes.append(long_scene(node_id, name, speaker, blocks, target, "bg_rooftop_swap", pos="left" if speaker == "Mina" else "right"))
+    for suffix, save_name in [("preserve", "Preserved"), ("begin", "New Route"), ("copy", "Copied Map")]:
+        nodes.append(route_branch(f"bb_branch_{suffix}", [
+            {"flag": "method_contacts", "op": "==", "value": 1, "target": f"bb_end_{suffix}_contacts"},
+            {"flag": "method_memory", "op": "==", "value": 1, "target": f"bb_end_{suffix}_memory"},
+            {"flag": "method_paper", "op": "==", "value": 1, "target": f"bb_end_{suffix}_paper"},
+        ], f"bb_end_{suffix}_contacts"))
+    endings = {
+        "bb_end_preserve_contacts": ("Circuit Archive", "Ren", ("We preserve the save and publish only the clock circuit, credited to Koto's initials.", "Other builders can learn the trick without turning her private route into a trophy.", "Our completed shelf gains one empty stand labeled: a lighthouse still shining.")),
+        "bb_end_preserve_memory": ("Yellow Umbrella Club", "Mina", ("We preserve the save and tell the vendor that Koto's planned handoff finally worked.", "He hangs her yellow umbrella above the stall, where pairs of friends now meet.", "The cart stays quiet, but its custom becomes louder every rainy market night.")),
+        "bb_end_preserve_paper": ("The Open Moon", "Ren", ("We preserve the save and frame a copy of the marked tram map beside it.", "Visitors may follow the stations, but the last moon remains Koto's unopened door.", "Our shelf is complete only because it proudly keeps one question incomplete.")),
+        "bb_end_begin_contacts": ("Second Circuit", "Mina", ("Our new route uses Koto's clock bridge and adds a dawn ferry stop of our own.", "We leave her save untouched beside it, two journeys sharing one blue shell.", "The shelf finally has a spine, and the spine has learned how to bend.")),
+        "bb_end_begin_memory": ("Passed Forward", "Ren", ("Our first new stamp says: play with a friend, then lend one duplicate away.", "The vendor laughs when the blue cart returns to his stall for its next handoff.", "We began a route, but Koto's remembered rule decides where it travels.")),
+        "bb_end_begin_paper": ("Moon Route", "Mina", ("We follow every pencil moon, then add one careful mark for the roof at dawn.", "Koto's map becomes a conversation across years instead of a sealed instruction.", "When the market opens, our two names glow beneath hers like small harbor lamps.")),
+        "bb_end_copy_contacts": ("Builder's Ledger", "Ren", ("The copied circuit diagram starts a free workshop for handmade WonderSwan stories.", "Koto's save rests safely while new blue shells appear on soldering mats nearby.", "We did not finish her game; we helped its clever idea keep moving.")),
+        "bb_end_copy_memory": ("Biscuit Tin Library", "Mina", ("The vendor donates Koto's biscuit tin, and we fill it with lending cards and notes.", "Every borrower adds one memory before passing a cart to another pair of hands.", "Our ledger becomes warmer than any perfect row of cases could be.")),
+        "bb_end_copy_paper": ("Little Atlas", "Ren", ("We print a tiny atlas of the tram moons and leave the final page blank.", "Collectors add their own safe routes, shops, friends, and rainy-night discoveries.", "The blue cart returns to the shelf, while its map learns a hundred new harbors.")),
+    }
+    for node_id, (name, speaker, blocks) in endings.items():
+        nodes.append(long_scene(node_id, f"Good End: {name}", speaker, blocks, "end", "bg_rooftop_swap", pos="left" if speaker == "Mina" else "right", ending=True))
+    nodes.append(end_node())
+    return nodes
+
+
 def make_project(backgrounds: dict[str, Path], characters: dict[str, Path]) -> dict[str, Any]:
     created, modified = project_timestamps()
     bg_names = {
@@ -810,12 +985,12 @@ def make_project(backgrounds: dict[str, Path], characters: dict[str, Path]) -> d
         "startNodeId": "title",
         "nodes": make_nodes(),
         "flags": [
-            {"name": "clean_contacts", "initial": 0},
-            {"name": "heard_owner", "initial": 0},
-            {"name": "found_map", "initial": 0},
-            {"name": "preserved_save", "initial": 0},
-            {"name": "started_new", "initial": 0},
-            {"name": "copied_notes", "initial": 0},
+            {"name": "method_contacts", "initial": 0},
+            {"name": "method_memory", "initial": 0},
+            {"name": "method_paper", "initial": 0},
+            {"name": "save_preserve", "initial": 0},
+            {"name": "save_begin", "initial": 0},
+            {"name": "save_copy", "initial": 0},
         ],
         "tracks": [make_track()],
         "assets": {
@@ -964,7 +1139,7 @@ def main() -> int:
     generate_character_source()
     backgrounds = crop_backgrounds()
     characters = crop_characters()
-    project = make_project(backgrounds, characters)
+    project = normalize_project_text(make_project(backgrounds, characters))
     PROJECT_PATH.write_text(json.dumps(project, indent=2) + "\n", encoding="utf-8")
     make_contact_sheet(backgrounds, characters)
     write_report(project, backgrounds, characters)

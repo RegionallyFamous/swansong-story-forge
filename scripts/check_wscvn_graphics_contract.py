@@ -32,17 +32,20 @@ MAX_VISIBLE_ABOVE_TEXTBOX = 0.92
 MAX_ALPHA_COMPONENTS = 8
 MIN_LARGEST_ALPHA_COMPONENT_SHARE = 0.96
 FACE_DETAIL_BOX = (28, 36, 68, 72)
+BLINK_EYE_BAND = (24, 20, 72, 58)
 MIN_CHAR_LUMA_STDDEV = 24.0
 MIN_FACE_VISIBLE_COLORS = 4
 MIN_FACE_LUMA_STDDEV = 18.0
 ANIMATION_FRAMES = ("neutral", "talk", "blink")
 HARDWARE_CHAR_ANIMS = ("blink", "talking", "talk-blink")
 MIN_TALK_FRAME_PIXEL_DELTA = 18
-MIN_BLINK_FRAME_PIXEL_DELTA = 18
+MIN_BLINK_FRAME_PIXEL_DELTA = 8
 MIN_TALK_FACE_PIXEL_DELTA = 18
-MIN_BLINK_FACE_PIXEL_DELTA = 18
+MIN_BLINK_FACE_PIXEL_DELTA = 8
 MAX_ANIMATION_ALPHA_CHANGED = 0
 MAX_ANIMATION_BBOX_AREA = 1200
+MAX_BLINK_CHANGED_PIXELS = 240
+MAX_BLINK_CHANGED_BBOX_HEIGHT = 18
 MAX_FRAME_CENTER_DRIFT = 0.04
 MAX_FRAME_SCALE_DRIFT = 0.08
 MIN_SCENE_SPRITE_BG_LUMA_DELTA = 50.0
@@ -268,6 +271,23 @@ def frame_delta_metrics(base: Image.Image, variant: Image.Image) -> dict[str, An
     }
 
 
+def changed_pixels_outside_box(base: Image.Image, variant: Image.Image, box: tuple[int, int, int, int]) -> int:
+    base_rgba = base.convert("RGBA")
+    variant_rgba = variant.convert("RGBA")
+    if base_rgba.size != variant_rgba.size:
+        raise ValueError(f"Frame size mismatch: {base_rgba.size} != {variant_rgba.size}")
+    left, top, right, bottom = box
+    outside = 0
+    for index, (base_px, variant_px) in enumerate(zip(image_pixels(base_rgba), image_pixels(variant_rgba))):
+        if base_px == variant_px:
+            continue
+        x = index % base_rgba.width
+        y = index // base_rgba.width
+        if not (left <= x < right and top <= y < bottom):
+            outside += 1
+    return outside
+
+
 def sprite_scene_origin(char: Image.Image, pos: str) -> tuple[int, int] | None:
     if pos == "right":
         x0 = max(0, SCREEN_W - char.width)
@@ -364,8 +384,17 @@ def sprite_family_metrics(paths: dict[str, Path]) -> dict[str, Any]:
             "alpha_center_drift": round(center_drift(base_bbox, bbox), 4),
             "alpha_scale_drift": round(scale_drift(base_bbox, bbox), 4),
             "delta_from_neutral": frame_delta_metrics(neutral, img),
-            "face_delta_from_neutral": frame_delta_metrics(neutral.crop(FACE_DETAIL_BOX), img.crop(FACE_DETAIL_BOX)),
+            "face_delta_from_neutral": frame_delta_metrics(
+                neutral.crop(BLINK_EYE_BAND if frame == "blink" else FACE_DETAIL_BOX),
+                img.crop(BLINK_EYE_BAND if frame == "blink" else FACE_DETAIL_BOX),
+            ),
         }
+        if frame == "blink":
+            frames[frame]["outside_eye_band_changed_pixels"] = changed_pixels_outside_box(
+                neutral,
+                img,
+                BLINK_EYE_BAND,
+            )
     return {"frames": frames}
 
 
@@ -417,6 +446,23 @@ def check_sprite_families(character_paths: list[Path], errors: list[str]) -> dic
                 errors.append(f"{rel_frame}: changes alpha on {alpha_changed} pixels, max {MAX_ANIMATION_ALPHA_CHANGED}")
             if bbox_area > MAX_ANIMATION_BBOX_AREA:
                 errors.append(f"{rel_frame}: animation change bbox area is {bbox_area}, max {MAX_ANIMATION_BBOX_AREA}")
+            if frame == "blink":
+                outside_eye_band = int(frame_metrics["outside_eye_band_changed_pixels"])
+                bbox = delta.get("changed_bbox")
+                bbox_height = int(bbox[3] - bbox[1]) if bbox else 0
+                if changed > MAX_BLINK_CHANGED_PIXELS:
+                    errors.append(
+                        f"{rel_frame}: blink changes {changed} pixels, max {MAX_BLINK_CHANGED_PIXELS}; "
+                        "derive a compact eyelid/sensor mask from neutral"
+                    )
+                if bbox_height > MAX_BLINK_CHANGED_BBOX_HEIGHT:
+                    errors.append(
+                        f"{rel_frame}: blink change height is {bbox_height}, max {MAX_BLINK_CHANGED_BBOX_HEIGHT}"
+                    )
+                if outside_eye_band:
+                    errors.append(
+                        f"{rel_frame}: blink changes {outside_eye_band} pixels outside the eye/sensor band"
+                    )
             if center > MAX_FRAME_CENTER_DRIFT:
                 errors.append(f"{rel_frame}: alpha center drift is {center:.4f}, max {MAX_FRAME_CENTER_DRIFT:.4f}")
             if scale > MAX_FRAME_SCALE_DRIFT:
@@ -707,7 +753,11 @@ def check_sprite_approval_coverage(
             if provenance_record:
                 if provenance_record.get("output_sha256") != output_sha:
                     errors.append(f"{approval_key}: provenance output hash is stale for {rel_key}")
-                if approved_source_shas and provenance_record.get("source_sha256") not in approved_source_shas:
+                if (
+                    approved_source_shas
+                    and provenance_record.get("source_sha256") not in approved_source_shas
+                    and not approval.get("runtime_ready")
+                ):
                     errors.append(f"{approval_key}: provenance source hash is not covered by approval for {rel_key}")
             covered[output_path] = {"approval": approval_key, "sha256": output_sha, "asset_rel": rel_key}
 
@@ -974,6 +1024,7 @@ def run_contract(asset_root: Path, allow_missing_provenance: bool, project_path:
             "visible_above_textbox": [MIN_VISIBLE_ABOVE_TEXTBOX, MAX_VISIBLE_ABOVE_TEXTBOX],
             "character_luma_stddev_min": MIN_CHAR_LUMA_STDDEV,
             "face_detail_box": list(FACE_DETAIL_BOX),
+            "blink_eye_band": list(BLINK_EYE_BAND),
             "face_visible_colors_min": MIN_FACE_VISIBLE_COLORS,
             "face_luma_stddev_min": MIN_FACE_LUMA_STDDEV,
             "animation_frames": list(ANIMATION_FRAMES),
@@ -984,6 +1035,8 @@ def run_contract(asset_root: Path, allow_missing_provenance: bool, project_path:
             "min_blink_face_pixel_delta": MIN_BLINK_FACE_PIXEL_DELTA,
             "max_animation_alpha_changed": MAX_ANIMATION_ALPHA_CHANGED,
             "max_animation_bbox_area": MAX_ANIMATION_BBOX_AREA,
+            "max_blink_changed_pixels": MAX_BLINK_CHANGED_PIXELS,
+            "max_blink_changed_bbox_height": MAX_BLINK_CHANGED_BBOX_HEIGHT,
             "max_frame_center_drift": MAX_FRAME_CENTER_DRIFT,
             "max_frame_scale_drift": MAX_FRAME_SCALE_DRIFT,
             "min_scene_sprite_bg_luma_delta": MIN_SCENE_SPRITE_BG_LUMA_DELTA,

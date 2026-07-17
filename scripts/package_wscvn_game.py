@@ -27,6 +27,25 @@ SCREENSHOT_MEMBERS = {
     "image/png": "evidence/emulator-screenshot.png",
     "image/jpeg": "evidence/emulator-screenshot.jpg",
 }
+SWANSONG_PLAYTHROUGH_REPORT = "reports/swansong-playthrough-report.json"
+
+
+def swansong_evidence_members(report: dict[str, Any]) -> list[tuple[str, Path]]:
+    result: list[tuple[str, Path]] = []
+    for index, route in enumerate(report.get("routes") or [], start=1):
+        if not isinstance(route, dict):
+            continue
+        route_id = str(route.get("route_id") or f"route-{index}")
+        for key, suffix in (("ending_capture", "ending.png"), ("audio_evidence", "audio.wav")):
+            fact = route.get(key) if isinstance(route.get(key), dict) else {}
+            if key == "audio_evidence":
+                fact = fact.get("clip") if isinstance(fact.get("clip"), dict) else {}
+            source = fact.get("path")
+            if source:
+                result.append(
+                    (f"evidence/swansong-playthrough/{route_id}-{suffix}", Path(str(source)))
+                )
+    return result
 
 
 def sha256(path: Path) -> str:
@@ -180,7 +199,9 @@ def write_release_summary(
     smoke: dict[str, Any],
     readiness: dict[str, Any],
     audit_result: dict[str, Any],
+    playthrough: dict[str, Any] | None = None,
 ) -> Path:
+    playthrough = playthrough or {}
     build_facts = build.get("facts") or {}
     readiness_facts = readiness.get("facts") or {}
     project_counts = readiness_facts.get("project_counts") or build_facts.get("project_counts") or {}
@@ -202,6 +223,8 @@ def write_release_summary(
     readability = (readiness_facts.get("background_readability") or {}).get("backgrounds") or []
     smoke_facts = smoke.get("facts") or {}
     rom_info = build_facts.get("rom") or {}
+    swansong_app = playthrough.get("swansong_app") or {}
+    playthrough_routes = playthrough.get("routes") or []
     mean_values = [item.get("textbox_mean_luma") for item in readability if item.get("textbox_mean_luma") is not None]
     noise_values = [item.get("textbox_luma_stddev") for item in readability if item.get("textbox_luma_stddev") is not None]
     alpha_ok = all(item.get("binary_alpha") for item in characters) if characters else False
@@ -214,6 +237,8 @@ def write_release_summary(
         f"- Mednafen module: `{smoke_facts.get('module')}`",
         f"- Recorded/real checksum: `{smoke_facts.get('recorded_checksum')}` / `{smoke_facts.get('real_checksum')}`",
         *smoke_visual_summary_lines(smoke),
+        f"- SwanSong compiled-route playthrough: {'pass' if playthrough.get('ok') is True else 'fail'} "
+        f"({len(playthrough_routes)} routes; app {swansong_app.get('version')} build {swansong_app.get('build')})",
         "",
         "## Content",
         "",
@@ -240,6 +265,7 @@ def write_release_summary(
         f"- Scene preview sheet SHA-256: `{scene_preview_sheet.get('sha256')}`",
         f"- Storyboard sheet: `{Path(str(storyboard_sheet.get('path') or 'storyboard_sheet.png')).name}` ({format_image_size(storyboard_sheet.get('size'))})",
         f"- Storyboard sheet SHA-256: `{storyboard_sheet.get('sha256')}`",
+        f"- SwanSong ending captures: {format_list([Path(str((route.get('ending_capture') or {}).get('path') or '')).name for route in playthrough_routes])}",
         f"- Source PNGs: {source_facts.get('count', len(source_files))} "
         f"(background {source_facts.get('background_source_count')}, character {source_facts.get('character_source_count')})",
         "",
@@ -249,6 +275,7 @@ def write_release_summary(
         f"- Boot/checksum smoke report: {'pass' if smoke.get('ok') is True else 'fail'}",
         f"- Readiness report: {'pass' if readiness.get('ok') is True else 'fail'}",
         f"- Game audit before packaging: {'pass' if audit_result.get('returncode') == 0 else 'fail'}",
+        f"- SwanSong route playthrough: {'pass' if playthrough.get('ok') is True else 'fail'}",
         "",
     ]
     path = game_root / "reports" / "release-summary.md"
@@ -320,6 +347,14 @@ def collect_files(
     review_report = game_root / "reports" / "review-sheets-report.json"
     if review_report.exists():
         mapping["reports/review-sheets-report.json"] = review_report
+    playthrough_report = game_root / "reports" / "swansong-playthrough-report.json"
+    if playthrough_report.exists():
+        mapping[SWANSONG_PLAYTHROUGH_REPORT] = playthrough_report
+        playthrough = read_json(playthrough_report)
+        for member, _source in swansong_evidence_members(playthrough):
+            mapping[member] = (
+                game_root / "assets" / "swansong-playthrough" / Path(member).name
+            )
 
     copied: list[Path] = []
     for rel, src in sorted(mapping.items()):
@@ -367,6 +402,15 @@ def make_manifest(
     if screenshot_member is not None and screenshot_member not in entries_by_path:
         raise ValueError(f"Cannot manifest missing emulator screenshot proof: {screenshot_member}")
     emulator_screenshot = dict(entries_by_path[screenshot_member]) if screenshot_member in entries_by_path else None
+    playthrough_members = [
+        path for path in entries_by_path if path.startswith("evidence/swansong-playthrough/")
+    ]
+    swansong_playthrough = None
+    if SWANSONG_PLAYTHROUGH_REPORT in entries_by_path and playthrough_members:
+        swansong_playthrough = {
+            "report": dict(entries_by_path[SWANSONG_PLAYTHROUGH_REPORT]),
+            "evidence": [dict(entries_by_path[member]) for member in sorted(playthrough_members)],
+        }
     return {
         "schema_version": 1,
         "slug": slug,
@@ -382,6 +426,7 @@ def make_manifest(
         "project": build_facts.get("project"),
         "runtime_inputs": runtime_inputs,
         "emulator_screenshot": emulator_screenshot,
+        "swansong_playthrough": swansong_playthrough,
         "files": entries,
     }
 
@@ -499,6 +544,14 @@ def main() -> int:
             pass
     readiness = require_report_ok(game_root / "reports" / "game-readiness-report.json", errors, "readiness")
     require_report_ok(game_root / "reports" / "game-audit-report.json", errors, "audit")
+    playthrough = require_report_ok(
+        game_root / "reports" / "swansong-playthrough-report.json",
+        errors,
+        "SwanSong playthrough",
+    )
+    coverage = playthrough.get("route_coverage") if isinstance(playthrough.get("route_coverage"), dict) else {}
+    if coverage.get("complete") is not True:
+        errors.append("SwanSong playthrough report does not cover every discovered route")
     qa_path = game_root / "reports" / f"{slug}-qa-report.json"
     require_report_ok(qa_path, errors, "QA")
     for label, path in (
@@ -536,7 +589,7 @@ def main() -> int:
     release_root = game_root / "releases"
     release_dir = release_root / release_id
     release_dir.mkdir(parents=True, exist_ok=False)
-    write_release_summary(game_root, slug, build, smoke, readiness, audit_result)
+    write_release_summary(game_root, slug, build, smoke, readiness, audit_result, playthrough)
     copied = collect_files(game_root, project, rom, release_dir, screenshot_source=screenshot_source)
     screenshot_member = screenshot_source[0] if screenshot_source is not None else None
     manifest = make_manifest(slug, release_dir, copied, build, smoke, screenshot_member=screenshot_member)

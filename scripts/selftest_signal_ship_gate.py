@@ -127,7 +127,6 @@ def main() -> int:
         "release-verify-report.json",
         "guard-selftest-report.json",
         "signal-ship-gate-guard-report.json",
-        "story-forge-doctor-build-games-report.json",
         "story-forge-doctor-report.json",
     }
     missing_reports = sorted(required_reports - set(ship.EVIDENCE_REPORTS))
@@ -148,7 +147,6 @@ def main() -> int:
         "verify-release",
         "guard-selftest",
         "doctor-release",
-        "story-forge-doctor-build-games",
         "story-forge-doctor",
         "release-inventory",
         "forge-status",
@@ -163,6 +161,27 @@ def main() -> int:
         order_errors,
         critical_order=critical_order,
         positions={name: positions.get(name) for name in critical_order},
+    )
+
+    bound_evidence_order = [
+        "repro",
+        "soundtrack-preview",
+        "audio-proof-bind",
+        "native-scene-review",
+        "pending-hardware-bind",
+        "swansong-playthrough",
+        "mesen-visual-playthrough",
+        "doctor-prepackage",
+        "package",
+    ]
+    bound_evidence_errors = require_order(positions, bound_evidence_order)
+    add_case(
+        cases,
+        "fresh-release-evidence-before-package",
+        not bound_evidence_errors,
+        bound_evidence_errors,
+        required_order=bound_evidence_order,
+        positions={name: positions.get(name) for name in bound_evidence_order},
     )
 
     prepackage_cmd = cmds.get("doctor-prepackage") or []
@@ -181,19 +200,33 @@ def main() -> int:
         doctor_release=release_cmd,
     )
 
-    forge_build_cmd = cmds.get("story-forge-doctor-build-games") or []
-    forge_build_errors = []
-    for required_arg in ("--build-games", "--skip-signal", "--report"):
-        if required_arg not in forge_build_cmd:
-            forge_build_errors.append(f"story-forge-doctor-build-games is missing {required_arg}")
-    if not any(str(arg).endswith("story-forge-doctor-build-games-report.json") for arg in forge_build_cmd):
-        forge_build_errors.append("story-forge-doctor-build-games does not write the expected report")
+    forge_doctor_cmd = cmds.get("story-forge-doctor") or []
+    forge_doctor_errors = []
+    if "--skip-signal" not in forge_doctor_cmd:
+        forge_doctor_errors.append("story-forge-doctor is missing --skip-signal")
+    if "--build-games" in forge_doctor_cmd:
+        forge_doctor_errors.append("Signal shipping must not rebuild the independent game fleet")
     add_case(
         cases,
-        "lab-build-games-command-shape",
-        not forge_build_errors,
-        forge_build_errors,
-        lab_doctor_build_games=forge_build_cmd,
+        "lab-current-release-command-shape",
+        not forge_doctor_errors,
+        forge_doctor_errors,
+        lab_doctor=forge_doctor_cmd,
+    )
+
+    ship_source = SHIP_SCRIPT.read_text(encoding="utf-8")
+    current_fleet_errors = []
+    if "story-forge-doctor-build-games-report.json" in ship_source:
+        current_fleet_errors.append("Signal ship still consumes stale build-games transaction evidence")
+    if 'read_json(ASSET_ROOT / "story-forge-doctor-report.json")' not in ship_source:
+        current_fleet_errors.append("Signal ship does not consume the current read-only Story Forge doctor report")
+    if '"fleet_validation": "read-only-current-releases"' not in ship_source:
+        current_fleet_errors.append("Signal ship does not label its independent fleet validation mode")
+    add_case(
+        cases,
+        "signal-uses-current-read-only-fleet-evidence",
+        not current_fleet_errors,
+        current_fleet_errors,
     )
 
     with tempfile.TemporaryDirectory(prefix="signal-ship-zip-facts-") as tmp:

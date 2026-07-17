@@ -1,6 +1,6 @@
 ---
 name: build-wonderswan-vn
-description: Create, edit, convert, build, run, score, and visually polish WonderSwan Color visual novels using maskofsin/Visual-Novel-Creator-for-Wonderswan, .wscvn.json project files, Wonderful Toolchain, image-generated WSC-safe assets, tracker music, and Mesen or Mednafen. Use when the user asks to make an original WonderSwan/WSC visual novel, generate or modify a .wscvn.json project, create better VN sprites/backgrounds, compose or integrate music, validate neutral/talk/blink character families, install or verify Wonderful Toolchain for VN builds, compile a .wsc ROM, or open a generated WonderSwan VN in an emulator.
+description: Create, edit, convert, build, run, score, and visually polish WonderSwan Color visual novels using mandatory ImageGen-first production artwork, maskofsin/Visual-Novel-Creator-for-Wonderswan, .wscvn.json project files, Wonderful Toolchain, WSC-safe asset conversion, tracker music, installed SwanSong route testing, and complementary Mesen or Mednafen proof. Use when the user asks to make an original WonderSwan/WSC visual novel, generate or modify a .wscvn.json project, create or replace VN sprites/backgrounds/title art/inserts/covers, compose or integrate music, validate neutral/talk/blink character families, install or verify Wonderful Toolchain for VN builds, compile a .wsc ROM, or open a generated WonderSwan VN in an emulator.
 ---
 
 # Build WonderSwan VN
@@ -11,6 +11,37 @@ Use the upstream WSC VN Studio project format with the Story Forge's repo-local,
 polished `runtime-local/` to create original WonderSwan Color visual novels,
 convert `.wscvn.json` projects into generated C data, build `.wsc` ROMs with
 Wonderful Toolchain, and launch them in an emulator for testing.
+
+## Mandatory ImageGen Policy
+
+- Use the built-in ImageGen tool for every new or replacement production
+  illustration: character masters, backgrounds, title art, story inserts,
+  covers, and cartridge-label illustrations.
+- Never replace ImageGen with scripted PIL drawing, procedural shapes,
+  code-painted pixels, SVG/vector primitives, or placeholder scene art merely
+  because those paths are deterministic or fast. If ImageGen is unavailable,
+  stop the art pass and report the blocker.
+- Save each selected high-resolution ImageGen output under the project's
+  versioned source-art tree before deriving runtime assets. Record the tool,
+  prompt, source path, and source hash in project provenance or reports.
+- Use scripts only after the ImageGen master exists: chroma-key removal, crop,
+  resize, palette reduction, RGB444 snapping, tile conversion, deterministic
+  layout/lettering/UI, localized mouth and eye edits, contact sheets, and proof
+  reports are allowed.
+- Generate one master per pose. Derive neutral/talk/blink locally from that
+  locked master; do not ask ImageGen to redraw animation frames independently.
+- Derive human blinks as compact one-pixel eyelid arcs inside the actual eye
+  apertures. Every human builder must author tight `eye_regions` and an opaque
+  `skin_points` sample for each eye; never guess skin from the whole face.
+  Preserve glasses, eyebrows, hair, face geometry, palette, alpha, and
+  silhouette byte-for-byte outside those apertures. Derive mechanical
+  blinks from per-character authored camera/sensor masks. Derive mechanical
+  talk frames with `derive_mechanical_talk` from the same locked neutral:
+  recolor only connected sensor pixels inside tight authored masks toward an
+  existing sampled pulse color. Never invert or repaint a generic face/visor
+  rectangle or accept a broad horizontal face bar.
+- Preserve and reuse existing user-supplied artwork when requested. Any newly
+  authored pictorial replacement must still begin with ImageGen.
 
 For exact local paths, visual-polish commands, install checks, command
 snippets, and the proven `Signal Before Dawn` sample workflow, read
@@ -31,21 +62,27 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
 1. Confirm the user wants a homebrew/original VN project, a build of an
    existing `.wscvn.json`, or emulator testing of an existing `.wsc`.
 2. For new original VNs, prioritize good-looking content over toolchain
-   tinkering once the build path is known. Start with one excellent character
-   family and one polished background before expanding the story.
-3. Keep dialogue blocks under the runtime limit: each text block split by
-   `{pause}` must be 100 characters or fewer. Choices are limited to 4. For
-   polished scenes, prove that dialogue wraps to three lines or fewer using the
-   reusable text/font contract.
+   tinkering once the build path is known. Start by calling ImageGen for one
+   excellent character master and one polished background before expanding the
+   story. Do not let an asset-builder script invent the production artwork.
+3. Normalize authored dialogue with `scripts/wscvn_text_layout.py` and prove
+   every block between `{pause}` controls fits the runtime's actual 26-column
+   by 4-line textbox without losing or joining words. Never plan against the
+   32-tile map width. Each pause block must also be 100 characters or fewer;
+   choice prompts fit 26 columns, labels fit 24, and choices are limited to 4.
+   A finished short game is not a ten-node pitch:
+   target at least 25 scene beats and about 1,800-3,000 words on every complete
+   ending route, or document a deliberate equivalent 15-25 minute pacing plan.
 4. Use flags, choice `flagOps`, branch nodes, and conditional choices for
    small branching stories. Keep node IDs stable and descriptive.
-5. Generate or polish assets as source art first, then convert them into
-   WSC-safe backgrounds and neutral/talk/blink sprite families. Validate the
-   pixels, font proof, text preview, and project wiring before compiling.
-   Generate one excellent master per pose, quantize it once, and derive talk
-   and blink locally from that locked master. Give alternate poses their own
-   eye/mouth geometry and audition them at the same x/y offset used at runtime;
-   do not ask imagegen to redraw animation frames independently.
+5. Generate or edit production source art with ImageGen first, save the
+   selected high-resolution masters, then convert them into WSC-safe
+   backgrounds and neutral/talk/blink sprite families. Validate the pixels,
+   font proof, text preview, and project wiring before compiling. Generate one
+   excellent master per pose, quantize it once, and derive talk and blink
+   locally from that locked master. Give alternate poses their own eye/mouth
+   geometry and audition them at the same x/y offset used at runtime; do not
+   ask ImageGen to redraw animation frames independently.
 6. Give a release candidate a small authored score instead of one placeholder
    loop. Reuse a motif across title, investigation, reveal, quiet aftermath,
    and branch-specific endings; audition every tracker cue as WAV before ROM
@@ -54,21 +91,68 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
    `tools/convert_json.py` through `make convert`, then `make NAME=<slug>`.
    Game builders may mirror it into `games/<slug>/runtime-local`; never build
    or release from an unrelated external upstream runtime checkout.
-8. Launch the resulting `.wsc` in Mesen or Mednafen. Verify that the emulator
-   detected the WonderSwan module and that recorded and real checksums match
-   when using Mednafen.
+8. Treat SwanSong's bundled engine as the primary player compatibility target:
+   enumerate every reachable project route from flags, conditional choices,
+   branches, and investigations, then run all of them in the compiled ROM.
+   Enforce accepted-input, route-trace, stall-watchdog, native-audio,
+   save-state replay, restart persistence, settings, and capture gates. Use
+   Mesen for clean scripted frame evidence and Mednafen for independent boot,
+   checksum, and audio-recording proof; neither replaces the SwanSong route
+   playthrough.
 9. For system health, prefer the Story Forge doctor over ad hoc checks:
    `doctor_story_forge.py` for quick confidence, and
    `doctor_story_forge.py --build-games` before sharing game builds.
 10. For `games/<slug>` builds, expect `game-readiness-report.json` to pass
    before compile; it is the portable starter-quality gate between raw assets
    and a ROM.
-11. For shareable `games/<slug>` builds, prefer `ship_wscvn_game.py`, which
-    rebuilds, packages, and verifies the fresh zip against the current game
+11. For shareable `games/<slug>` builds, use `ship_wscvn_game.py`, which
+    rebuilds, exhaustively plays the ROM in SwanSong, packages, and verifies
+    the fresh zip against the current game
     tree. If running steps manually, use `package_wscvn_game.py` followed by
     `verify_wscvn_game_release.py`; the zip manifest must bind the ROM,
     editable project, assets/previews, source art, review sheets, and reports
     by hash.
+12. For the top-level Signal slice, require the same exhaustive SwanSong lane
+    through explicit project/ROM/evidence/report paths before its complementary
+    five-ending Mesen visual pass and release packaging. Do not reuse a Signal
+    ROM built before the current runtime mailbox/save schema.
+
+## Emulator And Debugging Roles
+
+- SwanSong is the primary progression test whenever it is installed. Use the
+  engine dylib bundled with the installed app, not a separately built engine,
+  and record the app version/build plus dylib build ID and hash.
+- Drive SwanSong through `scripts/playtest_wscvn_swansong.py --route all`.
+  Never substitute two hard-coded choice indexes for graph coverage. Require
+  every discovered compiled route to reach its end, every requested confirm to
+  be accepted, and expected node routes to match runtime-observed node routes.
+  Interpret `WVNDBG1` node indices with the converter's stable topological
+  runtime order, not the source JSON list positions; run
+  `scripts/selftest_wscvn_swansong_node_order.py` after changing either side.
+- Quarantine exact stale `route-N-{ending,audio,stall}` captures before a full
+  route rerun; never delete evidence in place. Guard this with
+  `scripts/selftest_wscvn_swansong_stale_evidence.py`.
+- Require SwanSong's normalized audio stream to be finite, non-clipping, and
+  non-silent when the project defines audio. Retain a short route WAV by hash.
+- Require exact save-state raster replay, an in-game slot save, engine restart,
+  staged cartridge persistence, load to the saved node, and further progress.
+  Exercise and persist Auto, Skip Read, Text Speed, Music Volume, and SFX Volume.
+- Fail fast when the runtime state stops advancing. Record the last mailbox
+  state, pending input, host/runtime frames, and a native failure capture so a
+  loading or input regression is diagnosable instead of reported only as a
+  generic timeout.
+- Keep the `WVNDBG1` mailbox read-only and optional. It may expose phase, node,
+  text block, choice, keys, accepted actions, transitions, and runtime frame,
+  but release story behavior must never depend on debug state.
+- Use Mesen for deterministic all-scene and clean-console screenshots. Use
+  Mednafen as an independent emulator for module detection, checksum, timing,
+  and compiled-ROM audio recording. Preserve disagreements as evidence rather
+  than allowing one emulator to silently overrule another.
+- Use SwanSong's bundled `SwanSongRouteRunner`, focus/input overlay,
+  input/frame log, diagnostic bundle, probe, soak runner, state capture, and
+  persistence APIs when debugging the player itself. Run
+  `Scripts/check-player-input.sh <test.wsc>` in a logged-in GUI session; exit 77
+  means the invoking terminal/Codex app needs macOS Accessibility permission.
 
 ## Audio Quality Gates
 
@@ -108,9 +192,12 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
   32x32 tile screens, up to 128 8x8 sprites with 32 per scanline, screen
   palettes separate from sprite palettes, and WSC 4bpp transparency rules. A
   pretty source image that ignores those facts is still unfinished VN art.
-- Prefer imagegen/source sheets for art exploration, but make final runtime
-  assets deterministic: chroma-key, crop, quantize, snap channels, and write
-  transparent PNGs under the asset tree.
+- Require ImageGen masters for production pictorial art, not only exploration.
+  Make the derived runtime assets deterministic: chroma-key, crop, quantize,
+  snap channels, and write transparent PNGs under the asset tree. Procedural
+  graphics are acceptable for UI, exact lettering, debug overlays, and proof
+  sheets, not for final characters, scenes, inserts, title illustrations, or
+  release art.
 - Reserve a few RGB444 palette anchors before quantizing when tiny critical
   accents such as signal lights or key highlights must survive; adaptive
   quantization can discard colors that occupy very few pixels.
@@ -132,6 +219,20 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
   same tested sprite offset in both production conversion and audition proof.
   For Story Forge game builders, use `scripts/wscvn_sprite_family.py` to enforce that
   locked-master conversion instead of quantizing expression cells separately.
+  Human builders must call `derive_human_blink`; mechanical builders must call
+  `derive_mechanical_blink` with tight, character-specific sensor regions,
+  sensor seed points, and socket-color points from the game source of truth.
+  Mechanical builders must also call `derive_mechanical_talk` with authored
+  sensor regions, seed points, and existing-palette pulse-color points; the
+  talk frame may change only those connected sensor components and must never
+  be a fixed face rectangle.
+  Human calls must supply explicit eye regions and skin points. Require at
+  least 8 useful changed eye/sensor pixels at native size (subtle Gouf/Virtue
+  sensors are valid at that floor). Reject blink frames with more than 240 changed
+  pixels, more than 18 pixels of vertical change, any alpha change, or any
+  changed pixel outside the approved eye/sensor band. Inspect at native 1x as
+  well as enlarged nearest-neighbor scale; a technical delta alone does not
+  prove that an eyelid looks good.
 - When validating a project JSON, pass both `--asset-root` and `--project` to
   the reusable graphics contract. It should catch missing references, wrong
   same-family talk/blink wiring, non-hidden alternate-frame slots, and
@@ -142,6 +243,11 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
   covered by current `auditions/*_approval.json` records. Approvals should bind
   the audition PNG/report, source art hash, and each generated runtime sprite
   hash so a future game cannot skip art review by only passing pixel metrics.
+  Audit the exact assembled 96x128 neutral/talk/blink strip with
+  `audition_wscvn_sprite_sheet.py --runtime-ready`; do not approve a recropped
+  or requantized proxy. Refresh deterministic output provenance and audition
+  evidence with `refresh_wscvn_asset_provenance.py` and
+  `refresh_wscvn_sprite_auditions.py` after any builder change.
 - Add a reusable `visual-contract.json` for polished projects and run
   `check_wscvn_visual_contract.py`. This is the story-level art-direction gate:
   required moods, speaker-to-character mapping, no base placeholder portraits,
@@ -203,12 +309,35 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
 - Verify animation semantics, not only file presence: blink-only nodes use the
   blink frame in `char2Id`; talk-blink nodes use neutral/talk/blink in order;
   `{pause}` waits should blink instead of freezing the portrait.
+- Verify transition continuity in the compiled raster, not only the project
+  enum. A fade must traverse all 15 RGB444 brightness levels, hide display
+  layers during the scene VRAM/palette swap, restore the known `SCR1|SCR2`
+  enable state (never an I/O readback), restore black before fade-in, and hold
+  black for at least two presented frames. Reject a full-bright raster spike
+  between fade-out and fade-in and reject a fade-in that remains black.
 
 ## Public Release Gates
 
 - Exercise every materially different ending in the compiled ROM, not only in
   graph simulation. Keep the input schedules, final ROM hash, and distinct
   nonblank emulator captures in a playthrough report.
+- Treat route convergence correctly: separate routes may share an ending scene.
+  Only require different pixels when different final scene nodes are claimed.
+  Conversely, distinct final scene nodes must not finish on the same terminal
+  text page with the same visible state. Keep branch-specific payoff text last;
+  readiness and SwanSong capture hashes must both reject convergence.
+- When SwanSong is installed, use its bundled engine for the compiled-route
+  gate. Drive inputs for at least three presented frames (a video frame may be
+  emitted before the emulated CPU reaches its next keypad read), include an
+  explicit release window, and verify the runtime observed and accepted every
+  confirm. Prefer a read-only internal-RAM debug mailbox over timing guesses;
+  record app version/build, engine build ID, dylib hash, ROM hash/checksum,
+  expected and observed node routes, accepted input counters, and ending
+  captures. Never make story behavior depend on the mailbox.
+- Record per-transition raster luminance evidence in the SwanSong report and
+  fail short hard cuts, insufficient distinct fade levels, or a bright scene
+  swap spike. Keep the eye-closed dwell short (four presented frames in the
+  current 75 Hz runtime) so a blink reads as motion rather than a face swap.
 - Render every scene once at native `224x144` in an all-scene review sheet.
   Labels belong outside the frame; bind every cell to the current project and
   storyboard hashes and reject blank or duplicate renders.
@@ -224,7 +353,8 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
   save/load, LCD contrast and ghosting, all endings, and audio balance when a
   device and flashcart are available.
 - Package cover/label masters, native review evidence, playthrough captures,
-  public-release docs, and the hardware status by hash alongside the ROM.
+  route audio excerpts, public-release docs, and the hardware status by hash
+  alongside the ROM.
 
 ## Guardrails
 
@@ -237,6 +367,9 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
 - Keep external upstream checkouts reference/bootstrap-only. The repo-local
   polished runtime is the source of truth for direct builds, game runtime
   mirrors, packaging, and release verification.
+- Runtime save schema 5 adds read history and player preferences. Rebuilding a
+  game intentionally invalidates older schema-4 SRAM; record that migration in
+  release notes when updating an already distributed ROM.
 - If installing or updating Wonderful Toolchain, verify current official docs
   first because package/bootstrap commands may change.
 - In the standalone VN lab, keep the canonical skill under

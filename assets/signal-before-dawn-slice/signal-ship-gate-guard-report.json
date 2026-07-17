@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-15T18:13:41.335712+00:00",
+  "generated_at_utc": "2026-07-17T03:31:27.241313+00:00",
   "errors": [],
   "cases": [
     {
@@ -8,7 +8,7 @@
       "passed": true,
       "errors": [],
       "facts": {
-        "command_count": 34,
+        "command_count": 39,
         "duplicate_names": []
       }
     },
@@ -27,8 +27,8 @@
       "facts": {
         "missing_source_tree_scripts": [],
         "extra_ship_scripts": [],
-        "source_tree_script_count": 59,
-        "ship_script_count": 59
+        "source_tree_script_count": 62,
+        "ship_script_count": 62
       }
     },
     {
@@ -53,7 +53,6 @@
           "verify-release",
           "guard-selftest",
           "doctor-release",
-          "story-forge-doctor-build-games",
           "story-forge-doctor",
           "release-inventory",
           "forge-status",
@@ -61,20 +60,48 @@
           "git-diff-check"
         ],
         "positions": {
-          "signal-ship-gate-guard": 20,
-          "doctor-prepackage": 21,
-          "source-tree-check": 22,
-          "source-tree-guard": 23,
-          "package": 24,
-          "verify-release": 25,
-          "guard-selftest": 26,
-          "doctor-release": 27,
-          "story-forge-doctor-build-games": 28,
-          "story-forge-doctor": 29,
-          "release-inventory": 30,
-          "forge-status": 31,
-          "py-syntax": 32,
-          "git-diff-check": 33
+          "signal-ship-gate-guard": 26,
+          "doctor-prepackage": 27,
+          "source-tree-check": 28,
+          "source-tree-guard": 29,
+          "package": 30,
+          "verify-release": 31,
+          "guard-selftest": 32,
+          "doctor-release": 33,
+          "story-forge-doctor": 34,
+          "release-inventory": 35,
+          "forge-status": 36,
+          "py-syntax": 37,
+          "git-diff-check": 38
+        }
+      }
+    },
+    {
+      "name": "fresh-release-evidence-before-package",
+      "passed": true,
+      "errors": [],
+      "facts": {
+        "required_order": [
+          "repro",
+          "soundtrack-preview",
+          "audio-proof-bind",
+          "native-scene-review",
+          "pending-hardware-bind",
+          "swansong-playthrough",
+          "mesen-visual-playthrough",
+          "doctor-prepackage",
+          "package"
+        ],
+        "positions": {
+          "repro": 4,
+          "soundtrack-preview": 5,
+          "audio-proof-bind": 6,
+          "native-scene-review": 7,
+          "pending-hardware-bind": 8,
+          "swansong-playthrough": 9,
+          "mesen-visual-playthrough": 10,
+          "doctor-prepackage": 27,
+          "package": 30
         }
       }
     },
@@ -95,19 +122,22 @@
       }
     },
     {
-      "name": "lab-build-games-command-shape",
+      "name": "lab-current-release-command-shape",
       "passed": true,
       "errors": [],
       "facts": {
-        "lab_doctor_build_games": [
+        "lab_doctor": [
           "/opt/homebrew/opt/python@3.14/bin/python3.14",
           "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/doctor_story_forge.py",
-          "--build-games",
-          "--skip-signal",
-          "--report",
-          "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/story-forge-doctor-build-games-report.json"
+          "--skip-signal"
         ]
       }
+    },
+    {
+      "name": "signal-uses-current-read-only-fleet-evidence",
+      "passed": true,
+      "errors": [],
+      "facts": {}
     },
     {
       "name": "release-zip-facts-bind-report-verifier-and-actual-zip",
@@ -115,15 +145,15 @@
       "errors": [],
       "facts": {
         "zip_facts": {
-          "release_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-igaj1yb1/20260710T000000Z-signal.zip",
+          "release_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-zufnl8s5/20260710T000000Z-signal.zip",
           "release_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc",
           "actual_zip": {
-            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-igaj1yb1/20260710T000000Z-signal.zip",
+            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-zufnl8s5/20260710T000000Z-signal.zip",
             "exists": true,
             "bytes": 14,
             "sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
           },
-          "verified_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-igaj1yb1/20260710T000000Z-signal.zip",
+          "verified_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-zufnl8s5/20260710T000000Z-signal.zip",
           "verified_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
         },
         "stale_errors": [
@@ -140,15 +170,15 @@
         "bridge_facts": {
           "runtime": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
           "build_mode": "full",
-          "release_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-5n3ie43y/20260710T000000Z-signal.zip",
+          "release_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-a2ldjujx/20260710T000000Z-signal.zip",
           "release_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc",
           "actual_zip": {
-            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-5n3ie43y/20260710T000000Z-signal.zip",
+            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-a2ldjujx/20260710T000000Z-signal.zip",
             "exists": true,
             "bytes": 14,
             "sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
           },
-          "verified_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-5n3ie43y/20260710T000000Z-signal.zip",
+          "verified_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-a2ldjujx/20260710T000000Z-signal.zip",
           "verified_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
         }
       }
@@ -183,6 +213,8 @@
           "package_signal_before_dawn_slice.py",
           "package_wscvn_game.py",
           "playtest_signal_before_dawn_routes.py",
+          "playtest_wscvn_swansong.py",
+          "refresh_signal_before_dawn_hardware_test.py",
           "render_wscvn_music_preview.py",
           "repro_signal_before_dawn_slice.py",
           "review_signal_before_dawn_visuals.py",
@@ -217,6 +249,7 @@
           "verify_release_signal_before_dawn_slice.py",
           "verify_wscvn_game_release.py",
           "wscvn_release_evidence.py",
+          "wscvn_route_plans.py",
           "wscvn_sprite_family.py"
         ]
       }
@@ -230,6 +263,12 @@
       "skill-mirror-guard",
       "full-build",
       "repro",
+      "soundtrack-preview",
+      "audio-proof-bind",
+      "native-scene-review",
+      "pending-hardware-bind",
+      "swansong-playthrough",
+      "mesen-visual-playthrough",
       "audit-guard",
       "graphics-contract-guard",
       "text-contract-guard",
@@ -253,13 +292,12 @@
       "verify-release",
       "guard-selftest",
       "doctor-release",
-      "story-forge-doctor-build-games",
       "story-forge-doctor",
       "release-inventory",
       "forge-status",
       "py-syntax",
       "git-diff-check"
     ],
-    "command_count": 34
+    "command_count": 39
   }
 }

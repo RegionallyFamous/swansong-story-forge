@@ -442,7 +442,7 @@ def copy_optional_sources(source_game: Path, target_game: Path) -> None:
     if not source_dir.exists():
         return
     target_dir = target_game / "assets" / "sources"
-    for path in sorted(source_dir.rglob("*.png")):
+    for path in sorted(path for path in source_dir.rglob("*") if path.is_file()):
         target = target_dir / path.relative_to(source_dir)
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(path, target)
@@ -451,7 +451,7 @@ def copy_optional_sources(source_game: Path, target_game: Path) -> None:
 def run_single_real_asset_builder_determinism(source_game: Path, tmpdir: Path) -> dict[str, Any]:
     slug = source_game.name
     builders = sorted(source_game.glob("build_*.py"))
-    game = tmpdir / f"{slug}-determinism"
+    game = tmpdir / slug
     game.mkdir(parents=True)
     if len(builders) != 1:
         return {

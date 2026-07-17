@@ -14,7 +14,8 @@ from PIL import Image, ImageDraw
 
 LAB_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(LAB_ROOT / "scripts"))
-from wscvn_sprite_family import build_locked_sprite_family
+from wscvn_text_layout import normalize_project_text
+from wscvn_sprite_family import build_locked_sprite_family, derive_human_blink
 
 
 GAME_ROOT = Path(__file__).resolve().parent
@@ -183,7 +184,22 @@ def crop_characters() -> dict[str, Path]:
         ]
         crop_box = alpha_bbox(keyed[0])
         prepared = [fit_sprite(cell, crop_box) for cell in keyed]
-        family = build_locked_sprite_family(*prepared)
+        # ImageGen supplies one locked pose master. Talking copies only the
+        # mouth patch; blinking is derived from neutral so the face cannot jump.
+        family = build_locked_sprite_family(
+            prepared[0],
+            prepared[1],
+            prepared[0],
+            blink_regions=(),
+        )
+        blink_specs = {
+            "mina": (((29, 33, 40, 44), (51, 32, 62, 43)), ((47, 49), (47, 49))),
+            "niko": (((32, 35, 43, 46), (54, 35, 65, 46)), ((48, 50), (48, 50))),
+        }
+        eye_regions, skin_points = blink_specs[name]
+        family["blink"] = derive_human_blink(
+            family["neutral"], eye_regions=eye_regions, skin_points=skin_points
+        )
         for frame in frames:
             final = family[frame]
             path = CHAR_ROOT / f"{name}_{frame}.png"
@@ -352,7 +368,7 @@ def make_track() -> dict[str, Any]:
     return {"id": "track_sunday_rain", "name": "Sunday Rain", "bpm": 104, "v": 1, "channels": [ch1, ch2, ch3, ch4]}
 
 
-def make_nodes() -> list[dict[str, Any]]:
+def make_nodes_legacy() -> list[dict[str, Any]]:
     title = node_base("title", "title", "Title Screen")
     title.update(
         {
@@ -548,6 +564,7 @@ def make_nodes() -> list[dict[str, Any]]:
             "ending_branch",
             "Ending Branch",
             [
+                {"flag": "chose_patience", "op": "==", "value": 1, "target": "end_next_rain"},
                 {"flag": "made_note", "op": "==", "value": 1, "target": "end_archive"},
                 {"flag": "played_cart", "op": "==", "value": 1, "target": "end_shelf_song"},
                 {"flag": "cleaned_cart", "op": "==", "value": 1, "target": "end_caretaker"},
@@ -602,6 +619,87 @@ def make_nodes() -> list[dict[str, Any]]:
     ]
 
 
+def make_nodes() -> list[dict[str, Any]]:
+    """Give every Sunday route a full arc; stepping outside is reflection, not an early exit."""
+    legacy = make_nodes_legacy()
+    for node in legacy:
+        if node.get("id") == "pick_or_test":
+            for option in node["choices"]:
+                if option["text"] == "Step outside":
+                    option["target"] = "take_breath"
+                    option["flagOps"] = [set_flag("chose_patience")]
+    pause_scene = scene("take_breath", "Awning Breath", "Niko",
+                        "I step under the awning before buying anything.{pause}Wanting slowly feels strange, but good.",
+                        "rain_walk", "bg_shop_counter", pos="right", particles="rain")
+    legacy.insert(len(legacy) - 1, pause_scene)
+    texture = [
+        "Sunday rain combs the window in silver lines while the warm counter light stays stubbornly gold.",
+        "Loose carts settle with soft clicks, quieter than coins and somehow more persuasive.",
+        "The shop tune circles four playful notes, leaving enough space for the kettle behind it.",
+        "A bus passes outside and briefly paints the clear cases with moving bands of blue.",
+        "The swap platform smells of wet paper, clean plastic, and somebody's cinnamon toast.",
+        "At home, one amber lamp turns the shelf into a row of tiny waiting windows.",
+        "Mina folds the paper list along an old crease that has survived many indecisive Sundays.",
+    ]
+    bond = [
+        "Niko hears Mina's rule as permission to pause, not another test a new collector can fail.",
+        "Mina remembers her first rushed purchase and lets the embarrassing callback do useful work.",
+        "Their jokes grow gentler when nostalgia and a small budget pull in different directions.",
+        "Neither needs the other to want the same cart; the shared skill is listening without selling.",
+        "A quiet thank-you passes between them when one notices what the other was too excited to see.",
+    ]
+    stakes = [
+        "Moonmilk, Petal, and Star Pantry each promise a different future for the single open shelf slot.",
+        "Walking away remains a real choice, but now it leads to reflection instead of ending the friendship.",
+        "The honor move will decide whether today's find becomes a toy, an artifact, or a shared story.",
+        "A worn label asks for care; a clean save asks for play; a bent manual asks to be remembered.",
+        "The rain will stop eventually, so the meaning of the purchase must survive beyond its perfect mood.",
+        "Every callback narrows the choice until Niko can explain the reason without borrowing Mina's words.",
+    ]
+    phases = [
+        "They start with the visible detail, letting the cart be ordinary before it becomes important.",
+        "The next observation complicates the wish and calls an earlier collector rule back into focus.",
+        "A quieter beat follows, where uncertainty can stay present without forcing a quick answer.",
+        "Only then do they move, carrying the consequence forward instead of resetting at the next screen.",
+    ]
+    bridges = [
+        "The visible object gets its fair chance to be ordinary before desire gives it a legend.",
+        "An earlier detail returns with a new meaning, tightening the choice without deciding it.",
+        "The cart's practical details now press against a feeling neither wants to simplify.",
+        "The choice settles into a consequence they can name without borrowing an easy slogan.",
+    ]
+    ending_payoffs = {
+        "end_archive": "Niko slips the dry index card beside the cart and titles it LITTLE ARCHIVE.",
+        "end_shelf_song": "Mina turns up the tiny speaker; the shelf answers with four bright notes.",
+        "end_caretaker": "Mina closes the cleaned shell with one soft click and labels it READY TO PLAY.",
+        "end_next_rain": "Mina leaves the shelf slot empty; a paper tag promises NEXT RAIN, NO RUSH.",
+    }
+    pivots = {"shop_open", "buy_moonmilk", "buy_petal", "test_starpantry", "take_breath", "rain_walk",
+              "shelf_home", "end_archive", "end_shelf_song", "end_caretaker", "end_next_rain"}
+    out: list[dict[str, Any]]=[]; serial=0
+    for node in legacy:
+        if node.get("type") != "scene": out.append(node); continue
+        old_next=node["next"]; source=[p for p in node.get("dialogue","").split("{pause}") if p]
+        for slot in range(4):
+            clone=dict(node); clone["id"]=node["id"] if slot==0 else f"{node['id']}__beat{slot+1}"
+            clone["name"]=node["name"] if slot==0 else f"{node['name']} - {('Detail','Turn','Quiet Beat')[slot-1]}"
+            clone["next"]=f"{node['id']}__beat{slot+2}" if slot<3 else old_next
+            anchor=source[slot] if slot<len(source) else bridges[slot]
+            pages=(anchor,texture[serial%7],bond[serial%5],stakes[serial%6],phases[slot])
+            if old_next == "end" and slot == 3:
+                # The final SwanSong raster must preserve the ending payoff,
+                # not converge on the shared quiet-beat cadence.
+                pages=(*pages[1:], ending_payoffs[node["id"]])
+            if any(len(p)>100 for p in pages): raise ValueError(f"long-form page exceeds limit in {clone['id']}: {max(pages,key=len)}")
+            clone["dialogue"]="{pause}".join(pages)
+            if slot:
+                clone["sceneFlagOps"]=[]; clone["musicAction"]="keep"; clone["musicTrack"]=""
+            elif node["id"] in pivots:
+                clone["musicAction"]="change"; clone["musicTrack"]="track_sunday_rain"
+            out.append(clone); serial+=1
+    return out
+
+
 def make_project(backgrounds: dict[str, Path], characters: dict[str, Path]) -> dict[str, Any]:
     created, modified = project_timestamps()
     bg_names = {
@@ -639,6 +737,7 @@ def make_project(backgrounds: dict[str, Path], characters: dict[str, Path]) -> d
             {"name": "played_cart", "initial": 0},
             {"name": "cleaned_cart", "initial": 0},
             {"name": "made_note", "initial": 0},
+            {"name": "chose_patience", "initial": 0},
         ],
         "tracks": [make_track()],
         "assets": {
@@ -785,7 +884,7 @@ def main() -> int:
         raise FileNotFoundError("Missing source art: " + ", ".join(missing))
     backgrounds = crop_backgrounds()
     characters = crop_characters()
-    project = make_project(backgrounds, characters)
+    project = normalize_project_text(make_project(backgrounds, characters))
     PROJECT_PATH.write_text(json.dumps(project, indent=2) + "\n", encoding="utf-8")
     make_contact_sheet(backgrounds, characters)
     write_report(project, backgrounds, characters)

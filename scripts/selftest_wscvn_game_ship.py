@@ -60,6 +60,7 @@ def materialize_ok_reports(root: Path, slug: str, *, release_sha: str = "abc123"
         "game-readiness-report.json",
         "emulator-smoke-report.json",
         "game-audit-report.json",
+        "swansong-playthrough-report.json",
     ):
         ok_report(reports / name)
     write_json(
@@ -124,7 +125,7 @@ def run_happy_case(ship, tmpdir: Path) -> dict[str, Any]:
     payload = json.loads(report.read_text(encoding="utf-8"))
     return {
         "name": "happy-path-runs-build-package-verify",
-        "passed": code == 0 and calls == ["build", "package", "verify"] and payload.get("ok") is True,
+        "passed": code == 0 and calls == ["build", "swansong-playthrough", "package", "verify"] and payload.get("ok") is True,
         "calls": calls,
         "payload_ok": payload.get("ok"),
     }
@@ -135,13 +136,13 @@ def run_fail_fast_case(ship, tmpdir: Path) -> dict[str, Any]:
     game = tmpdir / "games" / slug
     game.mkdir(parents=True, exist_ok=True)
     materialize_ok_reports(tmpdir, slug)
-    runner, calls = fake_runner_factory("package")
+    runner, calls = fake_runner_factory("swansong-playthrough")
     report = game / "reports" / "ship-fail-report.json"
     code = ship.run_ship(slug, root=tmpdir, report=report, runner=runner)
     payload = json.loads(report.read_text(encoding="utf-8"))
     return {
-        "name": "package-failure-skips-verify",
-        "passed": code == 1 and calls == ["build", "package"] and any("package" in error for error in payload.get("errors", [])),
+        "name": "playthrough-failure-skips-package-and-verify",
+        "passed": code == 1 and calls == ["build", "swansong-playthrough"] and any("swansong-playthrough" in error for error in payload.get("errors", [])),
         "calls": calls,
         "errors": payload.get("errors"),
     }

@@ -1,0 +1,710 @@
+{
+  "ok": true,
+  "errors": [],
+  "facts": {
+    "mode": "normal",
+    "zip": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/releases/20260717T024545Z-54fe6dca8de2.zip",
+      "bytes": 12288538,
+      "sha256": "1ca96f6d57ff5378802886b54c10679f37ff117cb45ac2534645cc93603fcc07"
+    },
+    "entries": 45,
+    "members": 45,
+    "duplicate_members": [],
+    "unsafe_members": [],
+    "manifest": {
+      "schema_version": 1,
+      "slug": "gm-name-tag-crisis",
+      "title": "The GM Name-Tag Crisis",
+      "files": 44,
+      "runtime_inputs": 6,
+      "emulator_screenshot": false
+    },
+    "package_sources": {
+      "readme": {
+        "member": "docs/README.md",
+        "exists": true,
+        "bytes": 1203,
+        "sha256": "1b8c956b612eacee0e9943bbb282a5ba032216d82ece0ec10297d44f30c7b3d7"
+      },
+      "asset_builder": {
+        "member": "source/build_gm_name_tag_crisis.py",
+        "exists": true,
+        "bytes": 22783,
+        "sha256": "413680629946312a7eddd6d30405a515a2dca5558a4de6d4ec3d2ad022922a57"
+      },
+      "qa_report": {
+        "member": "reports/gm-name-tag-crisis-qa-report.json",
+        "exists": true,
+        "bytes": 1590,
+        "sha256": "473f0341658f121a82e0587e3e82be2b30d0a1be2bc7cedd414871245e06aa90"
+      }
+    },
+    "runtime_inputs": {
+      "present": true,
+      "expected_count": 6,
+      "files": [
+        {
+          "member": "runtime/src/main.c",
+          "exists": true,
+          "bytes": 105459,
+          "sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b",
+          "manifest_bytes": 105459,
+          "manifest_sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b"
+        },
+        {
+          "member": "runtime/src/game_types.h",
+          "exists": true,
+          "bytes": 6635,
+          "sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b",
+          "manifest_bytes": 6635,
+          "manifest_sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b"
+        },
+        {
+          "member": "runtime/src/font.h",
+          "exists": true,
+          "bytes": 5470,
+          "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
+          "manifest_bytes": 5470,
+          "manifest_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+        },
+        {
+          "member": "runtime/tools/convert_json.py",
+          "exists": true,
+          "bytes": 88024,
+          "sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb",
+          "manifest_bytes": 88024,
+          "manifest_sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb"
+        },
+        {
+          "member": "runtime/Makefile",
+          "exists": true,
+          "bytes": 3590,
+          "sha256": "e0f41fd8922c00e79ef5ba123fb44cb423060cb80f0bed1c0d11c72068ee6fcd",
+          "manifest_bytes": 3590,
+          "manifest_sha256": "e0f41fd8922c00e79ef5ba123fb44cb423060cb80f0bed1c0d11c72068ee6fcd"
+        },
+        {
+          "member": "runtime/wfconfig.toml",
+          "exists": true,
+          "bytes": 169,
+          "sha256": "c0aaecc791cee419c8141f203f50a712fc3021bc869f77fa818218b78a175c78",
+          "manifest_bytes": 169,
+          "manifest_sha256": "c0aaecc791cee419c8141f203f50a712fc3021bc869f77fa818218b78a175c78"
+        }
+      ],
+      "count": 6,
+      "missing": [],
+      "extra": [],
+      "duplicates": []
+    },
+    "current_workspace": {
+      "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis",
+      "checked": 44,
+      "missing": [],
+      "mismatches": [],
+      "stable_report_diffs": [],
+      "unmapped": [],
+      "extra_current": []
+    },
+    "reports": {
+      "build": true,
+      "smoke": true,
+      "readiness": true,
+      "audit": true,
+      "swansong_playthrough": true,
+      "review_sheets": true
+    },
+    "smoke_verification": {
+      "result_scope": "boot-and-checksum",
+      "boot": {
+        "performed": true,
+        "passed": true,
+        "method": "headless-mednafen-startup-metadata",
+        "pixels_observed": false
+      },
+      "checksum": {
+        "performed": true,
+        "passed": true,
+        "method": "mednafen-recorded-vs-real-checksum"
+      },
+      "visual": {
+        "performed": false,
+        "passed": null,
+        "status": "not-performed",
+        "pixels_observed": false,
+        "proof_bound": false,
+        "screenshot": null
+      },
+      "proof_bound": false
+    },
+    "swansong_playthrough": {
+      "schema": "wscvn-swansong-playthrough-v2",
+      "app": {
+        "path": "/Applications/SwanSong.app",
+        "version": "0.2.0",
+        "build": "3",
+        "bundle_identifier": "com.regionallyfamous.swansong"
+      },
+      "route_count": 4,
+      "routes": [
+        {
+          "route_index": 0,
+          "member": "evidence/swansong-playthrough/route-1-ending.png",
+          "ok": true,
+          "expected_nodes": [
+            "gm_title",
+            "gm_01",
+            "gm_02",
+            "gm_03",
+            "gm_04",
+            "gm_05",
+            "gm_06",
+            "gm_07",
+            "gm_08",
+            "gm_09",
+            "gm_10",
+            "gm_choice_1",
+            "gm_a1",
+            "gm_a2",
+            "gm_a3",
+            "gm_a4",
+            "gm_11",
+            "gm_12",
+            "gm_13",
+            "gm_14",
+            "gm_15",
+            "gm_16",
+            "gm_17",
+            "gm_choice_2",
+            "gm_c1",
+            "gm_c2",
+            "gm_c3",
+            "gm_c4",
+            "end"
+          ],
+          "observed_nodes": [
+            "gm_title",
+            "gm_01",
+            "gm_02",
+            "gm_03",
+            "gm_04",
+            "gm_05",
+            "gm_06",
+            "gm_07",
+            "gm_08",
+            "gm_09",
+            "gm_10",
+            "gm_choice_1",
+            "gm_a1",
+            "gm_a2",
+            "gm_a3",
+            "gm_a4",
+            "gm_11",
+            "gm_12",
+            "gm_13",
+            "gm_14",
+            "gm_15",
+            "gm_16",
+            "gm_17",
+            "gm_choice_2",
+            "gm_c1",
+            "gm_c2",
+            "gm_c3",
+            "gm_c4",
+            "end"
+          ],
+          "bytes": 18652,
+          "sha256": "6fb92f856695319b2c9230c0030c5ccfde1f2d5d837be3dff7f08f44563c1f45",
+          "node_id": "gm_c4",
+          "audio_member": "evidence/swansong-playthrough/route-1-audio.wav"
+        },
+        {
+          "route_index": 1,
+          "member": "evidence/swansong-playthrough/route-2-ending.png",
+          "ok": true,
+          "expected_nodes": [
+            "gm_title",
+            "gm_01",
+            "gm_02",
+            "gm_03",
+            "gm_04",
+            "gm_05",
+            "gm_06",
+            "gm_07",
+            "gm_08",
+            "gm_09",
+            "gm_10",
+            "gm_choice_1",
+            "gm_a1",
+            "gm_a2",
+            "gm_a3",
+            "gm_a4",
+            "gm_11",
+            "gm_12",
+            "gm_13",
+            "gm_14",
+            "gm_15",
+            "gm_16",
+            "gm_17",
+            "gm_choice_2",
+            "gm_d1",
+            "gm_d2",
+            "gm_d3",
+            "gm_d4",
+            "end"
+          ],
+          "observed_nodes": [
+            "gm_title",
+            "gm_01",
+            "gm_02",
+            "gm_03",
+            "gm_04",
+            "gm_05",
+            "gm_06",
+            "gm_07",
+            "gm_08",
+            "gm_09",
+            "gm_10",
+            "gm_choice_1",
+            "gm_a1",
+            "gm_a2",
+            "gm_a3",
+            "gm_a4",
+            "gm_11",
+            "gm_12",
+            "gm_13",
+            "gm_14",
+            "gm_15",
+            "gm_16",
+            "gm_17",
+            "gm_choice_2",
+            "gm_d1",
+            "gm_d2",
+            "gm_d3",
+            "gm_d4",
+            "end"
+          ],
+          "bytes": 18888,
+          "sha256": "c7d6df89425abe02952f12b9a24d2480b10d5caba9fb4d4a56e66922697e7719",
+          "node_id": "gm_d4",
+          "audio_member": "evidence/swansong-playthrough/route-2-audio.wav"
+        },
+        {
+          "route_index": 2,
+          "member": "evidence/swansong-playthrough/route-3-ending.png",
+          "ok": true,
+          "expected_nodes": [
+            "gm_title",
+            "gm_01",
+            "gm_02",
+            "gm_03",
+            "gm_04",
+            "gm_05",
+            "gm_06",
+            "gm_07",
+            "gm_08",
+            "gm_09",
+            "gm_10",
+            "gm_choice_1",
+            "gm_b1",
+            "gm_b2",
+            "gm_b3",
+            "gm_b4",
+            "gm_11",
+            "gm_12",
+            "gm_13",
+            "gm_14",
+            "gm_15",
+            "gm_16",
+            "gm_17",
+            "gm_choice_2",
+            "gm_c1",
+            "gm_c2",
+            "gm_c3",
+            "gm_c4",
+            "end"
+          ],
+          "observed_nodes": [
+            "gm_title",
+            "gm_01",
+            "gm_02",
+            "gm_03",
+            "gm_04",
+            "gm_05",
+            "gm_06",
+            "gm_07",
+            "gm_08",
+            "gm_09",
+            "gm_10",
+            "gm_choice_1",
+            "gm_b1",
+            "gm_b2",
+            "gm_b3",
+            "gm_b4",
+            "gm_11",
+            "gm_12",
+            "gm_13",
+            "gm_14",
+            "gm_15",
+            "gm_16",
+            "gm_17",
+            "gm_choice_2",
+            "gm_c1",
+            "gm_c2",
+            "gm_c3",
+            "gm_c4",
+            "end"
+          ],
+          "bytes": 18652,
+          "sha256": "6fb92f856695319b2c9230c0030c5ccfde1f2d5d837be3dff7f08f44563c1f45",
+          "node_id": "gm_c4",
+          "audio_member": "evidence/swansong-playthrough/route-3-audio.wav"
+        },
+        {
+          "route_index": 3,
+          "member": "evidence/swansong-playthrough/route-4-ending.png",
+          "ok": true,
+          "expected_nodes": [
+            "gm_title",
+            "gm_01",
+            "gm_02",
+            "gm_03",
+            "gm_04",
+            "gm_05",
+            "gm_06",
+            "gm_07",
+            "gm_08",
+            "gm_09",
+            "gm_10",
+            "gm_choice_1",
+            "gm_b1",
+            "gm_b2",
+            "gm_b3",
+            "gm_b4",
+            "gm_11",
+            "gm_12",
+            "gm_13",
+            "gm_14",
+            "gm_15",
+            "gm_16",
+            "gm_17",
+            "gm_choice_2",
+            "gm_d1",
+            "gm_d2",
+            "gm_d3",
+            "gm_d4",
+            "end"
+          ],
+          "observed_nodes": [
+            "gm_title",
+            "gm_01",
+            "gm_02",
+            "gm_03",
+            "gm_04",
+            "gm_05",
+            "gm_06",
+            "gm_07",
+            "gm_08",
+            "gm_09",
+            "gm_10",
+            "gm_choice_1",
+            "gm_b1",
+            "gm_b2",
+            "gm_b3",
+            "gm_b4",
+            "gm_11",
+            "gm_12",
+            "gm_13",
+            "gm_14",
+            "gm_15",
+            "gm_16",
+            "gm_17",
+            "gm_choice_2",
+            "gm_d1",
+            "gm_d2",
+            "gm_d3",
+            "gm_d4",
+            "end"
+          ],
+          "bytes": 18888,
+          "sha256": "c7d6df89425abe02952f12b9a24d2480b10d5caba9fb4d4a56e66922697e7719",
+          "node_id": "gm_d4",
+          "audio_member": "evidence/swansong-playthrough/route-4-audio.wav"
+        }
+      ]
+    },
+    "readiness_assets": {
+      "contact_sheet": {
+        "member": "preview/contact_sheet.png",
+        "expected_sha256": "8feb22c3632aa4d707448ef6b557ec96c7337930d95895f630960e0fed77cb5f",
+        "exists": true,
+        "sha256": "8feb22c3632aa4d707448ef6b557ec96c7337930d95895f630960e0fed77cb5f"
+      },
+      "review_sheets": {
+        "scene_preview_sheet": {
+          "member": "preview/scene_preview_sheet.png",
+          "expected_sha256": "86e3bd9b5cad83f66d2198e4715b3acf54c554db5356c9343ee7923c2651e610",
+          "exists": true,
+          "sha256": "86e3bd9b5cad83f66d2198e4715b3acf54c554db5356c9343ee7923c2651e610"
+        },
+        "storyboard_sheet": {
+          "member": "preview/storyboard_sheet.png",
+          "expected_sha256": "fb771d79c12366b812d673355730d0478c4980ae187a3f9c8b2d937e769d7d97",
+          "exists": true,
+          "sha256": "fb771d79c12366b812d673355730d0478c4980ae187a3f9c8b2d937e769d7d97"
+        }
+      },
+      "sources": [
+        {
+          "member": "assets/sources/background_ending_a_imagegen_v1.png",
+          "expected_sha256": "b0647fe419bd741976f117702fc010a1156e551a62896a2f319488d1ca1955f7",
+          "exists": true,
+          "sha256": "b0647fe419bd741976f117702fc010a1156e551a62896a2f319488d1ca1955f7"
+        },
+        {
+          "member": "assets/sources/background_ending_b_imagegen_v1.png",
+          "expected_sha256": "d4556a83336659d90feaf290eb321faa7b54d749fabe4e25f8b28e4fbc65b3d9",
+          "exists": true,
+          "sha256": "d4556a83336659d90feaf290eb321faa7b54d749fabe4e25f8b28e4fbc65b3d9"
+        },
+        {
+          "member": "assets/sources/background_main_imagegen_v1.png",
+          "expected_sha256": "70b4dd2b3b895b8949a9f3014b03f075d3abf4f4214ad17b5cc5689d9f182f77",
+          "exists": true,
+          "sha256": "70b4dd2b3b895b8949a9f3014b03f075d3abf4f4214ad17b5cc5689d9f182f77"
+        },
+        {
+          "member": "assets/sources/background_title_imagegen_v1.png",
+          "expected_sha256": "b79d75ddfd15eafab1023f76faffd22f487686428bf5a68a6fafb0bc71199ef3",
+          "exists": true,
+          "sha256": "b79d75ddfd15eafab1023f76faffd22f487686428bf5a68a6fafb0bc71199ef3"
+        },
+        {
+          "member": "assets/sources/character_master_cutout_imagegen_v1.png",
+          "expected_sha256": "3f005fb58ce0e32c286a16737040ade063574c9ad66683d976803b533731acd1",
+          "exists": true,
+          "sha256": "3f005fb58ce0e32c286a16737040ade063574c9ad66683d976803b533731acd1"
+        },
+        {
+          "member": "assets/sources/character_master_imagegen_v1.png",
+          "expected_sha256": "aec9f685874d3c6f62ed74ea110d8a65762e2f3c42203edc5e5fb9481a492f45",
+          "exists": true,
+          "sha256": "aec9f685874d3c6f62ed74ea110d8a65762e2f3c42203edc5e5fb9481a492f45"
+        },
+        {
+          "member": "assets/sources/game_spec.json",
+          "expected_sha256": "5f973187a29e60f51386a1fa114b9995d79e76ef38855368c400051af15ba684",
+          "exists": true,
+          "sha256": "5f973187a29e60f51386a1fa114b9995d79e76ef38855368c400051af15ba684"
+        },
+        {
+          "member": "assets/sources/imagegen-prompts-v1.md",
+          "expected_sha256": "fbb48094749d544408cea540d5dc45f1ce627116d609619ff8d987201f27dc71",
+          "exists": true,
+          "sha256": "fbb48094749d544408cea540d5dc45f1ce627116d609619ff8d987201f27dc71"
+        }
+      ],
+      "extra_sources": [],
+      "review_sheets_report": {
+        "member": "reports/review-sheets-report.json",
+        "expected_sha256": "687aca6da6b2c8fe121b0ed7d5df96cd438865af62d896bb2ed4566b24f5a148",
+        "exists": true,
+        "sha256": "687aca6da6b2c8fe121b0ed7d5df96cd438865af62d896bb2ed4566b24f5a148"
+      },
+      "packaged_source_count": 8,
+      "backgrounds": {
+        "count": 4,
+        "files": [
+          {
+            "member": "assets/backgrounds/bg_title.png",
+            "expected_sha256": "abd7809c7516b2dd3473fdf6033d9ce09d823aa4928dd81f7adfb1e1ded9e5c7",
+            "exists": true,
+            "sha256": "abd7809c7516b2dd3473fdf6033d9ce09d823aa4928dd81f7adfb1e1ded9e5c7"
+          },
+          {
+            "member": "assets/backgrounds/bg_main.png",
+            "expected_sha256": "161732d9b4c5c92a351671c12c18f1d909ae89917b705a24c14d891730064a92",
+            "exists": true,
+            "sha256": "161732d9b4c5c92a351671c12c18f1d909ae89917b705a24c14d891730064a92"
+          },
+          {
+            "member": "assets/backgrounds/bg_end_a.png",
+            "expected_sha256": "ae6d738232ad343bf36f6d975db56d58e6796c672d09f6bd376918b26f5c0a2c",
+            "exists": true,
+            "sha256": "ae6d738232ad343bf36f6d975db56d58e6796c672d09f6bd376918b26f5c0a2c"
+          },
+          {
+            "member": "assets/backgrounds/bg_end_b.png",
+            "expected_sha256": "f3388132557ed0321f1e2943d1ec78c18a86f837aa4012cfed86f25388000404",
+            "exists": true,
+            "sha256": "f3388132557ed0321f1e2943d1ec78c18a86f837aa4012cfed86f25388000404"
+          }
+        ],
+        "packaged_count": 4,
+        "extra_members": []
+      },
+      "characters": {
+        "count": 3,
+        "files": [
+          {
+            "member": "assets/characters/gm_neutral.png",
+            "expected_sha256": "36f82f0377b16eda55604180b5d8ea8e6b1690cb0a664a6e6ad658ff75dc495f",
+            "exists": true,
+            "sha256": "36f82f0377b16eda55604180b5d8ea8e6b1690cb0a664a6e6ad658ff75dc495f"
+          },
+          {
+            "member": "assets/characters/gm_talk.png",
+            "expected_sha256": "4ad12a5c67b26146a4413e7b84d5aafd9914bfe3a9c69d312924b709f35bfd45",
+            "exists": true,
+            "sha256": "4ad12a5c67b26146a4413e7b84d5aafd9914bfe3a9c69d312924b709f35bfd45"
+          },
+          {
+            "member": "assets/characters/gm_blink.png",
+            "expected_sha256": "a8f14a7e83464bbd7b6acffb905001c02c1211ad7e8b339e15d58e85737b9826",
+            "exists": true,
+            "sha256": "a8f14a7e83464bbd7b6acffb905001c02c1211ad7e8b339e15d58e85737b9826"
+          }
+        ],
+        "packaged_count": 3,
+        "extra_members": []
+      },
+      "sfx": {
+        "count": 0,
+        "files": [],
+        "packaged_count": 0,
+        "extra_members": []
+      }
+    },
+    "project": {
+      "member": "project/gm-name-tag-crisis.wscvn.json",
+      "bytes": 169587,
+      "sha256": "46d4e7a13de85cd90a8b0af609f83d8009909eef72863343fdd5cfebe12e04bf"
+    },
+    "rom": {
+      "member": "rom/gm-name-tag-crisis.wsc",
+      "bytes": 8388608,
+      "sha256": "54fe6dca8de21944a2d23ea31ae52f1b423dfed185a0c2180b277daa9d9ed134",
+      "md5": "0x9acf8accc1ce59e649008327ade3d5bf"
+    },
+    "review_sheets_report": {
+      "present": true,
+      "member": "reports/review-sheets-report.json",
+      "project_file": {
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json",
+        "bytes": 169587,
+        "sha256": "46d4e7a13de85cd90a8b0af609f83d8009909eef72863343fdd5cfebe12e04bf"
+      },
+      "nodes_rendered": 36,
+      "preview_node_ids": [
+        "gm_title",
+        "gm_01",
+        "gm_02",
+        "gm_03",
+        "gm_04",
+        "gm_05",
+        "gm_06",
+        "gm_07",
+        "gm_08",
+        "gm_09",
+        "gm_10",
+        "gm_choice_1",
+        "gm_a1",
+        "gm_a2",
+        "gm_a3",
+        "gm_a4",
+        "gm_b1",
+        "gm_b2",
+        "gm_b3",
+        "gm_b4",
+        "gm_11",
+        "gm_12",
+        "gm_13",
+        "gm_14",
+        "gm_15",
+        "gm_16",
+        "gm_17",
+        "gm_choice_2",
+        "gm_c1",
+        "gm_c2",
+        "gm_c3",
+        "gm_c4",
+        "gm_d1",
+        "gm_d2",
+        "gm_d3",
+        "gm_d4"
+      ],
+      "font": {
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/src/font.h",
+        "bytes": 5470,
+        "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade",
+        "member": "runtime/src/font.h",
+        "packaged_bytes": 5470,
+        "packaged_sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+      },
+      "scene_preview_sheet": {
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/assets/scene_preview_sheet.png",
+        "bytes": 232288,
+        "sha256": "86e3bd9b5cad83f66d2198e4715b3acf54c554db5356c9343ee7923c2651e610",
+        "member": "preview/scene_preview_sheet.png",
+        "packaged_bytes": 232288,
+        "packaged_sha256": "86e3bd9b5cad83f66d2198e4715b3acf54c554db5356c9343ee7923c2651e610"
+      },
+      "storyboard_sheet": {
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/assets/storyboard_sheet.png",
+        "bytes": 78780,
+        "sha256": "fb771d79c12366b812d673355730d0478c4980ae187a3f9c8b2d937e769d7d97",
+        "member": "preview/storyboard_sheet.png",
+        "packaged_bytes": 78780,
+        "packaged_sha256": "fb771d79c12366b812d673355730d0478c4980ae187a3f9c8b2d937e769d7d97"
+      }
+    },
+    "project_report_bindings": {
+      "readiness": {
+        "present": true,
+        "member": "project/gm-name-tag-crisis.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json",
+        "bytes": 169587,
+        "sha256": "46d4e7a13de85cd90a8b0af609f83d8009909eef72863343fdd5cfebe12e04bf"
+      },
+      "audit": {
+        "present": true,
+        "member": "project/gm-name-tag-crisis.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json",
+        "bytes": 169587,
+        "sha256": "46d4e7a13de85cd90a8b0af609f83d8009909eef72863343fdd5cfebe12e04bf"
+      }
+    },
+    "audit_rom_binding": {
+      "present": true,
+      "member": "rom/gm-name-tag-crisis.wsc",
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/runtime-local/gm-name-tag-crisis.wsc",
+      "bytes": 8388608,
+      "sha256": "54fe6dca8de21944a2d23ea31ae52f1b423dfed185a0c2180b277daa9d9ed134"
+    },
+    "manifest_artifacts": {
+      "project": {
+        "present": true,
+        "member": "project/gm-name-tag-crisis.wscvn.json",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json",
+        "bytes": 169587,
+        "sha256": "46d4e7a13de85cd90a8b0af609f83d8009909eef72863343fdd5cfebe12e04bf"
+      },
+      "rom": {
+        "present": true,
+        "member": "rom/gm-name-tag-crisis.wsc",
+        "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/runtime-local/gm-name-tag-crisis.wsc",
+        "sha256": "54fe6dca8de21944a2d23ea31ae52f1b423dfed185a0c2180b277daa9d9ed134",
+        "md5": "0x9acf8accc1ce59e649008327ade3d5bf",
+        "checksum": "0xaaca"
+      }
+    },
+    "release_summary": {
+      "lines": 46,
+      "expected_lines": 34,
+      "visual_evidence_lines": 8,
+      "has_visual_evidence": true,
+      "missing_expected_lines": []
+    }
+  }
+}

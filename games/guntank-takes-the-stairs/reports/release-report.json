@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-17T02:46:42.888370+00:00",
+  "errors": [],
+  "release_id": "20260717T024642Z-2d51efea6c17",
+  "release_dir": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/releases/20260717T024642Z-2d51efea6c17",
+  "zip": {
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/releases/20260717T024642Z-2d51efea6c17.zip",
+    "bytes": 12713376,
+    "sha256": "6b98d951718b23f3f1eaaa91bfe32962ccb820b26ff8069cb6b32ad2d87db241"
+  },
+  "manifest": {
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/releases/20260717T024642Z-2d51efea6c17/manifest.json",
+    "sha256": "a54d1a31ae85bcd9935fbbac46505bf306a629a67e919e77bb954234f059aa1a",
+    "files": 44
+  },
+  "rom_sha256": "2d51efea6c17823ba5e71cbd1bb738a1d0aad0cc47c923fc2956688e0f52c8d8",
+  "audit": {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py",
+      "guntank-takes-the-stairs",
+      "--no-write"
+    ],
+    "returncode": 0,
+    "output": "Game audit check: /Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/reports/game-audit-report.json\nGame audit passed"
+  }
+}

@@ -1,22 +1,27 @@
 {
   "schema_version": 1,
   "approval_type": "wscvn_sprite_audition_approval",
-  "approved_at": "2026-07-11T00:08:37+00:00",
+  "approved_at": "2026-07-17T02:39:41+00:00",
   "reviewer": "codex",
-  "notes": "Approved Lune radio-focus pose with earpiece and pose-specific face animation.",
+  "notes": "Reapproved current compact eye-band blink derivation after exact runtime audition inspection.",
   "character": "lune_radio",
   "sheet_kind": "expression",
+  "runtime_ready": false,
   "labels": [
     "radio"
   ],
   "tool_provenance": [
     {
       "path": "scripts/audition_wscvn_sprite_sheet.py",
-      "sha256": "ee4ce1260197c0e54fbeb8de8d22d82a0468c0b4861bb3bcef96f61c453071cc"
+      "sha256": "06f204ed6bb586a2a642c26271481240ac5bd26645c0335dd0a3e2e7f6068cba"
     },
     {
       "path": "scripts/make_signal_before_dawn_slice.py",
-      "sha256": "0733b750ba26a31f91e3befad301f4705683f6cc09cd17369367d30fcf4de296"
+      "sha256": "c48f872b41a2bbe0310229ffd35ed4786096e7d886595f950605efcf622afc90"
+    },
+    {
+      "path": "scripts/wscvn_sprite_family.py",
+      "sha256": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
     }
   ],
   "quality": {
@@ -46,11 +51,11 @@
   },
   "audition_report": {
     "path": "assets/signal-before-dawn-slice/auditions/lune_radio_pose_audition.json",
-    "sha256": "6ac4a7814800f8154b75ced6603da0be27856d84e08e8f5e2a539884d17e84b7"
+    "sha256": "ba998e7c963981a03c9dac6c203a60d306a835bc17961843990afcd6dcd4fb29"
   },
   "audition_png": {
     "path": "assets/signal-before-dawn-slice/auditions/lune_radio_pose_audition.png",
-    "sha256": "074fc81cce4d4a41d8073d47fa48bbe0528b208c20d8057ea5bc77221905f67f"
+    "sha256": "59fc36cb8661bb647d9d6b9697aaf536041fb77af49d6d3f64991c96ce077a0e"
   },
   "sources": [
     {
@@ -70,7 +75,7 @@
     },
     {
       "path": "assets/signal-before-dawn-slice/characters/lune_radio_blink.png",
-      "sha256": "a169d8002976ae0fc16cae15bc47007bc8902881c1a2727ab531ab0f24156a3f"
+      "sha256": "5e51f708700e5762f6a4ffa975fe1262bb1de5f6581b974e06bfa9912be1eb20"
     }
   ]
 }

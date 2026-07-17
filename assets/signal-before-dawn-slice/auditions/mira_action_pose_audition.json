@@ -2,6 +2,7 @@
   "schema_version": 1,
   "character": "mira_action",
   "sheet_kind": "expression",
+  "runtime_ready": false,
   "sprite_offset": [
     6,
     10
@@ -14,11 +15,15 @@
   "tool_provenance": [
     {
       "path": "scripts/audition_wscvn_sprite_sheet.py",
-      "sha256": "ee4ce1260197c0e54fbeb8de8d22d82a0468c0b4861bb3bcef96f61c453071cc"
+      "sha256": "06f204ed6bb586a2a642c26271481240ac5bd26645c0335dd0a3e2e7f6068cba"
     },
     {
       "path": "scripts/make_signal_before_dawn_slice.py",
-      "sha256": "0733b750ba26a31f91e3befad301f4705683f6cc09cd17369367d30fcf4de296"
+      "sha256": "c48f872b41a2bbe0310229ffd35ed4786096e7d886595f950605efcf622afc90"
+    },
+    {
+      "path": "scripts/wscvn_sprite_family.py",
+      "sha256": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
     }
   ],
   "quality": {
@@ -162,34 +167,34 @@
         },
         "blink": {
           "full": {
-            "changed_pixels": 34,
-            "changed_pixel_ratio": 0.0027669270833333335,
+            "changed_pixels": 36,
+            "changed_pixel_ratio": 0.0029296875,
             "alpha_changed_pixels": 0,
-            "changed_visible_pixels": 34,
-            "changed_visible_ratio": 0.006461421512732801,
+            "changed_visible_pixels": 36,
+            "changed_visible_ratio": 0.0068415051311288486,
             "changed_bbox": [
               30,
-              44,
+              43,
               47,
-              49
+              50
             ],
-            "changed_bbox_area": 85,
-            "mean_abs_rgba_delta": 0.3078206380208333
+            "changed_bbox_area": 119,
+            "mean_abs_rgba_delta": 0.3036702473958333
           },
           "face": {
-            "changed_pixels": 34,
-            "changed_pixel_ratio": 0.02361111111111111,
+            "changed_pixels": 36,
+            "changed_pixel_ratio": 0.025,
             "alpha_changed_pixels": 0,
-            "changed_visible_pixels": 34,
-            "changed_visible_ratio": 0.0236275191104934,
+            "changed_visible_pixels": 36,
+            "changed_visible_ratio": 0.02501737317581654,
             "changed_bbox": [
               2,
-              8,
+              7,
               19,
-              13
+              14
             ],
-            "changed_bbox_area": 85,
-            "mean_abs_rgba_delta": 2.626736111111111
+            "changed_bbox_area": 119,
+            "mean_abs_rgba_delta": 2.5913194444444443
           }
         }
       },

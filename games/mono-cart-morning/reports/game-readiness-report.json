@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-15T18:15:21.492718+00:00",
+  "generated_at_utc": "2026-07-17T02:45:49.412505+00:00",
   "readiness_scope": "Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.",
   "errors": [],
   "warnings": [],
@@ -12,6 +12,8 @@
     "thresholds": {
       "min_nodes": 8,
       "min_scene_nodes": 5,
+      "min_route_scene_beats": 25,
+      "min_route_words": 1800,
       "min_staged_scenes": 4,
       "min_backgrounds_used": 1,
       "min_speakers": 1,
@@ -39,21 +41,25 @@
       "max_title_chars": 26,
       "max_title_menu_label_chars": 18,
       "min_talk_face_delta": 1.5,
-      "min_blink_face_delta": 7.0,
+      "min_blink_face_delta": 0.0,
+      "min_blink_changed_pixels": 8,
       "max_family_alpha_delta": 0.16,
       "max_animation_changed_region_share": 0.1,
       "max_animation_global_changed_share": 0.08,
       "max_animation_outside_face_changed_share": 0.01,
+      "max_blink_changed_pixels": 240,
+      "max_blink_changed_bbox_height": 18,
+      "max_blink_outside_eye_band_pixels": 0,
       "max_route_states": 5000
     },
     "project_file": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json",
-      "bytes": 65337,
-      "sha256": "16ec8a1916bfaa06c34b003080504a44911e8c926504bbd6f7a389754d26b770"
+      "bytes": 136956,
+      "sha256": "45410392d41d516e946ff9d476b23adbb156e57c155dba5ebfdd0c5d117f225c"
     },
     "project_counts": {
       "name": "Mono Cart Morning",
-      "nodes": 25,
+      "nodes": 63,
       "flags": 9,
       "tracks": 1,
       "backgrounds": 3,
@@ -61,10 +67,10 @@
       "sfx": 0
     },
     "story": {
-      "nodes": 25,
-      "scene_nodes": 19,
-      "staged_scenes": 19,
-      "animated_staged_scenes": 19,
+      "nodes": 63,
+      "scene_nodes": 57,
+      "staged_scenes": 57,
+      "animated_staged_scenes": 57,
       "animated_staged_share": 1.0,
       "speakers": [
         "Jun",
@@ -76,11 +82,12 @@
         "bg_platform_trade"
       ],
       "ending_scenes": [
-        "end_shelf",
-        "end_log",
-        "end_lending"
+        "end_shelf__beat3",
+        "end_log__beat3",
+        "end_lending__beat3"
       ],
-      "reachable_nodes": 25,
+      "duplicate_ending_capture_groups": [],
+      "reachable_nodes": 63,
       "start_node": "title"
     },
     "routes": {
@@ -95,13 +102,13 @@
         "save_trade": 0,
         "share_score": 0
       },
-      "states_explored": 169,
+      "states_explored": 371,
       "truncated": false,
-      "route_reachable_nodes": 25,
+      "route_reachable_nodes": 63,
       "route_reachable_ending_scenes": [
-        "end_lending",
-        "end_log",
-        "end_shelf"
+        "end_lending__beat3",
+        "end_log__beat3",
+        "end_shelf__beat3"
       ],
       "route_unreachable_ending_scenes": [],
       "choice_targets": [
@@ -133,14 +140,237 @@
         "end_shelf"
       ]
     },
+    "route_pacing": {
+      "minimum_scene_beats": 25,
+      "minimum_words": 1800,
+      "estimated_reading_wpm": 140,
+      "routes": [
+        {
+          "route_id": "route-1",
+          "label": "Check shells / Boxed unit / Museum shelf",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2312,
+          "estimated_minutes_at_140_wpm": 16.51
+        },
+        {
+          "route_id": "route-2",
+          "label": "Check shells / Boxed unit / Play log",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2313,
+          "estimated_minutes_at_140_wpm": 16.52
+        },
+        {
+          "route_id": "route-3",
+          "label": "Check shells / Boxed unit / Lending case",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2308,
+          "estimated_minutes_at_140_wpm": 16.49
+        },
+        {
+          "route_id": "route-4",
+          "label": "Check shells / Loose cart lot / Museum shelf",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2311,
+          "estimated_minutes_at_140_wpm": 16.51
+        },
+        {
+          "route_id": "route-5",
+          "label": "Check shells / Loose cart lot / Play log",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2312,
+          "estimated_minutes_at_140_wpm": 16.51
+        },
+        {
+          "route_id": "route-6",
+          "label": "Check shells / Loose cart lot / Lending case",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2307,
+          "estimated_minutes_at_140_wpm": 16.48
+        },
+        {
+          "route_id": "route-7",
+          "label": "Check shells / Save for trade / Museum shelf",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2307,
+          "estimated_minutes_at_140_wpm": 16.48
+        },
+        {
+          "route_id": "route-8",
+          "label": "Check shells / Save for trade / Play log",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2308,
+          "estimated_minutes_at_140_wpm": 16.49
+        },
+        {
+          "route_id": "route-9",
+          "label": "Check shells / Save for trade / Lending case",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2303,
+          "estimated_minutes_at_140_wpm": 16.45
+        },
+        {
+          "route_id": "route-10",
+          "label": "Boot them / Boxed unit / Museum shelf",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2311,
+          "estimated_minutes_at_140_wpm": 16.51
+        },
+        {
+          "route_id": "route-11",
+          "label": "Boot them / Boxed unit / Play log",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2312,
+          "estimated_minutes_at_140_wpm": 16.51
+        },
+        {
+          "route_id": "route-12",
+          "label": "Boot them / Boxed unit / Lending case",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2307,
+          "estimated_minutes_at_140_wpm": 16.48
+        },
+        {
+          "route_id": "route-13",
+          "label": "Boot them / Loose cart lot / Museum shelf",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2310,
+          "estimated_minutes_at_140_wpm": 16.5
+        },
+        {
+          "route_id": "route-14",
+          "label": "Boot them / Loose cart lot / Play log",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2311,
+          "estimated_minutes_at_140_wpm": 16.51
+        },
+        {
+          "route_id": "route-15",
+          "label": "Boot them / Loose cart lot / Lending case",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2306,
+          "estimated_minutes_at_140_wpm": 16.47
+        },
+        {
+          "route_id": "route-16",
+          "label": "Boot them / Save for trade / Museum shelf",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2306,
+          "estimated_minutes_at_140_wpm": 16.47
+        },
+        {
+          "route_id": "route-17",
+          "label": "Boot them / Save for trade / Play log",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2307,
+          "estimated_minutes_at_140_wpm": 16.48
+        },
+        {
+          "route_id": "route-18",
+          "label": "Boot them / Save for trade / Lending case",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2302,
+          "estimated_minutes_at_140_wpm": 16.44
+        },
+        {
+          "route_id": "route-19",
+          "label": "Ask stories / Boxed unit / Museum shelf",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2313,
+          "estimated_minutes_at_140_wpm": 16.52
+        },
+        {
+          "route_id": "route-20",
+          "label": "Ask stories / Boxed unit / Play log",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2314,
+          "estimated_minutes_at_140_wpm": 16.53
+        },
+        {
+          "route_id": "route-21",
+          "label": "Ask stories / Boxed unit / Lending case",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2309,
+          "estimated_minutes_at_140_wpm": 16.49
+        },
+        {
+          "route_id": "route-22",
+          "label": "Ask stories / Loose cart lot / Museum shelf",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2312,
+          "estimated_minutes_at_140_wpm": 16.51
+        },
+        {
+          "route_id": "route-23",
+          "label": "Ask stories / Loose cart lot / Play log",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2313,
+          "estimated_minutes_at_140_wpm": 16.52
+        },
+        {
+          "route_id": "route-24",
+          "label": "Ask stories / Loose cart lot / Lending case",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2308,
+          "estimated_minutes_at_140_wpm": 16.49
+        },
+        {
+          "route_id": "route-25",
+          "label": "Ask stories / Save for trade / Museum shelf",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2308,
+          "estimated_minutes_at_140_wpm": 16.49
+        },
+        {
+          "route_id": "route-26",
+          "label": "Ask stories / Save for trade / Play log",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2309,
+          "estimated_minutes_at_140_wpm": 16.49
+        },
+        {
+          "route_id": "route-27",
+          "label": "Ask stories / Save for trade / Lending case",
+          "ending_node": "end",
+          "scene_beats": 33,
+          "words": 2304,
+          "estimated_minutes_at_140_wpm": 16.46
+        }
+      ]
+    },
     "text": {
-      "blocks": 40,
-      "max_pause_block_chars": 49,
+      "blocks": 373,
+      "max_pause_block_chars": 99,
       "choice_labels": 9,
       "max_choice_label_chars": 14,
       "max_choice_prompt_chars": 26,
-      "max_dialogue_page_lines": 2,
-      "max_dialogue_word_chars": 10,
+      "max_dialogue_page_lines": 4,
+      "max_dialogue_word_chars": 13,
       "title_nodes": 1,
       "title_menu_items": 2,
       "max_title_chars": 21,
@@ -205,7 +435,7 @@
       {
         "id": "char_jun_blink",
         "orig_name": "jun_blink.png",
-        "embedded_sha256": "9ef6786af6c00b69ced388517b4c0e6678d4f4f647861d697068640141751a51",
+        "embedded_sha256": "8712f7140c593d6eb3bb9efd5cf0ddbe4e42ab3fc06cdc0313ad5183c8818386",
         "size": [
           96,
           128
@@ -216,7 +446,7 @@
         "rgb444_snapped": true,
         "alpha_coverage": 0.4777,
         "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/characters/jun_blink.png",
-        "local_sha256": "9ef6786af6c00b69ced388517b4c0e6678d4f4f647861d697068640141751a51"
+        "local_sha256": "8712f7140c593d6eb3bb9efd5cf0ddbe4e42ab3fc06cdc0313ad5183c8818386"
       },
       {
         "id": "char_jun_neutral",
@@ -253,18 +483,18 @@
       {
         "id": "char_sora_blink",
         "orig_name": "sora_blink.png",
-        "embedded_sha256": "0f5594e26b5d92e80528d71e488e60f2d0130b9d1d4152508f5be2014d491f74",
+        "embedded_sha256": "d0f354f16f0f367074fa079d7391c98df983127be3652223e1510781b100c041",
         "size": [
           96,
           128
         ],
-        "visible_colors": 11,
+        "visible_colors": 12,
         "has_alpha": true,
         "binary_alpha": true,
         "rgb444_snapped": true,
         "alpha_coverage": 0.5037,
         "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/characters/sora_blink.png",
-        "local_sha256": "0f5594e26b5d92e80528d71e488e60f2d0130b9d1d4152508f5be2014d491f74"
+        "local_sha256": "d0f354f16f0f367074fa079d7391c98df983127be3652223e1510781b100c041"
       },
       {
         "id": "char_sora_neutral",
@@ -344,14 +574,20 @@
         72,
         76
       ],
-      "animated_nodes_checked": 19,
+      "blink_eye_band": [
+        24,
+        20,
+        72,
+        58
+      ],
+      "animated_nodes_checked": 57,
       "families": [
         {
           "neutral": "char_jun_neutral",
           "talk": "char_jun_talk",
           "blink": "char_jun_blink",
           "talk_face_delta": 4.468,
-          "blink_face_delta": 8.728,
+          "blink_face_delta": 10.2,
           "talk_alpha_delta": 0.0,
           "blink_alpha_delta": 0.0,
           "talk_animation_change": {
@@ -380,29 +616,30 @@
               96,
               128
             ],
-            "changed_pixels": 233,
+            "changed_pixels": 203,
             "changed_bbox": [
-              28,
-              38,
-              68,
-              53
+              30,
+              39,
+              66,
+              49
             ],
-            "changed_bbox_area": 600,
-            "changed_region_share": 0.048828,
-            "global_changed_share": 0.018962,
-            "face_changed_pixels": 233,
-            "face_changed_share": 0.110322,
+            "changed_bbox_area": 360,
+            "changed_region_share": 0.029297,
+            "global_changed_share": 0.01652,
+            "face_changed_pixels": 203,
+            "face_changed_share": 0.096117,
             "outside_face_pixels": 10176,
             "outside_face_changed_pixels": 0,
             "outside_face_changed_share": 0.0
-          }
+          },
+          "blink_outside_eye_band_changed_pixels": 0
         },
         {
           "neutral": "char_sora_neutral",
           "talk": "char_sora_talk",
           "blink": "char_sora_blink",
           "talk_face_delta": 4.909,
-          "blink_face_delta": 8.278,
+          "blink_face_delta": 9.948,
           "talk_alpha_delta": 0.0,
           "blink_alpha_delta": 0.0,
           "talk_animation_change": {
@@ -431,28 +668,30 @@
               96,
               128
             ],
-            "changed_pixels": 210,
+            "changed_pixels": 204,
             "changed_bbox": [
-              29,
-              38,
+              30,
+              39,
               66,
-              53
+              49
             ],
-            "changed_bbox_area": 555,
-            "changed_region_share": 0.045166,
-            "global_changed_share": 0.01709,
-            "face_changed_pixels": 210,
-            "face_changed_share": 0.099432,
+            "changed_bbox_area": 360,
+            "changed_region_share": 0.029297,
+            "global_changed_share": 0.016602,
+            "face_changed_pixels": 204,
+            "face_changed_share": 0.096591,
             "outside_face_pixels": 10176,
             "outside_face_changed_pixels": 0,
             "outside_face_changed_share": 0.0
-          }
+          },
+          "blink_outside_eye_band_changed_pixels": 0
         }
       ]
     },
     "sources": {
       "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/sources",
       "count": 2,
+      "packaged_file_count": 2,
       "background_source_count": 1,
       "character_source_count": 1,
       "files": [
@@ -487,8 +726,8 @@
     "contact_sheet": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/contact_sheet.png",
       "exists": true,
-      "bytes": 30459,
-      "sha256": "130ecfdcfbdde83bf6aa95f4d5f2f2da2fcd024b626858cc331fbafe8db0ee8f",
+      "bytes": 30468,
+      "sha256": "a5b879ba97eb7ed07a2385cd1b406c2309a31b2c52029f074ebbb05fe21e1f80",
       "size": [
         712,
         658
@@ -499,34 +738,34 @@
       "scene_preview_sheet": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/scene_preview_sheet.png",
         "exists": true,
-        "bytes": 73301,
-        "sha256": "0c5aa960588c27bebf588abd244d897540b2b1aa57423054e44f59aae7544cff",
+        "bytes": 174208,
+        "sha256": "f1141eed85f20449f70bfe6c2665b1c0308fe2d3c80a73a767996d1dd04a8b0e",
         "size": [
           712,
-          1370
+          3580
         ],
         "mode": "RGB",
-        "unique_colors": 260,
-        "luma_stddev": 60.238
+        "unique_colors": 261,
+        "luma_stddev": 62.71
       },
       "storyboard_sheet": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/storyboard_sheet.png",
         "exists": true,
-        "bytes": 37033,
-        "sha256": "ea2e400388911884e5dd82aa1f73920de948559ee44706db299418d3127f7ccf",
+        "bytes": 81356,
+        "sha256": "17cee98cbb2558af96430c1bb24750738b1d5503e2902711bd91abda7af7aa6c",
         "size": [
           488,
-          584
+          1544
         ],
         "mode": "RGB",
-        "unique_colors": 259,
-        "luma_stddev": 57.216
+        "unique_colors": 260,
+        "luma_stddev": 59.279
       },
       "report": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/review-sheets-report.json",
         "exists": true,
-        "bytes": 13700,
-        "sha256": "3325e79161e79f01c0ebb30b318657c3656c64d7efff10c832462851754de846",
+        "bytes": 34287,
+        "sha256": "c93239042ee6c41ba8ee8b02cc0db55ce9e91e6e371615018eea0d98549ff56b",
         "ok": true,
         "review_sheet_schema_version": 2,
         "font": {
@@ -538,44 +777,82 @@
         "project_file": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/projects/mono-cart-morning.wscvn.json",
           "exists": true,
-          "bytes": 65337,
-          "sha256": "16ec8a1916bfaa06c34b003080504a44911e8c926504bbd6f7a389754d26b770"
+          "bytes": 136956,
+          "sha256": "45410392d41d516e946ff9d476b23adbb156e57c155dba5ebfdd0c5d117f225c"
         },
-        "nodes_rendered": 23,
+        "nodes_rendered": 61,
         "preview_node_ids": [
           "title",
           "aisle_open",
+          "aisle_open__beat2",
+          "aisle_open__beat3",
           "battery_test",
+          "battery_test__beat2",
+          "battery_test__beat3",
           "first_rule",
           "check_shells",
+          "check_shells__beat2",
+          "check_shells__beat3",
           "boot_them",
+          "boot_them__beat2",
+          "boot_them__beat3",
           "ask_stories",
+          "ask_stories__beat2",
+          "ask_stories__beat3",
           "glass_signal",
+          "glass_signal__beat2",
+          "glass_signal__beat3",
           "case_look",
+          "case_look__beat2",
+          "case_look__beat3",
           "budget_choice",
           "boxed_unit",
+          "boxed_unit__beat2",
+          "boxed_unit__beat3",
           "loose_lot",
+          "loose_lot__beat2",
+          "loose_lot__beat3",
           "save_trade",
+          "save_trade__beat2",
+          "save_trade__beat3",
           "list_inside",
+          "list_inside__beat2",
+          "list_inside__beat3",
           "train_signal",
+          "train_signal__beat2",
+          "train_signal__beat3",
           "platform_meet",
+          "platform_meet__beat2",
+          "platform_meet__beat3",
           "future_choice",
           "make_shelf",
+          "make_shelf__beat2",
+          "make_shelf__beat3",
           "make_log",
+          "make_log__beat2",
+          "make_log__beat3",
           "make_lending",
+          "make_lending__beat2",
+          "make_lending__beat3",
           "end_shelf",
+          "end_shelf__beat2",
+          "end_shelf__beat3",
           "end_log",
-          "end_lending"
+          "end_log__beat2",
+          "end_log__beat3",
+          "end_lending",
+          "end_lending__beat2",
+          "end_lending__beat3"
         ],
         "rendered_cells": {
           "schema_version": 2,
           "scene_preview_cells": {
-            "reported": 23,
-            "expected": 23
+            "reported": 61,
+            "expected": 61
           },
           "storyboard_cells": {
-            "reported": 23,
-            "expected": 23
+            "reported": 61,
+            "expected": 61
           }
         }
       }

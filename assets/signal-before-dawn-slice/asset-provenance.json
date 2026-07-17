@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-07-15T12:57:55.477725",
+  "generated_at": "2026-07-16T22:20:33.978195",
   "active_background_sources": {
     "beacon_lens.png": "beacon_lens_source_v1.png",
     "cabin_radio.png": "cabin_imagegen_source_v2.png",
@@ -400,7 +400,7 @@
     "characters/lune_blink.png": {
       "derived_from": "sources/lune_sheet_source_v4.png",
       "source_sha256": "3d1e63bcc286e8f6093c0e089549daae349698cba3f7e79250f08826d78885ab",
-      "output_sha256": "bb1f6f04276cf0911d09ad51ec99eb4b6252613d47dc43404e1a507e72a84b98",
+      "output_sha256": "a235e5d3824a7cc8e330536fa8efa3a9b42b3af3db2a0255f23905f2dd8089c2",
       "source_metrics": {
         "kind": "character_sheet",
         "size": [
@@ -463,7 +463,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.8101,
         "darkest_visible_luma": 0.0,
-        "visible_luma_stddev": 55.13,
+        "visible_luma_stddev": 55.39,
         "face_detail": {
           "box": [
             28,
@@ -472,7 +472,7 @@
             72
           ],
           "visible_colors": 12,
-          "luma_stddev": 79.89
+          "luma_stddev": 80.38
         },
         "green_fringe_pixels": 0,
         "alpha_components": {
@@ -658,7 +658,7 @@
     "characters/mira_blink.png": {
       "derived_from": "sources/mira_sheet_source_v4.png",
       "source_sha256": "db00d7c580b65b2c90c1dc324bc321b6d5739f2da8bdeb4fabe05a816d768ec6",
-      "output_sha256": "689d8fe01b7a8256d28d2dcc856e94a7967776861ac0d57dbbb979152ffd0f4a",
+      "output_sha256": "094c4afade39d2d55d58aa93aac41c182cc6615abd1f76ad7d1c67e5d34f777b",
       "source_metrics": {
         "kind": "character_sheet",
         "size": [
@@ -721,7 +721,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.827,
         "darkest_visible_luma": 1.23,
-        "visible_luma_stddev": 62.37,
+        "visible_luma_stddev": 62.52,
         "face_detail": {
           "box": [
             28,
@@ -730,7 +730,7 @@
             72
           ],
           "visible_colors": 12,
-          "luma_stddev": 86.97
+          "luma_stddev": 87.38
         },
         "green_fringe_pixels": 0,
         "alpha_components": {
@@ -967,7 +967,7 @@
       "base_character_source": "sources/lune_sheet_source_v4.png",
       "source_sha256": "8ac4d7f699fd4b7bdf8c226e626284f9e2ed44a168abcec1d8a8a7a106679472",
       "base_character_source_sha256": "3d1e63bcc286e8f6093c0e089549daae349698cba3f7e79250f08826d78885ab",
-      "output_sha256": "a169d8002976ae0fc16cae15bc47007bc8902881c1a2727ab531ab0f24156a3f",
+      "output_sha256": "5e51f708700e5762f6a4ffa975fe1262bb1de5f6581b974e06bfa9912be1eb20",
       "source_metrics": {
         "kind": "character_master",
         "size": [
@@ -1051,7 +1051,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.8072,
         "darkest_visible_luma": 0.0,
-        "visible_luma_stddev": 55.37,
+        "visible_luma_stddev": 55.4,
         "face_detail": {
           "box": [
             28,
@@ -1060,7 +1060,7 @@
             72
           ],
           "visible_colors": 13,
-          "luma_stddev": 81.78
+          "luma_stddev": 81.86
         },
         "green_fringe_pixels": 0,
         "alpha_components": {
@@ -1297,7 +1297,7 @@
       "base_character_source": "sources/mira_sheet_source_v4.png",
       "source_sha256": "4876c1e883bed3da1451cafd4ee5d2897666d7cee2db22363db9e5e9fa444b90",
       "base_character_source_sha256": "db00d7c580b65b2c90c1dc324bc321b6d5739f2da8bdeb4fabe05a816d768ec6",
-      "output_sha256": "e02875ffc9dbdfc442f28b34996ea11061c1c9cac6f7c3143ca3840a133aaaf1",
+      "output_sha256": "ac424da267704f6fc40cf5f28ede0f75d4d08b793afa41231829f10db16054d5",
       "source_metrics": {
         "kind": "character_master",
         "size": [
@@ -1381,7 +1381,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.729,
         "darkest_visible_luma": 1.23,
-        "visible_luma_stddev": 54.31,
+        "visible_luma_stddev": 54.42,
         "face_detail": {
           "box": [
             28,
@@ -1390,7 +1390,7 @@
             72
           ],
           "visible_colors": 13,
-          "luma_stddev": 74.52
+          "luma_stddev": 74.73
         },
         "green_fringe_pixels": 0,
         "alpha_components": {
@@ -1674,7 +1674,7 @@
       "reference_source_frame": 0,
       "source_sha256": "ddd7ccb679da1ca55ad5eb32a43fdd108c8fa53b2bae0d5b1adfa7e805532466",
       "base_character_source_sha256": "3d1e63bcc286e8f6093c0e089549daae349698cba3f7e79250f08826d78885ab",
-      "output_sha256": "f95698d27d79c05d296265911001d6cb6400cc3207f3a13437f199c3182c508e",
+      "output_sha256": "1184747db1d996aa20e835e108ccdc4cbd7aee90020501425bbf11188c23c7a8",
       "source_metrics": {
         "kind": "expression_sheet",
         "size": [
@@ -1780,7 +1780,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.8077,
         "darkest_visible_luma": 0.0,
-        "visible_luma_stddev": 56.96,
+        "visible_luma_stddev": 57.12,
         "face_detail": {
           "box": [
             28,
@@ -1789,7 +1789,7 @@
             72
           ],
           "visible_colors": 12,
-          "luma_stddev": 81.4
+          "luma_stddev": 81.92
         },
         "green_fringe_pixels": 0,
         "alpha_components": {
@@ -2073,7 +2073,7 @@
       "reference_source_frame": 2,
       "source_sha256": "ddd7ccb679da1ca55ad5eb32a43fdd108c8fa53b2bae0d5b1adfa7e805532466",
       "base_character_source_sha256": "3d1e63bcc286e8f6093c0e089549daae349698cba3f7e79250f08826d78885ab",
-      "output_sha256": "d9cc0c4eb80fadc317aef3186e538d42cba279f9db42d235b55137c24fb30ab5",
+      "output_sha256": "38c3556ee5eec67ba65fb4f1fc75f0cd1bdde343873ccfa4e0124f13db89bae3",
       "source_metrics": {
         "kind": "expression_sheet",
         "size": [
@@ -2179,7 +2179,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.8108,
         "darkest_visible_luma": 0.0,
-        "visible_luma_stddev": 56.89,
+        "visible_luma_stddev": 57.07,
         "face_detail": {
           "box": [
             28,
@@ -2188,7 +2188,7 @@
             72
           ],
           "visible_colors": 12,
-          "luma_stddev": 82.37
+          "luma_stddev": 82.92
         },
         "green_fringe_pixels": 0,
         "alpha_components": {
@@ -2472,7 +2472,7 @@
       "reference_source_frame": 1,
       "source_sha256": "ddd7ccb679da1ca55ad5eb32a43fdd108c8fa53b2bae0d5b1adfa7e805532466",
       "base_character_source_sha256": "3d1e63bcc286e8f6093c0e089549daae349698cba3f7e79250f08826d78885ab",
-      "output_sha256": "ce5bd01e8d307b24eb14f5cf505e231b288445f5abaad1b898a7b589ad09e75e",
+      "output_sha256": "515973125c581ed8a8ca3a1f7bc74fdc5fe2f057ac45fc20aaab28bb42b8d661",
       "source_metrics": {
         "kind": "expression_sheet",
         "size": [
@@ -2578,7 +2578,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.8084,
         "darkest_visible_luma": 0.0,
-        "visible_luma_stddev": 57.49,
+        "visible_luma_stddev": 57.72,
         "face_detail": {
           "box": [
             28,
@@ -2587,7 +2587,7 @@
             72
           ],
           "visible_colors": 13,
-          "luma_stddev": 81.26
+          "luma_stddev": 81.85
         },
         "green_fringe_pixels": 0,
         "alpha_components": {
@@ -2871,7 +2871,7 @@
       "reference_source_frame": 1,
       "source_sha256": "9d8a0fcc410de30f570a60a12b4163dd22f5a404854ff52acb4d41385026e570",
       "base_character_source_sha256": "db00d7c580b65b2c90c1dc324bc321b6d5739f2da8bdeb4fabe05a816d768ec6",
-      "output_sha256": "1a7f39416798415439c6afebf08f4e8ee9df66ee6a97cb3a7c35e05c8b4d771e",
+      "output_sha256": "91d2c01824f94d15e4f1d01d493c47f9b7a5e96e51a7c14660a0178f4a0d0a35",
       "source_metrics": {
         "kind": "expression_sheet",
         "size": [
@@ -2977,7 +2977,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.8325,
         "darkest_visible_luma": 1.23,
-        "visible_luma_stddev": 62.76,
+        "visible_luma_stddev": 62.9,
         "face_detail": {
           "box": [
             28,
@@ -2986,7 +2986,7 @@
             72
           ],
           "visible_colors": 13,
-          "luma_stddev": 87.45
+          "luma_stddev": 87.75
         },
         "green_fringe_pixels": 0,
         "alpha_components": {
@@ -3270,7 +3270,7 @@
       "reference_source_frame": 2,
       "source_sha256": "9d8a0fcc410de30f570a60a12b4163dd22f5a404854ff52acb4d41385026e570",
       "base_character_source_sha256": "db00d7c580b65b2c90c1dc324bc321b6d5739f2da8bdeb4fabe05a816d768ec6",
-      "output_sha256": "f427bb82a584188db7f9330f9b8dd4585aea9cd4411ae1c5e4ef35f5953fa72c",
+      "output_sha256": "d887a748a020ecb8fbbb44598d8d8617cd1979bffc926df20d40959ba1084b14",
       "source_metrics": {
         "kind": "expression_sheet",
         "size": [
@@ -3376,7 +3376,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.8324,
         "darkest_visible_luma": 1.23,
-        "visible_luma_stddev": 61.8,
+        "visible_luma_stddev": 61.96,
         "face_detail": {
           "box": [
             28,
@@ -3385,7 +3385,7 @@
             72
           ],
           "visible_colors": 12,
-          "luma_stddev": 86.69
+          "luma_stddev": 87.04
         },
         "green_fringe_pixels": 0,
         "alpha_components": {
@@ -3669,7 +3669,7 @@
       "reference_source_frame": 0,
       "source_sha256": "9d8a0fcc410de30f570a60a12b4163dd22f5a404854ff52acb4d41385026e570",
       "base_character_source_sha256": "db00d7c580b65b2c90c1dc324bc321b6d5739f2da8bdeb4fabe05a816d768ec6",
-      "output_sha256": "032abf3814b5cc88955616b90ca87057ad94083e027d392cc11ee14be29b2dcd",
+      "output_sha256": "6bb816b5f4a2bee6c2cce0cb0808fe7b9be8104b09738752d70e0e8dceb16c2b",
       "source_metrics": {
         "kind": "expression_sheet",
         "size": [
@@ -3775,7 +3775,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.8343,
         "darkest_visible_luma": 1.23,
-        "visible_luma_stddev": 61.66,
+        "visible_luma_stddev": 61.81,
         "face_detail": {
           "box": [
             28,
@@ -3784,7 +3784,7 @@
             72
           ],
           "visible_colors": 12,
-          "luma_stddev": 86.16
+          "luma_stddev": 86.47
         },
         "green_fringe_pixels": 0,
         "alpha_components": {

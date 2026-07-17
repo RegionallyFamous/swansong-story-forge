@@ -662,6 +662,7 @@ def expected_sprite_tool_provenance() -> dict[str, str]:
     paths = [
         ROOT / "scripts" / "audition_wscvn_sprite_sheet.py",
         ROOT / "scripts" / "make_signal_before_dawn_slice.py",
+        ROOT / "scripts" / "wscvn_sprite_family.py",
     ]
     return {str(path.relative_to(ROOT)): file_sha256(path) for path in paths}
 

@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-15T18:15:14.722024+00:00",
+  "generated_at_utc": "2026-07-17T02:45:48.003157+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
@@ -34,6 +34,12 @@
         68,
         72
       ],
+      "blink_eye_band": [
+        24,
+        20,
+        72,
+        58
+      ],
       "face_visible_colors_min": 4,
       "face_luma_stddev_min": 18.0,
       "animation_frames": [
@@ -47,11 +53,13 @@
         "talk-blink"
       ],
       "min_talk_frame_pixel_delta": 18,
-      "min_blink_frame_pixel_delta": 18,
+      "min_blink_frame_pixel_delta": 8,
       "min_talk_face_pixel_delta": 18,
-      "min_blink_face_pixel_delta": 18,
+      "min_blink_face_pixel_delta": 8,
       "max_animation_alpha_changed": 0,
       "max_animation_bbox_area": 1200,
+      "max_blink_changed_pixels": 240,
+      "max_blink_changed_bbox_height": 18,
       "max_frame_center_drift": 0.04,
       "max_frame_scale_drift": 0.08,
       "min_scene_sprite_bg_luma_delta": 50.0,
@@ -115,7 +123,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.616,
         "darkest_visible_luma": 0.0,
-        "visible_luma_stddev": 67.75,
+        "visible_luma_stddev": 68.1,
         "face_detail": {
           "box": [
             28,
@@ -124,7 +132,7 @@
             72
           ],
           "visible_colors": 13,
-          "luma_stddev": 85.24
+          "luma_stddev": 84.65
         },
         "green_fringe_pixels": 0,
         "alpha_components": {
@@ -133,7 +141,7 @@
           "largest_component_share": 0.9937,
           "tiny_component_count": 2
         },
-        "sha256": "15253561d5c397b7dc6061e06cc08e7fba270ad800f911de617e4bc0c8de8fa3"
+        "sha256": "e3c4563daba8c8eafd5c6eae7714efaac49723e56e6513807f15c045c84db24c"
       },
       "characters/aya_neutral.png": {
         "kind": "character",
@@ -232,7 +240,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.6289,
         "darkest_visible_luma": 0.0,
-        "visible_luma_stddev": 63.53,
+        "visible_luma_stddev": 63.56,
         "face_detail": {
           "box": [
             28,
@@ -241,7 +249,7 @@
             72
           ],
           "visible_colors": 14,
-          "luma_stddev": 58.24
+          "luma_stddev": 57.55
         },
         "green_fringe_pixels": 0,
         "alpha_components": {
@@ -250,7 +258,7 @@
           "largest_component_share": 1.0,
           "tiny_component_count": 0
         },
-        "sha256": "dd275c6ff3777b182cf488d3951453b30e4edeffb36cacf7d91b6c549034d040"
+        "sha256": "e3794852a19812e0e41db6f44951dcf9160e21ebfc91f662285524ff724e5919"
       },
       "characters/ren_neutral.png": {
         "kind": "character",
@@ -428,27 +436,28 @@
             "alpha_center_drift": 0.0,
             "alpha_scale_drift": 0.0,
             "delta_from_neutral": {
-              "changed_pixels": 322,
+              "changed_pixels": 104,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
-                28,
+                35,
                 38,
-                61,
-                53
+                62,
+                47
               ],
-              "changed_bbox_area": 495
+              "changed_bbox_area": 243
             },
             "face_delta_from_neutral": {
-              "changed_pixels": 322,
+              "changed_pixels": 104,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
-                0,
-                2,
-                33,
-                17
+                11,
+                18,
+                38,
+                27
               ],
-              "changed_bbox_area": 495
-            }
+              "changed_bbox_area": 243
+            },
+            "outside_eye_band_changed_pixels": 0
           }
         }
       },
@@ -548,39 +557,64 @@
             "alpha_center_drift": 0.0,
             "alpha_scale_drift": 0.0,
             "delta_from_neutral": {
-              "changed_pixels": 193,
+              "changed_pixels": 101,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
-                28,
                 38,
-                45,
-                53
+                29,
+                66,
+                38
               ],
-              "changed_bbox_area": 255
+              "changed_bbox_area": 252
             },
             "face_delta_from_neutral": {
-              "changed_pixels": 193,
+              "changed_pixels": 101,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
-                0,
-                2,
-                17,
-                17
+                14,
+                9,
+                42,
+                18
               ],
-              "changed_bbox_area": 255
-            }
+              "changed_bbox_area": 252
+            },
+            "outside_eye_band_changed_pixels": 0
           }
         }
       }
     },
     "sprite_approvals": {
       "audition_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/assets/auditions",
-      "approval_count": 0,
-      "covered_output_count": 0,
-      "covered_outputs": {},
+      "approval_count": 1,
+      "covered_output_count": 6,
+      "covered_outputs": {
+        "characters/aya_blink.png": {
+          "approval": "games/last-blue-spine/assets/auditions/last-blue-spine-runtime_approval.json",
+          "sha256": "e3c4563daba8c8eafd5c6eae7714efaac49723e56e6513807f15c045c84db24c"
+        },
+        "characters/aya_neutral.png": {
+          "approval": "games/last-blue-spine/assets/auditions/last-blue-spine-runtime_approval.json",
+          "sha256": "45c5ff2e9e6ac1514eb12e09408b7e78970a29bb0bcb398979fa82f96dd5d6bc"
+        },
+        "characters/aya_talk.png": {
+          "approval": "games/last-blue-spine/assets/auditions/last-blue-spine-runtime_approval.json",
+          "sha256": "4041586d2a1d83e4f164024e539be867b8bd05911b5e52d384341653b40c645e"
+        },
+        "characters/ren_blink.png": {
+          "approval": "games/last-blue-spine/assets/auditions/last-blue-spine-runtime_approval.json",
+          "sha256": "e3794852a19812e0e41db6f44951dcf9160e21ebfc91f662285524ff724e5919"
+        },
+        "characters/ren_neutral.png": {
+          "approval": "games/last-blue-spine/assets/auditions/last-blue-spine-runtime_approval.json",
+          "sha256": "72d3787fee90caabf5a9d15dc71101e2cf0ad7131522a78c3dc2b9879c11d987"
+        },
+        "characters/ren_talk.png": {
+          "approval": "games/last-blue-spine/assets/auditions/last-blue-spine-runtime_approval.json",
+          "sha256": "4ce1e91e31b79da21e319bc71c0dae2dc78c68f343306fe783a4855f7ceaeaae"
+        }
+      },
       "missing_outputs": [],
-      "skipped": true,
-      "skip_reason": "auditions directory is missing and missing provenance is allowed"
+      "skipped": false
     },
     "project": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/projects/last-blue-spine.wscvn.json",
@@ -639,289 +673,612 @@
         }
       },
       "scene_wiring": {
-        "scene_count": 12,
-        "animated_scene_count": 12,
-        "character_reference_count": 36,
-        "background_reference_count": 12,
-        "scene_visual_count": 12,
+        "scene_count": 31,
+        "animated_scene_count": 31,
+        "character_reference_count": 93,
+        "background_reference_count": 31,
+        "scene_visual_count": 31,
         "scenes": [
           {
-            "id": "market_open",
-            "bgImageId": "bg_station_swap",
-            "charId": "char_ren_neutral",
-            "char2Id": "char_ren_talk",
-            "char3Id": "char_ren_blink",
-            "charPos": "left",
-            "char2Pos": "none",
-            "charAnim": "talk-blink",
-            "animation_body": "ren",
-            "expected_char2Id": "char_ren_talk",
-            "expected_char3Id": "char_ren_blink",
-            "position": "left",
-            "sampled_visible_pixels": 4550,
-            "sprite_bg_luma_delta": 80.36,
-            "background_detail_under_sprite": 31.39
-          },
-          {
-            "id": "faded_loose",
-            "bgImageId": "bg_station_swap",
-            "charId": "char_aya_neutral",
-            "char2Id": "char_aya_talk",
-            "char3Id": "char_aya_blink",
-            "charPos": "right",
-            "char2Pos": "none",
-            "charAnim": "talk-blink",
-            "animation_body": "aya",
-            "expected_char2Id": "char_aya_talk",
-            "expected_char3Id": "char_aya_blink",
-            "position": "right",
-            "sampled_visible_pixels": 4306,
-            "sprite_bg_luma_delta": 75.7,
-            "background_detail_under_sprite": 39.71
-          },
-          {
-            "id": "near_mint_box",
-            "bgImageId": "bg_station_swap",
-            "charId": "char_ren_neutral",
-            "char2Id": "char_ren_talk",
-            "char3Id": "char_ren_blink",
-            "charPos": "left",
-            "char2Pos": "none",
-            "charAnim": "talk-blink",
-            "animation_body": "ren",
-            "expected_char2Id": "char_ren_talk",
-            "expected_char3Id": "char_ren_blink",
-            "position": "left",
-            "sampled_visible_pixels": 4550,
-            "sprite_bg_luma_delta": 80.36,
-            "background_detail_under_sprite": 31.39
-          },
-          {
-            "id": "manual_pouch",
-            "bgImageId": "bg_station_swap",
-            "charId": "char_aya_neutral",
-            "char2Id": "char_aya_talk",
-            "char3Id": "char_aya_blink",
-            "charPos": "right",
-            "char2Pos": "none",
-            "charAnim": "talk-blink",
-            "animation_body": "aya",
-            "expected_char2Id": "char_aya_talk",
-            "expected_char3Id": "char_aya_blink",
-            "position": "right",
-            "sampled_visible_pixels": 4306,
-            "sprite_bg_luma_delta": 75.7,
-            "background_detail_under_sprite": 39.71
-          },
-          {
-            "id": "test_counter",
-            "bgImageId": "bg_test_counter",
-            "charId": "char_ren_neutral",
-            "char2Id": "char_ren_talk",
-            "char3Id": "char_ren_blink",
-            "charPos": "left",
-            "char2Pos": "none",
-            "charAnim": "talk-blink",
-            "animation_body": "ren",
-            "expected_char2Id": "char_ren_talk",
-            "expected_char3Id": "char_ren_blink",
-            "position": "left",
-            "sampled_visible_pixels": 4550,
-            "sprite_bg_luma_delta": 84.39,
-            "background_detail_under_sprite": 25.74
-          },
-          {
-            "id": "clean_boot",
-            "bgImageId": "bg_test_counter",
-            "charId": "char_aya_neutral",
-            "char2Id": "char_aya_talk",
-            "char3Id": "char_aya_blink",
-            "charPos": "right",
-            "char2Pos": "none",
-            "charAnim": "talk-blink",
-            "animation_body": "aya",
-            "expected_char2Id": "char_aya_talk",
-            "expected_char3Id": "char_aya_blink",
-            "position": "right",
-            "sampled_visible_pixels": 4306,
-            "sprite_bg_luma_delta": 67.48,
-            "background_detail_under_sprite": 15.93
-          },
-          {
-            "id": "owner_save",
-            "bgImageId": "bg_test_counter",
-            "charId": "char_ren_neutral",
-            "char2Id": "char_ren_talk",
-            "char3Id": "char_ren_blink",
-            "charPos": "left",
-            "char2Pos": "none",
-            "charAnim": "talk-blink",
-            "animation_body": "ren",
-            "expected_char2Id": "char_ren_talk",
-            "expected_char3Id": "char_ren_blink",
-            "position": "left",
-            "sampled_visible_pixels": 4550,
-            "sprite_bg_luma_delta": 84.39,
-            "background_detail_under_sprite": 25.74
-          },
-          {
-            "id": "fair_trade",
-            "bgImageId": "bg_test_counter",
-            "charId": "char_aya_neutral",
-            "char2Id": "char_aya_talk",
-            "char3Id": "char_aya_blink",
-            "charPos": "right",
-            "char2Pos": "none",
-            "charAnim": "talk-blink",
-            "animation_body": "aya",
-            "expected_char2Id": "char_aya_talk",
-            "expected_char3Id": "char_aya_blink",
-            "position": "right",
-            "sampled_visible_pixels": 4306,
-            "sprite_bg_luma_delta": 67.48,
-            "background_detail_under_sprite": 15.93
-          },
-          {
-            "id": "shelf_home",
-            "bgImageId": "bg_shelf_room",
-            "charId": "char_aya_neutral",
-            "char2Id": "char_aya_talk",
-            "char3Id": "char_aya_blink",
-            "charPos": "right",
-            "char2Pos": "none",
-            "charAnim": "talk-blink",
-            "animation_body": "aya",
-            "expected_char2Id": "char_aya_talk",
-            "expected_char3Id": "char_aya_blink",
-            "position": "right",
-            "sampled_visible_pixels": 4306,
-            "sprite_bg_luma_delta": 63.92,
-            "background_detail_under_sprite": 16.86
-          },
-          {
-            "id": "end_next_owner",
-            "bgImageId": "bg_shelf_room",
-            "charId": "char_aya_neutral",
-            "char2Id": "char_aya_talk",
-            "char3Id": "char_aya_blink",
-            "charPos": "right",
-            "char2Pos": "none",
-            "charAnim": "talk-blink",
-            "animation_body": "aya",
-            "expected_char2Id": "char_aya_talk",
-            "expected_char3Id": "char_aya_blink",
-            "position": "right",
-            "sampled_visible_pixels": 4306,
-            "sprite_bg_luma_delta": 63.92,
-            "background_detail_under_sprite": 16.86
-          },
-          {
-            "id": "end_fair_shelf",
+            "id": "lbs01",
             "bgImageId": "bg_shelf_room",
             "charId": "char_ren_neutral",
             "char2Id": "char_ren_talk",
             "char3Id": "char_ren_blink",
-            "charPos": "left",
+            "charPos": "right",
             "char2Pos": "none",
             "charAnim": "talk-blink",
             "animation_body": "ren",
             "expected_char2Id": "char_ren_talk",
             "expected_char3Id": "char_ren_blink",
-            "position": "left",
+            "position": "right",
             "sampled_visible_pixels": 4550,
-            "sprite_bg_luma_delta": 83.06,
-            "background_detail_under_sprite": 26.07
+            "sprite_bg_luma_delta": 83.4,
+            "background_detail_under_sprite": 17.2
           },
           {
-            "id": "end_blue_chime",
+            "id": "lbs02",
+            "bgImageId": "bg_shelf_room",
+            "charId": "char_aya_neutral",
+            "char2Id": "char_aya_talk",
+            "char3Id": "char_aya_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "aya",
+            "expected_char2Id": "char_aya_talk",
+            "expected_char3Id": "char_aya_blink",
+            "position": "left",
+            "sampled_visible_pixels": 4306,
+            "sprite_bg_luma_delta": 69.52,
+            "background_detail_under_sprite": 23.11
+          },
+          {
+            "id": "lbs03",
             "bgImageId": "bg_shelf_room",
             "charId": "char_ren_neutral",
             "char2Id": "char_ren_talk",
             "char3Id": "char_ren_blink",
-            "charPos": "left",
+            "charPos": "right",
             "char2Pos": "none",
             "charAnim": "talk-blink",
             "animation_body": "ren",
             "expected_char2Id": "char_ren_talk",
             "expected_char3Id": "char_ren_blink",
-            "position": "left",
+            "position": "right",
             "sampled_visible_pixels": 4550,
-            "sprite_bg_luma_delta": 83.06,
-            "background_detail_under_sprite": 26.07
+            "sprite_bg_luma_delta": 83.4,
+            "background_detail_under_sprite": 17.2
+          },
+          {
+            "id": "lbs04",
+            "bgImageId": "bg_shelf_room",
+            "charId": "char_aya_neutral",
+            "char2Id": "char_aya_talk",
+            "char3Id": "char_aya_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "aya",
+            "expected_char2Id": "char_aya_talk",
+            "expected_char3Id": "char_aya_blink",
+            "position": "left",
+            "sampled_visible_pixels": 4306,
+            "sprite_bg_luma_delta": 69.52,
+            "background_detail_under_sprite": 23.11
+          },
+          {
+            "id": "lbs05",
+            "bgImageId": "bg_shelf_room",
+            "charId": "char_ren_neutral",
+            "char2Id": "char_ren_talk",
+            "char3Id": "char_ren_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "ren",
+            "expected_char2Id": "char_ren_talk",
+            "expected_char3Id": "char_ren_blink",
+            "position": "right",
+            "sampled_visible_pixels": 4550,
+            "sprite_bg_luma_delta": 83.4,
+            "background_detail_under_sprite": 17.2
+          },
+          {
+            "id": "lbs06",
+            "bgImageId": "bg_shelf_room",
+            "charId": "char_aya_neutral",
+            "char2Id": "char_aya_talk",
+            "char3Id": "char_aya_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "aya",
+            "expected_char2Id": "char_aya_talk",
+            "expected_char3Id": "char_aya_blink",
+            "position": "left",
+            "sampled_visible_pixels": 4306,
+            "sprite_bg_luma_delta": 69.52,
+            "background_detail_under_sprite": 23.11
+          },
+          {
+            "id": "lbs07",
+            "bgImageId": "bg_test_counter",
+            "charId": "char_ren_neutral",
+            "char2Id": "char_ren_talk",
+            "char3Id": "char_ren_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "ren",
+            "expected_char2Id": "char_ren_talk",
+            "expected_char3Id": "char_ren_blink",
+            "position": "right",
+            "sampled_visible_pixels": 4550,
+            "sprite_bg_luma_delta": 85.59,
+            "background_detail_under_sprite": 18.08
+          },
+          {
+            "id": "lbs08",
+            "bgImageId": "bg_test_counter",
+            "charId": "char_aya_neutral",
+            "char2Id": "char_aya_talk",
+            "char3Id": "char_aya_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "aya",
+            "expected_char2Id": "char_aya_talk",
+            "expected_char3Id": "char_aya_blink",
+            "position": "left",
+            "sampled_visible_pixels": 4306,
+            "sprite_bg_luma_delta": 73.28,
+            "background_detail_under_sprite": 23.94
+          },
+          {
+            "id": "lbs_first_loose",
+            "bgImageId": "bg_shelf_room",
+            "charId": "char_aya_neutral",
+            "char2Id": "char_aya_talk",
+            "char3Id": "char_aya_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "aya",
+            "expected_char2Id": "char_aya_talk",
+            "expected_char3Id": "char_aya_blink",
+            "position": "left",
+            "sampled_visible_pixels": 4306,
+            "sprite_bg_luma_delta": 69.52,
+            "background_detail_under_sprite": 23.11
+          },
+          {
+            "id": "lbs_first_box",
+            "bgImageId": "bg_shelf_room",
+            "charId": "char_ren_neutral",
+            "char2Id": "char_ren_talk",
+            "char3Id": "char_ren_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "ren",
+            "expected_char2Id": "char_ren_talk",
+            "expected_char3Id": "char_ren_blink",
+            "position": "right",
+            "sampled_visible_pixels": 4550,
+            "sprite_bg_luma_delta": 83.4,
+            "background_detail_under_sprite": 17.2
+          },
+          {
+            "id": "lbs_first_manual",
+            "bgImageId": "bg_shelf_room",
+            "charId": "char_aya_neutral",
+            "char2Id": "char_aya_talk",
+            "char3Id": "char_aya_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "aya",
+            "expected_char2Id": "char_aya_talk",
+            "expected_char3Id": "char_aya_blink",
+            "position": "left",
+            "sampled_visible_pixels": 4306,
+            "sprite_bg_luma_delta": 69.52,
+            "background_detail_under_sprite": 23.11
+          },
+          {
+            "id": "lbs09",
+            "bgImageId": "bg_test_counter",
+            "charId": "char_ren_neutral",
+            "char2Id": "char_ren_talk",
+            "char3Id": "char_ren_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "ren",
+            "expected_char2Id": "char_ren_talk",
+            "expected_char3Id": "char_ren_blink",
+            "position": "right",
+            "sampled_visible_pixels": 4550,
+            "sprite_bg_luma_delta": 85.59,
+            "background_detail_under_sprite": 18.08
+          },
+          {
+            "id": "lbs10",
+            "bgImageId": "bg_test_counter",
+            "charId": "char_aya_neutral",
+            "char2Id": "char_aya_talk",
+            "char3Id": "char_aya_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "aya",
+            "expected_char2Id": "char_aya_talk",
+            "expected_char3Id": "char_aya_blink",
+            "position": "left",
+            "sampled_visible_pixels": 4306,
+            "sprite_bg_luma_delta": 73.28,
+            "background_detail_under_sprite": 23.94
+          },
+          {
+            "id": "lbs11",
+            "bgImageId": "bg_test_counter",
+            "charId": "char_ren_neutral",
+            "char2Id": "char_ren_talk",
+            "char3Id": "char_ren_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "ren",
+            "expected_char2Id": "char_ren_talk",
+            "expected_char3Id": "char_ren_blink",
+            "position": "right",
+            "sampled_visible_pixels": 4550,
+            "sprite_bg_luma_delta": 85.59,
+            "background_detail_under_sprite": 18.08
+          },
+          {
+            "id": "lbs12",
+            "bgImageId": "bg_shelf_room",
+            "charId": "char_aya_neutral",
+            "char2Id": "char_aya_talk",
+            "char3Id": "char_aya_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "aya",
+            "expected_char2Id": "char_aya_talk",
+            "expected_char3Id": "char_aya_blink",
+            "position": "left",
+            "sampled_visible_pixels": 4306,
+            "sprite_bg_luma_delta": 69.52,
+            "background_detail_under_sprite": 23.11
+          },
+          {
+            "id": "lbs13",
+            "bgImageId": "bg_shelf_room",
+            "charId": "char_ren_neutral",
+            "char2Id": "char_ren_talk",
+            "char3Id": "char_ren_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "ren",
+            "expected_char2Id": "char_ren_talk",
+            "expected_char3Id": "char_ren_blink",
+            "position": "right",
+            "sampled_visible_pixels": 4550,
+            "sprite_bg_luma_delta": 83.4,
+            "background_detail_under_sprite": 17.2
+          },
+          {
+            "id": "lbs14",
+            "bgImageId": "bg_shelf_room",
+            "charId": "char_aya_neutral",
+            "char2Id": "char_aya_talk",
+            "char3Id": "char_aya_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "aya",
+            "expected_char2Id": "char_aya_talk",
+            "expected_char3Id": "char_aya_blink",
+            "position": "left",
+            "sampled_visible_pixels": 4306,
+            "sprite_bg_luma_delta": 69.52,
+            "background_detail_under_sprite": 23.11
+          },
+          {
+            "id": "lbs15",
+            "bgImageId": "bg_station_swap",
+            "charId": "char_ren_neutral",
+            "char2Id": "char_ren_talk",
+            "char3Id": "char_ren_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "ren",
+            "expected_char2Id": "char_ren_talk",
+            "expected_char3Id": "char_ren_blink",
+            "position": "right",
+            "sampled_visible_pixels": 4550,
+            "sprite_bg_luma_delta": 75.04,
+            "background_detail_under_sprite": 39.91
+          },
+          {
+            "id": "lbs16",
+            "bgImageId": "bg_station_swap",
+            "charId": "char_aya_neutral",
+            "char2Id": "char_aya_talk",
+            "char3Id": "char_aya_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "aya",
+            "expected_char2Id": "char_aya_talk",
+            "expected_char3Id": "char_aya_blink",
+            "position": "left",
+            "sampled_visible_pixels": 4306,
+            "sprite_bg_luma_delta": 71.79,
+            "background_detail_under_sprite": 32.15
+          },
+          {
+            "id": "lbs17",
+            "bgImageId": "bg_station_swap",
+            "charId": "char_ren_neutral",
+            "char2Id": "char_ren_talk",
+            "char3Id": "char_ren_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "ren",
+            "expected_char2Id": "char_ren_talk",
+            "expected_char3Id": "char_ren_blink",
+            "position": "right",
+            "sampled_visible_pixels": 4550,
+            "sprite_bg_luma_delta": 75.04,
+            "background_detail_under_sprite": 39.91
+          },
+          {
+            "id": "lbs18",
+            "bgImageId": "bg_station_swap",
+            "charId": "char_aya_neutral",
+            "char2Id": "char_aya_talk",
+            "char3Id": "char_aya_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "aya",
+            "expected_char2Id": "char_aya_talk",
+            "expected_char3Id": "char_aya_blink",
+            "position": "left",
+            "sampled_visible_pixels": 4306,
+            "sprite_bg_luma_delta": 71.79,
+            "background_detail_under_sprite": 32.15
+          },
+          {
+            "id": "lbs19",
+            "bgImageId": "bg_station_swap",
+            "charId": "char_ren_neutral",
+            "char2Id": "char_ren_talk",
+            "char3Id": "char_ren_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "ren",
+            "expected_char2Id": "char_ren_talk",
+            "expected_char3Id": "char_ren_blink",
+            "position": "right",
+            "sampled_visible_pixels": 4550,
+            "sprite_bg_luma_delta": 75.04,
+            "background_detail_under_sprite": 39.91
+          },
+          {
+            "id": "lbs20",
+            "bgImageId": "bg_shelf_room",
+            "charId": "char_aya_neutral",
+            "char2Id": "char_aya_talk",
+            "char3Id": "char_aya_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "aya",
+            "expected_char2Id": "char_aya_talk",
+            "expected_char3Id": "char_aya_blink",
+            "position": "left",
+            "sampled_visible_pixels": 4306,
+            "sprite_bg_luma_delta": 69.52,
+            "background_detail_under_sprite": 23.11
+          },
+          {
+            "id": "lbs21",
+            "bgImageId": "bg_shelf_room",
+            "charId": "char_ren_neutral",
+            "char2Id": "char_ren_talk",
+            "char3Id": "char_ren_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "ren",
+            "expected_char2Id": "char_ren_talk",
+            "expected_char3Id": "char_ren_blink",
+            "position": "right",
+            "sampled_visible_pixels": 4550,
+            "sprite_bg_luma_delta": 83.4,
+            "background_detail_under_sprite": 17.2
+          },
+          {
+            "id": "lbs22",
+            "bgImageId": "bg_test_counter",
+            "charId": "char_aya_neutral",
+            "char2Id": "char_aya_talk",
+            "char3Id": "char_aya_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "aya",
+            "expected_char2Id": "char_aya_talk",
+            "expected_char3Id": "char_aya_blink",
+            "position": "left",
+            "sampled_visible_pixels": 4306,
+            "sprite_bg_luma_delta": 73.28,
+            "background_detail_under_sprite": 23.94
+          },
+          {
+            "id": "lbs_boot",
+            "bgImageId": "bg_station_swap",
+            "charId": "char_aya_neutral",
+            "char2Id": "char_aya_talk",
+            "char3Id": "char_aya_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "aya",
+            "expected_char2Id": "char_aya_talk",
+            "expected_char3Id": "char_aya_blink",
+            "position": "left",
+            "sampled_visible_pixels": 4306,
+            "sprite_bg_luma_delta": 71.79,
+            "background_detail_under_sprite": 32.15
+          },
+          {
+            "id": "lbs_read",
+            "bgImageId": "bg_station_swap",
+            "charId": "char_ren_neutral",
+            "char2Id": "char_ren_talk",
+            "char3Id": "char_ren_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "ren",
+            "expected_char2Id": "char_ren_talk",
+            "expected_char3Id": "char_ren_blink",
+            "position": "right",
+            "sampled_visible_pixels": 4550,
+            "sprite_bg_luma_delta": 75.04,
+            "background_detail_under_sprite": 39.91
+          },
+          {
+            "id": "lbs_trade",
+            "bgImageId": "bg_station_swap",
+            "charId": "char_aya_neutral",
+            "char2Id": "char_aya_talk",
+            "char3Id": "char_aya_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "aya",
+            "expected_char2Id": "char_aya_talk",
+            "expected_char3Id": "char_aya_blink",
+            "position": "left",
+            "sampled_visible_pixels": 4306,
+            "sprite_bg_luma_delta": 71.79,
+            "background_detail_under_sprite": 32.15
+          },
+          {
+            "id": "lbs_end_boot",
+            "bgImageId": "bg_station_swap",
+            "charId": "char_ren_neutral",
+            "char2Id": "char_ren_talk",
+            "char3Id": "char_ren_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "ren",
+            "expected_char2Id": "char_ren_talk",
+            "expected_char3Id": "char_ren_blink",
+            "position": "right",
+            "sampled_visible_pixels": 4550,
+            "sprite_bg_luma_delta": 75.04,
+            "background_detail_under_sprite": 39.91
+          },
+          {
+            "id": "lbs_end_read",
+            "bgImageId": "bg_station_swap",
+            "charId": "char_aya_neutral",
+            "char2Id": "char_aya_talk",
+            "char3Id": "char_aya_blink",
+            "charPos": "left",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "aya",
+            "expected_char2Id": "char_aya_talk",
+            "expected_char3Id": "char_aya_blink",
+            "position": "left",
+            "sampled_visible_pixels": 4306,
+            "sprite_bg_luma_delta": 71.79,
+            "background_detail_under_sprite": 32.15
+          },
+          {
+            "id": "lbs_end_trade",
+            "bgImageId": "bg_station_swap",
+            "charId": "char_ren_neutral",
+            "char2Id": "char_ren_talk",
+            "char3Id": "char_ren_blink",
+            "charPos": "right",
+            "char2Pos": "none",
+            "charAnim": "talk-blink",
+            "animation_body": "ren",
+            "expected_char2Id": "char_ren_talk",
+            "expected_char3Id": "char_ren_blink",
+            "position": "right",
+            "sampled_visible_pixels": 4550,
+            "sprite_bg_luma_delta": 75.04,
+            "background_detail_under_sprite": 39.91
           }
         ],
         "lowest_sprite_bg_contrast": [
           {
-            "id": "end_next_owner",
+            "id": "lbs02",
             "background": "bg_shelf_room",
             "character": "char_aya_neutral",
-            "position": "right",
-            "sprite_bg_luma_delta": 63.92
+            "position": "left",
+            "sprite_bg_luma_delta": 69.52
           },
           {
-            "id": "shelf_home",
+            "id": "lbs04",
             "background": "bg_shelf_room",
             "character": "char_aya_neutral",
-            "position": "right",
-            "sprite_bg_luma_delta": 63.92
+            "position": "left",
+            "sprite_bg_luma_delta": 69.52
           },
           {
-            "id": "clean_boot",
-            "background": "bg_test_counter",
+            "id": "lbs06",
+            "background": "bg_shelf_room",
             "character": "char_aya_neutral",
-            "position": "right",
-            "sprite_bg_luma_delta": 67.48
+            "position": "left",
+            "sprite_bg_luma_delta": 69.52
           },
           {
-            "id": "fair_trade",
-            "background": "bg_test_counter",
+            "id": "lbs12",
+            "background": "bg_shelf_room",
             "character": "char_aya_neutral",
-            "position": "right",
-            "sprite_bg_luma_delta": 67.48
+            "position": "left",
+            "sprite_bg_luma_delta": 69.52
           },
           {
-            "id": "faded_loose",
-            "background": "bg_station_swap",
+            "id": "lbs14",
+            "background": "bg_shelf_room",
             "character": "char_aya_neutral",
-            "position": "right",
-            "sprite_bg_luma_delta": 75.7
+            "position": "left",
+            "sprite_bg_luma_delta": 69.52
           }
         ],
         "busiest_sprite_lanes": [
           {
-            "id": "faded_loose",
+            "id": "lbs15",
             "background": "bg_station_swap",
-            "character": "char_aya_neutral",
+            "character": "char_ren_neutral",
             "position": "right",
-            "background_detail_under_sprite": 39.71
+            "background_detail_under_sprite": 39.91
           },
           {
-            "id": "manual_pouch",
+            "id": "lbs17",
             "background": "bg_station_swap",
-            "character": "char_aya_neutral",
+            "character": "char_ren_neutral",
             "position": "right",
-            "background_detail_under_sprite": 39.71
+            "background_detail_under_sprite": 39.91
           },
           {
-            "id": "market_open",
+            "id": "lbs19",
             "background": "bg_station_swap",
             "character": "char_ren_neutral",
-            "position": "left",
-            "background_detail_under_sprite": 31.39
+            "position": "right",
+            "background_detail_under_sprite": 39.91
           },
           {
-            "id": "near_mint_box",
+            "id": "lbs_end_boot",
             "background": "bg_station_swap",
             "character": "char_ren_neutral",
-            "position": "left",
-            "background_detail_under_sprite": 31.39
+            "position": "right",
+            "background_detail_under_sprite": 39.91
           },
           {
-            "id": "end_blue_chime",
-            "background": "bg_shelf_room",
+            "id": "lbs_end_trade",
+            "background": "bg_station_swap",
             "character": "char_ren_neutral",
-            "position": "left",
-            "background_detail_under_sprite": 26.07
+            "position": "right",
+            "background_detail_under_sprite": 39.91
           }
         ]
       }
@@ -930,8 +1287,8 @@
       "backgrounds": 3,
       "characters": 6,
       "sprite_families": 2,
-      "sprite_approval_outputs": 0,
-      "provenance_outputs": 0
+      "sprite_approval_outputs": 6,
+      "provenance_outputs": 9
     }
   }
 }

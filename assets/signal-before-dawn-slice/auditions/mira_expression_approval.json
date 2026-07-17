@@ -1,11 +1,12 @@
 {
   "schema_version": 1,
   "approval_type": "wscvn_sprite_audition_approval",
-  "approved_at": "2026-07-11T00:08:37+00:00",
+  "approved_at": "2026-07-17T02:39:41+00:00",
   "reviewer": "codex",
-  "notes": "Approved final Mira worried, resolved, and smile families.",
+  "notes": "Reapproved current compact eye-band blink derivation after exact runtime audition inspection.",
   "character": "mira",
   "sheet_kind": "expression",
+  "runtime_ready": false,
   "labels": [
     "worried",
     "resolved",
@@ -14,11 +15,15 @@
   "tool_provenance": [
     {
       "path": "scripts/audition_wscvn_sprite_sheet.py",
-      "sha256": "ee4ce1260197c0e54fbeb8de8d22d82a0468c0b4861bb3bcef96f61c453071cc"
+      "sha256": "06f204ed6bb586a2a642c26271481240ac5bd26645c0335dd0a3e2e7f6068cba"
     },
     {
       "path": "scripts/make_signal_before_dawn_slice.py",
-      "sha256": "0733b750ba26a31f91e3befad301f4705683f6cc09cd17369367d30fcf4de296"
+      "sha256": "c48f872b41a2bbe0310229ffd35ed4786096e7d886595f950605efcf622afc90"
+    },
+    {
+      "path": "scripts/wscvn_sprite_family.py",
+      "sha256": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
     }
   ],
   "quality": {
@@ -48,11 +53,11 @@
   },
   "audition_report": {
     "path": "assets/signal-before-dawn-slice/auditions/mira_expression_audition.json",
-    "sha256": "44dd3804a2d9abea1c2f896f5f275e41ca4550890cdd61a625299e0728ae265e"
+    "sha256": "ad592454a749d47a126ca09eb62c7da88de37f7be9c90411558b70e1ebe9d859"
   },
   "audition_png": {
     "path": "assets/signal-before-dawn-slice/auditions/mira_expression_audition.png",
-    "sha256": "09fc349212c16cdbdaa894cd160c3da6e39d51e802433ad11fb5516565a11cc3"
+    "sha256": "b68c113c156ee943c776f4f94685d9b6b81f0e37138a82d16f9805bbf8916672"
   },
   "sources": [
     {
@@ -72,7 +77,7 @@
     },
     {
       "path": "assets/signal-before-dawn-slice/characters/mira_worried_blink.png",
-      "sha256": "032abf3814b5cc88955616b90ca87057ad94083e027d392cc11ee14be29b2dcd"
+      "sha256": "6bb816b5f4a2bee6c2cce0cb0808fe7b9be8104b09738752d70e0e8dceb16c2b"
     },
     {
       "path": "assets/signal-before-dawn-slice/characters/mira_resolved_neutral.png",
@@ -84,7 +89,7 @@
     },
     {
       "path": "assets/signal-before-dawn-slice/characters/mira_resolved_blink.png",
-      "sha256": "1a7f39416798415439c6afebf08f4e8ee9df66ee6a97cb3a7c35e05c8b4d771e"
+      "sha256": "91d2c01824f94d15e4f1d01d493c47f9b7a5e96e51a7c14660a0178f4a0d0a35"
     },
     {
       "path": "assets/signal-before-dawn-slice/characters/mira_smile_neutral.png",
@@ -96,7 +101,7 @@
     },
     {
       "path": "assets/signal-before-dawn-slice/characters/mira_smile_blink.png",
-      "sha256": "f427bb82a584188db7f9330f9b8dd4585aea9cd4411ae1c5e4ef35f5953fa72c"
+      "sha256": "d887a748a020ecb8fbbb44598d8d8617cd1979bffc926df20d40959ba1084b14"
     }
   ]
 }

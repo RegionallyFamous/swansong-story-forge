@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-17T02:44:32.635797+00:00",
+  "errors": [],
+  "release_id": "20260717T024432Z-c59eeebb1c0e",
+  "release_dir": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/releases/20260717T024432Z-c59eeebb1c0e",
+  "zip": {
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/releases/20260717T024432Z-c59eeebb1c0e.zip",
+    "bytes": 12498613,
+    "sha256": "1cb39c8953a5c84403205b930e41fb8929c85d70e5ca02642bc13778154b8abe"
+  },
+  "manifest": {
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/releases/20260717T024432Z-c59eeebb1c0e/manifest.json",
+    "sha256": "e776289a129e7b116c630faeaccc059c282469f66db251fd748787f186e3cf9c",
+    "files": 44
+  },
+  "rom_sha256": "c59eeebb1c0e67ae833def8a933c307d0f5ed1ae21723d0dea843333ef3a3496",
+  "audit": {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py",
+      "doms-soup-route",
+      "--no-write"
+    ],
+    "returncode": 0,
+    "output": "Game audit check: /Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/reports/game-audit-report.json\nGame audit passed"
+  }
+}

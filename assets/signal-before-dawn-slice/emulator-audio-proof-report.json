@@ -1,7 +1,7 @@
 {
   "ok": true,
   "schema_version": 1,
-  "generated_at_utc": "2026-07-15T18:00:52.119254+00:00",
+  "generated_at_utc": "2026-07-17T03:20:55.192507+00:00",
   "errors": [],
   "facts": {
     "capture_method": "Mednafen -soundrecord from compiled WonderSwan ROM",
@@ -18,37 +18,37 @@
     "audio": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/audio/signal-before-dawn-slice/00-dead_air-emulator-proof.wav",
       "bytes": 2560078,
-      "sha256": "7e93a1bf3bef17785ef93fe0f373b3b0fd7d6d173011dd7de2eb7736d2a96c52",
+      "sha256": "f8f5081fc546632f116dcec761f5227279d67d652fd135d067bf6ac5bd0b809f",
       "channels": 2,
       "sample_width_bytes": 2,
       "sample_rate": 48000,
       "frames": 640000,
       "duration_seconds": 13.333333,
-      "peak_linear": 0.159124,
-      "peak_dbfs": -15.965,
+      "peak_linear": 0.159154,
+      "peak_dbfs": -15.964,
       "rms_linear": 0.03919,
       "rms_dbfs": -28.137,
-      "dc_offset": 4.606e-05,
-      "near_silent_sample_share": 0.052447,
+      "dc_offset": 4.604e-05,
+      "near_silent_sample_share": 0.052122,
       "loop_period": {
         "method": "10ms_absolute_envelope_autocorrelation",
         "expected_seconds": 6.666667,
         "detected_seconds": 6.66,
         "error_seconds": 0.006667,
         "error_share": 0.001,
-        "correlation": 0.679351,
+        "correlation": 0.679391,
         "window_seconds": 0.01
       }
     },
     "project": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/projects/signal-before-dawn-slice.wscvn.json",
-      "bytes": 474324,
-      "sha256": "ae104267326e1ebbf3153475f8061e17faa2319816022c42616d4ec5669e5a79"
+      "bytes": 474460,
+      "sha256": "12e91e46f011e49043a3e43bfc58674c37b7c66c6a6af76bb1baf653bf1d2480"
     },
     "rom": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/signal-before-dawn-slice.wsc",
       "bytes": 8388608,
-      "sha256": "e4f99c8abbe9f58fcd5a95b2b6e2f7ee5053e897a5564286b8eb5d7186997716"
+      "sha256": "8b18d4d20bb3d0b306151979b52518b8b569425ab06c376498c0fddf599a29e5"
     }
   }
 }

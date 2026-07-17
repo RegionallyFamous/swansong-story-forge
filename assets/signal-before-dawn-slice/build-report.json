@@ -2,17 +2,17 @@
   "schema_version": 5,
   "ok": true,
   "build_mode": "full",
-  "built_at_utc": "2026-07-15T17:58:19.110539+00:00",
+  "built_at_utc": "2026-07-17T03:20:52.929356+00:00",
   "runtime": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
   "project": {
     "path": "/Users/nick/Documents/GitHub/swansong-story-forge/projects/signal-before-dawn-slice.wscvn.json",
-    "bytes": 474324,
-    "sha256": "ae104267326e1ebbf3153475f8061e17faa2319816022c42616d4ec5669e5a79"
+    "bytes": 474460,
+    "sha256": "12e91e46f011e49043a3e43bfc58674c37b7c66c6a6af76bb1baf653bf1d2480"
   },
   "rom": {
     "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/signal-before-dawn-slice.wsc",
     "size_bytes": 8388608,
-    "sha256": "e4f99c8abbe9f58fcd5a95b2b6e2f7ee5053e897a5564286b8eb5d7186997716"
+    "sha256": "8b18d4d20bb3d0b306151979b52518b8b569425ab06c376498c0fddf599a29e5"
   },
   "toolchain": {
     "wonderful_toolchain": "/opt/wonderful",
@@ -64,8 +64,8 @@
     },
     "src/main.c": {
       "path": "src/main.c",
-      "bytes": 88119,
-      "sha256": "457bad41ec7d39df3facd9cbfd999039120c1df2cb1b10f9f68171bf8c96f89e"
+      "bytes": 105459,
+      "sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b"
     },
     "third_party/README.md": {
       "path": "third_party/README.md",
@@ -114,8 +114,8 @@
     },
     "tools/selftest_choice_visuals.py": {
       "path": "tools/selftest_choice_visuals.py",
-      "bytes": 8978,
-      "sha256": "a408a155f272cd17545a42515d57278f7609461f3d8b5051d362089763c1341d"
+      "bytes": 10533,
+      "sha256": "614baf5f3411d37760def3e28520b3c947575ddc48434831acb1077a22df4a88"
     },
     "tools/wsc_image_prep.py": {
       "path": "tools/wsc_image_prep.py",
@@ -132,7 +132,7 @@
     "src/game_data.c": {
       "path": "src/game_data.c",
       "bytes": 2449474,
-      "sha256": "c76676fd6ba4fa6d89b6c702fe839270a300592aeb4a41d168af5367d4b402fc"
+      "sha256": "12047680fc88722106b7c047593fcf816ea4b4ab9f5449a3b00ac0034b7eacda"
     },
     "src/game_data.h": {
       "path": "src/game_data.h",
@@ -143,13 +143,13 @@
   "build_output_files": {
     "stage1_elf": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/build/signal-before-dawn-slice/signal-before-dawn-slice_stage1.elf",
-      "bytes": 783936,
-      "sha256": "f2c7a244f82a764ce0f2398ddf559a6925484bb2e68c6ea0e32fac2889e71b60"
+      "bytes": 809364,
+      "sha256": "cbb312e5ef299152a8ebbf7a648280abc1cf056c8c818ff98e9f2cb0915e4add"
     },
     "rom_output_elf": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/build/signal-before-dawn-slice/signal-before-dawn-slice.elf",
-      "bytes": 765047,
-      "sha256": "8305f6fb9db3651fa09eed83eda561496b94ad52f5a686b181dc1efa1f58d6f9"
+      "bytes": 787249,
+      "sha256": "f1cfd5d50256209f3ad8ce167b37c469865c38dc03226e06ddcbd70800bfbbe5"
     }
   },
   "generated_header_counts": {
@@ -171,8 +171,8 @@
     "facts": {
       "project": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/projects/signal-before-dawn-slice.wscvn.json",
-        "bytes": 474324,
-        "sha256": "ae104267326e1ebbf3153475f8061e17faa2319816022c42616d4ec5669e5a79"
+        "bytes": 474460,
+        "sha256": "12e91e46f011e49043a3e43bfc58674c37b7c66c6a6af76bb1baf653bf1d2480"
       },
       "source_art": {
         "mira_sheet_source_v4.png": {
@@ -462,8 +462,9 @@
           "quality_status": "pass",
           "warning_count": 0,
           "tool_provenance": {
-            "scripts/audition_wscvn_sprite_sheet.py": "ee4ce1260197c0e54fbeb8de8d22d82a0468c0b4861bb3bcef96f61c453071cc",
-            "scripts/make_signal_before_dawn_slice.py": "0733b750ba26a31f91e3befad301f4705683f6cc09cd17369367d30fcf4de296"
+            "scripts/audition_wscvn_sprite_sheet.py": "06f204ed6bb586a2a642c26271481240ac5bd26645c0335dd0a3e2e7f6068cba",
+            "scripts/make_signal_before_dawn_slice.py": "c48f872b41a2bbe0310229ffd35ed4786096e7d886595f950605efcf622afc90",
+            "scripts/wscvn_sprite_family.py": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
           }
         },
         "lune_base": {
@@ -480,8 +481,9 @@
           "quality_status": "pass",
           "warning_count": 0,
           "tool_provenance": {
-            "scripts/audition_wscvn_sprite_sheet.py": "ee4ce1260197c0e54fbeb8de8d22d82a0468c0b4861bb3bcef96f61c453071cc",
-            "scripts/make_signal_before_dawn_slice.py": "0733b750ba26a31f91e3befad301f4705683f6cc09cd17369367d30fcf4de296"
+            "scripts/audition_wscvn_sprite_sheet.py": "06f204ed6bb586a2a642c26271481240ac5bd26645c0335dd0a3e2e7f6068cba",
+            "scripts/make_signal_before_dawn_slice.py": "c48f872b41a2bbe0310229ffd35ed4786096e7d886595f950605efcf622afc90",
+            "scripts/wscvn_sprite_family.py": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
           }
         },
         "mira_expression": {
@@ -504,8 +506,9 @@
           "quality_status": "pass",
           "warning_count": 0,
           "tool_provenance": {
-            "scripts/audition_wscvn_sprite_sheet.py": "ee4ce1260197c0e54fbeb8de8d22d82a0468c0b4861bb3bcef96f61c453071cc",
-            "scripts/make_signal_before_dawn_slice.py": "0733b750ba26a31f91e3befad301f4705683f6cc09cd17369367d30fcf4de296"
+            "scripts/audition_wscvn_sprite_sheet.py": "06f204ed6bb586a2a642c26271481240ac5bd26645c0335dd0a3e2e7f6068cba",
+            "scripts/make_signal_before_dawn_slice.py": "c48f872b41a2bbe0310229ffd35ed4786096e7d886595f950605efcf622afc90",
+            "scripts/wscvn_sprite_family.py": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
           }
         },
         "lune_expression": {
@@ -528,8 +531,9 @@
           "quality_status": "pass",
           "warning_count": 0,
           "tool_provenance": {
-            "scripts/audition_wscvn_sprite_sheet.py": "ee4ce1260197c0e54fbeb8de8d22d82a0468c0b4861bb3bcef96f61c453071cc",
-            "scripts/make_signal_before_dawn_slice.py": "0733b750ba26a31f91e3befad301f4705683f6cc09cd17369367d30fcf4de296"
+            "scripts/audition_wscvn_sprite_sheet.py": "06f204ed6bb586a2a642c26271481240ac5bd26645c0335dd0a3e2e7f6068cba",
+            "scripts/make_signal_before_dawn_slice.py": "c48f872b41a2bbe0310229ffd35ed4786096e7d886595f950605efcf622afc90",
+            "scripts/wscvn_sprite_family.py": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
           }
         },
         "mira_action_pose": {
@@ -546,8 +550,9 @@
           "quality_status": "pass",
           "warning_count": 0,
           "tool_provenance": {
-            "scripts/audition_wscvn_sprite_sheet.py": "ee4ce1260197c0e54fbeb8de8d22d82a0468c0b4861bb3bcef96f61c453071cc",
-            "scripts/make_signal_before_dawn_slice.py": "0733b750ba26a31f91e3befad301f4705683f6cc09cd17369367d30fcf4de296"
+            "scripts/audition_wscvn_sprite_sheet.py": "06f204ed6bb586a2a642c26271481240ac5bd26645c0335dd0a3e2e7f6068cba",
+            "scripts/make_signal_before_dawn_slice.py": "c48f872b41a2bbe0310229ffd35ed4786096e7d886595f950605efcf622afc90",
+            "scripts/wscvn_sprite_family.py": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
           }
         },
         "lune_radio_pose": {
@@ -564,8 +569,9 @@
           "quality_status": "pass",
           "warning_count": 0,
           "tool_provenance": {
-            "scripts/audition_wscvn_sprite_sheet.py": "ee4ce1260197c0e54fbeb8de8d22d82a0468c0b4861bb3bcef96f61c453071cc",
-            "scripts/make_signal_before_dawn_slice.py": "0733b750ba26a31f91e3befad301f4705683f6cc09cd17369367d30fcf4de296"
+            "scripts/audition_wscvn_sprite_sheet.py": "06f204ed6bb586a2a642c26271481240ac5bd26645c0335dd0a3e2e7f6068cba",
+            "scripts/make_signal_before_dawn_slice.py": "c48f872b41a2bbe0310229ffd35ed4786096e7d886595f950605efcf622afc90",
+            "scripts/wscvn_sprite_family.py": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
           }
         }
       },
@@ -676,8 +682,8 @@
             "id": "char_mira_blink",
             "width": 96,
             "height": 128,
-            "bytes": 2963,
-            "sha256": "689d8fe01b7a8256d28d2dcc856e94a7967776861ac0d57dbbb979152ffd0f4a",
+            "bytes": 2953,
+            "sha256": "094c4afade39d2d55d58aa93aac41c182cc6615abd1f76ad7d1c67e5d34f777b",
             "visible_colors": 14,
             "tiles": 192,
             "has_transparency": true
@@ -706,8 +712,8 @@
             "id": "char_lune_blink",
             "width": 96,
             "height": 128,
-            "bytes": 3226,
-            "sha256": "bb1f6f04276cf0911d09ad51ec99eb4b6252613d47dc43404e1a507e72a84b98",
+            "bytes": 3188,
+            "sha256": "a235e5d3824a7cc8e330536fa8efa3a9b42b3af3db2a0255f23905f2dd8089c2",
             "visible_colors": 14,
             "tiles": 192,
             "has_transparency": true
@@ -736,8 +742,8 @@
             "id": "char_mira_worried_blink",
             "width": 96,
             "height": 128,
-            "bytes": 3191,
-            "sha256": "032abf3814b5cc88955616b90ca87057ad94083e027d392cc11ee14be29b2dcd",
+            "bytes": 3222,
+            "sha256": "6bb816b5f4a2bee6c2cce0cb0808fe7b9be8104b09738752d70e0e8dceb16c2b",
             "visible_colors": 14,
             "tiles": 192,
             "has_transparency": true
@@ -766,8 +772,8 @@
             "id": "char_mira_resolved_blink",
             "width": 96,
             "height": 128,
-            "bytes": 3210,
-            "sha256": "1a7f39416798415439c6afebf08f4e8ee9df66ee6a97cb3a7c35e05c8b4d771e",
+            "bytes": 3219,
+            "sha256": "91d2c01824f94d15e4f1d01d493c47f9b7a5e96e51a7c14660a0178f4a0d0a35",
             "visible_colors": 14,
             "tiles": 192,
             "has_transparency": true
@@ -796,8 +802,8 @@
             "id": "char_mira_smile_blink",
             "width": 96,
             "height": 128,
-            "bytes": 3158,
-            "sha256": "f427bb82a584188db7f9330f9b8dd4585aea9cd4411ae1c5e4ef35f5953fa72c",
+            "bytes": 3163,
+            "sha256": "d887a748a020ecb8fbbb44598d8d8617cd1979bffc926df20d40959ba1084b14",
             "visible_colors": 14,
             "tiles": 192,
             "has_transparency": true
@@ -826,8 +832,8 @@
             "id": "char_lune_alert_blink",
             "width": 96,
             "height": 128,
-            "bytes": 3429,
-            "sha256": "f95698d27d79c05d296265911001d6cb6400cc3207f3a13437f199c3182c508e",
+            "bytes": 3452,
+            "sha256": "1184747db1d996aa20e835e108ccdc4cbd7aee90020501425bbf11188c23c7a8",
             "visible_colors": 14,
             "tiles": 192,
             "has_transparency": true
@@ -856,8 +862,8 @@
             "id": "char_lune_warm_blink",
             "width": 96,
             "height": 128,
-            "bytes": 3401,
-            "sha256": "ce5bd01e8d307b24eb14f5cf505e231b288445f5abaad1b898a7b589ad09e75e",
+            "bytes": 3429,
+            "sha256": "515973125c581ed8a8ca3a1f7bc74fdc5fe2f057ac45fc20aaab28bb42b8d661",
             "visible_colors": 14,
             "tiles": 192,
             "has_transparency": true
@@ -886,8 +892,8 @@
             "id": "char_lune_resolved_blink",
             "width": 96,
             "height": 128,
-            "bytes": 3568,
-            "sha256": "d9cc0c4eb80fadc317aef3186e538d42cba279f9db42d235b55137c24fb30ab5",
+            "bytes": 3600,
+            "sha256": "38c3556ee5eec67ba65fb4f1fc75f0cd1bdde343873ccfa4e0124f13db89bae3",
             "visible_colors": 14,
             "tiles": 192,
             "has_transparency": true
@@ -916,8 +922,8 @@
             "id": "char_mira_action_blink",
             "width": 96,
             "height": 128,
-            "bytes": 3123,
-            "sha256": "e02875ffc9dbdfc442f28b34996ea11061c1c9cac6f7c3143ca3840a133aaaf1",
+            "bytes": 3122,
+            "sha256": "ac424da267704f6fc40cf5f28ede0f75d4d08b793afa41231829f10db16054d5",
             "visible_colors": 14,
             "tiles": 192,
             "has_transparency": true
@@ -946,8 +952,8 @@
             "id": "char_lune_radio_blink",
             "width": 96,
             "height": 128,
-            "bytes": 3479,
-            "sha256": "a169d8002976ae0fc16cae15bc47007bc8902881c1a2727ab531ab0f24156a3f",
+            "bytes": 3503,
+            "sha256": "5e51f708700e5762f6a4ffa975fe1262bb1de5f6581b974e06bfa9912be1eb20",
             "visible_colors": 14,
             "tiles": 192,
             "has_transparency": true
@@ -1031,7 +1037,7 @@
       "asset_provenance": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/asset-provenance.json",
         "bytes": 100112,
-        "sha256": "995501496d9869e6616b3fb3422c6e4e89ae8b02e3ac858ac75ddc028328ec9f",
+        "sha256": "9d896475d5cc696eb5abbdc2559a84331fd7e30a5f73a43ec7eeed3b0bc68764",
         "outputs": 38
       },
       "node_count": 46,
@@ -1043,7 +1049,7 @@
   },
   "graphics_contract": {
     "ok": true,
-    "generated_at_utc": "2026-07-15T17:57:57.419323+00:00",
+    "generated_at_utc": "2026-07-17T03:20:35.074013+00:00",
     "errors": [],
     "warnings": [],
     "facts": {
@@ -1077,6 +1083,12 @@
           68,
           72
         ],
+        "blink_eye_band": [
+          24,
+          20,
+          72,
+          58
+        ],
         "face_visible_colors_min": 4,
         "face_luma_stddev_min": 18.0,
         "animation_frames": [
@@ -1090,11 +1102,13 @@
           "talk-blink"
         ],
         "min_talk_frame_pixel_delta": 18,
-        "min_blink_frame_pixel_delta": 18,
+        "min_blink_frame_pixel_delta": 8,
         "min_talk_face_pixel_delta": 18,
-        "min_blink_face_pixel_delta": 18,
+        "min_blink_face_pixel_delta": 8,
         "max_animation_alpha_changed": 0,
         "max_animation_bbox_area": 1200,
+        "max_blink_changed_pixels": 240,
+        "max_blink_changed_bbox_height": 18,
         "max_frame_center_drift": 0.04,
         "max_frame_scale_drift": 0.08,
         "min_scene_sprite_bg_luma_delta": 50.0,
@@ -1218,7 +1232,7 @@
           "binary_alpha": true,
           "visible_above_runtime_textbox": 0.8077,
           "darkest_visible_luma": 0.0,
-          "visible_luma_stddev": 56.96,
+          "visible_luma_stddev": 57.12,
           "face_detail": {
             "box": [
               28,
@@ -1227,7 +1241,7 @@
               72
             ],
             "visible_colors": 12,
-            "luma_stddev": 81.4
+            "luma_stddev": 81.92
           },
           "green_fringe_pixels": 0,
           "alpha_components": {
@@ -1236,7 +1250,7 @@
             "largest_component_share": 1.0,
             "tiny_component_count": 0
           },
-          "sha256": "f95698d27d79c05d296265911001d6cb6400cc3207f3a13437f199c3182c508e"
+          "sha256": "1184747db1d996aa20e835e108ccdc4cbd7aee90020501425bbf11188c23c7a8"
         },
         "characters/lune_alert_neutral.png": {
           "kind": "character",
@@ -1335,7 +1349,7 @@
           "binary_alpha": true,
           "visible_above_runtime_textbox": 0.8101,
           "darkest_visible_luma": 0.0,
-          "visible_luma_stddev": 55.13,
+          "visible_luma_stddev": 55.39,
           "face_detail": {
             "box": [
               28,
@@ -1344,7 +1358,7 @@
               72
             ],
             "visible_colors": 12,
-            "luma_stddev": 79.89
+            "luma_stddev": 80.38
           },
           "green_fringe_pixels": 0,
           "alpha_components": {
@@ -1353,7 +1367,7 @@
             "largest_component_share": 1.0,
             "tiny_component_count": 0
           },
-          "sha256": "bb1f6f04276cf0911d09ad51ec99eb4b6252613d47dc43404e1a507e72a84b98"
+          "sha256": "a235e5d3824a7cc8e330536fa8efa3a9b42b3af3db2a0255f23905f2dd8089c2"
         },
         "characters/lune_neutral.png": {
           "kind": "character",
@@ -1413,7 +1427,7 @@
           "binary_alpha": true,
           "visible_above_runtime_textbox": 0.8072,
           "darkest_visible_luma": 0.0,
-          "visible_luma_stddev": 55.37,
+          "visible_luma_stddev": 55.4,
           "face_detail": {
             "box": [
               28,
@@ -1422,7 +1436,7 @@
               72
             ],
             "visible_colors": 13,
-            "luma_stddev": 81.78
+            "luma_stddev": 81.86
           },
           "green_fringe_pixels": 0,
           "alpha_components": {
@@ -1431,7 +1445,7 @@
             "largest_component_share": 1.0,
             "tiny_component_count": 0
           },
-          "sha256": "a169d8002976ae0fc16cae15bc47007bc8902881c1a2727ab531ab0f24156a3f"
+          "sha256": "5e51f708700e5762f6a4ffa975fe1262bb1de5f6581b974e06bfa9912be1eb20"
         },
         "characters/lune_radio_neutral.png": {
           "kind": "character",
@@ -1530,7 +1544,7 @@
           "binary_alpha": true,
           "visible_above_runtime_textbox": 0.8108,
           "darkest_visible_luma": 0.0,
-          "visible_luma_stddev": 56.89,
+          "visible_luma_stddev": 57.07,
           "face_detail": {
             "box": [
               28,
@@ -1539,7 +1553,7 @@
               72
             ],
             "visible_colors": 12,
-            "luma_stddev": 82.37
+            "luma_stddev": 82.92
           },
           "green_fringe_pixels": 0,
           "alpha_components": {
@@ -1548,7 +1562,7 @@
             "largest_component_share": 1.0,
             "tiny_component_count": 0
           },
-          "sha256": "d9cc0c4eb80fadc317aef3186e538d42cba279f9db42d235b55137c24fb30ab5"
+          "sha256": "38c3556ee5eec67ba65fb4f1fc75f0cd1bdde343873ccfa4e0124f13db89bae3"
         },
         "characters/lune_resolved_neutral.png": {
           "kind": "character",
@@ -1686,7 +1700,7 @@
           "binary_alpha": true,
           "visible_above_runtime_textbox": 0.8084,
           "darkest_visible_luma": 0.0,
-          "visible_luma_stddev": 57.49,
+          "visible_luma_stddev": 57.72,
           "face_detail": {
             "box": [
               28,
@@ -1695,7 +1709,7 @@
               72
             ],
             "visible_colors": 13,
-            "luma_stddev": 81.26
+            "luma_stddev": 81.85
           },
           "green_fringe_pixels": 0,
           "alpha_components": {
@@ -1704,7 +1718,7 @@
             "largest_component_share": 1.0,
             "tiny_component_count": 0
           },
-          "sha256": "ce5bd01e8d307b24eb14f5cf505e231b288445f5abaad1b898a7b589ad09e75e"
+          "sha256": "515973125c581ed8a8ca3a1f7bc74fdc5fe2f057ac45fc20aaab28bb42b8d661"
         },
         "characters/lune_warm_neutral.png": {
           "kind": "character",
@@ -1803,7 +1817,7 @@
           "binary_alpha": true,
           "visible_above_runtime_textbox": 0.729,
           "darkest_visible_luma": 1.23,
-          "visible_luma_stddev": 54.31,
+          "visible_luma_stddev": 54.42,
           "face_detail": {
             "box": [
               28,
@@ -1812,7 +1826,7 @@
               72
             ],
             "visible_colors": 13,
-            "luma_stddev": 74.52
+            "luma_stddev": 74.73
           },
           "green_fringe_pixels": 0,
           "alpha_components": {
@@ -1821,7 +1835,7 @@
             "largest_component_share": 1.0,
             "tiny_component_count": 0
           },
-          "sha256": "e02875ffc9dbdfc442f28b34996ea11061c1c9cac6f7c3143ca3840a133aaaf1"
+          "sha256": "ac424da267704f6fc40cf5f28ede0f75d4d08b793afa41231829f10db16054d5"
         },
         "characters/mira_action_neutral.png": {
           "kind": "character",
@@ -1920,7 +1934,7 @@
           "binary_alpha": true,
           "visible_above_runtime_textbox": 0.827,
           "darkest_visible_luma": 1.23,
-          "visible_luma_stddev": 62.37,
+          "visible_luma_stddev": 62.52,
           "face_detail": {
             "box": [
               28,
@@ -1929,7 +1943,7 @@
               72
             ],
             "visible_colors": 12,
-            "luma_stddev": 86.97
+            "luma_stddev": 87.38
           },
           "green_fringe_pixels": 0,
           "alpha_components": {
@@ -1938,7 +1952,7 @@
             "largest_component_share": 1.0,
             "tiny_component_count": 0
           },
-          "sha256": "689d8fe01b7a8256d28d2dcc856e94a7967776861ac0d57dbbb979152ffd0f4a"
+          "sha256": "094c4afade39d2d55d58aa93aac41c182cc6615abd1f76ad7d1c67e5d34f777b"
         },
         "characters/mira_neutral.png": {
           "kind": "character",
@@ -1998,7 +2012,7 @@
           "binary_alpha": true,
           "visible_above_runtime_textbox": 0.8325,
           "darkest_visible_luma": 1.23,
-          "visible_luma_stddev": 62.76,
+          "visible_luma_stddev": 62.9,
           "face_detail": {
             "box": [
               28,
@@ -2007,7 +2021,7 @@
               72
             ],
             "visible_colors": 13,
-            "luma_stddev": 87.45
+            "luma_stddev": 87.75
           },
           "green_fringe_pixels": 0,
           "alpha_components": {
@@ -2016,7 +2030,7 @@
             "largest_component_share": 1.0,
             "tiny_component_count": 0
           },
-          "sha256": "1a7f39416798415439c6afebf08f4e8ee9df66ee6a97cb3a7c35e05c8b4d771e"
+          "sha256": "91d2c01824f94d15e4f1d01d493c47f9b7a5e96e51a7c14660a0178f4a0d0a35"
         },
         "characters/mira_resolved_neutral.png": {
           "kind": "character",
@@ -2115,7 +2129,7 @@
           "binary_alpha": true,
           "visible_above_runtime_textbox": 0.8324,
           "darkest_visible_luma": 1.23,
-          "visible_luma_stddev": 61.8,
+          "visible_luma_stddev": 61.96,
           "face_detail": {
             "box": [
               28,
@@ -2124,7 +2138,7 @@
               72
             ],
             "visible_colors": 12,
-            "luma_stddev": 86.69
+            "luma_stddev": 87.04
           },
           "green_fringe_pixels": 0,
           "alpha_components": {
@@ -2133,7 +2147,7 @@
             "largest_component_share": 1.0,
             "tiny_component_count": 0
           },
-          "sha256": "f427bb82a584188db7f9330f9b8dd4585aea9cd4411ae1c5e4ef35f5953fa72c"
+          "sha256": "d887a748a020ecb8fbbb44598d8d8617cd1979bffc926df20d40959ba1084b14"
         },
         "characters/mira_smile_neutral.png": {
           "kind": "character",
@@ -2271,7 +2285,7 @@
           "binary_alpha": true,
           "visible_above_runtime_textbox": 0.8343,
           "darkest_visible_luma": 1.23,
-          "visible_luma_stddev": 61.66,
+          "visible_luma_stddev": 61.81,
           "face_detail": {
             "box": [
               28,
@@ -2280,7 +2294,7 @@
               72
             ],
             "visible_colors": 12,
-            "luma_stddev": 86.16
+            "luma_stddev": 86.47
           },
           "green_fringe_pixels": 0,
           "alpha_components": {
@@ -2289,7 +2303,7 @@
             "largest_component_share": 1.0,
             "tiny_component_count": 0
           },
-          "sha256": "032abf3814b5cc88955616b90ca87057ad94083e027d392cc11ee14be29b2dcd"
+          "sha256": "6bb816b5f4a2bee6c2cce0cb0808fe7b9be8104b09738752d70e0e8dceb16c2b"
         },
         "characters/mira_worried_neutral.png": {
           "kind": "character",
@@ -2467,27 +2481,28 @@
               "alpha_center_drift": 0.0,
               "alpha_scale_drift": 0.0,
               "delta_from_neutral": {
-                "changed_pixels": 67,
+                "changed_pixels": 72,
                 "alpha_changed_pixels": 0,
                 "changed_bbox": [
                   36,
-                  46,
+                  45,
                   64,
                   51
                 ],
-                "changed_bbox_area": 140
+                "changed_bbox_area": 168
               },
               "face_delta_from_neutral": {
-                "changed_pixels": 67,
+                "changed_pixels": 72,
                 "alpha_changed_pixels": 0,
                 "changed_bbox": [
-                  8,
-                  10,
-                  36,
-                  15
+                  12,
+                  25,
+                  40,
+                  31
                 ],
-                "changed_bbox_area": 140
-              }
+                "changed_bbox_area": 168
+              },
+              "outside_eye_band_changed_pixels": 0
             }
           }
         },
@@ -2587,27 +2602,28 @@
               "alpha_center_drift": 0.0,
               "alpha_scale_drift": 0.0,
               "delta_from_neutral": {
-                "changed_pixels": 63,
+                "changed_pixels": 67,
                 "alpha_changed_pixels": 0,
                 "changed_bbox": [
                   36,
-                  46,
+                  45,
                   64,
                   51
                 ],
-                "changed_bbox_area": 140
+                "changed_bbox_area": 168
               },
               "face_delta_from_neutral": {
-                "changed_pixels": 63,
+                "changed_pixels": 67,
                 "alpha_changed_pixels": 0,
                 "changed_bbox": [
-                  8,
-                  10,
-                  36,
-                  15
+                  12,
+                  25,
+                  40,
+                  31
                 ],
-                "changed_bbox_area": 140
-              }
+                "changed_bbox_area": 168
+              },
+              "outside_eye_band_changed_pixels": 0
             }
           }
         },
@@ -2707,27 +2723,28 @@
               "alpha_center_drift": 0.0,
               "alpha_scale_drift": 0.0,
               "delta_from_neutral": {
-                "changed_pixels": 68,
+                "changed_pixels": 67,
                 "alpha_changed_pixels": 0,
                 "changed_bbox": [
                   30,
-                  44,
+                  43,
                   50,
                   50
                 ],
-                "changed_bbox_area": 120
+                "changed_bbox_area": 140
               },
               "face_delta_from_neutral": {
-                "changed_pixels": 68,
+                "changed_pixels": 67,
                 "alpha_changed_pixels": 0,
                 "changed_bbox": [
-                  2,
-                  8,
-                  22,
-                  14
+                  6,
+                  23,
+                  26,
+                  30
                 ],
-                "changed_bbox_area": 120
-              }
+                "changed_bbox_area": 140
+              },
+              "outside_eye_band_changed_pixels": 0
             }
           }
         },
@@ -2827,27 +2844,28 @@
               "alpha_center_drift": 0.0,
               "alpha_scale_drift": 0.0,
               "delta_from_neutral": {
-                "changed_pixels": 67,
+                "changed_pixels": 68,
                 "alpha_changed_pixels": 0,
                 "changed_bbox": [
                   36,
-                  46,
+                  45,
                   64,
                   51
                 ],
-                "changed_bbox_area": 140
+                "changed_bbox_area": 168
               },
               "face_delta_from_neutral": {
-                "changed_pixels": 67,
+                "changed_pixels": 68,
                 "alpha_changed_pixels": 0,
                 "changed_bbox": [
-                  8,
-                  10,
-                  36,
-                  15
+                  12,
+                  25,
+                  40,
+                  31
                 ],
-                "changed_bbox_area": 140
-              }
+                "changed_bbox_area": 168
+              },
+              "outside_eye_band_changed_pixels": 0
             }
           }
         },
@@ -2947,27 +2965,28 @@
               "alpha_center_drift": 0.0,
               "alpha_scale_drift": 0.0,
               "delta_from_neutral": {
-                "changed_pixels": 65,
+                "changed_pixels": 70,
                 "alpha_changed_pixels": 0,
                 "changed_bbox": [
                   36,
-                  46,
+                  45,
                   64,
                   51
                 ],
-                "changed_bbox_area": 140
+                "changed_bbox_area": 168
               },
               "face_delta_from_neutral": {
-                "changed_pixels": 65,
+                "changed_pixels": 70,
                 "alpha_changed_pixels": 0,
                 "changed_bbox": [
-                  8,
-                  10,
-                  36,
-                  15
+                  12,
+                  25,
+                  40,
+                  31
                 ],
-                "changed_bbox_area": 140
-              }
+                "changed_bbox_area": 168
+              },
+              "outside_eye_band_changed_pixels": 0
             }
           }
         },
@@ -3067,27 +3086,28 @@
               "alpha_center_drift": 0.0,
               "alpha_scale_drift": 0.0,
               "delta_from_neutral": {
-                "changed_pixels": 56,
+                "changed_pixels": 57,
                 "alpha_changed_pixels": 0,
                 "changed_bbox": [
-                  36,
-                  46,
+                  37,
+                  45,
                   64,
                   51
                 ],
-                "changed_bbox_area": 140
+                "changed_bbox_area": 162
               },
               "face_delta_from_neutral": {
-                "changed_pixels": 56,
+                "changed_pixels": 57,
                 "alpha_changed_pixels": 0,
                 "changed_bbox": [
-                  8,
-                  10,
-                  36,
-                  15
+                  13,
+                  25,
+                  40,
+                  31
                 ],
-                "changed_bbox_area": 140
-              }
+                "changed_bbox_area": 162
+              },
+              "outside_eye_band_changed_pixels": 0
             }
           }
         },
@@ -3187,27 +3207,28 @@
               "alpha_center_drift": 0.0,
               "alpha_scale_drift": 0.0,
               "delta_from_neutral": {
-                "changed_pixels": 34,
+                "changed_pixels": 36,
                 "alpha_changed_pixels": 0,
                 "changed_bbox": [
                   30,
-                  44,
+                  43,
                   47,
-                  49
+                  50
                 ],
-                "changed_bbox_area": 85
+                "changed_bbox_area": 119
               },
               "face_delta_from_neutral": {
-                "changed_pixels": 34,
+                "changed_pixels": 36,
                 "alpha_changed_pixels": 0,
                 "changed_bbox": [
-                  2,
-                  8,
-                  19,
-                  13
+                  6,
+                  23,
+                  23,
+                  30
                 ],
-                "changed_bbox_area": 85
-              }
+                "changed_bbox_area": 119
+              },
+              "outside_eye_band_changed_pixels": 0
             }
           }
         },
@@ -3307,27 +3328,28 @@
               "alpha_center_drift": 0.0,
               "alpha_scale_drift": 0.0,
               "delta_from_neutral": {
-                "changed_pixels": 51,
+                "changed_pixels": 53,
                 "alpha_changed_pixels": 0,
                 "changed_bbox": [
                   37,
-                  46,
+                  45,
                   64,
                   51
                 ],
-                "changed_bbox_area": 135
+                "changed_bbox_area": 162
               },
               "face_delta_from_neutral": {
-                "changed_pixels": 51,
+                "changed_pixels": 53,
                 "alpha_changed_pixels": 0,
                 "changed_bbox": [
-                  9,
-                  10,
-                  36,
-                  15
+                  13,
+                  25,
+                  40,
+                  31
                 ],
-                "changed_bbox_area": 135
-              }
+                "changed_bbox_area": 162
+              },
+              "outside_eye_band_changed_pixels": 0
             }
           }
         },
@@ -3427,27 +3449,28 @@
               "alpha_center_drift": 0.0,
               "alpha_scale_drift": 0.0,
               "delta_from_neutral": {
-                "changed_pixels": 51,
+                "changed_pixels": 52,
                 "alpha_changed_pixels": 0,
                 "changed_bbox": [
                   37,
-                  46,
+                  45,
                   64,
                   51
                 ],
-                "changed_bbox_area": 135
+                "changed_bbox_area": 162
               },
               "face_delta_from_neutral": {
-                "changed_pixels": 51,
+                "changed_pixels": 52,
                 "alpha_changed_pixels": 0,
                 "changed_bbox": [
-                  9,
-                  10,
-                  36,
-                  15
+                  13,
+                  25,
+                  40,
+                  31
                 ],
-                "changed_bbox_area": 135
-              }
+                "changed_bbox_area": 162
+              },
+              "outside_eye_band_changed_pixels": 0
             }
           }
         },
@@ -3547,27 +3570,28 @@
               "alpha_center_drift": 0.0,
               "alpha_scale_drift": 0.0,
               "delta_from_neutral": {
-                "changed_pixels": 49,
+                "changed_pixels": 52,
                 "alpha_changed_pixels": 0,
                 "changed_bbox": [
                   37,
-                  46,
+                  45,
                   64,
                   51
                 ],
-                "changed_bbox_area": 135
+                "changed_bbox_area": 162
               },
               "face_delta_from_neutral": {
-                "changed_pixels": 49,
+                "changed_pixels": 52,
                 "alpha_changed_pixels": 0,
                 "changed_bbox": [
-                  9,
-                  10,
-                  36,
-                  15
+                  13,
+                  25,
+                  40,
+                  31
                 ],
-                "changed_bbox_area": 135
-              }
+                "changed_bbox_area": 162
+              },
+              "outside_eye_band_changed_pixels": 0
             }
           }
         }
@@ -3579,7 +3603,7 @@
         "covered_outputs": {
           "characters/lune_alert_blink.png": {
             "approval": "assets/signal-before-dawn-slice/auditions/lune_expression_approval.json",
-            "sha256": "f95698d27d79c05d296265911001d6cb6400cc3207f3a13437f199c3182c508e"
+            "sha256": "1184747db1d996aa20e835e108ccdc4cbd7aee90020501425bbf11188c23c7a8"
           },
           "characters/lune_alert_neutral.png": {
             "approval": "assets/signal-before-dawn-slice/auditions/lune_expression_approval.json",
@@ -3591,7 +3615,7 @@
           },
           "characters/lune_blink.png": {
             "approval": "assets/signal-before-dawn-slice/auditions/lune_base_approval.json",
-            "sha256": "bb1f6f04276cf0911d09ad51ec99eb4b6252613d47dc43404e1a507e72a84b98"
+            "sha256": "a235e5d3824a7cc8e330536fa8efa3a9b42b3af3db2a0255f23905f2dd8089c2"
           },
           "characters/lune_neutral.png": {
             "approval": "assets/signal-before-dawn-slice/auditions/lune_base_approval.json",
@@ -3599,7 +3623,7 @@
           },
           "characters/lune_radio_blink.png": {
             "approval": "assets/signal-before-dawn-slice/auditions/lune_radio_pose_approval.json",
-            "sha256": "a169d8002976ae0fc16cae15bc47007bc8902881c1a2727ab531ab0f24156a3f"
+            "sha256": "5e51f708700e5762f6a4ffa975fe1262bb1de5f6581b974e06bfa9912be1eb20"
           },
           "characters/lune_radio_neutral.png": {
             "approval": "assets/signal-before-dawn-slice/auditions/lune_radio_pose_approval.json",
@@ -3611,7 +3635,7 @@
           },
           "characters/lune_resolved_blink.png": {
             "approval": "assets/signal-before-dawn-slice/auditions/lune_expression_approval.json",
-            "sha256": "d9cc0c4eb80fadc317aef3186e538d42cba279f9db42d235b55137c24fb30ab5"
+            "sha256": "38c3556ee5eec67ba65fb4f1fc75f0cd1bdde343873ccfa4e0124f13db89bae3"
           },
           "characters/lune_resolved_neutral.png": {
             "approval": "assets/signal-before-dawn-slice/auditions/lune_expression_approval.json",
@@ -3627,7 +3651,7 @@
           },
           "characters/lune_warm_blink.png": {
             "approval": "assets/signal-before-dawn-slice/auditions/lune_expression_approval.json",
-            "sha256": "ce5bd01e8d307b24eb14f5cf505e231b288445f5abaad1b898a7b589ad09e75e"
+            "sha256": "515973125c581ed8a8ca3a1f7bc74fdc5fe2f057ac45fc20aaab28bb42b8d661"
           },
           "characters/lune_warm_neutral.png": {
             "approval": "assets/signal-before-dawn-slice/auditions/lune_expression_approval.json",
@@ -3639,7 +3663,7 @@
           },
           "characters/mira_action_blink.png": {
             "approval": "assets/signal-before-dawn-slice/auditions/mira_action_pose_approval.json",
-            "sha256": "e02875ffc9dbdfc442f28b34996ea11061c1c9cac6f7c3143ca3840a133aaaf1"
+            "sha256": "ac424da267704f6fc40cf5f28ede0f75d4d08b793afa41231829f10db16054d5"
           },
           "characters/mira_action_neutral.png": {
             "approval": "assets/signal-before-dawn-slice/auditions/mira_action_pose_approval.json",
@@ -3651,7 +3675,7 @@
           },
           "characters/mira_blink.png": {
             "approval": "assets/signal-before-dawn-slice/auditions/mira_base_approval.json",
-            "sha256": "689d8fe01b7a8256d28d2dcc856e94a7967776861ac0d57dbbb979152ffd0f4a"
+            "sha256": "094c4afade39d2d55d58aa93aac41c182cc6615abd1f76ad7d1c67e5d34f777b"
           },
           "characters/mira_neutral.png": {
             "approval": "assets/signal-before-dawn-slice/auditions/mira_base_approval.json",
@@ -3659,7 +3683,7 @@
           },
           "characters/mira_resolved_blink.png": {
             "approval": "assets/signal-before-dawn-slice/auditions/mira_expression_approval.json",
-            "sha256": "1a7f39416798415439c6afebf08f4e8ee9df66ee6a97cb3a7c35e05c8b4d771e"
+            "sha256": "91d2c01824f94d15e4f1d01d493c47f9b7a5e96e51a7c14660a0178f4a0d0a35"
           },
           "characters/mira_resolved_neutral.png": {
             "approval": "assets/signal-before-dawn-slice/auditions/mira_expression_approval.json",
@@ -3671,7 +3695,7 @@
           },
           "characters/mira_smile_blink.png": {
             "approval": "assets/signal-before-dawn-slice/auditions/mira_expression_approval.json",
-            "sha256": "f427bb82a584188db7f9330f9b8dd4585aea9cd4411ae1c5e4ef35f5953fa72c"
+            "sha256": "d887a748a020ecb8fbbb44598d8d8617cd1979bffc926df20d40959ba1084b14"
           },
           "characters/mira_smile_neutral.png": {
             "approval": "assets/signal-before-dawn-slice/auditions/mira_expression_approval.json",
@@ -3687,7 +3711,7 @@
           },
           "characters/mira_worried_blink.png": {
             "approval": "assets/signal-before-dawn-slice/auditions/mira_expression_approval.json",
-            "sha256": "032abf3814b5cc88955616b90ca87057ad94083e027d392cc11ee14be29b2dcd"
+            "sha256": "6bb816b5f4a2bee6c2cce0cb0808fe7b9be8104b09738752d70e0e8dceb16c2b"
           },
           "characters/mira_worried_neutral.png": {
             "approval": "assets/signal-before-dawn-slice/auditions/mira_expression_approval.json",
@@ -4592,14 +4616,14 @@
   },
   "text_contract": {
     "ok": true,
-    "generated_at_utc": "2026-07-15T17:57:57.576217+00:00",
+    "generated_at_utc": "2026-07-17T03:20:35.159458+00:00",
     "errors": [],
     "warnings": [],
     "facts": {
       "project": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/projects/signal-before-dawn-slice.wscvn.json",
-        "bytes": 474324,
-        "sha256": "ae104267326e1ebbf3153475f8061e17faa2319816022c42616d4ec5669e5a79"
+        "bytes": 474460,
+        "sha256": "12e91e46f011e49043a3e43bfc58674c37b7c66c6a6af76bb1baf653bf1d2480"
       },
       "font": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/src/font.h",
@@ -4633,8 +4657,8 @@
       },
       "runtime": {
         "main_c": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/src/main.c",
-        "main_c_bytes": 88119,
-        "main_c_sha256": "457bad41ec7d39df3facd9cbfd999039120c1df2cb1b10f9f68171bf8c96f89e"
+        "main_c_bytes": 105459,
+        "main_c_sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b"
       },
       "wonder_swan_text_surface": {
         "visible_screen_tiles": [
@@ -4898,7 +4922,7 @@
   },
   "visual_contract": {
     "ok": true,
-    "generated_at_utc": "2026-07-15T17:57:59.203912+00:00",
+    "generated_at_utc": "2026-07-17T03:20:36.180623+00:00",
     "errors": [],
     "warnings": [],
     "facts": {
@@ -4909,7 +4933,7 @@
       },
       "project": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/projects/signal-before-dawn-slice.wscvn.json",
-        "sha256": "ae104267326e1ebbf3153475f8061e17faa2319816022c42616d4ec5669e5a79"
+        "sha256": "12e91e46f011e49043a3e43bfc58674c37b7c66c6a6af76bb1baf653bf1d2480"
       },
       "thresholds": {
         "max_choice_label_chars": 22,
@@ -7086,14 +7110,14 @@
           900,
           1748
         ],
-        "bytes": 109799,
-        "sha256": "5e2fda27a1291b956e2814e630cd02b332ca1e1a197fa2df78d52322094617f8"
+        "bytes": 110332,
+        "sha256": "f7c4da50fcdcb6c212061af36e2ca17875cd020a43d293af85ca77862a2bd344"
       }
     }
   },
   "visual_review": {
     "ok": true,
-    "generated_at_utc": "2026-07-15T17:58:00.809900+00:00",
+    "generated_at_utc": "2026-07-17T03:20:37.216502+00:00",
     "errors": [],
     "warnings": [],
     "facts": {
@@ -7119,7 +7143,7 @@
           900,
           1748
         ],
-        "bytes": 109799
+        "bytes": 110332
       },
       "thresholds": {
         "text_cols": 26,
@@ -7333,15 +7357,15 @@
             "bbox_area": 28
           },
           "blink": {
-            "pixels_changed": 34,
+            "pixels_changed": 36,
             "alpha_changed": 0,
             "bbox": [
               30,
-              44,
+              43,
               47,
-              49
+              50
             ],
-            "bbox_area": 85
+            "bbox_area": 119
           }
         },
         "mira_worried": {
@@ -7357,15 +7381,15 @@
             "bbox_area": 35
           },
           "blink": {
-            "pixels_changed": 49,
+            "pixels_changed": 52,
             "alpha_changed": 0,
             "bbox": [
               37,
-              46,
+              45,
               64,
               51
             ],
-            "bbox_area": 135
+            "bbox_area": 162
           }
         },
         "lune_radio": {
@@ -7381,15 +7405,15 @@
             "bbox_area": 35
           },
           "blink": {
-            "pixels_changed": 68,
+            "pixels_changed": 67,
             "alpha_changed": 0,
             "bbox": [
               30,
-              44,
+              43,
               50,
               50
             ],
-            "bbox_area": 120
+            "bbox_area": 140
           }
         },
         "mira_resolved": {
@@ -7405,15 +7429,15 @@
             "bbox_area": 35
           },
           "blink": {
-            "pixels_changed": 51,
+            "pixels_changed": 53,
             "alpha_changed": 0,
             "bbox": [
               37,
-              46,
+              45,
               64,
               51
             ],
-            "bbox_area": 135
+            "bbox_area": 162
           }
         },
         "lune_alert": {
@@ -7429,15 +7453,15 @@
             "bbox_area": 45
           },
           "blink": {
-            "pixels_changed": 63,
+            "pixels_changed": 67,
             "alpha_changed": 0,
             "bbox": [
               36,
-              46,
+              45,
               64,
               51
             ],
-            "bbox_area": 140
+            "bbox_area": 168
           }
         },
         "lune_resolved": {
@@ -7453,15 +7477,15 @@
             "bbox_area": 45
           },
           "blink": {
-            "pixels_changed": 67,
+            "pixels_changed": 68,
             "alpha_changed": 0,
             "bbox": [
               36,
-              46,
+              45,
               64,
               51
             ],
-            "bbox_area": 140
+            "bbox_area": 168
           }
         },
         "lune_warm": {
@@ -7477,15 +7501,15 @@
             "bbox_area": 45
           },
           "blink": {
-            "pixels_changed": 65,
+            "pixels_changed": 70,
             "alpha_changed": 0,
             "bbox": [
               36,
-              46,
+              45,
               64,
               51
             ],
-            "bbox_area": 140
+            "bbox_area": 168
           }
         },
         "mira_smile": {
@@ -7501,15 +7525,15 @@
             "bbox_area": 35
           },
           "blink": {
-            "pixels_changed": 51,
+            "pixels_changed": 52,
             "alpha_changed": 0,
             "bbox": [
               37,
-              46,
+              45,
               64,
               51
             ],
-            "bbox_area": 135
+            "bbox_area": 162
           }
         }
       },
@@ -9456,13 +9480,13 @@
     "schema_version": 1,
     "ok": true,
     "ready_for_small_light_novel": true,
-    "generated_at_utc": "2026-07-15T17:58:07.476708+00:00",
+    "generated_at_utc": "2026-07-17T03:20:41.872470+00:00",
     "errors": [],
     "warnings": [],
     "facts": {
       "project": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/projects/signal-before-dawn-slice.wscvn.json",
-        "sha256": "ae104267326e1ebbf3153475f8061e17faa2319816022c42616d4ec5669e5a79"
+        "sha256": "12e91e46f011e49043a3e43bfc58674c37b7c66c6a6af76bb1baf653bf1d2480"
       },
       "asset_root": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice",
       "thresholds": {
@@ -9641,8 +9665,8 @@
             1000,
             2788
           ],
-          "bytes": 260713,
-          "sha256": "47f6b144f196fd048d9f5ceff3c4b094695e6acec57215cf19c8af9efe0e8e46"
+          "bytes": 260882,
+          "sha256": "865363f4c1eec8388dfbb462541ad7ee1592abc676907e9cab2e3df174850cde"
         },
         "expression_audition_sheet": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/expression_audition_sheet.png",
@@ -9651,8 +9675,8 @@
             900,
             1748
           ],
-          "bytes": 109799,
-          "sha256": "5e2fda27a1291b956e2814e630cd02b332ca1e1a197fa2df78d52322094617f8"
+          "bytes": 110332,
+          "sha256": "f7c4da50fcdcb6c212061af36e2ca17875cd020a43d293af85ca77862a2bd344"
         },
         "scene_preview_sheet": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/scene_preview_sheet.png",
@@ -10033,32 +10057,32 @@
         "qa": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/qa-report.json",
           "ok": true,
-          "stable_sha256": "4cbd68291d17034d22124a07a5516d331fca5eee33ed788166312a6094922362"
+          "stable_sha256": "22d0ac7f96784d0310e6760e775fbdbe6770e8715093464e591426ae7b381e77"
         },
         "graphics_contract": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/graphics-contract-report.json",
           "ok": true,
-          "stable_sha256": "502cddaf206995f4d26aba27c33efeec62ed9b64c92a7ac825048e132863477e"
+          "stable_sha256": "9cd0d55160b626d322969290032797018987cf6c27116147a9e20d4bdaa8b67d"
         },
         "text_contract": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/text-contract-report.json",
           "ok": true,
-          "stable_sha256": "1d569301f5c0111463f90771c8351dd240dc40aaa4e2051c2c3e8b1cf7d69294"
+          "stable_sha256": "a17eed47f4f9d33b195500b35374f8e9b5f9b8d344f58458738b77488fd084b5"
         },
         "visual_contract": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/visual-contract-report.json",
           "ok": true,
-          "stable_sha256": "2f5cc52cee821f8f1573462ca44832792cbc4d6c88ce2130f57007ade3327f1a"
+          "stable_sha256": "773117ff900176e8e012bfe53f50c1c98f56decef9f16615e4d3d97ba6e94c18"
         },
         "visual_review": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/visual-review-report.json",
           "ok": true,
-          "stable_sha256": "ef134f690ef31806414490444956883f14f9c490abd389b196433efdab030ff9"
+          "stable_sha256": "2959505e6654c26501fc10852100fd45674379537983a21ad78256f0a9b79929"
         },
         "asset_provenance": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/asset-provenance.json",
           "ok": true,
-          "stable_sha256": "c6c3246f915462e454603d850f36a77255cbaf7f3f2f14ffa496e8b1007844a1"
+          "stable_sha256": "84214f55d8e09d6b572a93dab21488df6312e9424d42503a73de656cb017989a"
         }
       },
       "notes": [
@@ -10075,9 +10099,9 @@
       "mednafen_version": "1.32.1",
       "module": "wswan(WonderSwan)",
       "rom_size_reported": "8192KiB",
-      "rom_md5": "0xae0b7ce9b6210f95439e5f34b4a315df",
-      "recorded_checksum": "0xfc4b",
-      "real_checksum": "0xfc4b"
+      "rom_md5": "0x37d950dd97e2b4de039039287f990c3e",
+      "recorded_checksum": "0x8149",
+      "real_checksum": "0x8149"
     },
     "verification": {
       "boot": {
@@ -10108,6 +10132,6 @@
     "result_scope": "boot-and-checksum",
     "exit_mode": "metadata-timeout-terminated",
     "rom": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/signal-before-dawn-slice.wsc",
-    "output_excerpt": "Starting Mednafen 1.32.1\n  Using module: wswan(WonderSwan)\n   ROM:       8192KiB\n   ROM MD5:   0xae0b7ce9b6210f95439e5f34b4a315df\n   Recorded Checksum:  0xfc4b\n   Real Checksum:      0xfc4b"
+    "output_excerpt": "Starting Mednafen 1.32.1\n  Using module: wswan(WonderSwan)\n   ROM:       8192KiB\n   ROM MD5:   0x37d950dd97e2b4de039039287f990c3e\n   Recorded Checksum:  0x8149\n   Real Checksum:      0x8149"
   }
 }

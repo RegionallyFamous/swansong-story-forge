@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-17T02:53:04.679806+00:00",
+  "errors": [],
+  "release_id": "20260717T025304Z-1e3458509d8b",
+  "release_dir": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/releases/20260717T025304Z-1e3458509d8b",
+  "zip": {
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/releases/20260717T025304Z-1e3458509d8b.zip",
+    "bytes": 12554581,
+    "sha256": "7da0da8f83d5af8f9d6cc6cc17f26795f9f563f47c259d6ba698cedbc410a465"
+  },
+  "manifest": {
+    "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/releases/20260717T025304Z-1e3458509d8b/manifest.json",
+    "sha256": "e7195bfe9fbf12a254c3de3477ec807f07cb44cb1c79c728903db01631320e94",
+    "files": 44
+  },
+  "rom_sha256": "1e3458509d8bdd855966b6437c355e058f76fae80c95c910713c904951b07aaa",
+  "audit": {
+    "cmd": [
+      "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_game_project.py",
+      "three-coats-of-white",
+      "--no-write"
+    ],
+    "returncode": 0,
+    "output": "Game audit check: /Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/game-audit-report.json\nGame audit passed"
+  }
+}

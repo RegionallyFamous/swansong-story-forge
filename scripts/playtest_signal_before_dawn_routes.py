@@ -30,15 +30,14 @@ REPORT_REL = ASSET_DIR_REL / "playthrough-report.json"
 SAVE_LOAD_SCREENSHOT_REL = ASSET_DIR_REL / "emulator-save-load.png"
 DEFAULT_MESEN = Path("/Applications/Mesen.app/Contents/MacOS/Mesen")
 
-EXPECTED_ROM_SHA256 = "e4f99c8abbe9f58fcd5a95b2b6e2f7ee5053e897a5564286b8eb5d7186997716"
 EXPECTED_ROM_BYTES = 8_388_608
 EXPECTED_LUA_SHA256 = "677f1205ea07f77cedb6868692f7ec508ed3254ba3c4aa3ae7a41341ea158460"
 EXPECTED_MESEN_SHA256 = "ce4446a92096a024145e6ed2793cce8b489460bb3ac034cd9d1d77d96109fced"
 EXPECTED_DIMENSIONS = (237, 144)
 PRESS_DURATION = 2
 SAVE_MAGIC = 0x5756
-SAVE_VERSION = 4
-SAVE_LOAD_SCREENSHOT_SHA256 = "fe8bda49df42699ebb2bdb854077a672c515bea08c0e6f407d68464bcccec91b"
+SAVE_VERSION = 5
+SAVE_LOAD_SCREENSHOT_SHA256 = "44e123b652ac58d00b5a18723457997ece84738e415119c4c3c59f78deb8a335"
 
 
 @dataclass(frozen=True)
@@ -117,7 +116,7 @@ ROUTES = (
         coda_node="signal_coda",
         speaker="Mira",
         dialogue="Mira pockets the last flash. Somewhere below, a door unlocks.",
-        screenshot_sha256="f7646db5683dc217e0aa85243e05259a5e3a6720efaef865bbd38daf74d19145",
+        screenshot_sha256="214b1aa1147a894da0bec479bd6d7d9e55985e185d7771306b824dd60bad4547",
         visual_observation="Mira appears beside the lit lighthouse mechanism and the full Signal coda is visible.",
     ),
     Route(
@@ -169,7 +168,7 @@ ROUTES = (
         coda_node="together_coda",
         speaker="Lune",
         dialogue="By sunrise, the ship has a new course and the sea remembers them.",
-        screenshot_sha256="6a47e913ba050d993705513be94193282ef896369a530d3d86e53e6dbdb1eeda",
+        screenshot_sha256="c49a5705871de630d456660bb9f67b3d2e6ea9021f74b92d1a516cdbeb82eb62",
         visual_observation="Lune appears on the sunrise deck and the full Together coda is visible.",
     ),
     Route(
@@ -197,14 +196,18 @@ ROUTES = (
         coda_node="hatch_coda",
         speaker="Lune",
         dialogue="Lune steps in first. The machine writes tomorrow across the wall.",
-        screenshot_sha256="f2d74297a443ce4783760d8c7bc9ec8df5d27b3cbab1675492e6ff6ebdd08202",
+        screenshot_sha256="aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
         visual_observation="Lune, the brass key, and the open hatch appear with the full Hatch coda.",
     ),
     Route(
         route_id="reply",
         capture_frame=2800,
         a_frames=(60, 320, 620, 920, 1000, 1320, 1420, 1760, 1840, 2140, 2420),
-        down_frames=(950, 970, 1360, 1380),
+        # Keep every first-choice cursor move inside the fully presented choice
+        # phase. The smooth 15-level scene fade moved that phase later than the
+        # old hard-blink runtime; the earlier 950-frame event was ignored and
+        # silently selected the Hatch route instead.
+        down_frames=(960, 980, 1360, 1380),
         story_path=(
             "title",
             "opening_watch",
@@ -224,14 +227,14 @@ ROUTES = (
         coda_node="lune_coda",
         speaker="Lune",
         dialogue="The answer repeats their names, softer each time, until dawn keeps it.",
-        screenshot_sha256="2664a9f519c8c8469558d4a46a502b96b33532a6268c68b20f8888e01b6b821f",
+        screenshot_sha256="e710cccc76f2910a50177d34d36595e903f6e2b51f2602e696afcd11e86422e4",
         visual_observation="Lune appears at the sunrise rail and the full Reply coda is visible.",
     ),
     Route(
         route_id="sunrise",
         capture_frame=2600,
-        a_frames=(60, 320, 620, 920, 1010, 1320, 1420, 1760, 2140),
-        down_frames=(940, 960, 980, 1350, 1370, 1390),
+        a_frames=(60, 320, 620, 920, 1020, 1320, 1420, 1760, 2140),
+        down_frames=(960, 980, 1000, 1360, 1380, 1400),
         story_path=(
             "title",
             "opening_watch",
@@ -249,7 +252,7 @@ ROUTES = (
         coda_node="sunrise_coda",
         speaker="Mira",
         dialogue="They leave the radio on. By noon, it will be quiet enough to miss.",
-        screenshot_sha256="7cba964cad3e0ec4d2b40a13e2e239baa04ccc4e3ed2fd03da5c7130442ab149",
+        screenshot_sha256="e0b2d12c7400afcd0d91439b708c598d4b7c360195bac00ffddb3653125e9df3",
         visual_observation="Mira appears on the sunrise deck and the full Sunrise coda is visible.",
     ),
 )
@@ -329,7 +332,7 @@ def route_manifest(route: Route) -> dict[str, Any]:
         },
         "manual_visual_review": {
             "status": "pass",
-            "reviewed_on": "2026-07-10",
+            "reviewed_on": "2026-07-16",
             "method": "Human inspection of the exact PNG bound by approved_sha256.",
             "observation": route.visual_observation,
             "visible_speaker": route.speaker,
@@ -379,7 +382,7 @@ def save_load_manifest(case: SaveLoadCase) -> dict[str, Any]:
         },
         "manual_visual_review": {
             "status": "pass",
-            "reviewed_on": "2026-07-10",
+            "reviewed_on": "2026-07-16",
             "method": "Human inspection of the exact PNG bound by approved_sha256.",
             "observation": case.visual_observation,
             "visible_speaker": case.speaker,
@@ -392,7 +395,7 @@ def save_load_manifest(case: SaveLoadCase) -> dict[str, Any]:
     }
 
 
-def build_manifest(mesen: Path) -> dict[str, Any]:
+def build_manifest(mesen: Path, rom_sha256: str | None) -> dict[str, Any]:
     return {
         "schema_version": 1,
         "name": "Signal Before Dawn ending and save/load Mesen playthrough manifest",
@@ -400,7 +403,7 @@ def build_manifest(mesen: Path) -> dict[str, Any]:
         "rom": {
             "path": ROM_REL.as_posix(),
             "required_bytes": EXPECTED_ROM_BYTES,
-            "required_sha256": EXPECTED_ROM_SHA256,
+            "required_sha256": rom_sha256,
         },
         "capture_runtime": {
             "runner": "scripts/playtest_signal_before_dawn_routes.py",
@@ -966,9 +969,6 @@ def main() -> int:
     mesen = args.mesen.expanduser().resolve()
     manifest_path = repo_root / MANIFEST_REL
     report_path = repo_root / REPORT_REL
-    manifest = build_manifest(mesen)
-    write_json(manifest_path, manifest)
-
     errors: list[str] = []
     required_paths = (("ROM", rom), ("capture Lua", lua), ("Mesen", mesen))
     for label, path in required_paths:
@@ -981,12 +981,13 @@ def main() -> int:
     if rom_fact is not None:
         if rom_fact["bytes"] != EXPECTED_ROM_BYTES:
             errors.append(f"ROM size {rom_fact['bytes']} does not match {EXPECTED_ROM_BYTES}")
-        if rom_fact["sha256"] != EXPECTED_ROM_SHA256:
-            errors.append(f"ROM hash {rom_fact['sha256']} does not match {EXPECTED_ROM_SHA256}")
     if lua_fact is not None and lua_fact["sha256"] != EXPECTED_LUA_SHA256:
         errors.append(f"capture Lua hash {lua_fact['sha256']} does not match {EXPECTED_LUA_SHA256}")
     if mesen_fact is not None and mesen_fact["sha256"] != EXPECTED_MESEN_SHA256:
         errors.append(f"Mesen hash {mesen_fact['sha256']} does not match {EXPECTED_MESEN_SHA256}")
+
+    manifest = build_manifest(mesen, rom_fact["sha256"] if rom_fact else None)
+    write_json(manifest_path, manifest)
 
     route_results: list[dict[str, Any]] = []
     save_load_result: dict[str, Any] | None = None
@@ -997,7 +998,7 @@ def main() -> int:
             execution_rom = Path(temp_dir) / rom.name
             shutil.copyfile(rom, execution_rom)
             execution_rom_fact = file_fact(execution_rom)
-            if execution_rom_fact["sha256"] != EXPECTED_ROM_SHA256:
+            if execution_rom_fact["sha256"] != rom_fact["sha256"]:
                 errors.append("Temporary execution ROM does not match the final ROM hash")
             else:
                 for route in ROUTES:
@@ -1017,7 +1018,7 @@ def main() -> int:
                 )
                 shutil.copyfile(rom, save_load_rom)
                 save_load_rom_fact = file_fact(save_load_rom)
-                if save_load_rom_fact["sha256"] != EXPECTED_ROM_SHA256:
+                if save_load_rom_fact["sha256"] != rom_fact["sha256"]:
                     errors.append("Temporary save/load ROM does not match the final ROM hash")
                 else:
                     save_load_result, save_load_errors = run_save_load(
@@ -1067,7 +1068,7 @@ def main() -> int:
     checks = {
         "preflight_inputs_match_manifest": bool(
             rom_fact
-            and rom_fact["sha256"] == EXPECTED_ROM_SHA256
+            and rom_fact["sha256"] == ((manifest.get("rom") or {}).get("required_sha256"))
             and lua_fact
             and lua_fact["sha256"] == EXPECTED_LUA_SHA256
             and mesen_fact

@@ -26,6 +26,7 @@ SCREENSHOT_MEMBERS = {
     "image/png": "evidence/emulator-screenshot.png",
     "image/jpeg": "evidence/emulator-screenshot.jpg",
 }
+SWANSONG_PLAYTHROUGH_REPORT = "reports/swansong-playthrough-report.json"
 
 
 def sha256_bytes(data: bytes) -> str:
@@ -141,7 +142,112 @@ def required_members(slug: str, manifest: dict[str, Any]) -> set[str]:
         required.add("preview/contact_sheet.png")
         required.add("preview/scene_preview_sheet.png")
         required.add("preview/storyboard_sheet.png")
+        if isinstance(manifest.get("swansong_playthrough"), dict):
+            required.add(SWANSONG_PLAYTHROUGH_REPORT)
+            evidence = manifest["swansong_playthrough"].get("evidence") or []
+            required.update(
+                str(entry.get("path"))
+                for entry in evidence
+                if isinstance(entry, dict) and entry.get("path")
+            )
     return required
+
+
+def check_swansong_playthrough(
+    zf: zipfile.ZipFile,
+    names: set[str],
+    manifest: dict[str, Any],
+    report: dict[str, Any],
+    errors: list[str],
+) -> dict[str, Any]:
+    routes = report.get("routes") if isinstance(report.get("routes"), list) else []
+    result: dict[str, Any] = {
+        "schema": report.get("schema"),
+        "app": report.get("swansong_app"),
+        "route_count": len(routes),
+        "routes": [],
+    }
+    if report.get("schema") != "wscvn-swansong-playthrough-v2":
+        errors.append("Packaged SwanSong playthrough report has an unsupported schema")
+    app = report.get("swansong_app") if isinstance(report.get("swansong_app"), dict) else {}
+    if not app.get("version") or not app.get("build"):
+        errors.append("Packaged SwanSong playthrough report is missing app version/build")
+    coverage = report.get("route_coverage") if isinstance(report.get("route_coverage"), dict) else {}
+    if not routes:
+        errors.append("Packaged SwanSong playthrough report contains no routes")
+    if coverage.get("complete") is not True or coverage.get("tested") != coverage.get("discovered"):
+        errors.append("Packaged SwanSong playthrough did not exhaust every discovered route")
+    if coverage.get("tested") != len(routes):
+        errors.append("Packaged SwanSong route coverage count does not match its route records")
+    persistence = report.get("persistence_test") if isinstance(report.get("persistence_test"), dict) else {}
+    if persistence.get("ok") is not True or persistence.get("saved_node") != persistence.get("loaded_node"):
+        errors.append("Packaged SwanSong restart persistence test is not passing")
+    manifest_rom_sha = ((manifest.get("rom") or {}).get("sha256"))
+    endings: list[tuple[str, str]] = []
+    for index, route_value in enumerate(routes):
+        route = route_value if isinstance(route_value, dict) else {}
+        route_id = str(route.get("route_id") or f"route-{index + 1}")
+        member = f"evidence/swansong-playthrough/{route_id}-ending.png"
+        fact: dict[str, Any] = {
+            "route_index": route.get("route_index"),
+            "member": member,
+            "ok": route.get("ok"),
+            "expected_nodes": route.get("expected_nodes"),
+            "observed_nodes": route.get("observed_nodes"),
+        }
+        if route.get("route_index") != index or route.get("ok") is not True or route.get("errors"):
+            errors.append(f"Packaged SwanSong route {index + 1} is not a passing route")
+        if route.get("observed_nodes") != route.get("expected_nodes"):
+            errors.append(f"Packaged SwanSong route {index + 1} differs from the project graph")
+        route_rom = route.get("rom") if isinstance(route.get("rom"), dict) else {}
+        if route_rom.get("sha256") != manifest_rom_sha:
+            errors.append(f"Packaged SwanSong route {index + 1} was not run against the packaged ROM")
+        if route_rom.get("checksum_valid") is not True or route_rom.get("footer_valid") is not True:
+            errors.append(f"Packaged SwanSong route {index + 1} did not validate the ROM footer/checksum")
+        a_actions = [
+            action for action in (route.get("input_actions") or [])
+            if isinstance(action, dict) and action.get("requested") == "A"
+        ]
+        if not a_actions or any(
+            action.get("accepted_actions_after", 0) <= action.get("accepted_actions_before", 0)
+            for action in a_actions
+        ):
+            errors.append(f"Packaged SwanSong route {index + 1} contains an unaccepted A press")
+        state_replay = route.get("save_state_replay")
+        if index == 0 and (not isinstance(state_replay, dict) or state_replay.get("ok") is not True):
+            errors.append("Packaged SwanSong playthrough is missing a passing save-state replay")
+        capture = route.get("ending_capture") if isinstance(route.get("ending_capture"), dict) else {}
+        if member not in names:
+            errors.append(f"Packaged SwanSong ending capture is missing: {member}")
+        else:
+            data = zf.read(member)
+            actual_sha = sha256_bytes(data)
+            fact.update({"bytes": len(data), "sha256": actual_sha, "node_id": capture.get("node_id")})
+            if capture.get("bytes") != len(data) or capture.get("sha256") != actual_sha:
+                errors.append(f"Packaged SwanSong ending capture does not match route {index + 1}: {member}")
+            if capture.get("node_id"):
+                endings.append((str(capture.get("node_id")), actual_sha))
+        audio = route.get("audio_evidence") if isinstance(route.get("audio_evidence"), dict) else {}
+        audio_clip = audio.get("clip") if isinstance(audio.get("clip"), dict) else {}
+        audio_member = f"evidence/swansong-playthrough/{route_id}-audio.wav"
+        if audio.get("nonfinite_samples") or float(audio.get("clipped_sample_share") or 0) > 0.001:
+            errors.append(f"Packaged SwanSong route {index + 1} has invalid native audio evidence")
+        if audio_clip:
+            if audio_member not in names:
+                errors.append(f"Packaged SwanSong audio clip is missing: {audio_member}")
+            else:
+                audio_data = zf.read(audio_member)
+                if audio_clip.get("bytes") != len(audio_data) or audio_clip.get("sha256") != sha256_bytes(audio_data):
+                    errors.append(f"Packaged SwanSong audio clip does not match route {index + 1}")
+                fact["audio_member"] = audio_member
+        result["routes"].append(fact)
+    for left_index, (left_node, left_hash) in enumerate(endings):
+        for right_node, right_hash in endings[left_index + 1 :]:
+            if left_node != right_node and left_hash == right_hash:
+                errors.append(
+                    f"Distinct SwanSong ending nodes {left_node} and {right_node} have identical captures"
+                )
+    return result
 
 
 def packaged_member_fact(zf: zipfile.ZipFile, names: set[str], member: str) -> dict[str, Any]:
@@ -274,9 +380,9 @@ def check_smoke_verification(
     expected_status = "screenshot-proof-bound" if proof_bound is True else "not-performed"
     if (proof_bound is not True and proof_bound is not False) or visual.get("status") != expected_status:
         errors.append("Packaged smoke visual proof status is inconsistent")
-    packaged_evidence = {
-        name for name in names if name.startswith("evidence/") and not name.endswith("/")
-    }
+    # Smoke proof owns only the single canonical emulator screenshot member;
+    # compiled-route evidence has its own independently verified namespace.
+    packaged_evidence = {name for name in names if name in set(SCREENSHOT_MEMBERS.values())}
 
     if proof_bound is not True:
         if screenshot is not None:
@@ -987,6 +1093,8 @@ def current_path_for_member(game_root: Path, member: str) -> Path | None:
         return game_root / "runtime-local" / local_path if local_path is not None else None
     if section == "evidence" and len(rest) == 1:
         return current_screenshot_path(game_root, member)
+    if section == "evidence" and len(rest) == 2 and rest[0] == "swansong-playthrough":
+        return game_root / "assets" / "swansong-playthrough" / rest[1]
     if section == "assets":
         return game_root / "assets" / Path(*rest)
     if section == "preview" and len(rest) == 1 and rest[0] in {
@@ -1162,12 +1270,19 @@ def verify_zip(slug: str, zip_path: Path, current_root: Path | None = None) -> t
         smoke = check_report_member(zf, "reports/emulator-smoke-report.json", errors)
         readiness = check_report_member(zf, "reports/game-readiness-report.json", errors)
         audit = check_report_member(zf, "reports/game-audit-report.json", errors)
+        has_swansong_playthrough = isinstance(manifest.get("swansong_playthrough"), dict)
+        swansong_playthrough = (
+            check_report_member(zf, SWANSONG_PLAYTHROUGH_REPORT, errors)
+            if has_swansong_playthrough
+            else {}
+        )
         review_sheets_report = check_report_member(zf, "reports/review-sheets-report.json", errors)
         facts["reports"] = {
             "build": build.get("ok"),
             "smoke": smoke.get("ok"),
             "readiness": readiness.get("ok"),
             "audit": audit.get("ok"),
+            "swansong_playthrough": swansong_playthrough.get("ok"),
             "review_sheets": review_sheets_report.get("ok"),
         }
         facts["smoke_verification"] = check_smoke_verification(
@@ -1177,6 +1292,14 @@ def verify_zip(slug: str, zip_path: Path, current_root: Path | None = None) -> t
             smoke,
             errors,
         )
+        if has_swansong_playthrough:
+            facts["swansong_playthrough"] = check_swansong_playthrough(
+                zf,
+                names,
+                manifest,
+                swansong_playthrough,
+                errors,
+            )
         facts["readiness_assets"] = check_readiness_asset_members(zf, names, readiness, errors)
 
         build_facts = build.get("facts") or {}

@@ -277,8 +277,8 @@ def make_fixture(
         make_scene("scene_2", "scene_3"),
         make_scene("scene_3", "choice_1"),
         choice,
-        make_scene("scene_4", "end"),
-        make_scene("scene_5", "end"),
+        make_scene("scene_4", "end", "The left route earns its own final page."),
+        make_scene("scene_5", "end", "The right route earns a different final page."),
         end,
     ]
     payload = {
@@ -360,7 +360,11 @@ def make_fixture(
 
 def run_valid_case(readiness, tmpdir: Path) -> dict[str, Any]:
     lab, _paths = make_fixture(tmpdir / "valid")
-    rc, payload, report = readiness.audit_readiness("sample-game", forge_root=lab)
+    rc, payload, report = readiness.audit_readiness(
+        "sample-game",
+        forge_root=lab,
+        thresholds={"min_route_scene_beats": 0, "min_route_words": 0},
+    )
     families = ((payload.get("facts") or {}).get("sprite_families") or {}).get("families") or []
     animation_metrics = families[0].get("talk_animation_change") if families else {}
     expected_metrics = {
@@ -382,12 +386,53 @@ def run_valid_case(readiness, tmpdir: Path) -> dict[str, Any]:
     }
 
 
+def run_short_route_case(readiness, tmpdir: Path) -> dict[str, Any]:
+    lab, _paths = make_fixture(tmpdir / "short-route")
+    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
+    error_text = "\n".join(payload.get("errors") or [])
+    routes = (((payload.get("facts") or {}).get("route_pacing") or {}).get("routes") or [])
+    return {
+        "name": "short-route-fails-finished-story-floor",
+        "passed": rc == 1
+        and "scene beats, expected at least" in error_text
+        and "dialogue words, expected at least" in error_text
+        and bool(routes),
+        "errors": payload.get("errors"),
+        "route_pacing": routes,
+    }
+
+
+def run_duplicate_ending_capture_case(readiness, tmpdir: Path) -> dict[str, Any]:
+    lab, paths = make_fixture(tmpdir / "duplicate-ending-capture")
+    project = json.loads(paths["project"].read_text(encoding="utf-8"))
+    by_id = {node["id"]: node for node in project["nodes"]}
+    by_id["scene_5"]["dialogue"] = by_id["scene_4"]["dialogue"]
+    write_json(paths["project"], project)
+    rc, payload, _report = readiness.audit_readiness(
+        "sample-game",
+        forge_root=lab,
+        thresholds={"min_route_scene_beats": 0, "min_route_words": 0},
+    )
+    return {
+        "name": "duplicate-ending-capture-signature-fails",
+        "passed": rc == 1 and any(
+            "Ending scenes converge on the same terminal page" in error
+            for error in payload.get("errors") or []
+        ),
+        "errors": payload.get("errors"),
+    }
+
+
 def run_long_text_case(readiness, tmpdir: Path) -> dict[str, Any]:
     lab, paths = make_fixture(tmpdir / "long-text")
     project = json.loads(paths["project"].read_text(encoding="utf-8"))
     project["nodes"][1]["dialogue"] = "x" * 101
     write_json(paths["project"], project)
-    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
+    rc, payload, _report = readiness.audit_readiness(
+        "sample-game",
+        forge_root=lab,
+        thresholds={"min_route_scene_beats": 0, "min_route_words": 0},
+    )
     return {
         "name": "long-text-fails",
         "passed": rc == 1 and any("101 chars" in error for error in payload.get("errors") or []),
@@ -676,7 +721,11 @@ def run_bright_textbox_background_case(readiness, tmpdir: Path) -> dict[str, Any
         tmpdir / "bright-textbox-background",
         background_writer=write_bright_textbox_background,
     )
-    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
+    rc, payload, _report = readiness.audit_readiness(
+        "sample-game",
+        forge_root=lab,
+        thresholds={"min_route_scene_beats": 0, "min_route_words": 0},
+    )
     coverage = (payload.get("facts") or {}).get("background_readability") or {}
     backgrounds = coverage.get("backgrounds") or []
     return {
@@ -697,7 +746,11 @@ def run_noisy_textbox_background_case(readiness, tmpdir: Path) -> dict[str, Any]
         tmpdir / "noisy-textbox-background",
         background_writer=write_noisy_textbox_background,
     )
-    rc, payload, _report = readiness.audit_readiness("sample-game", forge_root=lab)
+    rc, payload, _report = readiness.audit_readiness(
+        "sample-game",
+        forge_root=lab,
+        thresholds={"min_route_scene_beats": 0, "min_route_words": 0},
+    )
     coverage = (payload.get("facts") or {}).get("background_readability") or {}
     backgrounds = coverage.get("backgrounds") or []
     return {
@@ -812,6 +865,8 @@ def main() -> int:
         tmpdir = Path(tmp)
         cases = [
             run_valid_case(readiness, tmpdir),
+            run_short_route_case(readiness, tmpdir),
+            run_duplicate_ending_capture_case(readiness, tmpdir),
             run_long_text_case(readiness, tmpdir),
             run_unsupported_title_char_case(readiness, tmpdir),
             run_choice_control_tag_case(readiness, tmpdir),

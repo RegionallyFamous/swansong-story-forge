@@ -51,10 +51,20 @@ Use these paths and commands for Nick's current Mac setup.
   `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/audition_wscvn_sprite_sheet.py`
 - Sprite audition approval tool:
   `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/approve_wscvn_sprite_audition.py`
+- Runtime provenance refresh:
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/refresh_wscvn_asset_provenance.py`
+- Runtime-ready family audition refresh:
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/refresh_wscvn_sprite_auditions.py`
+- Runtime-faithful 26x4 text normalizer:
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/wscvn_text_layout.py`
+- Text-layout regression selftest:
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_text_layout.py`
 - Locked-master sprite-family helper:
   `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/wscvn_sprite_family.py`
 - Locked-master sprite-family selftest:
   `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_sprite_family.py`
+- Compiled-raster transition continuity selftest:
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_transition_continuity.py`
 - Sprite audition guard selftest:
   `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_sprite_audition.py`
 - Sprite approval guard selftest:
@@ -77,7 +87,7 @@ Use these paths and commands for Nick's current Mac setup.
   `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_signal_ship_gate.py`
 - Generic game build runner:
   `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/build_wscvn_game.py`
-- Generic game ship runner:
+- Generic game ship runner (build, exhaustive SwanSong playthrough, package, verify):
   `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/ship_wscvn_game.py`
 - Generic game review-sheet generator:
   `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/make_wscvn_game_review_sheets.py`
@@ -93,6 +103,10 @@ Use these paths and commands for Nick's current Mac setup.
   `/Users/nick/Documents/GitHub/swansong-story-forge/runtime-patches/visual-novel-creator-story-forge-runtime.patch`
 - Runtime timing rationale:
   `/Users/nick/Documents/GitHub/swansong-story-forge/docs/runtime-audio-timing.md`
+- Runtime visual-transition contract:
+  `/Users/nick/Documents/GitHub/swansong-story-forge/docs/runtime-visual-transitions.md`
+- Finished-story pacing contract:
+  `/Users/nick/Documents/GitHub/swansong-story-forge/docs/finished-story-pacing.md`
 
 ## Verify Toolchain
 
@@ -173,6 +187,15 @@ open /Users/nick/Documents/GitHub/Visual-Novel-Creator-for-Wonderswan/wsc-vn-stu
 
 ## Build A VN
 
+Before running a new game's asset builder, create its production pictorial
+source art with the built-in ImageGen tool. Every new or replacement character
+master, background, title illustration, story insert, cover, and label
+illustration must have a saved, versioned ImageGen master. Asset-builder scripts
+may convert and assemble those masters, add exact UI/text, and derive localized
+talk/blink frames; they must not draw substitute production scenes or
+characters. If ImageGen is unavailable, pause the art pass instead of using
+procedural fallback art.
+
 For the current `Signal Before Dawn` asset-backed slice, prefer the hardened
 one-command pipeline:
 
@@ -229,14 +252,23 @@ packaging and human-review evidence separately:
 cd /Users/nick/Documents/GitHub/swansong-story-forge
 python3 scripts/make_signal_before_dawn_release_art.py
 python3 scripts/make_signal_before_dawn_native_review.py
+python3 scripts/playtest_wscvn_swansong.py \
+  --name signal-before-dawn-slice \
+  --project projects/signal-before-dawn-slice.wscvn.json \
+  --rom runtime-local/signal-before-dawn-slice.wsc \
+  --evidence-root assets/signal-before-dawn-slice/swansong-playthrough \
+  --report assets/signal-before-dawn-slice/swansong-playthrough-report.json \
+  --route all
 python3 scripts/playtest_signal_before_dawn_routes.py
 ```
 
 The release-art script preserves unlettered imagegen masters and adds exact
 title/platform text with the runtime font. The native review script binds all
-35 scenes at exact `224x144`. The playthrough script drives Mesen through all
-five endings and a same-session save/load smoke test, binding input schedules,
-captures, and the final ROM hash. None of those emulator checks is a physical
+35 scenes at exact `224x144`. The SwanSong runner exhaustively covers the full
+flag/choice graph, native audio, save-state replay, and restart persistence.
+The complementary playthrough script drives Mesen through five curated endings
+and a same-session save/load smoke test, binding input schedules, captures, and
+the final ROM hash. None of those emulator checks is a physical
 hardware test: keep `release-materials/signal-before-dawn/hardware-test-report.json`
 at `pending` until a person records the actual console and flashcart.
 
@@ -258,6 +290,94 @@ manual runtime copying:
 ```bash
 python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/build_wscvn_game.py soft-click-sunday
 ```
+
+Run the compiled ROM through the engine bundled with the exact SwanSong app
+under test after building:
+
+```bash
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/playtest_wscvn_swansong.py \
+  soft-click-sunday --route all
+```
+
+For the ten-game SD Everyday collection, use:
+
+```bash
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/playtest_wscvn_swansong.py --collection
+```
+
+The runner loads `Contents/Frameworks/libSwanAresEngine.dylib` through its C
+ABI, so it tests the installed app's engine without rebuilding or mutating the
+SwanSong source checkout. The polished runtime exposes a read-only `WVNDBG1`
+mailbox in internal RAM with its phase, node, runtime frame, raw/new key masks,
+text block, choice selection, accepted-action count, transition count, player
+settings, read state, and investigation cursor.
+Input pulses remain asserted for three presented frames and released for three:
+SwanSong can emit a video frame before the emulated CPU reaches its next keypad
+read, so one-frame synthetic taps are not reliable. The runner derives
+exhaustive routes from project flags, conditional choices, branches, and
+investigations; it does not reuse one choice index at every menu. The report
+must prove every confirm was accepted, observed node sequences match the graph,
+native audio is healthy, save-state replay is exact, and in-game save/settings
+survive an engine restart and can progress after load. It writes
+`reports/swansong-playthrough-report.json`, route ending PNGs, and short native
+audio WAVs under `assets/swansong-playthrough/`; package them by hash. Routes
+may legitimately converge on one ending scene. This is emulator evidence only,
+so physical hardware status remains `pending`.
+
+The converter may reorder nodes with a stable topological sort so explicit
+jumps remain forward. `WVNDBG1` therefore reports compiled node indices, not
+raw JSON list positions. The SwanSong runner mirrors that exact ordering before
+mapping an index back to an ID; guard it with
+`scripts/selftest_wscvn_swansong_node_order.py`. Readiness also rejects two
+distinct final scene nodes that share the same terminal page and visible state.
+Long-form builders must put the branch-specific ending payoff last rather than
+ending every branch on one shared cadence paragraph.
+
+Before exhaustive route enumeration, the runner uses the real in-game Options
+UI once to create a hash-recorded cartridge-RAM seed with Text Speed set to
+Instant. Each route stages that seed so finished scripts do not spend most of
+the test budget typing characters; node logic, transitions, input, audio,
+captures, and save-state behavior remain live compiled-ROM behavior. The
+separate persistence test still starts from factory defaults, changes every
+setting through the UI, reloads the save in a new engine, and presses through
+every `{pause}` page until it proves progress beyond the loaded node.
+On a complete `--route all` run, the runner moves only prior
+`route-N-{ending,audio,stall}` evidence files into a timestamped
+`reports/runtime-stale/` quarantine before capture, then records the moved
+names and quarantine path. This prevents an old 27-route build from leaving
+apparently current captures after a rewrite reduces the graph to nine routes,
+without using destructive cleanup. Guard the behavior with
+`scripts/selftest_wscvn_swansong_stale_evidence.py`.
+
+The route runner also fails after 900 presented frames without a phase, node,
+text-block, choice, transition, or accepted-action change. A stalled run records
+the last `WVNDBG1` state, pending input information, host/runtime frame numbers,
+and a native `route-N-stall.png` capture in the playthrough asset directory.
+Use `--stall-frames` only to tune a deliberately slow project; do not disable
+the watchdog to make a stuck route appear healthy.
+
+SwanSong is the primary player-compatibility gate. Keep Mesen for deterministic
+clean-frame and all-scene capture, and keep Mednafen for independent boot,
+checksum, timing, and `-soundrecord` proof. A Mesen or Mednafen pass does not
+replace a complete SwanSong route pass when SwanSong is installed.
+
+The one-command release gate includes SwanSong automatically:
+
+```bash
+python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/ship_wscvn_game.py <slug>
+```
+
+For app-level focus/input regressions in the SwanSong source checkout, run:
+
+```bash
+Scripts/check-player-input.sh games/<slug>/runtime-local/<slug>.wsc
+```
+
+The check posts the physical X key through AppKit, requires it to appear as
+WonderSwan A with `keyboard-active` focus, and validates changing native-raster
+fingerprints. Exit 77 is a clean environment skip; grant the invoking
+terminal/Codex app access in System Settings > Privacy & Security >
+Accessibility before treating that gate as complete.
 
 Its runtime source defaults to the Story Forge's `runtime-local/`. Keep that default
 for builds and releases; do not pass an external checkout through
@@ -311,7 +431,9 @@ copying that runtime into `games/<slug>/runtime-local`, so custom fonts stay
 bound to the visual evidence. Generic `games/<slug>` readiness also checks
 runtime text geometry: every dialogue page between `{pause}` tags must fit the
 26-column, 4-line unframed textbox, and choice prompts must fit one 26-character
-prompt row.
+prompt row. Every builder should call `normalize_project_text()` after project
+assembly and before writing JSON. It repaginates at word boundaries without
+dropping text; never use the 32-tile map width as the dialogue width.
 For brand-new games, `build_<slug>.py` may create the missing
 `projects/<slug>.wscvn.json` on that first builder run; do not require a
 separate manual asset-generation preflight when the source wrapper exists.
@@ -526,7 +648,7 @@ python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/doctor_story_f
 ```
 
 `--build-games` runs `ship_wscvn_game.py` for every discovered game, so each
-game gets a fresh ROM, package, release verification, and
+game gets a fresh ROM, exhaustive SwanSong playthrough, package, release verification, and
 `games/<slug>/reports/ship-report.json`. A failed game build does not package
 or verify an older release. `--deep` includes the same all-game ship behavior
 plus deeper Signal checks.
@@ -565,19 +687,25 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/ship_signal_before_dawn_slice.py
 ```
 
 The ship gate runs `selftest_signal_ship_gate.py` before packaging to prove the
-release order: prepackage Signal checks, source-tree guard, package,
-release-verify, release guard selftest, release-aware Signal doctor, then
-Story Forge-wide build-games/status gates. This prevents the Story Forge doctor/status step
-from failing on a stale Signal zip before the ship gate has had a chance to
-refresh it. The ship gate also runs `doctor_story_forge.py --build-games` into
-`story-forge-doctor-build-games-report.json`, so the broad release gate proves every
-discovered `games/<slug>` project can rebuild, package, and verify a fresh
-current-tree release.
+release order: reproducible full build; freshly rebound soundtrack, compiled
+audio, native-scene, and pending-hardware evidence; exhaustive SwanSong routes;
+prepackage Signal checks; source-tree guard; package;
+release-verify, release guard selftest, release-aware Signal doctor, then a
+read-only Story Forge-wide doctor/status audit. This prevents the Story Forge
+doctor/status step from failing on a stale Signal zip before the ship gate has
+had a chance to refresh it. Ship the independent `games/<slug>` fleet through
+`ship_wscvn_game.py` (or `doctor_story_forge.py --build-games`) before Signal;
+do not rebuild long-form game routes sequentially inside the Signal release.
 Signal ship reports also record the release zip path, byte size, and SHA-256
 under `facts.release_zip`, `facts.release_zip_sha256`, `facts.actual_zip`,
 `facts.verified_zip`, and `facts.verified_zip_sha256`. The Story Forge status guard
 checks those fields against the current Signal release and verifier reports,
 matching the game ship-report evidence contract.
+
+`refresh_signal_before_dawn_hardware_test.py` updates only the ROM hash on a
+still-pending hardware checklist. It refuses to overwrite a tester, device,
+flashcart, result, or completed checklist item. Packaging must fail when audio,
+native-scene, or hardware evidence remains bound to an earlier project/ROM.
 
 The graphics contract is the reusable visual gate. It checks background size,
 tile and palette limits, WSC 12-bit channel snapping, character size, alpha,
@@ -600,7 +728,14 @@ background: 224x144, <=16 colors, <=511 tiles, RGB444-snapped
 sprite: 96x128, 6-15 visible colors, <=192 tiles, binary alpha
 sprite alpha coverage: 0.20-0.75, visible above textbox: 0.52-0.92
 face detail box: x 28-68, y 36-72
-talk/blink delta: >=18 changed pixels globally and in the face band
+talk delta: >=18 changed pixels globally and in the face band
+mechanical talk source: derive from locked neutral with authored sensor masks + sensor/pulse points; never draw a broad face/visor bar
+blink delta: >=8 useful changed pixels globally and in the eye/sensor band
+blink: <=240 changed pixels, <=18 px change height, 0 changes outside eye/sensor band
+blink source: derive from locked neutral; people use compact eyelids + explicit skin points, robots use authored sensor masks + sensor/socket points
+audition: inspect the exact runtime PNG strip with --runtime-ready and hash-lock every covered output
+scene fade: 15 RGB444 levels, display-off scene swap, explicit SCR1|SCR2 restore, >=2 black frames, no bright swap spike or black-screen fade-in
+finished route pacing: >=25 scene beats and about 1,800-3,000 words per ending route
 staged scene contrast: sprite/background luma delta >=50.0
 staged lane clutter: background detail under sprite <=62.0
 visual mood delta: base/mood >=50 face pixels, mood/mood >=28 face pixels
@@ -803,10 +938,20 @@ Use the upstream starter schema as a field reference:
 sed -n '1,220p' /Users/nick/Documents/GitHub/Visual-Novel-Creator-for-Wonderswan/examples/starter.wscvn.json
 ```
 
-## Imagegen Art Polish Workflow
+## Mandatory ImageGen Art Workflow
 
-For better-looking VNs, generate source art that already respects handheld
-pixel-art constraints, then process it deterministically into WSC-safe assets.
+For every new or replacement production pictorial asset, use the built-in
+ImageGen tool to create source art that already respects handheld pixel-art
+constraints, then process it deterministically into WSC-safe assets. Scripted
+pixel drawing, procedural geometry, and code-painted scene art are not
+acceptable substitutes for ImageGen.
+
+Save the selected ImageGen output under the game's versioned `assets/sources/`
+tree before running conversion. Record the final prompt, tool, source path, and
+SHA-256 in provenance or the game's QA evidence. Code may remove a chroma key,
+crop, resize, quantize, snap RGB444 channels, assemble deterministic layouts,
+add exact lettering/UI, derive mouth/eye variants, and render proof sheets. If
+ImageGen cannot be used, stop the art pass and report that blocker.
 
 Progress beats toolchain perfection. Once a build path is known-good, spend the
 next cycle on better source art, auditions, contact sheets, and emulator review

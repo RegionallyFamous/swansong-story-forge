@@ -609,6 +609,29 @@ def stale_signal_ship_report_case(module, tmpdir: Path) -> dict[str, Any]:
     return {"name": "stale-signal-ship-report-fails", "passed": passed, "errors": payload["errors"]}
 
 
+def pending_signal_ship_transaction_case(module, tmpdir: Path) -> dict[str, Any]:
+    root = tmpdir / "pending-signal-ship-transaction"
+    prepare_ok_forge(root)
+    ship = root / "assets" / "signal-before-dawn-slice" / "ship-report.json"
+    data = json.loads(ship.read_text(encoding="utf-8"))
+    data["ok"] = False
+    data["errors"] = ["previous transaction failed"]
+    write_json(ship, data)
+    strict = module.build_status(root)
+    transactional = module.build_status(root, allow_pending_signal_ship=True)
+    passed = (
+        strict["ok"] is False
+        and transactional["ok"] is True
+        and transactional["facts"]["signal"]["ship"].get("pending_allowed") is True
+    )
+    return {
+        "name": "pending-signal-ship-transaction-allows-status-only-drift",
+        "passed": passed,
+        "strict_errors": strict["errors"],
+        "transaction_errors": transactional["errors"],
+    }
+
+
 def missing_ship_actual_zip_case(module, tmpdir: Path) -> dict[str, Any]:
     root = tmpdir / "missing-ship-actual-zip"
     prepare_ok_forge(root)
@@ -937,6 +960,7 @@ def main() -> int:
             smoke_mismatch_case(module, tmpdir),
             stale_ship_report_case(module, tmpdir),
             stale_signal_ship_report_case(module, tmpdir),
+            pending_signal_ship_transaction_case(module, tmpdir),
             missing_ship_actual_zip_case(module, tmpdir),
             stale_ship_actual_zip_bytes_case(module, tmpdir),
             missing_signal_ship_actual_zip_case(module, tmpdir),

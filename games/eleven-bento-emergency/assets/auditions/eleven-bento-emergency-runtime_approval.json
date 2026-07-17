@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "approval_type": "wscvn_sprite_audition_approval",
+  "approved_at": "2026-07-17T02:40:35+00:00",
+  "reviewer": "codex",
+  "notes": "Runtime-ready neutral/talk/blink families visually inspected.",
+  "character": "generic",
+  "sheet_kind": "animation",
+  "runtime_ready": true,
+  "labels": [
+    "neutral",
+    "talk",
+    "blink"
+  ],
+  "tool_provenance": [
+    {
+      "path": "scripts/audition_wscvn_sprite_sheet.py",
+      "sha256": "06f204ed6bb586a2a642c26271481240ac5bd26645c0335dd0a3e2e7f6068cba"
+    },
+    {
+      "path": "scripts/make_signal_before_dawn_slice.py",
+      "sha256": "c48f872b41a2bbe0310229ffd35ed4786096e7d886595f950605efcf622afc90"
+    },
+    {
+      "path": "scripts/wscvn_sprite_family.py",
+      "sha256": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
+    }
+  ],
+  "quality": {
+    "status": "pass",
+    "error_count": 0,
+    "warning_count": 0,
+    "info_count": 0,
+    "thresholds": {
+      "max_visible_colors": 15,
+      "min_talk_face_delta": 18,
+      "min_blink_face_delta": 0,
+      "min_alpha_coverage": 0.2,
+      "max_alpha_coverage": 0.75,
+      "max_animation_alpha_changed": 0,
+      "min_visible_above_textbox": 0.52,
+      "max_visible_above_textbox": 0.92,
+      "max_animation_bbox_area": 1200,
+      "max_source_center_drift": 0.09,
+      "max_source_scale_drift": 0.18,
+      "max_sprite_center_drift": 0.04,
+      "max_sprite_scale_drift": 0.08,
+      "max_tiny_color_pixels": 10,
+      "max_green_fringe_pixels": 0,
+      "max_alpha_components": 8,
+      "min_largest_alpha_component_share": 0.96
+    }
+  },
+  "audition_report": {
+    "path": "games/eleven-bento-emergency/assets/auditions/eleven-bento-emergency-runtime-audition.json",
+    "sha256": "7f7aaefdd51ceffa4c84c3f989d5d4b61f41d26f553b832cd6486d9b82c01a79"
+  },
+  "audition_png": {
+    "path": "games/eleven-bento-emergency/assets/auditions/eleven-bento-emergency-runtime-audition.png",
+    "sha256": "5ff5045c3c290efc8f4d05114b542028df1d54d876e592712a5d5fe69c70203b"
+  },
+  "sources": [
+    {
+      "label": "aerial",
+      "path": "games/eleven-bento-emergency/assets/auditions/aerial-runtime-animation.png",
+      "sha256": "ebb95a0b1f74ba13baaae911d1f0bfdcb7e63452a707fefa73058a9cf5892f68"
+    }
+  ],
+  "covered_outputs": [
+    {
+      "path": "games/eleven-bento-emergency/assets/characters/aerial_neutral.png",
+      "sha256": "4cf017b85b86c6ce59d95fec3b884a882da7394978bd7aac35d4f390f81db832"
+    },
+    {
+      "path": "games/eleven-bento-emergency/assets/characters/aerial_talk.png",
+      "sha256": "73654df0e874565409003f692b79d8174780f4b0f31b2f648fc8cd6a07e44f27"
+    },
+    {
+      "path": "games/eleven-bento-emergency/assets/characters/aerial_blink.png",
+      "sha256": "5408e724e73afce2637b8febcb7818e0b0f3746c635b58fa85f069b64d87e39d"
+    }
+  ]
+}
