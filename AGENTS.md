@@ -1,5 +1,27 @@
 ## Project Playbook
 
+- Treat `skills/forge-light-novels` as the narrative source framework for new
+  stories and major rewrites. Create a stable `novel.json`, pass its `concept`
+  and `outline` gates before production art, and pass its `revision` gate before
+  calling a WonderSwan adaptation finished. A standalone prose release also
+  requires the `release` gate and explicit human approval bound to the exact
+  manuscript and approved-art hashes. Schema v2 also requires genre pleasures,
+  a series/standalone contract, chemistry moves, signature moments, emotional
+  rhythm, an illustration bible, publication configuration, and ImageGen
+  provenance.
+- Never bulk-expand a short story by rotating stock observations, shuffled
+  callbacks, generic quiet beats, or paraphrased filler. Every planned scene
+  needs a goal, pressure, turn, decision, consequence, and meaningfully changed
+  exit state connected to an earlier scene through `because_of` causality.
+  Draft validation must reject duplicate sentences, repeated long phrases,
+  duplicated paragraphs, unfinished scene markers, and known stock filler.
+- Keep character voice contracts, setup/payoff IDs, motif evolution, delight
+  and rhythm maps, genre/series continuity, revision evidence, unprimed general
+  and target-reader findings, publication proofs, and remaining risks in the
+  novel manifest. Run the voice, prose, and momentum reports and bind both
+  report bytes and editorial responses to the exact manuscript.
+  Numeric checks expose omissions; they do not prove artistry. Never invent a
+  human reader, reviewer, or release approval.
 - Use ImageGen for every new or replacement production illustration, including
   characters, backgrounds, title art, cinematic inserts, covers, and cartridge
   labels. Do not substitute scripted, procedural, vector-primitive, or
@@ -12,6 +34,10 @@
   record its provenance before accepting any derived runtime asset. Existing
   user-supplied art may be preserved and reused, but newly created pictorial
   artwork must still follow the ImageGen-first rule.
+- For prose releases, build both EPUB and PDF with
+  `scripts/build_novel_release.py`, inspect rendered first/last PDF pages, and
+  generate the cross-volume catalog with `scripts/build_series_bible.py` when
+  the project is part of a series.
 - Generate one master per pose and derive animation locally. Human blinks use
   compact one-pixel eyelids inside actual eye apertures with explicit skin
   sample points; mechanical blinks use per-character authored camera/sensor
@@ -32,6 +58,8 @@
   ending route should have at least 25 scene beats and roughly 1,800-3,000
   words (about 15-25 minutes), with meaningful escalation, callbacks, choices,
   and ending payoff unless a documented pacing plan justifies an exception.
+  The word floor is subordinate to the novel framework's anti-filler and causal
+  scene gates.
 - Treat text as a 26-column by 4-line runtime surface, never a 32-column tile
   map. Every game builder must losslessly repaginate at word boundaries with
   `scripts/wscvn_text_layout.py`; readiness must prove no page or choice is
@@ -46,8 +74,11 @@
 - Keep `runtime-local/`, ROMs, release archives, and stale runtime snapshots out
   of Git. Authored projects, approved source art, runtime-ready art, and current
   proof reports belong in Git.
-- Use SwanSong, not Mesen, as the primary compiled progression gate. Run every
-  graph-derived route, validate accepted input, native audio, exact save-state
+- Use SwanSong, not Mesen, as the primary compiled progression gate. Preflight
+  and record the installed engine ABI before route evidence. Treat
+  ABI/session startup as a harness failure and overwrite stale green reports
+  with explicit failure evidence. Run every graph-derived route, validate
+  accepted input, native audio, exact save-state
   replay, in-game save/load across an engine restart, persisted player options,
   fade-in recovery, and route captures. Before a complete rerun, move only
   exact old `route-N-{ending,audio,stall}` captures into the timestamped
@@ -66,6 +97,10 @@
 
 ## Done When
 
+- `python3 scripts/check_forge_light_novels_skill.py
+  --require-installed-match` and
+  `python3 scripts/selftest_light_novel_framework.py` pass after novel
+  framework changes.
 - `python3 scripts/check_build_wonderswan_vn_skill.py --require-installed-match`
   passes after skill changes.
 - `python3 scripts/doctor_story_forge.py --build-games` passes after workflow,

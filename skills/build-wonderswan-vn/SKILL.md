@@ -12,6 +12,28 @@ polished `runtime-local/` to create original WonderSwan Color visual novels,
 convert `.wscvn.json` projects into generated C data, build `.wsc` ROMs with
 Wonderful Toolchain, and launch them in an emulator for testing.
 
+## Story Quality Framework
+
+For a new story, a major rewrite, or prose expansion, use the sibling
+`$forge-light-novels` skill before adapting content to `.wscvn.json`. Keep its
+stable scene IDs through the game project. Require the `concept` and `outline`
+gates before commissioning production illustrations, and require its
+`revision` gate before calling the game finished. A standalone prose release
+also needs that framework's human-approved `release` gate.
+
+Carry schema-v2 genre pleasures, series continuity, chemistry moves, signature
+moments, emotional rhythm, and reader pulls into the adaptation plan. Run the
+voice, prose, and chapter-momentum reports before condensation. Generate VN art
+from the approved ImageGen illustration bible, not from an unrelated asset list.
+
+Do not use the route word floor as permission to bulk-expand text. Reject
+shuffled stock sentences, repeated callbacks without changed meaning, generic
+quiet beats, and scenes whose exit state does not change. The novel framework's
+causality and anti-repetition checks take precedence over length targets.
+For an existing `.wscvn.json` without a novel manifest, run
+`scripts/audit_wscvn_story_prose.py` as migration evidence before the next
+major story rewrite.
+
 ## Mandatory ImageGen Policy
 
 - Use the built-in ImageGen tool for every new or replacement production
@@ -65,7 +87,8 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
    tinkering once the build path is known. Start by calling ImageGen for one
    excellent character master and one polished background before expanding the
    story. Do not let an asset-builder script invent the production artwork.
-3. Normalize authored dialogue with `scripts/wscvn_text_layout.py` and prove
+3. Develop or revise narrative source through `$forge-light-novels`, then
+   normalize adapted dialogue with `scripts/wscvn_text_layout.py` and prove
    every block between `{pause}` controls fits the runtime's actual 26-column
    by 4-line textbox without losing or joining words. Never plan against the
    32-tile map width. Each pause block must also be 100 characters or fewer;
@@ -73,6 +96,8 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
    A finished short game is not a ten-node pitch:
    target at least 25 scene beats and about 1,800-3,000 words on every complete
    ending route, or document a deliberate equivalent 15-25 minute pacing plan.
+   Every added beat must still cause a turn, consequence, or changed
+   relationship state under the novel framework.
 4. Use flags, choice `flagOps`, branch nodes, and conditional choices for
    small branching stories. Keep node IDs stable and descriptive.
 5. Generate or edit production source art with ImageGen first, save the
@@ -123,6 +148,11 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
   engine dylib bundled with the installed app, not a separately built engine,
   and record the app version/build plus dylib build ID and hash.
 - Drive SwanSong through `scripts/playtest_wscvn_swansong.py --route all`.
+- Let the runner preflight the installed engine and negotiate its public ABI;
+  require the selected ABI, attempted versions, app version, dylib hash, backend,
+  and build ID in the report. A hard-coded ABI mismatch is a harness failure,
+  not a game failure. Keep the bounded negotiation self-test current whenever
+  SwanSong bumps its ABI.
   Never substitute two hard-coded choice indexes for graph coverage. Require
   every discovered compiled route to reach its end, every requested confirm to
   be accepted, and expected node routes to match runtime-observed node routes.

@@ -227,6 +227,21 @@ def tamper_skill_mirror_with_manifest(entries: dict[str, bytes]) -> dict[str, by
     return mutated
 
 
+def tamper_novel_skill_with_manifest(entries: dict[str, bytes]) -> dict[str, bytes]:
+    mutated = dict(entries)
+    member = "skill/forge-light-novels/references/quality-standard.md"
+    text = mutated[member].decode("utf-8") + "\nTampered package-only novel standard.\n"
+    mutated[member] = text.encode("utf-8")
+    manifest = json.loads(mutated["manifest.json"].decode("utf-8"))
+    for entry in manifest["files"]:
+        if entry.get("path") == member:
+            entry["bytes"] = len(mutated[member])
+            entry["sha256"] = hashlib.sha256(mutated[member]).hexdigest()
+            break
+    mutated["manifest.json"] = (json.dumps(manifest, indent=2) + "\n").encode("utf-8")
+    return mutated
+
+
 def tamper_readme_with_manifest(entries: dict[str, bytes]) -> dict[str, bytes]:
     mutated = dict(entries)
     member = "docs/README.md"
@@ -587,6 +602,10 @@ def main() -> int:
         tampered_skill_mirror_zip = tmpdir / "tampered-skill-mirror.zip"
         write_zip(tampered_skill_mirror_zip, tamper_skill_mirror_with_manifest(entries))
         cases.append(run_case(verifier, "tampered-skill-mirror", tampered_skill_mirror_zip, False))
+
+        tampered_novel_skill_zip = tmpdir / "tampered-novel-skill.zip"
+        write_zip(tampered_novel_skill_zip, tamper_novel_skill_with_manifest(entries))
+        cases.append(run_case(verifier, "tampered-novel-skill", tampered_novel_skill_zip, False))
 
         tampered_readme_zip = tmpdir / "tampered-readme-current-workspace.zip"
         write_zip(tampered_readme_zip, tamper_readme_with_manifest(entries))

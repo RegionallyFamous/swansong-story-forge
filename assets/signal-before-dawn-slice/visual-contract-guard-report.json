@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-17T03:29:38.927373+00:00",
+  "generated_at_utc": "2026-07-18T01:03:15.988275+00:00",
   "errors": [],
   "cases": [
     {
@@ -19,7 +19,7 @@
       "passed": true,
       "expected_text": "",
       "returncode": 0,
-      "output_tail": "Visual contract report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-visual-contract-zhrprin0/valid-fixture/assets/visual-contract-report.json\nVisual contract passed"
+      "output_tail": "Visual contract report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-visual-contract-8kbvykin/valid-fixture/assets/visual-contract-report.json\nVisual contract passed"
     },
     {
       "name": "missing-expression-mood",
@@ -28,7 +28,7 @@
       "passed": true,
       "expected_text": "missing expression moods",
       "returncode": 1,
-      "output_tail": "Visual contract report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-visual-contract-zhrprin0/missing-expression-mood/assets/visual-contract-report.json\nErrors: 1\n  [x] mira: missing expression moods in scenes: smile"
+      "output_tail": "Visual contract report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-visual-contract-8kbvykin/missing-expression-mood/assets/visual-contract-report.json\nErrors: 1\n  [x] mira: missing expression moods in scenes: smile"
     },
     {
       "name": "centered-staging",
@@ -37,7 +37,7 @@
       "passed": true,
       "expected_text": "centered character staging",
       "returncode": 1,
-      "output_tail": "Visual contract report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-visual-contract-zhrprin0/centered-staging/assets/visual-contract-report.json\nErrors: 2\n  [x] scene_1_mira_worried: centered character staging is not allowed by visual contract\n  [x] scene_1_mira_worried: charPos is 'center', expected one of ['left', 'right']"
+      "output_tail": "Visual contract report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-visual-contract-8kbvykin/centered-staging/assets/visual-contract-report.json\nErrors: 2\n  [x] scene_1_mira_worried: centered character staging is not allowed by visual contract\n  [x] scene_1_mira_worried: charPos is 'center', expected one of ['left', 'right']"
     },
     {
       "name": "one-sided-staging",
@@ -46,7 +46,7 @@
       "passed": true,
       "expected_text": "side staging",
       "returncode": 1,
-      "output_tail": "Visual contract report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-visual-contract-zhrprin0/one-sided-staging/assets/visual-contract-report.json\nErrors: 2\n  [x] left-side staging share is 0.0%, minimum 25%\n  [x] right-side staging run is 6 scenes, max 5: scene_1_mira_worried, scene_2_mira_resolved, scene_3_mira_smile, scene_4_lune_alert, scene_5_lune_resolved, scene_6_lune_warm"
+      "output_tail": "Visual contract report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-visual-contract-8kbvykin/one-sided-staging/assets/visual-contract-report.json\nErrors: 2\n  [x] left-side staging share is 0.0%, minimum 25%\n  [x] right-side staging run is 6 scenes, max 5: scene_1_mira_worried, scene_2_mira_resolved, scene_3_mira_smile, scene_4_lune_alert, scene_5_lune_resolved, scene_6_lune_warm"
     },
     {
       "name": "textbox-overflow",
@@ -55,7 +55,7 @@
       "passed": true,
       "expected_text": "dialogue wraps",
       "returncode": 1,
-      "output_tail": "Visual contract report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-visual-contract-zhrprin0/textbox-overflow/assets/visual-contract-report.json\nErrors: 1\n  [x] scene_1_mira_worried: dialogue wraps to 12 lines, max 3"
+      "output_tail": "Visual contract report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-visual-contract-8kbvykin/textbox-overflow/assets/visual-contract-report.json\nErrors: 1\n  [x] scene_1_mira_worried: dialogue wraps to 12 lines, max 3"
     },
     {
       "name": "stale-storyboard",
@@ -64,7 +64,7 @@
       "passed": true,
       "expected_text": "older than the project JSON",
       "returncode": 1,
-      "output_tail": "Visual contract report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-visual-contract-zhrprin0/stale-storyboard/assets/visual-contract-report.json\nErrors: 1\n  [x] storyboard_sheet.png is older than the project JSON"
+      "output_tail": "Visual contract report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-visual-contract-8kbvykin/stale-storyboard/assets/visual-contract-report.json\nErrors: 1\n  [x] storyboard_sheet.png is older than the project JSON"
     },
     {
       "name": "base-neutral-portrait",
@@ -73,7 +73,7 @@
       "passed": true,
       "expected_text": "uses base neutral portrait",
       "returncode": 1,
-      "output_tail": "Visual contract report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-visual-contract-zhrprin0/base-neutral-portrait/assets/visual-contract-report.json\nErrors: 1\n  [x] scene_7_mira: uses base neutral portrait instead of an expression variant"
+      "output_tail": "Visual contract report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-visual-contract-8kbvykin/base-neutral-portrait/assets/visual-contract-report.json\nErrors: 1\n  [x] scene_7_mira: uses base neutral portrait instead of an expression variant"
     },
     {
       "name": "busy-sprite-lane",
@@ -91,7 +91,7 @@
       "passed": true,
       "expected_text": "sprite/background contrast is too low",
       "returncode": 1,
-      "output_tail": "Visual contract report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-visual-contract-zhrprin0/low-contrast-sprite/assets/visual-contract-report.json\nErrors: 3\n  [x] lane matrix bg_deck_night/char_mira_worried_neutral/left: sprite/background contrast is too low (8.0, min 50.0)\n  [x] lane matrix bg_deck_night/char_mira_worried_neutral/right: sprite/background contrast is too low (8.0, min 50.0)\n  [x] scene_1_mira_worried: sprite/background contrast is too low (8.0, min 50.0)"
+      "output_tail": "Visual contract report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-visual-contract-8kbvykin/low-contrast-sprite/assets/visual-contract-report.json\nErrors: 3\n  [x] lane matrix bg_deck_night/char_mira_worried_neutral/left: sprite/background contrast is too low (8.0, min 50.0)\n  [x] lane matrix bg_deck_night/char_mira_worried_neutral/right: sprite/background contrast is too low (8.0, min 50.0)\n  [x] scene_1_mira_worried: sprite/background contrast is too low (8.0, min 50.0)"
     },
     {
       "name": "flat-expression-sprites",
@@ -100,7 +100,7 @@
       "passed": true,
       "expected_text": "face acting delta",
       "returncode": 1,
-      "output_tail": "Visual contract report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-visual-contract-zhrprin0/flat-expression-sprites/assets/visual-contract-report.json\nErrors: 12\n  [x] lune_alert: face acting delta from base is 0, minimum 50\n  [x] lune_resolved: face acting delta from base is 0, minimum 50\n  [x] lune_warm: face acting delta from base is 0, minimum 50\n  [x] lune_alert_to_resolved: face acting delta is 0, minimum 28\n  [x] lune_alert_to_warm: face acting delta is 0, minimum 28\n  [x] lune_resolved_to_warm: face acting delta is 0, minimum 28\n  [x] mira_resolved: face acting delta from base is 0, minimum 50\n  [x] mira_smile: face acting delta from base is 0, minimum 50\n  [x] mira_worried: face acting delta from base is 0, minimum 50\n  [x] mira_resolved_to_smile: face acting delta is 0, minimum 28\n  [x] mira_resolved_to_worried: face acting delta is 0, minimum 28\n  [x] mira_smile_to_worried: face acting delta is 0, minimum 28"
+      "output_tail": "Visual contract report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-visual-contract-8kbvykin/flat-expression-sprites/assets/visual-contract-report.json\nErrors: 12\n  [x] lune_alert: face acting delta from base is 0, minimum 50\n  [x] lune_resolved: face acting delta from base is 0, minimum 50\n  [x] lune_warm: face acting delta from base is 0, minimum 50\n  [x] lune_alert_to_resolved: face acting delta is 0, minimum 28\n  [x] lune_alert_to_warm: face acting delta is 0, minimum 28\n  [x] lune_resolved_to_warm: face acting delta is 0, minimum 28\n  [x] mira_resolved: face acting delta from base is 0, minimum 50\n  [x] mira_smile: face acting delta from base is 0, minimum 50\n  [x] mira_worried: face acting delta from base is 0, minimum 50\n  [x] mira_resolved_to_smile: face acting delta is 0, minimum 28\n  [x] mira_resolved_to_worried: face acting delta is 0, minimum 28\n  [x] mira_smile_to_worried: face acting delta is 0, minimum 28"
     },
     {
       "name": "long-choice-label",
@@ -109,7 +109,7 @@
       "passed": true,
       "expected_text": "choice label",
       "returncode": 1,
-      "output_tail": "Visual contract report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-visual-contract-zhrprin0/long-choice-label/assets/visual-contract-report.json\nErrors: 1\n  [x] choice_long_label: choice label 'Follow the impossibly elaborate signal' is 38 chars, max 22"
+      "output_tail": "Visual contract report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-visual-contract-8kbvykin/long-choice-label/assets/visual-contract-report.json\nErrors: 1\n  [x] choice_long_label: choice label 'Follow the impossibly elaborate signal' is 38 chars, max 22"
     }
   ]
 }

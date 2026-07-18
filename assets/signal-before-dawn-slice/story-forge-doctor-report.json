@@ -1,13 +1,15 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-17T03:30:56.621766+00:00",
+  "generated_at_utc": "2026-07-18T01:00:35.406715+00:00",
   "errors": [],
-  "warnings": [],
+  "warnings": [
+    "Signal doctor skipped"
+  ],
   "facts": {
-    "generated_at_utc": "2026-07-17T03:28:56.251572+00:00",
+    "generated_at_utc": "2026-07-18T01:00:01.686268+00:00",
     "deep": false,
     "build_games": false,
-    "skip_signal": false,
+    "skip_signal": true,
     "skip_games": false,
     "tools": {
       "wonderful_toolchain": "/opt/wonderful",
@@ -21,14 +23,6 @@
         "returncode": 0,
         "output": "target-wswan 0.1.0-3"
       }
-    },
-    "signal_doctor_report": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/doctor-report.json",
-      "exists": true,
-      "ok": true,
-      "errors": 0,
-      "warnings": 0,
-      "generated_at_utc": null
     },
     "games": {
       "count": 19,
@@ -2112,7 +2106,7 @@
       "ok": true,
       "errors": 0,
       "warnings": 0,
-      "generated_at_utc": "2026-07-17T03:30:54.473960+00:00"
+      "generated_at_utc": "2026-07-18T01:00:33.225268+00:00"
     },
     "forge_status_report": {
       "path": "/private/tmp/story-forge-doctor-status-report.json",
@@ -2120,15 +2114,15 @@
       "ok": true,
       "errors": 0,
       "warnings": 0,
-      "generated_at_utc": "2026-07-17T03:30:56.604844+00:00"
+      "generated_at_utc": "2026-07-18T01:00:35.387000+00:00"
     },
     "forge_status_index": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/CURRENT_RELEASES.md",
       "exists": true,
       "bytes": 18531,
-      "sha256": "031dfc2f035cce68d2544277c6871c82faf7de4def00cbc20e74639db6529ba0",
-      "expected_status_fingerprint": "6addd12afa70a33f77d9c2ccfeb485c2f78c3afde2acbd400876db59d8e199ed",
-      "index_status_fingerprint": "6addd12afa70a33f77d9c2ccfeb485c2f78c3afde2acbd400876db59d8e199ed",
+      "sha256": "bf39853fbc87016dbcad7acdb4827ff7e45a9ca8a98a4e55920f4f037c8cff36",
+      "expected_status_fingerprint": "95511ef8280096417468abf2073ce0efda374d2bd0f6ca5bda10b2a8f1d1859f",
+      "index_status_fingerprint": "95511ef8280096417468abf2073ce0efda374d2bd0f6ca5bda10b2a8f1d1859f",
       "fingerprint_matches": true
     }
   },
@@ -2141,6 +2135,15 @@
       ],
       "returncode": 0,
       "output_tail": "Source tree report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/source-tree-report.json\nSource tree check passed"
+    },
+    "light_novel_framework_guard": {
+      "name": "light_novel_framework_guard",
+      "cmd": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_light_novel_framework.py"
+      ],
+      "returncode": 0,
+      "output_tail": "Light novel framework self-test passed"
     },
     "sprite_family_guard": {
       "name": "sprite_family_guard",
@@ -2176,7 +2179,7 @@
         "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_rom_smoke.py"
       ],
       "returncode": 0,
-      "output_tail": "[x] Mednafen not found: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-8bb6ldwv/fake-mednafen\n[x] ROM not found: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-8bb6ldwv/missing.wsc\nEmulator smoke report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-8bb6ldwv/missing-rom-report.json\nEmulator smoke report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-8bb6ldwv/explicit-scope.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x1234\nVisual verification not performed; no emulator screenshot proof was bound\nEmulator smoke report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-8bb6ldwv/screenshot-proof.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x1234\nEmulator screenshot proof bound; visual content was not reviewed by this smoke helper\nROM smoke guard report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/rom-smoke-guard-report.json\nROM smoke guard self-tests passed"
+      "output_tail": "[x] Mednafen not found: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-hwib70gc/fake-mednafen\n[x] ROM not found: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-hwib70gc/missing.wsc\nEmulator smoke report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-hwib70gc/missing-rom-report.json\nEmulator smoke report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-hwib70gc/explicit-scope.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x1234\nVisual verification not performed; no emulator screenshot proof was bound\nEmulator smoke report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-rom-smoke-hwib70gc/screenshot-proof.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x1234\nEmulator screenshot proof bound; visual content was not reviewed by this smoke helper\nROM smoke guard report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/rom-smoke-guard-report.json\nROM smoke guard self-tests passed"
     },
     "game_builder_guard": {
       "name": "game_builder_guard",
@@ -2185,7 +2188,7 @@
         "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_game_builder.py"
       ],
       "returncode": 0,
-      "output_tail": "Game build report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-qim3fxb6/lab/games/fresh-game/reports/build-report.json\nGame build passed: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-qim3fxb6/lab/games/fresh-game/runtime-local/fresh-game.wsc\n[i] No asset builder found for font-game; using existing project JSON.\nGame build report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-qim3fxb6/font-lab/games/font-game/reports/build-report.json\nGame build passed: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-qim3fxb6/font-lab/games/font-game/runtime-local/font-game.wsc\nGame build report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-qim3fxb6/graphics-lab/games/graphics-game/reports/build-report.json\n[x] strict graphics contract failed\nGame builder guard report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/game-builder-guard-report.json\nGame builder guard self-tests passed"
+      "output_tail": "Game build report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/lab/games/fresh-game/reports/build-report.json\nGame build passed: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/lab/games/fresh-game/runtime-local/fresh-game.wsc\n[i] No asset builder found for font-game; using existing project JSON.\nGame build report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/font-lab/games/font-game/reports/build-report.json\nGame build passed: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/font-lab/games/font-game/runtime-local/font-game.wsc\nGame build report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/graphics-lab/games/graphics-game/reports/build-report.json\n[x] strict graphics contract failed\nGame builder guard report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/game-builder-guard-report.json\nGame builder guard self-tests passed"
     },
     "game_readiness_guard": {
       "name": "game_readiness_guard",
@@ -2212,7 +2215,7 @@
         "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_game_ship.py"
       ],
       "returncode": 0,
-      "output_tail": "Game ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-dq_f6c5o/happy/games/sample-game/reports/ship-report.json\nGame ship passed: sample-game\nRelease zip: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-dq_f6c5o/happy/games/sample-game/releases/20260710T000000Z-abc123.zip\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-dq_f6c5o/fail-fast/games/sample-game/reports/ship-fail-report.json\n[x] Game ship command failed: swansong-playthrough\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-dq_f6c5o/zip-mismatch/games/sample-game/reports/ship-mismatch-report.json\n[x] release verify zip sha256 does not match actual zip\n[x] release verify zip sha256 does not match release report\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-dq_f6c5o/missing-zip/games/sample-game/reports/ship-missing-zip-report.json\n[x] release zip is missing: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-dq_f6c5o/missing-zip/games/sample-game/releases/20260710T000000Z-abc123.zip\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-dq_f6c5o/stale-zip/games/sample-game/reports/ship-stale-zip-report.json\n[x] release report zip sha256 does not match actual zip\n[x] release verify zip sha256 does not match actual zip\nGame ship guard report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/game-ship-guard-report.json\nGame ship guard self-tests passed"
+      "output_tail": "Game ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-3b09rylf/happy/games/sample-game/reports/ship-report.json\nGame ship passed: sample-game\nRelease zip: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-3b09rylf/happy/games/sample-game/releases/20260710T000000Z-abc123.zip\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-3b09rylf/fail-fast/games/sample-game/reports/ship-fail-report.json\n[x] Game ship command failed: swansong-playthrough\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-3b09rylf/zip-mismatch/games/sample-game/reports/ship-mismatch-report.json\n[x] release verify zip sha256 does not match actual zip\n[x] release verify zip sha256 does not match release report\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-3b09rylf/missing-zip/games/sample-game/reports/ship-missing-zip-report.json\n[x] release zip is missing: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-3b09rylf/missing-zip/games/sample-game/releases/20260710T000000Z-abc123.zip\nGame ship report: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-3b09rylf/stale-zip/games/sample-game/reports/ship-stale-zip-report.json\n[x] release report zip sha256 does not match actual zip\n[x] release verify zip sha256 does not match actual zip\nGame ship guard report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/game-ship-guard-report.json\nGame ship guard self-tests passed"
     },
     "game_audit_guard": {
       "name": "game_audit_guard",
@@ -2260,20 +2263,22 @@
       "returncode": 0,
       "output_tail": "Skill mirror report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/skill-mirror-report.json\nSkill mirror check passed"
     },
-    "signal_doctor": {
-      "name": "signal-doctor",
+    "light_novel_skill_mirror_live": {
+      "name": "light-novel-skill-mirror-live",
       "cmd": [
         "/opt/homebrew/opt/python@3.14/bin/python3.14",
-        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/doctor_signal_before_dawn_slice.py"
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_forge_light_novels_skill.py",
+        "--require-installed-match"
       ],
       "returncode": 0,
-      "output_tail": "Doctor report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/doctor-report.json\nDoctor passed"
+      "output_tail": "Forge light novels skill check passed"
     },
     "release_inventory": {
       "name": "release-inventory",
       "cmd": [
         "/opt/homebrew/opt/python@3.14/bin/python3.14",
-        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/audit_wscvn_releases.py"
+        "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/audit_wscvn_releases.py",
+        "--allow-pending-signal-ship"
       ],
       "returncode": 0,
       "output_tail": "Release inventory report: /Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/release-inventory-report.json\nRelease inventory passed"
@@ -2286,7 +2291,8 @@
         "--report",
         "/private/tmp/story-forge-doctor-status-report.json",
         "--index",
-        "/Users/nick/Documents/GitHub/swansong-story-forge/CURRENT_RELEASES.md"
+        "/Users/nick/Documents/GitHub/swansong-story-forge/CURRENT_RELEASES.md",
+        "--allow-pending-signal-ship"
       ],
       "returncode": 0,
       "output_tail": "onderSwan) checksum 0xf5dd\none-sock-offensive: 44 nodes, 4 bg, 3 char frames, 2 endings\n  visuals: 6 source sheets, 1 sprite families, talk/blink min 1.703/2.297\n  contact: /Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/releases/20260717T024742Z-a68bea40dd86.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0xc957\noperation-potluck: 44 nodes, 5 bg, 3 char frames, 2 endings\n  visuals: 7 source sheets, 1 sprite families, talk/blink min 2.623/4.456\n  contact: /Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/releases/20260717T024741Z-ae63225eee61.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0xe288\npocket-harbor: 63 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 13.138/8.584\n  contact: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260717T025416Z-72da8a67dbcc.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x3e01\nsoft-click-sunday: 74 nodes, 3 bg, 6 char frames, 4 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 9.215/9.715\n  contact: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260717T025205Z-601cc1fcb52a.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0xf81e\nswan-case-club: 52 nodes, 3 bg, 6 char frames, 3 endings\n  visuals: 2 source sheets, 2 sprite families, talk/blink min 9.244/8.616\n  contact: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260717T025006Z-24cdd3a45bf8.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0xe4bd\nswanlight-ledger: 46 nodes, 13 bg, 12 char frames, 3 endings\n  visuals: 27 source sheets, 4 sprite families, talk/blink min 1.978/5.945\n  contact: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260717T025211Z-a5cbcbec2776.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0xfd79\nthree-coats-of-white: 44 nodes, 4 bg, 3 char frames, 2 endings\n  visuals: 6 source sheets, 1 sprite families, talk/blink min 2.003/1.277\n  contact: /Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/releases/20260717T025304Z-1e3458509d8b.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0x1630\nvirtue-at-the-coat-check: 44 nodes, 4 bg, 3 char frames, 2 endings\n  visuals: 6 source sheets, 1 sprite families, talk/blink min 1.757/0.348\n  contact: /Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/releases/20260717T025313Z-45fc81172a06.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0xf427\nzgok-wraps-a-present: 44 nodes, 4 bg, 3 char frames, 2 endings\n  visuals: 6 source sheets, 1 sprite families, talk/blink min 1.824/3.034\n  contact: /Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/assets/contact_sheet.png\n  scene preview: /Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/assets/scene_preview_sheet.png\n  storyboard: /Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/assets/storyboard_sheet.png\n  zip: /Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/releases/20260717T025400Z-a893ca3e352a.zip\n  ship: ok\n  smoke: wswan(WonderSwan) checksum 0xfc4d"

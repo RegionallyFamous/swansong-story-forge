@@ -44,7 +44,8 @@ SD_EVERYDAY_SLUGS = (
     "four-part-errand-run",
 )
 
-SWAN_ENGINE_ABI_VERSION = 5
+SWAN_ENGINE_ABI_VERSION = 7
+SWAN_ENGINE_ABI_PROBE_MAX = 64
 SWAN_MODEL_WONDERSWAN_COLOR = 2
 SWAN_RTC_MODE_DETERMINISTIC = 1
 SWAN_MEMORY_INTERNAL_RAM = 1
@@ -224,6 +225,29 @@ class AudioBatch(ctypes.Structure):
     ]
 
 
+def engine_abi_candidates(override: str | None = None) -> list[int]:
+    if override is not None:
+        try:
+            value = int(override)
+        except ValueError as exc:
+            raise ValueError("SWANSONG_ENGINE_ABI must be an integer") from exc
+        if not 1 <= value <= SWAN_ENGINE_ABI_PROBE_MAX:
+            raise ValueError(
+                f"SWANSONG_ENGINE_ABI must be between 1 and {SWAN_ENGINE_ABI_PROBE_MAX}"
+            )
+        return [value]
+
+    candidates = [SWAN_ENGINE_ABI_VERSION]
+    for distance in range(1, SWAN_ENGINE_ABI_PROBE_MAX):
+        newer = SWAN_ENGINE_ABI_VERSION + distance
+        older = SWAN_ENGINE_ABI_VERSION - distance
+        if newer <= SWAN_ENGINE_ABI_PROBE_MAX:
+            candidates.append(newer)
+        if older >= 1:
+            candidates.append(older)
+    return candidates
+
+
 @dataclass(frozen=True)
 class Mailbox:
     offset: int
@@ -399,18 +423,35 @@ class SwanSongEngine:
         self.rom_path = rom_path.resolve()
         self.lib = ctypes.CDLL(str(self.dylib_path))
         self._bind()
-        config = EngineConfig(
-            ctypes.sizeof(EngineConfig),
-            SWAN_ENGINE_ABI_VERSION,
-            SWAN_MODEL_WONDERSWAN_COLOR,
-            48_000,
-            SWAN_RTC_MODE_DETERMINISTIC,
-            0,
-            1,
-        )
-        self.handle = self.lib.swan_engine_create(ctypes.byref(config))
+        self.abi_probe_attempts: list[int] = []
+        self.handle = None
+        for abi_version in engine_abi_candidates(os.environ.get("SWANSONG_ENGINE_ABI")):
+            self.abi_probe_attempts.append(abi_version)
+            config = EngineConfig(
+                ctypes.sizeof(EngineConfig),
+                abi_version,
+                SWAN_MODEL_WONDERSWAN_COLOR,
+                48_000,
+                SWAN_RTC_MODE_DETERMINISTIC,
+                0,
+                1,
+            )
+            self.handle = self.lib.swan_engine_create(ctypes.byref(config))
+            if self.handle:
+                break
         if not self.handle:
-            raise RuntimeError("SwanSong could not create an engine session")
+            attempts = ", ".join(str(value) for value in self.abi_probe_attempts)
+            raise RuntimeError(
+                "SwanSong could not create an engine session; "
+                f"tried ABI versions {attempts}. "
+                "Set SWANSONG_ENGINE_ABI for an exact override or update Story Forge's ABI structs."
+            )
+        self.abi_version = int(self.lib.swan_engine_abi_version(self.handle))
+        if self.abi_version not in self.abi_probe_attempts:
+            self.close()
+            raise RuntimeError(
+                f"SwanSong created an engine with unexpected ABI {self.abi_version}"
+            )
         self._staged_buffers: list[Any] = []
         for kind, payload in (staged_persistence or {}).items():
             buffer = ctypes.create_string_buffer(payload)
@@ -449,6 +490,8 @@ class SwanSongEngine:
         self.lib.swan_engine_create.argtypes = [ctypes.POINTER(EngineConfig)]
         self.lib.swan_engine_create.restype = ctypes.c_void_p
         self.lib.swan_engine_destroy.argtypes = [ctypes.c_void_p]
+        self.lib.swan_engine_abi_version.argtypes = [ctypes.c_void_p]
+        self.lib.swan_engine_abi_version.restype = ctypes.c_uint32
         self.lib.swan_engine_load_rom.argtypes = [
             ctypes.c_void_p,
             ctypes.c_void_p,
@@ -1186,6 +1229,8 @@ def run_route(
             "engine": {
                 "backend": engine.backend,
                 "build_id": engine.build_id,
+                "abi_version": engine.abi_version,
+                "abi_probe_attempts": engine.abi_probe_attempts,
                 "internal_ram_bytes": engine.memory_size,
             },
             "rom": {
@@ -1471,6 +1516,17 @@ def playtest_project(
     project = json.loads(project_path.read_text(encoding="utf-8"))
     plans, planning_errors = enumerate_route_plans(project)
     selected = select_plans(plans, route)
+    preflight_engine = SwanSongEngine(dylib, rom_path)
+    try:
+        engine_preflight = {
+            "backend": preflight_engine.backend,
+            "build_id": preflight_engine.build_id,
+            "abi_version": preflight_engine.abi_version,
+            "abi_probe_attempts": preflight_engine.abi_probe_attempts,
+            "internal_ram_bytes": preflight_engine.memory_size,
+        }
+    finally:
+        preflight_engine.close()
     stale_evidence_quarantined: list[str] = []
     stale_evidence_quarantine_root: Path | None = None
     if route == "all" and len(selected) == len(plans):
@@ -1554,6 +1610,7 @@ def playtest_project(
             "dylib": str(dylib.resolve()),
             "dylib_bytes": dylib.stat().st_size,
             "dylib_sha256": sha256(dylib),
+            **engine_preflight,
         },
         "routes": route_reports,
         "route_acceleration": route_acceleration,
@@ -1605,6 +1662,11 @@ def print_report_summary(name: str, report: dict[str, Any]) -> None:
 
 
 def self_test() -> None:
+    candidates = engine_abi_candidates()
+    assert candidates[:5] == [7, 8, 6, 9, 5]
+    assert len(candidates) == SWAN_ENGINE_ABI_PROBE_MAX
+    assert len(set(candidates)) == len(candidates)
+    assert engine_abi_candidates("8") == [8]
     payload_v1 = MAILBOX_V1_FORMAT.pack(
         MAILBOX_MAGIC, 1, 4, 2, 0, 7, 123, 0x0400, 0x0400, 2, 1, 2, 0, 9, 8
     )
@@ -1669,6 +1731,46 @@ def self_test() -> None:
     ]
 
 
+def write_harness_failure_report(
+    *,
+    name: str,
+    project_path: Path,
+    report_path: Path,
+    dylib: Path,
+    error: Exception,
+) -> None:
+    project_fact: dict[str, Any] = {"path": str(project_path.expanduser().resolve())}
+    if project_path.is_file():
+        project_fact.update(
+            {
+                "bytes": project_path.stat().st_size,
+                "sha256": sha256(project_path),
+            }
+        )
+    engine_fact: dict[str, Any] = {"dylib": str(dylib.expanduser().resolve())}
+    if dylib.is_file():
+        engine_fact.update(
+            {
+                "dylib_bytes": dylib.stat().st_size,
+                "dylib_sha256": sha256(dylib),
+            }
+        )
+    payload = {
+        "schema": "wscvn-swansong-playthrough-v2",
+        "ok": False,
+        "slug": name,
+        "project": project_fact,
+        "route_coverage": {"discovered": None, "tested": 0, "complete": False, "plans": []},
+        "swansong_app": app_version(app_for_dylib(dylib)),
+        "swansong_engine": engine_fact,
+        "routes": [],
+        "errors": [f"harness: {error}"],
+        "hardware_test": "pending",
+    }
+    report_path.parent.mkdir(parents=True, exist_ok=True)
+    report_path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+
+
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="Play every compiled WSC VN route through SwanSong and bind progression evidence."
@@ -1729,6 +1831,13 @@ def main() -> int:
                 stall_frames=args.stall_frames,
             )
         except (OSError, RuntimeError, ValueError) as error:
+            write_harness_failure_report(
+                name=name,
+                project_path=args.project,
+                report_path=args.report,
+                dylib=args.dylib,
+                error=error,
+            )
             print(f"{name}: FAILED ({error})")
             return 1
         print_report_summary(name, report)
@@ -1747,6 +1856,14 @@ def main() -> int:
                 stall_frames=args.stall_frames,
             )
         except (OSError, RuntimeError, ValueError) as error:
+            game_root = ROOT / "games" / slug
+            write_harness_failure_report(
+                name=slug,
+                project_path=game_root / "projects" / f"{slug}.wscvn.json",
+                report_path=game_root / "reports" / "swansong-playthrough-report.json",
+                dylib=args.dylib,
+                error=error,
+            )
             print(f"{slug}: FAILED ({error})")
             all_ok = False
             continue

@@ -24,6 +24,7 @@ FORGE_STATUS_INDEX = ROOT / "CURRENT_RELEASES.md"
 
 CORE_GUARDS = [
     ("source_tree", "check_signal_before_dawn_tree.py"),
+    ("light_novel_framework_guard", "selftest_light_novel_framework.py"),
     ("sprite_family_guard", "selftest_wscvn_sprite_family.py"),
     ("transition_continuity_guard", "selftest_wscvn_transition_continuity.py"),
     ("swansong_stale_evidence_guard", "selftest_wscvn_swansong_stale_evidence.py"),
@@ -514,6 +515,20 @@ def main() -> int:
     commands["skill_mirror_live"] = result
     if result["returncode"] != 0:
         errors.append("Installed build-wonderswan-vn skill does not match the workspace mirror")
+
+    result = run_command(
+        "light-novel-skill-mirror-live",
+        [
+            sys.executable,
+            str(ROOT / "scripts" / "check_forge_light_novels_skill.py"),
+            "--require-installed-match",
+        ],
+        env=env,
+        timeout=90,
+    )
+    commands["light_novel_skill_mirror_live"] = result
+    if result["returncode"] != 0:
+        errors.append("Installed forge-light-novels skill does not match the workspace mirror")
 
     if args.skip_signal:
         warnings.append("Signal doctor skipped")

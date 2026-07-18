@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-17T03:31:27.241313+00:00",
+  "generated_at_utc": "2026-07-18T01:03:01.847673+00:00",
   "errors": [],
   "cases": [
     {
@@ -8,7 +8,7 @@
       "passed": true,
       "errors": [],
       "facts": {
-        "command_count": 39,
+        "command_count": 41,
         "duplicate_names": []
       }
     },
@@ -27,8 +27,8 @@
       "facts": {
         "missing_source_tree_scripts": [],
         "extra_ship_scripts": [],
-        "source_tree_script_count": 62,
-        "ship_script_count": 62
+        "source_tree_script_count": 73,
+        "ship_script_count": 73
       }
     },
     {
@@ -60,19 +60,19 @@
           "git-diff-check"
         ],
         "positions": {
-          "signal-ship-gate-guard": 26,
-          "doctor-prepackage": 27,
-          "source-tree-check": 28,
-          "source-tree-guard": 29,
-          "package": 30,
-          "verify-release": 31,
-          "guard-selftest": 32,
-          "doctor-release": 33,
-          "story-forge-doctor": 34,
-          "release-inventory": 35,
-          "forge-status": 36,
-          "py-syntax": 37,
-          "git-diff-check": 38
+          "signal-ship-gate-guard": 28,
+          "doctor-prepackage": 29,
+          "source-tree-check": 30,
+          "source-tree-guard": 31,
+          "package": 32,
+          "verify-release": 33,
+          "guard-selftest": 34,
+          "doctor-release": 35,
+          "story-forge-doctor": 36,
+          "release-inventory": 37,
+          "forge-status": 38,
+          "py-syntax": 39,
+          "git-diff-check": 40
         }
       }
     },
@@ -93,15 +93,15 @@
           "package"
         ],
         "positions": {
-          "repro": 4,
-          "soundtrack-preview": 5,
-          "audio-proof-bind": 6,
-          "native-scene-review": 7,
-          "pending-hardware-bind": 8,
-          "swansong-playthrough": 9,
-          "mesen-visual-playthrough": 10,
-          "doctor-prepackage": 27,
-          "package": 30
+          "repro": 6,
+          "soundtrack-preview": 7,
+          "audio-proof-bind": 8,
+          "native-scene-review": 9,
+          "pending-hardware-bind": 10,
+          "swansong-playthrough": 11,
+          "mesen-visual-playthrough": 12,
+          "doctor-prepackage": 29,
+          "package": 32
         }
       }
     },
@@ -145,15 +145,15 @@
       "errors": [],
       "facts": {
         "zip_facts": {
-          "release_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-zufnl8s5/20260710T000000Z-signal.zip",
+          "release_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-zb78otrs/20260710T000000Z-signal.zip",
           "release_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc",
           "actual_zip": {
-            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-zufnl8s5/20260710T000000Z-signal.zip",
+            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-zb78otrs/20260710T000000Z-signal.zip",
             "exists": true,
             "bytes": 14,
             "sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
           },
-          "verified_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-zufnl8s5/20260710T000000Z-signal.zip",
+          "verified_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-zb78otrs/20260710T000000Z-signal.zip",
           "verified_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
         },
         "stale_errors": [
@@ -170,15 +170,15 @@
         "bridge_facts": {
           "runtime": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
           "build_mode": "full",
-          "release_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-a2ldjujx/20260710T000000Z-signal.zip",
+          "release_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-0dnpmyl4/20260710T000000Z-signal.zip",
           "release_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc",
           "actual_zip": {
-            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-a2ldjujx/20260710T000000Z-signal.zip",
+            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-0dnpmyl4/20260710T000000Z-signal.zip",
             "exists": true,
             "bytes": 14,
             "sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
           },
-          "verified_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-a2ldjujx/20260710T000000Z-signal.zip",
+          "verified_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-0dnpmyl4/20260710T000000Z-signal.zip",
           "verified_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
         }
       }
@@ -192,10 +192,15 @@
           "approve_wscvn_sprite_audition.py",
           "audit_signal_before_dawn_slice.py",
           "audit_wscvn_releases.py",
+          "audit_wscvn_story_prose.py",
           "audition_wscvn_sprite_sheet.py",
+          "build_novel_release.py",
+          "build_series_bible.py",
           "build_signal_before_dawn_slice.py",
           "build_wscvn_game.py",
           "check_build_wonderswan_vn_skill.py",
+          "check_forge_light_novels_skill.py",
+          "check_light_novel_project.py",
           "check_signal_before_dawn_tree.py",
           "check_wscvn_audio_proof.py",
           "check_wscvn_game_project.py",
@@ -204,8 +209,10 @@
           "check_wscvn_light_novel_readiness.py",
           "check_wscvn_text_contract.py",
           "check_wscvn_visual_contract.py",
+          "create_light_novel_project.py",
           "doctor_signal_before_dawn_slice.py",
           "doctor_story_forge.py",
+          "make_imagegen_illustration_briefs.py",
           "make_signal_before_dawn_native_review.py",
           "make_signal_before_dawn_release_art.py",
           "make_signal_before_dawn_slice.py",
@@ -216,9 +223,13 @@
           "playtest_wscvn_swansong.py",
           "refresh_signal_before_dawn_hardware_test.py",
           "render_wscvn_music_preview.py",
+          "report_chapter_momentum.py",
+          "report_character_voice.py",
+          "report_prose_polish.py",
           "repro_signal_before_dawn_slice.py",
           "review_signal_before_dawn_visuals.py",
           "selftest_build_wonderswan_vn_skill.py",
+          "selftest_light_novel_framework.py",
           "selftest_signal_before_dawn_audit_guards.py",
           "selftest_signal_before_dawn_guards.py",
           "selftest_signal_before_dawn_tree_guards.py",
@@ -260,7 +271,9 @@
     "command_names": [
       "pre-source-tree-check",
       "skill-mirror-check",
+      "light-novel-skill-mirror-check",
       "skill-mirror-guard",
+      "light-novel-framework-guard",
       "full-build",
       "repro",
       "soundtrack-preview",
@@ -298,6 +311,6 @@
       "py-syntax",
       "git-diff-check"
     ],
-    "command_count": 39
+    "command_count": 41
   }
 }

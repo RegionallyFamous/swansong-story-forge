@@ -1,14 +1,14 @@
 # Current WonderSwan VN Releases
 
-- Generated UTC: `2026-07-17T03:30:56.604844+00:00`
-- Status fingerprint: `6addd12afa70a33f77d9c2ccfeb485c2f78c3afde2acbd400876db59d8e199ed`
+- Generated UTC: `2026-07-18T01:00:35.387000+00:00`
+- Status fingerprint: `95511ef8280096417468abf2073ce0efda374d2bd0f6ca5bda10b2a8f1d1859f`
 - Overall status: `ok`
 - Games: `19`
 
 ## Signal Slice
 
-- Release zip: `releases/signal-before-dawn-slice/20260717T032543Z-8b18d4d20bb3.zip`
-- Zip SHA-256: `7a65b32a07faafb87d81d918db74bf162a34f4d95ef4a158c683127f35f91ff7`
+- Release zip: `releases/signal-before-dawn-slice/20260718T005730Z-2eb8786ad867.zip`
+- Zip SHA-256: `4e2675f56e9d667c519cd58a926b28c20121b6d502352f067630683339014bec`
 
 ## Games
 

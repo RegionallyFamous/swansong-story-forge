@@ -22,6 +22,7 @@ RELEASE_ART_ROOT = ASSET_ROOT / "release"
 VERIFY_REPORT = ASSET_ROOT / "release-verify-report.json"
 LATEST_RELEASE_REPORT = ASSET_ROOT / "release-report.json"
 SKILL_MIRROR = ROOT / "skills" / "build-wonderswan-vn"
+NOVEL_SKILL_MIRROR = ROOT / "skills" / "forge-light-novels"
 ARCHIVE_VERIFY_REPORT = Path("/private/tmp/wscvn-signal-archive-verify-report.json")
 ART_ASSET_SECTIONS = ("backgrounds", "characters", "sources")
 ENDING_ROUTES = ("signal", "together", "hatch", "reply", "sunrise")
@@ -34,6 +35,29 @@ PUBLIC_RELEASE_DOC_NAMES = {
 }
 ENDING_MEMBERS = {
     f"preview/emulator-ending-{route}.png" for route in ENDING_ROUTES
+}
+NOVEL_SKILL_FILES = {
+    "SKILL.md",
+    "agents/openai.yaml",
+    "references/quality-standard.md",
+    "references/project-format.md",
+    "references/editorial-passes.md",
+    "references/delight-and-genre.md",
+    "references/publication-and-illustration.md",
+    "assets/genre-profiles.json",
+    "assets/starter/novel.json",
+    "assets/starter/manuscript/chapter-01.md",
+    "assets/starter/editorial/reader-test.md",
+    "scripts/create_light_novel_project.py",
+    "scripts/check_light_novel_project.py",
+    "scripts/audit_wscvn_story_prose.py",
+    "scripts/novel_tools.py",
+    "scripts/report_character_voice.py",
+    "scripts/report_prose_polish.py",
+    "scripts/report_chapter_momentum.py",
+    "scripts/make_imagegen_illustration_briefs.py",
+    "scripts/build_series_bible.py",
+    "scripts/build_novel_release.py",
 }
 
 
@@ -99,6 +123,7 @@ REQUIRED_MEMBERS = {
     "skill/build-wonderswan-vn/references/audio-quality.md",
     "skill/build-wonderswan-vn/references/local-workflow.md",
     "skill/build-wonderswan-vn/references/visual-contract-template.json",
+    *(f"skill/forge-light-novels/{name}" for name in NOVEL_SKILL_FILES),
     "auditions/lune_base_approval.json",
     "auditions/lune_base_audition.json",
     "auditions/lune_base_audition.png",
@@ -752,6 +777,8 @@ def current_path_for_member(member: str) -> Path | None:
         return ROOT / "runtime-patches" / Path(*rest)
     if section == "skill" and len(rest) >= 2 and rest[0] == "build-wonderswan-vn":
         return SKILL_MIRROR / Path(*rest[1:])
+    if section == "skill" and len(rest) >= 2 and rest[0] == "forge-light-novels":
+        return NOVEL_SKILL_MIRROR / Path(*rest[1:])
     return None
 
 

@@ -19,6 +19,7 @@ REPORT = ASSET_ROOT / "ship-report.json"
 RUNTIME_LOCAL = ROOT / "runtime-local"
 
 SCRIPT_NAMES = [
+    "audit_wscvn_story_prose.py",
     "make_signal_before_dawn_slice.py",
     "make_signal_before_dawn_native_review.py",
     "make_signal_before_dawn_release_art.py",
@@ -32,6 +33,14 @@ SCRIPT_NAMES = [
     "check_wscvn_light_novel_readiness.py",
     "check_signal_before_dawn_tree.py",
     "check_build_wonderswan_vn_skill.py",
+    "check_forge_light_novels_skill.py",
+    "check_light_novel_project.py",
+    "report_character_voice.py",
+    "report_prose_polish.py",
+    "report_chapter_momentum.py",
+    "make_imagegen_illustration_briefs.py",
+    "build_series_bible.py",
+    "build_novel_release.py",
     "validate_signal_before_dawn_slice.py",
     "approve_wscvn_sprite_audition.py",
     "audition_wscvn_sprite_sheet.py",
@@ -54,8 +63,10 @@ SCRIPT_NAMES = [
     "review_signal_before_dawn_visuals.py",
     "render_wscvn_music_preview.py",
     "refresh_signal_before_dawn_hardware_test.py",
+    "create_light_novel_project.py",
     "verify_release_signal_before_dawn_slice.py",
     "selftest_signal_before_dawn_guards.py",
+    "selftest_light_novel_framework.py",
     "selftest_signal_before_dawn_audit_guards.py",
     "selftest_signal_before_dawn_tree_guards.py",
     "selftest_build_wonderswan_vn_skill.py",
@@ -277,7 +288,14 @@ def build_commands(env: dict[str, str], script_paths: list[str]) -> list[tuple[s
     return [
         ("pre-source-tree-check", [sys.executable, str(ROOT / "scripts" / "check_signal_before_dawn_tree.py")], env, 60),
         ("skill-mirror-check", [sys.executable, str(ROOT / "scripts" / "check_build_wonderswan_vn_skill.py")], env, 60),
+        (
+            "light-novel-skill-mirror-check",
+            [sys.executable, str(ROOT / "scripts" / "check_forge_light_novels_skill.py"), "--require-installed-match"],
+            env,
+            60,
+        ),
         ("skill-mirror-guard", [sys.executable, str(ROOT / "scripts" / "selftest_build_wonderswan_vn_skill.py")], env, 60),
+        ("light-novel-framework-guard", [sys.executable, str(ROOT / "scripts" / "selftest_light_novel_framework.py")], env, 60),
         ("full-build", [sys.executable, str(ROOT / "scripts" / "build_signal_before_dawn_slice.py")], env, 120),
         ("repro", [sys.executable, str(ROOT / "scripts" / "repro_signal_before_dawn_slice.py")], env, 240),
         (
@@ -429,6 +447,12 @@ def finalize_commands(env: dict[str, str]) -> list[tuple[str, list[str], dict[st
     return [
         ("source-tree-check", [sys.executable, str(ROOT / "scripts" / "check_signal_before_dawn_tree.py")], env, 60),
         ("skill-mirror-check", [sys.executable, str(ROOT / "scripts" / "check_build_wonderswan_vn_skill.py")], env, 60),
+        (
+            "light-novel-skill-mirror-check",
+            [sys.executable, str(ROOT / "scripts" / "check_forge_light_novels_skill.py"), "--require-installed-match"],
+            env,
+            60,
+        ),
         ("verify-release", [sys.executable, str(ROOT / "scripts" / "verify_release_signal_before_dawn_slice.py")], env, 60),
         (
             "release-inventory",

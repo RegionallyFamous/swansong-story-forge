@@ -18,6 +18,7 @@ ASSET_ROOT = ROOT / "assets" / "signal-before-dawn-slice"
 AUDIO_ROOT = ROOT / "audio" / "signal-before-dawn-slice"
 PROJECT = ROOT / "projects" / "signal-before-dawn-slice.wscvn.json"
 SKILL_MIRROR = ROOT / "skills" / "build-wonderswan-vn"
+NOVEL_SKILL_MIRROR = ROOT / "skills" / "forge-light-novels"
 PUBLIC_RELEASE_ROOT = ROOT / "release-materials" / "signal-before-dawn"
 RELEASE_ART_ROOT = ASSET_ROOT / "release"
 SPRITE_ART_DIRECTION = ROOT / "docs" / "sprite-art-direction.md"
@@ -112,6 +113,30 @@ SKILL_FILES = [
     "references/audio-quality.md",
     "references/local-workflow.md",
     "references/visual-contract-template.json",
+]
+
+NOVEL_SKILL_FILES = [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "references/quality-standard.md",
+    "references/project-format.md",
+    "references/editorial-passes.md",
+    "references/delight-and-genre.md",
+    "references/publication-and-illustration.md",
+    "assets/genre-profiles.json",
+    "assets/starter/novel.json",
+    "assets/starter/manuscript/chapter-01.md",
+    "assets/starter/editorial/reader-test.md",
+    "scripts/create_light_novel_project.py",
+    "scripts/check_light_novel_project.py",
+    "scripts/audit_wscvn_story_prose.py",
+    "scripts/novel_tools.py",
+    "scripts/report_character_voice.py",
+    "scripts/report_prose_polish.py",
+    "scripts/report_chapter_momentum.py",
+    "scripts/make_imagegen_illustration_briefs.py",
+    "scripts/build_series_bible.py",
+    "scripts/build_novel_release.py",
 ]
 
 AUDIO_EVIDENCE = [
@@ -525,6 +550,10 @@ def copy_release_files(release_dir: Path, build: dict[str, Any]) -> list[Path]:
         "docs/runtime-audio-timing.md": RUNTIME_AUDIO_TIMING,
         "runtime-patches/visual-novel-creator-story-forge-runtime.patch": RUNTIME_PATCH,
         **{f"skill/build-wonderswan-vn/{name}": SKILL_MIRROR / name for name in SKILL_FILES},
+        **{
+            f"skill/forge-light-novels/{name}": NOVEL_SKILL_MIRROR / name
+            for name in NOVEL_SKILL_FILES
+        },
         **{f"auditions/{name}": ASSET_ROOT / "auditions" / name for name in AUDITION_EVIDENCE},
         **{f"audio/{name}": AUDIO_ROOT / name for name in AUDIO_EVIDENCE},
         **REPORTS,

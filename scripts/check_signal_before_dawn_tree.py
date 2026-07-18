@@ -215,6 +215,7 @@ EXPECTED_PROJECTS = [
 ]
 EXPECTED_DOC_FILES = [
     "docs/cross-console-text-tooling-research.md",
+    "docs/light-novel-framework.md",
     "docs/reusable-wonderswan-sprite-workflow.md",
     "docs/runtime-audio-timing.md",
     "docs/sprite-art-direction.md",
@@ -226,11 +227,14 @@ EXPECTED_DOC_FILES = [
 ]
 EXPECTED_SCRIPT_FILES = [
     "scripts/approve_wscvn_sprite_audition.py",
+    "scripts/audit_wscvn_story_prose.py",
     "scripts/audit_wscvn_releases.py",
     "scripts/audit_signal_before_dawn_slice.py",
     "scripts/audition_wscvn_sprite_sheet.py",
     "scripts/build_wscvn_game.py",
     "scripts/check_build_wonderswan_vn_skill.py",
+    "scripts/check_forge_light_novels_skill.py",
+    "scripts/check_light_novel_project.py",
     "scripts/check_wscvn_game_project.py",
     "scripts/check_wscvn_game_readiness.py",
     "scripts/check_wscvn_audio_proof.py",
@@ -254,7 +258,15 @@ EXPECTED_SCRIPT_FILES = [
     "scripts/review_signal_before_dawn_visuals.py",
     "scripts/render_wscvn_music_preview.py",
     "scripts/refresh_signal_before_dawn_hardware_test.py",
+    "scripts/create_light_novel_project.py",
+    "scripts/report_character_voice.py",
+    "scripts/report_prose_polish.py",
+    "scripts/report_chapter_momentum.py",
+    "scripts/make_imagegen_illustration_briefs.py",
+    "scripts/build_series_bible.py",
+    "scripts/build_novel_release.py",
     "scripts/selftest_signal_before_dawn_audit_guards.py",
+    "scripts/selftest_light_novel_framework.py",
     "scripts/selftest_signal_before_dawn_guards.py",
     "scripts/selftest_signal_ship_gate.py",
     "scripts/selftest_signal_before_dawn_tree_guards.py",
@@ -325,6 +337,29 @@ EXPECTED_PUBLIC_RELEASE_FILES = {
         for route in ("signal", "together", "hatch", "reply", "sunrise")
     },
 }
+EXPECTED_LIGHT_NOVEL_FRAMEWORK_FILES = {
+    "skills/forge-light-novels/SKILL.md",
+    "skills/forge-light-novels/agents/openai.yaml",
+    "skills/forge-light-novels/references/quality-standard.md",
+    "skills/forge-light-novels/references/project-format.md",
+    "skills/forge-light-novels/references/editorial-passes.md",
+    "skills/forge-light-novels/references/delight-and-genre.md",
+    "skills/forge-light-novels/references/publication-and-illustration.md",
+    "skills/forge-light-novels/assets/genre-profiles.json",
+    "skills/forge-light-novels/assets/starter/novel.json",
+    "skills/forge-light-novels/assets/starter/manuscript/chapter-01.md",
+    "skills/forge-light-novels/assets/starter/editorial/reader-test.md",
+    "skills/forge-light-novels/scripts/create_light_novel_project.py",
+    "skills/forge-light-novels/scripts/check_light_novel_project.py",
+    "skills/forge-light-novels/scripts/audit_wscvn_story_prose.py",
+    "skills/forge-light-novels/scripts/novel_tools.py",
+    "skills/forge-light-novels/scripts/report_character_voice.py",
+    "skills/forge-light-novels/scripts/report_prose_polish.py",
+    "skills/forge-light-novels/scripts/report_chapter_momentum.py",
+    "skills/forge-light-novels/scripts/make_imagegen_illustration_briefs.py",
+    "skills/forge-light-novels/scripts/build_series_bible.py",
+    "skills/forge-light-novels/scripts/build_novel_release.py",
+}
 EXPECTED_UNTRACKED_FILES = (
     {".gitignore", "AGENTS.md", "README.md", "CURRENT_RELEASES.md"}
     | set(EXPECTED_DOC_FILES)
@@ -335,6 +370,7 @@ EXPECTED_UNTRACKED_FILES = (
     | {f"assets/signal-before-dawn-slice/{name}" for name in EXPECTED_REPORTS}
     | set(EXPECTED_AUDIO_FILES)
     | EXPECTED_PUBLIC_RELEASE_FILES
+    | EXPECTED_LIGHT_NOVEL_FRAMEWORK_FILES
     | {"runtime-patches/visual-novel-creator-story-forge-runtime.patch"}
 )
 IGNORED_GENERATED_PATHS = {

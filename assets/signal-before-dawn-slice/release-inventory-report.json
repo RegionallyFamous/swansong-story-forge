@@ -1,72 +1,57 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-17T03:30:54.473960+00:00",
+  "generated_at_utc": "2026-07-18T01:02:56.508500+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
     "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
     "soft_keep": 10,
-    "allow_pending_signal_ship": false,
+    "allow_pending_signal_ship": true,
     "targets": [
       {
         "name": "signal-before-dawn-slice",
         "kind": "signal-slice",
         "release_root": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice",
-        "archive_count": 147,
-        "archive_bytes": 832222447,
+        "archive_count": 150,
+        "archive_bytes": 990516031,
         "soft_keep": 10,
-        "older_than_soft_keep": 137,
+        "older_than_soft_keep": 140,
         "oldest_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260709T140433Z-05397b7f1f7a.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260717T032543Z-8b18d4d20bb3.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260718T010251Z-2eb8786ad867.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/release-report.json",
           "exists": true,
           "bytes": 1264,
-          "sha256": "9eee3dce3de206286e04ab603d75cf6dc4a41696149e3f1aba82829c763f6724"
+          "sha256": "f746c1ee0cdcfeeeec0fdd6641d948a157c4517c4abc8c5f8951d532b7f4456a"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/release-verify-report.json",
           "exists": true,
-          "bytes": 11248,
-          "sha256": "3f84d697346d182282d8a3724c8dd71acc1074a6425b55ca41fe42c165d7d089"
+          "bytes": 10491,
+          "sha256": "6562c085f501b54ab907feb7abf59a5cb30457bc0965d982e108fb8942a82fa8"
         },
         "notes": [
-          "137 older archive(s) exceed the soft keep count; no files were deleted."
+          "140 older archive(s) exceed the soft keep count; no files were deleted."
         ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260717T032543Z-8b18d4d20bb3.zip",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260718T010251Z-2eb8786ad867.zip",
           "exists": true,
-          "bytes": 52715295,
-          "sha256": "7a65b32a07faafb87d81d918db74bf162a34f4d95ef4a158c683127f35f91ff7"
+          "bytes": 52776885,
+          "sha256": "95ece7a76d9a19b2f698321a19ae45b0b381fc4dc9aef6cdaba60f4d0e6ea7d4"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260717T032543Z-8b18d4d20bb3.zip",
-          "sha256": "7a65b32a07faafb87d81d918db74bf162a34f4d95ef4a158c683127f35f91ff7"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260718T010251Z-2eb8786ad867.zip",
+          "sha256": "95ece7a76d9a19b2f698321a19ae45b0b381fc4dc9aef6cdaba60f4d0e6ea7d4"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 168,
+          "checked": 189,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
-            "reports/audit-guard-report.json",
-            "reports/graphics-contract-guard-report.json",
-            "reports/graphics-contract-report.json",
-            "reports/light-novel-readiness-guard-report.json",
-            "reports/light-novel-readiness-report.json",
-            "reports/signal-ship-gate-guard-report.json",
-            "reports/skill-mirror-guard-report.json",
             "reports/skill-mirror-report.json",
-            "reports/source-tree-guard-report.json",
-            "reports/source-tree-report.json",
-            "reports/sprite-approval-guard-report.json",
-            "reports/text-contract-guard-report.json",
-            "reports/text-contract-report.json",
-            "reports/visual-contract-guard-report.json",
-            "reports/visual-contract-report.json",
-            "reports/visual-review-guard-report.json",
-            "reports/visual-review-report.json"
+            "reports/source-tree-report.json"
           ],
           "unmapped": []
         },
@@ -74,20 +59,20 @@
           "report": {
             "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/ship-report.json",
             "exists": true,
-            "bytes": 76316,
-            "sha256": "f5be155041bd07f056c2ca7ebe22dafc29e739d6cf9c7a363453c4e033571c62"
+            "bytes": 2937,
+            "sha256": "01699a4fd686d7e6d1f565a87c6667c12a79f738bc009fffeef79431536b5545"
           },
-          "pending_allowed": false,
-          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260717T032543Z-8b18d4d20bb3.zip",
-          "release_zip_sha256": "7a65b32a07faafb87d81d918db74bf162a34f4d95ef4a158c683127f35f91ff7",
+          "pending_allowed": true,
+          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260718T010251Z-2eb8786ad867.zip",
+          "release_zip_sha256": "95ece7a76d9a19b2f698321a19ae45b0b381fc4dc9aef6cdaba60f4d0e6ea7d4",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260717T032543Z-8b18d4d20bb3.zip",
+            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260718T010251Z-2eb8786ad867.zip",
             "exists": true,
-            "bytes": 52715295,
-            "sha256": "7a65b32a07faafb87d81d918db74bf162a34f4d95ef4a158c683127f35f91ff7"
+            "bytes": 52776885,
+            "sha256": "95ece7a76d9a19b2f698321a19ae45b0b381fc4dc9aef6cdaba60f4d0e6ea7d4"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260717T032543Z-8b18d4d20bb3.zip",
-          "verified_zip_sha256": "7a65b32a07faafb87d81d918db74bf162a34f4d95ef4a158c683127f35f91ff7"
+          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260718T010251Z-2eb8786ad867.zip",
+          "verified_zip_sha256": "95ece7a76d9a19b2f698321a19ae45b0b381fc4dc9aef6cdaba60f4d0e6ea7d4"
         }
       },
       {
@@ -6413,7 +6398,7 @@
       }
     ],
     "malformed_games": [],
-    "total_archives": 613,
-    "total_archive_bytes": 3704458672
+    "total_archives": 616,
+    "total_archive_bytes": 3862752256
   }
 }

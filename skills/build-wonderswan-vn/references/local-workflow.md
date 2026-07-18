@@ -41,6 +41,14 @@ Use these paths and commands for Nick's current Mac setup.
   `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_visual_contract.py`
 - Reusable starter light-novel readiness checker:
   `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_light_novel_readiness.py`
+- Reusable schema-v2 novel framework guide:
+  `/Users/nick/Documents/GitHub/swansong-story-forge/docs/light-novel-framework.md`
+- Novel voice, prose, and momentum reports:
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/report_character_voice.py`,
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/report_prose_polish.py`, and
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/report_chapter_momentum.py`
+- ImageGen novel-illustration brief builder:
+  `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/make_imagegen_illustration_briefs.py`
 - Light-novel readiness guard selftest:
   `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_light_novel_readiness.py`
 - Sprite art-direction note:
@@ -307,7 +315,14 @@ python3 /Users/nick/Documents/GitHub/swansong-story-forge/scripts/playtest_wscvn
 
 The runner loads `Contents/Frameworks/libSwanAresEngine.dylib` through its C
 ABI, so it tests the installed app's engine without rebuilding or mutating the
-SwanSong source checkout. The polished runtime exposes a read-only `WVNDBG1`
+SwanSong source checkout. It preflights session creation before quarantining
+old route captures, negotiates a bounded set of ABI versions around the
+repository's current version, and records the selected ABI plus every attempt.
+Set `SWANSONG_ENGINE_ABI=<n>` only when debugging an exact version. If session
+startup fails, the command must overwrite any prior green playthrough report
+with an explicit harness-failure report; stale success is never acceptable.
+
+The polished runtime exposes a read-only `WVNDBG1`
 mailbox in internal RAM with its phase, node, runtime frame, raw/new key masks,
 text block, choice selection, accepted-action count, transition count, player
 settings, read state, and investigation cursor.

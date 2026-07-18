@@ -28,7 +28,7 @@ This is a weirdly serious workshop for delightfully tiny games.
 
 Story Forge helps you:
 
-- turn a good premise into a playable little story;
+- turn a good premise into a causal, revised, reader-tested little story;
 - give characters expressions, poses, blinks, and something worth saying;
 - make choices that actually change what the player sees;
 - add crunchy handheld music and sound;
@@ -37,6 +37,25 @@ Story Forge helps you:
 It comes with original games, reusable art workflows, story-building tools, and
 enough guardrails to stop your dramatic final scene from turning into scrambled
 pixels.
+
+## Forge the novel before the cartridge
+
+The reusable light-novel framework keeps story quality separate from build
+quality. Schema v2 adds causal scene cards, genre modules, series continuity,
+relationship chemistry, signature moments, emotional rhythm, voice/prose/
+momentum reports, an ImageGen illustration bible, nine editorial passes, a
+15-part scorecard, unprimed general and target-reader tests, and EPUB/PDF release
+proofs tied to exact manuscript and asset hashes.
+
+```bash
+python3 scripts/create_light_novel_project.py my-story --title "My Story" --genre-profile mystery
+python3 scripts/check_light_novel_project.py novels/my-story/novel.json --stage concept
+python3 scripts/build_novel_release.py novels/my-story/novel.json
+```
+
+Automation catches missing or suspicious work; it never declares itself a
+great novelist. A prose release still needs a real human approval. See
+[the light-novel framework guide](docs/light-novel-framework.md).
 
 ## The tiny-screen rule
 
@@ -60,13 +79,14 @@ apart while making a story of your own.
 
 [See what is currently on the shelf →](CURRENT_RELEASES.md)
 
-## The five-beat recipe
+## The six-beat recipe
 
-1. **Imagine** a place, a problem, and somebody who cannot leave it alone.
-2. **Draw** the world as it should look on a real tiny screen.
-3. **Branch** the story where the choice can change something worth noticing.
-4. **Play** it, listen to it, and fix the bits that do not feel right.
-5. **Ship** a little cartridge-shaped piece of yourself.
+1. **Promise** a specific experience and emotional question.
+2. **Cause** each scene with the consequence of an earlier one.
+3. **Delight** with chemistry, signature moments, genre pleasure, and surprise.
+4. **Revise** with evidence, unprimed readers, and no filler shortcuts.
+5. **Draw** the locked story with ImageGen for the page or real tiny screen.
+6. **Play or proof** the exact EPUB, PDF, or cartridge build you will ship.
 
 That is the whole philosophy. The machinery exists to protect the story, not
 the other way around.
