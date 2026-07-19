@@ -71,3 +71,16 @@ Optionally add a genre enthusiast. In addition to comprehension questions, ask:
 - Did you want the next chapter or volume? Why?
 
 Record disagreement. Do not revise toward an average reader who does not exist.
+
+## Music as a delight system
+
+A soundtrack is optional. When it strengthens the project, give characters,
+places, relationships, comedy, mystery, or emotional turns memorable motifs.
+State how each motif changes when status, permission, or meaning changes. Favor
+one clear, playful hook over busy accompaniment.
+
+For WonderSwan adaptation, plan BPM, meter, tonal center, loop bars, channel 1
+lead, channel 2 bass, channel 3 harmony/sweep, channel 4 percussion/noise, mono
+safety, and one hardware-specific feature. Listen for loop seams, channel
+crowding, clipping, fatigue, and whether the cue is actually fun. A structural
+report cannot replace listening.

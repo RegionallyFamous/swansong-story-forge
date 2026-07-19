@@ -22,6 +22,7 @@ REQUIRED = {
     "references/editorial-passes.md",
     "references/delight-and-genre.md",
     "references/publication-and-illustration.md",
+    "references/catalog-continuity-and-rights.md",
     "assets/genre-profiles.json",
     "assets/starter/novel.json",
     "assets/starter/manuscript/chapter-01.md",
@@ -33,6 +34,16 @@ REQUIRED = {
     "scripts/report_character_voice.py",
     "scripts/report_prose_polish.py",
     "scripts/report_chapter_momentum.py",
+    "scripts/report_scene_delivery.py",
+    "scripts/report_novel_continuity.py",
+    "scripts/synthesize_reader_feedback.py",
+    "scripts/report_rights_release_lane.py",
+    "scripts/report_soundtrack_bible.py",
+    "scripts/review_novel_illustrations.py",
+    "scripts/audit_novel_catalog.py",
+    "scripts/status_novel_catalog.py",
+    "scripts/migrate_light_novel_project.py",
+    "scripts/lock_light_novel_project.py",
     "scripts/make_imagegen_illustration_briefs.py",
     "scripts/build_series_bible.py",
     "scripts/build_novel_release.py",
@@ -103,6 +114,9 @@ def run_check(require_installed_match: bool) -> dict:
             "signature moments",
             "reader enjoyment",
             "build_novel_release.py",
+            "Never average taste",
+            "contact sheet",
+            "rights",
         ):
             if phrase not in skill:
                 errors.append(f"SKILL.md is missing required quality rule: {phrase}")
@@ -120,6 +134,16 @@ def run_check(require_installed_match: bool) -> dict:
         "scripts/report_character_voice.py",
         "scripts/report_prose_polish.py",
         "scripts/report_chapter_momentum.py",
+        "scripts/report_scene_delivery.py",
+        "scripts/report_novel_continuity.py",
+        "scripts/synthesize_reader_feedback.py",
+        "scripts/report_rights_release_lane.py",
+        "scripts/report_soundtrack_bible.py",
+        "scripts/review_novel_illustrations.py",
+        "scripts/audit_novel_catalog.py",
+        "scripts/status_novel_catalog.py",
+        "scripts/migrate_light_novel_project.py",
+        "scripts/lock_light_novel_project.py",
         "scripts/make_imagegen_illustration_briefs.py",
         "scripts/build_series_bible.py",
         "scripts/build_novel_release.py",
@@ -132,9 +156,9 @@ def run_check(require_installed_match: bool) -> dict:
     if starter.exists():
         try:
             payload = json.loads(starter.read_text(encoding="utf-8"))
-            if payload.get("schema_version") != 2:
-                errors.append("Starter novel.json schema_version must be 2")
-            for section in ("genre_profile", "series", "delight", "illustration_bible", "publication"):
+            if payload.get("schema_version") != 3:
+                errors.append("Starter novel.json schema_version must be 3")
+            for section in ("framework", "rights_release", "genre_profile", "series", "continuity_ledger", "soundtrack_bible", "delight", "illustration_bible", "publication"):
                 if section not in payload:
                     errors.append(f"Starter novel.json is missing {section}")
         except json.JSONDecodeError as exc:

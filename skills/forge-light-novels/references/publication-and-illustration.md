@@ -16,6 +16,14 @@ production art. Every moment records its scene, role, narrative purpose,
 emotional beat, composition, required details, forbidden details, and continuity
 references.
 
+Before release, review the entire art set on one contact sheet. Per-image review
+checks composition, character consistency, continuity, eye line, accidental
+lettering/artifacts, must-show delivery, and must-avoid compliance. Set-level
+review checks repeated thumbnail composition, palette/lighting consistency,
+scale drift, and prop drift. Bind image verdicts to asset hashes and set approval
+to the ordered asset-set hash. Contact sheets are review artifacts; all new or
+replacement production art still uses ImageGen.
+
 Illustrations should reveal, reframe, or reward. Do not select only the easiest
 standing conversations. Cover art must communicate the book's specific promise
 at thumbnail size; interior art should capture a turn, relationship change, or
@@ -50,8 +58,11 @@ python3 scripts/build_novel_release.py novels/<slug>/novel.json
 ```
 
 The builder creates deterministic EPUB and PDF artifacts under `output/`, writes
-a hash report, checks EPUB structure, inspects PDF metadata, and renders the
-first and last PDF pages to PNG proofs. Review those PNGs before release.
+a hash report, validates EPUB structure/accessibility/text parity, checks PDF
+text extraction and embedded fonts, and renders every PDF page plus a complete
+contact sheet. Inspect the complete sheet before release. External EPUBCheck
+runs whenever installed and becomes mandatory when
+`publication.require_external_epubcheck` is true.
 
 The PDF lane uses ReportLab and Poppler. If the active Python lacks ReportLab,
 the script may select another local Python interpreter that provides it. Missing

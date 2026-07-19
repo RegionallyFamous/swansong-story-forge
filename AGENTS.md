@@ -5,10 +5,11 @@
   and `outline` gates before production art, and pass its `revision` gate before
   calling a WonderSwan adaptation finished. A standalone prose release also
   requires the `release` gate and explicit human approval bound to the exact
-  manuscript and approved-art hashes. Schema v2 also requires genre pleasures,
-  a series/standalone contract, chemistry moves, signature moments, emotional
-  rhythm, an illustration bible, publication configuration, and ImageGen
-  provenance.
+  manuscript and approved-art hashes. Schema v3 also requires genre pleasures,
+  a series/standalone contract, scene delivery, typed continuity, chemistry,
+  signature moments, reader synthesis, a rights lane, optional soundtrack
+  motifs, an ImageGen illustration bible with full-set review, publication
+  configuration, and a current project lockfile.
 - Never bulk-expand a short story by rotating stock observations, shuffled
   callbacks, generic quiet beats, or paraphrased filler. Every planned scene
   needs a goal, pressure, turn, decision, consequence, and meaningfully changed
@@ -18,8 +19,9 @@
 - Keep character voice contracts, setup/payoff IDs, motif evolution, delight
   and rhythm maps, genre/series continuity, revision evidence, unprimed general
   and target-reader findings, publication proofs, and remaining risks in the
-  novel manifest. Run the voice, prose, and momentum reports and bind both
-  report bytes and editorial responses to the exact manuscript.
+  novel manifest. Run voice, prose, momentum, scene-delivery, continuity,
+  reader-synthesis, rights, and applicable soundtrack reports; bind report
+  bytes and editorial responses to the exact manuscript.
   Numeric checks expose omissions; they do not prove artistry. Never invent a
   human reader, reviewer, or release approval.
 - Use ImageGen for every new or replacement production illustration, including
@@ -35,7 +37,7 @@
   user-supplied art may be preserved and reused, but newly created pictorial
   artwork must still follow the ImageGen-first rule.
 - For prose releases, build both EPUB and PDF with
-  `scripts/build_novel_release.py`, inspect rendered first/last PDF pages, and
+  `scripts/build_novel_release.py`, inspect the rendered all-page PDF contact sheet, and
   generate the cross-volume catalog with `scripts/build_series_bible.py` when
   the project is part of a series.
 - Generate one master per pose and derive animation locally. Human blinks use

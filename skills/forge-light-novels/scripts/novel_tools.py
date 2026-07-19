@@ -6,6 +6,7 @@ import json
 import re
 import subprocess
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
@@ -147,3 +148,24 @@ def report_base(tool: str, manifest_path: Path, manifest: dict[str, Any], files:
 def write_json(path: Path, payload: dict[str, Any]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def utc_now() -> str:
+    return datetime.now(timezone.utc).isoformat()
+
+
+def normalized_text(value: Any) -> str:
+    return " ".join(re.findall(r"[a-z0-9]+", str(value).lower()))
+
+
+def asset_set_sha256(items: list[dict[str, Any]]) -> str:
+    """Hash an ordered production-art set by stable id, path, and file bytes."""
+    digest = hashlib.sha256()
+    for item in sorted(items, key=lambda value: str(value.get("id") or "")):
+        digest.update(str(item.get("id") or "").encode("utf-8"))
+        digest.update(b"\0")
+        digest.update(str(item.get("asset_path") or "").encode("utf-8"))
+        digest.update(b"\0")
+        digest.update(str(item.get("asset_sha256") or "").encode("ascii", errors="ignore"))
+        digest.update(b"\0")
+    return digest.hexdigest()

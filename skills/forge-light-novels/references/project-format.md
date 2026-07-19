@@ -5,161 +5,165 @@
 ```text
 novels/<slug>/
 ├── novel.json
+├── novel.lock.json
 ├── manuscript/
-│   └── chapter-01.md
 ├── art/
+├── music/
 ├── editorial/
 │   ├── reader-test.md
-│   ├── imagegen-illustration-briefs.json
-│   └── imagegen-illustration-briefs.md
+│   └── imagegen-illustration-briefs.json
 ├── reports/
 │   ├── character-voice-report.json
 │   ├── prose-polish-report.json
 │   ├── chapter-momentum-report.json
-│   └── publication-proof/
+│   ├── scene-delivery-report.json
+│   ├── continuity-report.json
+│   ├── reader-synthesis-report.json
+│   ├── rights-release-report.json
+│   ├── soundtrack-bible-report.json
+│   ├── illustration-set-review.json
+│   ├── illustration-review/contact-sheet.png
+│   └── publication-proof/all-pages-contact-sheet.png
 └── output/
     ├── epub/
     └── pdf/
 ```
 
 `novel.json` is the dependency-free canonical manifest. YAML is accepted when
-PyYAML is available to the active interpreter or another discovered standard
-local Python. Project paths must remain under the project root.
+PyYAML is available. All project paths must remain under the project root.
 
-## Schema version 2
+## Schema version 3
 
 Top-level fields:
 
-- `schema_version`: `2`.
+- `schema_version`: `3`.
 - `stage`: `concept`, `outline`, `draft`, `revision`, or `release`.
-- `identity`: title, format, audience, genre labels, POV, tense, target length,
-  and the one-sentence reader promise.
-- `development`: premise slate, selection, selection reason, and research
-  questions that could change the work.
-- `creative_contract`: hook, emotional question, thematic argument, story
-  engine, ending aftertaste, signature question, boundaries, and non-goals.
-- `genre_profile`: built-in or custom genre module, reader expectations,
-  pleasures, freshness move, forbidden shortcuts, and payoff-scene checks.
-- `series`: standalone/series mode, stable series ID, volume number, promises,
-  character-arc position, continuity, canon, protected mysteries, and hooks.
-- `cast`, `relationships`, `chapters`, `scenes`, `setups`, and `motifs`.
-- `delight`: signature moments and per-scene emotional rhythm.
-- `illustration_bible`: visual contract, design continuity, and ImageGen moments.
-- `manuscript`: directory, scene marker, and voice-sample marker.
-- `publication`: metadata, typography, cover, front/back matter, and placements.
-- `quality`: thresholds and narrow deliberate-language waivers.
-- `editorial`: passes, hash-bound reports, revision ledger, scorecard, reader
-  tests, and release approval.
+- `framework`: profile/version contract and lockfile path.
+- `rights_release`: original, fan-work, or licensed lane; release scope,
+  attribution, restrictions, clearance, and review.
+- `identity`, `development`, and `creative_contract`: reader promise, premise
+  slate, selection, hook, theme, engine, aftertaste, and originality boundaries.
+- `genre_profile`: expected pleasures, freshness move, forbidden shortcuts, and
+  scene-bound deliveries.
+- `series`: volume promise, arc position, continuity, canon, protected
+  mysteries, and hooks.
+- `continuity_ledger`: typed initial states, scene events, and final states.
+- `soundtrack_bible`: optional motifs, cue briefs, WonderSwan channel roles,
+  loop intent, assets, and approvals.
+- `cast`, `relationships`, `chapters`, `scenes`, `setups`, `motifs`, and
+  `delight`.
+- `illustration_bible`: design continuity, ImageGen moments, per-image reviews,
+  and full-set approval.
+- `manuscript`, `publication`, `quality`, and `editorial`.
+
+Use `migrate_light_novel_project.py` for schema 2. The default writes a new v3
+file; `--in-place` preserves a schema-2 backup. Migration intentionally leaves
+rights, continuity, and human-review decisions pending.
 
 All stable IDs use lowercase letters, digits, and hyphens. Do not use array
-positions as durable identity when an item may move.
+positions as durable identity.
 
-## Genre and series
+## Scenes, continuity, chemistry, and delight
 
-`genre_profile.module` is one of the bundled profiles in
-`assets/genre-profiles.json` or `custom`. Built-in modules require their exact
-pleasure IDs in `module_checks`; custom profiles require at least three checks.
-Every check names an expectation, dramatized delivery, and known payoff scene.
+Every scene names POV, participants, location, time, goal, pressure, turn,
+decision, consequence, changed state, causality, setup/payoff IDs, sensory and
+specific imagery, tonal move, chemistry move, reader question, and target words.
+Every chapter has an opening hook and closing pull. Every relationship includes
+status, friction, shared joke, secret tenderness, dialogue tactics, and status
+flips.
 
-`series.canon` may contain stable `{id, statement}` records. The series-bible
-builder compares matching IDs across volumes and reports conflicting statements.
-A standalone still records its volume promise and a deliberate series promise,
-which may state that the work is complete and self-contained.
+`delight.signature_moments` records setup, delivery, desired effect, and why the
+moment belongs only to this book. `delight.rhythm` covers every scene in order
+with tension, warmth, humor, wonder, entry hook, and exit pull. It exposes
+sameness; it is not an ideal waveform or joke quota.
 
-## Scene, chemistry, and delight maps
-
-Every scene contains:
-
-- identity, POV, participants, location, and time;
-- goal, pressure, turn, decision, and consequence;
-- meaningfully different entering and exit states;
-- `because_of`: `opening` or an earlier scene ID;
-- setup/payoff IDs, sensory anchor, specific image, tonal move, and word target;
-- `chemistry_move`: a change in status, permission, intimacy, trust, or distance;
-- `reader_question`: the appetite carried out of the scene.
-
-Every chapter adds `opening_hook` and `closing_pull`. Every relationship adds a
-status game, friction, shared joke, secret tenderness, conversation game, and
-scene-bound status flips.
-
-`delight.signature_moments` use stable IDs and point to a chapter and scene.
-They record type, setup, delivery, desired reader effect, and why the moment
-could exist only in this story. `delight.rhythm` covers every scene exactly once
-in manifest order and scores tension, warmth, humor, and wonder from 0–5. The
-scores expose accidental sameness; they are not an ideal waveform or joke quota.
+The continuity ledger uses entities of type `time`, `location`, `costume`,
+`injury`, `object`, `promise`, `relationship`, `knowledge`, or `condition`.
+Every event's `before` must equal the prior resolved state. Its `after` must
+change and cite scene evidence. Every entity has a final state.
 
 ## Manuscript markers
 
-Start each drafted scene with:
-
-```markdown
-<!-- scene: scene-01 -->
-```
-
-Add at least the configured number of representative samples for every major
-character:
-
-```markdown
-<!-- voice: protagonist -->
-The character's paragraph or dialogue sample follows here.
-```
-
-The markers are hidden comments and are removed from publication output. The
-validator joins Markdown files in lexical order and hashes filename plus bytes.
+Start each scene with `<!-- scene: scene-01 -->`. Mark representative character
+samples with `<!-- voice: protagonist -->`. The validator joins Markdown files
+in lexical order and hashes filename plus bytes. Publication output removes
+hidden comments.
 
 ## Illustration and publication
 
-Every `illustration_bible.moments` entry records scene, role, purpose, emotional
-beat, composition, must-show/must-avoid lists, continuity references,
+Each illustration moment records scene, role, narrative purpose, emotional
+beat, composition, must-show/must-avoid, continuity references,
 `source_method: imagegen`, prompt status, asset path/hash, approval, and reviewer.
-The outline gate accepts draft prompts. The release gate requires approved
-prompts and assets with matching hashes.
+Production art and revisions always use ImageGen. Programmatic imagery is
+allowed only in explicitly labeled framework tests.
 
-`publication.cover` must reference a cover moment and repeat its exact asset
-path/hash. Every non-cover moment must have one matching
-`publication.illustration_placements` entry with scene, path, hash, and alt text.
-Publication metadata and front/back matter must be free of placeholders.
+Every release image adds an `art_review` bound to the current asset hash. Its
+checklist covers composition, character consistency, continuity, eye line,
+artifacts/lettering, must-show, and must-avoid. `set_review` binds the full
+contact sheet, report, set-level findings, and approval to the ordered asset-set
+hash.
+
+`publication.accessibility` records summary, features, hazards, reviewed alt
+text, and reviewed reading order. `publication.print` records trim/bleed intent.
+`require_external_epubcheck` makes absence or failure of EPUBCheck a release
+error. PDF preflight checks all-page rendering, text parity, font embedding, and
+the declared trim; EPUB preflight checks package structure, accessibility
+metadata, extracted text, and EPUBCheck when installed.
 
 ## Editorial evidence
 
 `editorial.reviewed_manuscript_sha256` binds revision evidence to the exact
-draft. Required analysis reports are:
+draft. Required reports are:
 
-- `character-voice`;
-- `prose-polish`;
-- `chapter-momentum`.
+- `character-voice`, `prose-polish`, and `chapter-momentum`;
+- `scene-delivery`, `continuity`, `reader-synthesis`, and `rights-release`;
+- `soundtrack-bible` when music is enabled.
 
-Each entry stores a safe project-relative path, exact report SHA-256, manuscript
-SHA-256, and a substantial reviewer response. The report must identify the
-expected tool, pass, and bind itself to the current manuscript.
+Every report entry stores a safe path, exact report SHA-256, manuscript SHA-256,
+and reviewer response. Every pass records reviewer, scene-specific evidence,
+and changes. Scorecard items use a 1–5 score, evidence, and remaining risk.
 
-Every pass records a stable ID, `complete` status, reviewer, two scene-specific
-evidence items, and at least one change. Scorecard items use an integer 1–5,
-scene-specific evidence, and a remaining risk. Reader tests require an unprimed
-reader role (`general`, `target`, or `genre`) and the exact manuscript hash.
+`scene_delivery_reviews` covers the planned turn, decision, consequence,
+chemistry move, signature moment, and exit pull for every scene with an accepted
+status and evidence quote. `reader_feedback_synthesis` preserves consensus,
+meaningful disagreement, genre expectations, confusion, delight, revision
+decisions, and intentionally unchanged material. Never average reader taste.
+`catalog_originality_review` binds the exact manuscript and catalog audit to a
+human findings/decision record; it is required for release.
 
-## Stages
+## Stage semantics
 
-- `concept`: promise, genre, series contract, cast, and relationship engines.
-- `outline`: causal chapters/scenes plus genre, chemistry, delight, rhythm, and
-  illustration plans.
+- `concept`: creative, genre, series, framework, and rights contracts.
+- `outline`: causal scenes, continuity, delight/rhythm, optional soundtrack,
+  and illustration plans.
 - `draft`: complete scene-marked manuscript and repetition checks.
-- `revision`: completed passes, reports, ledger, scorecard, and reader evidence.
-- `release`: human approval, approved ImageGen assets, publication configuration,
-  and no unresolved critical issue.
+- `revision`: passes, all required reports, ledger, scorecard, reader tests, and
+  feedback synthesis.
+- `release`: human approval, ImageGen asset and set review, accessibility,
+  current lockfile, publication preflight, and no unresolved critical issue.
 
-Validation includes every earlier stage. A manifest stage never bypasses prior
+Validation includes every earlier stage. A later stage never bypasses prior
 evidence.
 
 ## Commands
 
 ```bash
+python3 scripts/migrate_light_novel_project.py novels/<slug>/novel.json
 python3 scripts/check_light_novel_project.py novels/<slug>/novel.json --stage revision
 python3 scripts/report_character_voice.py novels/<slug>/novel.json
 python3 scripts/report_prose_polish.py novels/<slug>/novel.json
 python3 scripts/report_chapter_momentum.py novels/<slug>/novel.json
+python3 scripts/report_scene_delivery.py novels/<slug>/novel.json
+python3 scripts/report_novel_continuity.py novels/<slug>/novel.json
+python3 scripts/synthesize_reader_feedback.py novels/<slug>/novel.json
+python3 scripts/report_rights_release_lane.py novels/<slug>/novel.json
+python3 scripts/report_soundtrack_bible.py novels/<slug>/novel.json
 python3 scripts/make_imagegen_illustration_briefs.py novels/<slug>/novel.json
+python3 scripts/review_novel_illustrations.py novels/<slug>/novel.json
+python3 scripts/lock_light_novel_project.py novels/<slug>/novel.json
 python3 scripts/build_series_bible.py novels/
+python3 scripts/audit_novel_catalog.py novels/
+python3 scripts/status_novel_catalog.py novels/
 python3 scripts/build_novel_release.py novels/<slug>/novel.json
 ```
 

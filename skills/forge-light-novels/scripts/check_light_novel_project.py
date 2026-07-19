@@ -5,6 +5,7 @@ import argparse
 import hashlib
 import json
 import re
+import shutil
 import subprocess
 import sys
 from collections import Counter, defaultdict
@@ -20,9 +21,10 @@ SCENE_MARKER_RE = re.compile(r"<!--\s*scene:\s*([a-z0-9]+(?:-[a-z0-9]+)*)\s*-->"
 WORD_RE = re.compile(r"[A-Za-z0-9]+(?:[’'-][A-Za-z0-9]+)*")
 SENTENCE_RE = re.compile(r"(?<=[.!?])(?:[\"'”’)]*)\s+")
 PLACEHOLDER_RE = re.compile(r"(?:\bTODO\b|\bTBD\b|\bLOREM\b|__[A-Z0-9_]+__)", re.IGNORECASE)
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 SKILL_ROOT = Path(__file__).resolve().parents[1]
 GENRE_PROFILES_PATH = SKILL_ROOT / "assets" / "genre-profiles.json"
+LOCK_TOOL = SKILL_ROOT / "scripts" / "lock_light_novel_project.py"
 
 REQUIRED_PASSES = {
     "developmental",
@@ -52,7 +54,15 @@ SCORECARD_CATEGORIES = {
     "presentation-polish",
     "series-continuity",
 }
-ANALYSIS_TOOLS = {"character-voice", "prose-polish", "chapter-momentum"}
+ANALYSIS_TOOLS = {
+    "character-voice",
+    "prose-polish",
+    "chapter-momentum",
+    "scene-delivery",
+    "continuity",
+    "reader-synthesis",
+    "rights-release",
+}
 STOCK_FILLER_PHRASES = (
     "the choice settles into a consequence",
     "a quieter beat follows",
@@ -313,6 +323,37 @@ def quality_settings(manifest: dict[str, Any], errors: list[str]) -> dict[str, A
 
 def is_waived(settings: dict[str, Any], rule: str, value: str) -> bool:
     return f"{rule}:{normalized_text(value)}" in set(settings.get("validated_waiver_keys") or [])
+
+
+def check_framework_and_rights(manifest: dict[str, Any], errors: list[str], *, release: bool = False) -> dict[str, Any]:
+    framework = require_dict(manifest.get("framework"), "framework", errors)
+    if framework.get("profile") != "forge-light-novels":
+        errors.append("framework.profile must be forge-light-novels")
+    if framework.get("profile_version") != "3.0.0":
+        errors.append("framework.profile_version must be 3.0.0; run the migration tool for older projects")
+    require_text(framework, "lockfile", "framework", errors, minimum=4)
+
+    rights = require_dict(manifest.get("rights_release"), "rights_release", errors)
+    mode = rights.get("mode")
+    scope = rights.get("release_scope")
+    clearance = rights.get("commercial_clearance")
+    if mode not in {"original", "fan-work", "licensed"}:
+        errors.append("rights_release.mode must be original, fan-work, or licensed")
+    if scope not in {"private", "free-noncommercial", "commercial"}:
+        errors.append("rights_release.release_scope must be private, free-noncommercial, or commercial")
+    if clearance not in {"approved", "pending", "not-required", "not-applicable"}:
+        errors.append("rights_release.commercial_clearance is invalid")
+    for key in ("rights_holder", "attribution", "reviewer", "release_statement"):
+        require_text(rights, key, "rights_release", errors, minimum=4)
+    require_list(rights.get("restrictions"), "rights_release.restrictions", errors, minimum=1)
+    sources = require_list(rights.get("source_franchises"), "rights_release.source_franchises", errors)
+    if mode in {"fan-work", "licensed"} and not sources:
+        errors.append(f"rights_release.source_franchises is required for {mode}")
+    if mode == "fan-work" and scope == "commercial":
+        errors.append("Fan-work release_scope cannot be commercial; use a licensed lane with documented clearance")
+    if release and mode == "licensed" and scope == "commercial" and clearance != "approved":
+        errors.append("Commercial licensed release requires rights_release.commercial_clearance=approved")
+    return {"profile_version": framework.get("profile_version"), "mode": mode, "release_scope": scope, "commercial_clearance": clearance}
 
 
 def check_concept(manifest: dict[str, Any], settings: dict[str, Any], errors: list[str]) -> dict[str, Any]:
@@ -785,6 +826,103 @@ def check_outline(
     }
 
 
+def check_continuity_and_soundtrack(
+    manifest: dict[str, Any],
+    outline: dict[str, Any],
+    errors: list[str],
+) -> dict[str, Any]:
+    scene_ids = list(outline.get("scene_ids") or [])
+    scene_index = {scene_id: index for index, scene_id in enumerate(scene_ids)}
+    ledger = require_dict(manifest.get("continuity_ledger"), "continuity_ledger", errors)
+    initial = require_list(ledger.get("initial_states"), "continuity_ledger.initial_states", errors, minimum=1)
+    events = require_list(ledger.get("events"), "continuity_ledger.events", errors, minimum=1)
+    final = require_list(ledger.get("final_states"), "continuity_ledger.final_states", errors, minimum=1)
+    entity_ids = unique_ids(initial, "continuity_ledger.initial_states", errors)
+    entity_types = {"time", "location", "costume", "injury", "object", "promise", "relationship", "knowledge", "condition"}
+    for index, item in enumerate(initial):
+        if not isinstance(item, dict):
+            continue
+        label = f"continuity_ledger.initial_states[{index}]"
+        if item.get("type") not in entity_types:
+            errors.append(f"{label}.type is invalid")
+        require_text(item, "state", label, errors, minimum=4)
+    event_ids = unique_ids(events, "continuity_ledger.events", errors)
+    event_order: list[int] = []
+    for index, item in enumerate(events):
+        if not isinstance(item, dict):
+            continue
+        label = f"continuity_ledger.events[{index}]"
+        scene_id = str(item.get("scene_id") or "")
+        if scene_id not in scene_index:
+            errors.append(f"{label}.scene_id references an unknown scene")
+        else:
+            event_order.append(scene_index[scene_id])
+        if item.get("entity_id") not in entity_ids:
+            errors.append(f"{label}.entity_id references an unknown continuity entity")
+        for key in ("before", "after", "evidence"):
+            require_text(item, key, label, errors, minimum=4 if key != "evidence" else 8)
+        if normalized_text(item.get("before")) == normalized_text(item.get("after")):
+            errors.append(f"{label} does not change state")
+    if event_order != sorted(event_order):
+        errors.append("continuity_ledger.events must follow scene order")
+    final_ids: list[str] = []
+    for index, item in enumerate(final):
+        if not isinstance(item, dict):
+            errors.append(f"continuity_ledger.final_states[{index}] must be an object")
+            continue
+        entity_id = str(item.get("entity_id") or "")
+        final_ids.append(entity_id)
+        if entity_id not in entity_ids:
+            errors.append(f"continuity_ledger.final_states[{index}].entity_id is unknown")
+        require_text(item, "state", f"continuity_ledger.final_states[{index}]", errors, minimum=4)
+    missing_final = sorted(set(entity_ids) - set(final_ids))
+    if missing_final:
+        errors.append(f"continuity_ledger.final_states is missing: {', '.join(missing_final)}")
+
+    soundtrack = require_dict(manifest.get("soundtrack_bible"), "soundtrack_bible", errors)
+    enabled = soundtrack.get("enabled") is True
+    if not enabled:
+        if soundtrack.get("release_mode") != "none":
+            errors.append("Disabled soundtrack_bible must use release_mode=none")
+    else:
+        if soundtrack.get("release_mode") not in {"companion", "wonderswan-adaptation", "both"}:
+            errors.append("Enabled soundtrack_bible.release_mode is invalid")
+        master = require_dict(soundtrack.get("master_motif"), "soundtrack_bible.master_motif", errors)
+        for key in ("hook", "interval_shape", "tonal_center", "meter"):
+            require_text(master, key, "soundtrack_bible.master_motif", errors, minimum=2)
+        motifs = require_list(soundtrack.get("motifs"), "soundtrack_bible.motifs", errors, minimum=1)
+        motif_ids = unique_ids(motifs, "soundtrack_bible.motifs", errors)
+        for index, item in enumerate(motifs):
+            if isinstance(item, dict):
+                label = f"soundtrack_bible.motifs[{index}]"
+                for key in ("subject", "hook", "transformation_rule", "emotional_function"):
+                    require_text(item, key, label, errors, minimum=6)
+        cues = require_list(soundtrack.get("cues"), "soundtrack_bible.cues", errors, minimum=1)
+        unique_ids(cues, "soundtrack_bible.cues", errors)
+        for index, item in enumerate(cues):
+            if not isinstance(item, dict):
+                continue
+            label = f"soundtrack_bible.cues[{index}]"
+            for key in ("purpose", "mood", "meter", "tonal_center", "hook", "ws_feature"):
+                require_text(item, key, label, errors, minimum=3)
+            if not isinstance(item.get("bpm"), int) or not 35 <= item["bpm"] <= 240:
+                errors.append(f"{label}.bpm must be an integer from 35 to 240")
+            if not isinstance(item.get("loop_bars"), int) or not 1 <= item["loop_bars"] <= 128:
+                errors.append(f"{label}.loop_bars must be an integer from 1 to 128")
+            unknown_scenes = sorted(set(str(value) for value in item.get("scene_ids") or []) - set(scene_ids))
+            if unknown_scenes:
+                errors.append(f"{label}.scene_ids references unknown scenes: {', '.join(unknown_scenes)}")
+            unknown_motifs = sorted(set(str(value) for value in item.get("motif_ids") or []) - set(motif_ids))
+            if unknown_motifs:
+                errors.append(f"{label}.motif_ids references unknown motifs: {', '.join(unknown_motifs)}")
+            channels = require_dict(item.get("channel_roles"), f"{label}.channel_roles", errors)
+            for channel in ("1", "2", "3", "4"):
+                require_text(channels, channel, f"{label}.channel_roles", errors, minimum=3)
+            if item.get("mono_safe") is not True:
+                errors.append(f"{label}.mono_safe must be true")
+    return {"continuity_entities": len(entity_ids), "continuity_events": len(event_ids), "soundtrack_enabled": enabled}
+
+
 def clean_markdown(text: str) -> str:
     text = re.sub(r"<!--.*?-->", " ", text, flags=re.DOTALL)
     text = re.sub(r"```.*?```", " ", text, flags=re.DOTALL)
@@ -1003,11 +1141,14 @@ def check_revision(
     )
     if duplicate_report_tools:
         errors.append(f"Editorial analysis reports repeat tools: {', '.join(duplicate_report_tools)}")
-    missing_reports = sorted(ANALYSIS_TOOLS - set(reports_by_tool))
+    required_analysis_tools = set(ANALYSIS_TOOLS)
+    if ((manifest.get("soundtrack_bible") or {}).get("enabled") is True):
+        required_analysis_tools.add("soundtrack-bible")
+    missing_reports = sorted(required_analysis_tools - set(reports_by_tool))
     if missing_reports:
         errors.append(f"Editorial analysis reports are missing: {', '.join(missing_reports)}")
     report_facts: dict[str, Any] = {}
-    for tool in sorted(ANALYSIS_TOOLS):
+    for tool in sorted(required_analysis_tools):
         item = reports_by_tool.get(tool)
         if not isinstance(item, dict):
             continue
@@ -1149,6 +1290,25 @@ def check_revision(
         minimum = int(settings[setting])
         if reader_roles[role] < minimum:
             errors.append(f"Reader tests include {reader_roles[role]} {role} readers; minimum is {minimum}")
+
+    synthesis = require_dict(editorial.get("reader_feedback_synthesis"), "editorial.reader_feedback_synthesis", errors)
+    require_text(synthesis, "reviewer", "editorial.reader_feedback_synthesis", errors, minimum=2)
+    synthesis_hash = require_text(synthesis, "manuscript_sha256", "editorial.reader_feedback_synthesis", errors, minimum=64)
+    if synthesis_hash and synthesis_hash != current_hash:
+        errors.append("Reader feedback synthesis is bound to a different manuscript hash")
+    for key in (
+        "consensus",
+        "meaningful_disagreements",
+        "genre_expectations",
+        "confusion_patterns",
+        "delight_patterns",
+        "revision_decisions",
+        "intentionally_not_changed",
+    ):
+        values = require_list(synthesis.get(key), f"editorial.reader_feedback_synthesis.{key}", errors, minimum=1)
+        for index, value in enumerate(values):
+            if not isinstance(value, str) or len(value.strip()) < 12:
+                errors.append(f"editorial.reader_feedback_synthesis.{key}[{index}] must be specific")
     return {
         "completed_passes": sorted(pass_id for pass_id, item in passes_by_id.items() if item.get("status") == "complete"),
         "ledger_entries": len(ledger),
@@ -1157,6 +1317,7 @@ def check_revision(
         "reader_tests": len(reader_tests),
         "reader_roles": dict(sorted(reader_roles.items())),
         "analysis_reports": report_facts,
+        "reader_synthesis_reviewer": synthesis.get("reviewer"),
         "manuscript_sha256": current_hash,
     }
 
@@ -1185,6 +1346,34 @@ def check_release(
         errors.append("Release approval is bound to a different manuscript hash")
     statement = require_text(approval, "statement", "editorial.release_approval", errors, minimum=20)
 
+    originality = require_dict(editorial.get("catalog_originality_review"), "editorial.catalog_originality_review", errors)
+    if originality.get("status") != "approved":
+        errors.append("Catalog originality review is not approved")
+    require_text(originality, "reviewer", "editorial.catalog_originality_review", errors, minimum=2)
+    originality_manuscript_hash = require_text(originality, "manuscript_sha256", "editorial.catalog_originality_review", errors, minimum=64)
+    if originality_manuscript_hash and originality_manuscript_hash != revision.get("manuscript_sha256"):
+        errors.append("Catalog originality review is bound to a different manuscript hash")
+    require_text(originality, "decision", "editorial.catalog_originality_review", errors, minimum=20)
+    require_list(originality.get("findings"), "editorial.catalog_originality_review.findings", errors, minimum=1)
+    originality_report_path = project_file(manifest_path.parent, originality.get("report_path"), "editorial.catalog_originality_review.report_path", errors)
+    originality_report_hash = require_text(originality, "report_sha256", "editorial.catalog_originality_review", errors, minimum=64)
+    if originality_report_path:
+        if not originality_report_path.is_file():
+            errors.append(f"Catalog originality report is missing: {originality_report_path}")
+        else:
+            if originality_report_hash != sha256(originality_report_path):
+                errors.append("Catalog originality report hash is stale")
+            try:
+                originality_payload = json.loads(originality_report_path.read_text(encoding="utf-8"))
+                if originality_payload.get("tool") != "catalog-originality" or originality_payload.get("ok") is not True:
+                    errors.append("Catalog originality report did not pass")
+                current_slug = str((manifest.get("identity") or {}).get("slug") or "")
+                included = {str(item.get("slug") or "") for item in originality_payload.get("novels") or [] if isinstance(item, dict)}
+                if current_slug not in included:
+                    errors.append("Catalog originality report does not include this novel")
+            except (OSError, json.JSONDecodeError) as exc:
+                errors.append(f"Catalog originality report is unreadable: {exc}")
+
     publication = require_dict(manifest.get("publication"), "publication", errors)
     for key in (
         "language",
@@ -1202,6 +1391,25 @@ def check_release(
         for index, value in enumerate(values):
             if not isinstance(value, str) or len(value.strip()) < 4 or has_placeholder(value):
                 errors.append(f"publication.{key}[{index}] must be finished text")
+    accessibility = require_dict(publication.get("accessibility"), "publication.accessibility", errors)
+    require_text(accessibility, "summary", "publication.accessibility", errors, minimum=12)
+    require_list(accessibility.get("features"), "publication.accessibility.features", errors, minimum=1)
+    require_list(accessibility.get("hazards"), "publication.accessibility.hazards", errors, minimum=1)
+    if accessibility.get("alt_text_reviewed") is not True:
+        errors.append("publication.accessibility.alt_text_reviewed must be true")
+    if accessibility.get("reading_order_reviewed") is not True:
+        errors.append("publication.accessibility.reading_order_reviewed must be true")
+    print_settings = require_dict(publication.get("print"), "publication.print", errors)
+    if print_settings.get("enabled") not in {True, False}:
+        errors.append("publication.print.enabled must be boolean")
+    require_text(print_settings, "trim_profile", "publication.print", errors, minimum=3)
+    bleed = print_settings.get("bleed_inches")
+    if not isinstance(bleed, (int, float)) or not 0 <= float(bleed) <= 0.5:
+        errors.append("publication.print.bleed_inches must be from 0 to 0.5")
+    if publication.get("require_external_epubcheck") not in {True, False}:
+        errors.append("publication.require_external_epubcheck must be boolean")
+    if publication.get("require_external_epubcheck") is True and shutil.which("epubcheck") is None:
+        errors.append("External EPUBCheck is required but epubcheck is not installed")
     typography = require_dict(publication.get("typography"), "publication.typography", errors)
     for key in ("trim_profile", "body_font", "heading_font"):
         require_text(typography, key, "publication.typography", errors, minimum=3)
@@ -1241,6 +1449,16 @@ def check_release(
         actual_hash = sha256(asset_path)
         if asset_hash and asset_hash != actual_hash:
             errors.append(f"{label}.asset_sha256 does not match the asset")
+        art_review = require_dict(moment.get("art_review"), f"{label}.art_review", errors)
+        if art_review.get("verdict") not in {"pass", "pass-with-notes"}:
+            errors.append(f"{label}.art_review.verdict must be pass or pass-with-notes")
+        require_text(art_review, "reviewer", f"{label}.art_review", errors, minimum=2)
+        if art_review.get("reviewed_asset_sha256") != actual_hash:
+            errors.append(f"{label}.art_review.reviewed_asset_sha256 does not match the asset")
+        checklist = require_dict(art_review.get("checklist"), f"{label}.art_review.checklist", errors)
+        for key in ("composition", "character_consistency", "continuity", "eye_line", "artifacts_lettering", "must_show", "must_avoid"):
+            if checklist.get(key) is not True:
+                errors.append(f"{label}.art_review.checklist.{key} must be true")
         approved_assets[illustration_id] = {
             "path": str(asset_path),
             "sha256": actual_hash,
@@ -1291,6 +1509,82 @@ def check_release(
     if missing_placements:
         errors.append(f"Publication placements are missing: {', '.join(missing_placements)}")
 
+    digest = hashlib.sha256()
+    for moment in sorted(moments, key=lambda item: str(item.get("id") or "")):
+        digest.update(str(moment.get("id") or "").encode("utf-8"))
+        digest.update(b"\0")
+        digest.update(str(moment.get("asset_path") or "").encode("utf-8"))
+        digest.update(b"\0")
+        digest.update(str(moment.get("asset_sha256") or "").encode("ascii", errors="ignore"))
+        digest.update(b"\0")
+    asset_set_hash = digest.hexdigest()
+    set_review = require_dict(illustration.get("set_review"), "illustration_bible.set_review", errors)
+    if set_review.get("status") != "approved":
+        errors.append("illustration_bible.set_review.status must be approved")
+    require_text(set_review, "reviewer", "illustration_bible.set_review", errors, minimum=2)
+    if set_review.get("asset_set_sha256") != asset_set_hash:
+        errors.append("illustration_bible.set_review.asset_set_sha256 does not match the current art set")
+    for key in ("consistency_finding", "composition_finding", "artifact_finding", "resolution"):
+        require_text(set_review, key, "illustration_bible.set_review", errors, minimum=8)
+    art_report_path = project_file(manifest_path.parent, set_review.get("report_path"), "illustration_bible.set_review.report_path", errors)
+    art_report_hash = require_text(set_review, "report_sha256", "illustration_bible.set_review", errors, minimum=64)
+    contact_path = project_file(manifest_path.parent, set_review.get("contact_sheet_path"), "illustration_bible.set_review.contact_sheet_path", errors)
+    if contact_path and not contact_path.is_file():
+        errors.append(f"Illustration contact sheet is missing: {contact_path}")
+    if art_report_path:
+        if not art_report_path.is_file():
+            errors.append(f"Illustration set review report is missing: {art_report_path}")
+        else:
+            actual_report_hash = sha256(art_report_path)
+            if art_report_hash and art_report_hash != actual_report_hash:
+                errors.append("illustration_bible.set_review.report_sha256 is stale")
+            try:
+                art_report_payload = json.loads(art_report_path.read_text(encoding="utf-8"))
+                if art_report_payload.get("tool") != "illustration-set-review" or art_report_payload.get("ok") is not True:
+                    errors.append("Illustration set review report did not pass")
+                if art_report_payload.get("asset_set_sha256") != asset_set_hash:
+                    errors.append("Illustration set review report is bound to a different art set")
+                if art_report_payload.get("manuscript_sha256") != revision.get("manuscript_sha256"):
+                    errors.append("Illustration set review report is bound to a different manuscript")
+            except (OSError, json.JSONDecodeError) as exc:
+                errors.append(f"Illustration set review report is unreadable: {exc}")
+
+    soundtrack = manifest.get("soundtrack_bible") or {}
+    soundtrack_assets = 0
+    if soundtrack.get("enabled") is True:
+        for index, cue in enumerate(soundtrack.get("cues") or []):
+            if not isinstance(cue, dict):
+                continue
+            label = f"soundtrack_bible.cues[{index}]"
+            if cue.get("approval_status") != "approved":
+                errors.append(f"{label}.approval_status must be approved for release")
+            require_text(cue, "reviewer", label, errors, minimum=2)
+            cue_path = project_file(manifest_path.parent, cue.get("asset_path"), f"{label}.asset_path", errors)
+            cue_hash = require_text(cue, "asset_sha256", label, errors, minimum=64)
+            if cue_path:
+                if not cue_path.is_file():
+                    errors.append(f"{label}.asset_path is missing: {cue_path}")
+                else:
+                    soundtrack_assets += 1
+                    if cue_hash != sha256(cue_path):
+                        errors.append(f"{label}.asset_sha256 does not match the cue")
+
+    lockfile_value = str((manifest.get("framework") or {}).get("lockfile") or "")
+    lockfile = project_file(manifest_path.parent, lockfile_value, "framework.lockfile", errors)
+    if lockfile:
+        if not lockfile.is_file():
+            errors.append(f"Project lockfile is missing: {lockfile}")
+        elif LOCK_TOOL.is_file():
+            result = subprocess.run(
+                [sys.executable, str(LOCK_TOOL), str(manifest_path), "--out", str(lockfile), "--check"],
+                text=True,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.STDOUT,
+                check=False,
+            )
+            if result.returncode != 0:
+                errors.append("Project lockfile is stale; regenerate it after all final evidence")
+
     check_no_placeholders(publication, "publication", errors)
     return {
         "status": approval.get("status"),
@@ -1298,7 +1592,9 @@ def check_release(
         "manuscript_sha256": approved_hash,
         "statement": statement,
         "illustration_assets": approved_assets,
+        "illustration_asset_set_sha256": asset_set_hash,
         "publication_placements": len(placement_ids),
+        "soundtrack_assets": soundtrack_assets,
     }
 
 
@@ -1330,14 +1626,17 @@ def run_check(manifest_path: Path, requested_stage: str | None = None) -> dict[s
         errors.append(f"Requested {requested_stage} gate is ahead of manifest stage {manifest_stage}")
 
     settings = quality_settings(manifest, errors)
+    foundation = check_framework_and_rights(manifest, errors, release=STAGE_INDEX[stage] >= STAGE_INDEX["release"])
     concept: dict[str, Any] = {}
     outline: dict[str, Any] = {}
+    continuity_soundtrack: dict[str, Any] = {}
     draft: dict[str, Any] = {}
     revision: dict[str, Any] = {}
     release: dict[str, Any] = {}
     concept = check_concept(manifest, settings, errors)
     if STAGE_INDEX[stage] >= STAGE_INDEX["outline"]:
         outline = check_outline(manifest, settings, concept, errors)
+        continuity_soundtrack = check_continuity_and_soundtrack(manifest, outline, errors)
     if STAGE_INDEX[stage] >= STAGE_INDEX["draft"]:
         draft = check_draft(manifest_path, manifest, settings, outline, errors, warnings)
     if STAGE_INDEX[stage] >= STAGE_INDEX["revision"]:
@@ -1359,8 +1658,10 @@ def run_check(manifest_path: Path, requested_stage: str | None = None) -> dict[s
                 "sha256": sha256(manifest_path) if manifest_path.exists() else None,
             },
             "quality_settings": settings,
+            "framework_and_rights": foundation,
             "concept": concept,
             "outline": outline,
+            "continuity_and_soundtrack": continuity_soundtrack,
             "draft": draft,
             "revision": revision,
             "release": release,

@@ -59,13 +59,14 @@ beats interrupted by explanation.
 
 Review title hierarchy, scene breaks, page rhythm, front/back matter, metadata,
 cover copy, image placement, captions, alt text, orphan/widow behavior, and
-rendered first/last-page proofs. Confirm EPUB and PDF feel like the same edition
+rendered all-page proofs and contact sheet. Confirm EPUB and PDF feel like the same edition
 and every image earns its interruption of prose.
 
 ## Analysis reports
 
-Run the character voice, prose polish, and chapter momentum tools against the
-exact draft. Warnings are revision leads, not automatic deletions. A similar
+Run character voice, prose polish, chapter momentum, scene delivery, continuity,
+reader synthesis, and rights tools against the exact draft. Add the soundtrack
+report when music is enabled. Warnings are revision leads, not automatic deletions. A similar
 voice may be intentional family resemblance; an adverb may carry comic timing;
 a flat passage may be deliberate stillness. Record what the editor inspected,
 what changed or stayed, and why. Bind report contents and reviewer response to
@@ -109,3 +110,17 @@ not invent a human editor, reader response, art approval, or release approval.
 Set approval to `approved` only when a responsible person has reviewed the exact
 final draft, publication configuration, and approved ImageGen asset set. Any
 prose or asset-byte change invalidates its stored hash and requires review.
+
+## Scene-delivery and reader-synthesis passes
+
+For each scene, compare drafted evidence with the planned turn, decision,
+consequence, chemistry move, signature moment, and exit pull. Record
+`delivered`, `revised`, or `waived` for every dimension and cite a concrete
+manuscript quote. A waiver explains why relocating or removing the promise makes
+the book stronger. Judge dramatic effect, not keyword overlap.
+
+Keep individual reader reports intact. A separate accountable editor records
+consensus, meaningful disagreement, target/genre expectation results, confusion
+patterns, delight patterns, revision decisions, and material intentionally left
+unchanged. Never collapse this evidence into average taste. Bind the synthesis
+to the exact manuscript hash.
