@@ -6,6 +6,7 @@ import html
 import importlib.util
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -42,7 +43,12 @@ def ensure_reportlab() -> None:
         return
     if os.environ.get("FORGE_NOVEL_PDF_REEXEC") == "1":
         raise RuntimeError("ReportLab is unavailable after interpreter fallback")
-    candidates = [Path("/usr/bin/python3"), Path("/opt/homebrew/bin/python3"), Path(sys.executable)]
+    candidates = [
+        Path("/Users/nick/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3"),
+        Path("/usr/bin/python3"),
+        Path("/opt/homebrew/bin/python3"),
+        Path(sys.executable),
+    ]
     for candidate in candidates:
         if not candidate.is_file() or str(candidate) == sys.executable:
             continue
@@ -80,6 +86,15 @@ def xhtml_text(value: str) -> str:
     escaped = html.escape(value, quote=False)
     escaped = escaped.replace("—", "&#8212;").replace("–", "&#8211;")
     return escaped
+
+
+def parity_text(value: str) -> str:
+    return " ".join("".join(character.lower() if character.isalnum() else " " for character in value).split())
+
+
+def text_parity_missing(expected: list[str], extracted: str) -> list[str]:
+    haystack = parity_text(extracted)
+    return [item[:160] for item in expected if parity_text(item) not in haystack]
 
 
 def illustration_assets(root: Path, publication: dict[str, Any]) -> dict[str, Path]:
@@ -153,14 +168,27 @@ def build_epub(
     )
     spine = "".join(f"<itemref idref=\"chapter-{index}\"/>" for index in range(1, len(chapter_docs) + 1))
     identifier = str(publication.get("identifier") or identity.get("slug"))
+    accessibility = publication.get("accessibility") or {}
+    access_features = "".join(
+        f"<meta property=\"schema:accessibilityFeature\">{xhtml_text(str(item))}</meta>"
+        for item in accessibility.get("features") or []
+    )
+    access_hazards = "".join(
+        f"<meta property=\"schema:accessibilityHazard\">{xhtml_text(str(item))}</meta>"
+        for item in accessibility.get("hazards") or []
+    )
+    access_summary = xhtml_text(str(accessibility.get("summary") or ""))
     opf = (
         "<?xml version=\"1.0\" encoding=\"utf-8\"?>"
-        "<package xmlns=\"http://www.idpf.org/2007/opf\" version=\"3.0\" unique-identifier=\"book-id\">"
+        "<package xmlns=\"http://www.idpf.org/2007/opf\" version=\"3.0\" unique-identifier=\"book-id\" prefix=\"schema: http://schema.org/\">"
         "<metadata xmlns:dc=\"http://purl.org/dc/elements/1.1/\">"
         f"<dc:identifier id=\"book-id\">{xhtml_text(identifier)}</dc:identifier>"
         f"<dc:title>{xhtml_text(str(identity.get('title') or 'Untitled'))}</dc:title>"
         f"<dc:creator>{xhtml_text(str(publication.get('author') or 'Unknown'))}</dc:creator>"
         f"<dc:language>{xhtml_text(str(publication.get('language') or 'en'))}</dc:language>"
+        "<meta property=\"dcterms:modified\">1980-01-01T00:00:00Z</meta>"
+        f"<meta property=\"schema:accessibilitySummary\">{access_summary}</meta>"
+        f"{access_features}{access_hazards}"
         "</metadata><manifest><item id=\"nav\" href=\"nav.xhtml\" media-type=\"application/xhtml+xml\" properties=\"nav\"/>"
         "<item id=\"css\" href=\"style.css\" media-type=\"text/css\"/>"
         f"{manifest_items}{''.join(image_items)}</manifest><spine>{spine}</spine></package>"
@@ -189,6 +217,7 @@ def build_epub(
         for key, asset in sorted(assets.items()):
             zip_write(zf, f"OEBPS/images/{key}{asset.suffix.lower()}", asset.read_bytes())
     errors: list[str] = []
+    extracted = ""
     with zipfile.ZipFile(path) as zf:
         names = zf.namelist()
         if not names or names[0] != "mimetype" or zf.getinfo("mimetype").compress_type != zipfile.ZIP_STORED:
@@ -200,7 +229,33 @@ def build_epub(
                 ElementTree.fromstring(zf.read(required))
         if zf.testzip():
             errors.append("EPUB zip CRC validation failed")
-    return {"path": str(path), "bytes": path.stat().st_size, "sha256": sha256(path), "ok": not errors, "errors": errors}
+        extracted = " ".join(
+            " ".join(ElementTree.fromstring(zf.read(name)).itertext())
+            for name in names
+            if name.startswith("OEBPS/chapter-") and name.endswith(".xhtml")
+        )
+    expected = [paragraph for scene in sections.values() for paragraph in paragraphs(scene)]
+    missing_text = text_parity_missing(expected, extracted)
+    if missing_text:
+        errors.append(f"EPUB text extraction is missing {len(missing_text)} manuscript paragraph(s)")
+    epubcheck = shutil.which("epubcheck")
+    external = {"available": bool(epubcheck), "required": bool(publication.get("require_external_epubcheck")), "ok": None, "output": ""}
+    if epubcheck:
+        result = subprocess.run([epubcheck, str(path)], text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, check=False)
+        external.update({"ok": result.returncode == 0, "output": result.stdout[-12000:]})
+        if result.returncode != 0:
+            errors.append("External EPUBCheck reported errors")
+    elif external["required"]:
+        errors.append("External EPUBCheck is required but not installed")
+    return {
+        "path": str(path),
+        "bytes": path.stat().st_size,
+        "sha256": sha256(path),
+        "ok": not errors,
+        "errors": errors,
+        "text_parity": {"expected_paragraphs": len(expected), "missing": missing_text},
+        "epubcheck": external,
+    }
 
 
 def build_pdf(
@@ -210,6 +265,7 @@ def build_pdf(
     assets: dict[str, Path],
 ) -> None:
     from reportlab import __path__ as reportlab_paths
+    from reportlab import rl_config
     from reportlab.lib import colors
     from reportlab.lib.enums import TA_CENTER
     from reportlab.lib.pagesizes import A5, LETTER
@@ -223,6 +279,8 @@ def build_pdf(
     pdfmetrics.registerFont(TTFont("ForgeSerif", str(font_root / "Vera.ttf")))
     pdfmetrics.registerFont(TTFont("ForgeSerif-Bold", str(font_root / "VeraBd.ttf")))
     pdfmetrics.registerFont(TTFont("ForgeSerif-Italic", str(font_root / "VeraIt.ttf")))
+    rl_config.defaultFontName = "ForgeSerif"
+    rl_config.canvas_basefontname = "ForgeSerif"
     identity = manifest.get("identity") or {}
     publication = manifest.get("publication") or {}
     typography = publication.get("typography") or {}
@@ -340,9 +398,33 @@ def build_pdf(
     doc.build(story, onFirstPage=footer, onLaterPages=footer)
 
 
-def verify_pdf(path: Path, proof_dir: Path) -> dict[str, Any]:
+def make_pdf_contact_sheet(proofs: list[Path], out: Path) -> None:
+    from PIL import Image, ImageDraw, ImageFont
+
+    tile_w, tile_h, label_h, pad, cols = 260, 360, 28, 12, 4
+    rows = max(1, (len(proofs) + cols - 1) // cols)
+    canvas = Image.new("RGB", (cols * tile_w + (cols + 1) * pad, rows * (tile_h + label_h) + (rows + 1) * pad), (239, 237, 231))
+    draw = ImageDraw.Draw(canvas)
+    font = ImageFont.load_default()
+    for index, proof in enumerate(proofs):
+        with Image.open(proof) as source:
+            image = source.convert("RGB")
+            image.thumbnail((tile_w, tile_h), Image.Resampling.LANCZOS)
+        x = pad + (index % cols) * (tile_w + pad)
+        y = pad + (index // cols) * (tile_h + label_h + pad)
+        tile = Image.new("RGB", (tile_w, tile_h), "white")
+        tile.paste(image, ((tile_w - image.width) // 2, (tile_h - image.height) // 2))
+        canvas.paste(tile, (x, y))
+        draw.text((x + 4, y + tile_h + 7), f"Page {index + 1}", fill=(30, 30, 30), font=font)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    canvas.save(out, "PNG", dpi=(144, 144))
+
+
+def verify_pdf(path: Path, proof_dir: Path, expected: list[str], publication: dict[str, Any]) -> dict[str, Any]:
     pdfinfo = shutil.which("pdfinfo")
     pdftoppm = shutil.which("pdftoppm")
+    pdftotext = shutil.which("pdftotext")
+    pdffonts = shutil.which("pdffonts")
     errors: list[str] = []
     pages = None
     info_output = ""
@@ -356,26 +438,73 @@ def verify_pdf(path: Path, proof_dir: Path) -> dict[str, Any]:
         for line in result.stdout.splitlines():
             if line.startswith("Pages:"):
                 pages = int(line.split(":", 1)[1].strip())
-    proofs: list[str] = []
+    proof_paths: list[Path] = []
     if not pdftoppm:
         errors.append("pdftoppm was not found")
     elif pages:
         proof_dir.mkdir(parents=True, exist_ok=True)
-        targets = sorted({1, pages})
-        for page in targets:
-            prefix = proof_dir / f"page-{page:03d}"
-            result = subprocess.run(
-                [pdftoppm, "-f", str(page), "-l", str(page), "-singlefile", "-png", str(path), str(prefix)],
-                stdout=subprocess.PIPE,
-                stderr=subprocess.STDOUT,
-                check=False,
-            )
-            output = prefix.with_suffix(".png")
-            if result.returncode != 0 or not output.is_file():
-                errors.append(f"Could not render PDF page {page}")
-            else:
-                proofs.append(str(output))
-    return {"ok": not errors, "errors": errors, "pages": pages, "pdfinfo": info_output, "proofs": proofs}
+        current_proof_dir = proof_dir / sha256(path)[:12]
+        current_proof_dir.mkdir(parents=True, exist_ok=True)
+        prefix = current_proof_dir / "page"
+        result = subprocess.run(
+            [pdftoppm, "-r", "96", "-png", str(path), str(prefix)],
+            stdout=subprocess.PIPE,
+            stderr=subprocess.STDOUT,
+            check=False,
+        )
+        proof_paths = sorted(current_proof_dir.glob("page-*.png"))
+        if result.returncode != 0 or len(proof_paths) != pages:
+            errors.append(f"Rendered {len(proof_paths)} of {pages} PDF pages")
+    contact_sheet = proof_dir / "all-pages-contact-sheet.png"
+    if proof_paths:
+        make_pdf_contact_sheet(proof_paths, contact_sheet)
+
+    extracted = ""
+    if not pdftotext:
+        errors.append("pdftotext was not found")
+    else:
+        result = subprocess.run([pdftotext, str(path), "-"], text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, check=False)
+        if result.returncode != 0:
+            errors.append("pdftotext could not extract the PDF")
+        else:
+            extracted = re.sub(r"(?m)^\s*\d+\s*$", "", result.stdout)
+    missing_text = text_parity_missing(expected, extracted)
+    if missing_text:
+        errors.append(f"PDF text extraction is missing {len(missing_text)} manuscript paragraph(s)")
+
+    fonts_output = ""
+    font_rows: list[dict[str, Any]] = []
+    if not pdffonts:
+        errors.append("pdffonts was not found")
+    else:
+        result = subprocess.run([pdffonts, str(path)], text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, check=False)
+        fonts_output = result.stdout
+        if result.returncode != 0:
+            errors.append("pdffonts could not inspect embedded fonts")
+        else:
+            for line in result.stdout.splitlines()[2:]:
+                columns = line.split()
+                if len(columns) >= 7:
+                    embedded = columns[-5].lower() == "yes"
+                    font_rows.append({"name": columns[0], "embedded": embedded})
+                    if not embedded:
+                        errors.append(f"PDF font is not embedded: {columns[0]}")
+
+    print_settings = publication.get("print") or {}
+    print_check = {"enabled": print_settings.get("enabled") is True, "trim_profile": print_settings.get("trim_profile"), "bleed_inches": print_settings.get("bleed_inches")}
+    if print_check["enabled"] and print_settings.get("trim_profile") != (publication.get("typography") or {}).get("trim_profile"):
+        errors.append("Print trim profile differs from the typeset PDF trim profile")
+    return {
+        "ok": not errors,
+        "errors": errors,
+        "pages": pages,
+        "pdfinfo": info_output,
+        "proofs": [str(item) for item in proof_paths],
+        "contact_sheet": str(contact_sheet) if contact_sheet.is_file() else None,
+        "text_parity": {"expected_paragraphs": len(expected), "missing": missing_text},
+        "fonts": {"rows": font_rows, "raw": fonts_output},
+        "print": print_check,
+    }
 
 
 def run_release_gate(manifest_path: Path) -> dict[str, Any]:
@@ -414,15 +543,19 @@ def main() -> int:
     output_root = (args.output_root or root / "output").resolve()
     proof_dir = (args.proof_dir or root / "reports" / "publication-proof").resolve()
     errors: list[str] = []
+    warnings: list[str] = []
     artifacts: dict[str, Any] = {}
     if args.only in {"both", "epub"}:
         epub = build_epub(output_root / "epub" / f"{slug}.epub", manifest, sections, assets)
         artifacts["epub"] = epub
         errors.extend(epub.get("errors") or [])
+        if not (epub.get("epubcheck") or {}).get("available"):
+            warnings.append("External EPUBCheck was not installed; internal EPUB validation and text parity still ran")
     if args.only in {"both", "pdf"}:
         pdf_path = output_root / "pdf" / f"{slug}.pdf"
         build_pdf(pdf_path, manifest, sections, assets)
-        verification = verify_pdf(pdf_path, proof_dir)
+        expected = [paragraph for scene in sections.values() for paragraph in paragraphs(scene)]
+        verification = verify_pdf(pdf_path, proof_dir, expected, publication)
         artifacts["pdf"] = {
             "path": str(pdf_path),
             "bytes": pdf_path.stat().st_size,
@@ -435,7 +568,7 @@ def main() -> int:
         "tool": "novel-release-builder",
         "ok": not errors,
         "errors": errors,
-        "warnings": [],
+        "warnings": warnings,
         "manifest": {"path": str(manifest_path), "sha256": sha256(manifest_path)},
         "manuscript_sha256": manuscript_sha256(files),
         "release_gate": {"ok": gate.get("ok"), "requested_stage": gate.get("requested_stage")},
@@ -446,6 +579,8 @@ def main() -> int:
     print(f"Novel release report: {report}")
     for name, artifact in artifacts.items():
         print(f"{name.upper()}: {artifact['path']}")
+    for warning in warnings:
+        print(f"  [!] {warning}")
     for error in errors:
         print(f"  [x] {error}")
     return 0 if payload["ok"] else 1

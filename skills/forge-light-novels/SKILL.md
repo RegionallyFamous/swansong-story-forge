@@ -27,6 +27,11 @@ judgment and a real reader approval for release.
 
    When using the installed skill outside Story Forge, call the copy under this
    skill's `scripts/` directory directly.
+   Migrate a schema-v2 project without overwriting it:
+
+   ```bash
+   python3 scripts/migrate_light_novel_project.py novels/<slug>/novel.json
+   ```
    For an existing WonderSwan project, begin with an advisory migration audit:
 
    ```bash
@@ -41,7 +46,9 @@ judgment and a real reader approval for release.
 6. Read `references/editorial-passes.md` before a `revision` or `release` gate.
 7. Read `references/publication-and-illustration.md` before commissioning art or
    building an EPUB/PDF.
-8. Validate the current stage:
+8. Read `references/catalog-continuity-and-rights.md` before managing multiple
+   novels, continuity ledgers, release rights, or optional soundtracks.
+9. Validate the current stage:
 
    ```bash
    python3 scripts/check_light_novel_project.py novels/<slug>/novel.json --stage outline
@@ -85,6 +92,12 @@ judgment and a real reader approval for release.
   reader-facing question or pull.
 - Lock an illustration bible with character, location, prop, composition, and
   continuity rules. Generate briefs before production images.
+- Maintain a typed continuity state ledger for time, place, costume, injury,
+  objects, promises, relationships, and knowledge. Every declared transition
+  must name its before/after state and scene evidence.
+- A soundtrack is optional. If enabled, plan character/place/emotional motifs,
+  fun loop hooks, cue purpose, BPM, meter, tonal center, channel roles, and a
+  WonderSwan-specific feature before producing audio.
 - Pass the outline gate before commissioning production illustrations or
   expanding the manuscript.
 
@@ -113,8 +126,16 @@ judgment and a real reader approval for release.
   line/image, tell-a-friend description, next-volume appetite, and the revision
   response. Require both a general reader and an intended-audience reader by
   default.
-- Run the voice, prose, and chapter-momentum reports. Treat warnings as leads,
-  record an editorial response, and bind each report to the manuscript hash.
+- Run the voice, prose, chapter-momentum, scene-delivery, continuity,
+  reader-synthesis, and rights reports. Add the soundtrack report when music is
+  enabled. Treat warnings as leads, record an editorial response, and bind each
+  report to the manuscript hash.
+- Synthesize reader evidence as consensus, meaningful disagreement, genre
+  expectation, confusion, delight, revision decisions, and deliberate
+  non-changes. Never average taste into a single score.
+- Run the cross-novel originality audit and record a human catalog decision.
+  A one-book catalog establishes a baseline; rerun when another manuscript
+  enters revision.
 
 ### Release
 
@@ -128,7 +149,17 @@ judgment and a real reader approval for release.
 - Require ImageGen provenance, approved prompts, approved art, and exact asset
   hashes for every cover and interior illustration. Programmatic art is allowed
   only for clearly labeled test fixtures, never production art.
-- Freeze evidence by hash, then build and inspect both EPUB and PDF outputs.
+- Review the complete art set on a contact sheet. Check composition variety,
+  character and prop continuity, eye line, accidental lettering/artifacts, and
+  must-show/must-avoid delivery. Bind per-image and set approval to asset hashes.
+- Confirm the original, fan-work, or licensed lane. A fan-work lane cannot be
+  treated as commercial clearance; this workflow records decisions but does not
+  provide legal advice.
+- Freeze the framework, manuscript, reports, art, and music evidence in
+  `novel.lock.json`, then build and inspect both EPUB and PDF outputs.
+- Require accessibility metadata, text-extraction parity, embedded fonts, every
+  PDF page rendered into a contact sheet, and external EPUBCheck when the
+  project marks it required.
 
 ## Adaptation
 
@@ -168,13 +199,32 @@ judgment and a real reader approval for release.
   modifiers, repeated openings, and rhythm leads without auto-deleting voice.
 - `scripts/report_chapter_momentum.py`: verify scene rhythm, chapter hooks, and
   signature-moment coverage.
+- `scripts/report_scene_delivery.py`: compare each scene's drafted evidence with
+  its turn, decision, consequence, chemistry, signature, and exit-pull promises.
+- `scripts/report_novel_continuity.py`: resolve the typed state ledger and expose
+  mismatched before/after or final states.
+- `scripts/synthesize_reader_feedback.py`: preserve reader consensus,
+  disagreement, confusion, delight, and revision decisions without averaging.
+- `scripts/report_rights_release_lane.py`: audit original, fan-work, and licensed
+  release boundaries as a workflow guard.
+- `scripts/report_soundtrack_bible.py`: validate optional motifs, fun hooks,
+  WonderSwan channel plans, loop intent, assets, and approvals.
 - `scripts/make_imagegen_illustration_briefs.py`: turn the illustration bible
   into production-ready ImageGen prompt sheets.
+- `scripts/review_novel_illustrations.py`: build a review-only contact sheet and
+  validate hash-bound image and set approvals.
 - `scripts/build_series_bible.py`: consolidate volume promises, canon, arcs,
   protected mysteries, and future hooks across `novels/`.
+- `scripts/audit_novel_catalog.py`: compare books for copied prose and repeated
+  premise, relationship, ending, rhythm, title, and composition defaults.
+- `scripts/status_novel_catalog.py`: produce JSON and Markdown dashboards with
+  stages, counts, stale evidence, approvals, and the next useful action.
+- `scripts/migrate_light_novel_project.py`: migrate schema v2 to v3 safely.
+- `scripts/lock_light_novel_project.py`: create or check the deterministic
+  evidence and framework lockfile.
 - `scripts/build_novel_release.py`: build deterministic EPUB and typeset PDF
-  editions, validate the EPUB container, inspect PDF metadata, and render first
-  and last page proofs.
+  editions; run EPUBCheck when available, compare extracted text, inspect font
+  embedding, and render every PDF page plus a complete contact sheet.
 - `assets/starter/`: canonical project, manuscript, and reader-test templates.
 - `references/quality-standard.md`: creative quality contract and anti-filler
   rules.
@@ -185,6 +235,8 @@ judgment and a real reader approval for release.
   target-reader enjoyment, reader enjoyment evidence, and genre profiles.
 - `references/publication-and-illustration.md`: ImageGen provenance,
   illustration continuity, publication metadata, EPUB/PDF, and series bibles.
+- `references/catalog-continuity-and-rights.md`: schema migration, lockfiles,
+  catalog originality/status, continuity, rights lanes, and soundtrack bibles.
 
 YAML manifests are supported when PyYAML is available to the active interpreter
 or another standard local Python discovered by the tools. JSON remains the

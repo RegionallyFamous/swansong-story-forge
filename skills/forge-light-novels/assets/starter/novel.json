@@ -1,6 +1,22 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "stage": "concept",
+  "framework": {
+    "profile": "forge-light-novels",
+    "profile_version": "3.0.0",
+    "lockfile": "novel.lock.json"
+  },
+  "rights_release": {
+    "mode": "original",
+    "release_scope": "private",
+    "rights_holder": "TODO: author or rights holder",
+    "source_franchises": [],
+    "attribution": "TODO: credit and ownership statement",
+    "restrictions": ["TODO: release boundary or clearance requirement"],
+    "commercial_clearance": "not-applicable",
+    "reviewer": "TODO: accountable rights reviewer",
+    "release_statement": "TODO: why this release lane is appropriate"
+  },
   "identity": {
     "slug": "__SLUG__",
     "title": "__TITLE__",
@@ -63,6 +79,28 @@
     "canon": [],
     "protected_mysteries": [],
     "future_hooks": []
+  },
+  "continuity_ledger": {
+    "initial_states": [
+      {"id": "story-time", "type": "time", "state": "TODO: exact opening time anchor"},
+      {"id": "primary-location", "type": "location", "state": "TODO: opening location state"},
+      {"id": "core-relationship", "type": "relationship", "state": "TODO: opening permission, trust, or status state"}
+    ],
+    "events": [
+      {"id": "continuity-event-01", "scene_id": "scene-01", "entity_id": "core-relationship", "before": "TODO: must match initial state", "after": "TODO: changed state", "evidence": "TODO: scene-specific cause of the change"}
+    ],
+    "final_states": [
+      {"entity_id": "story-time", "state": "TODO: final time state"},
+      {"entity_id": "primary-location", "state": "TODO: final location state"},
+      {"entity_id": "core-relationship", "state": "TODO: final relationship state"}
+    ]
+  },
+  "soundtrack_bible": {
+    "enabled": false,
+    "release_mode": "none",
+    "master_motif": {},
+    "motifs": [],
+    "cues": []
   },
   "cast": [
     {
@@ -220,7 +258,8 @@
         "asset_path": "",
         "asset_sha256": "",
         "approval_status": "pending",
-        "reviewer": ""
+        "reviewer": "",
+        "art_review": {"verdict": "pending", "reviewer": "", "reviewed_asset_sha256": "", "checklist": {}, "issues": [], "resolution": ""}
       },
       {
         "id": "interior-01",
@@ -237,9 +276,22 @@
         "asset_path": "",
         "asset_sha256": "",
         "approval_status": "pending",
-        "reviewer": ""
+        "reviewer": "",
+        "art_review": {"verdict": "pending", "reviewer": "", "reviewed_asset_sha256": "", "checklist": {}, "issues": [], "resolution": ""}
       }
-    ]
+    ],
+    "set_review": {
+      "status": "pending",
+      "reviewer": "",
+      "asset_set_sha256": "",
+      "report_path": "reports/illustration-set-review.json",
+      "report_sha256": "",
+      "contact_sheet_path": "reports/illustration-review/contact-sheet.png",
+      "consistency_finding": "",
+      "composition_finding": "",
+      "artifact_finding": "",
+      "resolution": ""
+    }
   },
   "manuscript": {
     "directory": "manuscript",
@@ -264,6 +316,15 @@
       "leading": 15,
       "margin_inches": 0.65
     },
+    "accessibility": {
+      "summary": "TODO: describe accessible reading order, navigation, and image descriptions",
+      "features": ["tableOfContents", "alternativeText", "readingOrder"],
+      "hazards": ["none"],
+      "alt_text_reviewed": false,
+      "reading_order_reviewed": false
+    },
+    "print": {"enabled": false, "trim_profile": "trade-5x8", "bleed_inches": 0.0},
+    "require_external_epubcheck": false,
     "front_matter": ["TODO: copyright, dedication, or content note"],
     "back_matter": ["TODO: acknowledgments, series note, or author note"],
     "cover": {"illustration_id": "cover-01", "asset_path": "", "asset_sha256": "", "alt_text": "TODO"},
@@ -309,11 +370,36 @@
     "analysis_reports": [
       {"tool": "character-voice", "path": "reports/character-voice-report.json", "sha256": "", "manuscript_sha256": "", "reviewer_response": ""},
       {"tool": "prose-polish", "path": "reports/prose-polish-report.json", "sha256": "", "manuscript_sha256": "", "reviewer_response": ""},
-      {"tool": "chapter-momentum", "path": "reports/chapter-momentum-report.json", "sha256": "", "manuscript_sha256": "", "reviewer_response": ""}
+      {"tool": "chapter-momentum", "path": "reports/chapter-momentum-report.json", "sha256": "", "manuscript_sha256": "", "reviewer_response": ""},
+      {"tool": "scene-delivery", "path": "reports/scene-delivery-report.json", "sha256": "", "manuscript_sha256": "", "reviewer_response": ""},
+      {"tool": "continuity", "path": "reports/continuity-report.json", "sha256": "", "manuscript_sha256": "", "reviewer_response": ""},
+      {"tool": "reader-synthesis", "path": "reports/reader-synthesis-report.json", "sha256": "", "manuscript_sha256": "", "reviewer_response": ""},
+      {"tool": "rights-release", "path": "reports/rights-release-report.json", "sha256": "", "manuscript_sha256": "", "reviewer_response": ""}
     ],
+    "scene_delivery_reviews": [],
     "revision_ledger": [],
     "scorecard": [],
     "reader_tests": [],
+    "reader_feedback_synthesis": {
+      "reviewer": "",
+      "manuscript_sha256": "",
+      "consensus": [],
+      "meaningful_disagreements": [],
+      "genre_expectations": [],
+      "confusion_patterns": [],
+      "delight_patterns": [],
+      "revision_decisions": [],
+      "intentionally_not_changed": []
+    },
+    "catalog_originality_review": {
+      "status": "pending",
+      "reviewer": "",
+      "manuscript_sha256": "",
+      "report_path": "reports/catalog-originality-report.json",
+      "report_sha256": "",
+      "findings": [],
+      "decision": ""
+    },
     "release_approval": {
       "status": "pending",
       "reviewer": "",

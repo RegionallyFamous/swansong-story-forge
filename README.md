@@ -41,15 +41,17 @@ pixels.
 ## Forge the novel before the cartridge
 
 The reusable light-novel framework keeps story quality separate from build
-quality. Schema v2 adds causal scene cards, genre modules, series continuity,
-relationship chemistry, signature moments, emotional rhythm, voice/prose/
-momentum reports, an ImageGen illustration bible, nine editorial passes, a
-15-part scorecard, unprimed general and target-reader tests, and EPUB/PDF release
-proofs tied to exact manuscript and asset hashes.
+quality. Schema v3 adds causal scene cards, typed continuity, scene-delivery
+evidence, genre and series contracts, relationship chemistry, signature moments,
+reader-feedback synthesis, rights lanes, optional soundtrack bibles, ImageGen-only
+production art with full-set review, nine editorial passes, a 15-part scorecard,
+catalog originality/status tools, project lockfiles, and full-book EPUB/PDF
+preflight tied to exact manuscript, report, art, and music hashes.
 
 ```bash
 python3 scripts/create_light_novel_project.py my-story --title "My Story" --genre-profile mystery
 python3 scripts/check_light_novel_project.py novels/my-story/novel.json --stage concept
+python3 scripts/lock_light_novel_project.py novels/my-story/novel.json
 python3 scripts/build_novel_release.py novels/my-story/novel.json
 ```
 
