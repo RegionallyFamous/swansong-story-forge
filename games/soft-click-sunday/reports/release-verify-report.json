@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260717T025205Z-601cc1fcb52a.zip",
-      "bytes": 8617668,
-      "sha256": "e58678ef3327c06edb9577d2bbc1eeab5100bcde56a8422b3843851ff6117c1c"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260719T171441Z-23ee6a099720.zip",
+      "bytes": 8444587,
+      "sha256": "5cc0a2e0cb9ead0e72ee050203606c81c0d7f045bbdae92471e5576c402e6726"
     },
     "entries": 69,
     "members": 69,
@@ -37,7 +37,7 @@
         "member": "reports/soft-click-sunday-qa-report.json",
         "exists": true,
         "bytes": 2181,
-        "sha256": "95b742ad6e23d593238c9cd9825ea38dcb1644788d9a30eb351053162c09d51d"
+        "sha256": "86faf4e704f15b1aff3208cad29a13b1f380c60ccb7be55c7fbae115d05bc9ca"
       }
     },
     "runtime_inputs": {
@@ -142,8 +142,8 @@
       "schema": "wscvn-swansong-playthrough-v2",
       "app": {
         "path": "/Applications/SwanSong.app",
-        "version": "0.2.0",
-        "build": "3",
+        "version": "0.4.3",
+        "build": "9",
         "bundle_identifier": "com.regionallyfamous.swansong"
       },
       "route_count": 18,
@@ -1610,9 +1610,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "e07250b62590ef5187dbe40a75249fde10d3f3314542c50c670d3b55edcb75ba",
+        "expected_sha256": "e1639d0f47602134bd762eda16464aac0268b045c40c4fbe0c46e4d693c2419d",
         "exists": true,
-        "sha256": "e07250b62590ef5187dbe40a75249fde10d3f3314542c50c670d3b55edcb75ba"
+        "sha256": "e1639d0f47602134bd762eda16464aac0268b045c40c4fbe0c46e4d693c2419d"
       },
       "packaged_source_count": 2,
       "backgrounds": {
@@ -1698,8 +1698,8 @@
     "rom": {
       "member": "rom/soft-click-sunday.wsc",
       "bytes": 8388608,
-      "sha256": "601cc1fcb52a88eb8cf6e1209cd316e83684c1577dbc375b807e63ba95d982ed",
-      "md5": "0xbf7bb449aafe6b4a15285ea1b6a7460e"
+      "sha256": "23ee6a09972012969835702d120f8f83d7f16a406555ca278c7a8b896f1552be",
+      "md5": "0xcd7d33f544b3b4b9c8cd8fc16f12ac0e"
     },
     "review_sheets_report": {
       "present": true,
@@ -1830,7 +1830,7 @@
       "member": "rom/soft-click-sunday.wsc",
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/runtime-local/soft-click-sunday.wsc",
       "bytes": 8388608,
-      "sha256": "601cc1fcb52a88eb8cf6e1209cd316e83684c1577dbc375b807e63ba95d982ed"
+      "sha256": "23ee6a09972012969835702d120f8f83d7f16a406555ca278c7a8b896f1552be"
     },
     "manifest_artifacts": {
       "project": {
@@ -1844,9 +1844,9 @@
         "present": true,
         "member": "rom/soft-click-sunday.wsc",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/runtime-local/soft-click-sunday.wsc",
-        "sha256": "601cc1fcb52a88eb8cf6e1209cd316e83684c1577dbc375b807e63ba95d982ed",
-        "md5": "0xbf7bb449aafe6b4a15285ea1b6a7460e",
-        "checksum": "0xf81e"
+        "sha256": "23ee6a09972012969835702d120f8f83d7f16a406555ca278c7a8b896f1552be",
+        "md5": "0xcd7d33f544b3b4b9c8cd8fc16f12ac0e",
+        "checksum": "0xecf6"
       }
     },
     "release_summary": {

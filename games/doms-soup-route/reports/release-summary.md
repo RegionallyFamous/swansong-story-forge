@@ -2,12 +2,12 @@
 
 - Slug: `doms-soup-route`
 - ROM: `doms-soup-route.wsc`
-- ROM SHA-256: `c59eeebb1c0e67ae833def8a933c307d0f5ed1ae21723d0dea843333ef3a3496`
+- ROM SHA-256: `ed779d39d0563032343b4d793792861512c4fd882812552c2d4bd50bda70b5df`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0x63d8` / `0x63d8`
+- Recorded/real checksum: `0x6478` / `0x6478`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (4 routes; app 0.2.0 build 3)
+- SwanSong compiled-route playthrough: pass (4 routes; app 0.4.3 build 9)
 
 ## Content
 

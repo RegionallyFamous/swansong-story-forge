@@ -2,7 +2,7 @@
   "schema_version": 5,
   "ok": true,
   "build_mode": "full",
-  "built_at_utc": "2026-07-18T00:52:17.185941+00:00",
+  "built_at_utc": "2026-07-19T15:11:50.093435+00:00",
   "runtime": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
   "project": {
     "path": "/Users/nick/Documents/GitHub/swansong-story-forge/projects/signal-before-dawn-slice.wscvn.json",
@@ -12,7 +12,7 @@
   "rom": {
     "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/signal-before-dawn-slice.wsc",
     "size_bytes": 8388608,
-    "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+    "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
   },
   "toolchain": {
     "wonderful_toolchain": "/opt/wonderful",
@@ -149,7 +149,7 @@
     "rom_output_elf": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/build/signal-before-dawn-slice/signal-before-dawn-slice.elf",
       "bytes": 787249,
-      "sha256": "ff2ee404d39f5b4db1ea1d200371166bc44ccd81b17cb1d59564f2703f78801b"
+      "sha256": "51fccf8231273e2e9384d10c65f3c7f91d220348fe9bfe2c63d480dde19e7bba"
     }
   },
   "generated_header_counts": {
@@ -1037,7 +1037,7 @@
       "asset_provenance": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/asset-provenance.json",
         "bytes": 100112,
-        "sha256": "e03fd8745bfe8da6940cc8f4fe451f6774f8b17244c8d09eea134fba093aaa96",
+        "sha256": "bf7d5b1ac22deef4600aac492ec4e99f1b75a985d46998d304c6887db1604c65",
         "outputs": 38
       },
       "node_count": 46,
@@ -1049,7 +1049,7 @@
   },
   "graphics_contract": {
     "ok": true,
-    "generated_at_utc": "2026-07-18T00:51:59.191374+00:00",
+    "generated_at_utc": "2026-07-19T15:11:32.519611+00:00",
     "errors": [],
     "warnings": [],
     "facts": {
@@ -4616,7 +4616,7 @@
   },
   "text_contract": {
     "ok": true,
-    "generated_at_utc": "2026-07-18T00:51:59.276832+00:00",
+    "generated_at_utc": "2026-07-19T15:11:32.600705+00:00",
     "errors": [],
     "warnings": [],
     "facts": {
@@ -4922,7 +4922,7 @@
   },
   "visual_contract": {
     "ok": true,
-    "generated_at_utc": "2026-07-18T00:52:00.285422+00:00",
+    "generated_at_utc": "2026-07-19T15:11:33.590892+00:00",
     "errors": [],
     "warnings": [],
     "facts": {
@@ -7117,7 +7117,7 @@
   },
   "visual_review": {
     "ok": true,
-    "generated_at_utc": "2026-07-18T00:52:01.440648+00:00",
+    "generated_at_utc": "2026-07-19T15:11:34.583900+00:00",
     "errors": [],
     "warnings": [],
     "facts": {
@@ -9480,7 +9480,7 @@
     "schema_version": 1,
     "ok": true,
     "ready_for_small_light_novel": true,
-    "generated_at_utc": "2026-07-18T00:52:06.151770+00:00",
+    "generated_at_utc": "2026-07-19T15:11:39.135307+00:00",
     "errors": [],
     "warnings": [],
     "facts": {
@@ -10057,7 +10057,7 @@
         "qa": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/qa-report.json",
           "ok": true,
-          "stable_sha256": "36e2b08fc51c568532fa91825132ffa93e2db45ab42df37ffe28403407457b25"
+          "stable_sha256": "47a4bf158de45b01a46753ac3a4d077d5afefa4e81108ca164b4e52677539ae8"
         },
         "graphics_contract": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/graphics-contract-report.json",
@@ -10099,9 +10099,9 @@
       "mednafen_version": "1.32.1",
       "module": "wswan(WonderSwan)",
       "rom_size_reported": "8192KiB",
-      "rom_md5": "0x7d0db23c3b8e22df1ffcf83b7227b226",
-      "recorded_checksum": "0x8c5c",
-      "real_checksum": "0x8c5c"
+      "rom_md5": "0x2c2df7f48edaa51d89fdeba0457df1d3",
+      "recorded_checksum": "0x818c",
+      "real_checksum": "0x818c"
     },
     "verification": {
       "boot": {
@@ -10132,6 +10132,6 @@
     "result_scope": "boot-and-checksum",
     "exit_mode": "metadata-timeout-terminated",
     "rom": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/signal-before-dawn-slice.wsc",
-    "output_excerpt": "Starting Mednafen 1.32.1\n  Using module: wswan(WonderSwan)\n   ROM:       8192KiB\n   ROM MD5:   0x7d0db23c3b8e22df1ffcf83b7227b226\n   Recorded Checksum:  0x8c5c\n   Real Checksum:      0x8c5c"
+    "output_excerpt": "Starting Mednafen 1.32.1\n  Using module: wswan(WonderSwan)\n   ROM:       8192KiB\n   ROM MD5:   0x2c2df7f48edaa51d89fdeba0457df1d3\n   Recorded Checksum:  0x818c\n   Real Checksum:      0x818c"
   }
 }

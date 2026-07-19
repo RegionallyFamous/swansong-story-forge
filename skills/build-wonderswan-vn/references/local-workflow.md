@@ -41,7 +41,7 @@ Use these paths and commands for Nick's current Mac setup.
   `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/selftest_wscvn_visual_contract.py`
 - Reusable starter light-novel readiness checker:
   `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_light_novel_readiness.py`
-- Reusable schema-v2 novel framework guide:
+- Reusable schema-v3 novel framework guide:
   `/Users/nick/Documents/GitHub/swansong-story-forge/docs/light-novel-framework.md`
 - Novel voice, prose, and momentum reports:
   `/Users/nick/Documents/GitHub/swansong-story-forge/scripts/report_character_voice.py`,

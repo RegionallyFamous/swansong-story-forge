@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260717T024746Z-1e58d672a2d7.zip",
-      "bytes": 5800356,
-      "sha256": "b02a7c548e0b6a7d64d97962ca07804df07b6b2e9c54e7fc736707c6eb9ae767"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260719T165054Z-22bd0d459a75.zip",
+      "bytes": 5788421,
+      "sha256": "2744acefba8a9298850fa92c37ce52a1c0baa9d7c481815a53bfc26682294db6"
     },
     "entries": 51,
     "members": 51,
@@ -37,7 +37,7 @@
         "member": "reports/last-blue-spine-qa-report.json",
         "exists": true,
         "bytes": 2539,
-        "sha256": "f5c8a91938ea65ee0620cebfd455f6b55ed571b7488844733ced150de3a80033"
+        "sha256": "b912c71cba3aa8e1c069d67e40d859fa3f326e798327696f8d3952b05e9446f3"
       }
     },
     "runtime_inputs": {
@@ -142,8 +142,8 @@
       "schema": "wscvn-swansong-playthrough-v2",
       "app": {
         "path": "/Applications/SwanSong.app",
-        "version": "0.2.0",
-        "build": "3",
+        "version": "0.4.3",
+        "build": "9",
         "bundle_identifier": "com.regionallyfamous.swansong"
       },
       "route_count": 9,
@@ -827,9 +827,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "f1052d6106f82104ba881159847a04fbbdd891b1f27400d39521dabd94ac5205",
+        "expected_sha256": "aaf5a6919c47a1d4a8092cea51cbb226ba21c637c37b8e1d5c0c3191896adbef",
         "exists": true,
-        "sha256": "f1052d6106f82104ba881159847a04fbbdd891b1f27400d39521dabd94ac5205"
+        "sha256": "aaf5a6919c47a1d4a8092cea51cbb226ba21c637c37b8e1d5c0c3191896adbef"
       },
       "packaged_source_count": 2,
       "backgrounds": {
@@ -915,8 +915,8 @@
     "rom": {
       "member": "rom/last-blue-spine.wsc",
       "bytes": 8388608,
-      "sha256": "1e58d672a2d7344567f87486d420399de77c4ab33133fbbc0781fd18f10ff889",
-      "md5": "0xd8c8b7472169dc66a23380a7c5a5bfe0"
+      "sha256": "22bd0d459a75d69e2f6c198874c0b84450d9159f266cd1cbd72a78510ea625b1",
+      "md5": "0x0f75821f8f1582139003a52d3d09f298"
     },
     "review_sheets_report": {
       "present": true,
@@ -1009,7 +1009,7 @@
       "member": "rom/last-blue-spine.wsc",
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/runtime-local/last-blue-spine.wsc",
       "bytes": 8388608,
-      "sha256": "1e58d672a2d7344567f87486d420399de77c4ab33133fbbc0781fd18f10ff889"
+      "sha256": "22bd0d459a75d69e2f6c198874c0b84450d9159f266cd1cbd72a78510ea625b1"
     },
     "manifest_artifacts": {
       "project": {
@@ -1023,9 +1023,9 @@
         "present": true,
         "member": "rom/last-blue-spine.wsc",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/runtime-local/last-blue-spine.wsc",
-        "sha256": "1e58d672a2d7344567f87486d420399de77c4ab33133fbbc0781fd18f10ff889",
-        "md5": "0xd8c8b7472169dc66a23380a7c5a5bfe0",
-        "checksum": "0xc3e7"
+        "sha256": "22bd0d459a75d69e2f6c198874c0b84450d9159f266cd1cbd72a78510ea625b1",
+        "md5": "0x0f75821f8f1582139003a52d3d09f298",
+        "checksum": "0xdcc5"
       }
     },
     "release_summary": {

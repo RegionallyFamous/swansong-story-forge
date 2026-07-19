@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260717T024535Z-1cb337e3e183.zip",
-      "bytes": 1146255,
-      "sha256": "fbe46e3fd6dd99a07a55a4fc862a01cc5412ce4e68bf00f42d22dcbb64b4bf89"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260719T164044Z-43b4913aa8d8.zip",
+      "bytes": 1118588,
+      "sha256": "19ea932df511ea59e7bb2d60591f55cbe813085456142a661fe32ee122c2f82e"
     },
     "entries": 51,
     "members": 51,
@@ -37,7 +37,7 @@
         "member": "reports/catalog-after-midnight-qa-report.json",
         "exists": true,
         "bytes": 2893,
-        "sha256": "06d865012b38ac8aa8d2d96d79543d53c7b00bdf6c202b49d421e56d579c62b5"
+        "sha256": "d863c235691920fb0ec1297204431ecb107cdaeec181aab856f1cd7d3f206e2e"
       }
     },
     "runtime_inputs": {
@@ -142,8 +142,8 @@
       "schema": "wscvn-swansong-playthrough-v2",
       "app": {
         "path": "/Applications/SwanSong.app",
-        "version": "0.2.0",
-        "build": "3",
+        "version": "0.4.3",
+        "build": "9",
         "bundle_identifier": "com.regionallyfamous.swansong"
       },
       "route_count": 9,
@@ -881,9 +881,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "7758e1a4081837a893cbec5c7cf67bdb1c39e287384f19a8d9182af3e4d0f585",
+        "expected_sha256": "39cd6de19ebf83a0af1b40903a0dffc2e1a0ee6abd6607f81767bad1841c0118",
         "exists": true,
-        "sha256": "7758e1a4081837a893cbec5c7cf67bdb1c39e287384f19a8d9182af3e4d0f585"
+        "sha256": "39cd6de19ebf83a0af1b40903a0dffc2e1a0ee6abd6607f81767bad1841c0118"
       },
       "packaged_source_count": 2,
       "backgrounds": {
@@ -969,8 +969,8 @@
     "rom": {
       "member": "rom/catalog-after-midnight.wsc",
       "bytes": 8388608,
-      "sha256": "1cb337e3e18357dbaa250a05b6deda7a869830975ec3aadd2d64608c0f636e92",
-      "md5": "0xcf75f9c1415cd4883b8e72c1471080bd"
+      "sha256": "43b4913aa8d8a8d32e3c33f9e3fd2b821ce484ffe6b9afb1d62497d58f1742de",
+      "md5": "0x864eb2006105c3c1dd10f9ee7ce8e15c"
     },
     "review_sheets_report": {
       "present": true,
@@ -1072,7 +1072,7 @@
       "member": "rom/catalog-after-midnight.wsc",
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
       "bytes": 8388608,
-      "sha256": "1cb337e3e18357dbaa250a05b6deda7a869830975ec3aadd2d64608c0f636e92"
+      "sha256": "43b4913aa8d8a8d32e3c33f9e3fd2b821ce484ffe6b9afb1d62497d58f1742de"
     },
     "manifest_artifacts": {
       "project": {
@@ -1086,9 +1086,9 @@
         "present": true,
         "member": "rom/catalog-after-midnight.wsc",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
-        "sha256": "1cb337e3e18357dbaa250a05b6deda7a869830975ec3aadd2d64608c0f636e92",
-        "md5": "0xcf75f9c1415cd4883b8e72c1471080bd",
-        "checksum": "0x3258"
+        "sha256": "43b4913aa8d8a8d32e3c33f9e3fd2b821ce484ffe6b9afb1d62497d58f1742de",
+        "md5": "0x864eb2006105c3c1dd10f9ee7ce8e15c",
+        "checksum": "0x208f"
       }
     },
     "release_summary": {

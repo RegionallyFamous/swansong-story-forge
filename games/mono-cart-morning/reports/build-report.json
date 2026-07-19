@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-17T02:45:55.691263+00:00",
+  "generated_at_utc": "2026-07-19T16:51:01.557098+00:00",
   "errors": [],
   "facts": {
     "slug": "mono-cart-morning",
@@ -86,51 +86,51 @@
       "quarantined": [
         {
           "path": "src/game_data.h",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/runtime-stale/20260717T024549824597Z/src/game_data.h",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/runtime-stale/20260719T165055768557Z/src/game_data.h",
           "kind": "file"
         },
         {
           "path": "src/game_data.c",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/runtime-stale/20260717T024549824597Z/src/game_data.c",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/runtime-stale/20260719T165055768557Z/src/game_data.c",
           "kind": "file"
         },
         {
           "path": "mono-cart-morning.wsc",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/runtime-stale/20260717T024549824597Z/mono-cart-morning.wsc",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/runtime-stale/20260719T165055768557Z/mono-cart-morning.wsc",
           "kind": "file"
         },
         {
           "path": "build/mono-cart-morning/src/main.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/runtime-stale/20260717T024549824597Z/build/mono-cart-morning/src/main.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/runtime-stale/20260719T165055768557Z/build/mono-cart-morning/src/main.o",
           "kind": "file"
         },
         {
           "path": "build/mono-cart-morning/src/main.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/runtime-stale/20260717T024549824597Z/build/mono-cart-morning/src/main.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/runtime-stale/20260719T165055768557Z/build/mono-cart-morning/src/main.d",
           "kind": "file"
         },
         {
           "path": "build/mono-cart-morning/src/game_data.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/runtime-stale/20260717T024549824597Z/build/mono-cart-morning/src/game_data.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/runtime-stale/20260719T165055768557Z/build/mono-cart-morning/src/game_data.o",
           "kind": "file"
         },
         {
           "path": "build/mono-cart-morning/src/game_data.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/runtime-stale/20260717T024549824597Z/build/mono-cart-morning/src/game_data.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/runtime-stale/20260719T165055768557Z/build/mono-cart-morning/src/game_data.d",
           "kind": "file"
         },
         {
           "path": "build/mono-cart-morning/mono-cart-morning_stage1.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/runtime-stale/20260717T024549824597Z/build/mono-cart-morning/mono-cart-morning_stage1.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/runtime-stale/20260719T165055768557Z/build/mono-cart-morning/mono-cart-morning_stage1.elf",
           "kind": "file"
         },
         {
           "path": "build/mono-cart-morning/mono-cart-morning.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/runtime-stale/20260717T024549824597Z/build/mono-cart-morning/mono-cart-morning.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/runtime-stale/20260719T165055768557Z/build/mono-cart-morning/mono-cart-morning.elf",
           "kind": "file"
         }
       ],
-      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/runtime-stale/20260717T024549824597Z"
+      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/runtime-stale/20260719T165055768557Z"
     },
     "runtime_source": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
     "asset_builder": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/build_mono_cart_morning.py",
@@ -138,27 +138,27 @@
     "rom": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
       "bytes": 8388608,
-      "sha256": "053a7389833e11b32b76b88eb28bc114ec4968c77516c5864e0c1addd293b700"
+      "sha256": "5394a66feb0571a753d068e243ae3e5bf5ff69df144c4b403f9d8b45f341d340"
     },
     "smoke_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/emulator-smoke-report.json",
       "bytes": 1190,
-      "sha256": "b5aef519d6146ee548e6b746ec7980b6028b7485b0bc268d116d91a6a81d7ec4"
+      "sha256": "9c09101d780aac4233f04aaf14dcd448225a6319355ff37e012469e0ca871538"
     },
     "readiness_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/game-readiness-report.json",
       "bytes": 27506,
-      "sha256": "7c3c2f6ee641fdf5d27d8233ea69b23fbd1d66a7776d88fd2ba70f0a8a717489"
+      "sha256": "1c54af0208459f1bdc5944c685569e3081f0f1147822ffa6246709e33b9cc201"
     },
     "graphics_contract_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/graphics-contract-report.json",
       "bytes": 58307,
-      "sha256": "7b3b004d97331c13620ed7ce7ba5d46335125d7a187d3a9bcba99fbf4ebc800b"
+      "sha256": "f8e1632e1b44f20686fe2e721c6df4c75d8b660b0614a9b87a60a50b1fb71f94"
     },
     "audit_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/game-audit-report.json",
       "bytes": 3028,
-      "sha256": "16e0fa768e425fbed74ed9ebae3f3697d0dc249aacbc6900acc14119609e39e4"
+      "sha256": "253a0877acdbf940473f8141a6b76ea3a50b87e2b8dd9c22ac0c3d26dc5f8ab8"
     },
     "commands": [
       {
@@ -255,7 +255,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/mono-cart-morning/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/mono-cart-morning/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/mono-cart-morning/mono-cart-morning_stage1.elf build/mono-cart-morning/src/main.o build/mono-cart-morning/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o mono-cart-morning.wsc --output-elf build/mono-cart-morning/mono-cart-morning.elf build/mono-cart-morning/mono-cart-morning_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 16 21:45 mono-cart-morning.wsc"
+        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/mono-cart-morning/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/mono-cart-morning/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/mono-cart-morning/mono-cart-morning_stage1.elf build/mono-cart-morning/src/main.o build/mono-cart-morning/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o mono-cart-morning.wsc --output-elf build/mono-cart-morning/mono-cart-morning.elf build/mono-cart-morning/mono-cart-morning_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 19 11:50 mono-cart-morning.wsc"
       },
       {
         "name": "smoke",
@@ -268,7 +268,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning",
         "returncode": 0,
-        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xf5dd\nVisual verification not performed; no emulator screenshot proof was bound"
+        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x0926\nVisual verification not performed; no emulator screenshot proof was bound"
       },
       {
         "name": "audit",

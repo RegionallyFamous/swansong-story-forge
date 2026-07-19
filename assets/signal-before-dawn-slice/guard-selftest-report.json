@@ -1,36 +1,36 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-18T01:04:28.137533+00:00",
-  "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260718T010251Z-2eb8786ad867.zip",
+  "generated_at_utc": "2026-07-19T16:35:48.637494+00:00",
+  "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260719T151718Z-650f729eda3b.zip",
   "errors": [],
   "cases": [
     {
       "name": "valid-release",
-      "zip": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260718T010251Z-2eb8786ad867.zip",
+      "zip": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260719T151718Z-650f729eda3b.zip",
       "expected_ok": true,
       "actual_ok": true,
       "passed": true,
       "errors": [],
       "facts": {
         "zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260718T010251Z-2eb8786ad867.zip",
-          "bytes": 52776885,
-          "sha256": "95ece7a76d9a19b2f698321a19ae45b0b381fc4dc9aef6cdaba60f4d0e6ea7d4"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260719T151718Z-650f729eda3b.zip",
+          "bytes": 52804697,
+          "sha256": "924d797fd13f7e6092bb07851cb52e25bd31dfb86751e7f3bbcb8861f7080700"
         },
-        "entries": 190,
-        "members": 190,
+        "entries": 201,
+        "members": 201,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 189,
+          "files": 200,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 189,
+          "checked": 200,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -265,13 +265,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -288,13 +288,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -328,31 +328,31 @@
     },
     {
       "name": "valid-noisy-source-tree-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/valid-noisy-source-tree-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/valid-noisy-source-tree-report.zip",
       "expected_ok": true,
       "actual_ok": true,
       "passed": true,
       "errors": [],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/valid-noisy-source-tree-report.zip",
-          "bytes": 52776888,
-          "sha256": "4b19806146fd52e31b93e62f37e89ae5666383508a96b5c9de72fa0f4eca9efc"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/valid-noisy-source-tree-report.zip",
+          "bytes": 52804704,
+          "sha256": "c025276f9f09c3f6c78ef47e887fb79a520e7c3a246eb5e49056e763c85471f3"
         },
-        "entries": 190,
-        "members": 190,
+        "entries": 201,
+        "members": 201,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 189,
+          "files": 200,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 189,
+          "checked": 200,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -587,13 +587,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -610,13 +610,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -650,7 +650,7 @@
     },
     {
       "name": "invalid-zip",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/invalid.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/invalid.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -659,7 +659,7 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/invalid.zip",
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/invalid.zip",
           "bytes": 23,
           "sha256": "7501a6005d2666b2af31abe0a73d69b67983fa969cf6872fa42763180ed237a3"
         }
@@ -667,7 +667,7 @@
     },
     {
       "name": "missing-manifest",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-manifest.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-manifest.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -676,19 +676,19 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-manifest.zip",
-          "bytes": 52766078,
-          "sha256": "edca27c90ba730b5c1c82c1aecd19b4bb66b24c6ca6e0117b93d960bd497a34c"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-manifest.zip",
+          "bytes": 52793253,
+          "sha256": "c413b99e0f066d0c9379d03980cce946ce2ea7449e0624e9d002921d8db787fd"
         },
-        "entries": 189,
-        "members": 189,
+        "entries": 200,
+        "members": 200,
         "duplicate_members": [],
         "unsafe_members": []
       }
     },
     {
       "name": "invalid-manifest-json",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/invalid-manifest-json.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/invalid-manifest-json.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -697,19 +697,19 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/invalid-manifest-json.zip",
-          "bytes": 52766202,
-          "sha256": "21599b062427fea3c801df3f17dda50a6bccf86f65b156ee6f62b874eb427118"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/invalid-manifest-json.zip",
+          "bytes": 52793377,
+          "sha256": "9d1a26647b1b62456688694bab44be5bfa12de4c7e5845529f014f96efd6d168"
         },
-        "entries": 190,
-        "members": 190,
+        "entries": 201,
+        "members": 201,
         "duplicate_members": [],
         "unsafe_members": []
       }
     },
     {
       "name": "invalid-report-json",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/invalid-report-json.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/invalid-report-json.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -719,31 +719,31 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/invalid-report-json.zip",
-          "bytes": 52770976,
-          "sha256": "7bee626a394214314b9b58b8d8e7ff55f47af8b8fed9e1eab3d501b095be35fe"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/invalid-report-json.zip",
+          "bytes": 52798791,
+          "sha256": "3600ae32bc58715c48cc06a09ad739f7c6961760b5a91537997ecad8ea18abfd"
         },
-        "entries": 190,
-        "members": 190,
+        "entries": 201,
+        "members": 201,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 189,
+          "files": 200,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 189,
+          "checked": 200,
           "missing": [],
           "mismatches": [
             {
               "member": "reports/qa-report.json",
               "current": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/qa-report.json",
               "packaged_sha256": "e1a1fdc9fc1f4a4bb1ade5d3d5737f607901505927073603291f5a525e444657",
-              "current_sha256": "cee3563e24a17aba48ef95802301f281be73d615200f0e4e910eae53eb17ba4a"
+              "current_sha256": "bbd47ff7306746354f6492da7b083327f537f776f4fab1dd7b84c85088ea009f"
             }
           ],
           "stable_report_diffs": [
@@ -978,13 +978,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -1001,13 +1001,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -1041,7 +1041,7 @@
     },
     {
       "name": "stale-build-report-graphics-contract",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/stale-build-report-graphics-contract.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/stale-build-report-graphics-contract.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -1051,31 +1051,31 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/stale-build-report-graphics-contract.zip",
-          "bytes": 52776924,
-          "sha256": "92c4ceea36bde31c162f48441bd939889b13999139e74e87fe50e28c17eb8498"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/stale-build-report-graphics-contract.zip",
+          "bytes": 52804730,
+          "sha256": "1685457e8748cf2b5a85d5c6d654c69dc4cb87bc130829791b1f0a88af299e67"
         },
-        "entries": 190,
-        "members": 190,
+        "entries": 201,
+        "members": 201,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 189,
+          "files": 200,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 189,
+          "checked": 200,
           "missing": [],
           "mismatches": [
             {
               "member": "reports/build-report.json",
               "current": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/build-report.json",
-              "packaged_sha256": "cce8e5aa4471db323d5fbb1e66d1832bc6102434d0de8eba55fa2aee661a0744",
-              "current_sha256": "ab58a804f39c0c65088f7a1400483ac4895c5ace3c8ab0caaeaebcb650874853"
+              "packaged_sha256": "a1e153b2672d1169ad0f07eec4afd0948d3e583b3c34c9d77018cb7e23f4938c",
+              "current_sha256": "5510f15e815de51833ab87b83c5e65a2d077a7a4d05bf59f7ee6a4c5d7ce4e8c"
             }
           ],
           "stable_report_diffs": [
@@ -1310,13 +1310,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -1333,13 +1333,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -1373,7 +1373,7 @@
     },
     {
       "name": "stale-build-report-light-novel-readiness",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/stale-build-report-light-novel-readiness.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/stale-build-report-light-novel-readiness.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -1383,31 +1383,31 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/stale-build-report-light-novel-readiness.zip",
-          "bytes": 52776918,
-          "sha256": "450243ee5945af01559dc20e506feb71d373981fff61039f4769b71b0a0c1b7d"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/stale-build-report-light-novel-readiness.zip",
+          "bytes": 52804725,
+          "sha256": "71b40d38582024b3fbbaec20c0266187c5e4966545ada82f0bc183bf2a74a9e0"
         },
-        "entries": 190,
-        "members": 190,
+        "entries": 201,
+        "members": 201,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 189,
+          "files": 200,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 189,
+          "checked": 200,
           "missing": [],
           "mismatches": [
             {
               "member": "reports/build-report.json",
               "current": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/build-report.json",
-              "packaged_sha256": "d369e550de4e2fabec6a45121ecf7f81abcbfa95b0e1b66d30500bfe9d479cc9",
-              "current_sha256": "ab58a804f39c0c65088f7a1400483ac4895c5ace3c8ab0caaeaebcb650874853"
+              "packaged_sha256": "3b823aa4ab85db3d4db2cdb9fb07fec5e207fd1f10af53088c6aea9145ae0e62",
+              "current_sha256": "5510f15e815de51833ab87b83c5e65a2d077a7a4d05bf59f7ee6a4c5d7ce4e8c"
             }
           ],
           "stable_report_diffs": [
@@ -1642,13 +1642,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -1665,13 +1665,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -1705,7 +1705,7 @@
     },
     {
       "name": "stale-build-report-rom-byte-count",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/stale-build-report-rom-byte-count.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/stale-build-report-rom-byte-count.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -1715,31 +1715,31 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/stale-build-report-rom-byte-count.zip",
-          "bytes": 52776886,
-          "sha256": "d9417201ce0dc8529c43e7301f033d62be6cda7f818dfc3200d58b5b9c1add8d"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/stale-build-report-rom-byte-count.zip",
+          "bytes": 52804697,
+          "sha256": "15c7a815e6ecb92d24dff046ee3cc4d548cb6f3996927b2ba472ce0cb75a2623"
         },
-        "entries": 190,
-        "members": 190,
+        "entries": 201,
+        "members": 201,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 189,
+          "files": 200,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 189,
+          "checked": 200,
           "missing": [],
           "mismatches": [
             {
               "member": "reports/build-report.json",
               "current": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/build-report.json",
-              "packaged_sha256": "c0ec76de378efbeb2ff4ac584f64a54981c682aa45daf33a32fdac9321420a0c",
-              "current_sha256": "ab58a804f39c0c65088f7a1400483ac4895c5ace3c8ab0caaeaebcb650874853"
+              "packaged_sha256": "f33be5e3bc0593a55bf7a3214bad57d1fa909236698521aea771e354ebc8d673",
+              "current_sha256": "5510f15e815de51833ab87b83c5e65a2d077a7a4d05bf59f7ee6a4c5d7ce4e8c"
             }
           ],
           "stable_report_diffs": [
@@ -1974,13 +1974,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -1997,13 +1997,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -2039,7 +2039,7 @@
     },
     {
       "name": "stale-build-report-project-byte-count",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/stale-build-report-project-byte-count.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/stale-build-report-project-byte-count.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -2049,31 +2049,31 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/stale-build-report-project-byte-count.zip",
-          "bytes": 52776885,
-          "sha256": "ef33f5c7202949966e673fea8a97938454f5fb937f35eda1ae2f8f0914d0a6d1"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/stale-build-report-project-byte-count.zip",
+          "bytes": 52804697,
+          "sha256": "a568e188fc997521e773b4ee39592b72311dd3910c0e57258311796015ea551d"
         },
-        "entries": 190,
-        "members": 190,
+        "entries": 201,
+        "members": 201,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 189,
+          "files": 200,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 189,
+          "checked": 200,
           "missing": [],
           "mismatches": [
             {
               "member": "reports/build-report.json",
               "current": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/build-report.json",
-              "packaged_sha256": "64aa2563c576c4371e48133570efdd86c238fc91b2d5b593fa5e6c39d0712d79",
-              "current_sha256": "ab58a804f39c0c65088f7a1400483ac4895c5ace3c8ab0caaeaebcb650874853"
+              "packaged_sha256": "8dc66bc7a9710a9dae11bc7b0dbee1c7c62926b47e444d6f703964ade59dfa01",
+              "current_sha256": "5510f15e815de51833ab87b83c5e65a2d077a7a4d05bf59f7ee6a4c5d7ce4e8c"
             }
           ],
           "stable_report_diffs": [
@@ -2308,13 +2308,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -2331,13 +2331,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -2373,7 +2373,7 @@
     },
     {
       "name": "tampered-text-preview",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/tampered-text-preview.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/tampered-text-preview.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -2383,24 +2383,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/tampered-text-preview.zip",
-          "bytes": 52776881,
-          "sha256": "2fcdb8081a581640a18962d6ada9cf771b8c484af420a1e4c7c5fe8962b3de56"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/tampered-text-preview.zip",
+          "bytes": 52804695,
+          "sha256": "6de8bfb83700a07eb0317a53688d0fe76f54b4b1d5e41ff6ed16b1acfc485bb8"
         },
-        "entries": 190,
-        "members": 190,
+        "entries": 201,
+        "members": 201,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 189,
+          "files": 200,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 189,
+          "checked": 200,
           "missing": [],
           "mismatches": [
             {
@@ -2642,13 +2642,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -2665,13 +2665,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -2705,7 +2705,7 @@
     },
     {
       "name": "tampered-project",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/tampered-project.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/tampered-project.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -2720,24 +2720,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/tampered-project.zip",
-          "bytes": 52776878,
-          "sha256": "412c328b81828203c61ec5e7a8157660552d6fc0e181919aa55e8ae05cfee47a"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/tampered-project.zip",
+          "bytes": 52804690,
+          "sha256": "8f8c391ec55549d1cfc5900687ae7f22665076c4fd4a62fc9005a6b8028ff86e"
         },
-        "entries": 190,
-        "members": 190,
+        "entries": 201,
+        "members": 201,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 189,
+          "files": 200,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 189,
+          "checked": 200,
           "missing": [],
           "mismatches": [
             {
@@ -2979,13 +2979,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -3002,13 +3002,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474453,
@@ -3042,7 +3042,7 @@
     },
     {
       "name": "tampered-visual-contract",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/tampered-visual-contract.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/tampered-visual-contract.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -3052,24 +3052,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/tampered-visual-contract.zip",
-          "bytes": 52776885,
-          "sha256": "9bcff9e229611f20a30895934ae3eefd2683e762bbff214fb3a2064586f5f2d5"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/tampered-visual-contract.zip",
+          "bytes": 52804697,
+          "sha256": "1fd5556d7e92b15f8a53690567ff6e840f17d700072cc21df4f93c3ef96efa82"
         },
-        "entries": 190,
-        "members": 190,
+        "entries": 201,
+        "members": 201,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 189,
+          "files": 200,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 189,
+          "checked": 200,
           "missing": [],
           "mismatches": [
             {
@@ -3311,13 +3311,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -3334,13 +3334,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -3374,7 +3374,7 @@
     },
     {
       "name": "tampered-skill-mirror",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/tampered-skill-mirror.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/tampered-skill-mirror.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -3385,24 +3385,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/tampered-skill-mirror.zip",
-          "bytes": 52776901,
-          "sha256": "d0a0ab6da44df44dc23757cf20943a52604482f8f1be93c2a037f9116ba6a2f2"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/tampered-skill-mirror.zip",
+          "bytes": 52804713,
+          "sha256": "a036104dfdc82cd49f4b81d88f3da15928dc0483ae271eb82f9920d5453c7303"
         },
-        "entries": 190,
-        "members": 190,
+        "entries": 201,
+        "members": 201,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 189,
+          "files": 200,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 189,
+          "checked": 200,
           "missing": [],
           "mismatches": [
             {
@@ -3644,13 +3644,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -3667,13 +3667,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -3707,7 +3707,7 @@
     },
     {
       "name": "tampered-novel-skill",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/tampered-novel-skill.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/tampered-novel-skill.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -3716,24 +3716,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/tampered-novel-skill.zip",
-          "bytes": 52776905,
-          "sha256": "48fcf7eceec3d12d33a26a79ee057f9a233beb1ec3e6e669000b8a325f8c7f7f"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/tampered-novel-skill.zip",
+          "bytes": 52804717,
+          "sha256": "1e49e572e8b5574e1c38ca133c3f0bc096639bfd7280c99fcf8494d2ab3f41f2"
         },
-        "entries": 190,
-        "members": 190,
+        "entries": 201,
+        "members": 201,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 189,
+          "files": 200,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 189,
+          "checked": 200,
           "missing": [],
           "mismatches": [
             {
@@ -3975,13 +3975,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -3998,13 +3998,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -4038,7 +4038,7 @@
     },
     {
       "name": "tampered-readme-current-workspace",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/tampered-readme-current-workspace.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/tampered-readme-current-workspace.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -4047,24 +4047,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/tampered-readme-current-workspace.zip",
-          "bytes": 52776902,
-          "sha256": "2d943a0dc9c07f03a3e77288139c475cdbd9f8713f812116a817cf8d77a6f4a2"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/tampered-readme-current-workspace.zip",
+          "bytes": 52804714,
+          "sha256": "68b7f7e7700719904bd96eae0295bb1e114d61e84e7d772d26dc83b60c595974"
         },
-        "entries": 190,
-        "members": 190,
+        "entries": 201,
+        "members": 201,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 189,
+          "files": 200,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 189,
+          "checked": 200,
           "missing": [],
           "mismatches": [
             {
@@ -4306,13 +4306,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -4329,13 +4329,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -4369,32 +4369,32 @@
     },
     {
       "name": "archive-only-cli-skips-current-workspace",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/archive-only-current-workspace-drift.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/archive-only-current-workspace-drift.zip",
       "expected_ok": true,
       "actual_ok": true,
       "passed": true,
       "errors": [],
       "returncode": 0,
-      "output": "Release verify report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/archive-only-report.json\nRelease verification passed",
-      "archive_report": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/archive-only-report.json",
+      "output": "Release verify report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/archive-only-report.json\nRelease verification passed",
+      "archive_report": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/archive-only-report.json",
       "default_report": "/private/tmp/wscvn-signal-archive-verify-report.json",
       "default_report_is_temp": true,
       "live_report_unchanged": true,
       "facts": {
         "zip": {
-          "path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/archive-only-current-workspace-drift.zip",
-          "bytes": 52776902,
-          "sha256": "8324923c4a9488ff6523e9998dbd9c2e9e940b8b3af2521e410ca94d47366de5"
+          "path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/archive-only-current-workspace-drift.zip",
+          "bytes": 52804714,
+          "sha256": "6867028a6b5280f6207808cf45034b5f3eda35c4a03bc2ea3dfc898ed50ef76a"
         },
-        "entries": 190,
-        "members": 190,
+        "entries": 201,
+        "members": 201,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 189,
+          "files": 200,
           "duplicate_paths": []
         },
         "current_workspace": {
@@ -4611,13 +4611,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -4634,13 +4634,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -4675,7 +4675,7 @@
     },
     {
       "name": "tampered-rom",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/tampered-rom.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/tampered-rom.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -4693,31 +4693,31 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/tampered-rom.zip",
-          "bytes": 52776886,
-          "sha256": "06e911def5d9c1ffc4d0c3df897aaf60a86a420dc677a8b56d9bb929dd3754f7"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/tampered-rom.zip",
+          "bytes": 52804697,
+          "sha256": "39facb37a9b9287669322e26e2b2e9da9cfeddc3ebfa43f886e905411930f2a4"
         },
-        "entries": 190,
-        "members": 190,
+        "entries": 201,
+        "members": 201,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 189,
+          "files": 200,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 189,
+          "checked": 200,
           "missing": [],
           "mismatches": [
             {
               "member": "rom/signal-before-dawn-slice.wsc",
               "current": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/signal-before-dawn-slice.wsc",
-              "packaged_sha256": "a6665381bc6acc0958297d4fda7e47b52c8d88514afc78574e42309dc830c7c0",
-              "current_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "packaged_sha256": "fa2bf4427cdf2e9954eaf9b5253e51c72c82cf43f253c500ab928018508e8121",
+              "current_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             }
           ],
           "stable_report_diffs": [
@@ -4952,13 +4952,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "a6665381bc6acc0958297d4fda7e47b52c8d88514afc78574e42309dc830c7c0"
+              "sha256": "fa2bf4427cdf2e9954eaf9b5253e51c72c82cf43f253c500ab928018508e8121"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -4975,13 +4975,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "a6665381bc6acc0958297d4fda7e47b52c8d88514afc78574e42309dc830c7c0",
-          "md5": "0x8d456e565a382b91da4997ed7ed11216"
+          "sha256": "fa2bf4427cdf2e9954eaf9b5253e51c72c82cf43f253c500ab928018508e8121",
+          "md5": "0xb9aa79a14bc77f96a27c22f2f4dcf267"
         },
         "project": {
           "bytes": 474460,
@@ -5015,7 +5015,7 @@
     },
     {
       "name": "tampered-manifest",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/tampered-manifest.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/tampered-manifest.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -5024,24 +5024,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/tampered-manifest.zip",
-          "bytes": 52776852,
-          "sha256": "5e6305a128deec2f8246ecc1f08de306535ac81fc63843632a49b0815c7710af"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/tampered-manifest.zip",
+          "bytes": 52804662,
+          "sha256": "17da2fe91439f5a1a925a1b4ddd0adf474191f24cb2a9bb72627a29724e7966e"
         },
-        "entries": 190,
-        "members": 190,
+        "entries": 201,
+        "members": 201,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 189,
+          "files": 200,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 189,
+          "checked": 200,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -5276,13 +5276,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -5299,13 +5299,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -5339,7 +5339,7 @@
     },
     {
       "name": "duplicate-manifest-entry",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/duplicate-manifest-entry.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/duplicate-manifest-entry.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -5348,26 +5348,26 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/duplicate-manifest-entry.zip",
-          "bytes": 52776937,
-          "sha256": "73cf1881937c248dd13645d25799246f69cf0caf7ae2f2ac0493e30fd3c26c0a"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/duplicate-manifest-entry.zip",
+          "bytes": 52804755,
+          "sha256": "480434a8841dfd92b70013f891f4bb67f60caaafb4b5a41b153b5e782570d8b2"
         },
-        "entries": 190,
-        "members": 190,
+        "entries": 201,
+        "members": 201,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 190,
+          "files": 201,
           "duplicate_paths": [
             "assets/backgrounds/beacon_lens.png"
           ]
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 190,
+          "checked": 201,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -5602,13 +5602,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -5625,13 +5625,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -5665,7 +5665,7 @@
     },
     {
       "name": "extra-member",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/extra-member.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/extra-member.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -5674,24 +5674,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/extra-member.zip",
-          "bytes": 52777046,
-          "sha256": "3cb4c7c10a04796d857ca5c949e942a5e8eb0d08e997ac0a74f5584bf3c1e954"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/extra-member.zip",
+          "bytes": 52804858,
+          "sha256": "3ec36343951e987f6df2c37e1f4857ebd85826b59cb72ebc85199f8e48dbc981"
         },
-        "entries": 191,
-        "members": 191,
+        "entries": 202,
+        "members": 202,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 189,
+          "files": 200,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 189,
+          "checked": 200,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -5926,13 +5926,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -5949,13 +5949,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -5989,7 +5989,7 @@
     },
     {
       "name": "missing-audit-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-audit-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-audit-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -5998,24 +5998,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-audit-guard-report.zip",
-          "bytes": 52775096,
-          "sha256": "50462dd215b669cf25febaf9440cd32463c60ff934664a91f7d630e4c5de621b"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-audit-guard-report.zip",
+          "bytes": 52802903,
+          "sha256": "723a57378b4f742c2e51aebe9322630a5552c3591740da55f5a805e34102ce42"
         },
-        "entries": 189,
-        "members": 189,
+        "entries": 200,
+        "members": 200,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 188,
+          "files": 199,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 188,
+          "checked": 199,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -6249,13 +6249,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -6272,13 +6272,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -6312,7 +6312,7 @@
     },
     {
       "name": "missing-source-tree-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-source-tree-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-source-tree-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -6321,24 +6321,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-source-tree-guard-report.zip",
-          "bytes": 52774060,
-          "sha256": "03f389f17401cf8f297ae32dd4e146718bd9b4362f0d97346df4277b5d2f9bb5"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-source-tree-guard-report.zip",
+          "bytes": 52801872,
+          "sha256": "bc8ee4bf1a7e06368b8bac1ded1b5f35e519b4cb2ddd961b89bb4b2e5e161bb5"
         },
-        "entries": 189,
-        "members": 189,
+        "entries": 200,
+        "members": 200,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 188,
+          "files": 199,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 188,
+          "checked": 199,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -6572,13 +6572,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -6595,13 +6595,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -6635,7 +6635,7 @@
     },
     {
       "name": "missing-sprite-approval-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-sprite-approval-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-sprite-approval-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -6644,24 +6644,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-sprite-approval-guard-report.zip",
-          "bytes": 52775800,
-          "sha256": "9e4bb88438a2354d2ab36e067c474d8134e653dfd4d55c5e7445af12c4e65d0c"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-sprite-approval-guard-report.zip",
+          "bytes": 52803615,
+          "sha256": "1c2514e3f373fead7b775fb8854766de1afc88ced9cfa9a0d33158a0c49dcbe6"
         },
-        "entries": 189,
-        "members": 189,
+        "entries": 200,
+        "members": 200,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 188,
+          "files": 199,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 188,
+          "checked": 199,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -6895,13 +6895,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -6918,13 +6918,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -6958,7 +6958,7 @@
     },
     {
       "name": "missing-skill-mirror-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-skill-mirror-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-skill-mirror-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -6967,24 +6967,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-skill-mirror-guard-report.zip",
-          "bytes": 52775357,
-          "sha256": "57394de5b3c2e3cab7624f9eeda37c78d4b2239ba84c38a96ae570c5c9578c70"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-skill-mirror-guard-report.zip",
+          "bytes": 52803175,
+          "sha256": "3a49fcf8735f89120f0af9d6f95c16d26c2d201afb1deb1bdb04058688fc2a68"
         },
-        "entries": 189,
-        "members": 189,
+        "entries": 200,
+        "members": 200,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 188,
+          "files": 199,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 188,
+          "checked": 199,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -7218,13 +7218,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -7241,13 +7241,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -7281,7 +7281,7 @@
     },
     {
       "name": "missing-signal-ship-gate-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-signal-ship-gate-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-signal-ship-gate-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -7290,24 +7290,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-signal-ship-gate-guard-report.zip",
-          "bytes": 52774675,
-          "sha256": "a0d6d02a65bd127b4cd7a51bda4faa5713c0377b97d66cad5e82789498a57a44"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-signal-ship-gate-guard-report.zip",
+          "bytes": 52802402,
+          "sha256": "e541afd2f5828dfc6f5d0594ec5c3c63d31dd545a88582ea7e2db1603203a0c9"
         },
-        "entries": 189,
-        "members": 189,
+        "entries": 200,
+        "members": 200,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 188,
+          "files": 199,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 188,
+          "checked": 199,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -7541,13 +7541,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -7564,13 +7564,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -7604,7 +7604,7 @@
     },
     {
       "name": "missing-graphics-contract-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-graphics-contract-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-graphics-contract-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -7613,24 +7613,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-graphics-contract-report.zip",
-          "bytes": 52768260,
-          "sha256": "1cac5fb14afe65e587c9d5de0236c5b8e6691eeaf99a6caa8167501e1af3410d"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-graphics-contract-report.zip",
+          "bytes": 52796073,
+          "sha256": "bafca33d64e00815ea932d02fbe9bf4f8624b5eb063d714d49612af74cae9303"
         },
-        "entries": 189,
-        "members": 189,
+        "entries": 200,
+        "members": 200,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 188,
+          "files": 199,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 188,
+          "checked": 199,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -7864,13 +7864,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -7887,13 +7887,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -7927,7 +7927,7 @@
     },
     {
       "name": "missing-graphics-contract-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-graphics-contract-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-graphics-contract-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -7936,24 +7936,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-graphics-contract-guard-report.zip",
-          "bytes": 52775177,
-          "sha256": "661185b3933a9f81683fb06f37928f03eb0e4623e7aa54f3736deab8bfc59343"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-graphics-contract-guard-report.zip",
+          "bytes": 52802994,
+          "sha256": "dbc8e266bd3843350a714c459357729f18c6598d0eabeeabc950b5d573418af0"
         },
-        "entries": 189,
-        "members": 189,
+        "entries": 200,
+        "members": 200,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 188,
+          "files": 199,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 188,
+          "checked": 199,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -8187,13 +8187,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -8210,13 +8210,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -8250,7 +8250,7 @@
     },
     {
       "name": "missing-text-contract-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-text-contract-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-text-contract-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -8261,24 +8261,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-text-contract-report.zip",
-          "bytes": 52774821,
-          "sha256": "95faf972482c87f5e89d82574c4c551429cdad79a7b036ad5f1fc3201dd88114"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-text-contract-report.zip",
+          "bytes": 52802631,
+          "sha256": "e4e608b814b47aeb200d5c1c65084ae639faa018b2e5b347de529678270a8bd0"
         },
-        "entries": 189,
-        "members": 189,
+        "entries": 200,
+        "members": 200,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 188,
+          "files": 199,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 188,
+          "checked": 199,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -8512,13 +8512,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -8535,13 +8535,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -8555,7 +8555,7 @@
     },
     {
       "name": "missing-text-contract-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-text-contract-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-text-contract-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -8564,24 +8564,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-text-contract-guard-report.zip",
-          "bytes": 52775913,
-          "sha256": "9cd045b42bc7dd8fd43287ab30da4125da4180fa2943469290cee6e851c7eb31"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-text-contract-guard-report.zip",
+          "bytes": 52803728,
+          "sha256": "ad73ebff45f2665a2d77643a1b972b0a0cbe382bfe1609c65195f01a84417b9b"
         },
-        "entries": 189,
-        "members": 189,
+        "entries": 200,
+        "members": 200,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 188,
+          "files": 199,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 188,
+          "checked": 199,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -8815,13 +8815,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -8838,13 +8838,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -8878,7 +8878,7 @@
     },
     {
       "name": "missing-visual-contract-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-visual-contract-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-visual-contract-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -8887,24 +8887,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-visual-contract-report.zip",
-          "bytes": 52771934,
-          "sha256": "a01838d0fc778476b60f9491772d087f9a5dd9667074bf14a546dc12cf427ba0"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-visual-contract-report.zip",
+          "bytes": 52799744,
+          "sha256": "d19552e6eef85c4e134d0627f77a08ba8183a9ef099acefe8dbcaf8d934bd839"
         },
-        "entries": 189,
-        "members": 189,
+        "entries": 200,
+        "members": 200,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 188,
+          "files": 199,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 188,
+          "checked": 199,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -9138,13 +9138,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -9161,13 +9161,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -9197,7 +9197,7 @@
     },
     {
       "name": "missing-visual-contract-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-visual-contract-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-visual-contract-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -9206,24 +9206,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-visual-contract-guard-report.zip",
-          "bytes": 52775428,
-          "sha256": "9eac7d0b16c45215f23a5391dc20c84ef45465f442915bb53401f681f4eb8db6"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-visual-contract-guard-report.zip",
+          "bytes": 52803241,
+          "sha256": "94de17e11f332095346cb3c3ffdae84a4713b6c8aaa14308b2cf1029bec65168"
         },
-        "entries": 189,
-        "members": 189,
+        "entries": 200,
+        "members": 200,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 188,
+          "files": 199,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 188,
+          "checked": 199,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -9457,13 +9457,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -9480,13 +9480,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -9520,7 +9520,7 @@
     },
     {
       "name": "missing-light-novel-readiness-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-light-novel-readiness-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-light-novel-readiness-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -9529,24 +9529,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-light-novel-readiness-report.zip",
-          "bytes": 52773518,
-          "sha256": "225e754f22311136170ae32bc62661fc8c06f74faf66ba65890f65b6ceecc2d8"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-light-novel-readiness-report.zip",
+          "bytes": 52801333,
+          "sha256": "b96792d08468ed6c4f9cb592b022aeef3d769086acbb16bf9cd60498bdf55aee"
         },
-        "entries": 189,
-        "members": 189,
+        "entries": 200,
+        "members": 200,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 188,
+          "files": 199,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 188,
+          "checked": 199,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -9780,13 +9780,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -9803,13 +9803,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -9843,7 +9843,7 @@
     },
     {
       "name": "missing-light-novel-readiness-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-light-novel-readiness-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-light-novel-readiness-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -9852,24 +9852,24 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/missing-light-novel-readiness-guard-report.zip",
-          "bytes": 52776072,
-          "sha256": "8166ada85f6ab51754b95e9ad8e1b1d60b2614dade0b22fd8e062c718228a92b"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/missing-light-novel-readiness-guard-report.zip",
+          "bytes": 52803887,
+          "sha256": "f88095951213c8c728750fb1e321ee4cd30f8da36ba9877ce856dbf01a061c30"
         },
-        "entries": 189,
-        "members": 189,
+        "entries": 200,
+        "members": 200,
         "duplicate_members": [],
         "unsafe_members": [],
         "manifest": {
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 188,
+          "files": 199,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 188,
+          "checked": 199,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -10103,13 +10103,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -10126,13 +10126,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -10166,7 +10166,7 @@
     },
     {
       "name": "duplicate-member",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/duplicate-member.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/duplicate-member.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -10175,12 +10175,12 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/duplicate-member.zip",
-          "bytes": 52778131,
-          "sha256": "68249448a60bf937116d64292a29fb8bbc987302ab2f5c2a98a4c5e283b48f8c"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/duplicate-member.zip",
+          "bytes": 52805943,
+          "sha256": "86fc3dc781aae9d8a883e483082a8190e741b40390b8a970e4be25789d511b0a"
         },
-        "entries": 191,
-        "members": 190,
+        "entries": 202,
+        "members": 201,
         "duplicate_members": [
           "docs/README.md"
         ],
@@ -10189,12 +10189,12 @@
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 189,
+          "files": 200,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 189,
+          "checked": 200,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -10429,13 +10429,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -10452,13 +10452,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -10492,7 +10492,7 @@
     },
     {
       "name": "unsafe-member-path",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/unsafe-member.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/unsafe-member.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -10502,12 +10502,12 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/unsafe-member.zip",
-          "bytes": 52777012,
-          "sha256": "d241898fc7d41cd72b4de0b17f6dd92adec69ed8335c2b44a72a9900137e42cd"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/unsafe-member.zip",
+          "bytes": 52804824,
+          "sha256": "0d92f81342ff0cd197dcbca7fd9c2789e8f3726e25b4165b44da851bc1a9d3f7"
         },
-        "entries": 191,
-        "members": 191,
+        "entries": 202,
+        "members": 202,
         "duplicate_members": [],
         "unsafe_members": [
           "../escape.txt"
@@ -10516,12 +10516,12 @@
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 189,
+          "files": 200,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 189,
+          "checked": 200,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -10756,13 +10756,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -10779,13 +10779,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,
@@ -10819,23 +10819,23 @@
     },
     {
       "name": "unsafe-manifest-path",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/unsafe-manifest.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/unsafe-manifest.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
       "errors": [
         "Zip contains unsafe member paths: ../escape.txt",
-        "Manifest file entry 190 has unsafe path: ../escape.txt",
+        "Manifest file entry 201 has unsafe path: ../escape.txt",
         "Zip contains unmanifested members: ../escape.txt"
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-n5h51x8c/unsafe-manifest.zip",
-          "bytes": 52777069,
-          "sha256": "b22f722f35a49a932fab4724f0eee2d630195159f258c0462a975989d36e53b1"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-3snzd6j7/unsafe-manifest.zip",
+          "bytes": 52804883,
+          "sha256": "e65f3ca8d501999962139b6fbe6f9afca7dc975c1271b31822dcbf15a5f8b161"
         },
-        "entries": 191,
-        "members": 191,
+        "entries": 202,
+        "members": 202,
         "duplicate_members": [],
         "unsafe_members": [
           "../escape.txt"
@@ -10844,12 +10844,12 @@
           "schema_version": 1,
           "title": "Signal Before Dawn: Vertical Slice",
           "build_mode": "full",
-          "files": 190,
+          "files": 201,
           "duplicate_paths": []
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-          "checked": 189,
+          "checked": 200,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [
@@ -11084,13 +11084,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+              "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+              "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -11107,13 +11107,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+            "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-          "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+          "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
         },
         "project": {
           "bytes": 474460,

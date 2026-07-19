@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-18T01:00:27.068208+00:00",
+  "generated_at_utc": "2026-07-19T16:34:05.829494+00:00",
   "errors": [],
   "warnings": [],
   "cases": [
@@ -14,56 +14,56 @@
       "target": {
         "name": "signal-before-dawn-slice",
         "kind": "signal-slice",
-        "release_root": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/ok/releases/signal-before-dawn-slice",
+        "release_root": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/ok/releases/signal-before-dawn-slice",
         "archive_count": 2,
         "archive_bytes": 10,
         "soft_keep": 1,
         "older_than_soft_keep": 1,
-        "oldest_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/ok/releases/signal-before-dawn-slice/20260101T000000Z-old.zip",
-        "latest_zip_by_name": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/ok/releases/signal-before-dawn-slice/20260103T000000Z-current.zip",
+        "oldest_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/ok/releases/signal-before-dawn-slice/20260101T000000Z-old.zip",
+        "latest_zip_by_name": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/ok/releases/signal-before-dawn-slice/20260103T000000Z-current.zip",
         "release_report": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/ok/assets/signal-before-dawn-slice/release-report.json",
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/ok/assets/signal-before-dawn-slice/release-report.json",
           "exists": true,
           "bytes": 293,
-          "sha256": "b5fa06ea5043076757c1cd3d8214d19db597e68e594f077bbf285381b9e0c5c8"
+          "sha256": "bbc179167c7f13d85679565a5a25be400eabc1a1d5dbe6a4bd73badac26a7a0b"
         },
         "verify_report": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/ok/assets/signal-before-dawn-slice/release-verify-report.json",
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/ok/assets/signal-before-dawn-slice/release-verify-report.json",
           "exists": true,
           "bytes": 318,
-          "sha256": "bdf8ec23c5eedcf03d812f92049f7650f787841f6cd9f8762e541b263e90e63d"
+          "sha256": "6cfecaf690a2b7c6e18d623f666e30de98d9d2388dd945a5298d43e6f9398ec2"
         },
         "notes": [
           "1 older archive(s) exceed the soft keep count; no files were deleted."
         ],
         "current_zip": {
-          "path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/ok/releases/signal-before-dawn-slice/20260103T000000Z-current.zip",
+          "path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/ok/releases/signal-before-dawn-slice/20260103T000000Z-current.zip",
           "exists": true,
           "bytes": 7,
           "sha256": "97b0560280ed60a5a1eaa1bc45492543c8a986ad5a25b468c427eb83c3e88191"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/ok/releases/signal-before-dawn-slice/20260103T000000Z-current.zip",
+          "path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/ok/releases/signal-before-dawn-slice/20260103T000000Z-current.zip",
           "sha256": "97b0560280ed60a5a1eaa1bc45492543c8a986ad5a25b468c427eb83c3e88191"
         },
         "ship_evidence": {
           "report": {
-            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/ok/assets/signal-before-dawn-slice/ship-report.json",
+            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/ok/assets/signal-before-dawn-slice/ship-report.json",
             "exists": true,
             "bytes": 895,
-            "sha256": "9623e90db2d55ab09c7f96491c1f4d58fd2aa843b6a5f93899057ce7abdaf652"
+            "sha256": "4f0a67e50297532c389e779c1f2601a3c5d2a55a8cd37ae555c8605f4a69c3d8"
           },
           "pending_allowed": false,
-          "release_zip": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/ok/releases/signal-before-dawn-slice/20260103T000000Z-current.zip",
+          "release_zip": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/ok/releases/signal-before-dawn-slice/20260103T000000Z-current.zip",
           "release_zip_sha256": "97b0560280ed60a5a1eaa1bc45492543c8a986ad5a25b468c427eb83c3e88191",
           "actual_zip": {
-            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/ok/releases/signal-before-dawn-slice/20260103T000000Z-current.zip",
+            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/ok/releases/signal-before-dawn-slice/20260103T000000Z-current.zip",
             "exists": true,
             "bytes": 7,
             "sha256": "97b0560280ed60a5a1eaa1bc45492543c8a986ad5a25b468c427eb83c3e88191"
           },
-          "verified_zip": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/ok/releases/signal-before-dawn-slice/20260103T000000Z-current.zip",
+          "verified_zip": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/ok/releases/signal-before-dawn-slice/20260103T000000Z-current.zip",
           "verified_zip_sha256": "97b0560280ed60a5a1eaa1bc45492543c8a986ad5a25b468c427eb83c3e88191"
         }
       }
@@ -125,35 +125,35 @@
       "game": {
         "name": "sample-game",
         "kind": "game",
-        "release_root": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/game-ok/games/sample-game/releases",
+        "release_root": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/game-ok/games/sample-game/releases",
         "archive_count": 1,
         "archive_bytes": 12,
         "soft_keep": 10,
         "older_than_soft_keep": 0,
-        "oldest_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/game-ok/games/sample-game/releases/20260103T000000Z-game.zip",
-        "latest_zip_by_name": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/game-ok/games/sample-game/releases/20260103T000000Z-game.zip",
+        "oldest_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/game-ok/games/sample-game/releases/20260103T000000Z-game.zip",
+        "latest_zip_by_name": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/game-ok/games/sample-game/releases/20260103T000000Z-game.zip",
         "release_report": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/game-ok/games/sample-game/reports/release-report.json",
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/game-ok/games/sample-game/reports/release-report.json",
           "exists": true,
           "bytes": 315,
-          "sha256": "662418449f783b911e599b775c7c81df243043a63b32c4c6ddca66c77c9f0502"
+          "sha256": "b75891de20e9cab9170ed512a4d0eeafc06d3755ed2f3ca0e6ae4ceddcb1976c"
         },
         "verify_report": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/game-ok/games/sample-game/reports/release-verify-report.json",
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/game-ok/games/sample-game/reports/release-verify-report.json",
           "exists": true,
           "bytes": 5445,
-          "sha256": "c3685bcaca18ed40ea6cb5a424cceec2329ae18d101554808092c9efe813d637"
+          "sha256": "e82f66c170aa1c47b65e299143288239cef80ab3fc21807a300e8a30094a0da6"
         },
         "notes": [],
         "current_zip": {
-          "path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/game-ok/games/sample-game/releases/20260103T000000Z-game.zip",
+          "path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/game-ok/games/sample-game/releases/20260103T000000Z-game.zip",
           "exists": true,
           "bytes": 12,
           "sha256": "b9c4dd27aae871dd1cef8092b1cf4247ceb5129336000e0d52651171c6cd188c"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/game-ok/games/sample-game/releases/20260103T000000Z-game.zip",
+          "path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/game-ok/games/sample-game/releases/20260103T000000Z-game.zip",
           "sha256": "b9c4dd27aae871dd1cef8092b1cf4247ceb5129336000e0d52651171c6cd188c"
         },
         "current_workspace": {
@@ -187,7 +187,7 @@
               {
                 "label": "contact sheet",
                 "member": "preview/contact_sheet.png",
-                "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/game-ok/games/sample-game/assets/contact_sheet.png",
+                "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/game-ok/games/sample-game/assets/contact_sheet.png",
                 "exists": true,
                 "reported_sha256": "92d66c9b838d94b80882a479fec6d27ce598f6d99ef69c5c4773c8f50840e44a",
                 "current_sha256": "92d66c9b838d94b80882a479fec6d27ce598f6d99ef69c5c4773c8f50840e44a",
@@ -197,7 +197,7 @@
               {
                 "label": "review-sheets report",
                 "member": "reports/review-sheets-report.json",
-                "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/game-ok/games/sample-game/reports/review-sheets-report.json",
+                "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/game-ok/games/sample-game/reports/review-sheets-report.json",
                 "exists": true,
                 "reported_sha256": "55f66c2c5aeb275ff5b1ae26b321d5c0b8ceda8c034b19c2643e046d024919f3",
                 "current_sha256": "55f66c2c5aeb275ff5b1ae26b321d5c0b8ceda8c034b19c2643e046d024919f3",
@@ -207,7 +207,7 @@
               {
                 "label": "scene preview sheet",
                 "member": "preview/scene_preview_sheet.png",
-                "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/game-ok/games/sample-game/assets/scene_preview_sheet.png",
+                "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/game-ok/games/sample-game/assets/scene_preview_sheet.png",
                 "exists": true,
                 "reported_sha256": "a0a7c059765425666672655ecb367d6ac6a8d8f1a7bea139562f8e3945a55e48",
                 "current_sha256": "a0a7c059765425666672655ecb367d6ac6a8d8f1a7bea139562f8e3945a55e48",
@@ -217,7 +217,7 @@
               {
                 "label": "storyboard sheet",
                 "member": "preview/storyboard_sheet.png",
-                "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/game-ok/games/sample-game/assets/storyboard_sheet.png",
+                "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/game-ok/games/sample-game/assets/storyboard_sheet.png",
                 "exists": true,
                 "reported_sha256": "f364d46aa757c8c553ba8b9e7ac5f261cdddc265f56a370824ce789a33ff5886",
                 "current_sha256": "f364d46aa757c8c553ba8b9e7ac5f261cdddc265f56a370824ce789a33ff5886",
@@ -227,7 +227,7 @@
               {
                 "label": "source asset 1",
                 "member": "assets/sources/backgrounds_imagegen_source.png",
-                "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/game-ok/games/sample-game/assets/sources/backgrounds_imagegen_source.png",
+                "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/game-ok/games/sample-game/assets/sources/backgrounds_imagegen_source.png",
                 "exists": true,
                 "reported_sha256": "cd30c3b08e9b6492706d5854c79bd4376503700ea38524eb0829c35daa5007a1",
                 "current_sha256": "cd30c3b08e9b6492706d5854c79bd4376503700ea38524eb0829c35daa5007a1",
@@ -237,7 +237,7 @@
               {
                 "label": "source asset 2",
                 "member": "assets/sources/characters_imagegen_source.png",
-                "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/game-ok/games/sample-game/assets/sources/characters_imagegen_source.png",
+                "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/game-ok/games/sample-game/assets/sources/characters_imagegen_source.png",
                 "exists": true,
                 "reported_sha256": "2650c8cfcef852a9bc77dfd5fba96c3f3e0f017ba1477de7162f1ef6816c0c19",
                 "current_sha256": "2650c8cfcef852a9bc77dfd5fba96c3f3e0f017ba1477de7162f1ef6816c0c19",
@@ -247,7 +247,7 @@
               {
                 "label": "background asset 1",
                 "member": "assets/backgrounds/room.png",
-                "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/game-ok/games/sample-game/assets/backgrounds/room.png",
+                "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/game-ok/games/sample-game/assets/backgrounds/room.png",
                 "exists": true,
                 "reported_sha256": "aec8ac89e3df79191dd56f9875ad6f4a3577f42793aa7713b7f7df813383a389",
                 "current_sha256": "aec8ac89e3df79191dd56f9875ad6f4a3577f42793aa7713b7f7df813383a389",
@@ -257,7 +257,7 @@
               {
                 "label": "character asset 1",
                 "member": "assets/characters/hero_neutral.png",
-                "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/game-ok/games/sample-game/assets/characters/hero_neutral.png",
+                "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/game-ok/games/sample-game/assets/characters/hero_neutral.png",
                 "exists": true,
                 "reported_sha256": "354920c3a0349216fdf9dac98c69c764ce5adf2852b169f1c94c10ac97dada1c",
                 "current_sha256": "354920c3a0349216fdf9dac98c69c764ce5adf2852b169f1c94c10ac97dada1c",
@@ -318,21 +318,21 @@
         },
         "ship_evidence": {
           "report": {
-            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/game-ok/games/sample-game/reports/ship-report.json",
+            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/game-ok/games/sample-game/reports/ship-report.json",
             "exists": true,
             "bytes": 881,
-            "sha256": "a3b3943409f3a74c3782335e0d85dc48bbf0a650109caf65df406df69556e3a6"
+            "sha256": "81f14694e8afc6d1ce9168c9fb0f3d4fbe6ddeb38cd4fbb8439a9d45231e210c"
           },
           "pending_allowed": false,
-          "release_zip": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/game-ok/games/sample-game/releases/20260103T000000Z-game.zip",
+          "release_zip": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/game-ok/games/sample-game/releases/20260103T000000Z-game.zip",
           "release_zip_sha256": "b9c4dd27aae871dd1cef8092b1cf4247ceb5129336000e0d52651171c6cd188c",
           "actual_zip": {
-            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/game-ok/games/sample-game/releases/20260103T000000Z-game.zip",
+            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/game-ok/games/sample-game/releases/20260103T000000Z-game.zip",
             "exists": true,
             "bytes": 12,
             "sha256": "b9c4dd27aae871dd1cef8092b1cf4247ceb5129336000e0d52651171c6cd188c"
           },
-          "verified_zip": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/game-ok/games/sample-game/releases/20260103T000000Z-game.zip",
+          "verified_zip": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/game-ok/games/sample-game/releases/20260103T000000Z-game.zip",
           "verified_zip_sha256": "b9c4dd27aae871dd1cef8092b1cf4247ceb5129336000e0d52651171c6cd188c"
         }
       }
@@ -453,10 +453,10 @@
         {
           "name": "sample-game",
           "kind": "malformed-game",
-          "root": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/mismatched-game-project/games/sample-game",
-          "expected_project": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/mismatched-game-project/games/sample-game/projects/sample-game.wscvn.json",
+          "root": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/mismatched-game-project/games/sample-game",
+          "expected_project": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/mismatched-game-project/games/sample-game/projects/sample-game.wscvn.json",
           "projects": [
-            "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-qmmk998o/mismatched-game-project/games/sample-game/projects/wrong-name.wscvn.json"
+            "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-release-inventory-7_wz0_bu/mismatched-game-project/games/sample-game/projects/wrong-name.wscvn.json"
           ],
           "source_wrappers": []
         }

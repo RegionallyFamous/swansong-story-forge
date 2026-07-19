@@ -2,12 +2,12 @@
 
 - Slug: `soft-click-sunday`
 - ROM: `soft-click-sunday.wsc`
-- ROM SHA-256: `601cc1fcb52a88eb8cf6e1209cd316e83684c1577dbc375b807e63ba95d982ed`
+- ROM SHA-256: `23ee6a09972012969835702d120f8f83d7f16a406555ca278c7a8b896f1552be`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0xf81e` / `0xf81e`
+- Recorded/real checksum: `0xecf6` / `0xecf6`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (18 routes; app 0.2.0 build 3)
+- SwanSong compiled-route playthrough: pass (18 routes; app 0.4.3 build 9)
 
 ## Content
 

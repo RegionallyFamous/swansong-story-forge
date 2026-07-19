@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260717T025006Z-24cdd3a45bf8.zip",
-      "bytes": 1788834,
-      "sha256": "0324e852808b379ddfbd9a5a89a0c966ce4aae1fe194f7d90d2f70956f0fe020"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260719T171709Z-0e95b5d875d8.zip",
+      "bytes": 1715724,
+      "sha256": "86554f88cfc82f46e7be9f4eecfef44d2f5cfdba3b9ec9d6b0d31871ad93f680"
     },
     "entries": 51,
     "members": 51,
@@ -37,7 +37,7 @@
         "member": "reports/swan-case-club-qa-report.json",
         "exists": true,
         "bytes": 2479,
-        "sha256": "56d35cff372c2af24a8d411903b221830c21beb4f9c3b5c1268e07e421df3731"
+        "sha256": "9867f2bf92ec3dfb5bf4f06566ab240bf0ed7bec9bf60089559afb3beb4afe98"
       }
     },
     "runtime_inputs": {
@@ -142,8 +142,8 @@
       "schema": "wscvn-swansong-playthrough-v2",
       "app": {
         "path": "/Applications/SwanSong.app",
-        "version": "0.2.0",
-        "build": "3",
+        "version": "0.4.3",
+        "build": "9",
         "bundle_identifier": "com.regionallyfamous.swansong"
       },
       "route_count": 9,
@@ -917,9 +917,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "b2040598a5b10293eb95c8610fddb5bdd3582e60b926f45719b204c2ebefe349",
+        "expected_sha256": "ba409145aefc2e7dfd8c25ca8550e3edea94feccf92e3d836a26d534a99e71ea",
         "exists": true,
-        "sha256": "b2040598a5b10293eb95c8610fddb5bdd3582e60b926f45719b204c2ebefe349"
+        "sha256": "ba409145aefc2e7dfd8c25ca8550e3edea94feccf92e3d836a26d534a99e71ea"
       },
       "packaged_source_count": 2,
       "backgrounds": {
@@ -1005,8 +1005,8 @@
     "rom": {
       "member": "rom/swan-case-club.wsc",
       "bytes": 8388608,
-      "sha256": "24cdd3a45bf862679d4c111b8b1ef5545c4e5a587268bc247e3c93c9d34035ad",
-      "md5": "0x3ab4927c8e9d60e424b1362d3552f27f"
+      "sha256": "0e95b5d875d8b6b95959c4cef0a9536f1dc272edf8ec75730591a910bef71e5e",
+      "md5": "0x2272c2c3638957b79132fe416d17f7f6"
     },
     "review_sheets_report": {
       "present": true,
@@ -1116,7 +1116,7 @@
       "member": "rom/swan-case-club.wsc",
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/swan-case-club.wsc",
       "bytes": 8388608,
-      "sha256": "24cdd3a45bf862679d4c111b8b1ef5545c4e5a587268bc247e3c93c9d34035ad"
+      "sha256": "0e95b5d875d8b6b95959c4cef0a9536f1dc272edf8ec75730591a910bef71e5e"
     },
     "manifest_artifacts": {
       "project": {
@@ -1130,9 +1130,9 @@
         "present": true,
         "member": "rom/swan-case-club.wsc",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/swan-case-club.wsc",
-        "sha256": "24cdd3a45bf862679d4c111b8b1ef5545c4e5a587268bc247e3c93c9d34035ad",
-        "md5": "0x3ab4927c8e9d60e424b1362d3552f27f",
-        "checksum": "0xe4bd"
+        "sha256": "0e95b5d875d8b6b95959c4cef0a9536f1dc272edf8ec75730591a910bef71e5e",
+        "md5": "0x2272c2c3638957b79132fe416d17f7f6",
+        "checksum": "0xece0"
       }
     },
     "release_summary": {

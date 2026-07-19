@@ -3,24 +3,24 @@
   "errors": [],
   "facts": {
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260718T010251Z-2eb8786ad867.zip",
-      "bytes": 52776885,
-      "sha256": "95ece7a76d9a19b2f698321a19ae45b0b381fc4dc9aef6cdaba60f4d0e6ea7d4"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260719T151718Z-650f729eda3b.zip",
+      "bytes": 52804697,
+      "sha256": "924d797fd13f7e6092bb07851cb52e25bd31dfb86751e7f3bbcb8861f7080700"
     },
-    "entries": 190,
-    "members": 190,
+    "entries": 201,
+    "members": 201,
     "duplicate_members": [],
     "unsafe_members": [],
     "manifest": {
       "schema_version": 1,
       "title": "Signal Before Dawn: Vertical Slice",
       "build_mode": "full",
-      "files": 189,
+      "files": 200,
       "duplicate_paths": []
     },
     "current_workspace": {
       "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
-      "checked": 189,
+      "checked": 200,
       "missing": [],
       "mismatches": [],
       "stable_report_diffs": [
@@ -255,13 +255,13 @@
           "member": "reports/playthrough-manifest.json",
           "exists": true,
           "bytes": 20499,
-          "sha256": "3067f77cf1fca386f7da2d53d94ae84eb02c78f680064b9a017abfb684c4ed21"
+          "sha256": "39cff533745dec2c94a177e536fc6a10fc9ada30897090d9e85851f433e3f3fb"
         },
         "rom": {
           "member": "rom/signal-before-dawn-slice.wsc",
           "exists": true,
           "bytes": 8388608,
-          "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+          "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
         },
         "save_load": {
           "member": "preview/emulator-save-load.png",
@@ -278,13 +278,13 @@
         "member": "docs/hardware-test-report.json",
         "status": "pending",
         "tested": false,
-        "rom_sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7"
+        "rom_sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac"
       }
     },
     "rom": {
       "bytes": 8388608,
-      "sha256": "2eb8786ad867a949d53c165c62ec7b383f537717ab8428fe72c04d21007581a7",
-      "md5": "0x7d0db23c3b8e22df1ffcf83b7227b226"
+      "sha256": "650f729eda3bdbf6f54e0a4665e6f6488c40b80bdd3c66e223c434ae08b161ac",
+      "md5": "0x2c2df7f48edaa51d89fdeba0457df1d3"
     },
     "project": {
       "bytes": 474460,

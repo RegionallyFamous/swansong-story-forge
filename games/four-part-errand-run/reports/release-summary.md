@@ -2,12 +2,12 @@
 
 - Slug: `four-part-errand-run`
 - ROM: `four-part-errand-run.wsc`
-- ROM SHA-256: `a9aecf008049c06df252b581b817acec06831aa39b66e3e8e7e11d77b7c88773`
+- ROM SHA-256: `3ca8c530c19aa0439361069a921fd284e9e515f0fcfb2bcf25f7e2045444deb0`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0x4e31` / `0x4e31`
+- Recorded/real checksum: `0x7405` / `0x7405`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (4 routes; app 0.2.0 build 3)
+- SwanSong compiled-route playthrough: pass (4 routes; app 0.4.3 build 9)
 
 ## Content
 

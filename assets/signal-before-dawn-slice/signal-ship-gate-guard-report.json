@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-18T01:03:01.847673+00:00",
+  "generated_at_utc": "2026-07-19T16:34:13.143654+00:00",
   "errors": [],
   "cases": [
     {
@@ -27,8 +27,8 @@
       "facts": {
         "missing_source_tree_scripts": [],
         "extra_ship_scripts": [],
-        "source_tree_script_count": 73,
-        "ship_script_count": 73
+        "source_tree_script_count": 83,
+        "ship_script_count": 83
       }
     },
     {
@@ -145,15 +145,15 @@
       "errors": [],
       "facts": {
         "zip_facts": {
-          "release_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-zb78otrs/20260710T000000Z-signal.zip",
+          "release_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-6reecowf/20260710T000000Z-signal.zip",
           "release_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc",
           "actual_zip": {
-            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-zb78otrs/20260710T000000Z-signal.zip",
+            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-6reecowf/20260710T000000Z-signal.zip",
             "exists": true,
             "bytes": 14,
             "sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
           },
-          "verified_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-zb78otrs/20260710T000000Z-signal.zip",
+          "verified_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-zip-facts-6reecowf/20260710T000000Z-signal.zip",
           "verified_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
         },
         "stale_errors": [
@@ -170,15 +170,15 @@
         "bridge_facts": {
           "runtime": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
           "build_mode": "full",
-          "release_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-0dnpmyl4/20260710T000000Z-signal.zip",
+          "release_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-3ax977xv/20260710T000000Z-signal.zip",
           "release_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc",
           "actual_zip": {
-            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-0dnpmyl4/20260710T000000Z-signal.zip",
+            "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-3ax977xv/20260710T000000Z-signal.zip",
             "exists": true,
             "bytes": 14,
             "sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
           },
-          "verified_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-0dnpmyl4/20260710T000000Z-signal.zip",
+          "verified_zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/signal-ship-bridge-3ax977xv/20260710T000000Z-signal.zip",
           "verified_zip_sha256": "50663569e21dbc2db2c6e43492358049b14fcda9048e022052b39cae09b66efc"
         }
       }
@@ -190,6 +190,7 @@
       "facts": {
         "checked_scripts": [
           "approve_wscvn_sprite_audition.py",
+          "audit_novel_catalog.py",
           "audit_signal_before_dawn_slice.py",
           "audit_wscvn_releases.py",
           "audit_wscvn_story_prose.py",
@@ -212,11 +213,13 @@
           "create_light_novel_project.py",
           "doctor_signal_before_dawn_slice.py",
           "doctor_story_forge.py",
+          "lock_light_novel_project.py",
           "make_imagegen_illustration_briefs.py",
           "make_signal_before_dawn_native_review.py",
           "make_signal_before_dawn_release_art.py",
           "make_signal_before_dawn_slice.py",
           "make_wscvn_game_review_sheets.py",
+          "migrate_light_novel_project.py",
           "package_signal_before_dawn_slice.py",
           "package_wscvn_game.py",
           "playtest_signal_before_dawn_routes.py",
@@ -225,8 +228,13 @@
           "render_wscvn_music_preview.py",
           "report_chapter_momentum.py",
           "report_character_voice.py",
+          "report_novel_continuity.py",
           "report_prose_polish.py",
+          "report_rights_release_lane.py",
+          "report_scene_delivery.py",
+          "report_soundtrack_bible.py",
           "repro_signal_before_dawn_slice.py",
+          "review_novel_illustrations.py",
           "review_signal_before_dawn_visuals.py",
           "selftest_build_wonderswan_vn_skill.py",
           "selftest_light_novel_framework.py",
@@ -255,7 +263,9 @@
           "ship_wscvn_game.py",
           "smoke_signal_before_dawn_rom.py",
           "smoke_wscvn_rom.py",
+          "status_novel_catalog.py",
           "status_story_forge.py",
+          "synthesize_reader_feedback.py",
           "validate_signal_before_dawn_slice.py",
           "verify_release_signal_before_dawn_slice.py",
           "verify_wscvn_game_release.py",
