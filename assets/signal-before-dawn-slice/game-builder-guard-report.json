@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-18T01:00:24.980296+00:00",
+  "generated_at_utc": "2026-07-19T16:34:03.786744+00:00",
   "errors": [],
   "cases": [
     {
@@ -33,20 +33,20 @@
     {
       "name": "default-project-prefers-slug",
       "passed": true,
-      "chosen": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/games/sample-game/projects/sample-game.wscvn.json"
+      "chosen": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/games/sample-game/projects/sample-game.wscvn.json"
     },
     {
       "name": "default-project-requires-canonical-slug",
       "passed": true,
-      "builder_error": "Expected canonical project wrong-project.wscvn.json for /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/games/wrong-project; found wrong-name.wscvn.json. Rename the project or pass --project for explicit debugging.",
-      "review_error": "Expected canonical project wrong-project.wscvn.json for /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/games/wrong-project; found wrong-name.wscvn.json. Rename the project or pass --project for explicit debugging."
+      "builder_error": "Expected canonical project wrong-project.wscvn.json for /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/games/wrong-project; found wrong-name.wscvn.json. Rename the project or pass --project for explicit debugging.",
+      "review_error": "Expected canonical project wrong-project.wscvn.json for /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/games/wrong-project; found wrong-name.wscvn.json. Rename the project or pass --project for explicit debugging."
     },
     {
       "name": "runtime-copy-is-clean-mirror",
       "passed": true,
       "facts": {
-        "source": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/runtime-source",
-        "runtime": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/runtime-local",
+        "source": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/runtime-source",
+        "runtime": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/runtime-local",
         "copied": [
           "Makefile",
           "src/font.h",
@@ -62,36 +62,36 @@
         "quarantined": [
           {
             "path": "third_party/old.c",
-            "quarantine_path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/reports/runtime-stale/20260718T010005536794Z/third_party/old.c",
+            "quarantine_path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/reports/runtime-stale/20260719T163344554385Z/third_party/old.c",
             "kind": "file"
           },
           {
             "path": "src/stale_bonus.c",
-            "quarantine_path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/reports/runtime-stale/20260718T010005536794Z/src/stale_bonus.c",
+            "quarantine_path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/reports/runtime-stale/20260719T163344554385Z/src/stale_bonus.c",
             "kind": "file"
           },
           {
             "path": "src/old.h",
-            "quarantine_path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/reports/runtime-stale/20260718T010005536794Z/src/old.h",
+            "quarantine_path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/reports/runtime-stale/20260719T163344554385Z/src/old.h",
             "kind": "file"
           },
           {
             "path": "old.wsc",
-            "quarantine_path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/reports/runtime-stale/20260718T010005536794Z/old.wsc",
+            "quarantine_path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/reports/runtime-stale/20260719T163344554385Z/old.wsc",
             "kind": "file"
           },
           {
             "path": "music/old.fur",
-            "quarantine_path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/reports/runtime-stale/20260718T010005536794Z/music/old.fur",
+            "quarantine_path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/reports/runtime-stale/20260719T163344554385Z/music/old.fur",
             "kind": "file"
           },
           {
             "path": "build/old.o",
-            "quarantine_path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/reports/runtime-stale/20260718T010005536794Z/build/old.o",
+            "quarantine_path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/reports/runtime-stale/20260719T163344554385Z/build/old.o",
             "kind": "file"
           }
         ],
-        "quarantine_root": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/reports/runtime-stale/20260718T010005536794Z"
+        "quarantine_root": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/reports/runtime-stale/20260719T163344554385Z"
       }
     },
     {
@@ -124,15 +124,15 @@
         "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/make_wscvn_game_review_sheets.py",
         "font-game",
         "--project",
-        "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/font-lab/games/font-game/projects/font-game.wscvn.json",
+        "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/font-lab/games/font-game/projects/font-game.wscvn.json",
         "--asset-root",
-        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/font-lab/games/font-game/assets",
+        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/font-lab/games/font-game/assets",
         "--report",
-        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/font-lab/games/font-game/reports/review-sheets-report.json",
+        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/font-lab/games/font-game/reports/review-sheets-report.json",
         "--font",
-        "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/font-runtime-source/src/font.h"
+        "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/font-runtime-source/src/font.h"
       ],
-      "expected_font": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/font-runtime-source/src/font.h"
+      "expected_font": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/font-runtime-source/src/font.h"
     },
     {
       "name": "strict-graphics-contract-blocks-compile",
@@ -145,12 +145,12 @@
         "/opt/homebrew/opt/python@3.14/bin/python3.14",
         "/Users/nick/Documents/GitHub/swansong-story-forge/scripts/check_wscvn_graphics_contract.py",
         "--asset-root",
-        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/graphics-lab/games/graphics-game/assets",
+        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/graphics-lab/games/graphics-game/assets",
         "--project",
-        "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/graphics-lab/games/graphics-game/projects/graphics-game.wscvn.json",
+        "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/graphics-lab/games/graphics-game/projects/graphics-game.wscvn.json",
         "--allow-missing-provenance",
         "--out",
-        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/graphics-lab/games/graphics-game/reports/graphics-contract-report.json"
+        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/graphics-lab/games/graphics-game/reports/graphics-contract-report.json"
       ],
       "build_errors": [
         "strict graphics contract failed"
@@ -188,13 +188,13 @@
             {
               "index": 1,
               "returncode": 0,
-              "output_tail": " be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/backlight-bazaar/build_backlight_bazaar.py:1017: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/backlight-bazaar/build_backlight_bazaar.py:1018: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/backlight-bazaar/projects/backlight-bazaar.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/backlight-bazaar/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/backlight-bazaar/reports/backlight-bazaar-qa-report.json",
+              "output_tail": " be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/backlight-bazaar/build_backlight_bazaar.py:1017: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/backlight-bazaar/build_backlight_bazaar.py:1018: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/backlight-bazaar/projects/backlight-bazaar.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/backlight-bazaar/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/backlight-bazaar/reports/backlight-bazaar-qa-report.json",
               "artifact_count": 13
             },
             {
               "index": 2,
               "returncode": 0,
-              "output_tail": " be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/backlight-bazaar/build_backlight_bazaar.py:1017: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/backlight-bazaar/build_backlight_bazaar.py:1018: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/backlight-bazaar/projects/backlight-bazaar.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/backlight-bazaar/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/backlight-bazaar/reports/backlight-bazaar-qa-report.json",
+              "output_tail": " be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/backlight-bazaar/build_backlight_bazaar.py:1017: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/backlight-bazaar/build_backlight_bazaar.py:1018: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/backlight-bazaar/projects/backlight-bazaar.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/backlight-bazaar/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/backlight-bazaar/reports/backlight-bazaar-qa-report.json",
               "artifact_count": 13
             }
           ],
@@ -209,13 +209,13 @@
             {
               "index": 1,
               "returncode": 0,
-              "output_tail": "r pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/catalog-after-midnight/build_catalog_after_midnight.py:160: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote source art: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/catalog-after-midnight/assets/sources/backgrounds_imagegen_source.png\nWrote source art: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/catalog-after-midnight/assets/sources/characters_imagegen_source.png\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/catalog-after-midnight/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/catalog-after-midnight/reports/catalog-after-midnight-qa-report.json",
+              "output_tail": "r pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/catalog-after-midnight/build_catalog_after_midnight.py:160: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote source art: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/catalog-after-midnight/assets/sources/backgrounds_imagegen_source.png\nWrote source art: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/catalog-after-midnight/assets/sources/characters_imagegen_source.png\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/catalog-after-midnight/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/catalog-after-midnight/reports/catalog-after-midnight-qa-report.json",
               "artifact_count": 13
             },
             {
               "index": 2,
               "returncode": 0,
-              "output_tail": "r pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/catalog-after-midnight/build_catalog_after_midnight.py:160: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote source art: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/catalog-after-midnight/assets/sources/backgrounds_imagegen_source.png\nWrote source art: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/catalog-after-midnight/assets/sources/characters_imagegen_source.png\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/catalog-after-midnight/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/catalog-after-midnight/reports/catalog-after-midnight-qa-report.json",
+              "output_tail": "r pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/catalog-after-midnight/build_catalog_after_midnight.py:160: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote source art: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/catalog-after-midnight/assets/sources/backgrounds_imagegen_source.png\nWrote source art: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/catalog-after-midnight/assets/sources/characters_imagegen_source.png\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/catalog-after-midnight/projects/catalog-after-midnight.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/catalog-after-midnight/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/catalog-after-midnight/reports/catalog-after-midnight-qa-report.json",
               "artifact_count": 13
             }
           ],
@@ -230,13 +230,13 @@
             {
               "index": 1,
               "returncode": 0,
-              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/doms-soup-route/projects/doms-soup-route.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/doms-soup-route/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/doms-soup-route/reports/doms-soup-route-qa-report.json",
+              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/doms-soup-route/projects/doms-soup-route.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/doms-soup-route/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/doms-soup-route/reports/doms-soup-route-qa-report.json",
               "artifact_count": 15
             },
             {
               "index": 2,
               "returncode": 0,
-              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/doms-soup-route/projects/doms-soup-route.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/doms-soup-route/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/doms-soup-route/reports/doms-soup-route-qa-report.json",
+              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/doms-soup-route/projects/doms-soup-route.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/doms-soup-route/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/doms-soup-route/reports/doms-soup-route-qa-report.json",
               "artifact_count": 15
             }
           ],
@@ -251,13 +251,13 @@
             {
               "index": 1,
               "returncode": 0,
-              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/eleven-bento-emergency/projects/eleven-bento-emergency.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/eleven-bento-emergency/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/eleven-bento-emergency/reports/eleven-bento-emergency-qa-report.json",
+              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/eleven-bento-emergency/projects/eleven-bento-emergency.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/eleven-bento-emergency/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/eleven-bento-emergency/reports/eleven-bento-emergency-qa-report.json",
               "artifact_count": 15
             },
             {
               "index": 2,
               "returncode": 0,
-              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/eleven-bento-emergency/projects/eleven-bento-emergency.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/eleven-bento-emergency/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/eleven-bento-emergency/reports/eleven-bento-emergency-qa-report.json",
+              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/eleven-bento-emergency/projects/eleven-bento-emergency.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/eleven-bento-emergency/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/eleven-bento-emergency/reports/eleven-bento-emergency-qa-report.json",
               "artifact_count": 15
             }
           ],
@@ -272,13 +272,13 @@
             {
               "index": 1,
               "returncode": 0,
-              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/four-part-errand-run/projects/four-part-errand-run.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/four-part-errand-run/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/four-part-errand-run/reports/four-part-errand-run-qa-report.json",
+              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/four-part-errand-run/projects/four-part-errand-run.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/four-part-errand-run/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/four-part-errand-run/reports/four-part-errand-run-qa-report.json",
               "artifact_count": 15
             },
             {
               "index": 2,
               "returncode": 0,
-              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/four-part-errand-run/projects/four-part-errand-run.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/four-part-errand-run/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/four-part-errand-run/reports/four-part-errand-run-qa-report.json",
+              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/four-part-errand-run/projects/four-part-errand-run.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/four-part-errand-run/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/four-part-errand-run/reports/four-part-errand-run-qa-report.json",
               "artifact_count": 15
             }
           ],
@@ -293,13 +293,13 @@
             {
               "index": 1,
               "returncode": 0,
-              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/gm-name-tag-crisis/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/gm-name-tag-crisis/reports/gm-name-tag-crisis-qa-report.json",
+              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/gm-name-tag-crisis/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/gm-name-tag-crisis/reports/gm-name-tag-crisis-qa-report.json",
               "artifact_count": 15
             },
             {
               "index": 2,
               "returncode": 0,
-              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/gm-name-tag-crisis/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/gm-name-tag-crisis/reports/gm-name-tag-crisis-qa-report.json",
+              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/gm-name-tag-crisis/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/gm-name-tag-crisis/reports/gm-name-tag-crisis-qa-report.json",
               "artifact_count": 15
             }
           ],
@@ -314,13 +314,13 @@
             {
               "index": 1,
               "returncode": 0,
-              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/gouf-strings-attached/projects/gouf-strings-attached.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/gouf-strings-attached/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/gouf-strings-attached/reports/gouf-strings-attached-qa-report.json",
+              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/gouf-strings-attached/projects/gouf-strings-attached.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/gouf-strings-attached/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/gouf-strings-attached/reports/gouf-strings-attached-qa-report.json",
               "artifact_count": 15
             },
             {
               "index": 2,
               "returncode": 0,
-              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/gouf-strings-attached/projects/gouf-strings-attached.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/gouf-strings-attached/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/gouf-strings-attached/reports/gouf-strings-attached-qa-report.json",
+              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/gouf-strings-attached/projects/gouf-strings-attached.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/gouf-strings-attached/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/gouf-strings-attached/reports/gouf-strings-attached-qa-report.json",
               "artifact_count": 15
             }
           ],
@@ -335,13 +335,13 @@
             {
               "index": 1,
               "returncode": 0,
-              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/guntank-takes-the-stairs/projects/guntank-takes-the-stairs.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/guntank-takes-the-stairs/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/guntank-takes-the-stairs/reports/guntank-takes-the-stairs-qa-report.json",
+              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/guntank-takes-the-stairs/projects/guntank-takes-the-stairs.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/guntank-takes-the-stairs/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/guntank-takes-the-stairs/reports/guntank-takes-the-stairs-qa-report.json",
               "artifact_count": 15
             },
             {
               "index": 2,
               "returncode": 0,
-              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/guntank-takes-the-stairs/projects/guntank-takes-the-stairs.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/guntank-takes-the-stairs/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/guntank-takes-the-stairs/reports/guntank-takes-the-stairs-qa-report.json",
+              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/guntank-takes-the-stairs/projects/guntank-takes-the-stairs.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/guntank-takes-the-stairs/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/guntank-takes-the-stairs/reports/guntank-takes-the-stairs-qa-report.json",
               "artifact_count": 15
             }
           ],
@@ -356,13 +356,13 @@
             {
               "index": 1,
               "returncode": 0,
-              "output_tail": "ed and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/last-blue-spine/build_last_blue_spine.py:700: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/last-blue-spine/build_last_blue_spine.py:701: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/last-blue-spine/projects/last-blue-spine.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/last-blue-spine/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/last-blue-spine/reports/last-blue-spine-qa-report.json",
+              "output_tail": "ed and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/last-blue-spine/build_last_blue_spine.py:700: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/last-blue-spine/build_last_blue_spine.py:701: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/last-blue-spine/projects/last-blue-spine.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/last-blue-spine/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/last-blue-spine/reports/last-blue-spine-qa-report.json",
               "artifact_count": 13
             },
             {
               "index": 2,
               "returncode": 0,
-              "output_tail": "ed and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/last-blue-spine/build_last_blue_spine.py:700: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/last-blue-spine/build_last_blue_spine.py:701: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/last-blue-spine/projects/last-blue-spine.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/last-blue-spine/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/last-blue-spine/reports/last-blue-spine-qa-report.json",
+              "output_tail": "ed and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/last-blue-spine/build_last_blue_spine.py:700: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/last-blue-spine/build_last_blue_spine.py:701: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/last-blue-spine/projects/last-blue-spine.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/last-blue-spine/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/last-blue-spine/reports/last-blue-spine-qa-report.json",
               "artifact_count": 13
             }
           ],
@@ -377,13 +377,13 @@
             {
               "index": 1,
               "returncode": 0,
-              "output_tail": "-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/mono-cart-morning/build_mono_cart_morning.py:162: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote source art: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/mono-cart-morning/assets/sources/backgrounds_source.png\nWrote source art: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/mono-cart-morning/assets/sources/characters_source.png\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/mono-cart-morning/projects/mono-cart-morning.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/mono-cart-morning/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/mono-cart-morning/reports/mono-cart-morning-qa-report.json",
+              "output_tail": "-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/mono-cart-morning/build_mono_cart_morning.py:162: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote source art: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/mono-cart-morning/assets/sources/backgrounds_source.png\nWrote source art: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/mono-cart-morning/assets/sources/characters_source.png\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/mono-cart-morning/projects/mono-cart-morning.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/mono-cart-morning/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/mono-cart-morning/reports/mono-cart-morning-qa-report.json",
               "artifact_count": 13
             },
             {
               "index": 2,
               "returncode": 0,
-              "output_tail": "-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/mono-cart-morning/build_mono_cart_morning.py:162: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote source art: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/mono-cart-morning/assets/sources/backgrounds_source.png\nWrote source art: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/mono-cart-morning/assets/sources/characters_source.png\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/mono-cart-morning/projects/mono-cart-morning.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/mono-cart-morning/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/mono-cart-morning/reports/mono-cart-morning-qa-report.json",
+              "output_tail": "-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/mono-cart-morning/build_mono_cart_morning.py:162: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote source art: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/mono-cart-morning/assets/sources/backgrounds_source.png\nWrote source art: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/mono-cart-morning/assets/sources/characters_source.png\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/mono-cart-morning/projects/mono-cart-morning.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/mono-cart-morning/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/mono-cart-morning/reports/mono-cart-morning-qa-report.json",
               "artifact_count": 13
             }
           ],
@@ -398,13 +398,13 @@
             {
               "index": 1,
               "returncode": 0,
-              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/one-sock-offensive/projects/one-sock-offensive.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/one-sock-offensive/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/one-sock-offensive/reports/one-sock-offensive-qa-report.json",
+              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/one-sock-offensive/projects/one-sock-offensive.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/one-sock-offensive/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/one-sock-offensive/reports/one-sock-offensive-qa-report.json",
               "artifact_count": 15
             },
             {
               "index": 2,
               "returncode": 0,
-              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/one-sock-offensive/projects/one-sock-offensive.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/one-sock-offensive/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/one-sock-offensive/reports/one-sock-offensive-qa-report.json",
+              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/one-sock-offensive/projects/one-sock-offensive.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/one-sock-offensive/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/one-sock-offensive/reports/one-sock-offensive-qa-report.json",
               "artifact_count": 15
             }
           ],
@@ -419,13 +419,13 @@
             {
               "index": 1,
               "returncode": 0,
-              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/operation-potluck/projects/operation-potluck.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/operation-potluck/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/operation-potluck/reports/operation-potluck-qa-report.json",
+              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/operation-potluck/projects/operation-potluck.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/operation-potluck/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/operation-potluck/reports/operation-potluck-qa-report.json",
               "artifact_count": 17
             },
             {
               "index": 2,
               "returncode": 0,
-              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/operation-potluck/projects/operation-potluck.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/operation-potluck/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/operation-potluck/reports/operation-potluck-qa-report.json",
+              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/operation-potluck/projects/operation-potluck.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/operation-potluck/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/operation-potluck/reports/operation-potluck-qa-report.json",
               "artifact_count": 17
             }
           ],
@@ -440,13 +440,13 @@
             {
               "index": 1,
               "returncode": 0,
-              "output_tail": "etdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/pocket-harbor/build_pocket_harbor.py:763: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/pocket-harbor/build_pocket_harbor.py:764: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/pocket-harbor/projects/pocket-harbor.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/pocket-harbor/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/pocket-harbor/reports/pocket-harbor-qa-report.json",
+              "output_tail": "etdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/pocket-harbor/build_pocket_harbor.py:763: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/pocket-harbor/build_pocket_harbor.py:764: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/pocket-harbor/projects/pocket-harbor.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/pocket-harbor/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/pocket-harbor/reports/pocket-harbor-qa-report.json",
               "artifact_count": 13
             },
             {
               "index": 2,
               "returncode": 0,
-              "output_tail": "etdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/pocket-harbor/build_pocket_harbor.py:763: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/pocket-harbor/build_pocket_harbor.py:764: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/pocket-harbor/projects/pocket-harbor.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/pocket-harbor/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/pocket-harbor/reports/pocket-harbor-qa-report.json",
+              "output_tail": "etdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/pocket-harbor/build_pocket_harbor.py:763: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/pocket-harbor/build_pocket_harbor.py:764: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/pocket-harbor/projects/pocket-harbor.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/pocket-harbor/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/pocket-harbor/reports/pocket-harbor-qa-report.json",
               "artifact_count": 13
             }
           ],
@@ -461,13 +461,13 @@
             {
               "index": 1,
               "returncode": 0,
-              "output_tail": "oved in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/soft-click-sunday/build_soft_click_sunday.py:764: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/soft-click-sunday/build_soft_click_sunday.py:765: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/soft-click-sunday/projects/soft-click-sunday.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/soft-click-sunday/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/soft-click-sunday/reports/soft-click-sunday-qa-report.json",
+              "output_tail": "oved in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/soft-click-sunday/build_soft_click_sunday.py:764: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/soft-click-sunday/build_soft_click_sunday.py:765: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/soft-click-sunday/projects/soft-click-sunday.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/soft-click-sunday/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/soft-click-sunday/reports/soft-click-sunday-qa-report.json",
               "artifact_count": 13
             },
             {
               "index": 2,
               "returncode": 0,
-              "output_tail": "oved in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/soft-click-sunday/build_soft_click_sunday.py:764: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/soft-click-sunday/build_soft_click_sunday.py:765: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/soft-click-sunday/projects/soft-click-sunday.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/soft-click-sunday/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/soft-click-sunday/reports/soft-click-sunday-qa-report.json",
+              "output_tail": "oved in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/soft-click-sunday/build_soft_click_sunday.py:764: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/soft-click-sunday/build_soft_click_sunday.py:765: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/soft-click-sunday/projects/soft-click-sunday.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/soft-click-sunday/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/soft-click-sunday/reports/soft-click-sunday-qa-report.json",
               "artifact_count": 13
             }
           ],
@@ -482,13 +482,13 @@
             {
               "index": 1,
               "returncode": 0,
-              "output_tail": " deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/swan-case-club/build_swan_case_club.py:957: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/swan-case-club/build_swan_case_club.py:958: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/swan-case-club/projects/swan-case-club.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/swan-case-club/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/swan-case-club/reports/swan-case-club-qa-report.json",
+              "output_tail": " deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/swan-case-club/build_swan_case_club.py:957: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/swan-case-club/build_swan_case_club.py:958: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/swan-case-club/projects/swan-case-club.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/swan-case-club/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/swan-case-club/reports/swan-case-club-qa-report.json",
               "artifact_count": 13
             },
             {
               "index": 2,
               "returncode": 0,
-              "output_tail": " deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/swan-case-club/build_swan_case_club.py:957: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/swan-case-club/build_swan_case_club.py:958: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/swan-case-club/projects/swan-case-club.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/swan-case-club/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/swan-case-club/reports/swan-case-club-qa-report.json",
+              "output_tail": " deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  for pixel in rgba.getdata():\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/swan-case-club/build_swan_case_club.py:957: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/swan-case-club/build_swan_case_club.py:958: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/swan-case-club/projects/swan-case-club.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/swan-case-club/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/swan-case-club/reports/swan-case-club-qa-report.json",
               "artifact_count": 13
             }
           ],
@@ -503,13 +503,13 @@
             {
               "index": 1,
               "returncode": 0,
-              "output_tail": "d_data instead.\n  return sorted({pixel[:3] for pixel in image.convert(\"RGBA\").getdata() if pixel[3]})\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/swanlight-ledger/build_swanlight_ledger.py:1352: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/swanlight-ledger/build_swanlight_ledger.py:1353: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/swanlight-ledger/projects/swanlight-ledger.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/swanlight-ledger/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/swanlight-ledger/reports/swanlight-ledger-qa-report.json",
+              "output_tail": "d_data instead.\n  return sorted({pixel[:3] for pixel in image.convert(\"RGBA\").getdata() if pixel[3]})\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/swanlight-ledger/build_swanlight_ledger.py:1352: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/swanlight-ledger/build_swanlight_ledger.py:1353: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/swanlight-ledger/projects/swanlight-ledger.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/swanlight-ledger/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/swanlight-ledger/reports/swanlight-ledger-qa-report.json",
               "artifact_count": 53
             },
             {
               "index": 2,
               "returncode": 0,
-              "output_tail": "d_data instead.\n  return sorted({pixel[:3] for pixel in image.convert(\"RGBA\").getdata() if pixel[3]})\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/swanlight-ledger/build_swanlight_ledger.py:1352: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/swanlight-ledger/build_swanlight_ledger.py:1353: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/swanlight-ledger/projects/swanlight-ledger.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/swanlight-ledger/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/swanlight-ledger/reports/swanlight-ledger-qa-report.json",
+              "output_tail": "d_data instead.\n  return sorted({pixel[:3] for pixel in image.convert(\"RGBA\").getdata() if pixel[3]})\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/swanlight-ledger/build_swanlight_ledger.py:1352: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  visible = {pixel[:3] for pixel in image.getdata() if pixel[3] > 0}\n/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/swanlight-ledger/build_swanlight_ledger.py:1353: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  alphas = {pixel[3] for pixel in image.getdata()}\nWrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/swanlight-ledger/projects/swanlight-ledger.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/swanlight-ledger/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/swanlight-ledger/reports/swanlight-ledger-qa-report.json",
               "artifact_count": 53
             }
           ],
@@ -524,13 +524,13 @@
             {
               "index": 1,
               "returncode": 0,
-              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/three-coats-of-white/projects/three-coats-of-white.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/three-coats-of-white/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/three-coats-of-white/reports/three-coats-of-white-qa-report.json",
+              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/three-coats-of-white/projects/three-coats-of-white.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/three-coats-of-white/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/three-coats-of-white/reports/three-coats-of-white-qa-report.json",
               "artifact_count": 15
             },
             {
               "index": 2,
               "returncode": 0,
-              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/three-coats-of-white/projects/three-coats-of-white.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/three-coats-of-white/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/three-coats-of-white/reports/three-coats-of-white-qa-report.json",
+              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/three-coats-of-white/projects/three-coats-of-white.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/three-coats-of-white/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/three-coats-of-white/reports/three-coats-of-white-qa-report.json",
               "artifact_count": 15
             }
           ],
@@ -545,13 +545,13 @@
             {
               "index": 1,
               "returncode": 0,
-              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/virtue-at-the-coat-check/projects/virtue-at-the-coat-check.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/virtue-at-the-coat-check/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/virtue-at-the-coat-check/reports/virtue-at-the-coat-check-qa-report.json",
+              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/virtue-at-the-coat-check/projects/virtue-at-the-coat-check.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/virtue-at-the-coat-check/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/virtue-at-the-coat-check/reports/virtue-at-the-coat-check-qa-report.json",
               "artifact_count": 15
             },
             {
               "index": 2,
               "returncode": 0,
-              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/virtue-at-the-coat-check/projects/virtue-at-the-coat-check.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/virtue-at-the-coat-check/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/virtue-at-the-coat-check/reports/virtue-at-the-coat-check-qa-report.json",
+              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/virtue-at-the-coat-check/projects/virtue-at-the-coat-check.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/virtue-at-the-coat-check/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/virtue-at-the-coat-check/reports/virtue-at-the-coat-check-qa-report.json",
               "artifact_count": 15
             }
           ],
@@ -566,13 +566,13 @@
             {
               "index": 1,
               "returncode": 0,
-              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/zgok-wraps-a-present/projects/zgok-wraps-a-present.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/zgok-wraps-a-present/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/zgok-wraps-a-present/reports/zgok-wraps-a-present-qa-report.json",
+              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/zgok-wraps-a-present/projects/zgok-wraps-a-present.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/zgok-wraps-a-present/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/zgok-wraps-a-present/reports/zgok-wraps-a-present-qa-report.json",
               "artifact_count": 15
             },
             {
               "index": 2,
               "returncode": 0,
-              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/zgok-wraps-a-present/projects/zgok-wraps-a-present.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/zgok-wraps-a-present/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-24dyyswe/zgok-wraps-a-present/reports/zgok-wraps-a-present-qa-report.json",
+              "output_tail": "Wrote project: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/zgok-wraps-a-present/projects/zgok-wraps-a-present.wscvn.json\nWrote contact sheet: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/zgok-wraps-a-present/assets/contact_sheet.png\nWrote QA report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-builder-u6ufgmd5/zgok-wraps-a-present/reports/zgok-wraps-a-present-qa-report.json",
               "artifact_count": 15
             }
           ],

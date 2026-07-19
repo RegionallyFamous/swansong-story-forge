@@ -2,12 +2,12 @@
 
 - Slug: `zgok-wraps-a-present`
 - ROM: `zgok-wraps-a-present.wsc`
-- ROM SHA-256: `a893ca3e352ac6c2ae9114bdd1c06dead9af02bfc47ff458155391b478a22f56`
+- ROM SHA-256: `ff8166372cb6669c36369ba86805bca090084e06e49434168e3522c6389931e3`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0xfc4d` / `0xfc4d`
+- Recorded/real checksum: `0xec62` / `0xec62`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (4 routes; app 0.2.0 build 3)
+- SwanSong compiled-route playthrough: pass (4 routes; app 0.4.3 build 9)
 
 ## Content
 

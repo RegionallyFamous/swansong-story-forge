@@ -2,12 +2,12 @@
 
 - Slug: `gm-name-tag-crisis`
 - ROM: `gm-name-tag-crisis.wsc`
-- ROM SHA-256: `54fe6dca8de21944a2d23ea31ae52f1b423dfed185a0c2180b277daa9d9ed134`
+- ROM SHA-256: `1d407758c2a8cf422ddb7b88562ac6b047f54f51770d33776d5f4009e8781a6c`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0xaaca` / `0xaaca`
+- Recorded/real checksum: `0x8870` / `0x8870`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (4 routes; app 0.2.0 build 3)
+- SwanSong compiled-route playthrough: pass (4 routes; app 0.4.3 build 9)
 
 ## Content
 

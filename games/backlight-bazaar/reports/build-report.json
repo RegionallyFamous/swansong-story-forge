@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-17T02:43:23.532773+00:00",
+  "generated_at_utc": "2026-07-19T16:35:55.624188+00:00",
   "errors": [],
   "facts": {
     "slug": "backlight-bazaar",
@@ -86,51 +86,51 @@
       "quarantined": [
         {
           "path": "src/game_data.h",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260717T024317652693Z/src/game_data.h",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260719T163549736551Z/src/game_data.h",
           "kind": "file"
         },
         {
           "path": "src/game_data.c",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260717T024317652693Z/src/game_data.c",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260719T163549736551Z/src/game_data.c",
           "kind": "file"
         },
         {
           "path": "build/backlight-bazaar/src/main.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260717T024317652693Z/build/backlight-bazaar/src/main.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260719T163549736551Z/build/backlight-bazaar/src/main.o",
           "kind": "file"
         },
         {
           "path": "build/backlight-bazaar/src/main.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260717T024317652693Z/build/backlight-bazaar/src/main.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260719T163549736551Z/build/backlight-bazaar/src/main.d",
           "kind": "file"
         },
         {
           "path": "build/backlight-bazaar/src/game_data.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260717T024317652693Z/build/backlight-bazaar/src/game_data.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260719T163549736551Z/build/backlight-bazaar/src/game_data.o",
           "kind": "file"
         },
         {
           "path": "build/backlight-bazaar/src/game_data.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260717T024317652693Z/build/backlight-bazaar/src/game_data.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260719T163549736551Z/build/backlight-bazaar/src/game_data.d",
           "kind": "file"
         },
         {
           "path": "build/backlight-bazaar/backlight-bazaar_stage1.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260717T024317652693Z/build/backlight-bazaar/backlight-bazaar_stage1.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260719T163549736551Z/build/backlight-bazaar/backlight-bazaar_stage1.elf",
           "kind": "file"
         },
         {
           "path": "build/backlight-bazaar/backlight-bazaar.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260717T024317652693Z/build/backlight-bazaar/backlight-bazaar.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260719T163549736551Z/build/backlight-bazaar/backlight-bazaar.elf",
           "kind": "file"
         },
         {
           "path": "backlight-bazaar.wsc",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260717T024317652693Z/backlight-bazaar.wsc",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260719T163549736551Z/backlight-bazaar.wsc",
           "kind": "file"
         }
       ],
-      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260717T024317652693Z"
+      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260719T163549736551Z"
     },
     "runtime_source": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
     "asset_builder": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/build_backlight_bazaar.py",
@@ -138,27 +138,27 @@
     "rom": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc",
       "bytes": 8388608,
-      "sha256": "c57f8ae0cab645a5b0e9d5f34393bc66a678adacac75e96789649e065dc31921"
+      "sha256": "4619dcb7450e95d813054c64c469c2f4480b6a3bf254f847e7f377816a2f881c"
     },
     "smoke_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/emulator-smoke-report.json",
       "bytes": 1188,
-      "sha256": "f70f28ef61e893e0767fcc0cf6cccb3fd3c8952d0e067bff8fbcaf9af2fc0bec"
+      "sha256": "dce28d17a65b03f97bcfed4fa1089e59947b972f86a565072453dffa7e39267f"
     },
     "readiness_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/game-readiness-report.json",
       "bytes": 22540,
-      "sha256": "e72eff20576323b9484b932fed1b73b4aa6d4b76ce6b089d1f299656fcfa3d28"
+      "sha256": "142c88a06bb7ae110f3cbb53cb26d812aeec370470292a5214d5c7c8447a5a32"
     },
     "graphics_contract_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/graphics-contract-report.json",
       "bytes": 45189,
-      "sha256": "f9fea8882d1807763803497b5164ee0b582ab3336f76d8c9f4c2e0d3ae4fe508"
+      "sha256": "e70faa9f3ae4c4275611bbb0d665aeb3dd5c22e1ee68739c867f7fee5c0fe230"
     },
     "audit_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/game-audit-report.json",
       "bytes": 3005,
-      "sha256": "24d2d98cf308aa852ea17b87414f60fa4b03aaf613694e41796c0b999d512429"
+      "sha256": "1e1be1b4a79771aa5f2819b0b33cf209e385281ad460b3c0043ab769ecb5ed9a"
     },
     "commands": [
       {
@@ -255,7 +255,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/backlight-bazaar/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/backlight-bazaar/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/backlight-bazaar/backlight-bazaar_stage1.elf build/backlight-bazaar/src/main.o build/backlight-bazaar/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o backlight-bazaar.wsc --output-elf build/backlight-bazaar/backlight-bazaar.elf build/backlight-bazaar/backlight-bazaar_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 16 21:43 backlight-bazaar.wsc"
+        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/backlight-bazaar/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/backlight-bazaar/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/backlight-bazaar/backlight-bazaar_stage1.elf build/backlight-bazaar/src/main.o build/backlight-bazaar/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o backlight-bazaar.wsc --output-elf build/backlight-bazaar/backlight-bazaar.elf build/backlight-bazaar/backlight-bazaar_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 19 11:35 backlight-bazaar.wsc"
       },
       {
         "name": "smoke",
@@ -268,7 +268,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar",
         "returncode": 0,
-        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xf5fa\nVisual verification not performed; no emulator screenshot proof was bound"
+        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x1137\nVisual verification not performed; no emulator screenshot proof was bound"
       },
       {
         "name": "audit",

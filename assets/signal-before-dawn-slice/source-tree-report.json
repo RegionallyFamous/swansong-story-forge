@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-18T01:03:01.503486+00:00",
+  "generated_at_utc": "2026-07-19T16:34:12.627358+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
-    "checked_files": 173,
+    "checked_files": 194,
     "checked_game_source_wrappers": [
       "games/backlight-bazaar/README.md",
       "games/backlight-bazaar/build_backlight_bazaar.py",
@@ -51,16 +51,16 @@
         "lines": 21
       },
       "AGENTS.md": {
-        "bytes": 7215,
-        "lines": 110
+        "bytes": 7402,
+        "lines": 112
       },
       "CURRENT_RELEASES.md": {
         "bytes": 18531,
         "lines": 305
       },
       "README.md": {
-        "bytes": 5772,
-        "lines": 142
+        "bytes": 5949,
+        "lines": 144
       },
       "audio/signal-before-dawn-slice/README.md": {
         "bytes": 1062,
@@ -124,8 +124,8 @@
         "lines": 29
       },
       "docs/light-novel-framework.md": {
-        "bytes": 6392,
-        "lines": 168
+        "bytes": 7202,
+        "lines": 167
       },
       "docs/reusable-wonderswan-sprite-workflow.md": {
         "bytes": 18306,
@@ -350,6 +350,11 @@
         "lines": 208,
         "python_ast": "ok"
       },
+      "scripts/audit_novel_catalog.py": {
+        "bytes": 263,
+        "lines": 6,
+        "python_ast": "ok"
+      },
       "scripts/audit_signal_before_dawn_slice.py": {
         "bytes": 27349,
         "lines": 605,
@@ -401,8 +406,8 @@
         "python_ast": "ok"
       },
       "scripts/check_forge_light_novels_skill.py": {
-        "bytes": 7510,
-        "lines": 205,
+        "bytes": 8609,
+        "lines": 229,
         "python_ast": "ok"
       },
       "scripts/check_light_novel_project.py": {
@@ -411,8 +416,8 @@
         "python_ast": "ok"
       },
       "scripts/check_signal_before_dawn_tree.py": {
-        "bytes": 34450,
-        "lines": 884,
+        "bytes": 35637,
+        "lines": 905,
         "python_ast": "ok"
       },
       "scripts/check_wscvn_audio_proof.py": {
@@ -465,6 +470,11 @@
         "lines": 635,
         "python_ast": "ok"
       },
+      "scripts/lock_light_novel_project.py": {
+        "bytes": 268,
+        "lines": 6,
+        "python_ast": "ok"
+      },
       "scripts/make_imagegen_illustration_briefs.py": {
         "bytes": 280,
         "lines": 9,
@@ -490,9 +500,14 @@
         "lines": 674,
         "python_ast": "ok"
       },
+      "scripts/migrate_light_novel_project.py": {
+        "bytes": 271,
+        "lines": 6,
+        "python_ast": "ok"
+      },
       "scripts/package_signal_before_dawn_slice.py": {
-        "bytes": 32808,
-        "lines": 717,
+        "bytes": 33284,
+        "lines": 728,
         "python_ast": "ok"
       },
       "scripts/package_wscvn_game.py": {
@@ -540,14 +555,39 @@
         "lines": 9,
         "python_ast": "ok"
       },
+      "scripts/report_novel_continuity.py": {
+        "bytes": 267,
+        "lines": 6,
+        "python_ast": "ok"
+      },
       "scripts/report_prose_polish.py": {
         "bytes": 266,
         "lines": 9,
         "python_ast": "ok"
       },
+      "scripts/report_rights_release_lane.py": {
+        "bytes": 270,
+        "lines": 6,
+        "python_ast": "ok"
+      },
+      "scripts/report_scene_delivery.py": {
+        "bytes": 265,
+        "lines": 6,
+        "python_ast": "ok"
+      },
+      "scripts/report_soundtrack_bible.py": {
+        "bytes": 267,
+        "lines": 6,
+        "python_ast": "ok"
+      },
       "scripts/repro_signal_before_dawn_slice.py": {
         "bytes": 6702,
         "lines": 183,
+        "python_ast": "ok"
+      },
+      "scripts/review_novel_illustrations.py": {
+        "bytes": 270,
+        "lines": 6,
         "python_ast": "ok"
       },
       "scripts/review_signal_before_dawn_visuals.py": {
@@ -566,8 +606,8 @@
         "python_ast": "ok"
       },
       "scripts/selftest_light_novel_framework.py": {
-        "bytes": 27771,
-        "lines": 575,
+        "bytes": 44909,
+        "lines": 843,
         "python_ast": "ok"
       },
       "scripts/selftest_public_catalog.py": {
@@ -706,8 +746,8 @@
         "python_ast": "ok"
       },
       "scripts/ship_signal_before_dawn_slice.py": {
-        "bytes": 24015,
-        "lines": 576,
+        "bytes": 24360,
+        "lines": 586,
         "python_ast": "ok"
       },
       "scripts/ship_wscvn_game.py": {
@@ -730,9 +770,19 @@
         "lines": 263,
         "python_ast": "ok"
       },
+      "scripts/status_novel_catalog.py": {
+        "bytes": 264,
+        "lines": 6,
+        "python_ast": "ok"
+      },
       "scripts/status_story_forge.py": {
         "bytes": 58545,
         "lines": 1259,
+        "python_ast": "ok"
+      },
+      "scripts/synthesize_reader_feedback.py": {
+        "bytes": 270,
+        "lines": 6,
         "python_ast": "ok"
       },
       "scripts/validate_signal_before_dawn_slice.py": {
@@ -741,8 +791,8 @@
         "python_ast": "ok"
       },
       "scripts/verify_release_signal_before_dawn_slice.py": {
-        "bytes": 56390,
-        "lines": 1226,
+        "bytes": 56866,
+        "lines": 1237,
         "python_ast": "ok"
       },
       "scripts/verify_wscvn_game_release.py": {
@@ -771,8 +821,8 @@
         "python_ast": "ok"
       },
       "skills/build-wonderswan-vn/SKILL.md": {
-        "bytes": 27045,
-        "lines": 407
+        "bytes": 27161,
+        "lines": 409
       },
       "skills/build-wonderswan-vn/references/audio-quality.md": {
         "bytes": 6538,
@@ -792,28 +842,37 @@
         "json": "ok"
       },
       "skills/forge-light-novels/SKILL.md": {
-        "bytes": 10126,
-        "lines": 191
+        "bytes": 13515,
+        "lines": 243
+      },
+      "skills/forge-light-novels/references/catalog-continuity-and-rights.md": {
+        "bytes": 5694,
+        "lines": 129
       },
       "skills/forge-light-novels/references/delight-and-genre.md": {
-        "bytes": 3060,
-        "lines": 73
+        "bytes": 3719,
+        "lines": 86
       },
       "skills/forge-light-novels/references/editorial-passes.md": {
-        "bytes": 4392,
-        "lines": 111
+        "bytes": 5260,
+        "lines": 126
       },
       "skills/forge-light-novels/references/project-format.md": {
-        "bytes": 6925,
-        "lines": 166
+        "bytes": 7799,
+        "lines": 170
       },
       "skills/forge-light-novels/references/publication-and-illustration.md": {
-        "bytes": 3030,
-        "lines": 71
+        "bytes": 3735,
+        "lines": 82
       },
       "skills/forge-light-novels/references/quality-standard.md": {
         "bytes": 7779,
         "lines": 190
+      },
+      "skills/forge-light-novels/scripts/audit_novel_catalog.py": {
+        "bytes": 7325,
+        "lines": 148,
+        "python_ast": "ok"
       },
       "skills/forge-light-novels/scripts/audit_wscvn_story_prose.py": {
         "bytes": 4120,
@@ -821,8 +880,8 @@
         "python_ast": "ok"
       },
       "skills/forge-light-novels/scripts/build_novel_release.py": {
-        "bytes": 20964,
-        "lines": 455,
+        "bytes": 27563,
+        "lines": 590,
         "python_ast": "ok"
       },
       "skills/forge-light-novels/scripts/build_series_bible.py": {
@@ -831,8 +890,8 @@
         "python_ast": "ok"
       },
       "skills/forge-light-novels/scripts/check_light_novel_project.py": {
-        "bytes": 65579,
-        "lines": 1395,
+        "bytes": 85310,
+        "lines": 1696,
         "python_ast": "ok"
       },
       "skills/forge-light-novels/scripts/create_light_novel_project.py": {
@@ -840,14 +899,24 @@
         "lines": 144,
         "python_ast": "ok"
       },
+      "skills/forge-light-novels/scripts/lock_light_novel_project.py": {
+        "bytes": 4877,
+        "lines": 113,
+        "python_ast": "ok"
+      },
       "skills/forge-light-novels/scripts/make_imagegen_illustration_briefs.py": {
         "bytes": 5452,
         "lines": 129,
         "python_ast": "ok"
       },
+      "skills/forge-light-novels/scripts/migrate_light_novel_project.py": {
+        "bytes": 6598,
+        "lines": 172,
+        "python_ast": "ok"
+      },
       "skills/forge-light-novels/scripts/novel_tools.py": {
-        "bytes": 5827,
-        "lines": 149,
+        "bytes": 6644,
+        "lines": 171,
         "python_ast": "ok"
       },
       "skills/forge-light-novels/scripts/report_chapter_momentum.py": {
@@ -860,9 +929,44 @@
         "lines": 117,
         "python_ast": "ok"
       },
+      "skills/forge-light-novels/scripts/report_novel_continuity.py": {
+        "bytes": 5379,
+        "lines": 111,
+        "python_ast": "ok"
+      },
       "skills/forge-light-novels/scripts/report_prose_polish.py": {
         "bytes": 4957,
         "lines": 116,
+        "python_ast": "ok"
+      },
+      "skills/forge-light-novels/scripts/report_rights_release_lane.py": {
+        "bytes": 3841,
+        "lines": 80,
+        "python_ast": "ok"
+      },
+      "skills/forge-light-novels/scripts/report_scene_delivery.py": {
+        "bytes": 5069,
+        "lines": 118,
+        "python_ast": "ok"
+      },
+      "skills/forge-light-novels/scripts/report_soundtrack_bible.py": {
+        "bytes": 6375,
+        "lines": 126,
+        "python_ast": "ok"
+      },
+      "skills/forge-light-novels/scripts/review_novel_illustrations.py": {
+        "bytes": 8717,
+        "lines": 173,
+        "python_ast": "ok"
+      },
+      "skills/forge-light-novels/scripts/status_novel_catalog.py": {
+        "bytes": 5356,
+        "lines": 114,
+        "python_ast": "ok"
+      },
+      "skills/forge-light-novels/scripts/synthesize_reader_feedback.py": {
+        "bytes": 3835,
+        "lines": 97,
         "python_ast": "ok"
       }
     },
@@ -1909,7 +2013,7 @@
       },
       "assets/signal-before-dawn-slice/playthrough-report.json": {
         "exists": true,
-        "bytes": 41754
+        "bytes": 41752
       },
       "assets/signal-before-dawn-slice/release/cartridge-label-v1.png": {
         "exists": true,
@@ -1979,7 +2083,7 @@
         "."
       ],
       "returncode": 0,
-      "allowed_untracked_files": 284,
+      "allowed_untracked_files": 305,
       "ignored_generated_paths": [
         "**/__pycache__/",
         ".DS_Store",
@@ -2158,6 +2262,298 @@
         },
         {
           "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-1-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-10-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-11-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-12-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-13-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-14-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-15-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-16-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-17-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-18-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-19-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-2-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-20-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-21-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-22-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-23-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-24-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-25-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-26-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-27-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-28-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-29-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-3-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-30-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-31-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-32-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-33-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-34-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-35-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-36-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-37-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-38-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-39-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-4-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-40-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-41-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-42-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-43-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-44-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-45-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-46-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-47-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-48-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-49-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-5-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-50-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-51-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-52-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-53-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-54-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-55-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-56-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-57-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-58-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-59-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-6-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-60-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-61-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-62-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-63-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-64-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-65-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-66-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-67-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-68-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-69-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-7-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-70-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-71-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-72-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-73-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-8-audio.wav"
+        },
+        {
+          "status": " M",
+          "path": "assets/signal-before-dawn-slice/swansong-playthrough/route-9-audio.wav"
+        },
+        {
+          "status": " M",
           "path": "assets/signal-before-dawn-slice/system-audit-report.json"
         },
         {
@@ -2186,7 +2582,15 @@
         },
         {
           "status": " M",
+          "path": "docs/light-novel-framework.md"
+        },
+        {
+          "status": " M",
           "path": "release-materials/signal-before-dawn/hardware-test-report.json"
+        },
+        {
+          "status": " M",
+          "path": "scripts/check_forge_light_novels_skill.py"
         },
         {
           "status": " M",
@@ -2194,19 +2598,11 @@
         },
         {
           "status": " M",
-          "path": "scripts/doctor_story_forge.py"
-        },
-        {
-          "status": " M",
           "path": "scripts/package_signal_before_dawn_slice.py"
         },
         {
           "status": " M",
-          "path": "scripts/playtest_wscvn_swansong.py"
-        },
-        {
-          "status": " M",
-          "path": "scripts/selftest_signal_before_dawn_guards.py"
+          "path": "scripts/selftest_light_novel_framework.py"
         },
         {
           "status": " M",
@@ -2229,136 +2625,128 @@
           "path": "skills/build-wonderswan-vn/references/local-workflow.md"
         },
         {
-          "status": "??",
-          "path": "docs/light-novel-framework.md"
-        },
-        {
-          "status": "??",
-          "path": "scripts/audit_wscvn_story_prose.py"
-        },
-        {
-          "status": "??",
-          "path": "scripts/build_novel_release.py"
-        },
-        {
-          "status": "??",
-          "path": "scripts/build_series_bible.py"
-        },
-        {
-          "status": "??",
-          "path": "scripts/check_forge_light_novels_skill.py"
-        },
-        {
-          "status": "??",
-          "path": "scripts/check_light_novel_project.py"
-        },
-        {
-          "status": "??",
-          "path": "scripts/create_light_novel_project.py"
-        },
-        {
-          "status": "??",
-          "path": "scripts/make_imagegen_illustration_briefs.py"
-        },
-        {
-          "status": "??",
-          "path": "scripts/report_chapter_momentum.py"
-        },
-        {
-          "status": "??",
-          "path": "scripts/report_character_voice.py"
-        },
-        {
-          "status": "??",
-          "path": "scripts/report_prose_polish.py"
-        },
-        {
-          "status": "??",
-          "path": "scripts/selftest_light_novel_framework.py"
-        },
-        {
-          "status": "??",
+          "status": " M",
           "path": "skills/forge-light-novels/SKILL.md"
         },
         {
-          "status": "??",
+          "status": " M",
           "path": "skills/forge-light-novels/agents/openai.yaml"
         },
         {
-          "status": "??",
-          "path": "skills/forge-light-novels/assets/genre-profiles.json"
-        },
-        {
-          "status": "??",
-          "path": "skills/forge-light-novels/assets/starter/editorial/reader-test.md"
-        },
-        {
-          "status": "??",
-          "path": "skills/forge-light-novels/assets/starter/manuscript/chapter-01.md"
-        },
-        {
-          "status": "??",
+          "status": " M",
           "path": "skills/forge-light-novels/assets/starter/novel.json"
         },
         {
-          "status": "??",
+          "status": " M",
           "path": "skills/forge-light-novels/references/delight-and-genre.md"
         },
         {
-          "status": "??",
+          "status": " M",
           "path": "skills/forge-light-novels/references/editorial-passes.md"
         },
         {
-          "status": "??",
+          "status": " M",
           "path": "skills/forge-light-novels/references/project-format.md"
         },
         {
-          "status": "??",
+          "status": " M",
           "path": "skills/forge-light-novels/references/publication-and-illustration.md"
         },
         {
-          "status": "??",
-          "path": "skills/forge-light-novels/references/quality-standard.md"
-        },
-        {
-          "status": "??",
-          "path": "skills/forge-light-novels/scripts/audit_wscvn_story_prose.py"
-        },
-        {
-          "status": "??",
+          "status": " M",
           "path": "skills/forge-light-novels/scripts/build_novel_release.py"
         },
         {
-          "status": "??",
-          "path": "skills/forge-light-novels/scripts/build_series_bible.py"
-        },
-        {
-          "status": "??",
+          "status": " M",
           "path": "skills/forge-light-novels/scripts/check_light_novel_project.py"
         },
         {
-          "status": "??",
-          "path": "skills/forge-light-novels/scripts/create_light_novel_project.py"
-        },
-        {
-          "status": "??",
-          "path": "skills/forge-light-novels/scripts/make_imagegen_illustration_briefs.py"
-        },
-        {
-          "status": "??",
+          "status": " M",
           "path": "skills/forge-light-novels/scripts/novel_tools.py"
         },
         {
           "status": "??",
-          "path": "skills/forge-light-novels/scripts/report_chapter_momentum.py"
+          "path": "scripts/audit_novel_catalog.py"
         },
         {
           "status": "??",
-          "path": "skills/forge-light-novels/scripts/report_character_voice.py"
+          "path": "scripts/lock_light_novel_project.py"
         },
         {
           "status": "??",
-          "path": "skills/forge-light-novels/scripts/report_prose_polish.py"
+          "path": "scripts/migrate_light_novel_project.py"
+        },
+        {
+          "status": "??",
+          "path": "scripts/report_novel_continuity.py"
+        },
+        {
+          "status": "??",
+          "path": "scripts/report_rights_release_lane.py"
+        },
+        {
+          "status": "??",
+          "path": "scripts/report_scene_delivery.py"
+        },
+        {
+          "status": "??",
+          "path": "scripts/report_soundtrack_bible.py"
+        },
+        {
+          "status": "??",
+          "path": "scripts/review_novel_illustrations.py"
+        },
+        {
+          "status": "??",
+          "path": "scripts/status_novel_catalog.py"
+        },
+        {
+          "status": "??",
+          "path": "scripts/synthesize_reader_feedback.py"
+        },
+        {
+          "status": "??",
+          "path": "skills/forge-light-novels/references/catalog-continuity-and-rights.md"
+        },
+        {
+          "status": "??",
+          "path": "skills/forge-light-novels/scripts/audit_novel_catalog.py"
+        },
+        {
+          "status": "??",
+          "path": "skills/forge-light-novels/scripts/lock_light_novel_project.py"
+        },
+        {
+          "status": "??",
+          "path": "skills/forge-light-novels/scripts/migrate_light_novel_project.py"
+        },
+        {
+          "status": "??",
+          "path": "skills/forge-light-novels/scripts/report_novel_continuity.py"
+        },
+        {
+          "status": "??",
+          "path": "skills/forge-light-novels/scripts/report_rights_release_lane.py"
+        },
+        {
+          "status": "??",
+          "path": "skills/forge-light-novels/scripts/report_scene_delivery.py"
+        },
+        {
+          "status": "??",
+          "path": "skills/forge-light-novels/scripts/report_soundtrack_bible.py"
+        },
+        {
+          "status": "??",
+          "path": "skills/forge-light-novels/scripts/review_novel_illustrations.py"
+        },
+        {
+          "status": "??",
+          "path": "skills/forge-light-novels/scripts/status_novel_catalog.py"
+        },
+        {
+          "status": "??",
+          "path": "skills/forge-light-novels/scripts/synthesize_reader_feedback.py"
         },
         {
           "status": "!!",

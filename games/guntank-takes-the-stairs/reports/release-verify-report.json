@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/releases/20260717T024642Z-2d51efea6c17.zip",
-      "bytes": 12713376,
-      "sha256": "6b98d951718b23f3f1eaaa91bfe32962ccb820b26ff8069cb6b32ad2d87db241"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/releases/20260719T164835Z-890ceb3d1492.zip",
+      "bytes": 12698888,
+      "sha256": "f840c35fa41d8a280b128a5d496b60f6793a67f31d48f74fb33a3dd490923136"
     },
     "entries": 45,
     "members": 45,
@@ -142,8 +142,8 @@
       "schema": "wscvn-swansong-playthrough-v2",
       "app": {
         "path": "/Applications/SwanSong.app",
-        "version": "0.2.0",
-        "build": "3",
+        "version": "0.4.3",
+        "build": "9",
         "bundle_identifier": "com.regionallyfamous.swansong"
       },
       "route_count": 4,
@@ -508,9 +508,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "6b84a9550839f1708b30fe9787eef316d200eda309d0f1594fe80ec700f716a9",
+        "expected_sha256": "2ffbac0a24b8c97f66d368843902cd20b31aa8088c82b45941828467f2bf1b83",
         "exists": true,
-        "sha256": "6b84a9550839f1708b30fe9787eef316d200eda309d0f1594fe80ec700f716a9"
+        "sha256": "2ffbac0a24b8c97f66d368843902cd20b31aa8088c82b45941828467f2bf1b83"
       },
       "packaged_source_count": 8,
       "backgrounds": {
@@ -584,8 +584,8 @@
     "rom": {
       "member": "rom/guntank-takes-the-stairs.wsc",
       "bytes": 8388608,
-      "sha256": "2d51efea6c17823ba5e71cbd1bb738a1d0aad0cc47c923fc2956688e0f52c8d8",
-      "md5": "0x0f8fff59d1ffaab12cae15efa2e9b588"
+      "sha256": "890ceb3d1492aa318672efbc0b8a8bd44f7fd67e19700f633197c82f0b6cc39b",
+      "md5": "0x19aee899ae35051568ff235a41f7b74c"
     },
     "review_sheets_report": {
       "present": true,
@@ -680,7 +680,7 @@
       "member": "rom/guntank-takes-the-stairs.wsc",
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/runtime-local/guntank-takes-the-stairs.wsc",
       "bytes": 8388608,
-      "sha256": "2d51efea6c17823ba5e71cbd1bb738a1d0aad0cc47c923fc2956688e0f52c8d8"
+      "sha256": "890ceb3d1492aa318672efbc0b8a8bd44f7fd67e19700f633197c82f0b6cc39b"
     },
     "manifest_artifacts": {
       "project": {
@@ -694,9 +694,9 @@
         "present": true,
         "member": "rom/guntank-takes-the-stairs.wsc",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/runtime-local/guntank-takes-the-stairs.wsc",
-        "sha256": "2d51efea6c17823ba5e71cbd1bb738a1d0aad0cc47c923fc2956688e0f52c8d8",
-        "md5": "0x0f8fff59d1ffaab12cae15efa2e9b588",
-        "checksum": "0xa581"
+        "sha256": "890ceb3d1492aa318672efbc0b8a8bd44f7fd67e19700f633197c82f0b6cc39b",
+        "md5": "0x19aee899ae35051568ff235a41f7b74c",
+        "checksum": "0xcb19"
       }
     },
     "release_summary": {

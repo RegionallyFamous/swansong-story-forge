@@ -3,7 +3,7 @@
   "errors": [],
   "warnings": [],
   "facts": {
-    "generated_at_utc": "2026-07-18T01:03:01.881936+00:00",
+    "generated_at_utc": "2026-07-19T17:23:26.505928+00:00",
     "mirror": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn",
       "exists": true,
@@ -11,14 +11,14 @@
         "SKILL.md": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn/SKILL.md",
           "exists": true,
-          "bytes": 27045,
-          "sha256": "00582238598bca4119cc3ce44df3648792f6c4e72c87001aae77c993d66f2106"
+          "bytes": 27161,
+          "sha256": "726792e941a256d515ff1abf13716e7c356a9deba4a4065ee256d810c213606f"
         },
         "agents/openai.yaml": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn/agents/openai.yaml",
           "exists": true,
-          "bytes": 835,
-          "sha256": "528c5d701469ff17e2ede2dcd9dda3b7578617463ec86f394e25e894affe8237"
+          "bytes": 830,
+          "sha256": "9f35bc5bf46acc9f7b36b5b85fa29aa356aa0a00574e8508191a6351ed24a472"
         },
         "references/audio-quality.md": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn/references/audio-quality.md",
@@ -36,7 +36,7 @@
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn/references/local-workflow.md",
           "exists": true,
           "bytes": 54974,
-          "sha256": "a1b44802774d059d0be84393a5c874e1fb2cd29bf25bf2705438a4d27d905abe"
+          "sha256": "91b9e57b940ef59024b5b6ecc178eaffdd5b45cfacc87e7c61ae6dfc6dbd2edd"
         },
         "references/visual-contract-template.json": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn/references/visual-contract-template.json",
@@ -51,7 +51,7 @@
         "name": "build-wonderswan-vn",
         "description": "Create, edit, convert, build, run, score, and visually polish WonderSwan Color visual novels using mandatory ImageGen-first production artwork, maskofsin/Visual-Novel-Creator-for-Wonderswan, .wscvn.json project files, Wonderful Toolchain, WSC-safe asset conversion, tracker music, installed SwanSong route testing, and complementary Mesen or Mednafen proof. Use when the user asks to make an original WonderSwan/WSC visual novel, generate or modify a .wscvn.json project, create or replace VN sprites/backgrounds/title art/inserts/covers, compose or integrate music, validate neutral/talk/blink character families, install or verify Wonderful Toolchain for VN builds, compile a .wsc ROM, or open a generated WonderSwan VN in an emulator."
       },
-      "lines": 407
+      "lines": 409
     },
     "openai_yaml": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn/agents/openai.yaml"

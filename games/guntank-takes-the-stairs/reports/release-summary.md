@@ -2,12 +2,12 @@
 
 - Slug: `guntank-takes-the-stairs`
 - ROM: `guntank-takes-the-stairs.wsc`
-- ROM SHA-256: `2d51efea6c17823ba5e71cbd1bb738a1d0aad0cc47c923fc2956688e0f52c8d8`
+- ROM SHA-256: `890ceb3d1492aa318672efbc0b8a8bd44f7fd67e19700f633197c82f0b6cc39b`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0xa581` / `0xa581`
+- Recorded/real checksum: `0xcb19` / `0xcb19`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (4 routes; app 0.2.0 build 3)
+- SwanSong compiled-route playthrough: pass (4 routes; app 0.4.3 build 9)
 
 ## Content
 

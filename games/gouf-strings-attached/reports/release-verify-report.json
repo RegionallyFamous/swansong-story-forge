@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/releases/20260717T024643Z-1aa677e61c4c.zip",
-      "bytes": 14180027,
-      "sha256": "9e2522e9e9dbb379e36addf856080b2be077e69c4fd92dda3d092c5d9b809634"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/releases/20260719T164723Z-1e9e4c28ff9e.zip",
+      "bytes": 14165745,
+      "sha256": "301f18cd0d7f7328fb717d31a1bd2ad4440862ba96abadfdd3e68463bce82539"
     },
     "entries": 45,
     "members": 45,
@@ -142,8 +142,8 @@
       "schema": "wscvn-swansong-playthrough-v2",
       "app": {
         "path": "/Applications/SwanSong.app",
-        "version": "0.2.0",
-        "build": "3",
+        "version": "0.4.3",
+        "build": "9",
         "bundle_identifier": "com.regionallyfamous.swansong"
       },
       "route_count": 4,
@@ -508,9 +508,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "d4e71b77a3e2fb8ac0d17c5d51b85444e35f06b2215f1cd7655462454a2e637b",
+        "expected_sha256": "80bf9186b3aed4087d85adb9ca594b972c24fa6bee2a8f6e850ad4e8e558b172",
         "exists": true,
-        "sha256": "d4e71b77a3e2fb8ac0d17c5d51b85444e35f06b2215f1cd7655462454a2e637b"
+        "sha256": "80bf9186b3aed4087d85adb9ca594b972c24fa6bee2a8f6e850ad4e8e558b172"
       },
       "packaged_source_count": 8,
       "backgrounds": {
@@ -584,8 +584,8 @@
     "rom": {
       "member": "rom/gouf-strings-attached.wsc",
       "bytes": 8388608,
-      "sha256": "1aa677e61c4c3a41586f6964a7819d1cda59bf22aac0f15dd1549c43e0671c1f",
-      "md5": "0x8755dd10a1c1c9770eabe7bf87778f67"
+      "sha256": "1e9e4c28ff9ef2d38ce6b4245dfb447cff629ff53f2c76dfa2a7e1af265ed12e",
+      "md5": "0xa4dacb9b929758208385b5018201c141"
     },
     "review_sheets_report": {
       "present": true,
@@ -680,7 +680,7 @@
       "member": "rom/gouf-strings-attached.wsc",
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/runtime-local/gouf-strings-attached.wsc",
       "bytes": 8388608,
-      "sha256": "1aa677e61c4c3a41586f6964a7819d1cda59bf22aac0f15dd1549c43e0671c1f"
+      "sha256": "1e9e4c28ff9ef2d38ce6b4245dfb447cff629ff53f2c76dfa2a7e1af265ed12e"
     },
     "manifest_artifacts": {
       "project": {
@@ -694,9 +694,9 @@
         "present": true,
         "member": "rom/gouf-strings-attached.wsc",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/runtime-local/gouf-strings-attached.wsc",
-        "sha256": "1aa677e61c4c3a41586f6964a7819d1cda59bf22aac0f15dd1549c43e0671c1f",
-        "md5": "0x8755dd10a1c1c9770eabe7bf87778f67",
-        "checksum": "0xb608"
+        "sha256": "1e9e4c28ff9ef2d38ce6b4245dfb447cff629ff53f2c76dfa2a7e1af265ed12e",
+        "md5": "0xa4dacb9b929758208385b5018201c141",
+        "checksum": "0x9b76"
       }
     },
     "release_summary": {

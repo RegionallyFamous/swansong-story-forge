@@ -2,12 +2,12 @@
 
 - Slug: `virtue-at-the-coat-check`
 - ROM: `virtue-at-the-coat-check.wsc`
-- ROM SHA-256: `45fc81172a066f8234cb25b87aac8e7073c519bd6c55e76b4db8e5b37c3f8256`
+- ROM SHA-256: `258695a53fc7cd3b8522f9aa52c8b1da30e7c41acdef948abea54dfd77893059`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0xf427` / `0xf427`
+- Recorded/real checksum: `0x0a03` / `0x0a03`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (4 routes; app 0.2.0 build 3)
+- SwanSong compiled-route playthrough: pass (4 routes; app 0.4.3 build 9)
 
 ## Content
 

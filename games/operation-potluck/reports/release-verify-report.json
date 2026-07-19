@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/releases/20260717T024741Z-ae63225eee61.zip",
-      "bytes": 11810824,
-      "sha256": "7c53bb3485dec1451fa287765b660267b2c8daae29f0de586cf4299f04a4c842"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/releases/20260719T170152Z-500408b35231.zip",
+      "bytes": 11817790,
+      "sha256": "02d51c7a721740347ad4c96f6e94b87325f2cd42f799f5a5789ce60121e97378"
     },
     "entries": 45,
     "members": 45,
@@ -37,7 +37,7 @@
         "member": "reports/operation-potluck-qa-report.json",
         "exists": true,
         "bytes": 5153,
-        "sha256": "5961de76897b2f249e0f9d46554f20bd9826a249ff6611c73fac100e360d487e"
+        "sha256": "7736dddc61f74809db9cd79fb51572af4ebee17ff66a26feb7cf7579d6e673ba"
       }
     },
     "runtime_inputs": {
@@ -142,8 +142,8 @@
       "schema": "wscvn-swansong-playthrough-v2",
       "app": {
         "path": "/Applications/SwanSong.app",
-        "version": "0.2.0",
-        "build": "3",
+        "version": "0.4.3",
+        "build": "9",
         "bundle_identifier": "com.regionallyfamous.swansong"
       },
       "route_count": 4,
@@ -574,9 +574,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "1c05dbb2c61053ccdfad9d7ef82b12b03a3ec239095ea6c8a77103f870386113",
+        "expected_sha256": "debe4c57af7f3a4e4197e89b89e36bcdb02be520aa98b9bd20b05b838f0f946a",
         "exists": true,
-        "sha256": "1c05dbb2c61053ccdfad9d7ef82b12b03a3ec239095ea6c8a77103f870386113"
+        "sha256": "debe4c57af7f3a4e4197e89b89e36bcdb02be520aa98b9bd20b05b838f0f946a"
       },
       "packaged_source_count": 7,
       "backgrounds": {
@@ -656,8 +656,8 @@
     "rom": {
       "member": "rom/operation-potluck.wsc",
       "bytes": 8388608,
-      "sha256": "ae63225eee61ba1dd14cb6908bc3f022072f5b636320ff073d4d2aa18b1801ef",
-      "md5": "0xe5c11e46779e3100899361c0c3e4fdb0"
+      "sha256": "500408b352311946e2ccc74b7cae8b2e8764a1213e4ff5f68ed1dafa0a6c7abe",
+      "md5": "0xb47b39e554fe9c619c13ecf4590a7ceb"
     },
     "review_sheets_report": {
       "present": true,
@@ -759,7 +759,7 @@
       "member": "rom/operation-potluck.wsc",
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/runtime-local/operation-potluck.wsc",
       "bytes": 8388608,
-      "sha256": "ae63225eee61ba1dd14cb6908bc3f022072f5b636320ff073d4d2aa18b1801ef"
+      "sha256": "500408b352311946e2ccc74b7cae8b2e8764a1213e4ff5f68ed1dafa0a6c7abe"
     },
     "manifest_artifacts": {
       "project": {
@@ -773,9 +773,9 @@
         "present": true,
         "member": "rom/operation-potluck.wsc",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/runtime-local/operation-potluck.wsc",
-        "sha256": "ae63225eee61ba1dd14cb6908bc3f022072f5b636320ff073d4d2aa18b1801ef",
-        "md5": "0xe5c11e46779e3100899361c0c3e4fdb0",
-        "checksum": "0xe288"
+        "sha256": "500408b352311946e2ccc74b7cae8b2e8764a1213e4ff5f68ed1dafa0a6c7abe",
+        "md5": "0xb47b39e554fe9c619c13ecf4590a7ceb",
+        "checksum": "0xe313"
       }
     },
     "release_summary": {

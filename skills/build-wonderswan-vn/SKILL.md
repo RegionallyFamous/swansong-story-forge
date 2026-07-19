@@ -21,10 +21,12 @@ gates before commissioning production illustrations, and require its
 `revision` gate before calling the game finished. A standalone prose release
 also needs that framework's human-approved `release` gate.
 
-Carry schema-v2 genre pleasures, series continuity, chemistry moves, signature
-moments, emotional rhythm, and reader pulls into the adaptation plan. Run the
-voice, prose, and chapter-momentum reports before condensation. Generate VN art
-from the approved ImageGen illustration bible, not from an unrelated asset list.
+Carry schema-v3 genre pleasures, series/state continuity, chemistry moves,
+signature moments, emotional rhythm, scene-delivery evidence, reader synthesis,
+rights lane, and optional soundtrack motifs into the adaptation plan. Run all
+required novel reports before condensation and keep its final lockfile current.
+Generate VN art from the approved ImageGen illustration bible and full-set art
+review, not from an unrelated asset list.
 
 Do not use the route word floor as permission to bulk-expand text. Reject
 shuffled stock sentences, repeated callbacks without changed meaning, generic
