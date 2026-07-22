@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+from collections import deque
 import hashlib
 import json
 import re
@@ -17,6 +18,7 @@ BUILD_SCRIPT = ROOT / "scripts" / "build_wscvn_game.py"
 PLAYTEST_SCRIPT = ROOT / "scripts" / "playtest_wscvn_swansong.py"
 PACKAGE_SCRIPT = ROOT / "scripts" / "package_wscvn_game.py"
 VERIFY_SCRIPT = ROOT / "scripts" / "verify_wscvn_game_release.py"
+STORY_PROOF_SCRIPT = ROOT / "scripts" / "check_wscvn_story_proof.py"
 SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 
 Runner = Callable[[str, list[str], Path], dict[str, Any]]
@@ -56,6 +58,7 @@ def ship_steps(
     python: str = sys.executable,
     screenshot: Path | None = None,
     swansong_dylib: Path | None = None,
+    root: Path = ROOT,
 ) -> list[tuple[str, list[str]]]:
     build = [python, str(BUILD_SCRIPT), slug]
     if screenshot is not None:
@@ -63,32 +66,57 @@ def ship_steps(
     playtest = [python, str(PLAYTEST_SCRIPT), slug, "--route", "all"]
     if swansong_dylib is not None:
         playtest.extend(["--dylib", str(swansong_dylib)])
-    return [
+    steps = [
         ("build", build),
         ("swansong-playthrough", playtest),
-        ("package", [python, str(PACKAGE_SCRIPT), slug]),
-        ("verify", [python, str(VERIFY_SCRIPT), slug]),
     ]
+    game = game_root(root, slug)
+    contract = game / "assets" / "sources" / "story-proof.json"
+    if contract.is_file():
+        steps.append(
+            (
+                "story-proof",
+                [
+                    python,
+                    str(STORY_PROOF_SCRIPT),
+                    "--contract", str(contract),
+                    "--project", str(game / "projects" / f"{slug}.wscvn.json"),
+                    "--playthrough", str(game / "reports" / "swansong-playthrough-report.json"),
+                    "--out", str(game / "reports" / "story-proof-report.json"),
+                    "--html", str(game / "reports" / "story-ribbon.html"),
+                ],
+            )
+        )
+    steps.extend(
+        [
+            ("package", [python, str(PACKAGE_SCRIPT), slug]),
+            ("verify", [python, str(VERIFY_SCRIPT), slug]),
+        ]
+    )
+    return steps
 
 
 def run_command(name: str, cmd: list[str], cwd: Path) -> dict[str, Any]:
     print("+ " + " ".join(cmd), flush=True)
-    result = subprocess.run(
+    process = subprocess.Popen(
         cmd,
         cwd=str(cwd),
         text=True,
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
-        check=False,
     )
-    output = result.stdout.strip()
-    if output:
-        print(output[-8000:], flush=True)
+    output_lines: deque[str] = deque(maxlen=2_048)
+    if process.stdout is not None:
+        for line in process.stdout:
+            output_lines.append(line)
+            print(line, end="", flush=True)
+    returncode = process.wait()
+    output = "".join(output_lines).strip()
     return {
         "name": name,
         "cmd": cmd,
         "cwd": str(cwd),
-        "returncode": result.returncode,
+        "returncode": returncode,
         "output_tail": output[-8000:],
     }
 
@@ -108,7 +136,7 @@ def summarize_report(path: Path) -> dict[str, Any]:
 
 def collect_report_summaries(root: Path, slug: str) -> dict[str, Any]:
     reports = game_root(root, slug) / "reports"
-    return {
+    summaries = {
         "build": summarize_report(reports / "build-report.json"),
         "readiness": summarize_report(reports / "game-readiness-report.json"),
         "smoke": summarize_report(reports / "emulator-smoke-report.json"),
@@ -117,6 +145,9 @@ def collect_report_summaries(root: Path, slug: str) -> dict[str, Any]:
         "release": summarize_report(reports / "release-report.json"),
         "release_verify": summarize_report(reports / "release-verify-report.json"),
     }
+    if (game_root(root, slug) / "assets" / "sources" / "story-proof.json").is_file():
+        summaries["story_proof"] = summarize_report(reports / "story-proof-report.json")
+    return summaries
 
 
 def zip_info_from_verify(verify: dict[str, Any]) -> dict[str, Any]:
@@ -207,6 +238,7 @@ def run_ship(
             slug,
             screenshot=screenshot,
             swansong_dylib=swansong_dylib,
+            root=root,
         ):
             result = runner(name, cmd, root)
             commands.append(result)

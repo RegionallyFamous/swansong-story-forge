@@ -131,6 +131,23 @@ def run_happy_case(ship, tmpdir: Path) -> dict[str, Any]:
     }
 
 
+def run_story_proof_case(ship, tmpdir: Path) -> dict[str, Any]:
+    slug = "sample-game"
+    game = tmpdir / "games" / slug
+    contract = game / "assets" / "sources" / "story-proof.json"
+    write_json(contract, {"schema": "wscvn-story-proof-v1", "checkpoints": []})
+    materialize_ok_reports(tmpdir, slug, release_sha="actual")
+    ok_report(game / "reports" / "story-proof-report.json")
+    runner, calls = fake_runner_factory()
+    report = game / "reports" / "ship-report.json"
+    code = ship.run_ship(slug, root=tmpdir, report=report, runner=runner)
+    return {
+        "name": "declared-story-proof-runs-before-package",
+        "passed": code == 0 and calls == ["build", "swansong-playthrough", "story-proof", "package", "verify"],
+        "calls": calls,
+    }
+
+
 def run_fail_fast_case(ship, tmpdir: Path) -> dict[str, Any]:
     slug = "sample-game"
     game = tmpdir / "games" / slug
@@ -216,6 +233,7 @@ def main() -> int:
         cases = [
             run_slug_case(ship),
             run_happy_case(ship, tmpdir / "happy"),
+            run_story_proof_case(ship, tmpdir / "story-proof"),
             run_fail_fast_case(ship, tmpdir / "fail-fast"),
             run_zip_mismatch_case(ship, tmpdir / "zip-mismatch"),
             run_missing_zip_case(ship, tmpdir / "missing-zip"),

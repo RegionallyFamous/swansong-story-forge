@@ -5,6 +5,12 @@ novel stories, and prepares narrative source packages for WonderSwan adaptation.
 It keeps creative, reader, continuity, visual, music, rights, and publication
 evidence separate while joining them at explicit stage gates.
 
+The primary-source rationale for Narrative Pulse, Live Reader Lab, Story Proof,
+motif music, and consequence-forward interludes is recorded in
+[Story-quality research and product response](story-quality-research.md). The
+research is used to generate revision questions, never a universal quality
+score.
+
 ## Create or migrate
 
 ```bash
@@ -23,6 +29,41 @@ invents human decisions.
 JSON is canonical. YAML is supported when PyYAML is available. Scales are
 12,000-word short light novel, 25,000-word novella, and 50,000-word volume, with
 an explicit target override.
+
+## The Story Room workbench
+
+The reusable workbench adds eight proposal-only specialists: premise scout,
+story architect, character editor, continuity editor, prose editor, art
+director, music director, and release editor. The human lead writer chooses and
+merges their proposals. No specialist silently rewrites prose or invents an
+approval.
+
+```bash
+python3 scripts/forge.py next novels/<slug>/novel.json
+python3 scripts/forge.py story-room novels/<slug>/novel.json
+python3 scripts/forge.py story-map novels/<slug>/novel.json
+python3 scripts/forge.py story-pulse novels/<slug>/novel.json
+python3 scripts/forge.py scene-context novels/<slug>/novel.json --scene scene-01
+```
+
+The same fixed JSON reports drive SwanSong Desktop. The Story Map joins causal
+scenes, setup/payoff, relationships, continuity, rhythm, illustration moments,
+and music cues. Revision snapshots never overwrite each other; decisions are
+append-only. Reader Lab exports unprimed packets and refuses incomplete, stale,
+anonymous, or unconsented imports. The research notebook links sources to
+claims, scenes, confidence, sensitivity, and authenticity review.
+
+The Narrative Pulse map adds causal load, open reader questions, motif
+appearances, and flat rhythm runs. These are revision leads, not a universal
+shape or quality score. Live Reader Lab sessions can also preserve the exact
+scene where a named reader laughed, felt moved, paused, became confused or
+bored, or wanted more; sessions are bound to the manuscript hash.
+
+Art Room maintains ImageGen prompt history, source files, exact hashes,
+auditions, and full-set review. Applying a new ImageGen result always resets its
+approval. Music Room creates editable four-channel sketches and renders two
+mono loops with peak, RMS, and seam diagnostics; generated notes remain
+auditions until a person approves them.
 
 ## The five gates
 
@@ -147,10 +188,43 @@ pagination, conversion, authored music, SwanSong route testing, and release.
 Condensation may shorten prose but must preserve turns, consequences,
 setup/payoff, chemistry, signature moments, continuity, and ending residue.
 
+Start with a traceable, explicitly non-production scaffold and measure drift:
+
+```bash
+python3 scripts/forge.py adapt novels/<slug>/novel.json
+python3 scripts/forge.py adaptation-drift novels/<slug>/novel.json \
+  --project novels/<slug>/workbench/adaptation/<slug>.wscvn.json
+python3 scripts/forge.py story-proof novels/<slug>/novel.json \
+  --project path/to/production.wscvn.json \
+  --contract path/to/production.story-proof.contract.json \
+  --playthrough path/to/swansong-playthrough-report.json
+```
+
+The compiler uses the shared 26-column by 4-line paginator and writes a source
+map from novel scene IDs to VN nodes. Production readiness still requires
+authored VN beats, ImageGen production art, the novel revision gate,
+`build-wonderswan-vn`, and exhaustive SwanSong playtesting.
+
+The adaptation compiler also writes a per-scene Story Proof contract draft.
+Production completes each checkpoint with route variants, reachable next
+states, approved visual presentation, motif music, fade requirements, and
+ending evidence. Story Proof then binds those intentions to the exhaustive
+SwanSong input/node trace, native audio, presented-raster fade profiles, and
+captured endings. Its visual Story Ribbon shows delivery at a glance without
+claiming that runtime evidence proves literary quality.
+
+Exhaustive playthroughs print a flushed `route-N (current/total)` boundary and
+store `wall_time_seconds` per route. Doctor timeouts terminate the complete
+emulator process group, preventing an orphaned child player from turning a
+bounded failure into a silent hang. The full-game deadline scales from the
+enumerated route count, with bounded minimum and maximum values, so a healthy
+27-route story is not killed by a deadline intended for a four-route game.
+
 ## Verification and maintenance
 
 ```bash
 python3 scripts/selftest_light_novel_framework.py
+python3 scripts/selftest_forge_workbench.py
 python3 scripts/check_forge_light_novels_skill.py --require-installed-match
 python3 scripts/doctor_story_forge.py
 git diff --check
@@ -161,6 +235,27 @@ scene delivery, continuity, reader synthesis, rights, music, ImageGen-only art
 provenance, full-set art review, lock staleness, catalog originality/status,
 EPUB/PDF text parity, embedded fonts, every-page proofing, and post-approval
 changes.
+
+The workbench self-test covers all eight role packets, visual and Narrative
+Pulse maps, live scene context, revision snapshots/diffs/decisions, reader
+export/import refusal, live Reader Lab bookmarks, research and genre reports,
+ImageGen provenance intake, mono two-loop music, WonderSwan source maps/drift,
+Story Proof contracts, and bounded watch mode.
+
+## Checked-in reference novel
+
+`examples/reference-novel/` contains the complete six-scene original story
+*The Last Tea Home* and a deterministic reference builder. It exercises the
+Story Room, map, scene context, research, genre, ImageGen Art Room, music
+auditions, adaptation bridge, and draft gate:
+
+```bash
+python3 examples/reference-novel/build_reference.py /tmp/story-forge-reference
+```
+
+The reference deliberately leaves real readers, ImageGen production assets,
+art-set review, revision approval, and release approval pending. A trustworthy
+example demonstrates those blockers instead of counterfeiting green evidence.
 
 For a legacy visual novel, run `audit_wscvn_story_prose.py --advisory` before
 migrating the narrative. Advisory mode exposes repetition without pretending an

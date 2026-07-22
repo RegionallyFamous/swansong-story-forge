@@ -48,7 +48,16 @@ judgment and a real reader approval for release.
    building an EPUB/PDF.
 8. Read `references/catalog-continuity-and-rights.md` before managing multiple
    novels, continuity ledgers, release rights, or optional soundtracks.
-9. Validate the current stage:
+9. Read `references/story-room-and-workbench.md` before using the Story Room,
+   revision branches, Reader Lab, Art Room, Music Room, or WonderSwan bridge.
+10. Read `references/genre-specialists.md` when a mystery, romance, cozy/comedy,
+   or adventure manuscript needs specialist judgment.
+11. Ask the command center for the next useful action:
+
+   ```bash
+   python3 scripts/forge.py next novels/<slug>/novel.json
+   ```
+12. Validate the current stage:
 
    ```bash
    python3 scripts/check_light_novel_project.py novels/<slug>/novel.json --stage outline
@@ -171,6 +180,43 @@ judgment and a real reader approval for release.
   ending residue.
 - Use ImageGen for every new or replacement production illustration. Generate
   art only after the relevant scene purpose and emotional beat are locked.
+- Compile a traceable authoring scaffold with `forge.py adapt`, then run
+  `adaptation-drift` after either source changes. The compiler preserves scene
+  IDs and uses the shared 26×4 text paginator, but always marks its output as a
+  non-production scaffold until `$build-wonderswan-vn` and SwanSong gates pass.
+- Run `forge.py story-pulse` while outlining and revising. Treat causal load,
+  open questions, motif appearances, and flat rhythm runs as diagnostic leads,
+  never as a formula or quality score.
+- Keep the generated Story Proof contract aligned with the production VN. After
+  exhaustive SwanSong playtesting, run `forge.py story-proof` so each authored
+  turn and consequence is tied to a reached runtime node, accepted input,
+  reachable next state, approved art state, effective motif, smooth fade,
+  native audio, and ending capture where applicable.
+
+## Story Room
+
+- When the user explicitly asks for the Story Room team, load
+  `references/story-room-and-workbench.md`, generate fresh packets, and delegate
+  only bounded specialist roles when parallel agents are available.
+- The premise scout, architect, character editor, continuity editor, prose
+  editor, art director, music director, and release editor return proposals
+  with evidence. The human lead writer alone selects and merges changes.
+- Never let a role silently mutate prose, canon, reader records, art approval,
+  music approval, or release status.
+
+## Art and Music Rooms
+
+- Use ImageGen for every new or replacement production image. Keep append-only
+  prompt history, source images, exact hashes, audition notes, and full-set
+  contact-sheet review. If ImageGen is unavailable, report the blocker; never
+  substitute procedural scene art.
+- Use the Music Room for editable cue sketches and two-loop mono auditions.
+  Treat generated notes as compositional proposals. For device music, invoke
+  `$make-wonderswan-music`, verify native audio in SwanSong, and preserve exact
+  audio approval evidence.
+- Use live Reader Lab bookmarks to preserve exactly where a named reader
+  laughed, felt moved, paused, became confused or bored, or wanted more. Bind
+  sessions to the manuscript hash and preserve the reader's note verbatim.
 
 ## Non-Negotiable Quality Rules
 
@@ -185,6 +231,18 @@ judgment and a real reader approval for release.
   normalizing the work.
 
 ## Bundled Tools
+
+- `scripts/forge.py`: fixed-contract command center for next actions, Story
+  Room, maps, live scene context, revision branches, Reader Lab, research,
+  genre specialists, ImageGen provenance, music auditions, WonderSwan
+  adaptation, drift, validation, and bounded watch mode.
+- `scripts/forge_workbench.py`: reusable workbench services and versioned JSON
+  report contracts consumed by the CLI and SwanSong Desktop.
+- `scripts/wscvn_adaptation.py`: source-mapped non-production VN compiler and
+  novel/game drift report; it also emits a per-scene Story Proof contract draft.
+- `scripts/wscvn_story_proof.py`: validates authored Story Proof checkpoints
+  against exhaustive SwanSong route, input, fade, audio, and ending evidence,
+  then builds the visual Story Ribbon.
 
 - `scripts/create_light_novel_project.py`: copy the starter into a new project
   with stable IDs and configurable scale.
@@ -237,6 +295,11 @@ judgment and a real reader approval for release.
   illustration continuity, publication metadata, EPUB/PDF, and series bibles.
 - `references/catalog-continuity-and-rights.md`: schema migration, lockfiles,
   catalog originality/status, continuity, rights lanes, and soundtrack bibles.
+- `references/story-room-and-workbench.md`: proposal-only team rules, fixed
+  reports, revision/reader/research/art/music rooms, and adaptation.
+- `references/genre-specialists.md`: mystery fairness, romance boundaries,
+  comedy escalation, cozy rhythm, and adventure competence.
+- `assets/story-room-roles.json`: canonical eight-role specialist contracts.
 
 YAML manifests are supported when PyYAML is available to the active interpreter
 or another standard local Python discovered by the tools. JSON remains the

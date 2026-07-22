@@ -126,6 +126,10 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
    Mesen for clean scripted frame evidence and Mednafen for independent boot,
    checksum, and audio-recording proof; neither replaces the SwanSong route
    playthrough.
+   When `assets/sources/story-proof.json` exists, run the Story Proof checker
+   immediately after that playthrough. Require every authored checkpoint and
+   executed route to pass before packaging; retain the hash-bound report and
+   visual Story Ribbon. Story Proof validates delivery, never story quality.
 9. For system health, prefer the Story Forge doctor over ad hoc checks:
    `doctor_story_forge.py` for quick confidence, and
    `doctor_story_forge.py --build-games` before sharing game builds.
@@ -133,7 +137,8 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
    before compile; it is the portable starter-quality gate between raw assets
    and a ROM.
 11. For shareable `games/<slug>` builds, use `ship_wscvn_game.py`, which
-    rebuilds, exhaustively plays the ROM in SwanSong, packages, and verifies
+    rebuilds, exhaustively plays the ROM in SwanSong, runs any declared Story
+    Proof contract, packages, and verifies
     the fresh zip against the current game
     tree. If running steps manually, use `package_wscvn_game.py` followed by
     `verify_wscvn_game_release.py`; the zip manifest must bind the ROM,
@@ -150,6 +155,13 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
   engine dylib bundled with the installed app, not a separately built engine,
   and record the app version/build plus dylib build ID and hash.
 - Drive SwanSong through `scripts/playtest_wscvn_swansong.py --route all`.
+- Keep the runner's flushed `route-N (current/total)` progress visible and
+  retain `wall_time_seconds` per route. Silence across a large route matrix is
+  a debugging defect even when the frame budget is finite.
+- When a parent doctor or release harness wraps exhaustive play, calculate its
+  whole-game deadline from the graph-enumerated route count, with explicit
+  minimum and maximum bounds. Keep the per-route stall watchdog active. Never
+  give a healthy 27-route matrix the same aggregate allowance as four routes.
 - Let the runner preflight the installed engine and negotiate its public ABI;
   require the selected ABI, attempted versions, app version, dylib hash, backend,
   and build ID in the report. A hard-coded ABI mismatch is a harness failure,
@@ -173,6 +185,11 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
   state, pending input, host/runtime frames, and a native failure capture so a
   loading or input regression is diagnosable instead of reported only as a
   generic timeout.
+- A Story Proof checkpoint must name the intended turn and consequence plus
+  one or more runtime variants. Bind the node, route set, reachable next state,
+  approved ImageGen visual state, effective motif, fade, accepted input, native
+  audio, and ending capture as applicable. Reject stale contract, project,
+  playthrough, or ROM bindings instead of carrying old green evidence forward.
 - Keep the `WVNDBG1` mailbox read-only and optional. It may expose phase, node,
   text block, choice, keys, accepted actions, transitions, and runtime frame,
   but release story behavior must never depend on debug state.

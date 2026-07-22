@@ -355,6 +355,10 @@ def collect_files(
             mapping[member] = (
                 game_root / "assets" / "swansong-playthrough" / Path(member).name
             )
+    for filename in ("story-proof-report.json", "story-ribbon.html"):
+        proof_artifact = game_root / "reports" / filename
+        if proof_artifact.exists():
+            mapping[f"reports/{filename}"] = proof_artifact
 
     copied: list[Path] = []
     for rel, src in sorted(mapping.items()):
@@ -552,6 +556,15 @@ def main() -> int:
     coverage = playthrough.get("route_coverage") if isinstance(playthrough.get("route_coverage"), dict) else {}
     if coverage.get("complete") is not True:
         errors.append("SwanSong playthrough report does not cover every discovered route")
+    story_proof_contract = game_root / "assets" / "sources" / "story-proof.json"
+    if story_proof_contract.is_file():
+        story_proof = require_report_ok(
+            game_root / "reports" / "story-proof-report.json",
+            errors,
+            "Story Proof",
+        )
+        if (story_proof.get("coverage") or {}).get("complete") is not True:
+            errors.append("Story Proof report does not cover every declared checkpoint and executed route")
     qa_path = game_root / "reports" / f"{slug}-qa-report.json"
     require_report_ok(qa_path, errors, "QA")
     for label, path in (

@@ -4,7 +4,34 @@
   "framework": {
     "profile": "forge-light-novels",
     "profile_version": "3.0.0",
-    "lockfile": "novel.lock.json"
+    "lockfile": "novel.lock.json",
+    "workbench_evidence": []
+  },
+  "workbench": {
+    "schema_version": 1,
+    "lead_writer": "human",
+    "merge_policy": "proposal-only",
+    "reader_privacy": "local",
+    "image_policy": "imagegen-only",
+    "story_room": {
+      "enabled": true,
+      "roles": [
+        "premise-scout",
+        "architect",
+        "character-editor",
+        "continuity-editor",
+        "prose-editor",
+        "art-director",
+        "music-director",
+        "release-editor"
+      ]
+    },
+    "research_notebook": "workbench/research-notebook.json",
+    "music_workspace": "workbench/music-room/scores.json",
+    "adaptation": {
+      "target": "wonderswan-color",
+      "status": "not-started"
+    }
   },
   "rights_release": {
     "mode": "original",

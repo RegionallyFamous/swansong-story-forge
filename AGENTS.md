@@ -24,6 +24,32 @@
   bytes and editorial responses to the exact manuscript.
   Numeric checks expose omissions; they do not prove artistry. Never invent a
   human reader, reviewer, or release approval.
+- Use the Story Room as proposal-only specialists. The premise scout, architect,
+  character editor, continuity editor, prose editor, art director, music
+  director, and release editor must cite project evidence and may not silently
+  mutate prose or canon. The human lead writer selects and merges their work.
+  Preserve revision snapshots and reader disagreement instead of overwriting or
+  averaging them.
+- Keep `novel.json` and the manuscript as narrative source of truth. Workbench
+  maps, context, research, art prompts, music auditions, and adaptation outputs
+  use the fixed `scripts/forge.py` JSON contracts shared with SwanSong Desktop.
+- Generate and review `forge story-pulse` during outline/revision work so causal
+  load, open reader questions, motif appearances, and accidental flat rhythm
+  runs stay visible. These diagnostics are never a mandatory emotional curve or
+  a quality score.
+- Every Story Forge WonderSwan adaptation must keep its generated per-scene
+  Story Proof contract. Production fills in route variants, reachable next
+  states, approved ImageGen presentation, effective music, fade/audio/input
+  requirements, and ending captures. When a game declares
+  `assets/sources/story-proof.json`, shipping must run
+  `scripts/check_wscvn_story_proof.py` after the exhaustive SwanSong playthrough
+  and before packaging; the hash-bound report and Story Ribbon are release
+  evidence. A passing proof establishes delivery only, never literary quality.
+- Live Reader Lab moments require a real reader identity, verbatim local note,
+  stable scene ID, and current manuscript hash. Never invent reactions or
+  average `laughed`, `moved`, `confused`, `paused`, `bored`, and `wanted-more`
+  into one score.
+  Never introduce a second desktop-only story engine or arbitrary command lane.
 - Use ImageGen for every new or replacement production illustration, including
   characters, backgrounds, title art, cinematic inserts, covers, and cartridge
   labels. Do not substitute scripted, procedural, vector-primitive, or
@@ -80,11 +106,20 @@
   and record the installed engine ABI before route evidence. Treat
   ABI/session startup as a harness failure and overwrite stale green reports
   with explicit failure evidence. Run every graph-derived route, validate
+  visible per-route progress and retain each route's wall time so large route
+  matrices cannot look like an unexplained hang,
   accepted input, native audio, exact save-state
   replay, in-game save/load across an engine restart, persisted player options,
   fade-in recovery, and route captures. Before a complete rerun, move only
   exact old `route-N-{ending,audio,stall}` captures into the timestamped
   `reports/runtime-stale/` quarantine; never delete route evidence in place.
+  Doctor timeouts must terminate the entire command process group, including
+  emulator grandchildren, and remain covered by
+  `selftest_story_forge_doctor_timeout.py`.
+  Full-game doctor deadlines must scale from the exhaustively enumerated route
+  count. A fixed whole-game deadline can turn a healthy long route matrix into
+  a false progression failure; keep a bounded minimum and maximum and cover a
+  27-route project in `selftest_story_forge_doctor_timeout.py`.
   Map mailbox node indices through the converter's stable compiled node order,
   never raw JSON list order. Distinct final scene nodes
   must end on distinct terminal payoff pages and produce distinct captures;
@@ -103,6 +138,8 @@
   --require-installed-match` and
   `python3 scripts/selftest_light_novel_framework.py` pass after novel
   framework changes.
+- `python3 scripts/selftest_forge_workbench.py` passes after Story Room,
+  manuscript editor, reader/research, art/music room, or adaptation changes.
 - `python3 scripts/check_build_wonderswan_vn_skill.py --require-installed-match`
   passes after skill changes.
 - `python3 scripts/doctor_story_forge.py --build-games` passes after workflow,

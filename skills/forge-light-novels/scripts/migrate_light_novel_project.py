@@ -36,7 +36,29 @@ def migrate_v2(payload: dict[str, Any]) -> tuple[dict[str, Any], list[str]]:
     migrated = copy.deepcopy(payload)
     notes: list[str] = []
     migrated["schema_version"] = TARGET_SCHEMA
-    migrated.setdefault("framework", {"profile": "forge-light-novels", "profile_version": "3.0.0", "lockfile": "novel.lock.json"})
+    framework = migrated.setdefault("framework", {"profile": "forge-light-novels", "profile_version": "3.0.0", "lockfile": "novel.lock.json"})
+    framework.setdefault("workbench_evidence", [])
+    migrated.setdefault(
+        "workbench",
+        {
+            "schema_version": 1,
+            "lead_writer": "human",
+            "merge_policy": "proposal-only",
+            "reader_privacy": "local",
+            "image_policy": "imagegen-only",
+            "story_room": {
+                "enabled": True,
+                "roles": [
+                    "premise-scout", "architect", "character-editor", "continuity-editor",
+                    "prose-editor", "art-director", "music-director", "release-editor",
+                ],
+            },
+            "research_notebook": "workbench/research-notebook.json",
+            "music_workspace": "workbench/music-room/scores.json",
+            "adaptation": {"target": "wonderswan-color", "status": "not-started"},
+        },
+    )
+    notes.append("Added the proposal-only Story Room workbench; generated files remain separate from release evidence unless explicitly locked.")
     author = str((migrated.get("publication") or {}).get("author") or "")
     migrated.setdefault(
         "rights_release",

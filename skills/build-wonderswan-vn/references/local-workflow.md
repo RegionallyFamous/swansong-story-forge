@@ -356,6 +356,14 @@ captures, and save-state behavior remain live compiled-ROM behavior. The
 separate persistence test still starts from factory defaults, changes every
 setting through the UI, reloads the save in a new engine, and presses through
 every `{pause}` page until it proves progress beyond the loaded node.
+The runner prints and flushes each `route-N (current/total)` boundary and stores
+that route's `wall_time_seconds` in the report. Use those timings to distinguish
+a legitimately large route matrix from one abnormally slow route; do not treat
+an otherwise silent multi-route subprocess as sufficient debugging feedback.
+Any parent doctor must enumerate the same route graph before launch and scale
+its whole-game timeout from that route count, within bounded minimum and maximum
+values. This aggregate limit complements the per-route stall watchdog; it must
+not kill twenty-seven healthy routes at a four-route deadline.
 On a complete `--route all` run, the runner moves only prior
 `route-N-{ending,audio,stall}` evidence files into a timestamped
 `reports/runtime-stale/` quarantine before capture, then records the moved

@@ -29,3 +29,21 @@ python3 scripts/playtest_wscvn_swansong.py guntank-takes-the-stairs
 This replays both branches and writes the input/node trace to
 `reports/swansong-playthrough-report.json` plus ending captures to
 `assets/swansong-playthrough/`.
+
+The pilot also carries eight authored Story Proof checkpoints. After the
+playthrough, prove that its turns, choices, ImageGen presentation, four motif
+variants, fades, native audio, reachable consequences, and both ending families
+arrived in the running ROM:
+
+```sh
+python3 scripts/check_wscvn_story_proof.py \
+  --contract games/guntank-takes-the-stairs/assets/sources/story-proof.json \
+  --project games/guntank-takes-the-stairs/projects/guntank-takes-the-stairs.wscvn.json \
+  --playthrough games/guntank-takes-the-stairs/reports/swansong-playthrough-report.json \
+  --out games/guntank-takes-the-stairs/reports/story-proof-report.json \
+  --html games/guntank-takes-the-stairs/reports/story-ribbon.html
+```
+
+This is delivery evidence, not a literary score. The shortest route remains
+over 2,000 words and 29 runtime nodes (roughly 15–23 minutes depending on
+reading speed), with no filler or duplicated stock prose used to reach length.

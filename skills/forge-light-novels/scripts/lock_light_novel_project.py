@@ -64,6 +64,11 @@ def build_lock(manifest_path: Path) -> dict[str, Any]:
     for cue in ((manifest.get("soundtrack_bible") or {}).get("cues") or []):
         if isinstance(cue, dict) and cue.get("asset_path"):
             tracked.add(str(cue["asset_path"]))
+    # Mutable workbench drafts are excluded by default. Projects may opt exact,
+    # finalized workbench artifacts into the deterministic release lock.
+    for value in ((manifest.get("framework") or {}).get("workbench_evidence") or []):
+        if isinstance(value, str) and value.strip():
+            tracked.add(value.strip())
     tools = {name: shutil.which(name) for name in ("epubcheck", "pdfinfo", "pdftoppm", "pdftotext", "pdffonts")}
     return {
         "schema_version": 1,

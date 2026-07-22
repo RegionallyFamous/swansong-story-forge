@@ -11,6 +11,7 @@ import os
 import plistlib
 import re
 import struct
+import time
 import wave
 from array import array
 from dataclasses import dataclass
@@ -1540,21 +1541,32 @@ def playtest_project(
         dylib=dylib,
     )
     route_reports = []
-    for plan in selected:
-        route_reports.append(
-            run_route(
-                plan=plan,
-                project=project,
-                rom_path=rom_path,
-                dylib=dylib,
-                capture_path=evidence_root / f"{plan.route_id}-ending.png",
-                audio_path=evidence_root / f"{plan.route_id}-audio.wav",
-                max_frames=max_frames,
-                settle_frames=settle_frames,
-                stall_frames=stall_frames,
-                test_save_state=plan.route_index == selected[0].route_index,
-                staged_persistence=route_persistence,
-            )
+    for ordinal, plan in enumerate(selected, start=1):
+        print(
+            f"{name}: running {plan.route_id} ({ordinal}/{len(selected)}) — {plan.label}",
+            flush=True,
+        )
+        started_at = time.monotonic()
+        route_report = run_route(
+            plan=plan,
+            project=project,
+            rom_path=rom_path,
+            dylib=dylib,
+            capture_path=evidence_root / f"{plan.route_id}-ending.png",
+            audio_path=evidence_root / f"{plan.route_id}-audio.wav",
+            max_frames=max_frames,
+            settle_frames=settle_frames,
+            stall_frames=stall_frames,
+            test_save_state=plan.route_index == selected[0].route_index,
+            staged_persistence=route_persistence,
+        )
+        route_report["wall_time_seconds"] = round(time.monotonic() - started_at, 3)
+        route_reports.append(route_report)
+        print(
+            f"{name}: {plan.route_id} "
+            f"{'passed' if route_report['ok'] else 'FAILED'} in "
+            f"{route_report['wall_time_seconds']:.3f}s",
+            flush=True,
         )
     persistence = run_persistence_test(
         project=project,

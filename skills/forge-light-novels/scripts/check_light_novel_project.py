@@ -332,6 +332,17 @@ def check_framework_and_rights(manifest: dict[str, Any], errors: list[str], *, r
     if framework.get("profile_version") != "3.0.0":
         errors.append("framework.profile_version must be 3.0.0; run the migration tool for older projects")
     require_text(framework, "lockfile", "framework", errors, minimum=4)
+    workbench = manifest.get("workbench")
+    if workbench is not None:
+        workbench = require_dict(workbench, "workbench", errors)
+        if workbench.get("schema_version") != 1:
+            errors.append("workbench.schema_version must be 1")
+        if workbench.get("lead_writer") != "human":
+            errors.append("workbench.lead_writer must be human; specialists only propose")
+        if workbench.get("merge_policy") != "proposal-only":
+            errors.append("workbench.merge_policy must be proposal-only")
+        if workbench.get("image_policy") != "imagegen-only":
+            errors.append("workbench.image_policy must be imagegen-only")
 
     rights = require_dict(manifest.get("rights_release"), "rights_release", errors)
     mode = rights.get("mode")

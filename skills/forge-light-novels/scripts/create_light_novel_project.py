@@ -130,13 +130,17 @@ def main() -> int:
         target / "reports" / "publication-proof",
         target / "output" / "epub",
         target / "output" / "pdf",
+        target / "workbench" / "art-room" / "prompts",
+        target / "workbench" / "music-room",
+        target / "workbench" / "reader-responses",
+        target / "workbench" / "revisions",
     ):
         directory.mkdir(parents=True, exist_ok=True)
 
     print(f"Created light novel project: {target}")
     print(f"Manifest: {manifest_path}")
     print(f"Genre profile: {args.genre_profile}")
-    print("Next: replace concept TODOs, set stage=concept, and run the concept gate.")
+    print(f"Next: replace concept TODOs, then run: python3 {SKILL_ROOT / 'scripts' / 'forge.py'} next {manifest_path}")
     return 0
 
 

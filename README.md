@@ -48,8 +48,18 @@ production art with full-set review, nine editorial passes, a 15-part scorecard,
 catalog originality/status tools, project lockfiles, and full-book EPUB/PDF
 preflight tied to exact manuscript, report, art, and music hashes.
 
+Its Story Room adds eight proposal-only specialists, visual causal and Narrative
+Pulse maps, live scene context, immutable revision branches, spoiler-free and
+live-bookmark Reader Labs, research and authenticity notes, deeper genre checks,
+an ImageGen Art Room, a fun four-channel Music Room, and a source-mapped
+WonderSwan adaptation bridge with SwanSong-backed Story Proof and Story Ribbon.
+human lead writer still makes every merge and approval decision.
+
 ```bash
 python3 scripts/create_light_novel_project.py my-story --title "My Story" --genre-profile mystery
+python3 scripts/forge.py next novels/my-story/novel.json
+python3 scripts/forge.py story-room novels/my-story/novel.json
+python3 scripts/forge.py story-map novels/my-story/novel.json
 python3 scripts/check_light_novel_project.py novels/my-story/novel.json --stage concept
 python3 scripts/lock_light_novel_project.py novels/my-story/novel.json
 python3 scripts/build_novel_release.py novels/my-story/novel.json
@@ -57,7 +67,11 @@ python3 scripts/build_novel_release.py novels/my-story/novel.json
 
 Automation catches missing or suspicious work; it never declares itself a
 great novelist. A prose release still needs a real human approval. See
-[the light-novel framework guide](docs/light-novel-framework.md).
+[the light-novel framework guide](docs/light-novel-framework.md), read the
+[story-quality research and product response](docs/story-quality-research.md),
+or build the
+honest six-scene reference project with
+`python3 examples/reference-novel/build_reference.py /tmp/story-forge-reference`.
 
 ## The tiny-screen rule
 

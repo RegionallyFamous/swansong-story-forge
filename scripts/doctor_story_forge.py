@@ -2,29 +2,45 @@
 from __future__ import annotations
 
 import argparse
+from collections import deque
 import hashlib
 import json
 import os
 import re
+import signal
 import shutil
 import subprocess
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
+from threading import Thread
 from typing import Any
 
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO_ROOT = ROOT
+SCRIPTS_ROOT = ROOT / "scripts"
+if str(SCRIPTS_ROOT) not in sys.path:
+    sys.path.insert(0, str(SCRIPTS_ROOT))
+
+from wscvn_route_plans import enumerate_route_plans
+
+
 ASSET_ROOT = ROOT / "assets" / "signal-before-dawn-slice"
 REPORT = ASSET_ROOT / "story-forge-doctor-report.json"
 MEDNAFEN = Path("/opt/homebrew/bin/mednafen")
 FORGE_STATUS_REPORT = Path("/private/tmp/story-forge-doctor-status-report.json")
 FORGE_STATUS_INDEX = ROOT / "CURRENT_RELEASES.md"
+GAME_SHIP_MIN_TIMEOUT_SECONDS = 520
+GAME_SHIP_BASE_TIMEOUT_SECONDS = 180
+GAME_SHIP_PER_ROUTE_TIMEOUT_SECONDS = 40
+GAME_SHIP_MAX_TIMEOUT_SECONDS = 7_200
 
 CORE_GUARDS = [
     ("source_tree", "check_signal_before_dawn_tree.py"),
     ("light_novel_framework_guard", "selftest_light_novel_framework.py"),
+    ("forge_workbench_guard", "selftest_forge_workbench.py"),
+    ("doctor_timeout_guard", "selftest_story_forge_doctor_timeout.py"),
     ("sprite_family_guard", "selftest_wscvn_sprite_family.py"),
     ("transition_continuity_guard", "selftest_wscvn_transition_continuity.py"),
     ("swansong_stale_evidence_guard", "selftest_wscvn_swansong_stale_evidence.py"),
@@ -81,27 +97,59 @@ def run_command(
     cmd: list[str],
     *,
     env: dict[str, str],
-    timeout: int = 120,
+    timeout: float = 120,
 ) -> dict[str, Any]:
     print(f"=== {name} ===", flush=True)
     print("+ " + " ".join(cmd), flush=True)
-    result = subprocess.run(
+    process = subprocess.Popen(
         cmd,
         cwd=str(REPO_ROOT),
         env=env,
         text=True,
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
-        timeout=timeout,
-        check=False,
+        start_new_session=True,
     )
-    output = result.stdout.strip()
-    if output:
-        print(output[-6000:], flush=True)
+    output_lines: deque[str] = deque(maxlen=2_048)
+
+    def pump_output() -> None:
+        if process.stdout is None:
+            return
+        for line in process.stdout:
+            output_lines.append(line)
+            print(line, end="", flush=True)
+
+    reader = Thread(target=pump_output, name=f"story-forge-doctor:{name}", daemon=True)
+    reader.start()
+    timed_out = False
+    try:
+        process.wait(timeout=timeout)
+    except subprocess.TimeoutExpired:
+        timed_out = True
+        try:
+            os.killpg(process.pid, signal.SIGTERM)
+        except ProcessLookupError:
+            pass
+        try:
+            process.wait(timeout=5)
+        except subprocess.TimeoutExpired:
+            try:
+                os.killpg(process.pid, signal.SIGKILL)
+            except ProcessLookupError:
+                pass
+            process.wait()
+    reader.join(timeout=5)
+    output = "".join(output_lines).strip()
+    if timed_out:
+        timeout_message = f"[x] Command timed out after {timeout:g}s; terminated its process group"
+        output = f"{output}\n{timeout_message}".strip()
+        print(timeout_message, flush=True)
     return {
         "name": name,
         "cmd": cmd,
-        "returncode": result.returncode,
+        "returncode": 124 if timed_out else process.returncode,
+        "timed_out": timed_out,
+        "timeout_seconds": timeout,
         "output_tail": output[-6000:],
     }
 
@@ -254,8 +302,36 @@ def game_paths(root: Path, slug: str) -> dict[str, Path]:
         "release": root / "reports" / "release-report.json",
         "release_verify": root / "reports" / "release-verify-report.json",
         "ship": root / "reports" / "ship-report.json",
+        "story_proof_contract": root / "assets" / "sources" / "story-proof.json",
+        "story_proof": root / "reports" / "story-proof-report.json",
+        "story_ribbon": root / "reports" / "story-ribbon.html",
         "qa": root / "reports" / f"{slug}-qa-report.json",
         "rom": root / "runtime-local" / f"{slug}.wsc",
+    }
+
+
+def game_ship_budget(project_path: Path) -> dict[str, Any]:
+    project = read_json(project_path)
+    if project is None:
+        return {
+            "route_count": None,
+            "planning_errors": [f"project is missing or unreadable: {project_path}"],
+            "timeout_seconds": GAME_SHIP_MAX_TIMEOUT_SECONDS,
+        }
+    plans, planning_errors = enumerate_route_plans(project)
+    route_count = len(plans) if not planning_errors and plans else None
+    if route_count is None:
+        timeout = GAME_SHIP_MAX_TIMEOUT_SECONDS
+    else:
+        timeout = GAME_SHIP_BASE_TIMEOUT_SECONDS + (
+            route_count * GAME_SHIP_PER_ROUTE_TIMEOUT_SECONDS
+        )
+        timeout = max(GAME_SHIP_MIN_TIMEOUT_SECONDS, timeout)
+        timeout = min(GAME_SHIP_MAX_TIMEOUT_SECONDS, timeout)
+    return {
+        "route_count": route_count,
+        "planning_errors": planning_errors,
+        "timeout_seconds": timeout,
     }
 
 
@@ -397,12 +473,14 @@ def check_games(
         root = game["root"]
         paths = game_paths(root, slug)
         if build_games:
+            ship_budget = game_ship_budget(paths["project"])
             result = run_command(
                 f"game-ship:{slug}",
                 [sys.executable, str(ROOT / "scripts" / "ship_wscvn_game.py"), slug],
                 env=env,
-                timeout=520,
+                timeout=ship_budget["timeout_seconds"],
             )
+            result["route_budget"] = ship_budget
         else:
             result = run_command(
                 f"game-audit:{slug}",
@@ -435,6 +513,15 @@ def check_games(
             item["reports"]["ship"] = check_report_ok(paths["ship"], errors, warnings, f"{slug} ship")
         if paths["qa"].exists():
             item["reports"]["qa"] = check_report_ok(paths["qa"], errors, warnings, f"{slug} QA")
+        if paths["story_proof_contract"].is_file():
+            item["reports"]["story_proof"] = check_report_ok(paths["story_proof"], errors, warnings, f"{slug} Story Proof")
+            if not paths["story_ribbon"].is_file():
+                errors.append(f"{slug}: Story Ribbon is missing: {paths['story_ribbon']}")
+            item["story_ribbon"] = {
+                "path": str(paths["story_ribbon"]),
+                "exists": paths["story_ribbon"].is_file(),
+                "sha256": sha256(paths["story_ribbon"]) if paths["story_ribbon"].is_file() else None,
+            }
         if build_games:
             package_attempted = True
             package_result = command_from_ship_report(ship_report, "package")

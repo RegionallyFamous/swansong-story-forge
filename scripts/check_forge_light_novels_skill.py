@@ -23,7 +23,10 @@ REQUIRED = {
     "references/delight-and-genre.md",
     "references/publication-and-illustration.md",
     "references/catalog-continuity-and-rights.md",
+    "references/story-room-and-workbench.md",
+    "references/genre-specialists.md",
     "assets/genre-profiles.json",
+    "assets/story-room-roles.json",
     "assets/starter/novel.json",
     "assets/starter/manuscript/chapter-01.md",
     "assets/starter/editorial/reader-test.md",
@@ -47,6 +50,10 @@ REQUIRED = {
     "scripts/make_imagegen_illustration_briefs.py",
     "scripts/build_series_bible.py",
     "scripts/build_novel_release.py",
+    "scripts/forge.py",
+    "scripts/forge_workbench.py",
+    "scripts/wscvn_adaptation.py",
+    "scripts/wscvn_story_proof.py",
 }
 
 
@@ -117,6 +124,9 @@ def run_check(require_installed_match: bool) -> dict:
             "Never average taste",
             "contact sheet",
             "rights",
+            "Story Room",
+            "Music Room",
+            "proposal",
         ):
             if phrase not in skill:
                 errors.append(f"SKILL.md is missing required quality rule: {phrase}")
@@ -147,6 +157,10 @@ def run_check(require_installed_match: bool) -> dict:
         "scripts/make_imagegen_illustration_briefs.py",
         "scripts/build_series_bible.py",
         "scripts/build_novel_release.py",
+        "scripts/forge.py",
+        "scripts/forge_workbench.py",
+        "scripts/wscvn_adaptation.py",
+        "scripts/wscvn_story_proof.py",
     ):
         path = MIRROR / relative
         if path.exists() and not os.access(path, os.X_OK):
@@ -161,6 +175,11 @@ def run_check(require_installed_match: bool) -> dict:
             for section in ("framework", "rights_release", "genre_profile", "series", "continuity_ledger", "soundtrack_bible", "delight", "illustration_bible", "publication"):
                 if section not in payload:
                     errors.append(f"Starter novel.json is missing {section}")
+            workbench = payload.get("workbench") or {}
+            if workbench.get("image_policy") != "imagegen-only":
+                errors.append("Starter workbench must require imagegen-only production art")
+            if workbench.get("lead_writer") != "human":
+                errors.append("Starter workbench must keep the human lead writer in control")
         except json.JSONDecodeError as exc:
             errors.append(f"Starter novel.json is invalid: {exc}")
 

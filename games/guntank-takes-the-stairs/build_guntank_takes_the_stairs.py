@@ -60,6 +60,7 @@ PROJECT_PATH = PROJECT_ROOT / f"{SLUG}.wscvn.json"
 CONTACT_SHEET = ASSET_ROOT / "contact_sheet.png"
 QA_REPORT = REPORT_ROOT / f"{SLUG}-qa-report.json"
 PROVENANCE_PATH = ASSET_ROOT / "asset-provenance.json"
+STORY_PROOF_CONTRACT = SOURCE_ROOT / "story-proof.json"
 
 
 def sha256(path: Path) -> str:
@@ -575,6 +576,10 @@ def write_qa(project: dict[str, Any], before: dict[str, str], after: dict[str, s
     ]
     if len(set(ending_music)) != 2:
         errors.append("The two endings must enter on distinct music cues")
+    story_proof = SPEC.get("story_proof") or {}
+    checkpoints = story_proof.get("checkpoints") or []
+    if story_proof.get("schema") != "wscvn-story-proof-v1" or len(checkpoints) < 8:
+        errors.append("Story Proof must declare at least eight authored runtime checkpoints")
     payload = {
         "ok": not errors,
         "generated_at_utc": str(SPEC["authored_utc"]),
@@ -591,6 +596,8 @@ def write_qa(project: dict[str, Any], before: dict[str, str], after: dict[str, s
             "background_count": len(project["assets"]["backgrounds"]),
             "character_frame_count": len(project["assets"]["characters"]),
             "art_policy": "ImageGen-first; no procedural pictorial fallback",
+            "story_proof_contract": str(STORY_PROOF_CONTRACT),
+            "story_proof_checkpoints": len(checkpoints),
         },
     }
     QA_REPORT.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
@@ -607,6 +614,7 @@ def main() -> int:
     PROJECT_PATH.write_text(json.dumps(project, indent=2) + "\n", encoding="utf-8")
     make_contact_sheet(backgrounds, characters)
     write_provenance(backgrounds, characters)
+    STORY_PROOF_CONTRACT.write_text(json.dumps(SPEC["story_proof"], indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     after = source_snapshot()
     write_qa(project, before, after)
     print(f"Wrote project: {PROJECT_PATH}")

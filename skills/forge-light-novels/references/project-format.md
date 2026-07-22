@@ -24,6 +24,17 @@ novels/<slug>/
 │   ├── illustration-set-review.json
 │   ├── illustration-review/contact-sheet.png
 │   └── publication-proof/all-pages-contact-sheet.png
+├── workbench/
+│   ├── story-room.json
+│   ├── story-map.json
+│   ├── story-map.html
+│   ├── revisions/
+│   ├── reader-packets/
+│   ├── reader-responses/
+│   ├── art-room/
+│   ├── music-room/
+│   ├── adaptation/
+│   └── research-notebook.json
 └── output/
     ├── epub/
     └── pdf/
@@ -39,6 +50,9 @@ Top-level fields:
 - `schema_version`: `3`.
 - `stage`: `concept`, `outline`, `draft`, `revision`, or `release`.
 - `framework`: profile/version contract and lockfile path.
+- `workbench`: optional schema-1 configuration for the human lead writer,
+  proposal-only merge policy, local reader privacy, ImageGen-only art policy,
+  Story Room roles, research, music, and WonderSwan adaptation.
 - `rights_release`: original, fan-work, or licensed lane; release scope,
   attribution, restrictions, clearance, and review.
 - `identity`, `development`, and `creative_contract`: reader promise, premise
@@ -62,6 +76,10 @@ rights, continuity, and human-review decisions pending.
 
 All stable IDs use lowercase letters, digits, and hyphens. Do not use array
 positions as durable identity.
+
+Mutable workbench material is not release evidence by default. Add exact,
+finalized project-relative paths to `framework.workbench_evidence` when they
+must be included in `novel.lock.json`; never lock a whole scratch directory.
 
 ## Scenes, continuity, chemistry, and delight
 
@@ -148,6 +166,14 @@ evidence.
 ## Commands
 
 ```bash
+python3 scripts/forge.py next novels/<slug>/novel.json
+python3 scripts/forge.py story-room novels/<slug>/novel.json
+python3 scripts/forge.py story-map novels/<slug>/novel.json
+python3 scripts/forge.py scene-context novels/<slug>/novel.json --scene scene-01
+python3 scripts/forge.py genre-report novels/<slug>/novel.json
+python3 scripts/forge.py art-room novels/<slug>/novel.json
+python3 scripts/forge.py music-init novels/<slug>/novel.json
+python3 scripts/forge.py adapt novels/<slug>/novel.json
 python3 scripts/migrate_light_novel_project.py novels/<slug>/novel.json
 python3 scripts/check_light_novel_project.py novels/<slug>/novel.json --stage revision
 python3 scripts/report_character_voice.py novels/<slug>/novel.json
