@@ -2,12 +2,12 @@
 
 - Slug: `swan-case-club`
 - ROM: `swan-case-club.wsc`
-- ROM SHA-256: `0e95b5d875d8b6b95959c4cef0a9536f1dc272edf8ec75730591a910bef71e5e`
+- ROM SHA-256: `471caba3cc8167b623391367dcbdb80cb3d8af60fb566ce117e7575bbf6a02be`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0xece0` / `0xece0`
+- Recorded/real checksum: `0xd052` / `0xd052`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (9 routes; app 0.4.3 build 9)
+- SwanSong compiled-route playthrough: pass (9 routes; app 0.7.2 build 15)
 
 ## Content
 

@@ -2,12 +2,12 @@
 
 - Slug: `catalog-after-midnight`
 - ROM: `catalog-after-midnight.wsc`
-- ROM SHA-256: `43b4913aa8d8a8d32e3c33f9e3fd2b821ce484ffe6b9afb1d62497d58f1742de`
+- ROM SHA-256: `abffbc4c31a419185d58925fffbcd89f284b8876fcc957eee602639ccac9c7c0`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0x208f` / `0x208f`
+- Recorded/real checksum: `0x031d` / `0x031d`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (9 routes; app 0.4.3 build 9)
+- SwanSong compiled-route playthrough: pass (9 routes; app 0.7.2 build 15)
 
 ## Content
 

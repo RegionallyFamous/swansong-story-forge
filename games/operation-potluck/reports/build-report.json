@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-19T17:00:48.957659+00:00",
+  "generated_at_utc": "2026-07-22T17:23:26.126764+00:00",
   "errors": [],
   "facts": {
     "slug": "operation-potluck",
@@ -86,51 +86,51 @@
       "quarantined": [
         {
           "path": "src/game_data.h",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/runtime-stale/20260719T170043236915Z/src/game_data.h",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/runtime-stale/20260722T172320379945Z/src/game_data.h",
           "kind": "file"
         },
         {
           "path": "src/game_data.c",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/runtime-stale/20260719T170043236915Z/src/game_data.c",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/runtime-stale/20260722T172320379945Z/src/game_data.c",
           "kind": "file"
         },
         {
           "path": "operation-potluck.wsc",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/runtime-stale/20260719T170043236915Z/operation-potluck.wsc",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/runtime-stale/20260722T172320379945Z/operation-potluck.wsc",
           "kind": "file"
         },
         {
           "path": "build/operation-potluck/src/main.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/runtime-stale/20260719T170043236915Z/build/operation-potluck/src/main.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/runtime-stale/20260722T172320379945Z/build/operation-potluck/src/main.o",
           "kind": "file"
         },
         {
           "path": "build/operation-potluck/src/main.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/runtime-stale/20260719T170043236915Z/build/operation-potluck/src/main.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/runtime-stale/20260722T172320379945Z/build/operation-potluck/src/main.d",
           "kind": "file"
         },
         {
           "path": "build/operation-potluck/src/game_data.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/runtime-stale/20260719T170043236915Z/build/operation-potluck/src/game_data.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/runtime-stale/20260722T172320379945Z/build/operation-potluck/src/game_data.o",
           "kind": "file"
         },
         {
           "path": "build/operation-potluck/src/game_data.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/runtime-stale/20260719T170043236915Z/build/operation-potluck/src/game_data.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/runtime-stale/20260722T172320379945Z/build/operation-potluck/src/game_data.d",
           "kind": "file"
         },
         {
           "path": "build/operation-potluck/operation-potluck_stage1.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/runtime-stale/20260719T170043236915Z/build/operation-potluck/operation-potluck_stage1.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/runtime-stale/20260722T172320379945Z/build/operation-potluck/operation-potluck_stage1.elf",
           "kind": "file"
         },
         {
           "path": "build/operation-potluck/operation-potluck.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/runtime-stale/20260719T170043236915Z/build/operation-potluck/operation-potluck.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/runtime-stale/20260722T172320379945Z/build/operation-potluck/operation-potluck.elf",
           "kind": "file"
         }
       ],
-      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/runtime-stale/20260719T170043236915Z"
+      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/runtime-stale/20260722T172320379945Z"
     },
     "runtime_source": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
     "asset_builder": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/build_operation_potluck.py",
@@ -138,27 +138,27 @@
     "rom": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/runtime-local/operation-potluck.wsc",
       "bytes": 8388608,
-      "sha256": "500408b352311946e2ccc74b7cae8b2e8764a1213e4ff5f68ed1dafa0a6c7abe"
+      "sha256": "ba5155e507b4a135764ad24a80807d3f8c7bc331cdfd837a0f025de648ea565f"
     },
     "smoke_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/emulator-smoke-report.json",
       "bytes": 1190,
-      "sha256": "a81abc6447483564b1ddfed6a6d0539c3f553190a407766b67af91451cd55815"
+      "sha256": "ad4de20b84a8bfdfd0f3a9f0554da0bd16b7d2ce5baec54ff7404f2c02279678"
     },
     "readiness_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/game-readiness-report.json",
       "bytes": 20516,
-      "sha256": "79e91e8fd78a2bc69ebd69a36ae1cafa1772c8e631cec7567d3af3bc06fc1d23"
+      "sha256": "58a9217b75c113587b1e8ad0d8a86ac8055f2d53ec69e5b164f05f88a8be4a81"
     },
     "graphics_contract_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/graphics-contract-report.json",
       "bytes": 36332,
-      "sha256": "79b543551f721cffe37466d9b31c610b0e55bb4d02d993ccd8ba80e97bb6db7f"
+      "sha256": "46b20378f1e04f892a75c88c5534857fa458f73bdc7f8728b1fb4575e4b25fbc"
     },
     "audit_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/game-audit-report.json",
       "bytes": 3028,
-      "sha256": "f438b49ccd0fc5479927da5ea6567b0a728e812c51256671193b9ce447367f0e"
+      "sha256": "c55bbd5998f2a4b8f92f4e87b730413d8beb96148ba5344a563674812ff6000a"
     },
     "commands": [
       {
@@ -255,7 +255,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/operation-potluck/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/operation-potluck/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/operation-potluck/operation-potluck_stage1.elf build/operation-potluck/src/main.o build/operation-potluck/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o operation-potluck.wsc --output-elf build/operation-potluck/operation-potluck.elf build/operation-potluck/operation-potluck_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 19 12:00 operation-potluck.wsc"
+        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/operation-potluck/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/operation-potluck/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/operation-potluck/operation-potluck_stage1.elf build/operation-potluck/src/main.o build/operation-potluck/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o operation-potluck.wsc --output-elf build/operation-potluck/operation-potluck.elf build/operation-potluck/operation-potluck_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 22 12:23 operation-potluck.wsc"
       },
       {
         "name": "smoke",
@@ -268,7 +268,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck",
         "returncode": 0,
-        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xe313\nVisual verification not performed; no emulator screenshot proof was bound"
+        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xdbac\nVisual verification not performed; no emulator screenshot proof was bound"
       },
       {
         "name": "audit",

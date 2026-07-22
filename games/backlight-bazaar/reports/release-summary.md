@@ -2,12 +2,12 @@
 
 - Slug: `backlight-bazaar`
 - ROM: `backlight-bazaar.wsc`
-- ROM SHA-256: `4619dcb7450e95d813054c64c469c2f4480b6a3bf254f847e7f377816a2f881c`
+- ROM SHA-256: `bcf867e7caa82a1e00cc47bda8ff70af0c38a2b27be32880a3b1e5e40c1d6fbd`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0x1137` / `0x1137`
+- Recorded/real checksum: `0xd075` / `0xd075`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (9 routes; app 0.4.3 build 9)
+- SwanSong compiled-route playthrough: pass (9 routes; app 0.7.2 build 15)
 
 ## Content
 

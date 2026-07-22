@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-19T16:34:05.655420+00:00",
+  "generated_at_utc": "2026-07-22T19:35:16.229640+00:00",
   "errors": [],
   "cases": [
     {
@@ -27,6 +27,17 @@
       "payload_ok": true
     },
     {
+      "name": "declared-story-proof-runs-before-package",
+      "passed": true,
+      "calls": [
+        "build",
+        "swansong-playthrough",
+        "story-proof",
+        "package",
+        "verify"
+      ]
+    },
+    {
       "name": "playthrough-failure-skips-package-and-verify",
       "passed": true,
       "calls": [
@@ -49,7 +60,7 @@
       "name": "missing-actual-zip-fails",
       "passed": true,
       "errors": [
-        "release zip is missing: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-5vg541v8/missing-zip/games/sample-game/releases/20260710T000000Z-abc123.zip"
+        "release zip is missing: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wscvn-game-ship-lcbg3y0z/missing-zip/games/sample-game/releases/20260710T000000Z-abc123.zip"
       ]
     },
     {

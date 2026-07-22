@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-19T16:47:25.037422+00:00",
+  "generated_at_utc": "2026-07-22T17:08:36.616440+00:00",
   "readiness_scope": "Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.",
   "errors": [],
   "warnings": [],
@@ -408,7 +408,7 @@
     "sources": {
       "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/assets/sources",
       "count": 6,
-      "packaged_file_count": 8,
+      "packaged_file_count": 9,
       "background_source_count": 4,
       "character_source_count": 2,
       "files": [
@@ -492,14 +492,20 @@
         },
         {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/assets/sources/game_spec.json",
-          "bytes": 21666,
-          "sha256": "ecec408fc5bc76678d82b1c8a839fd4036d23c3c51c06e3165a0fe34eff2e34c",
+          "bytes": 28262,
+          "sha256": "0fa9ef5d914d42cfd694e97683d6d6a4733e7f336db5302181efa8d6c026980f",
           "categories": []
         },
         {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/assets/sources/imagegen-prompts-v1.md",
           "bytes": 11464,
           "sha256": "6aca9ee21ea644a910c24e91d204bf025e32b95e183bc857761fa43ea03a9cce",
+          "categories": []
+        },
+        {
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/assets/sources/story-proof.json",
+          "bytes": 9649,
+          "sha256": "b9dfe4d351893331c00434ad9ae9bcc1f0f7d4ae2123bbdae60be75262223a6e",
           "categories": []
         }
       ]
@@ -546,7 +552,7 @@
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/reports/review-sheets-report.json",
         "exists": true,
         "bytes": 20205,
-        "sha256": "2ffbac0a24b8c97f66d368843902cd20b31aa8088c82b45941828467f2bf1b83",
+        "sha256": "1f7b4aed11fe43304f93d9ee2dcce93912c02c98236f824039e27ff830ae5d3d",
         "ok": true,
         "review_sheet_schema_version": 2,
         "font": {

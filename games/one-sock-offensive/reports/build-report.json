@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-19T16:59:40.882060+00:00",
+  "generated_at_utc": "2026-07-22T17:21:56.839075+00:00",
   "errors": [],
   "facts": {
     "slug": "one-sock-offensive",
@@ -86,51 +86,51 @@
       "quarantined": [
         {
           "path": "src/game_data.h",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/runtime-stale/20260719T165935019691Z/src/game_data.h",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/runtime-stale/20260722T172151096664Z/src/game_data.h",
           "kind": "file"
         },
         {
           "path": "src/game_data.c",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/runtime-stale/20260719T165935019691Z/src/game_data.c",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/runtime-stale/20260722T172151096664Z/src/game_data.c",
           "kind": "file"
         },
         {
           "path": "one-sock-offensive.wsc",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/runtime-stale/20260719T165935019691Z/one-sock-offensive.wsc",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/runtime-stale/20260722T172151096664Z/one-sock-offensive.wsc",
           "kind": "file"
         },
         {
           "path": "build/one-sock-offensive/src/main.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/runtime-stale/20260719T165935019691Z/build/one-sock-offensive/src/main.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/runtime-stale/20260722T172151096664Z/build/one-sock-offensive/src/main.o",
           "kind": "file"
         },
         {
           "path": "build/one-sock-offensive/src/main.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/runtime-stale/20260719T165935019691Z/build/one-sock-offensive/src/main.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/runtime-stale/20260722T172151096664Z/build/one-sock-offensive/src/main.d",
           "kind": "file"
         },
         {
           "path": "build/one-sock-offensive/src/game_data.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/runtime-stale/20260719T165935019691Z/build/one-sock-offensive/src/game_data.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/runtime-stale/20260722T172151096664Z/build/one-sock-offensive/src/game_data.o",
           "kind": "file"
         },
         {
           "path": "build/one-sock-offensive/src/game_data.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/runtime-stale/20260719T165935019691Z/build/one-sock-offensive/src/game_data.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/runtime-stale/20260722T172151096664Z/build/one-sock-offensive/src/game_data.d",
           "kind": "file"
         },
         {
           "path": "build/one-sock-offensive/one-sock-offensive_stage1.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/runtime-stale/20260719T165935019691Z/build/one-sock-offensive/one-sock-offensive_stage1.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/runtime-stale/20260722T172151096664Z/build/one-sock-offensive/one-sock-offensive_stage1.elf",
           "kind": "file"
         },
         {
           "path": "build/one-sock-offensive/one-sock-offensive.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/runtime-stale/20260719T165935019691Z/build/one-sock-offensive/one-sock-offensive.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/runtime-stale/20260722T172151096664Z/build/one-sock-offensive/one-sock-offensive.elf",
           "kind": "file"
         }
       ],
-      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/runtime-stale/20260719T165935019691Z"
+      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/runtime-stale/20260722T172151096664Z"
     },
     "runtime_source": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
     "asset_builder": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/build_one_sock_offensive.py",
@@ -138,27 +138,27 @@
     "rom": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/runtime-local/one-sock-offensive.wsc",
       "bytes": 8388608,
-      "sha256": "ab86aaef8cf7a0cfe82751c3dbbf1786abddbd1fe230dbbde46a2f15094fbbe0"
+      "sha256": "b4ba4f46d7566392fa86680d2310f620e5969aef45ed14d56dd2534c29f8b777"
     },
     "smoke_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/emulator-smoke-report.json",
       "bytes": 1192,
-      "sha256": "28dc7aef2c0e0ca782363a4d72eff3d02342a246ede0c2a296d785d86b412692"
+      "sha256": "91d8b339356320a5b199625fec008162b69ed4fb32f7d96ea32c0d3243bd0b71"
     },
     "readiness_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/game-readiness-report.json",
       "bytes": 20022,
-      "sha256": "ee397afe1712d16c652bd63113c847fd69940da1263acaad3cdce63324dca858"
+      "sha256": "eb4bf1c782f44ca562531737c6c271a6db479ff5ca4fec8730495b6b9f180736"
     },
     "graphics_contract_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/graphics-contract-report.json",
       "bytes": 38276,
-      "sha256": "e50d6c4fb78545de35a01a9575722d8f5670197b5b5cd786545fbe3af165a3f7"
+      "sha256": "58188093605bbbca03012af7810fb291109c03bf6118b047df13bec11c5a4d2a"
     },
     "audit_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/game-audit-report.json",
       "bytes": 3054,
-      "sha256": "75ed91382475c2484e447f30e3148a79ef66a1283d412fc9698de7b0203c0e69"
+      "sha256": "7a59f6cd5df8940cc77f499634aef3aad3a84eb86ac5ac8173f8ff2fb37c8249"
     },
     "commands": [
       {
@@ -255,7 +255,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/one-sock-offensive/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/one-sock-offensive/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/one-sock-offensive/one-sock-offensive_stage1.elf build/one-sock-offensive/src/main.o build/one-sock-offensive/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o one-sock-offensive.wsc --output-elf build/one-sock-offensive/one-sock-offensive.elf build/one-sock-offensive/one-sock-offensive_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 19 11:59 one-sock-offensive.wsc"
+        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/one-sock-offensive/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/one-sock-offensive/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/one-sock-offensive/one-sock-offensive_stage1.elf build/one-sock-offensive/src/main.o build/one-sock-offensive/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o one-sock-offensive.wsc --output-elf build/one-sock-offensive/one-sock-offensive.elf build/one-sock-offensive/one-sock-offensive_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 22 12:21 one-sock-offensive.wsc"
       },
       {
         "name": "smoke",
@@ -268,7 +268,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive",
         "returncode": 0,
-        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xe556\nVisual verification not performed; no emulator screenshot proof was bound"
+        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xb563\nVisual verification not performed; no emulator screenshot proof was bound"
       },
       {
         "name": "audit",

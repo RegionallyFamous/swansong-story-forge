@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-19T17:22:57.446959+00:00",
+  "generated_at_utc": "2026-07-22T19:37:13.531985+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
@@ -12,37 +12,37 @@
         "name": "signal-before-dawn-slice",
         "kind": "signal-slice",
         "release_root": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice",
-        "archive_count": 154,
-        "archive_bytes": 1201748971,
+        "archive_count": 156,
+        "archive_bytes": 1307362728,
         "soft_keep": 10,
-        "older_than_soft_keep": 144,
+        "older_than_soft_keep": 146,
         "oldest_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260709T140433Z-05397b7f1f7a.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260719T151718Z-650f729eda3b.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260722T193122Z-b86580365cb5.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/release-report.json",
           "exists": true,
           "bytes": 1264,
-          "sha256": "846300be2829de2d072eea9efefddb5124e6f186f1c0e806c2c9e8493d9d892e"
+          "sha256": "4721b266ab4e0f0643301e59cd11a42ad23bcdb614c81c89d5ac24f5bfc44a36"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/release-verify-report.json",
           "exists": true,
           "bytes": 11248,
-          "sha256": "072e30c351d603ef3f53b29ea84043d191bb824aa42e3aa091858a385bc1a58b"
+          "sha256": "0309c029921e2e4071392952d622fa9401ae6883cf9ac7615eb3eff8df2feb99"
         },
         "notes": [
-          "144 older archive(s) exceed the soft keep count; no files were deleted."
+          "146 older archive(s) exceed the soft keep count; no files were deleted."
         ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260719T151718Z-650f729eda3b.zip",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260722T193122Z-b86580365cb5.zip",
           "exists": true,
-          "bytes": 52804697,
-          "sha256": "924d797fd13f7e6092bb07851cb52e25bd31dfb86751e7f3bbcb8861f7080700"
+          "bytes": 52809935,
+          "sha256": "e10b624adb0d910a7af1e490316bd088f13fd2b02a717381516d3179022b2f6e"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260719T151718Z-650f729eda3b.zip",
-          "sha256": "924d797fd13f7e6092bb07851cb52e25bd31dfb86751e7f3bbcb8861f7080700"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260722T193122Z-b86580365cb5.zip",
+          "sha256": "e10b624adb0d910a7af1e490316bd088f13fd2b02a717381516d3179022b2f6e"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge",
@@ -74,57 +74,57 @@
           "report": {
             "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/ship-report.json",
             "exists": true,
-            "bytes": 79041,
-            "sha256": "51bf28ba2b2d494ab08eecab53f44c36887428a681cee6b0521a4db374ac590d"
+            "bytes": 86653,
+            "sha256": "2137dcd81a8094e23f94fbe26fda1593dab442c23575b1c330b21a004ded98a9"
           },
           "pending_allowed": false,
-          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260719T151718Z-650f729eda3b.zip",
-          "release_zip_sha256": "924d797fd13f7e6092bb07851cb52e25bd31dfb86751e7f3bbcb8861f7080700",
+          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260722T193122Z-b86580365cb5.zip",
+          "release_zip_sha256": "e10b624adb0d910a7af1e490316bd088f13fd2b02a717381516d3179022b2f6e",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260719T151718Z-650f729eda3b.zip",
+            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260722T193122Z-b86580365cb5.zip",
             "exists": true,
-            "bytes": 52804697,
-            "sha256": "924d797fd13f7e6092bb07851cb52e25bd31dfb86751e7f3bbcb8861f7080700"
+            "bytes": 52809935,
+            "sha256": "e10b624adb0d910a7af1e490316bd088f13fd2b02a717381516d3179022b2f6e"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260719T151718Z-650f729eda3b.zip",
-          "verified_zip_sha256": "924d797fd13f7e6092bb07851cb52e25bd31dfb86751e7f3bbcb8861f7080700"
+          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260722T193122Z-b86580365cb5.zip",
+          "verified_zip_sha256": "e10b624adb0d910a7af1e490316bd088f13fd2b02a717381516d3179022b2f6e"
         }
       },
       {
         "name": "backlight-bazaar",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases",
-        "archive_count": 31,
-        "archive_bytes": 12624104,
+        "archive_count": 33,
+        "archive_bytes": 16252540,
         "soft_keep": 10,
-        "older_than_soft_keep": 21,
+        "older_than_soft_keep": 23,
         "oldest_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260710T085529Z-21a1e1e07fa5.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260719T163820Z-4619dcb7450e.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260722T165724Z-bcf867e7caa8.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/release-report.json",
           "exists": true,
           "bytes": 1276,
-          "sha256": "bf604721f23fc556c264d3f387649fb28a223cd418eecb9c74c81aa1238cff7c"
+          "sha256": "a6994db16d4435e3acf1c86726ee6556c4e9eab2957858ecb169817c6566144c"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/release-verify-report.json",
           "exists": true,
-          "bytes": 30512,
-          "sha256": "afce05c108e1ce1ad51a3bd792addcd991b63da33a68fe9b27525568a1f298bb"
+          "bytes": 30513,
+          "sha256": "0db3ab397ab6d2334934f40271034a1571ea03abd1c2655fa707d38e0bf82aee"
         },
         "notes": [
-          "21 older archive(s) exceed the soft keep count; no files were deleted."
+          "23 older archive(s) exceed the soft keep count; no files were deleted."
         ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260719T163820Z-4619dcb7450e.zip",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260722T165724Z-bcf867e7caa8.zip",
           "exists": true,
-          "bytes": 1813798,
-          "sha256": "da7d7d422b867eb01f8d8b1860e25b5199412227152ba791ee87733510f47f02"
+          "bytes": 1814329,
+          "sha256": "29033dccdeae198e79b572ff9f32ffe894e42741a0a28b0ad5e69623343b1628"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260719T163820Z-4619dcb7450e.zip",
-          "sha256": "da7d7d422b867eb01f8d8b1860e25b5199412227152ba791ee87733510f47f02"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260722T165724Z-bcf867e7caa8.zip",
+          "sha256": "29033dccdeae198e79b572ff9f32ffe894e42741a0a28b0ad5e69623343b1628"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar",
@@ -172,8 +172,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "5d7336cfb1d15992e0221c0e9b1c8f291d9e87b3f4fc2c002c7ea2e3db2ea908",
-                "current_sha256": "5d7336cfb1d15992e0221c0e9b1c8f291d9e87b3f4fc2c002c7ea2e3db2ea908",
+                "reported_sha256": "e21c429fcc5ba946fc1d740521d371cc42601067bc7e8ebee27db1f0817a0b4d",
+                "current_sha256": "e21c429fcc5ba946fc1d740521d371cc42601067bc7e8ebee27db1f0817a0b4d",
                 "matches": true,
                 "bytes": 22453
               },
@@ -332,13 +332,13 @@
             "audit": true
           },
           "project_sha256": "0fc9b3c3018a9aeb3fbc2bc5bf474e2019e633efc032d2b47ca44d548d921c89",
-          "rom_sha256": "4619dcb7450e95d813054c64c469c2f4480b6a3bf254f847e7f377816a2f881c",
-          "rom_md5": "0x4f319910ae962534e16e58dabb243013",
+          "rom_sha256": "bcf867e7caa82a1e00cc47bda8ff70af0c38a2b27be32880a3b1e5e40c1d6fbd",
+          "rom_md5": "0x54fcb4c062730b21902049b250a322c3",
           "has_audit_rom_binding": true,
-          "audit_rom_sha256": "4619dcb7450e95d813054c64c469c2f4480b6a3bf254f847e7f377816a2f881c",
+          "audit_rom_sha256": "bcf867e7caa82a1e00cc47bda8ff70af0c38a2b27be32880a3b1e5e40c1d6fbd",
           "manifest_files": 50,
           "manifest_project_sha256": "0fc9b3c3018a9aeb3fbc2bc5bf474e2019e633efc032d2b47ca44d548d921c89",
-          "manifest_rom_checksum": "0x1137",
+          "manifest_rom_checksum": "0xd075",
           "package_sources": {
             "readme": {
               "exists": true,
@@ -352,7 +352,7 @@
             },
             "qa_report": {
               "exists": true,
-              "sha256": "5b63fa1adcd77c4c10785bfb017fe33f3615908ecd11f9ebfa2c8b5b329d555f",
+              "sha256": "02aafbc21f8b6e5a56be594db25251f404a7745abc15eee343b1f729dfcb0c4b",
               "member": "reports/backlight-bazaar-qa-report.json"
             }
           },
@@ -363,57 +363,57 @@
           "report": {
             "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/ship-report.json",
             "exists": true,
-            "bytes": 13094,
-            "sha256": "92b22e32c0beb9cbac5ccd61611f49d9168c7f67048e81ac1c0814b4371b1190"
+            "bytes": 14234,
+            "sha256": "fa72b64d16d83ccc260ce584196c26a259beb4f901688e8c34538ee01c6e4bc2"
           },
           "pending_allowed": false,
-          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260719T163820Z-4619dcb7450e.zip",
-          "release_zip_sha256": "da7d7d422b867eb01f8d8b1860e25b5199412227152ba791ee87733510f47f02",
+          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260722T165724Z-bcf867e7caa8.zip",
+          "release_zip_sha256": "29033dccdeae198e79b572ff9f32ffe894e42741a0a28b0ad5e69623343b1628",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260719T163820Z-4619dcb7450e.zip",
+            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260722T165724Z-bcf867e7caa8.zip",
             "exists": true,
-            "bytes": 1813798,
-            "sha256": "da7d7d422b867eb01f8d8b1860e25b5199412227152ba791ee87733510f47f02"
+            "bytes": 1814329,
+            "sha256": "29033dccdeae198e79b572ff9f32ffe894e42741a0a28b0ad5e69623343b1628"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260719T163820Z-4619dcb7450e.zip",
-          "verified_zip_sha256": "da7d7d422b867eb01f8d8b1860e25b5199412227152ba791ee87733510f47f02"
+          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260722T165724Z-bcf867e7caa8.zip",
+          "verified_zip_sha256": "29033dccdeae198e79b572ff9f32ffe894e42741a0a28b0ad5e69623343b1628"
         }
       },
       {
         "name": "catalog-after-midnight",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases",
-        "archive_count": 58,
-        "archive_bytes": 16935124,
+        "archive_count": 60,
+        "archive_bytes": 19169626,
         "soft_keep": 10,
-        "older_than_soft_keep": 48,
+        "older_than_soft_keep": 50,
         "oldest_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260710T052525Z-c14ae147379a.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260719T164044Z-43b4913aa8d8.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260722T170021Z-abffbc4c31a4.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/release-report.json",
           "exists": true,
           "bytes": 1306,
-          "sha256": "5c1419847eb3af6f5add866e983afe2bb2d9cd0a263e8a3fd7e9e988d553c34a"
+          "sha256": "89a8043c976f6a5247ddca9124932a0ffe7e7130cac5301351282fa97638878e"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/release-verify-report.json",
           "exists": true,
-          "bytes": 32418,
-          "sha256": "e7c729e77b5e2ed13481c8a0abf8e3d4abcaa121c0fad8e5fabfb9a83ecf98d7"
+          "bytes": 32419,
+          "sha256": "a2e9d055bb56ef3e8d37ef492ef926289dda064fdc88dfdaa3b64847dc373f11"
         },
         "notes": [
-          "48 older archive(s) exceed the soft keep count; no files were deleted."
+          "50 older archive(s) exceed the soft keep count; no files were deleted."
         ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260719T164044Z-43b4913aa8d8.zip",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260722T170021Z-abffbc4c31a4.zip",
           "exists": true,
-          "bytes": 1118588,
-          "sha256": "19ea932df511ea59e7bb2d60591f55cbe813085456142a661fe32ee122c2f82e"
+          "bytes": 1117402,
+          "sha256": "d892fdbe3b66a45d0fd7fda5e8f4d2e3c23cdd1958f196bdf9705f38d2c8ec48"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260719T164044Z-43b4913aa8d8.zip",
-          "sha256": "19ea932df511ea59e7bb2d60591f55cbe813085456142a661fe32ee122c2f82e"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260722T170021Z-abffbc4c31a4.zip",
+          "sha256": "d892fdbe3b66a45d0fd7fda5e8f4d2e3c23cdd1958f196bdf9705f38d2c8ec48"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight",
@@ -461,8 +461,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "39cd6de19ebf83a0af1b40903a0dffc2e1a0ee6abd6607f81767bad1841c0118",
-                "current_sha256": "39cd6de19ebf83a0af1b40903a0dffc2e1a0ee6abd6607f81767bad1841c0118",
+                "reported_sha256": "2eeb1a1e8efb65a0b0366d3887b8dbcbd8d1e72c63563771fbfb5cfa5a403fe6",
+                "current_sha256": "2eeb1a1e8efb65a0b0366d3887b8dbcbd8d1e72c63563771fbfb5cfa5a403fe6",
                 "matches": true,
                 "bytes": 24093
               },
@@ -621,13 +621,13 @@
             "audit": true
           },
           "project_sha256": "7f5ebccfbfcc413e61bf2b5d82c55b9e1195256c7be9b56f6dadbdc3f00bf342",
-          "rom_sha256": "43b4913aa8d8a8d32e3c33f9e3fd2b821ce484ffe6b9afb1d62497d58f1742de",
-          "rom_md5": "0x864eb2006105c3c1dd10f9ee7ce8e15c",
+          "rom_sha256": "abffbc4c31a419185d58925fffbcd89f284b8876fcc957eee602639ccac9c7c0",
+          "rom_md5": "0x5ba3b2bee7c1eef13ba62d1be0272145",
           "has_audit_rom_binding": true,
-          "audit_rom_sha256": "43b4913aa8d8a8d32e3c33f9e3fd2b821ce484ffe6b9afb1d62497d58f1742de",
+          "audit_rom_sha256": "abffbc4c31a419185d58925fffbcd89f284b8876fcc957eee602639ccac9c7c0",
           "manifest_files": 50,
           "manifest_project_sha256": "7f5ebccfbfcc413e61bf2b5d82c55b9e1195256c7be9b56f6dadbdc3f00bf342",
-          "manifest_rom_checksum": "0x208f",
+          "manifest_rom_checksum": "0x031d",
           "package_sources": {
             "readme": {
               "exists": true,
@@ -641,7 +641,7 @@
             },
             "qa_report": {
               "exists": true,
-              "sha256": "d863c235691920fb0ec1297204431ecb107cdaeec181aab856f1cd7d3f206e2e",
+              "sha256": "102220d61b2109cad207541ff14302ce7bd0e581a69718a700fcd65c9f553db6",
               "member": "reports/catalog-after-midnight-qa-report.json"
             }
           },
@@ -652,55 +652,55 @@
           "report": {
             "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/ship-report.json",
             "exists": true,
-            "bytes": 13219,
-            "sha256": "09d62999de5e1a9e9666892e00cd668b42bd0991f855313247875c5654af56a3"
+            "bytes": 14464,
+            "sha256": "4752acfda05b65a2c587978feefe80ce8da9e423dcc2cc2fefcccc19c088936e"
           },
           "pending_allowed": false,
-          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260719T164044Z-43b4913aa8d8.zip",
-          "release_zip_sha256": "19ea932df511ea59e7bb2d60591f55cbe813085456142a661fe32ee122c2f82e",
+          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260722T170021Z-abffbc4c31a4.zip",
+          "release_zip_sha256": "d892fdbe3b66a45d0fd7fda5e8f4d2e3c23cdd1958f196bdf9705f38d2c8ec48",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260719T164044Z-43b4913aa8d8.zip",
+            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260722T170021Z-abffbc4c31a4.zip",
             "exists": true,
-            "bytes": 1118588,
-            "sha256": "19ea932df511ea59e7bb2d60591f55cbe813085456142a661fe32ee122c2f82e"
+            "bytes": 1117402,
+            "sha256": "d892fdbe3b66a45d0fd7fda5e8f4d2e3c23cdd1958f196bdf9705f38d2c8ec48"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260719T164044Z-43b4913aa8d8.zip",
-          "verified_zip_sha256": "19ea932df511ea59e7bb2d60591f55cbe813085456142a661fe32ee122c2f82e"
+          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/releases/20260722T170021Z-abffbc4c31a4.zip",
+          "verified_zip_sha256": "d892fdbe3b66a45d0fd7fda5e8f4d2e3c23cdd1958f196bdf9705f38d2c8ec48"
         }
       },
       {
         "name": "doms-soup-route",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/releases",
-        "archive_count": 8,
-        "archive_bytes": 96431083,
+        "archive_count": 10,
+        "archive_bytes": 121466716,
         "soft_keep": 10,
         "older_than_soft_keep": 0,
         "oldest_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/releases/20260716T002835Z-08843af28be2.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/releases/20260719T164206Z-ed779d39d056.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/releases/20260722T170154Z-7b1c0ecf0e11.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/reports/release-report.json",
           "exists": true,
           "bytes": 1272,
-          "sha256": "3a9a27cf5208ae6f46fb3621997e7a34aea944003925e0e56006a505faab5c2f"
+          "sha256": "68e40ff21619ced39ca0ae79f0154b26cdc37c005a6ff4f321c06f2f76847f33"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/reports/release-verify-report.json",
           "exists": true,
-          "bytes": 22908,
-          "sha256": "dbbd76c6490ab05f754a5fff713b7bdd25faf3a08ebe8d5cc869ccb23f044ca7"
+          "bytes": 22909,
+          "sha256": "280f87d562c5255cc4175092cecc2fff8d549f686136320b2c3b2fdbe8892332"
         },
         "notes": [],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/releases/20260719T164206Z-ed779d39d056.zip",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/releases/20260722T170154Z-7b1c0ecf0e11.zip",
           "exists": true,
-          "bytes": 12517834,
-          "sha256": "3a8165209c4dea802bb132a5253105e91baf1010a28dbabf2f74b30760d1dbb5"
+          "bytes": 12517943,
+          "sha256": "92166653e133918f2aaf22806f50dcbecb1d0edc85137275612ad68cb59782b8"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/releases/20260719T164206Z-ed779d39d056.zip",
-          "sha256": "3a8165209c4dea802bb132a5253105e91baf1010a28dbabf2f74b30760d1dbb5"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/releases/20260722T170154Z-7b1c0ecf0e11.zip",
+          "sha256": "92166653e133918f2aaf22806f50dcbecb1d0edc85137275612ad68cb59782b8"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route",
@@ -748,8 +748,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "bcbea8b95a5ad1d48c7eae0e585b3879571d13ffa0eb63fe5d33c8444b0691e5",
-                "current_sha256": "bcbea8b95a5ad1d48c7eae0e585b3879571d13ffa0eb63fe5d33c8444b0691e5",
+                "reported_sha256": "f3cdd24678e4974ed4217e4d63c81216d5f76fee28299a9382b4c1c190ef1de1",
+                "current_sha256": "f3cdd24678e4974ed4217e4d63c81216d5f76fee28299a9382b4c1c190ef1de1",
                 "matches": true,
                 "bytes": 20025
               },
@@ -948,13 +948,13 @@
             "audit": true
           },
           "project_sha256": "5f86ee5bf9f3c9b5d387f83af59a05d6ddca8cf3db79d702036b79a631e05afd",
-          "rom_sha256": "ed779d39d0563032343b4d793792861512c4fd882812552c2d4bd50bda70b5df",
-          "rom_md5": "0x25cf134c41a41373461f027ee06cdb32",
+          "rom_sha256": "7b1c0ecf0e114dce0916c16520e8eed2521fa2ab6ca584455c26415df2f09710",
+          "rom_md5": "0x4f95d85ce2fac12a6d1d5e4735794f98",
           "has_audit_rom_binding": true,
-          "audit_rom_sha256": "ed779d39d0563032343b4d793792861512c4fd882812552c2d4bd50bda70b5df",
+          "audit_rom_sha256": "7b1c0ecf0e114dce0916c16520e8eed2521fa2ab6ca584455c26415df2f09710",
           "manifest_files": 44,
           "manifest_project_sha256": "5f86ee5bf9f3c9b5d387f83af59a05d6ddca8cf3db79d702036b79a631e05afd",
-          "manifest_rom_checksum": "0x6478",
+          "manifest_rom_checksum": "0x3afc",
           "package_sources": {
             "readme": {
               "exists": true,
@@ -979,55 +979,55 @@
           "report": {
             "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/reports/ship-report.json",
             "exists": true,
-            "bytes": 13014,
-            "sha256": "2fa5cc698f9a4380b4db9f4f156bcde3cba20c46c676f7e0fc334ec190419906"
+            "bytes": 13546,
+            "sha256": "ec134e1584b766342f5ab0d77e88cf64abbe3fe9fbcc88722b3b4ef4e7243f62"
           },
           "pending_allowed": false,
-          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/releases/20260719T164206Z-ed779d39d056.zip",
-          "release_zip_sha256": "3a8165209c4dea802bb132a5253105e91baf1010a28dbabf2f74b30760d1dbb5",
+          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/releases/20260722T170154Z-7b1c0ecf0e11.zip",
+          "release_zip_sha256": "92166653e133918f2aaf22806f50dcbecb1d0edc85137275612ad68cb59782b8",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/releases/20260719T164206Z-ed779d39d056.zip",
+            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/releases/20260722T170154Z-7b1c0ecf0e11.zip",
             "exists": true,
-            "bytes": 12517834,
-            "sha256": "3a8165209c4dea802bb132a5253105e91baf1010a28dbabf2f74b30760d1dbb5"
+            "bytes": 12517943,
+            "sha256": "92166653e133918f2aaf22806f50dcbecb1d0edc85137275612ad68cb59782b8"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/releases/20260719T164206Z-ed779d39d056.zip",
-          "verified_zip_sha256": "3a8165209c4dea802bb132a5253105e91baf1010a28dbabf2f74b30760d1dbb5"
+          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/releases/20260722T170154Z-7b1c0ecf0e11.zip",
+          "verified_zip_sha256": "92166653e133918f2aaf22806f50dcbecb1d0edc85137275612ad68cb59782b8"
         }
       },
       {
         "name": "eleven-bento-emergency",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/releases",
-        "archive_count": 8,
-        "archive_bytes": 106655394,
+        "archive_count": 10,
+        "archive_bytes": 134709829,
         "soft_keep": 10,
         "older_than_soft_keep": 0,
         "oldest_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/releases/20260716T002911Z-d01169813d8e.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/releases/20260719T164332Z-29781248adf9.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/releases/20260722T170349Z-590cb8833d7e.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/release-report.json",
           "exists": true,
           "bytes": 1307,
-          "sha256": "18a183b97a6dc7b55424ce841ab6a61358f3936e1fbc057580d509b6b6a05a9d"
+          "sha256": "18fcc34e2f5aa29b9b06f8189fa18462907bc967568459227f2a6f1601b21dde"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/release-verify-report.json",
           "exists": true,
-          "bytes": 23633,
-          "sha256": "6faa4c1950d65dec38e2c53acdfc464a325b7528d576d8f05b3acae67fbcc7de"
+          "bytes": 23634,
+          "sha256": "6996090fae1bef536e8af964991bd8be31b08418d3fdb0e4c93e2dc4b3da9e4e"
         },
         "notes": [],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/releases/20260719T164332Z-29781248adf9.zip",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/releases/20260722T170349Z-590cb8833d7e.zip",
           "exists": true,
-          "bytes": 14027263,
-          "sha256": "1e05a194e04a10b81d6a7f846f30450836f64e8564da3734c7cc1aecd96f009b"
+          "bytes": 14027499,
+          "sha256": "9a19b357c72aa39e5bbcae62a5b7ec83a164f9b1806f9855f199587747564a8b"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/releases/20260719T164332Z-29781248adf9.zip",
-          "sha256": "1e05a194e04a10b81d6a7f846f30450836f64e8564da3734c7cc1aecd96f009b"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/releases/20260722T170349Z-590cb8833d7e.zip",
+          "sha256": "9a19b357c72aa39e5bbcae62a5b7ec83a164f9b1806f9855f199587747564a8b"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency",
@@ -1075,8 +1075,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "4e18505807eed9b324b266451e3d8e2a5f56546ae68505be2fb3951b5d376996",
-                "current_sha256": "4e18505807eed9b324b266451e3d8e2a5f56546ae68505be2fb3951b5d376996",
+                "reported_sha256": "8ad7456c1b3fc56c5d2d4aac988393cc1024f28f722a88ab19aeb1a49d35c0b9",
+                "current_sha256": "8ad7456c1b3fc56c5d2d4aac988393cc1024f28f722a88ab19aeb1a49d35c0b9",
                 "matches": true,
                 "bytes": 20297
               },
@@ -1275,13 +1275,13 @@
             "audit": true
           },
           "project_sha256": "45afdb638f2474af2446ee24d90f3d2c84ede8283f4fac34ab487334debb3d88",
-          "rom_sha256": "29781248adf9a158aba583fd0f8b78e4e2e42d632f3735fba57abd2c88409d17",
-          "rom_md5": "0x786e7d9453fff6108459dd00b58b99a3",
+          "rom_sha256": "590cb8833d7e41fd91c811d1d7a305db3cac1a60be1dc107c3fabbceaa151a59",
+          "rom_md5": "0x2df455879196cf3e0ec38e218903c342",
           "has_audit_rom_binding": true,
-          "audit_rom_sha256": "29781248adf9a158aba583fd0f8b78e4e2e42d632f3735fba57abd2c88409d17",
+          "audit_rom_sha256": "590cb8833d7e41fd91c811d1d7a305db3cac1a60be1dc107c3fabbceaa151a59",
           "manifest_files": 44,
           "manifest_project_sha256": "45afdb638f2474af2446ee24d90f3d2c84ede8283f4fac34ab487334debb3d88",
-          "manifest_rom_checksum": "0x458a",
+          "manifest_rom_checksum": "0x5aab",
           "package_sources": {
             "readme": {
               "exists": true,
@@ -1306,55 +1306,55 @@
           "report": {
             "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/ship-report.json",
             "exists": true,
-            "bytes": 13160,
-            "sha256": "8c4357f967712395f91a69fecc5f66253431864e9620c7251307d4f3a6908863"
+            "bytes": 13758,
+            "sha256": "eeb13d0fc1c5f865b58d915b1e7e3bfef6b3642646a538260f8b117152d8c3da"
           },
           "pending_allowed": false,
-          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/releases/20260719T164332Z-29781248adf9.zip",
-          "release_zip_sha256": "1e05a194e04a10b81d6a7f846f30450836f64e8564da3734c7cc1aecd96f009b",
+          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/releases/20260722T170349Z-590cb8833d7e.zip",
+          "release_zip_sha256": "9a19b357c72aa39e5bbcae62a5b7ec83a164f9b1806f9855f199587747564a8b",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/releases/20260719T164332Z-29781248adf9.zip",
+            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/releases/20260722T170349Z-590cb8833d7e.zip",
             "exists": true,
-            "bytes": 14027263,
-            "sha256": "1e05a194e04a10b81d6a7f846f30450836f64e8564da3734c7cc1aecd96f009b"
+            "bytes": 14027499,
+            "sha256": "9a19b357c72aa39e5bbcae62a5b7ec83a164f9b1806f9855f199587747564a8b"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/releases/20260719T164332Z-29781248adf9.zip",
-          "verified_zip_sha256": "1e05a194e04a10b81d6a7f846f30450836f64e8564da3734c7cc1aecd96f009b"
+          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/releases/20260722T170349Z-590cb8833d7e.zip",
+          "verified_zip_sha256": "9a19b357c72aa39e5bbcae62a5b7ec83a164f9b1806f9855f199587747564a8b"
         }
       },
       {
         "name": "four-part-errand-run",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/releases",
-        "archive_count": 8,
-        "archive_bytes": 99237824,
+        "archive_count": 10,
+        "archive_bytes": 125321938,
         "soft_keep": 10,
         "older_than_soft_keep": 0,
         "oldest_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/releases/20260716T002926Z-1dbf01127a83.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/releases/20260719T164454Z-3ca8c530c19a.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/releases/20260722T170527Z-18be13ed1c8d.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/reports/release-report.json",
           "exists": true,
           "bytes": 1297,
-          "sha256": "4fe9911dec52b885314edee81a074952453c347307cf91f08f5ed854e0e20ddf"
+          "sha256": "e2264fde2a9bed6e89d940fee0dbd6ab342fb240e71f6e5828afb30696aec194"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/reports/release-verify-report.json",
           "exists": true,
-          "bytes": 23850,
-          "sha256": "63795fbfae96439558b0886aacf72264a70c6f234045c2b4b115020cf3a39162"
+          "bytes": 23851,
+          "sha256": "4d367b9a5c783c33c0eb8d57331977ec5623584db10689d561f4e453f6c631a0"
         },
         "notes": [],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/releases/20260719T164454Z-3ca8c530c19a.zip",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/releases/20260722T170527Z-18be13ed1c8d.zip",
           "exists": true,
-          "bytes": 13041902,
-          "sha256": "39ed1aadf868c49e1b041a17c4cec7a3347e2608366c2821222ddc192d34b3c8"
+          "bytes": 13042119,
+          "sha256": "ff06c9ca9642d8bba0267d2648978e840a39ad0b3fc8a3df54bc2df9d986828e"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/releases/20260719T164454Z-3ca8c530c19a.zip",
-          "sha256": "39ed1aadf868c49e1b041a17c4cec7a3347e2608366c2821222ddc192d34b3c8"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/releases/20260722T170527Z-18be13ed1c8d.zip",
+          "sha256": "ff06c9ca9642d8bba0267d2648978e840a39ad0b3fc8a3df54bc2df9d986828e"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run",
@@ -1402,8 +1402,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "33f5609ee6f4ca10e3d8f522c4461b11760d0775c9e45aff38b8945789d31ff8",
-                "current_sha256": "33f5609ee6f4ca10e3d8f522c4461b11760d0775c9e45aff38b8945789d31ff8",
+                "reported_sha256": "01020c76d228e0dee68ec9082982b0c99da6c3116a9ec650609e589be6965d2f",
+                "current_sha256": "01020c76d228e0dee68ec9082982b0c99da6c3116a9ec650609e589be6965d2f",
                 "matches": true,
                 "bytes": 20389
               },
@@ -1602,13 +1602,13 @@
             "audit": true
           },
           "project_sha256": "ba19e3947fd6fd3b71a9d8e232a03cbc6ca6c1e16cdf00812ca6f30f40db1265",
-          "rom_sha256": "3ca8c530c19aa0439361069a921fd284e9e515f0fcfb2bcf25f7e2045444deb0",
-          "rom_md5": "0x71d928f6db076646f94542edca11cb6a",
+          "rom_sha256": "18be13ed1c8dc3adf06c86b5762b025df27390fd5bc8c55e525e7109a73b84fe",
+          "rom_md5": "0xa81e7b6785a76b86cb52d33758a4dba0",
           "has_audit_rom_binding": true,
-          "audit_rom_sha256": "3ca8c530c19aa0439361069a921fd284e9e515f0fcfb2bcf25f7e2045444deb0",
+          "audit_rom_sha256": "18be13ed1c8dc3adf06c86b5762b025df27390fd5bc8c55e525e7109a73b84fe",
           "manifest_files": 44,
           "manifest_project_sha256": "ba19e3947fd6fd3b71a9d8e232a03cbc6ca6c1e16cdf00812ca6f30f40db1265",
-          "manifest_rom_checksum": "0x7405",
+          "manifest_rom_checksum": "0x5952",
           "package_sources": {
             "readme": {
               "exists": true,
@@ -1633,55 +1633,55 @@
           "report": {
             "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/reports/ship-report.json",
             "exists": true,
-            "bytes": 13118,
-            "sha256": "15e7066f5467b3d0b361b82a01decc4d3d49a2d5ab18cc326d6424807a2c8db1"
+            "bytes": 13716,
+            "sha256": "cccbc5c94470d457702ab9f5cb52603612cd70aecdfe349871adafffd9d58af0"
           },
           "pending_allowed": false,
-          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/releases/20260719T164454Z-3ca8c530c19a.zip",
-          "release_zip_sha256": "39ed1aadf868c49e1b041a17c4cec7a3347e2608366c2821222ddc192d34b3c8",
+          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/releases/20260722T170527Z-18be13ed1c8d.zip",
+          "release_zip_sha256": "ff06c9ca9642d8bba0267d2648978e840a39ad0b3fc8a3df54bc2df9d986828e",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/releases/20260719T164454Z-3ca8c530c19a.zip",
+            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/releases/20260722T170527Z-18be13ed1c8d.zip",
             "exists": true,
-            "bytes": 13041902,
-            "sha256": "39ed1aadf868c49e1b041a17c4cec7a3347e2608366c2821222ddc192d34b3c8"
+            "bytes": 13042119,
+            "sha256": "ff06c9ca9642d8bba0267d2648978e840a39ad0b3fc8a3df54bc2df9d986828e"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/releases/20260719T164454Z-3ca8c530c19a.zip",
-          "verified_zip_sha256": "39ed1aadf868c49e1b041a17c4cec7a3347e2608366c2821222ddc192d34b3c8"
+          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/releases/20260722T170527Z-18be13ed1c8d.zip",
+          "verified_zip_sha256": "ff06c9ca9642d8bba0267d2648978e840a39ad0b3fc8a3df54bc2df9d986828e"
         }
       },
       {
         "name": "gm-name-tag-crisis",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/releases",
-        "archive_count": 8,
-        "archive_bytes": 93687071,
+        "archive_count": 10,
+        "archive_bytes": 118397853,
         "soft_keep": 10,
         "older_than_soft_keep": 0,
         "oldest_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/releases/20260716T002904Z-b7f93ad8eb58.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/releases/20260719T164610Z-1d407758c2a8.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/releases/20260722T170700Z-ec34f092defc.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/release-report.json",
           "exists": true,
           "bytes": 1287,
-          "sha256": "701226d61e028ceff879b13a295b5be2c7abfbb2d07bb6fa44713d90afd34859"
+          "sha256": "a10d2fb6401b82391f6343774f4e17579e63991cc629f832c49de7e1c09a722f"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/release-verify-report.json",
           "exists": true,
-          "bytes": 22725,
-          "sha256": "bc2143fa097f8755c3b6794bed8d71f660acc939ddfcf81b687bf1f482a358e6"
+          "bytes": 22726,
+          "sha256": "8fe5df62113154dd3013c58e0b3f4b079d231650e3dcc46a5d99da45bd4956a7"
         },
         "notes": [],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/releases/20260719T164610Z-1d407758c2a8.zip",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/releases/20260722T170700Z-ec34f092defc.zip",
           "exists": true,
-          "bytes": 12355449,
-          "sha256": "78ed0c45978d364f3a5f81f3e313256950c81a14e7a2d200fb42027f40d36bf5"
+          "bytes": 12355338,
+          "sha256": "9601410b6b0f19297f869d39bfdb8a9adcaffe06e358e3337b740dfd4787522b"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/releases/20260719T164610Z-1d407758c2a8.zip",
-          "sha256": "78ed0c45978d364f3a5f81f3e313256950c81a14e7a2d200fb42027f40d36bf5"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/releases/20260722T170700Z-ec34f092defc.zip",
+          "sha256": "9601410b6b0f19297f869d39bfdb8a9adcaffe06e358e3337b740dfd4787522b"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis",
@@ -1729,8 +1729,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "40abf4402315125451a25c04d9102c4d651c0b3db37128f9bbf819feca1759ce",
-                "current_sha256": "40abf4402315125451a25c04d9102c4d651c0b3db37128f9bbf819feca1759ce",
+                "reported_sha256": "00ebadc78633ef5df5cf303744c803bf50918a08f4098c4d444df9371d2b3199",
+                "current_sha256": "00ebadc78633ef5df5cf303744c803bf50918a08f4098c4d444df9371d2b3199",
                 "matches": true,
                 "bytes": 19941
               },
@@ -1929,13 +1929,13 @@
             "audit": true
           },
           "project_sha256": "46d4e7a13de85cd90a8b0af609f83d8009909eef72863343fdd5cfebe12e04bf",
-          "rom_sha256": "1d407758c2a8cf422ddb7b88562ac6b047f54f51770d33776d5f4009e8781a6c",
-          "rom_md5": "0x5d0e31cdccf590f0fdb357d09a57540f",
+          "rom_sha256": "ec34f092defc3b3926b9903809b7989ae364f3fdfbe786e43f11c2c6378ffccf",
+          "rom_md5": "0x424d4edea540b49849c047ca3df079de",
           "has_audit_rom_binding": true,
-          "audit_rom_sha256": "1d407758c2a8cf422ddb7b88562ac6b047f54f51770d33776d5f4009e8781a6c",
+          "audit_rom_sha256": "ec34f092defc3b3926b9903809b7989ae364f3fdfbe786e43f11c2c6378ffccf",
           "manifest_files": 44,
           "manifest_project_sha256": "46d4e7a13de85cd90a8b0af609f83d8009909eef72863343fdd5cfebe12e04bf",
-          "manifest_rom_checksum": "0x8870",
+          "manifest_rom_checksum": "0xb46d",
           "package_sources": {
             "readme": {
               "exists": true,
@@ -1960,55 +1960,55 @@
           "report": {
             "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/ship-report.json",
             "exists": true,
-            "bytes": 13076,
-            "sha256": "080e2a0f509494ed44f925d404c07f110c2695a09deace3da3f8425200941061"
+            "bytes": 13640,
+            "sha256": "bb8e4e9a74339a8a47a3ae0311fd88dc3870d74e210fc47a0643d895a7b61ac4"
           },
           "pending_allowed": false,
-          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/releases/20260719T164610Z-1d407758c2a8.zip",
-          "release_zip_sha256": "78ed0c45978d364f3a5f81f3e313256950c81a14e7a2d200fb42027f40d36bf5",
+          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/releases/20260722T170700Z-ec34f092defc.zip",
+          "release_zip_sha256": "9601410b6b0f19297f869d39bfdb8a9adcaffe06e358e3337b740dfd4787522b",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/releases/20260719T164610Z-1d407758c2a8.zip",
+            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/releases/20260722T170700Z-ec34f092defc.zip",
             "exists": true,
-            "bytes": 12355449,
-            "sha256": "78ed0c45978d364f3a5f81f3e313256950c81a14e7a2d200fb42027f40d36bf5"
+            "bytes": 12355338,
+            "sha256": "9601410b6b0f19297f869d39bfdb8a9adcaffe06e358e3337b740dfd4787522b"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/releases/20260719T164610Z-1d407758c2a8.zip",
-          "verified_zip_sha256": "78ed0c45978d364f3a5f81f3e313256950c81a14e7a2d200fb42027f40d36bf5"
+          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/releases/20260722T170700Z-ec34f092defc.zip",
+          "verified_zip_sha256": "9601410b6b0f19297f869d39bfdb8a9adcaffe06e358e3337b740dfd4787522b"
         }
       },
       {
         "name": "gouf-strings-attached",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/releases",
-        "archive_count": 8,
-        "archive_bytes": 109383046,
+        "archive_count": 10,
+        "archive_bytes": 137714618,
         "soft_keep": 10,
         "older_than_soft_keep": 0,
         "oldest_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/releases/20260716T002828Z-3aa697de5fca.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/releases/20260719T164723Z-1e9e4c28ff9e.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/releases/20260722T170834Z-16ad18e09154.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/reports/release-report.json",
           "exists": true,
           "bytes": 1302,
-          "sha256": "7aebff951fc4b274b88a8a70e8cc0e137e5cc9b9eafe1f4ccb565a16db330e48"
+          "sha256": "f657a2c708b0e7c508bee7d9116bf6f2df3b15218fa32734736122a18e989f4d"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/reports/release-verify-report.json",
           "exists": true,
-          "bytes": 23337,
-          "sha256": "4f47e277c43f404ca97d4bbe0d1f6615feb692fa8295afe851c20a55dab45480"
+          "bytes": 23338,
+          "sha256": "73b343ab66e9f2f4f2e1ee1025e196be2f4539ebf0a43c89c7ec481fc7f717e5"
         },
         "notes": [],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/releases/20260719T164723Z-1e9e4c28ff9e.zip",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/releases/20260722T170834Z-16ad18e09154.zip",
           "exists": true,
-          "bytes": 14165745,
-          "sha256": "301f18cd0d7f7328fb717d31a1bd2ad4440862ba96abadfdd3e68463bce82539"
+          "bytes": 14165792,
+          "sha256": "f2b6681597cd10c577717a72df749922a93f720f9d50b34b008a8df7a58dad2a"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/releases/20260719T164723Z-1e9e4c28ff9e.zip",
-          "sha256": "301f18cd0d7f7328fb717d31a1bd2ad4440862ba96abadfdd3e68463bce82539"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/releases/20260722T170834Z-16ad18e09154.zip",
+          "sha256": "f2b6681597cd10c577717a72df749922a93f720f9d50b34b008a8df7a58dad2a"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached",
@@ -2056,8 +2056,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "80bf9186b3aed4087d85adb9ca594b972c24fa6bee2a8f6e850ad4e8e558b172",
-                "current_sha256": "80bf9186b3aed4087d85adb9ca594b972c24fa6bee2a8f6e850ad4e8e558b172",
+                "reported_sha256": "f5fe9f9e1ede5e669d4eecbfb2d65d7395d96c1c9d67edf96569a77c22896f1f",
+                "current_sha256": "f5fe9f9e1ede5e669d4eecbfb2d65d7395d96c1c9d67edf96569a77c22896f1f",
                 "matches": true,
                 "bytes": 20181
               },
@@ -2256,13 +2256,13 @@
             "audit": true
           },
           "project_sha256": "b2199c64a6bc4c632b144fbf3961644c6b0820b42153d4a094dfe29339e2faca",
-          "rom_sha256": "1e9e4c28ff9ef2d38ce6b4245dfb447cff629ff53f2c76dfa2a7e1af265ed12e",
-          "rom_md5": "0xa4dacb9b929758208385b5018201c141",
+          "rom_sha256": "16ad18e09154473a021d93ea497c2f4195385700d97f24b30b3fc9021016af6d",
+          "rom_md5": "0xcc2a68d10f902cd34d84055deb6a9e3a",
           "has_audit_rom_binding": true,
-          "audit_rom_sha256": "1e9e4c28ff9ef2d38ce6b4245dfb447cff629ff53f2c76dfa2a7e1af265ed12e",
+          "audit_rom_sha256": "16ad18e09154473a021d93ea497c2f4195385700d97f24b30b3fc9021016af6d",
           "manifest_files": 44,
           "manifest_project_sha256": "b2199c64a6bc4c632b144fbf3961644c6b0820b42153d4a094dfe29339e2faca",
-          "manifest_rom_checksum": "0x9b76",
+          "manifest_rom_checksum": "0x98d0",
           "package_sources": {
             "readme": {
               "exists": true,
@@ -2287,59 +2287,61 @@
           "report": {
             "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/reports/ship-report.json",
             "exists": true,
-            "bytes": 13139,
-            "sha256": "279b9930809b43d3a150f10ad51ac8cc89343b4fce0ddb9147d4e6667361a28d"
+            "bytes": 13745,
+            "sha256": "93d7a49349a87d546a924b2022c23ad5c6e677a5a3f42fc8177a7249fb804bba"
           },
           "pending_allowed": false,
-          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/releases/20260719T164723Z-1e9e4c28ff9e.zip",
-          "release_zip_sha256": "301f18cd0d7f7328fb717d31a1bd2ad4440862ba96abadfdd3e68463bce82539",
+          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/releases/20260722T170834Z-16ad18e09154.zip",
+          "release_zip_sha256": "f2b6681597cd10c577717a72df749922a93f720f9d50b34b008a8df7a58dad2a",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/releases/20260719T164723Z-1e9e4c28ff9e.zip",
+            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/releases/20260722T170834Z-16ad18e09154.zip",
             "exists": true,
-            "bytes": 14165745,
-            "sha256": "301f18cd0d7f7328fb717d31a1bd2ad4440862ba96abadfdd3e68463bce82539"
+            "bytes": 14165792,
+            "sha256": "f2b6681597cd10c577717a72df749922a93f720f9d50b34b008a8df7a58dad2a"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/releases/20260719T164723Z-1e9e4c28ff9e.zip",
-          "verified_zip_sha256": "301f18cd0d7f7328fb717d31a1bd2ad4440862ba96abadfdd3e68463bce82539"
+          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/releases/20260722T170834Z-16ad18e09154.zip",
+          "verified_zip_sha256": "f2b6681597cd10c577717a72df749922a93f720f9d50b34b008a8df7a58dad2a"
         }
       },
       {
         "name": "guntank-takes-the-stairs",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/releases",
-        "archive_count": 8,
-        "archive_bytes": 97714964,
+        "archive_count": 11,
+        "archive_bytes": 135831367,
         "soft_keep": 10,
-        "older_than_soft_keep": 0,
+        "older_than_soft_keep": 1,
         "oldest_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/releases/20260716T002850Z-e92dc73a5af6.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/releases/20260719T164835Z-890ceb3d1492.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/releases/20260722T171008Z-117bb52a8174.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/reports/release-report.json",
           "exists": true,
           "bytes": 1317,
-          "sha256": "a1ce9ee24518e845a7a2ca98a081a5631e741f30d276c60de2f63e4dda36e814"
+          "sha256": "de194f884c08bb53aaaaf463c7ab2e7c966b5659755b065ba9f903a3fd243e00"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/reports/release-verify-report.json",
           "exists": true,
-          "bytes": 23426,
-          "sha256": "d811b8d9ba1846a0fea5737793856876b9e9bdd0a1b148f7556bb79f3b2a58e8"
+          "bytes": 23713,
+          "sha256": "5da90f0c8d85b6d9eab39ac631c708885f64f4bbc81ff7a94b3ef80d6c8b413c"
         },
-        "notes": [],
+        "notes": [
+          "1 older archive(s) exceed the soft keep count; no files were deleted."
+        ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/releases/20260719T164835Z-890ceb3d1492.zip",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/releases/20260722T171008Z-117bb52a8174.zip",
           "exists": true,
-          "bytes": 12698888,
-          "sha256": "f840c35fa41d8a280b128a5d496b60f6793a67f31d48f74fb33a3dd490923136"
+          "bytes": 12708882,
+          "sha256": "2c3b25933e980e1474478a42949f722d6102413f1cab400b47c3e77763531a4f"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/releases/20260719T164835Z-890ceb3d1492.zip",
-          "sha256": "f840c35fa41d8a280b128a5d496b60f6793a67f31d48f74fb33a3dd490923136"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/releases/20260722T171008Z-117bb52a8174.zip",
+          "sha256": "2c3b25933e980e1474478a42949f722d6102413f1cab400b47c3e77763531a4f"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs",
-          "checked": 44,
+          "checked": 47,
           "missing": [],
           "mismatches": [],
           "stable_report_diffs": [],
@@ -2350,7 +2352,7 @@
           "has_readiness_assets": true,
           "has_release_summary_visual_evidence": true,
           "has_review_sheets_report": true,
-          "source_count": 8,
+          "source_count": 9,
           "background_asset_count": 4,
           "character_asset_count": 3,
           "sfx_asset_count": 0,
@@ -2362,7 +2364,7 @@
           "extra_source_count": 0,
           "live_readiness_assets": {
             "present": true,
-            "checked": 19,
+            "checked": 20,
             "mismatches": 0,
             "missing": 0,
             "unmapped": 0,
@@ -2383,8 +2385,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "2ffbac0a24b8c97f66d368843902cd20b31aa8088c82b45941828467f2bf1b83",
-                "current_sha256": "2ffbac0a24b8c97f66d368843902cd20b31aa8088c82b45941828467f2bf1b83",
+                "reported_sha256": "1f7b4aed11fe43304f93d9ee2dcce93912c02c98236f824039e27ff830ae5d3d",
+                "current_sha256": "1f7b4aed11fe43304f93d9ee2dcce93912c02c98236f824039e27ff830ae5d3d",
                 "matches": true,
                 "bytes": 20205
               },
@@ -2473,10 +2475,10 @@
                 "member": "assets/sources/game_spec.json",
                 "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/assets/sources/game_spec.json",
                 "exists": true,
-                "reported_sha256": "ecec408fc5bc76678d82b1c8a839fd4036d23c3c51c06e3165a0fe34eff2e34c",
-                "current_sha256": "ecec408fc5bc76678d82b1c8a839fd4036d23c3c51c06e3165a0fe34eff2e34c",
+                "reported_sha256": "0fa9ef5d914d42cfd694e97683d6d6a4733e7f336db5302181efa8d6c026980f",
+                "current_sha256": "0fa9ef5d914d42cfd694e97683d6d6a4733e7f336db5302181efa8d6c026980f",
                 "matches": true,
-                "bytes": 21666
+                "bytes": 28262
               },
               {
                 "label": "source asset 8",
@@ -2487,6 +2489,16 @@
                 "current_sha256": "6aca9ee21ea644a910c24e91d204bf025e32b95e183bc857761fa43ea03a9cce",
                 "matches": true,
                 "bytes": 11464
+              },
+              {
+                "label": "source asset 9",
+                "member": "assets/sources/story-proof.json",
+                "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/assets/sources/story-proof.json",
+                "exists": true,
+                "reported_sha256": "b9dfe4d351893331c00434ad9ae9bcc1f0f7d4ae2123bbdae60be75262223a6e",
+                "current_sha256": "b9dfe4d351893331c00434ad9ae9bcc1f0f7d4ae2123bbdae60be75262223a6e",
+                "matches": true,
+                "bytes": 9649
               },
               {
                 "label": "background asset 1",
@@ -2583,88 +2595,88 @@
             "audit": true
           },
           "project_sha256": "66db75f8d3d13bd7f8e09a58b19d45692532cf1f31b8ad4823393bb68dc91e14",
-          "rom_sha256": "890ceb3d1492aa318672efbc0b8a8bd44f7fd67e19700f633197c82f0b6cc39b",
-          "rom_md5": "0x19aee899ae35051568ff235a41f7b74c",
+          "rom_sha256": "117bb52a8174732b47db5db7be159649bd93673d100001688656e6b86b5cfde7",
+          "rom_md5": "0x25a9dfd060606497e22a7b9a3c8e0b5b",
           "has_audit_rom_binding": true,
-          "audit_rom_sha256": "890ceb3d1492aa318672efbc0b8a8bd44f7fd67e19700f633197c82f0b6cc39b",
-          "manifest_files": 44,
+          "audit_rom_sha256": "117bb52a8174732b47db5db7be159649bd93673d100001688656e6b86b5cfde7",
+          "manifest_files": 47,
           "manifest_project_sha256": "66db75f8d3d13bd7f8e09a58b19d45692532cf1f31b8ad4823393bb68dc91e14",
-          "manifest_rom_checksum": "0xcb19",
+          "manifest_rom_checksum": "0xa094",
           "package_sources": {
             "readme": {
               "exists": true,
-              "sha256": "24aba8e8a6158b1cb718c7d1a7bc905f7a61909e3a8302ffbf9231d86420faf2",
+              "sha256": "e98d291faa1844a2850f79d519dd95955823cabb37b1f45f8a106278f416e353",
               "member": "docs/README.md"
             },
             "asset_builder": {
               "exists": true,
-              "sha256": "413680629946312a7eddd6d30405a515a2dca5558a4de6d4ec3d2ad022922a57",
+              "sha256": "713d175868dbff44ab05e8eaf0e4c9ee5963984166f54af5c627bab6b3211e2f",
               "member": "source/build_guntank_takes_the_stairs.py"
             },
             "qa_report": {
               "exists": true,
-              "sha256": "ecbfab1cda57b3dbf3d6e134bea70335cd5d1ec44c56da7f0dba58796e58bba5",
+              "sha256": "04d9dd26b1ccf2f177c7f3f430f7ff2b70983b1d94c54838b87ef2d9f8bcdbdf",
               "member": "reports/guntank-takes-the-stairs-qa-report.json"
             }
           },
           "has_review_sheets_report": true,
-          "workspace_checked": 44
+          "workspace_checked": 47
         },
         "ship_evidence": {
           "report": {
             "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/reports/ship-report.json",
             "exists": true,
-            "bytes": 13202,
-            "sha256": "8f8a1d4d3af3f6dbd248317e3b1d0f66c455ca9f5a0167e50e9623934cbdb56f"
+            "bytes": 15184,
+            "sha256": "386efabf5ea2a675768da178886ed9c96e4ed2b641a7216eb52f5ce2d2a217d6"
           },
           "pending_allowed": false,
-          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/releases/20260719T164835Z-890ceb3d1492.zip",
-          "release_zip_sha256": "f840c35fa41d8a280b128a5d496b60f6793a67f31d48f74fb33a3dd490923136",
+          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/releases/20260722T171008Z-117bb52a8174.zip",
+          "release_zip_sha256": "2c3b25933e980e1474478a42949f722d6102413f1cab400b47c3e77763531a4f",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/releases/20260719T164835Z-890ceb3d1492.zip",
+            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/releases/20260722T171008Z-117bb52a8174.zip",
             "exists": true,
-            "bytes": 12698888,
-            "sha256": "f840c35fa41d8a280b128a5d496b60f6793a67f31d48f74fb33a3dd490923136"
+            "bytes": 12708882,
+            "sha256": "2c3b25933e980e1474478a42949f722d6102413f1cab400b47c3e77763531a4f"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/releases/20260719T164835Z-890ceb3d1492.zip",
-          "verified_zip_sha256": "f840c35fa41d8a280b128a5d496b60f6793a67f31d48f74fb33a3dd490923136"
+          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/releases/20260722T171008Z-117bb52a8174.zip",
+          "verified_zip_sha256": "2c3b25933e980e1474478a42949f722d6102413f1cab400b47c3e77763531a4f"
         }
       },
       {
         "name": "last-blue-spine",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases",
-        "archive_count": 73,
-        "archive_bytes": 323107135,
+        "archive_count": 75,
+        "archive_bytes": 334686132,
         "soft_keep": 10,
-        "older_than_soft_keep": 63,
+        "older_than_soft_keep": 65,
         "oldest_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260710T032623Z-876d23659a10.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260719T165054Z-22bd0d459a75.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260722T171309Z-026e2c2891ee.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/release-report.json",
           "exists": true,
           "bytes": 1271,
-          "sha256": "03068c54ee3ae15dac63b794c31e9608da3b14ab87c907adfd255f992c2b8e88"
+          "sha256": "db0c30df10a1074b491016ad8e64c9bae5db0916fb15ee0db22835072e6f5901"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/release-verify-report.json",
           "exists": true,
-          "bytes": 30428,
-          "sha256": "e8fd11371a66f1d5be26ecf653b3f85842895aba759115e4f52ec0f8a802ea97"
+          "bytes": 30429,
+          "sha256": "aefd36ad636d74252981493f581862d243b4edb4bd41f30073ed63432637896d"
         },
         "notes": [
-          "63 older archive(s) exceed the soft keep count; no files were deleted."
+          "65 older archive(s) exceed the soft keep count; no files were deleted."
         ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260719T165054Z-22bd0d459a75.zip",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260722T171309Z-026e2c2891ee.zip",
           "exists": true,
-          "bytes": 5788421,
-          "sha256": "2744acefba8a9298850fa92c37ce52a1c0baa9d7c481815a53bfc26682294db6"
+          "bytes": 5788806,
+          "sha256": "196d6712a61669d13bdbd0e4f8d8ea0a4332ea14ca03ddb814c940f071f28a10"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260719T165054Z-22bd0d459a75.zip",
-          "sha256": "2744acefba8a9298850fa92c37ce52a1c0baa9d7c481815a53bfc26682294db6"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260722T171309Z-026e2c2891ee.zip",
+          "sha256": "196d6712a61669d13bdbd0e4f8d8ea0a4332ea14ca03ddb814c940f071f28a10"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine",
@@ -2712,8 +2724,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "aaf5a6919c47a1d4a8092cea51cbb226ba21c637c37b8e1d5c0c3191896adbef",
-                "current_sha256": "aaf5a6919c47a1d4a8092cea51cbb226ba21c637c37b8e1d5c0c3191896adbef",
+                "reported_sha256": "33ed897446bf036e697ee95800e95deeb4117e431236c15e5104eae42ce5ac75",
+                "current_sha256": "33ed897446bf036e697ee95800e95deeb4117e431236c15e5104eae42ce5ac75",
                 "matches": true,
                 "bytes": 19100
               },
@@ -2872,13 +2884,13 @@
             "audit": true
           },
           "project_sha256": "37e0e3b11b1bbdef9d56c280cf9beaeef646c883cce357d71fc50e4cae84c13d",
-          "rom_sha256": "22bd0d459a75d69e2f6c198874c0b84450d9159f266cd1cbd72a78510ea625b1",
-          "rom_md5": "0x0f75821f8f1582139003a52d3d09f298",
+          "rom_sha256": "026e2c2891ee23ca037a1e0ab179cbc4eda4fa8c34d917cf38fec2d3cda858c3",
+          "rom_md5": "0x51d41f331c63b146fd540ef7ebaa7a3d",
           "has_audit_rom_binding": true,
-          "audit_rom_sha256": "22bd0d459a75d69e2f6c198874c0b84450d9159f266cd1cbd72a78510ea625b1",
+          "audit_rom_sha256": "026e2c2891ee23ca037a1e0ab179cbc4eda4fa8c34d917cf38fec2d3cda858c3",
           "manifest_files": 50,
           "manifest_project_sha256": "37e0e3b11b1bbdef9d56c280cf9beaeef646c883cce357d71fc50e4cae84c13d",
-          "manifest_rom_checksum": "0xdcc5",
+          "manifest_rom_checksum": "0xc967",
           "package_sources": {
             "readme": {
               "exists": true,
@@ -2892,7 +2904,7 @@
             },
             "qa_report": {
               "exists": true,
-              "sha256": "b912c71cba3aa8e1c069d67e40d859fa3f326e798327696f8d3952b05e9446f3",
+              "sha256": "89538b30987fde4afd9c1565e1d83f48733e55ed1ba7c0ba20adf7698449eb09",
               "member": "reports/last-blue-spine-qa-report.json"
             }
           },
@@ -2903,57 +2915,57 @@
           "report": {
             "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/ship-report.json",
             "exists": true,
-            "bytes": 13073,
-            "sha256": "ed7177aa74e6f3256dea44d337a95533eb131aa37156e0c47361700ab8f985c3"
+            "bytes": 14168,
+            "sha256": "0ed85507df0951cea94d568413c98ab9553c65838a34f8908286b93ed78e7f07"
           },
           "pending_allowed": false,
-          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260719T165054Z-22bd0d459a75.zip",
-          "release_zip_sha256": "2744acefba8a9298850fa92c37ce52a1c0baa9d7c481815a53bfc26682294db6",
+          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260722T171309Z-026e2c2891ee.zip",
+          "release_zip_sha256": "196d6712a61669d13bdbd0e4f8d8ea0a4332ea14ca03ddb814c940f071f28a10",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260719T165054Z-22bd0d459a75.zip",
+            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260722T171309Z-026e2c2891ee.zip",
             "exists": true,
-            "bytes": 5788421,
-            "sha256": "2744acefba8a9298850fa92c37ce52a1c0baa9d7c481815a53bfc26682294db6"
+            "bytes": 5788806,
+            "sha256": "196d6712a61669d13bdbd0e4f8d8ea0a4332ea14ca03ddb814c940f071f28a10"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260719T165054Z-22bd0d459a75.zip",
-          "verified_zip_sha256": "2744acefba8a9298850fa92c37ce52a1c0baa9d7c481815a53bfc26682294db6"
+          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/releases/20260722T171309Z-026e2c2891ee.zip",
+          "verified_zip_sha256": "196d6712a61669d13bdbd0e4f8d8ea0a4332ea14ca03ddb814c940f071f28a10"
         }
       },
       {
         "name": "mono-cart-morning",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases",
-        "archive_count": 18,
-        "archive_bytes": 16750125,
+        "archive_count": 20,
+        "archive_bytes": 23362735,
         "soft_keep": 10,
-        "older_than_soft_keep": 8,
+        "older_than_soft_keep": 10,
         "oldest_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260710T111321Z-cee40c59b0cc.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260719T165932Z-5394a66feb05.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260722T180403Z-7f01943ced46.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/release-report.json",
           "exists": true,
           "bytes": 1281,
-          "sha256": "c94771248a927396b2eb2d9678717d2b2ec3d3ebd63ec5d6bf584d63662c5462"
+          "sha256": "46082db42d974fbe3f133665d2de491d2d5be270d1b2b515d5b10c50149501ec"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/release-verify-report.json",
           "exists": true,
-          "bytes": 90818,
-          "sha256": "4deffa11e3c97cf38ca795b905bbb0b6abdb4f558fb1eea52144d0dce33e2ef5"
+          "bytes": 90819,
+          "sha256": "bfff4e14e8d8048366386958090f1f062d200a782d71e5ba2b05f2d1e5b78a0f"
         },
         "notes": [
-          "8 older archive(s) exceed the soft keep count; no files were deleted."
+          "10 older archive(s) exceed the soft keep count; no files were deleted."
         ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260719T165932Z-5394a66feb05.zip",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260722T180403Z-7f01943ced46.zip",
           "exists": true,
-          "bytes": 3305637,
-          "sha256": "9a1aa9510e77d4f5635172d791e90e838be585d974e028b582ce23d3561a1194"
+          "bytes": 3306420,
+          "sha256": "c1bd8f6a8e0be3d7d6ca842fcfdb18cca570a8582ef090314f7eb232349eddc7"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260719T165932Z-5394a66feb05.zip",
-          "sha256": "9a1aa9510e77d4f5635172d791e90e838be585d974e028b582ce23d3561a1194"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260722T180403Z-7f01943ced46.zip",
+          "sha256": "c1bd8f6a8e0be3d7d6ca842fcfdb18cca570a8582ef090314f7eb232349eddc7"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning",
@@ -3001,8 +3013,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "a6190b0a6de34093c1aae8c5491e57d56129963b6cb081cb128d1da98364145d",
-                "current_sha256": "a6190b0a6de34093c1aae8c5491e57d56129963b6cb081cb128d1da98364145d",
+                "reported_sha256": "bbb08782a9bb2f2d4f83f89d0869e2d180fd2dbc3d234ebf5bb47a6e4447cf8c",
+                "current_sha256": "bbb08782a9bb2f2d4f83f89d0869e2d180fd2dbc3d234ebf5bb47a6e4447cf8c",
                 "matches": true,
                 "bytes": 34287
               },
@@ -3161,13 +3173,13 @@
             "audit": true
           },
           "project_sha256": "45410392d41d516e946ff9d476b23adbb156e57c155dba5ebfdd0c5d117f225c",
-          "rom_sha256": "5394a66feb0571a753d068e243ae3e5bf5ff69df144c4b403f9d8b45f341d340",
-          "rom_md5": "0x13a286925679ba26ecde12d7ba8fd52f",
+          "rom_sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
+          "rom_md5": "0x75807d311710392142a649ff011a30b9",
           "has_audit_rom_binding": true,
-          "audit_rom_sha256": "5394a66feb0571a753d068e243ae3e5bf5ff69df144c4b403f9d8b45f341d340",
+          "audit_rom_sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
           "manifest_files": 86,
           "manifest_project_sha256": "45410392d41d516e946ff9d476b23adbb156e57c155dba5ebfdd0c5d117f225c",
-          "manifest_rom_checksum": "0x0926",
+          "manifest_rom_checksum": "0x0117",
           "package_sources": {
             "readme": {
               "exists": true,
@@ -3181,7 +3193,7 @@
             },
             "qa_report": {
               "exists": true,
-              "sha256": "f77aa5088c524d4fd2512873b2e0a56ebe7b1e04b746c785c0cfe2314b10730b",
+              "sha256": "4c7d336ff744a463bab1e35956a950f86b82fc962e3020ae4d24091a3311d859",
               "member": "reports/mono-cart-morning-qa-report.json"
             }
           },
@@ -3192,57 +3204,57 @@
           "report": {
             "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/ship-report.json",
             "exists": true,
-            "bytes": 13350,
-            "sha256": "7999d6336fc90df87ff26edb22189e2c8e7a56b60d56b3b5e0088228493cb164"
+            "bytes": 17103,
+            "sha256": "617372564e670ecf94a406a63fcdcbabcbd4f93c2f82e9db587d0e92e6152722"
           },
           "pending_allowed": false,
-          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260719T165932Z-5394a66feb05.zip",
-          "release_zip_sha256": "9a1aa9510e77d4f5635172d791e90e838be585d974e028b582ce23d3561a1194",
+          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260722T180403Z-7f01943ced46.zip",
+          "release_zip_sha256": "c1bd8f6a8e0be3d7d6ca842fcfdb18cca570a8582ef090314f7eb232349eddc7",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260719T165932Z-5394a66feb05.zip",
+            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260722T180403Z-7f01943ced46.zip",
             "exists": true,
-            "bytes": 3305637,
-            "sha256": "9a1aa9510e77d4f5635172d791e90e838be585d974e028b582ce23d3561a1194"
+            "bytes": 3306420,
+            "sha256": "c1bd8f6a8e0be3d7d6ca842fcfdb18cca570a8582ef090314f7eb232349eddc7"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260719T165932Z-5394a66feb05.zip",
-          "verified_zip_sha256": "9a1aa9510e77d4f5635172d791e90e838be585d974e028b582ce23d3561a1194"
+          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260722T180403Z-7f01943ced46.zip",
+          "verified_zip_sha256": "c1bd8f6a8e0be3d7d6ca842fcfdb18cca570a8582ef090314f7eb232349eddc7"
         }
       },
       {
         "name": "one-sock-offensive",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/releases",
-        "archive_count": 12,
-        "archive_bytes": 145067472,
+        "archive_count": 14,
+        "archive_bytes": 170595656,
         "soft_keep": 10,
-        "older_than_soft_keep": 2,
+        "older_than_soft_keep": 4,
         "oldest_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/releases/20260716T002652Z-41c6fbc2d811.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/releases/20260719T170041Z-ab86aaef8cf7.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/releases/20260722T172318Z-b4ba4f46d756.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/release-report.json",
           "exists": true,
           "bytes": 1287,
-          "sha256": "f6bee94074397961f87dcf3d3570a75f248d8b3e398fe99671382229ea428ce7"
+          "sha256": "b647d25a27d02b0a5e67112667fb9107ad24e67326829e4d4b440191fa4c1ccb"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/release-verify-report.json",
           "exists": true,
-          "bytes": 25094,
-          "sha256": "7a7449db8d9bceb137182118a779a0874e2645447cca732063bb0c3cb737e9e2"
+          "bytes": 25095,
+          "sha256": "08f5e0bcb48deb6c8531d30b22eea068667e83b5fcfd6b607a36868ac5b3e9c3"
         },
         "notes": [
-          "2 older archive(s) exceed the soft keep count; no files were deleted."
+          "4 older archive(s) exceed the soft keep count; no files were deleted."
         ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/releases/20260719T170041Z-ab86aaef8cf7.zip",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/releases/20260722T172318Z-b4ba4f46d756.zip",
           "exists": true,
-          "bytes": 12763897,
-          "sha256": "a65f679dea7a50c8deeeca38e4737d65e9fd5fb651bf5367e174d4ddb6b92d7c"
+          "bytes": 12764274,
+          "sha256": "f2499e86af328acd0f17ff9325ec340ee87bb17cc0115c7830956f25769e773e"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/releases/20260719T170041Z-ab86aaef8cf7.zip",
-          "sha256": "a65f679dea7a50c8deeeca38e4737d65e9fd5fb651bf5367e174d4ddb6b92d7c"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/releases/20260722T172318Z-b4ba4f46d756.zip",
+          "sha256": "f2499e86af328acd0f17ff9325ec340ee87bb17cc0115c7830956f25769e773e"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive",
@@ -3290,8 +3302,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "bc2194b4676b4c3c9d5188c35d277d5a3461776d351080d0f4ed004cc8e3ed5f",
-                "current_sha256": "bc2194b4676b4c3c9d5188c35d277d5a3461776d351080d0f4ed004cc8e3ed5f",
+                "reported_sha256": "3dc9a7993acb17e2d49db725227bd410645ae871973b0fe92e553ad2b7676d37",
+                "current_sha256": "3dc9a7993acb17e2d49db725227bd410645ae871973b0fe92e553ad2b7676d37",
                 "matches": true,
                 "bytes": 23765
               },
@@ -3490,13 +3502,13 @@
             "audit": true
           },
           "project_sha256": "e088c54a7a017ad1edb29ec2e981403cf1b0e86f3bd92fab44b459e1a98ae5da",
-          "rom_sha256": "ab86aaef8cf7a0cfe82751c3dbbf1786abddbd1fe230dbbde46a2f15094fbbe0",
-          "rom_md5": "0x2c24cbff08bcb8b9d6fa7207ee35b6d1",
+          "rom_sha256": "b4ba4f46d7566392fa86680d2310f620e5969aef45ed14d56dd2534c29f8b777",
+          "rom_md5": "0xd9d022be274faf3ff5cc34f3c5805853",
           "has_audit_rom_binding": true,
-          "audit_rom_sha256": "ab86aaef8cf7a0cfe82751c3dbbf1786abddbd1fe230dbbde46a2f15094fbbe0",
+          "audit_rom_sha256": "b4ba4f46d7566392fa86680d2310f620e5969aef45ed14d56dd2534c29f8b777",
           "manifest_files": 44,
           "manifest_project_sha256": "e088c54a7a017ad1edb29ec2e981403cf1b0e86f3bd92fab44b459e1a98ae5da",
-          "manifest_rom_checksum": "0xe556",
+          "manifest_rom_checksum": "0xb563",
           "package_sources": {
             "readme": {
               "exists": true,
@@ -3521,57 +3533,57 @@
           "report": {
             "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/ship-report.json",
             "exists": true,
-            "bytes": 13076,
-            "sha256": "77331159c7a88a09f93c6ed37dad3f73add2fced9618b2dfbd14b16053142231"
+            "bytes": 13638,
+            "sha256": "09ea8ecdda7c42bda809f90b4bc6d770184cc96484e5888684abbff0ac4eb626"
           },
           "pending_allowed": false,
-          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/releases/20260719T170041Z-ab86aaef8cf7.zip",
-          "release_zip_sha256": "a65f679dea7a50c8deeeca38e4737d65e9fd5fb651bf5367e174d4ddb6b92d7c",
+          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/releases/20260722T172318Z-b4ba4f46d756.zip",
+          "release_zip_sha256": "f2499e86af328acd0f17ff9325ec340ee87bb17cc0115c7830956f25769e773e",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/releases/20260719T170041Z-ab86aaef8cf7.zip",
+            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/releases/20260722T172318Z-b4ba4f46d756.zip",
             "exists": true,
-            "bytes": 12763897,
-            "sha256": "a65f679dea7a50c8deeeca38e4737d65e9fd5fb651bf5367e174d4ddb6b92d7c"
+            "bytes": 12764274,
+            "sha256": "f2499e86af328acd0f17ff9325ec340ee87bb17cc0115c7830956f25769e773e"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/releases/20260719T170041Z-ab86aaef8cf7.zip",
-          "verified_zip_sha256": "a65f679dea7a50c8deeeca38e4737d65e9fd5fb651bf5367e174d4ddb6b92d7c"
+          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/releases/20260722T172318Z-b4ba4f46d756.zip",
+          "verified_zip_sha256": "f2499e86af328acd0f17ff9325ec340ee87bb17cc0115c7830956f25769e773e"
         }
       },
       {
         "name": "operation-potluck",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/releases",
-        "archive_count": 11,
-        "archive_bytes": 88582728,
+        "archive_count": 13,
+        "archive_bytes": 112218633,
         "soft_keep": 10,
-        "older_than_soft_keep": 1,
+        "older_than_soft_keep": 3,
         "oldest_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/releases/20260715T185301Z-c743bc42341a.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/releases/20260719T170152Z-500408b35231.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/releases/20260722T172445Z-ba5155e507b4.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/release-report.json",
           "exists": true,
           "bytes": 1282,
-          "sha256": "1fa7b8b9a29d50f94b5d774cc747d1f414e959c6d5c7496e82e1178f19e25c04"
+          "sha256": "ce61033a442866cce2c51c88f99cc6817040abba9aae3014c64472f5237330c8"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/release-verify-report.json",
           "exists": true,
-          "bytes": 24232,
-          "sha256": "5cde4094ac9c13f9b800ea5fc0553daa2fc88806d9d95745446c3dc2853a512f"
+          "bytes": 24233,
+          "sha256": "bf7699737867c5277d0343b67a53132eb31fe10cdb8d53acf1d7383c79a82886"
         },
         "notes": [
-          "1 older archive(s) exceed the soft keep count; no files were deleted."
+          "3 older archive(s) exceed the soft keep count; no files were deleted."
         ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/releases/20260719T170152Z-500408b35231.zip",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/releases/20260722T172445Z-ba5155e507b4.zip",
           "exists": true,
-          "bytes": 11817790,
-          "sha256": "02d51c7a721740347ad4c96f6e94b87325f2cd42f799f5a5789ce60121e97378"
+          "bytes": 11818019,
+          "sha256": "9d21d43bf3dbc94ca702b8b3080bd7ea32bd438d80fb2677e9f28a9c903b5a53"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/releases/20260719T170152Z-500408b35231.zip",
-          "sha256": "02d51c7a721740347ad4c96f6e94b87325f2cd42f799f5a5789ce60121e97378"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/releases/20260722T172445Z-ba5155e507b4.zip",
+          "sha256": "9d21d43bf3dbc94ca702b8b3080bd7ea32bd438d80fb2677e9f28a9c903b5a53"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck",
@@ -3619,8 +3631,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "debe4c57af7f3a4e4197e89b89e36bcdb02be520aa98b9bd20b05b838f0f946a",
-                "current_sha256": "debe4c57af7f3a4e4197e89b89e36bcdb02be520aa98b9bd20b05b838f0f946a",
+                "reported_sha256": "e2263da79acce420dd367ec30995aa61c147127e911ace3e4e4c2efafb3e764b",
+                "current_sha256": "e2263da79acce420dd367ec30995aa61c147127e911ace3e4e4c2efafb3e764b",
                 "matches": true,
                 "bytes": 23451
               },
@@ -3819,13 +3831,13 @@
             "audit": true
           },
           "project_sha256": "0feb25428b8494bbce65efb8157c054b7c907ae749ef608007083d717c84c7d8",
-          "rom_sha256": "500408b352311946e2ccc74b7cae8b2e8764a1213e4ff5f68ed1dafa0a6c7abe",
-          "rom_md5": "0xb47b39e554fe9c619c13ecf4590a7ceb",
+          "rom_sha256": "ba5155e507b4a135764ad24a80807d3f8c7bc331cdfd837a0f025de648ea565f",
+          "rom_md5": "0x191462762151cea02c7bf8f1cdad8275",
           "has_audit_rom_binding": true,
-          "audit_rom_sha256": "500408b352311946e2ccc74b7cae8b2e8764a1213e4ff5f68ed1dafa0a6c7abe",
+          "audit_rom_sha256": "ba5155e507b4a135764ad24a80807d3f8c7bc331cdfd837a0f025de648ea565f",
           "manifest_files": 44,
           "manifest_project_sha256": "0feb25428b8494bbce65efb8157c054b7c907ae749ef608007083d717c84c7d8",
-          "manifest_rom_checksum": "0xe313",
+          "manifest_rom_checksum": "0xdbac",
           "package_sources": {
             "readme": {
               "exists": true,
@@ -3839,7 +3851,7 @@
             },
             "qa_report": {
               "exists": true,
-              "sha256": "7736dddc61f74809db9cd79fb51572af4ebee17ff66a26feb7cf7579d6e673ba",
+              "sha256": "c3b24ed6d5604707a98265620d404d6bf55376281fc629a705d795215d8a66c3",
               "member": "reports/operation-potluck-qa-report.json"
             }
           },
@@ -3850,57 +3862,57 @@
           "report": {
             "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/ship-report.json",
             "exists": true,
-            "bytes": 13055,
-            "sha256": "fad988febc07d99d1a021547a099e143c40ce7db43b71b9e785c136884175cde"
+            "bytes": 13607,
+            "sha256": "65eecf5e9af09a99eb7aa5fa4db83155b507cba34eeff4fe4f8bb1ca0daca29e"
           },
           "pending_allowed": false,
-          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/releases/20260719T170152Z-500408b35231.zip",
-          "release_zip_sha256": "02d51c7a721740347ad4c96f6e94b87325f2cd42f799f5a5789ce60121e97378",
+          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/releases/20260722T172445Z-ba5155e507b4.zip",
+          "release_zip_sha256": "9d21d43bf3dbc94ca702b8b3080bd7ea32bd438d80fb2677e9f28a9c903b5a53",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/releases/20260719T170152Z-500408b35231.zip",
+            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/releases/20260722T172445Z-ba5155e507b4.zip",
             "exists": true,
-            "bytes": 11817790,
-            "sha256": "02d51c7a721740347ad4c96f6e94b87325f2cd42f799f5a5789ce60121e97378"
+            "bytes": 11818019,
+            "sha256": "9d21d43bf3dbc94ca702b8b3080bd7ea32bd438d80fb2677e9f28a9c903b5a53"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/releases/20260719T170152Z-500408b35231.zip",
-          "verified_zip_sha256": "02d51c7a721740347ad4c96f6e94b87325f2cd42f799f5a5789ce60121e97378"
+          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/releases/20260722T172445Z-ba5155e507b4.zip",
+          "verified_zip_sha256": "9d21d43bf3dbc94ca702b8b3080bd7ea32bd438d80fb2677e9f28a9c903b5a53"
         }
       },
       {
         "name": "pocket-harbor",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases",
-        "archive_count": 65,
-        "archive_bytes": 260812330,
+        "archive_count": 67,
+        "archive_bytes": 274955199,
         "soft_keep": 10,
-        "older_than_soft_keep": 55,
+        "older_than_soft_keep": 57,
         "oldest_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260710T042400Z-6126e1f77b4f.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260719T170946Z-7fd94ccc1c19.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260722T181348Z-f931bbe9f37b.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/release-report.json",
           "exists": true,
           "bytes": 1261,
-          "sha256": "7e60bd605881b6db148b478b74c7006b7503e759253c50eaa67839ea0e3a71aa"
+          "sha256": "e7ed3dd705be7abb7f8c1871d3c2fe873f2de8997af858f25182e160624e0820"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/release-verify-report.json",
           "exists": true,
-          "bytes": 90952,
-          "sha256": "899983c16dfb7fbb583200aed3ee00c2f8c440dca1a64799217bcfb4ca24cb8c"
+          "bytes": 90953,
+          "sha256": "67ec1a12f5f61183334eee04e5b5f51f4166aca309b3a498616cdbb3c68ed9d1"
         },
         "notes": [
-          "55 older archive(s) exceed the soft keep count; no files were deleted."
+          "57 older archive(s) exceed the soft keep count; no files were deleted."
         ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260719T170946Z-7fd94ccc1c19.zip",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260722T181348Z-f931bbe9f37b.zip",
           "exists": true,
-          "bytes": 7070981,
-          "sha256": "a332156004014b3e05c2febf05555ad216e0167be6d45ec2202fb4117903a07e"
+          "bytes": 7071767,
+          "sha256": "d0c250fd40703b21dcb9547927e469069b9f9323bb7056926dc7a0e2cc7cc62b"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260719T170946Z-7fd94ccc1c19.zip",
-          "sha256": "a332156004014b3e05c2febf05555ad216e0167be6d45ec2202fb4117903a07e"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260722T181348Z-f931bbe9f37b.zip",
+          "sha256": "d0c250fd40703b21dcb9547927e469069b9f9323bb7056926dc7a0e2cc7cc62b"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor",
@@ -3948,8 +3960,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "609b8bfc53761906aa3fa3f6a396e6329ad094c0d5fd9e274ff20a62d995c455",
-                "current_sha256": "609b8bfc53761906aa3fa3f6a396e6329ad094c0d5fd9e274ff20a62d995c455",
+                "reported_sha256": "37f38b3c4038cf86f39969b7ea797392019be21611b9b9eae3ec2449d3513f32",
+                "current_sha256": "37f38b3c4038cf86f39969b7ea797392019be21611b9b9eae3ec2449d3513f32",
                 "matches": true,
                 "bytes": 34343
               },
@@ -4108,13 +4120,13 @@
             "audit": true
           },
           "project_sha256": "051e898b5102afd680bea490da2d5950cbc93e5fb948e1520baf580367338755",
-          "rom_sha256": "7fd94ccc1c19a7f8bcb4da5e9a5d8d3bd48985e38c82ec3f6c25f8a4d8853b32",
-          "rom_md5": "0xc6284d5494f173ecdb69ed000de04068",
+          "rom_sha256": "f931bbe9f37b9481d0176fcbc070c1bad28976c3d02d2a3df004e861599196d7",
+          "rom_md5": "0x7233c6469e4bb0c0157fca24750a15d5",
           "has_audit_rom_binding": true,
-          "audit_rom_sha256": "7fd94ccc1c19a7f8bcb4da5e9a5d8d3bd48985e38c82ec3f6c25f8a4d8853b32",
+          "audit_rom_sha256": "f931bbe9f37b9481d0176fcbc070c1bad28976c3d02d2a3df004e861599196d7",
           "manifest_files": 86,
           "manifest_project_sha256": "051e898b5102afd680bea490da2d5950cbc93e5fb948e1520baf580367338755",
-          "manifest_rom_checksum": "0x2e05",
+          "manifest_rom_checksum": "0x1f7b",
           "package_sources": {
             "readme": {
               "exists": true,
@@ -4128,7 +4140,7 @@
             },
             "qa_report": {
               "exists": true,
-              "sha256": "d65061600df4c82ff34c0cb060a208ef04837be84377166123696673a633c26f",
+              "sha256": "f0acdf47f6403ba2122a5beeb16249e20921be78004f1e0ef9d4303d9e0f3815",
               "member": "reports/pocket-harbor-qa-report.json"
             }
           },
@@ -4139,57 +4151,57 @@
           "report": {
             "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/ship-report.json",
             "exists": true,
-            "bytes": 13268,
-            "sha256": "35df63b4b2276baa568e0c061fa721109a8a707c8e6a5add1d94ae44b38d73e6"
+            "bytes": 16958,
+            "sha256": "71a8e16f535eaae75dfc3391da7405086a3e061aa07f5378edaa4fe1243ff2f4"
           },
           "pending_allowed": false,
-          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260719T170946Z-7fd94ccc1c19.zip",
-          "release_zip_sha256": "a332156004014b3e05c2febf05555ad216e0167be6d45ec2202fb4117903a07e",
+          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260722T181348Z-f931bbe9f37b.zip",
+          "release_zip_sha256": "d0c250fd40703b21dcb9547927e469069b9f9323bb7056926dc7a0e2cc7cc62b",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260719T170946Z-7fd94ccc1c19.zip",
+            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260722T181348Z-f931bbe9f37b.zip",
             "exists": true,
-            "bytes": 7070981,
-            "sha256": "a332156004014b3e05c2febf05555ad216e0167be6d45ec2202fb4117903a07e"
+            "bytes": 7071767,
+            "sha256": "d0c250fd40703b21dcb9547927e469069b9f9323bb7056926dc7a0e2cc7cc62b"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260719T170946Z-7fd94ccc1c19.zip",
-          "verified_zip_sha256": "a332156004014b3e05c2febf05555ad216e0167be6d45ec2202fb4117903a07e"
+          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260722T181348Z-f931bbe9f37b.zip",
+          "verified_zip_sha256": "d0c250fd40703b21dcb9547927e469069b9f9323bb7056926dc7a0e2cc7cc62b"
         }
       },
       {
         "name": "soft-click-sunday",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases",
-        "archive_count": 86,
-        "archive_bytes": 381978850,
+        "archive_count": 88,
+        "archive_bytes": 398869662,
         "soft_keep": 10,
-        "older_than_soft_keep": 76,
+        "older_than_soft_keep": 78,
         "oldest_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260710T014500Z-8d8434f4fddf.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260719T171441Z-23ee6a099720.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260722T173939Z-3e0b6e4370a2.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/release-report.json",
           "exists": true,
           "bytes": 1281,
-          "sha256": "1801d95d248b20f9b9c25535c44c39b00bdf3221dac425c9721c92be029819e8"
+          "sha256": "41549bddf22260278b9a506013c222b4cd4765caf34c9962bd01aede4d9051c2"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/release-verify-report.json",
           "exists": true,
-          "bytes": 60960,
-          "sha256": "31f6313ffd40aff91b044a050ab279cbbf9c7fac84360afec3d61154c519a495"
+          "bytes": 60961,
+          "sha256": "ec1e0231ec08762fb90d60f0db69de1b7048fc152d10fb087ac4eb33ecde5415"
         },
         "notes": [
-          "76 older archive(s) exceed the soft keep count; no files were deleted."
+          "78 older archive(s) exceed the soft keep count; no files were deleted."
         ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260719T171441Z-23ee6a099720.zip",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260722T173939Z-3e0b6e4370a2.zip",
           "exists": true,
-          "bytes": 8444587,
-          "sha256": "5cc0a2e0cb9ead0e72ee050203606c81c0d7f045bbdae92471e5576c402e6726"
+          "bytes": 8445509,
+          "sha256": "28b6abd202a7717323fd54f122f8a89a9b1ddeaf20990fea9683c91bcd413147"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260719T171441Z-23ee6a099720.zip",
-          "sha256": "5cc0a2e0cb9ead0e72ee050203606c81c0d7f045bbdae92471e5576c402e6726"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260722T173939Z-3e0b6e4370a2.zip",
+          "sha256": "28b6abd202a7717323fd54f122f8a89a9b1ddeaf20990fea9683c91bcd413147"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday",
@@ -4237,8 +4249,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "e1639d0f47602134bd762eda16464aac0268b045c40c4fbe0c46e4d693c2419d",
-                "current_sha256": "e1639d0f47602134bd762eda16464aac0268b045c40c4fbe0c46e4d693c2419d",
+                "reported_sha256": "7ae5eeda78c1c6ff09857d2d4c87a6631b2da8d1e9fa51c44f18c0c588ea9ed9",
+                "current_sha256": "7ae5eeda78c1c6ff09857d2d4c87a6631b2da8d1e9fa51c44f18c0c588ea9ed9",
                 "matches": true,
                 "bytes": 40414
               },
@@ -4397,13 +4409,13 @@
             "audit": true
           },
           "project_sha256": "8d47b8fb33d15cce1d0031d6397c5030127cd0e0677b7b27477b9882a9b112ce",
-          "rom_sha256": "23ee6a09972012969835702d120f8f83d7f16a406555ca278c7a8b896f1552be",
-          "rom_md5": "0xcd7d33f544b3b4b9c8cd8fc16f12ac0e",
+          "rom_sha256": "3e0b6e4370a2af5f1b727046e63b481ef296ee2bb24e79d0709c82731dab239f",
+          "rom_md5": "0x5b199d317ce31a7b244019e573f8976b",
           "has_audit_rom_binding": true,
-          "audit_rom_sha256": "23ee6a09972012969835702d120f8f83d7f16a406555ca278c7a8b896f1552be",
+          "audit_rom_sha256": "3e0b6e4370a2af5f1b727046e63b481ef296ee2bb24e79d0709c82731dab239f",
           "manifest_files": 68,
           "manifest_project_sha256": "8d47b8fb33d15cce1d0031d6397c5030127cd0e0677b7b27477b9882a9b112ce",
-          "manifest_rom_checksum": "0xecf6",
+          "manifest_rom_checksum": "0x28d9",
           "package_sources": {
             "readme": {
               "exists": true,
@@ -4417,7 +4429,7 @@
             },
             "qa_report": {
               "exists": true,
-              "sha256": "86faf4e704f15b1aff3208cad29a13b1f380c60ccb7be55c7fbae115d05bc9ca",
+              "sha256": "1242748bb6f4465678e83dbc723dfb7f6ba68b96f15ef85139d5b1efc9cf1dfc",
               "member": "reports/soft-click-sunday-qa-report.json"
             }
           },
@@ -4428,57 +4440,57 @@
           "report": {
             "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/reports/ship-report.json",
             "exists": true,
-            "bytes": 13233,
-            "sha256": "c740f15425db768d2d7f4895fd9ae4b0ceef710fe6c8bf4161374189fc5d7aa7"
+            "bytes": 15873,
+            "sha256": "a241c337feac15fef10b4f45528fdd6a6f68e15fcc78ac4f2eb5cab42e5d69c7"
           },
           "pending_allowed": false,
-          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260719T171441Z-23ee6a099720.zip",
-          "release_zip_sha256": "5cc0a2e0cb9ead0e72ee050203606c81c0d7f045bbdae92471e5576c402e6726",
+          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260722T173939Z-3e0b6e4370a2.zip",
+          "release_zip_sha256": "28b6abd202a7717323fd54f122f8a89a9b1ddeaf20990fea9683c91bcd413147",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260719T171441Z-23ee6a099720.zip",
+            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260722T173939Z-3e0b6e4370a2.zip",
             "exists": true,
-            "bytes": 8444587,
-            "sha256": "5cc0a2e0cb9ead0e72ee050203606c81c0d7f045bbdae92471e5576c402e6726"
+            "bytes": 8445509,
+            "sha256": "28b6abd202a7717323fd54f122f8a89a9b1ddeaf20990fea9683c91bcd413147"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260719T171441Z-23ee6a099720.zip",
-          "verified_zip_sha256": "5cc0a2e0cb9ead0e72ee050203606c81c0d7f045bbdae92471e5576c402e6726"
+          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/soft-click-sunday/releases/20260722T173939Z-3e0b6e4370a2.zip",
+          "verified_zip_sha256": "28b6abd202a7717323fd54f122f8a89a9b1ddeaf20990fea9683c91bcd413147"
         }
       },
       {
         "name": "swan-case-club",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases",
-        "archive_count": 33,
-        "archive_bytes": 12952267,
+        "archive_count": 35,
+        "archive_bytes": 16384159,
         "soft_keep": 10,
-        "older_than_soft_keep": 23,
+        "older_than_soft_keep": 25,
         "oldest_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260710T094119Z-c3ca948463fb.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260719T171709Z-0e95b5d875d8.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260722T174253Z-471caba3cc81.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/release-report.json",
           "exists": true,
           "bytes": 1266,
-          "sha256": "b48fcfa6346b57b673bdce7aa075fa830279f0d60881c3def33cf2cdb1111393"
+          "sha256": "344164d4160d2f20af50e3d5e466bd54fad4ecc3f3c0f1e1fe9b697ad9927e6b"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/release-verify-report.json",
           "exists": true,
-          "bytes": 38287,
-          "sha256": "b14eec2db278bb49a25bd1283d4eaac191b8cfc7b4b4c34a496d4d067956c6c5"
+          "bytes": 38288,
+          "sha256": "b174cfe0f4277716278a04d59bbaeb3cfa23cd69dd294dea94d0b1a4d3e65741"
         },
         "notes": [
-          "23 older archive(s) exceed the soft keep count; no files were deleted."
+          "25 older archive(s) exceed the soft keep count; no files were deleted."
         ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260719T171709Z-0e95b5d875d8.zip",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260722T174253Z-471caba3cc81.zip",
           "exists": true,
-          "bytes": 1715724,
-          "sha256": "86554f88cfc82f46e7be9f4eecfef44d2f5cfdba3b9ec9d6b0d31871ad93f680"
+          "bytes": 1715942,
+          "sha256": "1df281d17ebe629f47856e6ca9a53e8ed8fe0e9679c71983c046d76f2633c016"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260719T171709Z-0e95b5d875d8.zip",
-          "sha256": "86554f88cfc82f46e7be9f4eecfef44d2f5cfdba3b9ec9d6b0d31871ad93f680"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260722T174253Z-471caba3cc81.zip",
+          "sha256": "1df281d17ebe629f47856e6ca9a53e8ed8fe0e9679c71983c046d76f2633c016"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club",
@@ -4526,8 +4538,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "ba409145aefc2e7dfd8c25ca8550e3edea94feccf92e3d836a26d534a99e71ea",
-                "current_sha256": "ba409145aefc2e7dfd8c25ca8550e3edea94feccf92e3d836a26d534a99e71ea",
+                "reported_sha256": "ab4d79444bbeedf5b7663a1f5d38c6f3825e5c78c1be278ef81acaf77fa80377",
+                "current_sha256": "ab4d79444bbeedf5b7663a1f5d38c6f3825e5c78c1be278ef81acaf77fa80377",
                 "matches": true,
                 "bytes": 29069
               },
@@ -4686,13 +4698,13 @@
             "audit": true
           },
           "project_sha256": "30aeec060d81d43a848cba255cc1cae9bf96a7d4f9e51f296dc120dfff64016e",
-          "rom_sha256": "0e95b5d875d8b6b95959c4cef0a9536f1dc272edf8ec75730591a910bef71e5e",
-          "rom_md5": "0x2272c2c3638957b79132fe416d17f7f6",
+          "rom_sha256": "471caba3cc8167b623391367dcbdb80cb3d8af60fb566ce117e7575bbf6a02be",
+          "rom_md5": "0x70daab7323e5c72d24118ba74c3b7588",
           "has_audit_rom_binding": true,
-          "audit_rom_sha256": "0e95b5d875d8b6b95959c4cef0a9536f1dc272edf8ec75730591a910bef71e5e",
+          "audit_rom_sha256": "471caba3cc8167b623391367dcbdb80cb3d8af60fb566ce117e7575bbf6a02be",
           "manifest_files": 50,
           "manifest_project_sha256": "30aeec060d81d43a848cba255cc1cae9bf96a7d4f9e51f296dc120dfff64016e",
-          "manifest_rom_checksum": "0xece0",
+          "manifest_rom_checksum": "0xd052",
           "package_sources": {
             "readme": {
               "exists": true,
@@ -4706,7 +4718,7 @@
             },
             "qa_report": {
               "exists": true,
-              "sha256": "9867f2bf92ec3dfb5bf4f06566ab240bf0ed7bec9bf60089559afb3beb4afe98",
+              "sha256": "5f2c095ddc1e30487af2dd96cbb51d39d4cdec7b09a1f948e1e1fb794f1f70c5",
               "member": "reports/swan-case-club-qa-report.json"
             }
           },
@@ -4717,57 +4729,57 @@
           "report": {
             "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/ship-report.json",
             "exists": true,
-            "bytes": 13053,
-            "sha256": "cdfc3cfdb9b1e8e6feda42f508e6761560b771cfab4a86c171cb58b2741c8603"
+            "bytes": 14061,
+            "sha256": "957821c1b7a46f7868f941a43590a79ee19ea825df334b4b72d064f1f29823f3"
           },
           "pending_allowed": false,
-          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260719T171709Z-0e95b5d875d8.zip",
-          "release_zip_sha256": "86554f88cfc82f46e7be9f4eecfef44d2f5cfdba3b9ec9d6b0d31871ad93f680",
+          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260722T174253Z-471caba3cc81.zip",
+          "release_zip_sha256": "1df281d17ebe629f47856e6ca9a53e8ed8fe0e9679c71983c046d76f2633c016",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260719T171709Z-0e95b5d875d8.zip",
+            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260722T174253Z-471caba3cc81.zip",
             "exists": true,
-            "bytes": 1715724,
-            "sha256": "86554f88cfc82f46e7be9f4eecfef44d2f5cfdba3b9ec9d6b0d31871ad93f680"
+            "bytes": 1715942,
+            "sha256": "1df281d17ebe629f47856e6ca9a53e8ed8fe0e9679c71983c046d76f2633c016"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260719T171709Z-0e95b5d875d8.zip",
-          "verified_zip_sha256": "86554f88cfc82f46e7be9f4eecfef44d2f5cfdba3b9ec9d6b0d31871ad93f680"
+          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/releases/20260722T174253Z-471caba3cc81.zip",
+          "verified_zip_sha256": "1df281d17ebe629f47856e6ca9a53e8ed8fe0e9679c71983c046d76f2633c016"
         }
       },
       {
         "name": "swanlight-ledger",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases",
-        "archive_count": 26,
-        "archive_bytes": 936634328,
+        "archive_count": 28,
+        "archive_bytes": 1024839560,
         "soft_keep": 10,
-        "older_than_soft_keep": 16,
+        "older_than_soft_keep": 18,
         "oldest_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260710T120115Z-0f089aba4922.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260719T171932Z-97a99e3aa183.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260722T174555Z-a3d8d1f9f0b7.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/release-report.json",
           "exists": true,
           "bytes": 1277,
-          "sha256": "ad9cad7796d19c52f10bc745f969632e23310df6cb24d8df232ca2beb98f9704"
+          "sha256": "8afed4203c1ab34d30d49ce83c2657f21c8e833904836cd74134376511a0f51c"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/release-verify-report.json",
           "exists": true,
-          "bytes": 49010,
-          "sha256": "6ca987eed296ea916e02971c9192c714d0f788164ea78dc8ae871eed452a9f98"
+          "bytes": 49011,
+          "sha256": "56d697b2329a7bcab34b53e7cc53c657b97d434f162f5ace3a9aa4e9d5bc2ebe"
         },
         "notes": [
-          "16 older archive(s) exceed the soft keep count; no files were deleted."
+          "18 older archive(s) exceed the soft keep count; no files were deleted."
         ],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260719T171932Z-97a99e3aa183.zip",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260722T174555Z-a3d8d1f9f0b7.zip",
           "exists": true,
-          "bytes": 44100302,
-          "sha256": "5fe9c3f25da9302dfd7dc776e21061ee56f715625b190f9d65260defe4d23ad9"
+          "bytes": 44101418,
+          "sha256": "8f1dfaa81e320c038c090434c9e4c5050550e3b20707805e4c1ca8d1e6e736a4"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260719T171932Z-97a99e3aa183.zip",
-          "sha256": "5fe9c3f25da9302dfd7dc776e21061ee56f715625b190f9d65260defe4d23ad9"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260722T174555Z-a3d8d1f9f0b7.zip",
+          "sha256": "8f1dfaa81e320c038c090434c9e4c5050550e3b20707805e4c1ca8d1e6e736a4"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger",
@@ -4815,8 +4827,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "59df28fbf6adc537e11cf44ff36c89b28b0a9bd6af54af5282fdf4f47b967dee",
-                "current_sha256": "59df28fbf6adc537e11cf44ff36c89b28b0a9bd6af54af5282fdf4f47b967dee",
+                "reported_sha256": "34a9969e83f020e47deb3063caf525cf073580820b26de3f7efe70df0cd48ddb",
+                "current_sha256": "34a9969e83f020e47deb3063caf525cf073580820b26de3f7efe70df0cd48ddb",
                 "matches": true,
                 "bytes": 26048
               },
@@ -5385,13 +5397,13 @@
             "audit": true
           },
           "project_sha256": "cad2417a61471855a397098cfdb700864a6d4dc75d39155d4bd33c2b08342875",
-          "rom_sha256": "97a99e3aa183ac6abe38c06e1d3c6106e0f9f5ed7ae8de82620fd93c88cccf5b",
-          "rom_md5": "0x51ae8aa19e98e3230385413c547a064f",
+          "rom_sha256": "a3d8d1f9f0b7ee83d0d6af6b0f6c77f12bdad2198fd2fd45c2929f6bc20cb5e0",
+          "rom_md5": "0x7bc3cc4735c36218dfc0fdff28a6e248",
           "has_audit_rom_binding": true,
-          "audit_rom_sha256": "97a99e3aa183ac6abe38c06e1d3c6106e0f9f5ed7ae8de82620fd93c88cccf5b",
+          "audit_rom_sha256": "a3d8d1f9f0b7ee83d0d6af6b0f6c77f12bdad2198fd2fd45c2929f6bc20cb5e0",
           "manifest_files": 91,
           "manifest_project_sha256": "cad2417a61471855a397098cfdb700864a6d4dc75d39155d4bd33c2b08342875",
-          "manifest_rom_checksum": "0x3d49",
+          "manifest_rom_checksum": "0xe8cd",
           "package_sources": {
             "readme": {
               "exists": true,
@@ -5405,7 +5417,7 @@
             },
             "qa_report": {
               "exists": true,
-              "sha256": "2c01506468d4ebb4c6c90640a027cf48b7f4ad974e0041fd3d374124a2d20016",
+              "sha256": "50b4d762a4fea2fe78812d737a3569a7e8466968f4ac9951f62c65cadf94fac9",
               "member": "reports/swanlight-ledger-qa-report.json"
             }
           },
@@ -5416,55 +5428,55 @@
           "report": {
             "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/reports/ship-report.json",
             "exists": true,
-            "bytes": 13095,
-            "sha256": "c5fb6043be7f0a1241d89dc6e1da35aa2feabad799746e459a42c361faf3f7bd"
+            "bytes": 14121,
+            "sha256": "50d9695ce60d7e9328ba89318a8b6eb361f1ae7a6e2e2c75d236e67a38810e28"
           },
           "pending_allowed": false,
-          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260719T171932Z-97a99e3aa183.zip",
-          "release_zip_sha256": "5fe9c3f25da9302dfd7dc776e21061ee56f715625b190f9d65260defe4d23ad9",
+          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260722T174555Z-a3d8d1f9f0b7.zip",
+          "release_zip_sha256": "8f1dfaa81e320c038c090434c9e4c5050550e3b20707805e4c1ca8d1e6e736a4",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260719T171932Z-97a99e3aa183.zip",
+            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260722T174555Z-a3d8d1f9f0b7.zip",
             "exists": true,
-            "bytes": 44100302,
-            "sha256": "5fe9c3f25da9302dfd7dc776e21061ee56f715625b190f9d65260defe4d23ad9"
+            "bytes": 44101418,
+            "sha256": "8f1dfaa81e320c038c090434c9e4c5050550e3b20707805e4c1ca8d1e6e736a4"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260719T171932Z-97a99e3aa183.zip",
-          "verified_zip_sha256": "5fe9c3f25da9302dfd7dc776e21061ee56f715625b190f9d65260defe4d23ad9"
+          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260722T174555Z-a3d8d1f9f0b7.zip",
+          "verified_zip_sha256": "8f1dfaa81e320c038c090434c9e4c5050550e3b20707805e4c1ca8d1e6e736a4"
         }
       },
       {
         "name": "three-coats-of-white",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/releases",
-        "archive_count": 8,
-        "archive_bytes": 95654079,
+        "archive_count": 10,
+        "archive_bytes": 120819214,
         "soft_keep": 10,
         "older_than_soft_keep": 0,
         "oldest_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/releases/20260716T002857Z-5d373f2c9c84.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/releases/20260719T172040Z-7d54a8c1c7f4.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/releases/20260722T174726Z-62665ee9f5e4.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/release-report.json",
           "exists": true,
           "bytes": 1297,
-          "sha256": "c2f7e4d96b723b3ee2e16683dc3ec41092751eb9888a3cb0f5fc9d9328e05298"
+          "sha256": "04470afa285ae5fddc69c1b09a1b098dbc3aff14d5684b7344178829c1f9199a"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/release-verify-report.json",
           "exists": true,
-          "bytes": 25140,
-          "sha256": "aacb4db21107cc259028425284b66ae96370827e1dea51fb4abaf3678fa56ac4"
+          "bytes": 25141,
+          "sha256": "35ed5cc030ae1341a0e6e744c384152bf6685c99cb723b951a50132c2e24480a"
         },
         "notes": [],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/releases/20260719T172040Z-7d54a8c1c7f4.zip",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/releases/20260722T174726Z-62665ee9f5e4.zip",
           "exists": true,
-          "bytes": 12582772,
-          "sha256": "9a9e92102b51f1b00c2a0445b7417e27e8104a7671652a2147389260e4d268cd"
+          "bytes": 12582564,
+          "sha256": "42b1aa59b60bbe6ad6bb33aa6a097de5931a5ad7be5fd71c7789639d377d2c84"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/releases/20260719T172040Z-7d54a8c1c7f4.zip",
-          "sha256": "9a9e92102b51f1b00c2a0445b7417e27e8104a7671652a2147389260e4d268cd"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/releases/20260722T174726Z-62665ee9f5e4.zip",
+          "sha256": "42b1aa59b60bbe6ad6bb33aa6a097de5931a5ad7be5fd71c7789639d377d2c84"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white",
@@ -5512,8 +5524,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "1aaf698e7ddc6397504a5dae2dd0f6762b3e329d6c874367b197a68a09a082f7",
-                "current_sha256": "1aaf698e7ddc6397504a5dae2dd0f6762b3e329d6c874367b197a68a09a082f7",
+                "reported_sha256": "f26d14fa48acea1cf263ee0f1991ea57046539f20a197f7ecdb876f6666cabb7",
+                "current_sha256": "f26d14fa48acea1cf263ee0f1991ea57046539f20a197f7ecdb876f6666cabb7",
                 "matches": true,
                 "bytes": 23780
               },
@@ -5712,13 +5724,13 @@
             "audit": true
           },
           "project_sha256": "a3b659a62343d6fa79b74cd4f0fede6faa749b11635b784d53ca303e463ffef9",
-          "rom_sha256": "7d54a8c1c7f413732cc866e24b4d6a3eb55defec2f41a0dbb2ff69f4b2300dfd",
-          "rom_md5": "0x3412fe8e0aa877868c1363e1da295bc6",
+          "rom_sha256": "62665ee9f5e468f567006b8b16ac54a4de2fcb56fac4c8b50ba5d06024b6f1b9",
+          "rom_md5": "0xb50c712a1e88d23e7c8935d2bd9d267c",
           "has_audit_rom_binding": true,
-          "audit_rom_sha256": "7d54a8c1c7f413732cc866e24b4d6a3eb55defec2f41a0dbb2ff69f4b2300dfd",
+          "audit_rom_sha256": "62665ee9f5e468f567006b8b16ac54a4de2fcb56fac4c8b50ba5d06024b6f1b9",
           "manifest_files": 44,
           "manifest_project_sha256": "a3b659a62343d6fa79b74cd4f0fede6faa749b11635b784d53ca303e463ffef9",
-          "manifest_rom_checksum": "0x2d01",
+          "manifest_rom_checksum": "0x0964",
           "package_sources": {
             "readme": {
               "exists": true,
@@ -5743,55 +5755,55 @@
           "report": {
             "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/ship-report.json",
             "exists": true,
-            "bytes": 13118,
-            "sha256": "6dea62f13c15eb28537684ea0fd82474efea794c5f6fcc04e4eb53b3f07b2790"
+            "bytes": 13690,
+            "sha256": "7e8fc57bbdb278db2a446e9a82cbeb7319fe7c2fa5b8967a6eef6557acd09795"
           },
           "pending_allowed": false,
-          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/releases/20260719T172040Z-7d54a8c1c7f4.zip",
-          "release_zip_sha256": "9a9e92102b51f1b00c2a0445b7417e27e8104a7671652a2147389260e4d268cd",
+          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/releases/20260722T174726Z-62665ee9f5e4.zip",
+          "release_zip_sha256": "42b1aa59b60bbe6ad6bb33aa6a097de5931a5ad7be5fd71c7789639d377d2c84",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/releases/20260719T172040Z-7d54a8c1c7f4.zip",
+            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/releases/20260722T174726Z-62665ee9f5e4.zip",
             "exists": true,
-            "bytes": 12582772,
-            "sha256": "9a9e92102b51f1b00c2a0445b7417e27e8104a7671652a2147389260e4d268cd"
+            "bytes": 12582564,
+            "sha256": "42b1aa59b60bbe6ad6bb33aa6a097de5931a5ad7be5fd71c7789639d377d2c84"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/releases/20260719T172040Z-7d54a8c1c7f4.zip",
-          "verified_zip_sha256": "9a9e92102b51f1b00c2a0445b7417e27e8104a7671652a2147389260e4d268cd"
+          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/releases/20260722T174726Z-62665ee9f5e4.zip",
+          "verified_zip_sha256": "42b1aa59b60bbe6ad6bb33aa6a097de5931a5ad7be5fd71c7789639d377d2c84"
         }
       },
       {
         "name": "virtue-at-the-coat-check",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/releases",
-        "archive_count": 8,
-        "archive_bytes": 98388315,
+        "archive_count": 10,
+        "archive_bytes": 124139242,
         "soft_keep": 10,
         "older_than_soft_keep": 0,
         "oldest_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/releases/20260716T002919Z-e953c35f9b73.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/releases/20260719T172148Z-258695a53fc7.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/releases/20260722T174858Z-dca321470d4c.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/reports/release-report.json",
           "exists": true,
           "bytes": 1317,
-          "sha256": "1dbd886035a8610ebf983ba6d44a1b5b0d30afeee52852533a406ec1d10e7942"
+          "sha256": "309cfd7cd8613f1986868b6ca22024cfadc6427026d1f3dda75adc9fef8d354b"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/reports/release-verify-report.json",
           "exists": true,
-          "bytes": 25952,
-          "sha256": "7aec52ca7ab287e6481c927e0c8025cdb810aed4e07a8cab3b9f710df42dc4cd"
+          "bytes": 25953,
+          "sha256": "58dcd90a5a2662464a2ac75233d7dbb23f4fff8cf6468a9127c094be3bf4fedf"
         },
         "notes": [],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/releases/20260719T172148Z-258695a53fc7.zip",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/releases/20260722T174858Z-dca321470d4c.zip",
           "exists": true,
-          "bytes": 12875873,
-          "sha256": "b3447b4b6841e25b6aea0f92917560ac12a057d4fa5c6670554b08c213b5dbf9"
+          "bytes": 12875877,
+          "sha256": "d4be3f1c3a046a9c4d0d89bb989a5cf2ca52a9dd9df782a94d379e693cafca89"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/releases/20260719T172148Z-258695a53fc7.zip",
-          "sha256": "b3447b4b6841e25b6aea0f92917560ac12a057d4fa5c6670554b08c213b5dbf9"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/releases/20260722T174858Z-dca321470d4c.zip",
+          "sha256": "d4be3f1c3a046a9c4d0d89bb989a5cf2ca52a9dd9df782a94d379e693cafca89"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check",
@@ -5839,8 +5851,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "585486588ac6675035fa75419009459cc6d1e586287d4fd11b9ec5c332a4f001",
-                "current_sha256": "585486588ac6675035fa75419009459cc6d1e586287d4fd11b9ec5c332a4f001",
+                "reported_sha256": "7122ff2871ffce06d7f97b43a73941d4106fa2122f3a3f1561f30829f7bebb24",
+                "current_sha256": "7122ff2871ffce06d7f97b43a73941d4106fa2122f3a3f1561f30829f7bebb24",
                 "matches": true,
                 "bytes": 24076
               },
@@ -6039,13 +6051,13 @@
             "audit": true
           },
           "project_sha256": "33a3c613441c696c5793039edd0ba10f0c64abbb35eb33f523bb0386091245dd",
-          "rom_sha256": "258695a53fc7cd3b8522f9aa52c8b1da30e7c41acdef948abea54dfd77893059",
-          "rom_md5": "0xef9a2403e8ff2ec3be16fb9357f4e274",
+          "rom_sha256": "dca321470d4c1d0039fb6dc1b4173ac2da5180222c6bb65137c0f5eb93c94a9b",
+          "rom_md5": "0x40502185a65d77faf6132d7669b52094",
           "has_audit_rom_binding": true,
-          "audit_rom_sha256": "258695a53fc7cd3b8522f9aa52c8b1da30e7c41acdef948abea54dfd77893059",
+          "audit_rom_sha256": "dca321470d4c1d0039fb6dc1b4173ac2da5180222c6bb65137c0f5eb93c94a9b",
           "manifest_files": 44,
           "manifest_project_sha256": "33a3c613441c696c5793039edd0ba10f0c64abbb35eb33f523bb0386091245dd",
-          "manifest_rom_checksum": "0x0a03",
+          "manifest_rom_checksum": "0xfeb2",
           "package_sources": {
             "readme": {
               "exists": true,
@@ -6070,55 +6082,55 @@
           "report": {
             "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/reports/ship-report.json",
             "exists": true,
-            "bytes": 13202,
-            "sha256": "25ef8f982aeda8e9d71b6041bb23f09f8e6fbcaabb7cf5c0c7df2d186941f735"
+            "bytes": 13814,
+            "sha256": "5525e2591a246b9c6e7c3b2a512757aca6fb5ff16b425fe78082348493c016b0"
           },
           "pending_allowed": false,
-          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/releases/20260719T172148Z-258695a53fc7.zip",
-          "release_zip_sha256": "b3447b4b6841e25b6aea0f92917560ac12a057d4fa5c6670554b08c213b5dbf9",
+          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/releases/20260722T174858Z-dca321470d4c.zip",
+          "release_zip_sha256": "d4be3f1c3a046a9c4d0d89bb989a5cf2ca52a9dd9df782a94d379e693cafca89",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/releases/20260719T172148Z-258695a53fc7.zip",
+            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/releases/20260722T174858Z-dca321470d4c.zip",
             "exists": true,
-            "bytes": 12875873,
-            "sha256": "b3447b4b6841e25b6aea0f92917560ac12a057d4fa5c6670554b08c213b5dbf9"
+            "bytes": 12875877,
+            "sha256": "d4be3f1c3a046a9c4d0d89bb989a5cf2ca52a9dd9df782a94d379e693cafca89"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/releases/20260719T172148Z-258695a53fc7.zip",
-          "verified_zip_sha256": "b3447b4b6841e25b6aea0f92917560ac12a057d4fa5c6670554b08c213b5dbf9"
+          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/releases/20260722T174858Z-dca321470d4c.zip",
+          "verified_zip_sha256": "d4be3f1c3a046a9c4d0d89bb989a5cf2ca52a9dd9df782a94d379e693cafca89"
         }
       },
       {
         "name": "zgok-wraps-a-present",
         "kind": "game",
         "release_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/releases",
-        "archive_count": 8,
-        "archive_bytes": 94148837,
+        "archive_count": 10,
+        "archive_bytes": 118755927,
         "soft_keep": 10,
         "older_than_soft_keep": 0,
         "oldest_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/releases/20260716T002843Z-d33a11abcc80.zip",
-        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/releases/20260719T172256Z-ff8166372cb6.zip",
+        "latest_zip_by_name": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/releases/20260722T175026Z-7ea67ed23e3c.zip",
         "release_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/reports/release-report.json",
           "exists": true,
           "bytes": 1297,
-          "sha256": "0b62dae80827437ba4b4472dd9e8f5dc915504d7b438a11d42dd041c0155ec9b"
+          "sha256": "ce800430be3c5c5cc944be5ce45c0c0e35425dedfeeb572ff2f4a89b66db5ddd"
         },
         "verify_report": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/reports/release-verify-report.json",
           "exists": true,
-          "bytes": 25193,
-          "sha256": "bd3355a5e9353ee9d3fce8bf1c28f198299878f7c61ddc1cfaceb77774ccedba"
+          "bytes": 25194,
+          "sha256": "b76c244a808c81628bfa6b59dd0d25bae1396312ad9f87fdcd087c2d080ae70c"
         },
         "notes": [],
         "current_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/releases/20260719T172256Z-ff8166372cb6.zip",
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/releases/20260722T175026Z-7ea67ed23e3c.zip",
           "exists": true,
-          "bytes": 12303400,
-          "sha256": "6e47a714cb821f27b8a4a082c80a60a7809699c3277012229c978fade8a409f4"
+          "bytes": 12303540,
+          "sha256": "7d612f2c1f04cd8c6f1d9fe51e15d4671cfbfb806d416021e90429a73bcdecb3"
         },
         "current_zip_is_latest_by_name": true,
         "verified_zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/releases/20260719T172256Z-ff8166372cb6.zip",
-          "sha256": "6e47a714cb821f27b8a4a082c80a60a7809699c3277012229c978fade8a409f4"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/releases/20260722T175026Z-7ea67ed23e3c.zip",
+          "sha256": "7d612f2c1f04cd8c6f1d9fe51e15d4671cfbfb806d416021e90429a73bcdecb3"
         },
         "current_workspace": {
           "root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present",
@@ -6166,8 +6178,8 @@
                 "member": "reports/review-sheets-report.json",
                 "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/reports/review-sheets-report.json",
                 "exists": true,
-                "reported_sha256": "6a6c342890940a0d0f10eda45a1ec5361ec4af1489e6da88f777121cba1106d0",
-                "current_sha256": "6a6c342890940a0d0f10eda45a1ec5361ec4af1489e6da88f777121cba1106d0",
+                "reported_sha256": "389b0ea8aec9c3c9f2c15a081b0ee690a50c490408f1c68f9c1f180fcb40ffda",
+                "current_sha256": "389b0ea8aec9c3c9f2c15a081b0ee690a50c490408f1c68f9c1f180fcb40ffda",
                 "matches": true,
                 "bytes": 23810
               },
@@ -6366,13 +6378,13 @@
             "audit": true
           },
           "project_sha256": "1f3a14bce4c6ca4bf264e3cf3042c513394f8cd628637fb0afadcda7a3cce156",
-          "rom_sha256": "ff8166372cb6669c36369ba86805bca090084e06e49434168e3522c6389931e3",
-          "rom_md5": "0x965cd51d627d235e922a1be9d054ed47",
+          "rom_sha256": "7ea67ed23e3c697b4a65f29d9a055aff8a4182c648e5511ee13a3a9ab72f516a",
+          "rom_md5": "0xf75867b73659b9fd9ed35193cebb3fa1",
           "has_audit_rom_binding": true,
-          "audit_rom_sha256": "ff8166372cb6669c36369ba86805bca090084e06e49434168e3522c6389931e3",
+          "audit_rom_sha256": "7ea67ed23e3c697b4a65f29d9a055aff8a4182c648e5511ee13a3a9ab72f516a",
           "manifest_files": 44,
           "manifest_project_sha256": "1f3a14bce4c6ca4bf264e3cf3042c513394f8cd628637fb0afadcda7a3cce156",
-          "manifest_rom_checksum": "0xec62",
+          "manifest_rom_checksum": "0x059e",
           "package_sources": {
             "readme": {
               "exists": true,
@@ -6397,25 +6409,25 @@
           "report": {
             "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/reports/ship-report.json",
             "exists": true,
-            "bytes": 13118,
-            "sha256": "fbd35cd5d35b97d6787540133f294b34bafac6b7d01500f67999cfa3d36c937f"
+            "bytes": 13676,
+            "sha256": "cf3373e3baff99d0bea34d12f9bc3f7b3fab4a44ed92e0752db4d29b97b74046"
           },
           "pending_allowed": false,
-          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/releases/20260719T172256Z-ff8166372cb6.zip",
-          "release_zip_sha256": "6e47a714cb821f27b8a4a082c80a60a7809699c3277012229c978fade8a409f4",
+          "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/releases/20260722T175026Z-7ea67ed23e3c.zip",
+          "release_zip_sha256": "7d612f2c1f04cd8c6f1d9fe51e15d4671cfbfb806d416021e90429a73bcdecb3",
           "actual_zip": {
-            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/releases/20260719T172256Z-ff8166372cb6.zip",
+            "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/releases/20260722T175026Z-7ea67ed23e3c.zip",
             "exists": true,
-            "bytes": 12303400,
-            "sha256": "6e47a714cb821f27b8a4a082c80a60a7809699c3277012229c978fade8a409f4"
+            "bytes": 12303540,
+            "sha256": "7d612f2c1f04cd8c6f1d9fe51e15d4671cfbfb806d416021e90429a73bcdecb3"
           },
-          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/releases/20260719T172256Z-ff8166372cb6.zip",
-          "verified_zip_sha256": "6e47a714cb821f27b8a4a082c80a60a7809699c3277012229c978fade8a409f4"
+          "verified_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/releases/20260722T175026Z-7ea67ed23e3c.zip",
+          "verified_zip_sha256": "7d612f2c1f04cd8c6f1d9fe51e15d4671cfbfb806d416021e90429a73bcdecb3"
         }
       }
     ],
     "malformed_games": [],
-    "total_archives": 639,
-    "total_archive_bytes": 4288494047
+    "total_archives": 680,
+    "total_archive_bytes": 4835853334
   }
 }

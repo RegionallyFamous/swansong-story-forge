@@ -2,12 +2,12 @@
 
 - Slug: `eleven-bento-emergency`
 - ROM: `eleven-bento-emergency.wsc`
-- ROM SHA-256: `29781248adf9a158aba583fd0f8b78e4e2e42d632f3735fba57abd2c88409d17`
+- ROM SHA-256: `590cb8833d7e41fd91c811d1d7a305db3cac1a60be1dc107c3fabbceaa151a59`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0x458a` / `0x458a`
+- Recorded/real checksum: `0x5aab` / `0x5aab`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (4 routes; app 0.4.3 build 9)
+- SwanSong compiled-route playthrough: pass (4 routes; app 0.7.2 build 15)
 
 ## Content
 

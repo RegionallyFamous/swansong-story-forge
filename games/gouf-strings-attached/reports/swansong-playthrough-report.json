@@ -388,25 +388,27 @@
     "route-4-audio.wav",
     "route-4-ending.png"
   ],
-  "stale_evidence_quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/reports/runtime-stale/20260719T164618687060Z/swansong-playthrough",
+  "stale_evidence_quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/reports/runtime-stale/20260722T170707961570Z/swansong-playthrough",
   "swansong_app": {
     "path": "/Applications/SwanSong.app",
-    "version": "0.4.3",
-    "build": "9",
+    "version": "0.7.2",
+    "build": "15",
     "bundle_identifier": "com.regionallyfamous.swansong"
   },
   "swansong_engine": {
     "dylib": "/Applications/SwanSong.app/Contents/Frameworks/libSwanAresEngine.dylib",
-    "dylib_bytes": 1419376,
-    "dylib_sha256": "9de539fb875ba5a127ac1e9a45de4a7dae6834f43d5d6d52e045a7714bc9cfda",
+    "dylib_bytes": 2685168,
+    "dylib_sha256": "398550794a39b6ef570569c4786ffed2da761aa2be1a0fda93fc9c403dd6295e",
     "backend": "ares",
-    "build_id": "ares-449b93716fb162632de2fd43bf2eba2064fa43f2-swan-abi9",
-    "abi_version": 9,
+    "build_id": "ares-752f747f816f725232ba462468d3d7f4ca6142e5-swan-abi10",
+    "abi_version": 10,
     "abi_probe_attempts": [
       7,
       8,
       6,
-      9
+      9,
+      5,
+      10
     ],
     "internal_ram_bytes": 65536
   },
@@ -21786,8 +21788,8 @@
       },
       "save_state_replay": {
         "ok": true,
-        "state_bytes": 332526,
-        "state_sha256": "30771773b1d4f3f558dbf1e67f1d62e0722b92c7bae1039c464d67291560588f",
+        "state_bytes": 332683,
+        "state_sha256": "85fadf319bead249159338e32ff45538b3dfd282815e76d57581c61269169f9f",
         "expected_frame_sha256": "9450a1495f7335fe71d82ca72764f7e575b12951bcdef634f2b881f781c414f5",
         "restored_frame_sha256": "9450a1495f7335fe71d82ca72764f7e575b12951bcdef634f2b881f781c414f5"
       },
@@ -21840,7 +21842,7 @@
             "luma_samples": [
               77.518,
               77.518,
-              68.773,
+              68.78,
               61.889,
               58.411,
               52.484,
@@ -21924,14 +21926,14 @@
             "luma_samples": [
               72.404,
               72.404,
-              62.928,
+              62.916,
               56.314,
               52.575,
               48.364,
               45.2,
               40.703,
               35.534,
-              28.021,
+              28.018,
               24.059,
               20.692,
               15.434,
@@ -21993,7 +21995,7 @@
             "luma_samples": [
               70.871,
               70.871,
-              61.383,
+              61.395,
               54.91,
               51.289,
               47.199,
@@ -22138,7 +22140,7 @@
               44.94,
               40.479,
               35.338,
-              27.827,
+              27.83,
               23.896,
               20.559,
               15.337,
@@ -22276,7 +22278,7 @@
               43.601,
               39.277,
               34.3,
-              26.858,
+              26.855,
               23.088,
               19.908,
               14.82,
@@ -22345,7 +22347,7 @@
               40.576,
               36.623,
               31.997,
-              24.619,
+              24.622,
               21.202,
               18.381,
               13.666,
@@ -22407,7 +22409,7 @@
             "luma_samples": [
               69.966,
               69.966,
-              60.49,
+              60.478,
               54.071,
               50.527,
               46.511,
@@ -23577,26 +23579,29 @@
       },
       "engine": {
         "backend": "ares",
-        "build_id": "ares-449b93716fb162632de2fd43bf2eba2064fa43f2-swan-abi9",
-        "abi_version": 9,
+        "build_id": "ares-752f747f816f725232ba462468d3d7f4ca6142e5-swan-abi10",
+        "abi_version": 10,
         "abi_probe_attempts": [
           7,
           8,
           6,
-          9
+          9,
+          5,
+          10
         ],
         "internal_ram_bytes": 65536
       },
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/runtime-local/gouf-strings-attached.wsc",
         "bytes": 8388608,
-        "sha256": "1e9e4c28ff9ef2d38ce6b4245dfb447cff629ff53f2c76dfa2a7e1af265ed12e",
-        "stored_checksum": "0x9b76",
-        "computed_checksum": "0x9b76",
+        "sha256": "16ad18e09154473a021d93ea497c2f4195385700d97f24b30b3fc9021016af6d",
+        "stored_checksum": "0x98d0",
+        "computed_checksum": "0x98d0",
         "checksum_valid": true,
         "footer_valid": true
       },
-      "errors": []
+      "errors": [],
+      "wall_time_seconds": 20.014
     },
     {
       "ok": true,
@@ -45104,7 +45109,7 @@
             "luma_samples": [
               77.518,
               77.518,
-              68.773,
+              68.78,
               61.889,
               58.411,
               52.484,
@@ -45188,14 +45193,14 @@
             "luma_samples": [
               72.404,
               72.404,
-              62.928,
+              62.916,
               56.314,
               52.575,
               48.364,
               45.2,
               40.703,
               35.534,
-              28.021,
+              28.018,
               24.059,
               20.692,
               15.434,
@@ -45257,7 +45262,7 @@
             "luma_samples": [
               70.871,
               70.871,
-              61.383,
+              61.395,
               54.91,
               51.289,
               47.199,
@@ -45402,7 +45407,7 @@
               44.94,
               40.479,
               35.338,
-              27.827,
+              27.83,
               23.896,
               20.559,
               15.337,
@@ -45540,7 +45545,7 @@
               43.601,
               39.277,
               34.3,
-              26.858,
+              26.855,
               23.088,
               19.908,
               14.82,
@@ -45609,7 +45614,7 @@
               40.576,
               36.623,
               31.997,
-              24.619,
+              24.622,
               21.202,
               18.381,
               13.666,
@@ -45671,7 +45676,7 @@
             "luma_samples": [
               69.966,
               69.966,
-              60.49,
+              60.478,
               54.071,
               50.527,
               46.511,
@@ -46841,26 +46846,29 @@
       },
       "engine": {
         "backend": "ares",
-        "build_id": "ares-449b93716fb162632de2fd43bf2eba2064fa43f2-swan-abi9",
-        "abi_version": 9,
+        "build_id": "ares-752f747f816f725232ba462468d3d7f4ca6142e5-swan-abi10",
+        "abi_version": 10,
         "abi_probe_attempts": [
           7,
           8,
           6,
-          9
+          9,
+          5,
+          10
         ],
         "internal_ram_bytes": 65536
       },
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/runtime-local/gouf-strings-attached.wsc",
         "bytes": 8388608,
-        "sha256": "1e9e4c28ff9ef2d38ce6b4245dfb447cff629ff53f2c76dfa2a7e1af265ed12e",
-        "stored_checksum": "0x9b76",
-        "computed_checksum": "0x9b76",
+        "sha256": "16ad18e09154473a021d93ea497c2f4195385700d97f24b30b3fc9021016af6d",
+        "stored_checksum": "0x98d0",
+        "computed_checksum": "0x98d0",
         "checksum_valid": true,
         "footer_valid": true
       },
-      "errors": []
+      "errors": [],
+      "wall_time_seconds": 19.233
     },
     {
       "ok": true,
@@ -68368,7 +68376,7 @@
             "luma_samples": [
               77.518,
               77.518,
-              68.773,
+              68.78,
               61.889,
               58.411,
               52.484,
@@ -68452,14 +68460,14 @@
             "luma_samples": [
               72.404,
               72.404,
-              62.928,
+              62.916,
               56.314,
               52.575,
               48.364,
               45.2,
               40.703,
               35.534,
-              28.021,
+              28.018,
               24.059,
               20.692,
               15.434,
@@ -68521,7 +68529,7 @@
             "luma_samples": [
               70.871,
               70.871,
-              61.383,
+              61.395,
               54.91,
               51.289,
               47.199,
@@ -68666,7 +68674,7 @@
               44.94,
               40.479,
               35.338,
-              27.827,
+              27.83,
               23.896,
               20.559,
               15.337,
@@ -68804,7 +68812,7 @@
               43.601,
               39.277,
               34.3,
-              26.858,
+              26.855,
               23.088,
               19.908,
               14.82,
@@ -68873,7 +68881,7 @@
               40.576,
               36.623,
               31.997,
-              24.619,
+              24.622,
               21.202,
               18.381,
               13.666,
@@ -68935,7 +68943,7 @@
             "luma_samples": [
               69.966,
               69.966,
-              60.49,
+              60.478,
               54.071,
               50.527,
               46.511,
@@ -70105,26 +70113,29 @@
       },
       "engine": {
         "backend": "ares",
-        "build_id": "ares-449b93716fb162632de2fd43bf2eba2064fa43f2-swan-abi9",
-        "abi_version": 9,
+        "build_id": "ares-752f747f816f725232ba462468d3d7f4ca6142e5-swan-abi10",
+        "abi_version": 10,
         "abi_probe_attempts": [
           7,
           8,
           6,
-          9
+          9,
+          5,
+          10
         ],
         "internal_ram_bytes": 65536
       },
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/runtime-local/gouf-strings-attached.wsc",
         "bytes": 8388608,
-        "sha256": "1e9e4c28ff9ef2d38ce6b4245dfb447cff629ff53f2c76dfa2a7e1af265ed12e",
-        "stored_checksum": "0x9b76",
-        "computed_checksum": "0x9b76",
+        "sha256": "16ad18e09154473a021d93ea497c2f4195385700d97f24b30b3fc9021016af6d",
+        "stored_checksum": "0x98d0",
+        "computed_checksum": "0x98d0",
         "checksum_valid": true,
         "footer_valid": true
       },
-      "errors": []
+      "errors": [],
+      "wall_time_seconds": 19.209
     },
     {
       "ok": true,
@@ -91715,7 +91726,7 @@
             "luma_samples": [
               77.518,
               77.518,
-              68.773,
+              68.78,
               61.889,
               58.411,
               52.484,
@@ -91799,14 +91810,14 @@
             "luma_samples": [
               72.404,
               72.404,
-              62.928,
+              62.916,
               56.314,
               52.575,
               48.364,
               45.2,
               40.703,
               35.534,
-              28.021,
+              28.018,
               24.059,
               20.692,
               15.434,
@@ -91868,7 +91879,7 @@
             "luma_samples": [
               70.871,
               70.871,
-              61.383,
+              61.395,
               54.91,
               51.289,
               47.199,
@@ -92013,7 +92024,7 @@
               44.94,
               40.479,
               35.338,
-              27.827,
+              27.83,
               23.896,
               20.559,
               15.337,
@@ -92151,7 +92162,7 @@
               43.601,
               39.277,
               34.3,
-              26.858,
+              26.855,
               23.088,
               19.908,
               14.82,
@@ -92220,7 +92231,7 @@
               40.576,
               36.623,
               31.997,
-              24.619,
+              24.622,
               21.202,
               18.381,
               13.666,
@@ -92282,7 +92293,7 @@
             "luma_samples": [
               69.966,
               69.966,
-              60.49,
+              60.478,
               54.071,
               50.527,
               46.511,
@@ -93452,26 +93463,29 @@
       },
       "engine": {
         "backend": "ares",
-        "build_id": "ares-449b93716fb162632de2fd43bf2eba2064fa43f2-swan-abi9",
-        "abi_version": 9,
+        "build_id": "ares-752f747f816f725232ba462468d3d7f4ca6142e5-swan-abi10",
+        "abi_version": 10,
         "abi_probe_attempts": [
           7,
           8,
           6,
-          9
+          9,
+          5,
+          10
         ],
         "internal_ram_bytes": 65536
       },
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/runtime-local/gouf-strings-attached.wsc",
         "bytes": 8388608,
-        "sha256": "1e9e4c28ff9ef2d38ce6b4245dfb447cff629ff53f2c76dfa2a7e1af265ed12e",
-        "stored_checksum": "0x9b76",
-        "computed_checksum": "0x9b76",
+        "sha256": "16ad18e09154473a021d93ea497c2f4195385700d97f24b30b3fc9021016af6d",
+        "stored_checksum": "0x98d0",
+        "computed_checksum": "0x98d0",
         "checksum_valid": true,
         "footer_valid": true
       },
-      "errors": []
+      "errors": [],
+      "wall_time_seconds": 19.258
     }
   ],
   "route_acceleration": {

@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260719T171932Z-97a99e3aa183.zip",
-      "bytes": 44100302,
-      "sha256": "5fe9c3f25da9302dfd7dc776e21061ee56f715625b190f9d65260defe4d23ad9"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/releases/20260722T174555Z-a3d8d1f9f0b7.zip",
+      "bytes": 44101418,
+      "sha256": "8f1dfaa81e320c038c090434c9e4c5050550e3b20707805e4c1ca8d1e6e736a4"
     },
     "entries": 92,
     "members": 92,
@@ -37,7 +37,7 @@
         "member": "reports/swanlight-ledger-qa-report.json",
         "exists": true,
         "bytes": 7452,
-        "sha256": "2c01506468d4ebb4c6c90640a027cf48b7f4ad974e0041fd3d374124a2d20016"
+        "sha256": "50b4d762a4fea2fe78812d737a3569a7e8466968f4ac9951f62c65cadf94fac9"
       }
     },
     "runtime_inputs": {
@@ -142,8 +142,8 @@
       "schema": "wscvn-swansong-playthrough-v2",
       "app": {
         "path": "/Applications/SwanSong.app",
-        "version": "0.4.3",
-        "build": "9",
+        "version": "0.7.2",
+        "build": "15",
         "bundle_identifier": "com.regionallyfamous.swansong"
       },
       "route_count": 9,
@@ -995,9 +995,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "59df28fbf6adc537e11cf44ff36c89b28b0a9bd6af54af5282fdf4f47b967dee",
+        "expected_sha256": "34a9969e83f020e47deb3063caf525cf073580820b26de3f7efe70df0cd48ddb",
         "exists": true,
-        "sha256": "59df28fbf6adc537e11cf44ff36c89b28b0a9bd6af54af5282fdf4f47b967dee"
+        "sha256": "34a9969e83f020e47deb3063caf525cf073580820b26de3f7efe70df0cd48ddb"
       },
       "packaged_source_count": 27,
       "backgrounds": {
@@ -1179,8 +1179,8 @@
     "rom": {
       "member": "rom/swanlight-ledger.wsc",
       "bytes": 8388608,
-      "sha256": "97a99e3aa183ac6abe38c06e1d3c6106e0f9f5ed7ae8de82620fd93c88cccf5b",
-      "md5": "0x51ae8aa19e98e3230385413c547a064f"
+      "sha256": "a3d8d1f9f0b7ee83d0d6af6b0f6c77f12bdad2198fd2fd45c2929f6bc20cb5e0",
+      "md5": "0x7bc3cc4735c36218dfc0fdff28a6e248"
     },
     "review_sheets_report": {
       "present": true,
@@ -1284,7 +1284,7 @@
       "member": "rom/swanlight-ledger.wsc",
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/runtime-local/swanlight-ledger.wsc",
       "bytes": 8388608,
-      "sha256": "97a99e3aa183ac6abe38c06e1d3c6106e0f9f5ed7ae8de82620fd93c88cccf5b"
+      "sha256": "a3d8d1f9f0b7ee83d0d6af6b0f6c77f12bdad2198fd2fd45c2929f6bc20cb5e0"
     },
     "manifest_artifacts": {
       "project": {
@@ -1298,9 +1298,9 @@
         "present": true,
         "member": "rom/swanlight-ledger.wsc",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swanlight-ledger/runtime-local/swanlight-ledger.wsc",
-        "sha256": "97a99e3aa183ac6abe38c06e1d3c6106e0f9f5ed7ae8de82620fd93c88cccf5b",
-        "md5": "0x51ae8aa19e98e3230385413c547a064f",
-        "checksum": "0x3d49"
+        "sha256": "a3d8d1f9f0b7ee83d0d6af6b0f6c77f12bdad2198fd2fd45c2929f6bc20cb5e0",
+        "md5": "0x7bc3cc4735c36218dfc0fdff28a6e248",
+        "checksum": "0xe8cd"
       }
     },
     "release_summary": {

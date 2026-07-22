@@ -2,12 +2,12 @@
 
 - Slug: `last-blue-spine`
 - ROM: `last-blue-spine.wsc`
-- ROM SHA-256: `22bd0d459a75d69e2f6c198874c0b84450d9159f266cd1cbd72a78510ea625b1`
+- ROM SHA-256: `026e2c2891ee23ca037a1e0ab179cbc4eda4fa8c34d917cf38fec2d3cda858c3`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0xdcc5` / `0xdcc5`
+- Recorded/real checksum: `0xc967` / `0xc967`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (9 routes; app 0.4.3 build 9)
+- SwanSong compiled-route playthrough: pass (9 routes; app 0.7.2 build 15)
 
 ## Content
 

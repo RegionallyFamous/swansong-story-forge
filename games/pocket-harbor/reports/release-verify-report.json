@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260719T170946Z-7fd94ccc1c19.zip",
-      "bytes": 7070981,
-      "sha256": "a332156004014b3e05c2febf05555ad216e0167be6d45ec2202fb4117903a07e"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/releases/20260722T181348Z-f931bbe9f37b.zip",
+      "bytes": 7071767,
+      "sha256": "d0c250fd40703b21dcb9547927e469069b9f9323bb7056926dc7a0e2cc7cc62b"
     },
     "entries": 87,
     "members": 87,
@@ -37,7 +37,7 @@
         "member": "reports/pocket-harbor-qa-report.json",
         "exists": true,
         "bytes": 2575,
-        "sha256": "d65061600df4c82ff34c0cb060a208ef04837be84377166123696673a633c26f"
+        "sha256": "f0acdf47f6403ba2122a5beeb16249e20921be78004f1e0ef9d4303d9e0f3815"
       }
     },
     "runtime_inputs": {
@@ -142,8 +142,8 @@
       "schema": "wscvn-swansong-playthrough-v2",
       "app": {
         "path": "/Applications/SwanSong.app",
-        "version": "0.4.3",
-        "build": "9",
+        "version": "0.7.2",
+        "build": "15",
         "bundle_identifier": "com.regionallyfamous.swansong"
       },
       "route_count": 27,
@@ -2591,9 +2591,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "609b8bfc53761906aa3fa3f6a396e6329ad094c0d5fd9e274ff20a62d995c455",
+        "expected_sha256": "37f38b3c4038cf86f39969b7ea797392019be21611b9b9eae3ec2449d3513f32",
         "exists": true,
-        "sha256": "609b8bfc53761906aa3fa3f6a396e6329ad094c0d5fd9e274ff20a62d995c455"
+        "sha256": "37f38b3c4038cf86f39969b7ea797392019be21611b9b9eae3ec2449d3513f32"
       },
       "packaged_source_count": 2,
       "backgrounds": {
@@ -2679,8 +2679,8 @@
     "rom": {
       "member": "rom/pocket-harbor.wsc",
       "bytes": 8388608,
-      "sha256": "7fd94ccc1c19a7f8bcb4da5e9a5d8d3bd48985e38c82ec3f6c25f8a4d8853b32",
-      "md5": "0xc6284d5494f173ecdb69ed000de04068"
+      "sha256": "f931bbe9f37b9481d0176fcbc070c1bad28976c3d02d2a3df004e861599196d7",
+      "md5": "0x7233c6469e4bb0c0157fca24750a15d5"
     },
     "review_sheets_report": {
       "present": true,
@@ -2800,7 +2800,7 @@
       "member": "rom/pocket-harbor.wsc",
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local/pocket-harbor.wsc",
       "bytes": 8388608,
-      "sha256": "7fd94ccc1c19a7f8bcb4da5e9a5d8d3bd48985e38c82ec3f6c25f8a4d8853b32"
+      "sha256": "f931bbe9f37b9481d0176fcbc070c1bad28976c3d02d2a3df004e861599196d7"
     },
     "manifest_artifacts": {
       "project": {
@@ -2814,9 +2814,9 @@
         "present": true,
         "member": "rom/pocket-harbor.wsc",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local/pocket-harbor.wsc",
-        "sha256": "7fd94ccc1c19a7f8bcb4da5e9a5d8d3bd48985e38c82ec3f6c25f8a4d8853b32",
-        "md5": "0xc6284d5494f173ecdb69ed000de04068",
-        "checksum": "0x2e05"
+        "sha256": "f931bbe9f37b9481d0176fcbc070c1bad28976c3d02d2a3df004e861599196d7",
+        "md5": "0x7233c6469e4bb0c0157fca24750a15d5",
+        "checksum": "0x1f7b"
       }
     },
     "release_summary": {

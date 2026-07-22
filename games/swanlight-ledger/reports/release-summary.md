@@ -2,12 +2,12 @@
 
 - Slug: `swanlight-ledger`
 - ROM: `swanlight-ledger.wsc`
-- ROM SHA-256: `97a99e3aa183ac6abe38c06e1d3c6106e0f9f5ed7ae8de82620fd93c88cccf5b`
+- ROM SHA-256: `a3d8d1f9f0b7ee83d0d6af6b0f6c77f12bdad2198fd2fd45c2929f6bc20cb5e0`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0x3d49` / `0x3d49`
+- Recorded/real checksum: `0xe8cd` / `0xe8cd`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (9 routes; app 0.4.3 build 9)
+- SwanSong compiled-route playthrough: pass (9 routes; app 0.7.2 build 15)
 
 ## Content
 

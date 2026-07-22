@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-19T16:34:13.103840+00:00",
+  "generated_at_utc": "2026-07-22T19:35:23.711962+00:00",
   "errors": [],
   "cases": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "name": "valid-json",
-      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-xpia1fkx/valid.json",
+      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-vczcv3_d/valid.json",
       "expected_ok": true,
       "actual_ok": true,
       "passed": true,
@@ -28,13 +28,13 @@
     },
     {
       "name": "missing-final-newline",
-      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-xpia1fkx/missing-newline.json",
+      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-vczcv3_d/missing-newline.json",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
       "expected_error_text": "does not end with a newline",
       "errors": [
-        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-xpia1fkx/missing-newline.json does not end with a newline"
+        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-vczcv3_d/missing-newline.json does not end with a newline"
       ],
       "warnings": [],
       "info": {
@@ -45,13 +45,13 @@
     },
     {
       "name": "invalid-json",
-      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-xpia1fkx/invalid.json",
+      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-vczcv3_d/invalid.json",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
       "expected_error_text": "invalid JSON",
       "errors": [
-        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-xpia1fkx/invalid.json is invalid JSON: line 1 column 8"
+        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-vczcv3_d/invalid.json is invalid JSON: line 1 column 8"
       ],
       "warnings": [],
       "info": {
@@ -62,13 +62,13 @@
     },
     {
       "name": "risky-rmtree",
-      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-xpia1fkx/risky_rmtree.py",
+      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-vczcv3_d/risky_rmtree.py",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
       "expected_error_text": "risky delete operation",
       "errors": [
-        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-xpia1fkx/risky_rmtree.py:2 uses a risky delete operation: shutil.rmtree"
+        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-vczcv3_d/risky_rmtree.py:2 uses a risky delete operation: shutil.rmtree"
       ],
       "warnings": [],
       "info": {
@@ -79,13 +79,13 @@
     },
     {
       "name": "risky-unlink",
-      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-xpia1fkx/risky_unlink.py",
+      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-vczcv3_d/risky_unlink.py",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
       "expected_error_text": "risky delete operation",
       "errors": [
-        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-xpia1fkx/risky_unlink.py:2 uses a risky delete operation: unlink"
+        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-vczcv3_d/risky_unlink.py:2 uses a risky delete operation: unlink"
       ],
       "warnings": [],
       "info": {
@@ -96,13 +96,13 @@
     },
     {
       "name": "risky-shell-delete",
-      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-xpia1fkx/risky_shell.py",
+      "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-vczcv3_d/risky_shell.py",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
       "expected_error_text": "risky shell delete command",
       "errors": [
-        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-xpia1fkx/risky_shell.py:1 contains a risky shell delete command: cmd = \"rm -rf assets/signal-before-dawn-slice\""
+        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-vczcv3_d/risky_shell.py:1 contains a risky shell delete command: cmd = \"rm -rf assets/signal-before-dawn-slice\""
       ],
       "warnings": [],
       "info": {
@@ -118,15 +118,15 @@
       "passed": true,
       "expected_error_text": "sources/mira_expression_sheet_source_v5.png",
       "errors": [
-        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-xpia1fkx/fake-assets/sources/mira_expression_sheet_source_v5.png",
-        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-xpia1fkx/fake-assets/sfx/beacon_pulse.wav",
-        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-xpia1fkx/fake-assets/sfx/dialogue_blip.wav",
-        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-xpia1fkx/fake-assets/sfx/gull_call.wav",
-        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-xpia1fkx/fake-assets/sfx/hatch_click.wav",
-        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-xpia1fkx/fake-assets/sfx/radio_chirp.wav",
-        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-xpia1fkx/fake-assets/sfx/reply_tap.wav",
-        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-xpia1fkx/fake-assets/sfx/room_hum.wav",
-        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-xpia1fkx/fake-assets/sfx/wind_soft.wav"
+        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-vczcv3_d/fake-assets/sources/mira_expression_sheet_source_v5.png",
+        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-vczcv3_d/fake-assets/sfx/beacon_pulse.wav",
+        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-vczcv3_d/fake-assets/sfx/dialogue_blip.wav",
+        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-vczcv3_d/fake-assets/sfx/gull_call.wav",
+        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-vczcv3_d/fake-assets/sfx/hatch_click.wav",
+        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-vczcv3_d/fake-assets/sfx/radio_chirp.wav",
+        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-vczcv3_d/fake-assets/sfx/reply_tap.wav",
+        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-vczcv3_d/fake-assets/sfx/room_hum.wav",
+        "Missing expected generated asset: /var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-vczcv3_d/fake-assets/sfx/wind_soft.wav"
       ],
       "facts": {
         "asset-provenance.json": {
@@ -610,8 +610,8 @@
       "passed": true,
       "expected_error_text": "risky delete operation",
       "checked_paths": [
-        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-xpia1fkx/games/sample-game/README.md",
-        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-xpia1fkx/games/sample-game/build_sample_game.py"
+        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-vczcv3_d/games/sample-game/README.md",
+        "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-tree-guard-vczcv3_d/games/sample-game/build_sample_game.py"
       ],
       "errors": [
         "games/sample-game/build_sample_game.py:2 uses a risky delete operation: shutil.rmtree"

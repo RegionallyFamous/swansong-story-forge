@@ -925,25 +925,27 @@
     "route-9-audio.wav",
     "route-9-ending.png"
   ],
-  "stale_evidence_quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260719T163556154826Z/swansong-playthrough",
+  "stale_evidence_quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260722T165431219553Z/swansong-playthrough",
   "swansong_app": {
     "path": "/Applications/SwanSong.app",
-    "version": "0.4.3",
-    "build": "9",
+    "version": "0.7.2",
+    "build": "15",
     "bundle_identifier": "com.regionallyfamous.swansong"
   },
   "swansong_engine": {
     "dylib": "/Applications/SwanSong.app/Contents/Frameworks/libSwanAresEngine.dylib",
-    "dylib_bytes": 1419376,
-    "dylib_sha256": "9de539fb875ba5a127ac1e9a45de4a7dae6834f43d5d6d52e045a7714bc9cfda",
+    "dylib_bytes": 2685168,
+    "dylib_sha256": "398550794a39b6ef570569c4786ffed2da761aa2be1a0fda93fc9c403dd6295e",
     "backend": "ares",
-    "build_id": "ares-449b93716fb162632de2fd43bf2eba2064fa43f2-swan-abi9",
-    "abi_version": 9,
+    "build_id": "ares-752f747f816f725232ba462468d3d7f4ca6142e5-swan-abi10",
+    "abi_version": 10,
     "abi_probe_attempts": [
       7,
       8,
       6,
-      9
+      9,
+      5,
+      10
     ],
     "internal_ram_bytes": 65536
   },
@@ -18835,8 +18837,8 @@
         "samples": 7263122,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.099,
-        "peak": 0.186545,
+        "rms_dbfs": -23.116,
+        "peak": 0.18706,
         "silent_batch_share": 0.005954,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -18874,14 +18876,14 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/assets/swansong-playthrough/route-1-audio.wav",
           "bytes": 768044,
-          "sha256": "27675f47056007bf809a2cd8b2f57f9cb55e326465af10b99c412700913c13c5",
+          "sha256": "ab87eaebb7130837b9c7d86a7cb5bd4429e0479af74deb6b74482e5233d60445",
           "seconds": 4.0
         }
       },
       "save_state_replay": {
         "ok": true,
-        "state_bytes": 332526,
-        "state_sha256": "d435da840d8d53213f2886aef84e7e372432d366a5b7a50e5de293b2ec57ea50",
+        "state_bytes": 332683,
+        "state_sha256": "e234798320cbe9984fb3cad95bf21a355ccec83a0a30b6e64c56e0ccf776a085",
         "expected_frame_sha256": "9450a1495f7335fe71d82ca72764f7e575b12951bcdef634f2b881f781c414f5",
         "restored_frame_sha256": "9450a1495f7335fe71d82ca72764f7e575b12951bcdef634f2b881f781c414f5"
       },
@@ -18897,7 +18899,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              18.471,
+              21.621,
               1.143,
               1.143,
               1.143,
@@ -18907,13 +18909,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 18.471,
-            "dynamic_range": 17.328,
+            "maximum_luma": 21.621,
+            "dynamic_range": 20.478,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.262,
+            "recovery_floor": 4.829,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -20783,26 +20785,29 @@
       },
       "engine": {
         "backend": "ares",
-        "build_id": "ares-449b93716fb162632de2fd43bf2eba2064fa43f2-swan-abi9",
-        "abi_version": 9,
+        "build_id": "ares-752f747f816f725232ba462468d3d7f4ca6142e5-swan-abi10",
+        "abi_version": 10,
         "abi_probe_attempts": [
           7,
           8,
           6,
-          9
+          9,
+          5,
+          10
         ],
         "internal_ram_bytes": 65536
       },
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc",
         "bytes": 8388608,
-        "sha256": "4619dcb7450e95d813054c64c469c2f4480b6a3bf254f847e7f377816a2f881c",
-        "stored_checksum": "0x1137",
-        "computed_checksum": "0x1137",
+        "sha256": "bcf867e7caa82a1e00cc47bda8ff70af0c38a2b27be32880a3b1e5e40c1d6fbd",
+        "stored_checksum": "0xd075",
+        "computed_checksum": "0xd075",
         "checksum_valid": true,
         "footer_valid": true
       },
-      "errors": []
+      "errors": [],
+      "wall_time_seconds": 18.61
     },
     {
       "ok": true,
@@ -38774,8 +38779,8 @@
         "samples": 7279658,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.113,
-        "peak": 0.186545,
+        "rms_dbfs": -23.127,
+        "peak": 0.18706,
         "silent_batch_share": 0.00629,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -38813,7 +38818,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/assets/swansong-playthrough/route-2-audio.wav",
           "bytes": 768044,
-          "sha256": "27675f47056007bf809a2cd8b2f57f9cb55e326465af10b99c412700913c13c5",
+          "sha256": "ab87eaebb7130837b9c7d86a7cb5bd4429e0479af74deb6b74482e5233d60445",
           "seconds": 4.0
         }
       },
@@ -38830,7 +38835,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              18.471,
+              21.621,
               1.143,
               1.143,
               1.143,
@@ -38840,13 +38845,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 18.471,
-            "dynamic_range": 17.328,
+            "maximum_luma": 21.621,
+            "dynamic_range": 20.478,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.262,
+            "recovery_floor": 4.829,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -40716,26 +40721,29 @@
       },
       "engine": {
         "backend": "ares",
-        "build_id": "ares-449b93716fb162632de2fd43bf2eba2064fa43f2-swan-abi9",
-        "abi_version": 9,
+        "build_id": "ares-752f747f816f725232ba462468d3d7f4ca6142e5-swan-abi10",
+        "abi_version": 10,
         "abi_probe_attempts": [
           7,
           8,
           6,
-          9
+          9,
+          5,
+          10
         ],
         "internal_ram_bytes": 65536
       },
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc",
         "bytes": 8388608,
-        "sha256": "4619dcb7450e95d813054c64c469c2f4480b6a3bf254f847e7f377816a2f881c",
-        "stored_checksum": "0x1137",
-        "computed_checksum": "0x1137",
+        "sha256": "bcf867e7caa82a1e00cc47bda8ff70af0c38a2b27be32880a3b1e5e40c1d6fbd",
+        "stored_checksum": "0xd075",
+        "computed_checksum": "0xd075",
         "checksum_valid": true,
         "footer_valid": true
       },
-      "errors": []
+      "errors": [],
+      "wall_time_seconds": 18.215
     },
     {
       "ok": true,
@@ -58790,8 +58798,8 @@
         "samples": 7296194,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.085,
-        "peak": 0.186545,
+        "rms_dbfs": -23.098,
+        "peak": 0.18706,
         "silent_batch_share": 0.006276,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -58829,7 +58837,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/assets/swansong-playthrough/route-3-audio.wav",
           "bytes": 768044,
-          "sha256": "27675f47056007bf809a2cd8b2f57f9cb55e326465af10b99c412700913c13c5",
+          "sha256": "ab87eaebb7130837b9c7d86a7cb5bd4429e0479af74deb6b74482e5233d60445",
           "seconds": 4.0
         }
       },
@@ -58846,7 +58854,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              18.471,
+              21.621,
               1.143,
               1.143,
               1.143,
@@ -58856,13 +58864,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 18.471,
-            "dynamic_range": 17.328,
+            "maximum_luma": 21.621,
+            "dynamic_range": 20.478,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.262,
+            "recovery_floor": 4.829,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -60732,26 +60740,29 @@
       },
       "engine": {
         "backend": "ares",
-        "build_id": "ares-449b93716fb162632de2fd43bf2eba2064fa43f2-swan-abi9",
-        "abi_version": 9,
+        "build_id": "ares-752f747f816f725232ba462468d3d7f4ca6142e5-swan-abi10",
+        "abi_version": 10,
         "abi_probe_attempts": [
           7,
           8,
           6,
-          9
+          9,
+          5,
+          10
         ],
         "internal_ram_bytes": 65536
       },
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc",
         "bytes": 8388608,
-        "sha256": "4619dcb7450e95d813054c64c469c2f4480b6a3bf254f847e7f377816a2f881c",
-        "stored_checksum": "0x1137",
-        "computed_checksum": "0x1137",
+        "sha256": "bcf867e7caa82a1e00cc47bda8ff70af0c38a2b27be32880a3b1e5e40c1d6fbd",
+        "stored_checksum": "0xd075",
+        "computed_checksum": "0xd075",
         "checksum_valid": true,
         "footer_valid": true
       },
-      "errors": []
+      "errors": [],
+      "wall_time_seconds": 17.84
     },
     {
       "ok": true,
@@ -78723,8 +78734,8 @@
         "samples": 7278386,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.09,
-        "peak": 0.186545,
+        "rms_dbfs": -23.103,
+        "peak": 0.18706,
         "silent_batch_share": 0.006292,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -78762,7 +78773,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/assets/swansong-playthrough/route-4-audio.wav",
           "bytes": 768044,
-          "sha256": "27675f47056007bf809a2cd8b2f57f9cb55e326465af10b99c412700913c13c5",
+          "sha256": "ab87eaebb7130837b9c7d86a7cb5bd4429e0479af74deb6b74482e5233d60445",
           "seconds": 4.0
         }
       },
@@ -78779,7 +78790,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              18.471,
+              21.621,
               1.143,
               1.143,
               1.143,
@@ -78789,13 +78800,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 18.471,
-            "dynamic_range": 17.328,
+            "maximum_luma": 21.621,
+            "dynamic_range": 20.478,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.262,
+            "recovery_floor": 4.829,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -80665,26 +80676,29 @@
       },
       "engine": {
         "backend": "ares",
-        "build_id": "ares-449b93716fb162632de2fd43bf2eba2064fa43f2-swan-abi9",
-        "abi_version": 9,
+        "build_id": "ares-752f747f816f725232ba462468d3d7f4ca6142e5-swan-abi10",
+        "abi_version": 10,
         "abi_probe_attempts": [
           7,
           8,
           6,
-          9
+          9,
+          5,
+          10
         ],
         "internal_ram_bytes": 65536
       },
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc",
         "bytes": 8388608,
-        "sha256": "4619dcb7450e95d813054c64c469c2f4480b6a3bf254f847e7f377816a2f881c",
-        "stored_checksum": "0x1137",
-        "computed_checksum": "0x1137",
+        "sha256": "bcf867e7caa82a1e00cc47bda8ff70af0c38a2b27be32880a3b1e5e40c1d6fbd",
+        "stored_checksum": "0xd075",
+        "computed_checksum": "0xd075",
         "checksum_valid": true,
         "footer_valid": true
       },
-      "errors": []
+      "errors": [],
+      "wall_time_seconds": 19.12
     },
     {
       "ok": true,
@@ -98739,8 +98753,8 @@
         "samples": 7292378,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.066,
-        "peak": 0.186545,
+        "rms_dbfs": -23.079,
+        "peak": 0.18706,
         "silent_batch_share": 0.006279,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -98778,7 +98792,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/assets/swansong-playthrough/route-5-audio.wav",
           "bytes": 768044,
-          "sha256": "27675f47056007bf809a2cd8b2f57f9cb55e326465af10b99c412700913c13c5",
+          "sha256": "ab87eaebb7130837b9c7d86a7cb5bd4429e0479af74deb6b74482e5233d60445",
           "seconds": 4.0
         }
       },
@@ -98795,7 +98809,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              18.471,
+              21.621,
               1.143,
               1.143,
               1.143,
@@ -98805,13 +98819,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 18.471,
-            "dynamic_range": 17.328,
+            "maximum_luma": 21.621,
+            "dynamic_range": 20.478,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.262,
+            "recovery_floor": 4.829,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -100681,26 +100695,29 @@
       },
       "engine": {
         "backend": "ares",
-        "build_id": "ares-449b93716fb162632de2fd43bf2eba2064fa43f2-swan-abi9",
-        "abi_version": 9,
+        "build_id": "ares-752f747f816f725232ba462468d3d7f4ca6142e5-swan-abi10",
+        "abi_version": 10,
         "abi_probe_attempts": [
           7,
           8,
           6,
-          9
+          9,
+          5,
+          10
         ],
         "internal_ram_bytes": 65536
       },
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc",
         "bytes": 8388608,
-        "sha256": "4619dcb7450e95d813054c64c469c2f4480b6a3bf254f847e7f377816a2f881c",
-        "stored_checksum": "0x1137",
-        "computed_checksum": "0x1137",
+        "sha256": "bcf867e7caa82a1e00cc47bda8ff70af0c38a2b27be32880a3b1e5e40c1d6fbd",
+        "stored_checksum": "0xd075",
+        "computed_checksum": "0xd075",
         "checksum_valid": true,
         "footer_valid": true
       },
-      "errors": []
+      "errors": [],
+      "wall_time_seconds": 18.246
     },
     {
       "ok": true,
@@ -118838,8 +118855,8 @@
         "samples": 7307642,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.052,
-        "peak": 0.186545,
+        "rms_dbfs": -23.062,
+        "peak": 0.18706,
         "silent_batch_share": 0.006266,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -118877,7 +118894,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/assets/swansong-playthrough/route-6-audio.wav",
           "bytes": 768044,
-          "sha256": "27675f47056007bf809a2cd8b2f57f9cb55e326465af10b99c412700913c13c5",
+          "sha256": "ab87eaebb7130837b9c7d86a7cb5bd4429e0479af74deb6b74482e5233d60445",
           "seconds": 4.0
         }
       },
@@ -118894,7 +118911,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              18.471,
+              21.621,
               1.143,
               1.143,
               1.143,
@@ -118904,13 +118921,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 18.471,
-            "dynamic_range": 17.328,
+            "maximum_luma": 21.621,
+            "dynamic_range": 20.478,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.262,
+            "recovery_floor": 4.829,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -120780,26 +120797,29 @@
       },
       "engine": {
         "backend": "ares",
-        "build_id": "ares-449b93716fb162632de2fd43bf2eba2064fa43f2-swan-abi9",
-        "abi_version": 9,
+        "build_id": "ares-752f747f816f725232ba462468d3d7f4ca6142e5-swan-abi10",
+        "abi_version": 10,
         "abi_probe_attempts": [
           7,
           8,
           6,
-          9
+          9,
+          5,
+          10
         ],
         "internal_ram_bytes": 65536
       },
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc",
         "bytes": 8388608,
-        "sha256": "4619dcb7450e95d813054c64c469c2f4480b6a3bf254f847e7f377816a2f881c",
-        "stored_checksum": "0x1137",
-        "computed_checksum": "0x1137",
+        "sha256": "bcf867e7caa82a1e00cc47bda8ff70af0c38a2b27be32880a3b1e5e40c1d6fbd",
+        "stored_checksum": "0xd075",
+        "computed_checksum": "0xd075",
         "checksum_valid": true,
         "footer_valid": true
       },
-      "errors": []
+      "errors": [],
+      "wall_time_seconds": 17.772
     },
     {
       "ok": true,
@@ -138854,8 +138874,8 @@
         "samples": 7294922,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.061,
-        "peak": 0.186545,
+        "rms_dbfs": -23.076,
+        "peak": 0.18706,
         "silent_batch_share": 0.006277,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -138893,7 +138913,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/assets/swansong-playthrough/route-7-audio.wav",
           "bytes": 768044,
-          "sha256": "27675f47056007bf809a2cd8b2f57f9cb55e326465af10b99c412700913c13c5",
+          "sha256": "ab87eaebb7130837b9c7d86a7cb5bd4429e0479af74deb6b74482e5233d60445",
           "seconds": 4.0
         }
       },
@@ -138910,7 +138930,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              18.471,
+              21.621,
               1.143,
               1.143,
               1.143,
@@ -138920,13 +138940,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 18.471,
-            "dynamic_range": 17.328,
+            "maximum_luma": 21.621,
+            "dynamic_range": 20.478,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.262,
+            "recovery_floor": 4.829,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -140796,26 +140816,29 @@
       },
       "engine": {
         "backend": "ares",
-        "build_id": "ares-449b93716fb162632de2fd43bf2eba2064fa43f2-swan-abi9",
-        "abi_version": 9,
+        "build_id": "ares-752f747f816f725232ba462468d3d7f4ca6142e5-swan-abi10",
+        "abi_version": 10,
         "abi_probe_attempts": [
           7,
           8,
           6,
-          9
+          9,
+          5,
+          10
         ],
         "internal_ram_bytes": 65536
       },
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc",
         "bytes": 8388608,
-        "sha256": "4619dcb7450e95d813054c64c469c2f4480b6a3bf254f847e7f377816a2f881c",
-        "stored_checksum": "0x1137",
-        "computed_checksum": "0x1137",
+        "sha256": "bcf867e7caa82a1e00cc47bda8ff70af0c38a2b27be32880a3b1e5e40c1d6fbd",
+        "stored_checksum": "0xd075",
+        "computed_checksum": "0xd075",
         "checksum_valid": true,
         "footer_valid": true
       },
-      "errors": []
+      "errors": [],
+      "wall_time_seconds": 17.765
     },
     {
       "ok": true,
@@ -158953,8 +158976,8 @@
         "samples": 7311458,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.04,
-        "peak": 0.186545,
+        "rms_dbfs": -23.055,
+        "peak": 0.18706,
         "silent_batch_share": 0.006263,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -158992,7 +159015,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/assets/swansong-playthrough/route-8-audio.wav",
           "bytes": 768044,
-          "sha256": "27675f47056007bf809a2cd8b2f57f9cb55e326465af10b99c412700913c13c5",
+          "sha256": "ab87eaebb7130837b9c7d86a7cb5bd4429e0479af74deb6b74482e5233d60445",
           "seconds": 4.0
         }
       },
@@ -159009,7 +159032,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              18.471,
+              21.621,
               1.143,
               1.143,
               1.143,
@@ -159019,13 +159042,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 18.471,
-            "dynamic_range": 17.328,
+            "maximum_luma": 21.621,
+            "dynamic_range": 20.478,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.262,
+            "recovery_floor": 4.829,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -160895,26 +160918,29 @@
       },
       "engine": {
         "backend": "ares",
-        "build_id": "ares-449b93716fb162632de2fd43bf2eba2064fa43f2-swan-abi9",
-        "abi_version": 9,
+        "build_id": "ares-752f747f816f725232ba462468d3d7f4ca6142e5-swan-abi10",
+        "abi_version": 10,
         "abi_probe_attempts": [
           7,
           8,
           6,
-          9
+          9,
+          5,
+          10
         ],
         "internal_ram_bytes": 65536
       },
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc",
         "bytes": 8388608,
-        "sha256": "4619dcb7450e95d813054c64c469c2f4480b6a3bf254f847e7f377816a2f881c",
-        "stored_checksum": "0x1137",
-        "computed_checksum": "0x1137",
+        "sha256": "bcf867e7caa82a1e00cc47bda8ff70af0c38a2b27be32880a3b1e5e40c1d6fbd",
+        "stored_checksum": "0xd075",
+        "computed_checksum": "0xd075",
         "checksum_valid": true,
         "footer_valid": true
       },
-      "errors": []
+      "errors": [],
+      "wall_time_seconds": 17.911
     },
     {
       "ok": true,
@@ -179135,8 +179161,8 @@
         "samples": 7325450,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.08,
-        "peak": 0.186545,
+        "rms_dbfs": -23.089,
+        "peak": 0.18706,
         "silent_batch_share": 0.006251,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -179174,7 +179200,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/assets/swansong-playthrough/route-9-audio.wav",
           "bytes": 768044,
-          "sha256": "27675f47056007bf809a2cd8b2f57f9cb55e326465af10b99c412700913c13c5",
+          "sha256": "ab87eaebb7130837b9c7d86a7cb5bd4429e0479af74deb6b74482e5233d60445",
           "seconds": 4.0
         }
       },
@@ -179191,7 +179217,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              18.471,
+              21.621,
               1.143,
               1.143,
               1.143,
@@ -179201,13 +179227,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 18.471,
-            "dynamic_range": 17.328,
+            "maximum_luma": 21.621,
+            "dynamic_range": 20.478,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.262,
+            "recovery_floor": 4.829,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -181077,26 +181103,29 @@
       },
       "engine": {
         "backend": "ares",
-        "build_id": "ares-449b93716fb162632de2fd43bf2eba2064fa43f2-swan-abi9",
-        "abi_version": 9,
+        "build_id": "ares-752f747f816f725232ba462468d3d7f4ca6142e5-swan-abi10",
+        "abi_version": 10,
         "abi_probe_attempts": [
           7,
           8,
           6,
-          9
+          9,
+          5,
+          10
         ],
         "internal_ram_bytes": 65536
       },
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc",
         "bytes": 8388608,
-        "sha256": "4619dcb7450e95d813054c64c469c2f4480b6a3bf254f847e7f377816a2f881c",
-        "stored_checksum": "0x1137",
-        "computed_checksum": "0x1137",
+        "sha256": "bcf867e7caa82a1e00cc47bda8ff70af0c38a2b27be32880a3b1e5e40c1d6fbd",
+        "stored_checksum": "0xd075",
+        "computed_checksum": "0xd075",
         "checksum_valid": true,
         "footer_valid": true
       },
-      "errors": []
+      "errors": [],
+      "wall_time_seconds": 17.718
     }
   ],
   "route_acceleration": {

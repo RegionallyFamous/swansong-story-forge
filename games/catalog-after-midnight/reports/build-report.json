@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-19T16:38:27.758422+00:00",
+  "generated_at_utc": "2026-07-22T16:57:31.402405+00:00",
   "errors": [],
   "facts": {
     "slug": "catalog-after-midnight",
@@ -86,51 +86,51 @@
       "quarantined": [
         {
           "path": "src/game_data.h",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260719T163822026066Z/src/game_data.h",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260722T165725548265Z/src/game_data.h",
           "kind": "file"
         },
         {
           "path": "src/game_data.c",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260719T163822026066Z/src/game_data.c",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260722T165725548265Z/src/game_data.c",
           "kind": "file"
         },
         {
           "path": "catalog-after-midnight.wsc",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260719T163822026066Z/catalog-after-midnight.wsc",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260722T165725548265Z/catalog-after-midnight.wsc",
           "kind": "file"
         },
         {
           "path": "build/catalog-after-midnight/src/main.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260719T163822026066Z/build/catalog-after-midnight/src/main.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260722T165725548265Z/build/catalog-after-midnight/src/main.o",
           "kind": "file"
         },
         {
           "path": "build/catalog-after-midnight/src/main.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260719T163822026066Z/build/catalog-after-midnight/src/main.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260722T165725548265Z/build/catalog-after-midnight/src/main.d",
           "kind": "file"
         },
         {
           "path": "build/catalog-after-midnight/src/game_data.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260719T163822026066Z/build/catalog-after-midnight/src/game_data.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260722T165725548265Z/build/catalog-after-midnight/src/game_data.o",
           "kind": "file"
         },
         {
           "path": "build/catalog-after-midnight/src/game_data.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260719T163822026066Z/build/catalog-after-midnight/src/game_data.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260722T165725548265Z/build/catalog-after-midnight/src/game_data.d",
           "kind": "file"
         },
         {
           "path": "build/catalog-after-midnight/catalog-after-midnight_stage1.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260719T163822026066Z/build/catalog-after-midnight/catalog-after-midnight_stage1.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260722T165725548265Z/build/catalog-after-midnight/catalog-after-midnight_stage1.elf",
           "kind": "file"
         },
         {
           "path": "build/catalog-after-midnight/catalog-after-midnight.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260719T163822026066Z/build/catalog-after-midnight/catalog-after-midnight.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260722T165725548265Z/build/catalog-after-midnight/catalog-after-midnight.elf",
           "kind": "file"
         }
       ],
-      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260719T163822026066Z"
+      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260722T165725548265Z"
     },
     "runtime_source": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
     "asset_builder": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/build_catalog_after_midnight.py",
@@ -138,27 +138,27 @@
     "rom": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
       "bytes": 8388608,
-      "sha256": "43b4913aa8d8a8d32e3c33f9e3fd2b821ce484ffe6b9afb1d62497d58f1742de"
+      "sha256": "abffbc4c31a419185d58925fffbcd89f284b8876fcc957eee602639ccac9c7c0"
     },
     "smoke_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/emulator-smoke-report.json",
       "bytes": 1200,
-      "sha256": "5db46404ec243aafd092ccb1e706d837a0e448970831cccb61f4771c77dcd1b5"
+      "sha256": "add2e7bcd14d5b4b9035a8e347e8f6219383c12842188dc36ef7a1dd7af076c7"
     },
     "readiness_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/game-readiness-report.json",
       "bytes": 22788,
-      "sha256": "02dbcab588b14eb5f29b66f5e4b8963bcb66228a10d2bb7e9623139b7fc4ce4c"
+      "sha256": "fd037f1ab60753716c9ec950f2109c81646d52fdfebf9ed16f3710aeea993555"
     },
     "graphics_contract_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/graphics-contract-report.json",
       "bytes": 47190,
-      "sha256": "8ef346c6382e1a891ab1916a408160b4109db2340f59a3eaa027ef7e91d70b17"
+      "sha256": "1c2289cfeef934515510bf051456a27ae28144012b7fd765fe7f4d598d5f48f5"
     },
     "audit_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/game-audit-report.json",
       "bytes": 3138,
-      "sha256": "fcf7b80fec63cee39603313737ab1109e72fc08bfaff2fd027598aed1912606b"
+      "sha256": "2f68126804a2f3d62e076387a34245c197530fda47d989e517829ea79facd0c2"
     },
     "commands": [
       {
@@ -255,7 +255,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/catalog-after-midnight/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/catalog-after-midnight/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/catalog-after-midnight/catalog-after-midnight_stage1.elf build/catalog-after-midnight/src/main.o build/catalog-after-midnight/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o catalog-after-midnight.wsc --output-elf build/catalog-after-midnight/catalog-after-midnight.elf build/catalog-after-midnight/catalog-after-midnight_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 19 11:38 catalog-after-midnight.wsc"
+        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/catalog-after-midnight/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/catalog-after-midnight/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/catalog-after-midnight/catalog-after-midnight_stage1.elf build/catalog-after-midnight/src/main.o build/catalog-after-midnight/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o catalog-after-midnight.wsc --output-elf build/catalog-after-midnight/catalog-after-midnight.elf build/catalog-after-midnight/catalog-after-midnight_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 22 11:57 catalog-after-midnight.wsc"
       },
       {
         "name": "smoke",
@@ -268,7 +268,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight",
         "returncode": 0,
-        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x208f\nVisual verification not performed; no emulator screenshot proof was bound"
+        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x031d\nVisual verification not performed; no emulator screenshot proof was bound"
       },
       {
         "name": "audit",

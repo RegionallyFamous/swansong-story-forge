@@ -2,12 +2,12 @@
 
 - Slug: `one-sock-offensive`
 - ROM: `one-sock-offensive.wsc`
-- ROM SHA-256: `ab86aaef8cf7a0cfe82751c3dbbf1786abddbd1fe230dbbde46a2f15094fbbe0`
+- ROM SHA-256: `b4ba4f46d7566392fa86680d2310f620e5969aef45ed14d56dd2534c29f8b777`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0xe556` / `0xe556`
+- Recorded/real checksum: `0xb563` / `0xb563`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (4 routes; app 0.4.3 build 9)
+- SwanSong compiled-route playthrough: pass (4 routes; app 0.7.2 build 15)
 
 ## Content
 

@@ -1,14 +1,14 @@
 # Current WonderSwan VN Releases
 
-- Generated UTC: `2026-07-19T17:22:59.699089+00:00`
-- Status fingerprint: `716c575af1a7649f0d88aa1806c06d142fdcc4a40dacafd85f267043080c90e1`
+- Generated UTC: `2026-07-22T19:37:15.691056+00:00`
+- Status fingerprint: `4aaa8c5879b6632a2c729aa12d094366888b18cfb1c1e8c0f433aeecc1c85d2e`
 - Overall status: `ok`
 - Games: `19`
 
 ## Signal Slice
 
-- Release zip: `releases/signal-before-dawn-slice/20260719T151718Z-650f729eda3b.zip`
-- Zip SHA-256: `924d797fd13f7e6092bb07851cb52e25bd31dfb86751e7f3bbcb8861f7080700`
+- Release zip: `releases/signal-before-dawn-slice/20260722T193122Z-b86580365cb5.zip`
+- Zip SHA-256: `e10b624adb0d910a7af1e490316bd088f13fd2b02a717381516d3179022b2f6e`
 
 ## Games
 
@@ -16,9 +16,9 @@
 
 - Ship status: `ok`
 - ROM: `games/backlight-bazaar/runtime-local/backlight-bazaar.wsc`
-- Release zip: `games/backlight-bazaar/releases/20260719T163820Z-4619dcb7450e.zip`
-- Zip SHA-256: `da7d7d422b867eb01f8d8b1860e25b5199412227152ba791ee87733510f47f02`
-- Mednafen: `wswan(WonderSwan)` checksum `0x1137`
+- Release zip: `games/backlight-bazaar/releases/20260722T165724Z-bcf867e7caa8.zip`
+- Zip SHA-256: `29033dccdeae198e79b572ff9f32ffe894e42741a0a28b0ad5e69623343b1628`
+- Mednafen: `wswan(WonderSwan)` checksum `0xd075`
 - Content: `44` nodes, `37` scenes, `3` backgrounds, `6` character frames, `9` endings
 - Visual proof: `2` source sheets, `2` sprite families, talk/blink face delta `9.244`/`8.616`
 - Contact sheet: `games/backlight-bazaar/assets/contact_sheet.png`
@@ -31,9 +31,9 @@
 
 - Ship status: `ok`
 - ROM: `games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc`
-- Release zip: `games/catalog-after-midnight/releases/20260719T164044Z-43b4913aa8d8.zip`
-- Zip SHA-256: `19ea932df511ea59e7bb2d60591f55cbe813085456142a661fe32ee122c2f82e`
-- Mednafen: `wswan(WonderSwan)` checksum `0x208f`
+- Release zip: `games/catalog-after-midnight/releases/20260722T170021Z-abffbc4c31a4.zip`
+- Zip SHA-256: `d892fdbe3b66a45d0fd7fda5e8f4d2e3c23cdd1958f196bdf9705f38d2c8ec48`
+- Mednafen: `wswan(WonderSwan)` checksum `0x031d`
 - Content: `47` nodes, `40` scenes, `3` backgrounds, `6` character frames, `9` endings
 - Visual proof: `2` source sheets, `2` sprite families, talk/blink face delta `4.265`/`9.627`
 - Contact sheet: `games/catalog-after-midnight/assets/contact_sheet.png`
@@ -46,9 +46,9 @@
 
 - Ship status: `ok`
 - ROM: `games/doms-soup-route/runtime-local/doms-soup-route.wsc`
-- Release zip: `games/doms-soup-route/releases/20260719T164206Z-ed779d39d056.zip`
-- Zip SHA-256: `3a8165209c4dea802bb132a5253105e91baf1010a28dbabf2f74b30760d1dbb5`
-- Mednafen: `wswan(WonderSwan)` checksum `0x6478`
+- Release zip: `games/doms-soup-route/releases/20260722T170154Z-7b1c0ecf0e11.zip`
+- Zip SHA-256: `92166653e133918f2aaf22806f50dcbecb1d0edc85137275612ad68cb59782b8`
+- Mednafen: `wswan(WonderSwan)` checksum `0x3afc`
 - Content: `37` nodes, `33` scenes, `4` backgrounds, `3` character frames, `2` endings
 - Visual proof: `6` source sheets, `1` sprite families, talk/blink face delta `2.005`/`0.0`
 - Contact sheet: `games/doms-soup-route/assets/contact_sheet.png`
@@ -61,9 +61,9 @@
 
 - Ship status: `ok`
 - ROM: `games/eleven-bento-emergency/runtime-local/eleven-bento-emergency.wsc`
-- Release zip: `games/eleven-bento-emergency/releases/20260719T164332Z-29781248adf9.zip`
-- Zip SHA-256: `1e05a194e04a10b81d6a7f846f30450836f64e8564da3734c7cc1aecd96f009b`
-- Mednafen: `wswan(WonderSwan)` checksum `0x458a`
+- Release zip: `games/eleven-bento-emergency/releases/20260722T170349Z-590cb8833d7e.zip`
+- Zip SHA-256: `9a19b357c72aa39e5bbcae62a5b7ec83a164f9b1806f9855f199587747564a8b`
+- Mednafen: `wswan(WonderSwan)` checksum `0x5aab`
 - Content: `37` nodes, `33` scenes, `4` backgrounds, `3` character frames, `2` endings
 - Visual proof: `6` source sheets, `1` sprite families, talk/blink face delta `1.568`/`3.507`
 - Contact sheet: `games/eleven-bento-emergency/assets/contact_sheet.png`
@@ -76,9 +76,9 @@
 
 - Ship status: `ok`
 - ROM: `games/four-part-errand-run/runtime-local/four-part-errand-run.wsc`
-- Release zip: `games/four-part-errand-run/releases/20260719T164454Z-3ca8c530c19a.zip`
-- Zip SHA-256: `39ed1aadf868c49e1b041a17c4cec7a3347e2608366c2821222ddc192d34b3c8`
-- Mednafen: `wswan(WonderSwan)` checksum `0x7405`
+- Release zip: `games/four-part-errand-run/releases/20260722T170527Z-18be13ed1c8d.zip`
+- Zip SHA-256: `ff06c9ca9642d8bba0267d2648978e840a39ad0b3fc8a3df54bc2df9d986828e`
+- Mednafen: `wswan(WonderSwan)` checksum `0x5952`
 - Content: `37` nodes, `33` scenes, `4` backgrounds, `3` character frames, `2` endings
 - Visual proof: `6` source sheets, `1` sprite families, talk/blink face delta `2.585`/`0.0`
 - Contact sheet: `games/four-part-errand-run/assets/contact_sheet.png`
@@ -91,9 +91,9 @@
 
 - Ship status: `ok`
 - ROM: `games/gm-name-tag-crisis/runtime-local/gm-name-tag-crisis.wsc`
-- Release zip: `games/gm-name-tag-crisis/releases/20260719T164610Z-1d407758c2a8.zip`
-- Zip SHA-256: `78ed0c45978d364f3a5f81f3e313256950c81a14e7a2d200fb42027f40d36bf5`
-- Mednafen: `wswan(WonderSwan)` checksum `0x8870`
+- Release zip: `games/gm-name-tag-crisis/releases/20260722T170700Z-ec34f092defc.zip`
+- Zip SHA-256: `9601410b6b0f19297f869d39bfdb8a9adcaffe06e358e3337b740dfd4787522b`
+- Mednafen: `wswan(WonderSwan)` checksum `0xb46d`
 - Content: `37` nodes, `33` scenes, `4` backgrounds, `3` character frames, `2` endings
 - Visual proof: `6` source sheets, `1` sprite families, talk/blink face delta `2.08`/`3.039`
 - Contact sheet: `games/gm-name-tag-crisis/assets/contact_sheet.png`
@@ -106,9 +106,9 @@
 
 - Ship status: `ok`
 - ROM: `games/gouf-strings-attached/runtime-local/gouf-strings-attached.wsc`
-- Release zip: `games/gouf-strings-attached/releases/20260719T164723Z-1e9e4c28ff9e.zip`
-- Zip SHA-256: `301f18cd0d7f7328fb717d31a1bd2ad4440862ba96abadfdd3e68463bce82539`
-- Mednafen: `wswan(WonderSwan)` checksum `0x9b76`
+- Release zip: `games/gouf-strings-attached/releases/20260722T170834Z-16ad18e09154.zip`
+- Zip SHA-256: `f2b6681597cd10c577717a72df749922a93f720f9d50b34b008a8df7a58dad2a`
+- Mednafen: `wswan(WonderSwan)` checksum `0x98d0`
 - Content: `37` nodes, `33` scenes, `4` backgrounds, `3` character frames, `2` endings
 - Visual proof: `6` source sheets, `1` sprite families, talk/blink face delta `1.757`/`0.89`
 - Contact sheet: `games/gouf-strings-attached/assets/contact_sheet.png`
@@ -121,24 +121,24 @@
 
 - Ship status: `ok`
 - ROM: `games/guntank-takes-the-stairs/runtime-local/guntank-takes-the-stairs.wsc`
-- Release zip: `games/guntank-takes-the-stairs/releases/20260719T164835Z-890ceb3d1492.zip`
-- Zip SHA-256: `f840c35fa41d8a280b128a5d496b60f6793a67f31d48f74fb33a3dd490923136`
-- Mednafen: `wswan(WonderSwan)` checksum `0xcb19`
+- Release zip: `games/guntank-takes-the-stairs/releases/20260722T171008Z-117bb52a8174.zip`
+- Zip SHA-256: `2c3b25933e980e1474478a42949f722d6102413f1cab400b47c3e77763531a4f`
+- Mednafen: `wswan(WonderSwan)` checksum `0xa094`
 - Content: `37` nodes, `33` scenes, `4` backgrounds, `3` character frames, `2` endings
 - Visual proof: `6` source sheets, `1` sprite families, talk/blink face delta `1.938`/`2.022`
 - Contact sheet: `games/guntank-takes-the-stairs/assets/contact_sheet.png`
 - Scene preview sheet: `games/guntank-takes-the-stairs/assets/scene_preview_sheet.png`
 - Storyboard sheet: `games/guntank-takes-the-stairs/assets/storyboard_sheet.png`
-- Release verifier visual evidence: contact `yes`, scene `yes`, storyboard `yes`, sources `8`, summary `yes`
-- Live asset drift check: `19` checked, `0` missing, `0` mismatches, `0` unmapped, `0` extra
+- Release verifier visual evidence: contact `yes`, scene `yes`, storyboard `yes`, sources `9`, summary `yes`
+- Live asset drift check: `20` checked, `0` missing, `0` mismatches, `0` unmapped, `0` extra
 
 ### last-blue-spine
 
 - Ship status: `ok`
 - ROM: `games/last-blue-spine/runtime-local/last-blue-spine.wsc`
-- Release zip: `games/last-blue-spine/releases/20260719T165054Z-22bd0d459a75.zip`
-- Zip SHA-256: `2744acefba8a9298850fa92c37ce52a1c0baa9d7c481815a53bfc26682294db6`
-- Mednafen: `wswan(WonderSwan)` checksum `0xdcc5`
+- Release zip: `games/last-blue-spine/releases/20260722T171309Z-026e2c2891ee.zip`
+- Zip SHA-256: `196d6712a61669d13bdbd0e4f8d8ea0a4332ea14ca03ddb814c940f071f28a10`
+- Mednafen: `wswan(WonderSwan)` checksum `0xc967`
 - Content: `35` nodes, `31` scenes, `3` backgrounds, `6` character frames, `3` endings
 - Visual proof: `2` source sheets, `2` sprite families, talk/blink face delta `4.336`/`3.77`
 - Contact sheet: `games/last-blue-spine/assets/contact_sheet.png`
@@ -151,9 +151,9 @@
 
 - Ship status: `ok`
 - ROM: `games/mono-cart-morning/runtime-local/mono-cart-morning.wsc`
-- Release zip: `games/mono-cart-morning/releases/20260719T165932Z-5394a66feb05.zip`
-- Zip SHA-256: `9a1aa9510e77d4f5635172d791e90e838be585d974e028b582ce23d3561a1194`
-- Mednafen: `wswan(WonderSwan)` checksum `0x0926`
+- Release zip: `games/mono-cart-morning/releases/20260722T180403Z-7f01943ced46.zip`
+- Zip SHA-256: `c1bd8f6a8e0be3d7d6ca842fcfdb18cca570a8582ef090314f7eb232349eddc7`
+- Mednafen: `wswan(WonderSwan)` checksum `0x0117`
 - Content: `63` nodes, `57` scenes, `3` backgrounds, `6` character frames, `3` endings
 - Visual proof: `2` source sheets, `2` sprite families, talk/blink face delta `4.468`/`9.948`
 - Contact sheet: `games/mono-cart-morning/assets/contact_sheet.png`
@@ -166,9 +166,9 @@
 
 - Ship status: `ok`
 - ROM: `games/one-sock-offensive/runtime-local/one-sock-offensive.wsc`
-- Release zip: `games/one-sock-offensive/releases/20260719T170041Z-ab86aaef8cf7.zip`
-- Zip SHA-256: `a65f679dea7a50c8deeeca38e4737d65e9fd5fb651bf5367e174d4ddb6b92d7c`
-- Mednafen: `wswan(WonderSwan)` checksum `0xe556`
+- Release zip: `games/one-sock-offensive/releases/20260722T172318Z-b4ba4f46d756.zip`
+- Zip SHA-256: `f2499e86af328acd0f17ff9325ec340ee87bb17cc0115c7830956f25769e773e`
+- Mednafen: `wswan(WonderSwan)` checksum `0xb563`
 - Content: `44` nodes, `40` scenes, `4` backgrounds, `3` character frames, `2` endings
 - Visual proof: `6` source sheets, `1` sprite families, talk/blink face delta `1.703`/`2.297`
 - Contact sheet: `games/one-sock-offensive/assets/contact_sheet.png`
@@ -181,9 +181,9 @@
 
 - Ship status: `ok`
 - ROM: `games/operation-potluck/runtime-local/operation-potluck.wsc`
-- Release zip: `games/operation-potluck/releases/20260719T170152Z-500408b35231.zip`
-- Zip SHA-256: `02d51c7a721740347ad4c96f6e94b87325f2cd42f799f5a5789ce60121e97378`
-- Mednafen: `wswan(WonderSwan)` checksum `0xe313`
+- Release zip: `games/operation-potluck/releases/20260722T172445Z-ba5155e507b4.zip`
+- Zip SHA-256: `9d21d43bf3dbc94ca702b8b3080bd7ea32bd438d80fb2677e9f28a9c903b5a53`
+- Mednafen: `wswan(WonderSwan)` checksum `0xdbac`
 - Content: `44` nodes, `40` scenes, `5` backgrounds, `3` character frames, `2` endings
 - Visual proof: `7` source sheets, `1` sprite families, talk/blink face delta `2.623`/`4.456`
 - Contact sheet: `games/operation-potluck/assets/contact_sheet.png`
@@ -196,9 +196,9 @@
 
 - Ship status: `ok`
 - ROM: `games/pocket-harbor/runtime-local/pocket-harbor.wsc`
-- Release zip: `games/pocket-harbor/releases/20260719T170946Z-7fd94ccc1c19.zip`
-- Zip SHA-256: `a332156004014b3e05c2febf05555ad216e0167be6d45ec2202fb4117903a07e`
-- Mednafen: `wswan(WonderSwan)` checksum `0x2e05`
+- Release zip: `games/pocket-harbor/releases/20260722T181348Z-f931bbe9f37b.zip`
+- Zip SHA-256: `d0c250fd40703b21dcb9547927e469069b9f9323bb7056926dc7a0e2cc7cc62b`
+- Mednafen: `wswan(WonderSwan)` checksum `0x1f7b`
 - Content: `63` nodes, `57` scenes, `3` backgrounds, `6` character frames, `3` endings
 - Visual proof: `2` source sheets, `2` sprite families, talk/blink face delta `13.138`/`8.584`
 - Contact sheet: `games/pocket-harbor/assets/contact_sheet.png`
@@ -211,9 +211,9 @@
 
 - Ship status: `ok`
 - ROM: `games/soft-click-sunday/runtime-local/soft-click-sunday.wsc`
-- Release zip: `games/soft-click-sunday/releases/20260719T171441Z-23ee6a099720.zip`
-- Zip SHA-256: `5cc0a2e0cb9ead0e72ee050203606c81c0d7f045bbdae92471e5576c402e6726`
-- Mednafen: `wswan(WonderSwan)` checksum `0xecf6`
+- Release zip: `games/soft-click-sunday/releases/20260722T173939Z-3e0b6e4370a2.zip`
+- Zip SHA-256: `28b6abd202a7717323fd54f122f8a89a9b1ddeaf20990fea9683c91bcd413147`
+- Mednafen: `wswan(WonderSwan)` checksum `0x28d9`
 - Content: `74` nodes, `68` scenes, `3` backgrounds, `6` character frames, `4` endings
 - Visual proof: `2` source sheets, `2` sprite families, talk/blink face delta `9.215`/`9.715`
 - Contact sheet: `games/soft-click-sunday/assets/contact_sheet.png`
@@ -226,9 +226,9 @@
 
 - Ship status: `ok`
 - ROM: `games/swan-case-club/runtime-local/swan-case-club.wsc`
-- Release zip: `games/swan-case-club/releases/20260719T171709Z-0e95b5d875d8.zip`
-- Zip SHA-256: `86554f88cfc82f46e7be9f4eecfef44d2f5cfdba3b9ec9d6b0d31871ad93f680`
-- Mednafen: `wswan(WonderSwan)` checksum `0xece0`
+- Release zip: `games/swan-case-club/releases/20260722T174253Z-471caba3cc81.zip`
+- Zip SHA-256: `1df281d17ebe629f47856e6ca9a53e8ed8fe0e9679c71983c046d76f2633c016`
+- Mednafen: `wswan(WonderSwan)` checksum `0xd052`
 - Content: `52` nodes, `48` scenes, `3` backgrounds, `6` character frames, `3` endings
 - Visual proof: `2` source sheets, `2` sprite families, talk/blink face delta `9.244`/`8.616`
 - Contact sheet: `games/swan-case-club/assets/contact_sheet.png`
@@ -241,9 +241,9 @@
 
 - Ship status: `ok`
 - ROM: `games/swanlight-ledger/runtime-local/swanlight-ledger.wsc`
-- Release zip: `games/swanlight-ledger/releases/20260719T171932Z-97a99e3aa183.zip`
-- Zip SHA-256: `5fe9c3f25da9302dfd7dc776e21061ee56f715625b190f9d65260defe4d23ad9`
-- Mednafen: `wswan(WonderSwan)` checksum `0x3d49`
+- Release zip: `games/swanlight-ledger/releases/20260722T174555Z-a3d8d1f9f0b7.zip`
+- Zip SHA-256: `8f1dfaa81e320c038c090434c9e4c5050550e3b20707805e4c1ca8d1e6e736a4`
+- Mednafen: `wswan(WonderSwan)` checksum `0xe8cd`
 - Content: `46` nodes, `42` scenes, `13` backgrounds, `12` character frames, `3` endings
 - Visual proof: `27` source sheets, `4` sprite families, talk/blink face delta `1.978`/`5.945`
 - Contact sheet: `games/swanlight-ledger/assets/contact_sheet.png`
@@ -256,9 +256,9 @@
 
 - Ship status: `ok`
 - ROM: `games/three-coats-of-white/runtime-local/three-coats-of-white.wsc`
-- Release zip: `games/three-coats-of-white/releases/20260719T172040Z-7d54a8c1c7f4.zip`
-- Zip SHA-256: `9a9e92102b51f1b00c2a0445b7417e27e8104a7671652a2147389260e4d268cd`
-- Mednafen: `wswan(WonderSwan)` checksum `0x2d01`
+- Release zip: `games/three-coats-of-white/releases/20260722T174726Z-62665ee9f5e4.zip`
+- Zip SHA-256: `42b1aa59b60bbe6ad6bb33aa6a097de5931a5ad7be5fd71c7789639d377d2c84`
+- Mednafen: `wswan(WonderSwan)` checksum `0x0964`
 - Content: `44` nodes, `40` scenes, `4` backgrounds, `3` character frames, `2` endings
 - Visual proof: `6` source sheets, `1` sprite families, talk/blink face delta `2.003`/`1.277`
 - Contact sheet: `games/three-coats-of-white/assets/contact_sheet.png`
@@ -271,9 +271,9 @@
 
 - Ship status: `ok`
 - ROM: `games/virtue-at-the-coat-check/runtime-local/virtue-at-the-coat-check.wsc`
-- Release zip: `games/virtue-at-the-coat-check/releases/20260719T172148Z-258695a53fc7.zip`
-- Zip SHA-256: `b3447b4b6841e25b6aea0f92917560ac12a057d4fa5c6670554b08c213b5dbf9`
-- Mednafen: `wswan(WonderSwan)` checksum `0x0a03`
+- Release zip: `games/virtue-at-the-coat-check/releases/20260722T174858Z-dca321470d4c.zip`
+- Zip SHA-256: `d4be3f1c3a046a9c4d0d89bb989a5cf2ca52a9dd9df782a94d379e693cafca89`
+- Mednafen: `wswan(WonderSwan)` checksum `0xfeb2`
 - Content: `44` nodes, `40` scenes, `4` backgrounds, `3` character frames, `2` endings
 - Visual proof: `6` source sheets, `1` sprite families, talk/blink face delta `1.757`/`0.348`
 - Contact sheet: `games/virtue-at-the-coat-check/assets/contact_sheet.png`
@@ -286,9 +286,9 @@
 
 - Ship status: `ok`
 - ROM: `games/zgok-wraps-a-present/runtime-local/zgok-wraps-a-present.wsc`
-- Release zip: `games/zgok-wraps-a-present/releases/20260719T172256Z-ff8166372cb6.zip`
-- Zip SHA-256: `6e47a714cb821f27b8a4a082c80a60a7809699c3277012229c978fade8a409f4`
-- Mednafen: `wswan(WonderSwan)` checksum `0xec62`
+- Release zip: `games/zgok-wraps-a-present/releases/20260722T175026Z-7ea67ed23e3c.zip`
+- Zip SHA-256: `7d612f2c1f04cd8c6f1d9fe51e15d4671cfbfb806d416021e90429a73bcdecb3`
+- Mednafen: `wswan(WonderSwan)` checksum `0x059e`
 - Content: `44` nodes, `40` scenes, `4` backgrounds, `3` character frames, `2` endings
 - Visual proof: `6` source sheets, `1` sprite families, talk/blink face delta `1.824`/`3.034`
 - Contact sheet: `games/zgok-wraps-a-present/assets/contact_sheet.png`
