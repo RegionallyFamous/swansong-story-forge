@@ -59,7 +59,10 @@ major story rewrite.
   `skin_points` sample for each eye; never guess skin from the whole face.
   Preserve glasses, eyebrows, hair, face geometry, palette, alpha, and
   silhouette byte-for-byte outside those apertures. Derive mechanical
-  blinks from per-character authored camera/sensor masks. Derive mechanical
+  blinks from per-character authored camera/sensor masks, sensor/socket samples,
+  and a 3-8 pixel one-pixel-high shutter segment in a distinct existing palette
+  color. Reject any frame where the sensor merely disappears into the socket.
+  Derive mechanical
   talk frames with `derive_mechanical_talk` from the same locked neutral:
   recolor only connected sensor pixels inside tight authored masks toward an
   existing sampled pulse color. Never invert or repaint a generic face/visor
@@ -205,10 +208,11 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
 
 ## Audio Quality Gates
 
-- The proven legacy backend is a 32-step, 16th-note grid with up to four
-  wavetable channels per track. Use `square`, `triangle`, `sawtooth`, or
-  `sine`; the current runtime maps editor `noise` to square rather than true
-  hardware noise.
+- The proven legacy backend is a 16th-note grid with an explicit
+  `lengthSteps` of 1–192 and up to four wavetable channels per track. Use
+  `square`, `triangle`, `sawtooth`, or `sine`; the current runtime maps editor
+  `noise` to square rather than true hardware noise. Prefer 96–192 steps for a
+  reading bed so a cue can develop before it repeats.
 - Verify the runtime uses the WonderSwan's default ~75.472 Hz frame timing,
   not a 60 Hz assumption. The Story Forge patch under
   `runtime-patches/visual-novel-creator-story-forge-runtime.patch` fixes tracker and
@@ -218,10 +222,15 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
   home/aftermath, and materially different endings are useful cue boundaries.
 - Keep a shared melodic or harmonic motif across cues. Variation sounds like a
   score; unrelated loops sound like an asset pack.
+- When scene PCM is present, reserve tracker channel 2 unless the project has a
+  tested arbitration plan. Give long cues internal A/B contrast and treat
+  silence as deliberate punctuation, not a universal replacement for music.
 - Run `scripts/render_wscvn_music_preview.py` and listen through two loops of
   every cue. Reject silence, clipped mixes, ugly loop seams, accidental minor
   seconds, and high square-wave parts that fight the dialogue.
-- Compile and confirm `NUM_TRACKS` plus scene `musicTrack` wiring. Then record
+- Compile and confirm `NUM_TRACKS`, cue lengths, reserved-channel policy, and
+  scene `musicTrack` wiring. Run the project-declared long continuous-music
+  soak and reject accidental silent windows. Then record
   at least one cue from the real ROM with Mednafen `-soundrecord` and validate
   it with `scripts/check_wscvn_audio_proof.py`.
 - Require the emulator proof's measured loop period to match the editable BPM;
@@ -270,7 +279,9 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
   locked-master conversion instead of quantizing expression cells separately.
   Human builders must call `derive_human_blink`; mechanical builders must call
   `derive_mechanical_blink` with tight, character-specific sensor regions,
-  sensor seed points, and socket-color points from the game source of truth.
+  sensor seed points, socket-color points, shutter-color points, and explicit
+  shutter segments from the game source of truth. The closed frame must retain
+  a visible 3-8 pixel shutter slit; a fully dark sensor is power-off, not blink.
   Mechanical builders must also call `derive_mechanical_talk` with authored
   sensor regions, seed points, and existing-palette pulse-color points; the
   talk frame may change only those connected sensor components and must never
@@ -385,8 +396,9 @@ story-cue strategy, WAV audition path, and real-emulator audio proof workflow.
   captures. Never make story behavior depend on the mailbox.
 - Record per-transition raster luminance evidence in the SwanSong report and
   fail short hard cuts, insufficient distinct fade levels, or a bright scene
-  swap spike. Keep the eye-closed dwell short (four presented frames in the
-  current 75 Hz runtime) so a blink reads as motion rather than a face swap.
+  swap spike. Hold the eye-closed frame for eight presented frames (about
+  106 ms in the current 75 Hz runtime) and leave about 210 frames between
+  blinks. Shorter four-frame closures read as sprite glitches at native size.
 - Render every scene once at native `224x144` in an all-scene review sheet.
   Labels belong outside the frame; bind every cell to the current project and
   storyboard hashes and reject blank or duplicate renders.

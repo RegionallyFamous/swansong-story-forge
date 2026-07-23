@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-22T17:23:20.119205+00:00",
+  "generated_at_utc": "2026-07-23T14:57:58.157309+00:00",
   "readiness_scope": "Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.",
   "errors": [],
   "warnings": [],
@@ -54,8 +54,8 @@
     },
     "project_file": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/projects/operation-potluck.wscvn.json",
-      "bytes": 165823,
-      "sha256": "0feb25428b8494bbce65efb8157c054b7c907ae749ef608007083d717c84c7d8"
+      "bytes": 165835,
+      "sha256": "183bd3832346d19820c2c3e51dd4ada09af3d036015015578f0662ab66806fe8"
     },
     "project_counts": {
       "name": "Operation Potluck",
@@ -291,7 +291,7 @@
       {
         "id": "char_rx78_blink",
         "orig_name": "rx78_blink.png",
-        "embedded_sha256": "609162e88a8f268582191c911b1d89ce7faf8396950f0234d068ff3c4922da50",
+        "embedded_sha256": "90c88b61ebb8c9bb886aa4b989903cbac7738631945deda13093b1b127d426f7",
         "size": [
           96,
           128
@@ -302,7 +302,7 @@
         "rgb444_snapped": true,
         "alpha_coverage": 0.4603,
         "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/assets/characters/rx78_blink.png",
-        "local_sha256": "609162e88a8f268582191c911b1d89ce7faf8396950f0234d068ff3c4922da50"
+        "local_sha256": "90c88b61ebb8c9bb886aa4b989903cbac7738631945deda13093b1b127d426f7"
       }
     ],
     "sfx": [],
@@ -375,7 +375,7 @@
           "talk": "char_rx78_talk",
           "blink": "char_rx78_blink",
           "talk_face_delta": 2.623,
-          "blink_face_delta": 4.456,
+          "blink_face_delta": 3.806,
           "talk_alpha_delta": 0.0,
           "blink_alpha_delta": 0.0,
           "talk_animation_change": {
@@ -404,7 +404,7 @@
               96,
               128
             ],
-            "changed_pixels": 49,
+            "changed_pixels": 43,
             "changed_bbox": [
               38,
               34,
@@ -413,9 +413,9 @@
             ],
             "changed_bbox_area": 120,
             "changed_region_share": 0.009766,
-            "global_changed_share": 0.003988,
-            "face_changed_pixels": 49,
-            "face_changed_share": 0.023201,
+            "global_changed_share": 0.003499,
+            "face_changed_pixels": 43,
+            "face_changed_share": 0.02036,
             "outside_face_pixels": 10176,
             "outside_face_changed_pixels": 0,
             "outside_face_changed_share": 0.0
@@ -527,8 +527,8 @@
     "contact_sheet": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/assets/contact_sheet.png",
       "exists": true,
-      "bytes": 54353,
-      "sha256": "3d289a2d0ed1a90a2f29102595fe82555bfd5bdf657b802fd5659373f1a7594d",
+      "bytes": 54374,
+      "sha256": "9da7388425551713f75e35017334344b04ff7acdfaa67fcab0c23c10e9fe5a7c",
       "size": [
         478,
         682
@@ -566,7 +566,7 @@
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/reports/review-sheets-report.json",
         "exists": true,
         "bytes": 23451,
-        "sha256": "e2263da79acce420dd367ec30995aa61c147127e911ace3e4e4c2efafb3e764b",
+        "sha256": "7440233915a59fb40bc7858d4a04077c6301cbe82e8b67387ddec4627916501f",
         "ok": true,
         "review_sheet_schema_version": 2,
         "font": {
@@ -578,8 +578,8 @@
         "project_file": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/projects/operation-potluck.wscvn.json",
           "exists": true,
-          "bytes": 165823,
-          "sha256": "0feb25428b8494bbce65efb8157c054b7c907ae749ef608007083d717c84c7d8"
+          "bytes": 165835,
+          "sha256": "183bd3832346d19820c2c3e51dd4ada09af3d036015015578f0662ab66806fe8"
         },
         "nodes_rendered": 43,
         "preview_node_ids": [

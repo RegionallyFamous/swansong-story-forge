@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-22T17:00:23.711176+00:00",
+  "generated_at_utc": "2026-07-23T14:30:47.418244+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
@@ -135,7 +135,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.7172,
         "darkest_visible_luma": 0.0,
-        "visible_luma_stddev": 28.1,
+        "visible_luma_stddev": 28.13,
         "face_detail": {
           "box": [
             28,
@@ -153,7 +153,7 @@
           "largest_component_share": 1.0,
           "tiny_component_count": 0
         },
-        "sha256": "56db18aff1fecd6a147e81d8fa55ce3558cf3907bf07c6a17a094658911eaa60"
+        "sha256": "720acfa6a4c743fd93381130f49611c02ff73128caa7470d521734962a70046f"
       },
       "characters/dom_neutral.png": {
         "kind": "character",
@@ -331,7 +331,7 @@
             "alpha_center_drift": 0.0,
             "alpha_scale_drift": 0.0,
             "delta_from_neutral": {
-              "changed_pixels": 43,
+              "changed_pixels": 38,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
                 46,
@@ -342,7 +342,7 @@
               "changed_bbox_area": 56
             },
             "face_delta_from_neutral": {
-              "changed_pixels": 43,
+              "changed_pixels": 38,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
                 22,
@@ -364,7 +364,7 @@
       "covered_outputs": {
         "characters/dom_blink.png": {
           "approval": "games/doms-soup-route/assets/auditions/doms-soup-route-runtime_approval.json",
-          "sha256": "56db18aff1fecd6a147e81d8fa55ce3558cf3907bf07c6a17a094658911eaa60"
+          "sha256": "720acfa6a4c743fd93381130f49611c02ff73128caa7470d521734962a70046f"
         },
         "characters/dom_neutral.png": {
           "approval": "games/doms-soup-route/assets/auditions/doms-soup-route-runtime_approval.json",

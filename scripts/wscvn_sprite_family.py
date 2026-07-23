@@ -172,13 +172,18 @@ def derive_mechanical_blink(
     eye_regions: Iterable[Box],
     sensor_points: Iterable[tuple[int, int]],
     socket_points: Iterable[tuple[int, int]],
+    shutter_points: Iterable[tuple[int, int]],
+    shutter_segments: Iterable[tuple[int, int, int, int]],
     sensor_tolerance: int = 76,
 ) -> Image.Image:
-    """Close only authored camera/sensor apertures on a mechanical sprite.
+    """Close authored camera/sensor apertures with a readable shutter slit.
 
-    Each region must tightly bound an actual eye, mono-eye, or visor. Brighter
-    sensor pixels are folded into the darkest existing socket color; helmet and
-    face pixels outside the explicit mask are byte-identical to the master.
+    Each region must tightly bound an actual eye, mono-eye, or visor. The open
+    sensor component is first folded into an existing socket color, then a
+    short one-pixel shutter line is drawn in another existing palette color.
+    This reads as mechanical closure at native size instead of making the eye
+    disappear like a power-off effect. Helmet and face pixels outside the
+    explicit mask remain byte-identical to the master.
     """
 
     return _derive_mechanical_component_frame(
@@ -186,6 +191,8 @@ def derive_mechanical_blink(
         regions=eye_regions,
         sensor_points=sensor_points,
         target_points=socket_points,
+        shutter_points=shutter_points,
+        shutter_segments=shutter_segments,
         sensor_tolerance=sensor_tolerance,
         action="blink",
         target_name="socket",
@@ -214,6 +221,8 @@ def derive_mechanical_talk(
         regions=sensor_regions,
         sensor_points=sensor_points,
         target_points=pulse_points,
+        shutter_points=None,
+        shutter_segments=None,
         sensor_tolerance=sensor_tolerance,
         action="talk",
         target_name="pulse",
@@ -226,6 +235,8 @@ def _derive_mechanical_component_frame(
     regions: Iterable[Box],
     sensor_points: Iterable[tuple[int, int]],
     target_points: Iterable[tuple[int, int]],
+    shutter_points: Iterable[tuple[int, int]] | None,
+    shutter_segments: Iterable[tuple[int, int, int, int]] | None,
     sensor_tolerance: int,
     action: str,
     target_name: str,
@@ -240,14 +251,23 @@ def _derive_mechanical_component_frame(
     authored_regions = list(regions)
     sensors = list(sensor_points)
     targets = list(target_points)
+    shutters = list(shutter_points) if shutter_points is not None else []
+    segments = list(shutter_segments) if shutter_segments is not None else []
     if not authored_regions or len(authored_regions) != len(sensors) or len(authored_regions) != len(targets):
         raise ValueError(
             f"Mechanical {action} requires one sensor and {target_name} point per authored region"
         )
+    if bool(shutters) != bool(segments) or (shutters and len(authored_regions) != len(shutters)) or (
+        segments and len(authored_regions) != len(segments)
+    ):
+        raise ValueError(
+            f"Mechanical {action} requires one shutter point and segment per authored region"
+        )
 
-    changed: set[tuple[int, int]] = set()
     maximum_distance = sensor_tolerance * sensor_tolerance
-    for raw_box, sensor_point, target_point in zip(authored_regions, sensors, targets, strict=True):
+    for index, (raw_box, sensor_point, target_point) in enumerate(
+        zip(authored_regions, sensors, targets, strict=True)
+    ):
         left, top, right, bottom = _clamp_box(raw_box, source.size)
         if right <= left or bottom <= top:
             raise ValueError(f"Mechanical {action} sensor region is empty: {raw_box}")
@@ -279,12 +299,48 @@ def _derive_mechanical_component_frame(
         if not component:
             raise ValueError(f"Mechanical {action} sensor component is empty at {sensor_point}")
         for x, y in component:
-            if source_pixels[x, y][:3] != target_rgb:
-                changed.add((x, y))
             out_pixels[x, y] = (*target_rgb, source_pixels[x, y][3])
 
+        if shutters:
+            shutter_x, shutter_y = shutters[index]
+            if not (0 <= shutter_x < source.width and 0 <= shutter_y < source.height):
+                raise ValueError(
+                    f"Mechanical {action} shutter point is outside the sprite: {shutters[index]}"
+                )
+            shutter = source_pixels[shutter_x, shutter_y]
+            if not shutter[3]:
+                raise ValueError(f"Mechanical {action} shutter point must be opaque")
+            shutter_rgb = shutter[:3]
+            if shutter_rgb == target_rgb or _luma(shutter_rgb) <= _luma(target_rgb) + 8:
+                raise ValueError(
+                    f"Mechanical {action} shutter must remain visibly distinct from the socket"
+                )
+
+            x1, y1, x2, y2 = segments[index]
+            if y1 != y2 or x2 < x1:
+                raise ValueError(
+                    f"Mechanical {action} shutter segment must be a left-to-right one-pixel line"
+                )
+            if not (left <= x1 <= x2 < right and top <= y1 < bottom):
+                raise ValueError(
+                    f"Mechanical {action} shutter segment {segments[index]} is outside {raw_box}"
+                )
+            if x2 - x1 + 1 < 3 or x2 - x1 + 1 > 8:
+                raise ValueError(
+                    f"Mechanical {action} shutter segment must be 3-8 pixels long"
+                )
+            for x in range(x1, x2 + 1):
+                if source_pixels[x, y1][3]:
+                    out_pixels[x, y1] = (*shutter_rgb, source_pixels[x, y1][3])
+
+    changed = {
+        (x, y)
+        for y in range(source.height)
+        for x in range(source.width)
+        if source_pixels[x, y] != out_pixels[x, y]
+    }
     if not changed:
-        raise ValueError(f"Mechanical {action} pulse does not change any sensor pixels")
+        raise ValueError(f"Mechanical {action} does not change any sensor pixels")
     if len(changed) > 240:
         raise ValueError(f"Mechanical {action} changes too many sensor pixels: {len(changed)} > 240")
     return out

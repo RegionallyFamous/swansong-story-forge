@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/releases/20260722T170834Z-16ad18e09154.zip",
-      "bytes": 14165792,
-      "sha256": "f2b6681597cd10c577717a72df749922a93f720f9d50b34b008a8df7a58dad2a"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/releases/20260723T143904Z-2ccf3c810537.zip",
+      "bytes": 14166074,
+      "sha256": "07aad77e9f1b27e8c7585e57150f5e4a7ef4178f736be7dc51de1da48bc78123"
     },
     "entries": 45,
     "members": 45,
@@ -30,8 +30,8 @@
       "asset_builder": {
         "member": "source/build_gouf_strings_attached.py",
         "exists": true,
-        "bytes": 22783,
-        "sha256": "413680629946312a7eddd6d30405a515a2dca5558a4de6d4ec3d2ad022922a57"
+        "bytes": 23181,
+        "sha256": "8ac9a961f7a8bf3090f9d184bf59e7de6b203b654e0dc2962b1fb8e84c328d67"
       },
       "qa_report": {
         "member": "reports/gouf-strings-attached-qa-report.json",
@@ -47,18 +47,18 @@
         {
           "member": "runtime/src/main.c",
           "exists": true,
-          "bytes": 105459,
-          "sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b",
-          "manifest_bytes": 105459,
-          "manifest_sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b"
+          "bytes": 105606,
+          "sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a",
+          "manifest_bytes": 105606,
+          "manifest_sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a"
         },
         {
           "member": "runtime/src/game_types.h",
           "exists": true,
-          "bytes": 6635,
-          "sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b",
-          "manifest_bytes": 6635,
-          "manifest_sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b"
+          "bytes": 6650,
+          "sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec",
+          "manifest_bytes": 6650,
+          "manifest_sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec"
         },
         {
           "member": "runtime/src/font.h",
@@ -71,10 +71,10 @@
         {
           "member": "runtime/tools/convert_json.py",
           "exists": true,
-          "bytes": 88024,
-          "sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb",
-          "manifest_bytes": 88024,
-          "manifest_sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb"
+          "bytes": 88977,
+          "sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387",
+          "manifest_bytes": 88977,
+          "manifest_sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387"
         },
         {
           "member": "runtime/Makefile",
@@ -142,8 +142,8 @@
       "schema": "wscvn-swansong-playthrough-v2",
       "app": {
         "path": "/Applications/SwanSong.app",
-        "version": "0.7.2",
-        "build": "15",
+        "version": "0.8.1",
+        "build": "17",
         "bundle_identifier": "com.regionallyfamous.swansong"
       },
       "route_count": 4,
@@ -437,9 +437,9 @@
     "readiness_assets": {
       "contact_sheet": {
         "member": "preview/contact_sheet.png",
-        "expected_sha256": "4412e43294b9561ecfe57235e848bff67dc129767505f6dd2ab236067a1fa1e3",
+        "expected_sha256": "ae7cc1c6fa5bf57c7abbd2077381696b0bb58c7728a7f10e0cf49e07519531fd",
         "exists": true,
-        "sha256": "4412e43294b9561ecfe57235e848bff67dc129767505f6dd2ab236067a1fa1e3"
+        "sha256": "ae7cc1c6fa5bf57c7abbd2077381696b0bb58c7728a7f10e0cf49e07519531fd"
       },
       "review_sheets": {
         "scene_preview_sheet": {
@@ -494,9 +494,9 @@
         },
         {
           "member": "assets/sources/game_spec.json",
-          "expected_sha256": "801440bb25c41763e3ef5f028568af62a3140ffa404b28bd7093a6e75ed70608",
+          "expected_sha256": "20a4c447b33f81a9f9c832778bd8ea970462aec9dc8e9e44a7f3763221c2f890",
           "exists": true,
-          "sha256": "801440bb25c41763e3ef5f028568af62a3140ffa404b28bd7093a6e75ed70608"
+          "sha256": "20a4c447b33f81a9f9c832778bd8ea970462aec9dc8e9e44a7f3763221c2f890"
         },
         {
           "member": "assets/sources/imagegen-prompts-v1.md",
@@ -508,9 +508,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "f5fe9f9e1ede5e669d4eecbfb2d65d7395d96c1c9d67edf96569a77c22896f1f",
+        "expected_sha256": "ac3ba4505e567724babc7f67cb897b13ebb13ef87242ce36f999b9369f255dc6",
         "exists": true,
-        "sha256": "f5fe9f9e1ede5e669d4eecbfb2d65d7395d96c1c9d67edf96569a77c22896f1f"
+        "sha256": "ac3ba4505e567724babc7f67cb897b13ebb13ef87242ce36f999b9369f255dc6"
       },
       "packaged_source_count": 8,
       "backgrounds": {
@@ -561,9 +561,9 @@
           },
           {
             "member": "assets/characters/gouf_blink.png",
-            "expected_sha256": "18231fc4d65a79dd9a1cc44a4b4ff3c0f3f66a994e19be1b5393c47eea9e4854",
+            "expected_sha256": "2c8d4a0bb0e4662e2ae14acb13e00ab9e071c5858df438a8873e964407b8f370",
             "exists": true,
-            "sha256": "18231fc4d65a79dd9a1cc44a4b4ff3c0f3f66a994e19be1b5393c47eea9e4854"
+            "sha256": "2c8d4a0bb0e4662e2ae14acb13e00ab9e071c5858df438a8873e964407b8f370"
           }
         ],
         "packaged_count": 3,
@@ -578,22 +578,22 @@
     },
     "project": {
       "member": "project/gouf-strings-attached.wscvn.json",
-      "bytes": 187412,
-      "sha256": "b2199c64a6bc4c632b144fbf3961644c6b0820b42153d4a094dfe29339e2faca"
+      "bytes": 187420,
+      "sha256": "83dc2a9e0978f6c9cbf34bb1eb427f309245334e97095c56987d83379f3cbf93"
     },
     "rom": {
       "member": "rom/gouf-strings-attached.wsc",
       "bytes": 8388608,
-      "sha256": "16ad18e09154473a021d93ea497c2f4195385700d97f24b30b3fc9021016af6d",
-      "md5": "0xcc2a68d10f902cd34d84055deb6a9e3a"
+      "sha256": "2ccf3c810537473400d3be825e89fc790bab6a99b5c4967789067cb76268d073",
+      "md5": "0x8231bba408f122e86015a5c80e0f7628"
     },
     "review_sheets_report": {
       "present": true,
       "member": "reports/review-sheets-report.json",
       "project_file": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/projects/gouf-strings-attached.wscvn.json",
-        "bytes": 187412,
-        "sha256": "b2199c64a6bc4c632b144fbf3961644c6b0820b42153d4a094dfe29339e2faca"
+        "bytes": 187420,
+        "sha256": "83dc2a9e0978f6c9cbf34bb1eb427f309245334e97095c56987d83379f3cbf93"
       },
       "nodes_rendered": 36,
       "preview_node_ids": [
@@ -664,15 +664,15 @@
         "present": true,
         "member": "project/gouf-strings-attached.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/projects/gouf-strings-attached.wscvn.json",
-        "bytes": 187412,
-        "sha256": "b2199c64a6bc4c632b144fbf3961644c6b0820b42153d4a094dfe29339e2faca"
+        "bytes": 187420,
+        "sha256": "83dc2a9e0978f6c9cbf34bb1eb427f309245334e97095c56987d83379f3cbf93"
       },
       "audit": {
         "present": true,
         "member": "project/gouf-strings-attached.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/projects/gouf-strings-attached.wscvn.json",
-        "bytes": 187412,
-        "sha256": "b2199c64a6bc4c632b144fbf3961644c6b0820b42153d4a094dfe29339e2faca"
+        "bytes": 187420,
+        "sha256": "83dc2a9e0978f6c9cbf34bb1eb427f309245334e97095c56987d83379f3cbf93"
       }
     },
     "audit_rom_binding": {
@@ -680,23 +680,23 @@
       "member": "rom/gouf-strings-attached.wsc",
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/runtime-local/gouf-strings-attached.wsc",
       "bytes": 8388608,
-      "sha256": "16ad18e09154473a021d93ea497c2f4195385700d97f24b30b3fc9021016af6d"
+      "sha256": "2ccf3c810537473400d3be825e89fc790bab6a99b5c4967789067cb76268d073"
     },
     "manifest_artifacts": {
       "project": {
         "present": true,
         "member": "project/gouf-strings-attached.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/projects/gouf-strings-attached.wscvn.json",
-        "bytes": 187412,
-        "sha256": "b2199c64a6bc4c632b144fbf3961644c6b0820b42153d4a094dfe29339e2faca"
+        "bytes": 187420,
+        "sha256": "83dc2a9e0978f6c9cbf34bb1eb427f309245334e97095c56987d83379f3cbf93"
       },
       "rom": {
         "present": true,
         "member": "rom/gouf-strings-attached.wsc",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/runtime-local/gouf-strings-attached.wsc",
-        "sha256": "16ad18e09154473a021d93ea497c2f4195385700d97f24b30b3fc9021016af6d",
-        "md5": "0xcc2a68d10f902cd34d84055deb6a9e3a",
-        "checksum": "0x98d0"
+        "sha256": "2ccf3c810537473400d3be825e89fc790bab6a99b5c4967789067cb76268d073",
+        "md5": "0x8231bba408f122e86015a5c80e0f7628",
+        "checksum": "0x7ccc"
       }
     },
     "release_summary": {

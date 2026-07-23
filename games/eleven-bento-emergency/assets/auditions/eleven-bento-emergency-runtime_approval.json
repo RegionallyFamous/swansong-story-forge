@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "approval_type": "wscvn_sprite_audition_approval",
-  "approved_at": "2026-07-17T02:40:35+00:00",
+  "approved_at": "2026-07-23T13:09:18+00:00",
   "reviewer": "codex",
-  "notes": "Runtime-ready neutral/talk/blink families visually inspected.",
+  "notes": "Inspected exact runtime neutral/talk/blink family at native and enlarged scale after shutter migration. Mechanical sensors compress to localized one-pixel shutter slits; bodies, sockets, palettes, alpha, and silhouettes stay locked.",
   "character": "generic",
   "sheet_kind": "animation",
   "runtime_ready": true,
@@ -23,7 +23,7 @@
     },
     {
       "path": "scripts/wscvn_sprite_family.py",
-      "sha256": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
+      "sha256": "3ebf274e1f493bd10bc06be29936eda8c43d6e85e0d7cd5d4ddcd980d1bbc1aa"
     }
   ],
   "quality": {
@@ -53,17 +53,17 @@
   },
   "audition_report": {
     "path": "games/eleven-bento-emergency/assets/auditions/eleven-bento-emergency-runtime-audition.json",
-    "sha256": "7f7aaefdd51ceffa4c84c3f989d5d4b61f41d26f553b832cd6486d9b82c01a79"
+    "sha256": "f2cb3a6673f57edfb98fa663dce5b1124d91ffbd2f74a735fff71f9605a560c5"
   },
   "audition_png": {
     "path": "games/eleven-bento-emergency/assets/auditions/eleven-bento-emergency-runtime-audition.png",
-    "sha256": "5ff5045c3c290efc8f4d05114b542028df1d54d876e592712a5d5fe69c70203b"
+    "sha256": "1506cafd21d1932d2ae014d91a71752fcb25b4b76f34f24879bf0e6350e9b2f7"
   },
   "sources": [
     {
       "label": "aerial",
       "path": "games/eleven-bento-emergency/assets/auditions/aerial-runtime-animation.png",
-      "sha256": "ebb95a0b1f74ba13baaae911d1f0bfdcb7e63452a707fefa73058a9cf5892f68"
+      "sha256": "24798ab6c312a548851df76966b477cc67ffadb5116026479ba05ef8dc55a580"
     }
   ],
   "covered_outputs": [
@@ -77,7 +77,7 @@
     },
     {
       "path": "games/eleven-bento-emergency/assets/characters/aerial_blink.png",
-      "sha256": "5408e724e73afce2637b8febcb7818e0b0f3746c635b58fa85f069b64d87e39d"
+      "sha256": "df1d28cfa92da556de93154db4d16725f75eda1a5275a69fa60e48561be673e5"
     }
   ]
 }

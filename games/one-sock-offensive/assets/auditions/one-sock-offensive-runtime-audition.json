@@ -25,7 +25,7 @@
     },
     {
       "path": "scripts/wscvn_sprite_family.py",
-      "sha256": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
+      "sha256": "3ebf274e1f493bd10bc06be29936eda8c43d6e85e0d7cd5d4ddcd980d1bbc1aa"
     }
   ],
   "quality": {
@@ -57,14 +57,14 @@
     {
       "label": "zaku",
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/assets/auditions/zaku-runtime-animation.png",
-      "sha256": "11daaa826207d94b42d81935834a00554f372127df3abeb7b99c1b16ee3096d4"
+      "sha256": "01c537f6e1b1dceb49d41435c42a477468efc7e82187e375dcf5f1fe51c84ded"
     }
   ],
   "frames": [
     {
       "source_label": "zaku",
       "source_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/assets/auditions/zaku-runtime-animation.png",
-      "source_sha256": "11daaa826207d94b42d81935834a00554f372127df3abeb7b99c1b16ee3096d4",
+      "source_sha256": "01c537f6e1b1dceb49d41435c42a477468efc7e82187e375dcf5f1fe51c84ded",
       "source_size": [
         288,
         128
@@ -169,11 +169,11 @@
         },
         "blink": {
           "full": {
-            "changed_pixels": 33,
-            "changed_pixel_ratio": 0.002685546875,
+            "changed_pixels": 28,
+            "changed_pixel_ratio": 0.0022786458333333335,
             "alpha_changed_pixels": 0,
-            "changed_visible_pixels": 33,
-            "changed_visible_ratio": 0.005178095088655264,
+            "changed_visible_pixels": 28,
+            "changed_visible_ratio": 0.0043935352267378,
             "changed_bbox": [
               50,
               40,
@@ -181,14 +181,14 @@
               46
             ],
             "changed_bbox_area": 42,
-            "mean_abs_rgba_delta": 0.27496337890625
+            "mean_abs_rgba_delta": 0.23000081380208334
           },
           "face": {
-            "changed_pixels": 33,
-            "changed_pixel_ratio": 0.022916666666666665,
+            "changed_pixels": 28,
+            "changed_pixel_ratio": 0.019444444444444445,
             "alpha_changed_pixels": 0,
-            "changed_visible_pixels": 33,
-            "changed_visible_ratio": 0.02294853963838665,
+            "changed_visible_pixels": 28,
+            "changed_visible_ratio": 0.019471488178025034,
             "changed_bbox": [
               22,
               4,
@@ -196,7 +196,7 @@
               10
             ],
             "changed_bbox_area": 42,
-            "mean_abs_rgba_delta": 2.3463541666666665
+            "mean_abs_rgba_delta": 1.9626736111111112
           }
         }
       },

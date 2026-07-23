@@ -34,6 +34,13 @@ Story Forge helps you:
 - add crunchy handheld music and sound;
 - finish with a WonderSwan Color game you can play, share, and keep improving.
 
+It also includes a reusable
+[series-summary visual-novel lane](docs/series-summary-visual-novels.md): three
+proposal-only Agent Builder specialists turn a locked episode continuity into a
+causal script, ImageGen production set, story-serving audio design, and
+exhaustively tested SwanSong cartridge without pretending that a recap grants
+distribution rights.
+
 It comes with original games, reusable art workflows, story-building tools, and
 enough guardrails to stop your dramatic final scene from turning into scrambled
 pixels.

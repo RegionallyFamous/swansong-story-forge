@@ -34,21 +34,32 @@
      uint16_t cg_seen[SAVE_CG_WORDS];
      save_slot_t slots[NUM_SAVE_SLOTS];
  } save_store_t;
-@@ -91,6 +106,8 @@
- static void ui_sfx_text(void);
- static void ui_sfx_cursor(void);
- static void ui_sfx_confirm(void);
+@@ -88,14 +103,12 @@
+ static void snd_play(uint8_t t, uint8_t loop);
+ static void snd_stop(void);
+ static void sfx_play(uint8_t id, uint8_t loop);
++static void ui_sfx_text(void);
++static void ui_sfx_cursor(void);
++static void ui_sfx_confirm(void);
 +static void apply_music_volume(void);
 +static void apply_sfx_volume(void);
  
+-static void ui_sfx_play(uint8_t id) {
+-    if (id != 0xFF && id < NUM_SFX) sfx_play(id, 0);
+-}
+-static void ui_sfx_text(void) { ui_sfx_play((uint8_t)UI_SFX_TEXT); }
+-static void ui_sfx_cursor(void) { ui_sfx_play((uint8_t)UI_SFX_CURSOR); }
+-static void ui_sfx_confirm(void) { ui_sfx_play((uint8_t)UI_SFX_CONFIRM); }
+-
  /* Palette cycle (BG image palette) â€” declared early because vblank() uses it. */
  static uint8_t  g_palcycle_enable = 0;
-@@ -106,10 +123,13 @@
+ static uint8_t  g_palcycle_start  = 0;
+@@ -110,10 +123,13 @@
  static uint8_t  g_blink_open_id   = 0xFF;
  static uint8_t  g_blink_closed_id = 0xFF;
  static uint8_t  g_blink_pos       = POS_NONE;
-+#define BLINK_INTERVAL_FRAMES 150
-+#define BLINK_CLOSED_FRAMES     4
++#define BLINK_INTERVAL_FRAMES 210
++#define BLINK_CLOSED_FRAMES     8
  static uint8_t  g_talk_enabled    = 0;
  static uint8_t  g_talk_phase      = 0;
  static uint8_t  g_talk_ctr        = 0;
@@ -57,7 +68,7 @@
  static uint8_t  g_talk_blink_id   = 0xFF;
  static uint8_t  g_fg_width_tiles  = 0;
  static uint8_t  g_fg_talk_enabled = 0;
-@@ -122,6 +142,97 @@
+@@ -126,6 +142,97 @@
  static uint8_t  g_overlay_depth   = 0;
  static uint16_t g_frame_counter   = 0;
  static uint16_t g_rng_state       = 0xACE1u;
@@ -155,7 +166,7 @@
  static void char_blink_update(void);
  static void char_talk_tick(void);
  static void char_talk_neutral(void);
-@@ -207,6 +318,12 @@
+@@ -211,6 +318,12 @@
  /* â”€â”€ Global game state â”€â”€ */
  static int16_t  g_flags[NUM_FLAGS > 0 ? NUM_FLAGS : 1];
  static uint16_t g_node = 0;
@@ -168,7 +179,7 @@
  static const scene_t __far *g_last_scene = NULL;
  static const char __far *g_backlog_speaker[BACKLOG_SIZE];
  static const char __far *g_backlog_text[BACKLOG_SIZE];
-@@ -219,8 +336,8 @@
+@@ -223,8 +336,8 @@
  static const char __far TXT_TAG_SPEEDP[]  = { 0x7B, 0x73, 0x70, 0x65, 0x65, 0x64, 0x3A, 0x00 }; /* "{speed:" */
  static const char __far TXT_SAVE_GAME[]   = { 0x53, 0x61, 0x76, 0x65, 0x20, 0x47, 0x61, 0x6D, 0x65, 0x00 };
  static const char __far TXT_LOAD_GAME[]   = { 0x4C, 0x6F, 0x61, 0x64, 0x20, 0x47, 0x61, 0x6D, 0x65, 0x00 };
@@ -178,7 +189,7 @@
  static const char __far TXT_SAVE_HDR[]    = { 0x20, 0x53, 0x41, 0x56, 0x45, 0x20, 0x47, 0x41, 0x4D, 0x45, 0x20, 0x00 };
  static const char __far TXT_LOAD_HDR[]    = { 0x20, 0x4C, 0x4F, 0x41, 0x44, 0x20, 0x47, 0x41, 0x4D, 0x45, 0x20, 0x00 };
  static const char __far TXT_SLOT[]        = { 0x53, 0x6C, 0x6F, 0x74, 0x20, 0x00 };
-@@ -232,8 +349,33 @@
+@@ -236,8 +349,33 @@
  static const char __far TXT_NO_HISTORY[]  = { 0x4E, 0x6F, 0x20, 0x68, 0x69, 0x73, 0x74, 0x6F, 0x72, 0x79, 0x00 };
  static const char __far TXT_NO_CG[]       = { 0x4E, 0x6F, 0x20, 0x43, 0x47, 0x20, 0x75, 0x6E, 0x6C, 0x6F, 0x63, 0x6B, 0x65, 0x64, 0x00 };
  static const char __far TXT_NAV_BACK[]    = { 0x3C, 0x3E, 0x3D, 0x4E, 0x65, 0x78, 0x74, 0x20, 0x20, 0x42, 0x3D, 0x42, 0x61, 0x63, 0x6B, 0x00 };
@@ -213,10 +224,13 @@
  static uint8_t g_tile_util[TILE_SIZE];
  static uint8_t g_choice_vm[4];
  static const char __far *g_choice_vt[4];
-@@ -253,6 +395,68 @@
-     return sum;
- }
- 
+@@ -254,9 +392,71 @@
+     sum ^= slot->node_id;
+     sum ^= slot->flag_count;
+     for (uint16_t i = 0; i < SAVE_FLAG_WORDS; i++) sum ^= (uint16_t)slot->flags[i];
++    return sum;
++}
++
 +static uint16_t settings_checksum(const save_store_t __far *ss) {
 +    uint16_t sum = 0x5AA5u;
 +    sum ^= ss->auto_mode;
@@ -225,9 +239,9 @@
 +    sum ^= (uint16_t)ss->music_volume << 5;
 +    sum ^= (uint16_t)ss->sfx_volume << 8;
 +    for (uint16_t i = 0; i < SAVE_READ_WORDS; i++) sum ^= ss->read_nodes[i];
-+    return sum;
-+}
-+
+     return sum;
+ }
+ 
 +static void settings_reset(save_store_t __far *ss) {
 +    ss->auto_mode = 0;
 +    ss->skip_read = 0;
@@ -282,7 +296,7 @@
  static void save_store_init(void) {
      save_store_t __far *ss = SRAM_STORE;
      if (ss->magic != SAVE_MAGIC || ss->version != SAVE_VERSION || ss->build_id != BUILD_ID) {
-@@ -261,6 +465,9 @@
+@@ -265,6 +465,9 @@
          ss->magic = SAVE_MAGIC;
          ss->version = SAVE_VERSION;
          ss->build_id = BUILD_ID;
@@ -292,7 +306,7 @@
      }
  }
  
-@@ -387,6 +594,8 @@
+@@ -391,6 +594,8 @@
      if (btn & 0x04) k_cur |= _K_A;
      if (btn & 0x08) k_cur |= _K_B;
      k_new = k_cur & ~k_prev;
@@ -301,7 +315,7 @@
      if (k_new) rng_mix((uint16_t)(g_frame_counter ^ k_cur ^ (uint16_t)(k_new << 1)));
  }
  static bool pressed(uint16_t m) { return (k_new & m) != 0; }
-@@ -406,6 +615,7 @@
+@@ -410,6 +615,7 @@
  static void vblank(void) {
      wait_vblank_start();
      g_frame_counter++;
@@ -309,7 +323,7 @@
      snd_update_frame();
      if (!g_overlay_depth) { char_blink_update(); fg_blink_update(); }
      /* Palette cycle runs during VBlank to avoid tearing. */
-@@ -458,6 +668,8 @@
+@@ -462,6 +668,8 @@
  #define TRANSITION_NONE  0
  #define TRANSITION_FADE  1
  #define TRANSITION_FLASH 6
@@ -318,7 +332,7 @@
  
  static uint16_t g_trans_pal[256];
  
-@@ -492,9 +704,18 @@
+@@ -496,9 +704,18 @@
  }
  
  static void transition_fade_from_black(uint8_t steps) {
@@ -338,7 +352,36 @@
          snd_update_frame();
          wait_vblank_end();
      }
-@@ -812,11 +1033,11 @@
+@@ -530,7 +747,7 @@
+ static uint8_t  g_tb_style    = 0;
+ static uint8_t  g_music       = 0xFF;
+ static uint8_t  g_music_step  = 0;
+-static uint16_t g_music_acc   = 0;
++static uint32_t g_music_acc   = 0;
+ static uint8_t  g_music_loop  = 1;
+ /* Place wavetable at the hardware-standard WS wavetable RAM address (0x0EC0). */
+ __attribute__((section(".iramx_0ec0.wave"))) static ws_sound_wavetable_t g_wavetable __attribute__((aligned(64)));
+@@ -552,6 +769,19 @@
+ static uint16_t g_sfx_frames_left = 0;
+ static uint8_t  g_sfx_looping = 0;
+ 
++static void ui_sfx_play(uint8_t id) {
++    if (id != 0xFF && id < NUM_SFX) sfx_play(id, 0);
++}
++
++static void ui_sfx_text(void) {
++    /* PCM uses music channel 2. Preserve scored scenes and active authored SFX. */
++    if (g_music != 0xFF || g_sfx_looping || g_sfx_frames_left) return;
++    ui_sfx_play((uint8_t)UI_SFX_TEXT);
++}
++
++static void ui_sfx_cursor(void) { ui_sfx_play((uint8_t)UI_SFX_CURSOR); }
++static void ui_sfx_confirm(void) { ui_sfx_play((uint8_t)UI_SFX_CONFIRM); }
++
+ static void apply_scene_theme(const scene_t __far *s) {
+     g_bg_col1     = s ? s->bg_color1     : 0x1A1040UL;
+     g_bg_col2     = s ? s->bg_color2     : 0x2A1060UL;
+@@ -803,11 +1033,11 @@
      if (!g_fg_blink_enabled) return;
      g_fg_blink_ctr++;
      if (!g_fg_blink_closed) {
@@ -352,7 +395,7 @@
          g_fg_blink_ctr = 0;
          fg_blink_show(0);
      }
-@@ -882,11 +1103,11 @@
+@@ -873,11 +1103,11 @@
      if (!g_blink_enabled) return;
      g_blink_ctr++;
      if (!g_blink_closed) {
@@ -366,7 +409,7 @@
          g_blink_ctr = 0;
          char_blink_show(0);
      }
-@@ -915,11 +1136,31 @@
+@@ -906,11 +1136,31 @@
      g_talk_ctr = 0;
      char_talk_show(0);
      fg_talk_neutral();
@@ -399,7 +442,7 @@
          const image_asset_t __far *blink = &CHAR_ASSETS[g_talk_blink_id];
          wait_vblank_start();
          for (uint16_t i=0;i<blink->tile_count;i++) wtb0f(CHAR2_BASE+i, image_tile_ptr(blink,i));
-@@ -929,13 +1170,14 @@
+@@ -920,13 +1170,14 @@
          g_blink_ctr = 0;
          g_blink_enabled = 1;
      }
@@ -415,7 +458,7 @@
          g_talk_blink_id = 0xFF;
          g_fg_talk_enabled = 0;
      }
-@@ -1046,7 +1288,27 @@
+@@ -1037,7 +1288,27 @@
      return p + 1;
  }
  
@@ -443,7 +486,7 @@
      draw_box();
      draw_speaker_box(speaker);
      uint8_t cx=1,cy=TBOX_Y+1,col_=0,line=0;
-@@ -1079,10 +1341,22 @@
+@@ -1070,10 +1341,22 @@
              }
              if (match_tag(p, TXT_TAG_SPEEDP)) {
                  const char __far *q = p + 7;
@@ -470,7 +513,7 @@
              }
          }
          if (*p=='\n') { col_=0;line++;cy++;p++;continue; }
-@@ -1103,7 +1377,7 @@
+@@ -1094,7 +1377,7 @@
          if (*p==' ') { if(col_<maxc){glyph(SCR2_PTR,cx+col_,cy,' ',PAL_TEXT);col_++;} p++; }
      }
      char_talk_finish(after == NULL);
@@ -479,7 +522,7 @@
      return after;
  }
  
-@@ -1188,6 +1462,7 @@
+@@ -1179,6 +1462,7 @@
      for (uint8_t ch = 0; ch < 4; ch++) {
          uint16_t fq = tr->ch[ch].freq[g_music_step];
          uint8_t vv = clamp_u4(tr->ch[ch].vol[g_music_step]);
@@ -487,7 +530,7 @@
          if (fq == 0 || vv == 0) {
              outportb(vol_ports[ch], 0);
          } else {
-@@ -1226,8 +1501,8 @@
+@@ -1217,8 +1501,8 @@
      ws_sdma_set_source(s->data);
      ws_sdma_set_length(s->length_bytes);
  
@@ -498,7 +541,19 @@
  
      uint8_t ch_ctrl = inportb(WS_SOUND_CH_CTRL_PORT);
      ch_ctrl |= (uint8_t)(WS_SOUND_CH_CTRL_CH2_ENABLE | WS_SOUND_CH_CTRL_CH2_VOICE);
-@@ -1312,7 +1587,10 @@
+@@ -1231,9 +1515,9 @@
+                                          WS_SDMA_CTRL_RATE_4000));
+ 
+     g_sfx_looping = (loop != 0);
+-    /* 4 kHz -> ~66.67 samples per frame @ 60 FPS (ceil(len * 60 / 4000)). */
++    /* Default WS timing is exactly 53 4 kHz samples per 40704-clock frame. */
+     uint32_t len = s->length_bytes;
+-    g_sfx_frames_left = g_sfx_looping ? 0 : (uint16_t)((len * 3u + 199u) / 200u);
++    g_sfx_frames_left = g_sfx_looping ? 0 : (uint16_t)((len + 52u) / 53u);
+ }
+ 
+ static void snd_init(void) {
+@@ -1303,7 +1587,10 @@
  #if CYGNALS_CALLS
      if (CYG_CALL_PLAY) {
          cygnals_play(CYG_SONGS[t], &g_cyg_song_state, g_cyg_song_channels);
@@ -510,39 +565,86 @@
          if (loop) cygnals_enable_looping(&g_cyg_song_state);
          else cygnals_disable_looping(&g_cyg_song_state);
      } else {
-@@ -1343,9 +1621,31 @@
-                        WS_SOUND_CH_CTRL_CH3_ENABLE |
-                        WS_SOUND_CH_CTRL_CH4_ENABLE));
-     snd_apply_step(tr);
-+#endif
-+}
-+
+@@ -1337,36 +1624,59 @@
+ #endif
+ }
+ 
+-static void snd_update_frame(void) {
 +static void apply_music_volume(void) {
-+#if USE_CYGNALS
-+#if CYGNALS_CALLS
-+    if (NUM_CYG_SONGS && (g_cyg_song_state.flags & CYG_STATE_FLAG_PLAYING)) {
+ #if USE_CYGNALS
+ #if CYGNALS_CALLS
+-    if (!CYG_CALL_UPDATE) return;
+     if (NUM_CYG_SONGS && (g_cyg_song_state.flags & CYG_STATE_FLAG_PLAYING)) {
+-        cygnals_update(&g_cyg_song_state);
 +        cygnals_set_master_volume(
 +            &g_cyg_song_state,
 +            (uint8_t)(((uint16_t)0x80u * g_music_volume) / VOLUME_LEVEL_MAX)
 +        );
-+    }
+     }
  #endif
-+#else
+ #else
+-    if (g_music == 0xFF || NUM_TRACKS == 0 || g_music >= NUM_TRACKS) return;
+-
+-    const music_track_t __far *tr = &TRACKS[g_music];
+-    uint16_t bpm = tr->bpm ? tr->bpm : 120;
+-    uint8_t len = tr->length_steps ? tr->length_steps : 32;
 +    if (g_music != 0xFF && NUM_TRACKS && g_music < NUM_TRACKS) {
 +        snd_apply_step(&TRACKS[g_music]);
 +    }
 +#endif
- }
++}
  
+-    /* Editor uses 16th notes: step_ms = (60 / bpm / 4) * 1000.
+-     * At ~60 FPS, frames_per_step â‰ˆ 900 / bpm. Use an accumulator: +bpm each frame, step at >=900. */
+-    g_music_acc = (uint16_t)(g_music_acc + bpm);
+-    while (g_music_acc >= 900) {
+-        g_music_acc = (uint16_t)(g_music_acc - 900);
+-        g_music_step++;
+-        if (g_music_step >= len) {
+-            if (g_music_loop) g_music_step = 0;
+-            else { snd_stop(); return; }
+-        }
+-        snd_apply_step(tr);
 +static void apply_sfx_volume(void) {
 +    uint8_t level = (uint8_t)(((uint16_t)15u * g_sfx_volume + 2u) / VOLUME_LEVEL_MAX);
 +    outportb(WS_SOUND_VOICE_VOL_PORT, (uint8_t)(level | (level << 4)));
 +}
 +
- static void snd_update_frame(void) {
- #if USE_CYGNALS
- #if CYGNALS_CALLS
-@@ -1412,6 +1712,7 @@
++static void snd_update_frame(void) {
++#if USE_CYGNALS
++#if CYGNALS_CALLS
++    if (CYG_CALL_UPDATE && NUM_CYG_SONGS &&
++        (g_cyg_song_state.flags & CYG_STATE_FLAG_PLAYING)) {
++        cygnals_update(&g_cyg_song_state);
+     }
++#endif
++#else
++    if (g_music != 0xFF && NUM_TRACKS && g_music < NUM_TRACKS) {
++        const music_track_t __far *tr = &TRACKS[g_music];
++        uint16_t bpm = tr->bpm ? tr->bpm : 120;
++        uint8_t len = tr->length_steps ? tr->length_steps : 32;
+ 
++        /* A default WS frame is 40704 clocks at 3.072 MHz (~75.472 Hz).
++         * Reduced by their exact GCD, each frame contributes bpm*106 units and
++         * one 16th-note step is 120000 units. */
++        g_music_acc += (uint32_t)bpm * 106UL;
++        while (g_music_acc >= 120000UL) {
++            g_music_acc -= 120000UL;
++            g_music_step++;
++            if (g_music_step >= len) {
++                if (g_music_loop) g_music_step = 0;
++                else { snd_stop(); break; }
++            }
++            if (g_music != 0xFF) snd_apply_step(tr);
++        }
++    }
+ #endif
+ 
++    /* SFX lifetimes must advance even when no background track is active. */
+     if (!g_sfx_looping && g_sfx_frames_left) {
+         g_sfx_frames_left--;
+         if (!g_sfx_frames_left) {
+@@ -1402,6 +1712,7 @@
      g_talk_phase = 0;
      g_talk_ctr = 0;
      g_talk_open = 0;
@@ -550,7 +652,7 @@
      g_talk_blink_id = 0xFF;
      g_fg_width_tiles = 0;
      g_fg_talk_enabled = 0;
-@@ -1512,6 +1813,7 @@
+@@ -1502,6 +1813,7 @@
              if (s->char_anim == 5) g_blink_enabled = 1;
              else {
                  g_talk_enabled = 1;
@@ -558,7 +660,7 @@
                  if (s->char_anim == 7 && s->char3_id != 0xFF && s->char3_id < NUM_CHAR_ASSETS) g_talk_blink_id = s->char3_id;
              }
          }
-@@ -1527,6 +1829,29 @@
+@@ -1517,6 +1829,27 @@
          render_char_map(ch2, s->char2_pos, PAL_CHAR2, CHAR2_BASE);
      } else {
          g_loaded_char2 = 0xFF;
@@ -586,7 +688,7 @@
      }
  }
  
-@@ -1723,7 +2048,111 @@
+@@ -1713,7 +2046,111 @@
              restore_scene_visuals();
              overlay_end();
              return sel;
@@ -698,7 +800,7 @@
      }
  }
  
-@@ -1747,7 +2176,13 @@
+@@ -1737,7 +2174,13 @@
          if (pressed(KEY_A|KEY_START)) {
              ui_sfx_confirm();
              if (sel==3) { g_tb_style = saved_tb_style; draw_box(); overlay_end(); return 0xFFFF; }
@@ -713,7 +815,7 @@
              if (sel==0) {
                  uint8_t slot = saveload_overlay(0);
                  if (slot!=0xFF) {
-@@ -1776,6 +2211,7 @@
+@@ -1766,6 +2209,7 @@
   * â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
  static void draw_title_text(const scene_t __far *s) {
      set_pal2(PAL_TEXT,0x0111,0x0EEF);
@@ -721,7 +823,7 @@
      fill_region(SCR2_PTR,0,0,SCREEN_W,SCREEN_H,TILE_BLANK,PAL_TEXT,false);
      if (s->title_main&&s->title_main[0]) {
          uint8_t l=0; const char __far *p=s->title_main; while(*p++)l++;
-@@ -1783,11 +2219,14 @@
+@@ -1773,11 +2217,14 @@
      }
      if (s->title_sub&&s->title_sub[0]) {
          uint8_t l=0; const char __far *p=s->title_sub; while(*p++)l++;
@@ -737,7 +839,7 @@
      prepare_scene_visuals(s);
      switch (s->music_action) {
          case MUSIC_CHANGE: snd_play(s->music_track, s->music_loop); break;
-@@ -1810,17 +2249,18 @@
+@@ -1800,17 +2247,18 @@
              uint8_t sel=0;
              while (1) {
                  for (uint8_t i=0;i<s->menu_count;i++) {
@@ -762,7 +864,7 @@
              reset_new_game_state();
              return s->next_id;
          }
-@@ -1849,18 +2289,10 @@
+@@ -1839,18 +2287,10 @@
  }
  
  static uint16_t run_scene(const scene_t __far *s, uint16_t node_id) {
@@ -785,7 +887,7 @@
      switch (s->music_action) {
          case MUSIC_CHANGE: snd_play(s->music_track, s->music_loop); break;
          case MUSIC_STOP: case MUSIC_FADE_OUT: snd_stop(); break;
-@@ -1879,37 +2311,50 @@
+@@ -1869,37 +2309,50 @@
      if(s->text_speed==SPEED_SLOW) spd=4;
      if(s->text_speed==SPEED_FAST) spd=1;
      if(s->text_speed==SPEED_INSTANT) spd=0;
@@ -838,7 +940,7 @@
      prepare_scene_visuals(s);
      switch (s->music_action) {
          case MUSIC_CHANGE: snd_play(s->music_track, s->music_loop); break;
-@@ -1933,6 +2378,9 @@
+@@ -1923,6 +2376,9 @@
      for (uint8_t i = 0; i < inv->hotspots_count && i < 8; i++) {
          if (inv->hotspots[i].required) required_mask |= (uint8_t)(1u << i);
      }
@@ -848,7 +950,7 @@
  
      while (1) {
          if (old_x != cursor_x || old_y != cursor_y) {
-@@ -1954,19 +2402,29 @@
+@@ -1944,19 +2400,29 @@
          if (pressed(KEY_RIGHT) && cursor_x < SCREEN_W - 1) { cursor_x++; ui_sfx_cursor(); }
          if (pressed(KEY_UP)    && cursor_y > 0) { cursor_y--; ui_sfx_cursor(); }
          if (pressed(KEY_DOWN)  && cursor_y < SCREEN_H - 1) { cursor_y++; ui_sfx_cursor(); }
@@ -879,7 +981,7 @@
                      }
                      if (h->target != 0xFFFF) return h->target;
                      restore_scene_visuals();
-@@ -1976,12 +2434,14 @@
+@@ -1966,12 +2432,14 @@
                  }
              }
          }
@@ -896,7 +998,7 @@
      uint8_t vc=0;
      for (uint8_t i=0;i<c->choices_count&&vc<4;i++) {
          const choice_opt_t __far *o=&c->choices[i];
-@@ -1989,6 +2449,11 @@
+@@ -1979,6 +2447,11 @@
              { g_choice_vt[vc]=o->text; g_choice_vm[vc++]=i; }
      }
      if (!vc) return c->default_target;
@@ -908,7 +1010,7 @@
      uint8_t framed = tb_style_has_frame() ? 1 : 0;
      uint8_t has_prompt = (c->prompt && c->prompt[0]) ? 1 : 0;
      if (framed && (uint8_t)(vc + has_prompt) > 3) {
-@@ -2009,8 +2474,8 @@
+@@ -1999,8 +2472,8 @@
              textf(4,row,g_choice_vt[i],PAL_TEXT);
          }
          vblank(); read_keys();
@@ -919,7 +1021,7 @@
          if (pressed(KEY_START)) {
              uint16_t jump=ingame_menu(node_id);
              wait_key_release();
-@@ -2021,6 +2486,7 @@
+@@ -2011,6 +2484,7 @@
              if(c->prompt&&c->prompt[0]) textf(1,prompt_y,c->prompt,PAL_TEXT);
          }
          if (pressed(KEY_A)) {
@@ -927,7 +1029,7 @@
              ui_sfx_confirm();
              const choice_opt_t __far *ch=&c->choices[g_choice_vm[sel]];
              do_ops(ch->flag_ops,ch->flag_ops_count);
-@@ -2039,6 +2505,7 @@
+@@ -2029,6 +2503,7 @@
  }
  
  static uint16_t run_end(void) {
@@ -935,7 +1037,7 @@
      snd_stop();
      apply_scene_theme(NULL);
      clear_char_layer();
-@@ -2088,8 +2555,11 @@
+@@ -2078,8 +2553,11 @@
   * MAIN
   * â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
  int main(void) {
@@ -947,7 +1049,7 @@
  
      /* Start at the project-defined start node (usually the title screen). */
      reset_new_game_state();
-@@ -2098,6 +2568,7 @@
+@@ -2088,6 +2566,7 @@
      while (g_node < NUM_NODES) {
          const node_t __far *n = NODES[g_node];
          uint16_t next = g_node + 1;
@@ -955,3 +1057,671 @@
  
          switch (n->type) {
              case NODE_TITLE:
+--- a/runtime/src/game_types.h
++++ b/runtime/src/game_types.h
+@@ -54,7 +54,7 @@
+ #define WAVE_SAWTOOTH   2
+ #define WAVE_SINE       3
+ 
+-#define MUSIC_STEPS     32
++#define MUSIC_STEPS     192
+ 
+ /* Character positions */
+ #define POS_NONE   0
+@@ -82,14 +82,6 @@
+     int16_t cond_value;
+ } choice_opt_t;
+ 
+-/* Choice node */
+-typedef struct {
+-    const char __far *prompt;
+-    uint8_t choices_count;
+-    const choice_opt_t __far *choices;
+-    uint16_t default_target;
+-} choice_node_t;
+-
+ /* Branch condition */
+ typedef struct {
+     uint8_t  flag_idx;
+@@ -159,14 +151,24 @@
+     uint16_t next_id;         // 0xFFFF = next in order
+ } scene_t;
+ 
++/* Choice node. Visuals are appended so older generated initializers remain valid. */
+ typedef struct {
++    const char __far *prompt;
++    uint8_t choices_count;
++    const choice_opt_t __far *choices;
++    uint16_t default_target;
++    bool has_visuals;
++    scene_t visuals;
++} choice_node_t;
++
++typedef struct {
+     scene_t scene;
+     uint8_t hotspots_count;
+     const hotspot_t __far *hotspots;
+     uint16_t default_target;
+ } investigation_node_t;
+ 
+-/* One tracker channel (32 steps, 16th-note grid) */
++/* One tracker channel (up to 192 steps on a 16th-note grid). */
+ typedef struct {
+     uint8_t wave;                 /* WAVE_* */
+     uint8_t base_vol;             /* 0..15 */
+@@ -177,7 +179,7 @@
+ /* One tracker track */
+ typedef struct {
+     uint16_t bpm;                 /* editor BPM */
+-    uint8_t  length_steps;        /* typically 32 */
++    uint8_t  length_steps;        /* 1..MUSIC_STEPS */
+     uint8_t  channel_count;       /* 0..4 */
+     music_channel_t ch[4];
+ } music_track_t;
+--- a/runtime/tools/convert_json.py
++++ b/runtime/tools/convert_json.py
+@@ -46,6 +46,7 @@
+ SFX_TARGET_RATE = 4000
+ SFX_MAX_SECONDS = 6.0
+ SFX_MAX_BYTES = SFX_TARGET_RATE * SFX_MAX_SECONDS  # 8-bit mono
++MAX_MUSIC_STEPS = 192
+ 
+ # ── JSON → C mappings ──
+ NODE_TYPE = {
+@@ -1608,11 +1609,11 @@
+     W('')
+ 
+     # ── Music track emission (tracker grid) ──
+-    def parse_track_channel(ch: dict[str, Any] | None):
++    def parse_track_channel(ch: dict[str, Any] | None, length_steps: int):
+         wave = 'WAVE_SQUARE'
+         base_vol = 0
+-        freq = [0] * 32
+-        vol = [0] * 32
++        freq = [0] * MAX_MUSIC_STEPS
++        vol = [0] * MAX_MUSIC_STEPS
+         if not ch:
+             return wave, base_vol, freq, vol
+ 
+@@ -1626,7 +1627,7 @@
+         # New format (from editor v4+): ch.pattern[step] = { note:'C4', len:1 }
+         pattern = ch.get('pattern')
+         if isinstance(pattern, list):
+-            for step, ev in enumerate(pattern[:32]):
++            for step, ev in enumerate(pattern[:length_steps]):
+                 if not isinstance(ev, dict):
+                     continue
+                 note = str(ev.get('note', '') or '').strip()
+@@ -1636,14 +1637,14 @@
+                     dur = int(ev.get('len', 1))
+                 except Exception:
+                     dur = 1
+-                dur = max(1, min(32, dur))
++                dur = max(1, min(length_steps, dur))
+ 
+                 midi = note_to_midi(note)
+                 if midi is None:
+                     continue
+                 hz = midi_to_hz(midi)
+                 fdiv = ws_wave_hz_to_freq_div(hz, 32)
+-                for s in range(step, min(32, step + dur)):
++                for s in range(step, min(length_steps, step + dur)):
+                     freq[s] = fdiv
+                     vol[s] = base_vol
+         else:
+@@ -1658,20 +1659,20 @@
+                     step = int(m.group(4))
+                 except Exception:
+                     continue
+-                if step < 0 or step >= 32:
++                if step < 0 or step >= length_steps:
+                     continue
+                 try:
+                     dur = int(dur_v)
+                 except Exception:
+                     dur = 1
+-                dur = max(1, min(32, dur))
++                dur = max(1, min(length_steps, dur))
+ 
+                 midi = note_to_midi(note)
+                 if midi is None:
+                     continue
+                 hz = midi_to_hz(midi)
+                 fdiv = ws_wave_hz_to_freq_div(hz, 32)
+-                for s in range(step, min(32, step + dur)):
++                for s in range(step, min(length_steps, step + dur)):
+                     freq[s] = fdiv
+                     vol[s] = base_vol
+ 
+@@ -1688,11 +1689,32 @@
+             channels = tr.get('channels') or []
+             if not isinstance(channels, list):
+                 channels = []
++            try:
++                length_steps = int(tr.get('lengthSteps', 0))
++            except Exception:
++                length_steps = 0
++            if length_steps <= 0:
++                length_steps = max(
++                    (
++                        len(ch.get('pattern') or [])
++                        for ch in channels
++                        if isinstance(ch, dict) and isinstance(ch.get('pattern'), list)
++                    ),
++                    default=32,
++                )
++            if not 1 <= length_steps <= MAX_MUSIC_STEPS:
++                raise ValueError(
++                    f'music track "{tr.get("id", "?")}" lengthSteps must be '
++                    f'1..{MAX_MUSIC_STEPS}, got {length_steps}'
++                )
+             ch_count = max(0, min(4, len(channels)))
+             W('  {')
+-            W(f'    {bpm}, 32, {ch_count}, {{')
++            W(f'    {bpm}, {length_steps}, {ch_count}, {{')
+             for ci in range(4):
+-                wave, base_vol, fq, vv = parse_track_channel(channels[ci] if ci < len(channels) else None)
++                wave, base_vol, fq, vv = parse_track_channel(
++                    channels[ci] if ci < len(channels) else None,
++                    length_steps,
++                )
+                 W('      {')
+                 W(f'        {wave}, {base_vol},')
+                 W('        { ' + ', '.join(f'0x{x:04X}' for x in fq) + ' },')
+@@ -1843,6 +1865,64 @@
+         node_meta.append(meta)
+ 
+     # ── Helpers to emit full scene struct ──
++    def scene_visual_values(n):
++        def int_field(key, default, low, high):
++            try:
++                value = int(n.get(key, default))
++            except Exception:
++                value = default
++            return max(low, min(high, value))
++
++        pce = 1 if bool(n.get('palCycleEnable', False)) else 0
++        pcs = int_field('palCycleStart', 0, 0, 15)
++        pcl = int_field('palCycleLen', 2, 2, 16)
++        pcspd = int_field('palCycleSpeed', 8, 1, 255)
++        if pcs + pcl > 16:
++            pcl = max(2, 16 - pcs)
++        if not pce:
++            pcs = 0
++            pcl = 0
++            pcspd = 0
++
++        bg_id = bg2idx.get(n.get('bgImageId'), 0xFF) if n.get('bgImageId') else 0xFF
++        fg_id = fg2idx.get(n.get('fgImageId'), 0xFF) if n.get('fgImageId') else 0xFF
++        fgt_id = fg2idx.get(n.get('fgTalkImageId'), 0xFF) if n.get('fgTalkImageId') else 0xFF
++        fgb_id = fg2idx.get(n.get('fgBlinkImageId'), 0xFF) if n.get('fgBlinkImageId') else 0xFF
++
++        return {
++            'bg1': hexcol(n.get('bgColor', '#000000')),
++            'bg2': hexcol(n.get('bgColor2', '#000000')),
++            'spc': hexcol(n.get('speakerColor', '#ff3366')),
++            'tb': TB_STYLE_C.get(n.get('tbStyle', 'dark'), '0'),
++            'bgp': BG_PRESET_C.get(n.get('bgPreset', 'room'), '0'),
++            'par': PARTICLE_C.get(n.get('particles', 'none'), '0'),
++            'sfx': SCREENFX_C.get(n.get('screenFx', 'none'), '0'),
++            'trn': TRANSITION_C.get(n.get('transition', 'fade'), '1'),
++            'cam': CHARANIM_C.get(n.get('charAnim', 'slide-up'), '1'),
++            'bg_id': bg_id,
++            'fg_id': fg_id,
++            'fgtp_id': fg_patch_map.get((fg_id, fgt_id), 0xFF) if fg_id != 0xFF and fgt_id != 0xFF else 0xFF,
++            'fgbp_id': fg_patch_map.get((fg_id, fgb_id), 0xFF) if fg_id != 0xFF and fgb_id != 0xFF else 0xFF,
++            'char_id': ch2idx.get(n.get('charId'), 0xFF) if n.get('charId') else 0xFF,
++            'cpos': POS_C.get(n.get('charPos', 'none'), 'POS_NONE'),
++            'char2_id': ch2idx.get(n.get('char2Id'), 0xFF) if n.get('char2Id') else 0xFF,
++            'c2p': POS_C.get(n.get('char2Pos', 'none'), 'POS_NONE'),
++            'char3_id': ch2idx.get(n.get('char3Id'), 0xFF) if n.get('char3Id') else 0xFF,
++            'pce': pce,
++            'pcs': pcs,
++            'pcl': pcl,
++            'pcspd': pcspd,
++        }
++
++    def emit_scene_visual_head(v, indent='    '):
++        W(f'{indent}0x{v["bg1"]:06X}UL, 0x{v["bg2"]:06X}UL, 0x{v["spc"]:06X}UL,')
++        W(f'{indent}{v["tb"]}, {v["bgp"]}, {v["par"]}, {v["sfx"]}, {v["trn"]}, {v["cam"]},')
++        W(f'{indent}{v["bg_id"]}, {v["fg_id"]}, {v["fgtp_id"]}, {v["fgbp_id"]}, '
++          f'{v["char_id"]}, {v["cpos"]}, {v["char2_id"]}, {v["c2p"]}, {v["char3_id"]},')
++
++    def emit_scene_visual_tail(v, sfx_action='SFX_KEEP', sfx_loop=0, indent='    '):
++        W(f'{indent}{sfx_action}, {sfx_loop}, {v["pce"]}, {v["pcs"]}, {v["pcl"]}, {v["pcspd"]},')
++
+     def emit_empty_scene():
+         W('  empty_str, empty_str, empty_str, empty_str,')
+         W('  0, NULL, SPEED_NORMAL,')
+@@ -1870,65 +1950,22 @@
+             mnam = f'nm{i}' if menu_items else 'NULL'
+             mcnt = len(menu_items)
+             spd  = SPEED_C.get(n.get('textSpeed', 'normal'), 'SPEED_NORMAL')
+-            bg1  = hexcol(n.get('bgColor',      '#000000'))
+-            bg2  = hexcol(n.get('bgColor2',     '#000000'))
+-            spc  = hexcol(n.get('speakerColor', '#ff3366'))
+-            tb   = TB_STYLE_C.get(n.get('tbStyle',    'dark'), '0')
+-            bgp  = BG_PRESET_C.get(n.get('bgPreset',  'room'), '0')
+-            par  = PARTICLE_C.get(n.get('particles',  'none'), '0')
+-            sfx  = SCREENFX_C.get(n.get('screenFx',  'none'), '0')
+-            trn  = TRANSITION_C.get(n.get('transition', 'fade'), '1')
+-            cam  = CHARANIM_C.get(n.get('charAnim',  'slide-up'), '1')
+-            cpos = POS_C.get(n.get('charPos',  'none'), 'POS_NONE')
+-            c2p  = POS_C.get(n.get('char2Pos', 'none'), 'POS_NONE')
++            vis = scene_visual_values(n)
+             mact = MUSIC_C.get(n.get('musicAction', 'keep'), 'MUSIC_KEEP')
+             mtrk = track2idx.get(n.get('musicTrack', ''), 0xFF)
+             mloop = 1 if bool(n.get('musicLoop', True)) else 0
+             sfx_id = sfx2idx.get(n.get('sfx', ''), 0xFF)
+             sfx_act = SFXACT_C.get(n.get('sfxAction', 'keep'), 'SFX_KEEP')
+             sfx_loop = 1 if bool(n.get('sfxLoop', False)) else 0
+-            pce = 1 if bool(n.get('palCycleEnable', False)) else 0
+-            try:
+-                pcs = int(n.get('palCycleStart', 0))
+-            except Exception:
+-                pcs = 0
+-            try:
+-                pcl = int(n.get('palCycleLen', 2))
+-            except Exception:
+-                pcl = 2
+-            try:
+-                pcspd = int(n.get('palCycleSpeed', 8))
+-            except Exception:
+-                pcspd = 8
+-            pcs = max(0, min(15, pcs))
+-            pcl = max(2, min(16, pcl))
+-            pcspd = max(1, min(255, pcspd))
+-            if pcs + pcl > 16:
+-                pcl = max(2, 16 - pcs)
+-            if not pce:
+-                pcs = 0
+-                pcl = 0
+-                pcspd = 0
+-            bg_id    = bg2idx.get(n.get('bgImageId'), 0xFF) if n.get('bgImageId')  else 0xFF
+-            fg_id    = fg2idx.get(n.get('fgImageId'), 0xFF) if n.get('fgImageId')  else 0xFF
+-            fgt_id   = fg2idx.get(n.get('fgTalkImageId'), 0xFF) if n.get('fgTalkImageId') else 0xFF
+-            fgb_id   = fg2idx.get(n.get('fgBlinkImageId'), 0xFF) if n.get('fgBlinkImageId') else 0xFF
+-            fgtp_id  = fg_patch_map.get((fg_id, fgt_id), 0xFF) if fg_id != 0xFF and fgt_id != 0xFF else 0xFF
+-            fgbp_id  = fg_patch_map.get((fg_id, fgb_id), 0xFF) if fg_id != 0xFF and fgb_id != 0xFF else 0xFF
+-            char_id  = ch2idx.get(n.get('charId'),    0xFF) if n.get('charId')     else 0xFF
+-            char2_id = ch2idx.get(n.get('char2Id'),   0xFF) if n.get('char2Id')    else 0xFF
+-            char3_id = ch2idx.get(n.get('char3Id'),   0xFF) if n.get('char3Id')    else 0xFF
+             fo = meta.get('fo', 'NULL')
+             fc = meta.get('fc', 0)
+             nxt = resolve(n.get('next'))
+             W(f'static const node_t __far NODE_{i} = {{ {ntc}, {{ .scene = {{')
+             W(f'    {spk}, {dlg}, {tmn}, {tsb},')
+             W(f'    {mcnt}, {mnam}, {spd},')
+-            W(f'    0x{bg1:06X}UL, 0x{bg2:06X}UL, 0x{spc:06X}UL,')
+-            W(f'    {tb}, {bgp}, {par}, {sfx}, {trn}, {cam},')
+-            W(f'    {bg_id}, {fg_id}, {fgtp_id}, {fgbp_id}, {char_id}, {cpos}, {char2_id}, {c2p}, {char3_id},')
++            emit_scene_visual_head(vis)
+             W(f'    {mact}, {mtrk}, {mloop}, {sfx_id},')
+-            W(f'    {sfx_act}, {sfx_loop}, {pce}, {pcs}, {pcl}, {pcspd},')
++            emit_scene_visual_tail(vis, sfx_act, sfx_loop)
+             W(f'    {fc}, {fo}, {nxt}')
+             W('  } } };')
+             W('')
+@@ -1937,40 +1974,13 @@
+             spk  = intern_str(n.get('speaker', ''))
+             dlg  = intern_str(rewrite_inline_cmds(str(n.get('dialogue', '') or ''), track2idx, sfx2idx))
+             spd  = SPEED_C.get(n.get('textSpeed', 'normal'), 'SPEED_NORMAL')
+-            bg1  = hexcol(n.get('bgColor',      '#000000'))
+-            bg2  = hexcol(n.get('bgColor2',     '#000000'))
+-            spc  = hexcol(n.get('speakerColor', '#ff3366'))
+-            tb   = TB_STYLE_C.get(n.get('tbStyle',    'dark'), '0')
+-            bgp  = BG_PRESET_C.get(n.get('bgPreset',  'room'), '0')
+-            par  = PARTICLE_C.get(n.get('particles',  'none'), '0')
+-            sfx  = SCREENFX_C.get(n.get('screenFx',  'none'), '0')
+-            trn  = TRANSITION_C.get(n.get('transition', 'fade'), '1')
+-            cam  = CHARANIM_C.get(n.get('charAnim',  'slide-up'), '1')
+-            cpos = POS_C.get(n.get('charPos',  'none'), 'POS_NONE')
+-            c2p  = POS_C.get(n.get('char2Pos', 'none'), 'POS_NONE')
++            vis = scene_visual_values(n)
+             mact = MUSIC_C.get(n.get('musicAction', 'keep'), 'MUSIC_KEEP')
+             mtrk = track2idx.get(n.get('musicTrack', ''), 0xFF)
+             mloop = 1 if bool(n.get('musicLoop', True)) else 0
+             sfx_id = sfx2idx.get(n.get('sfx', ''), 0xFF)
+             sfx_act = SFXACT_C.get(n.get('sfxAction', 'keep'), 'SFX_KEEP')
+             sfx_loop = 1 if bool(n.get('sfxLoop', False)) else 0
+-            pce = 1 if bool(n.get('palCycleEnable', False)) else 0
+-            pcs = max(0, min(15, int(n.get('palCycleStart', 0) or 0)))
+-            pcl = max(2, min(16, int(n.get('palCycleLen', 2) or 2)))
+-            pcspd = max(1, min(255, int(n.get('palCycleSpeed', 8) or 8)))
+-            if pcs + pcl > 16:
+-                pcl = max(2, 16 - pcs)
+-            if not pce:
+-                pcs = 0; pcl = 0; pcspd = 0
+-            bg_id    = bg2idx.get(n.get('bgImageId'), 0xFF) if n.get('bgImageId')  else 0xFF
+-            fg_id    = fg2idx.get(n.get('fgImageId'), 0xFF) if n.get('fgImageId')  else 0xFF
+-            fgt_id   = fg2idx.get(n.get('fgTalkImageId'), 0xFF) if n.get('fgTalkImageId') else 0xFF
+-            fgb_id   = fg2idx.get(n.get('fgBlinkImageId'), 0xFF) if n.get('fgBlinkImageId') else 0xFF
+-            fgtp_id  = fg_patch_map.get((fg_id, fgt_id), 0xFF) if fg_id != 0xFF and fgt_id != 0xFF else 0xFF
+-            fgbp_id  = fg_patch_map.get((fg_id, fgb_id), 0xFF) if fg_id != 0xFF and fgb_id != 0xFF else 0xFF
+-            char_id  = ch2idx.get(n.get('charId'),    0xFF) if n.get('charId')     else 0xFF
+-            char2_id = ch2idx.get(n.get('char2Id'),   0xFF) if n.get('char2Id')    else 0xFF
+-            char3_id = ch2idx.get(n.get('char3Id'),   0xFF) if n.get('char3Id')    else 0xFF
+             hotspots = meta.get('hotspots', [])
+             hnam = f'nh{i}' if hotspots else 'NULL'
+             hcnt = len(hotspots)
+@@ -1979,11 +1989,9 @@
+             W('  {')
+             W(f'    {spk}, {dlg}, empty_str, empty_str,')
+             W(f'    0, NULL, {spd},')
+-            W(f'    0x{bg1:06X}UL, 0x{bg2:06X}UL, 0x{spc:06X}UL,')
+-            W(f'    {tb}, {bgp}, {par}, {sfx}, {trn}, {cam},')
+-            W(f'    {bg_id}, {fg_id}, {fgtp_id}, {fgbp_id}, {char_id}, {cpos}, {char2_id}, {c2p}, {char3_id},')
++            emit_scene_visual_head(vis)
+             W(f'    {mact}, {mtrk}, {mloop}, {sfx_id},')
+-            W(f'    {sfx_act}, {sfx_loop}, {pce}, {pcs}, {pcl}, {pcspd},')
++            emit_scene_visual_tail(vis, sfx_act, sfx_loop)
+             W(f'    0, NULL, {dtgt}')
+             W(f'  }}, {hcnt}, {hnam}, {dtgt}')
+             W('  } } };')
+@@ -2001,8 +2009,17 @@
+             ccnt = len(choices)
+             prom = intern_str(n.get('prompt', ''))
+             dtgt = resolve(n.get('defaultTarget'))
++            vis = scene_visual_values(n)
+             W(f'static const node_t __far NODE_{i} = {{ NODE_CHOICE, {{ .choice = {{')
+-            W(f'    {prom}, {ccnt}, {cnam}, {dtgt}')
++            W(f'    {prom}, {ccnt}, {cnam}, {dtgt}, true,')
++            W('    {')
++            W('      empty_str, empty_str, empty_str, empty_str,')
++            W('      0, NULL, SPEED_NORMAL,')
++            emit_scene_visual_head(vis, indent='      ')
++            W('      MUSIC_KEEP, 0xFF, 1, 0xFF,')
++            emit_scene_visual_tail(vis, indent='      ')
++            W('      0, NULL, 0xFFFF')
++            W('    }')
+             W('  } } };')
+             W('')
+ 
+--- /dev/null
++++ b/runtime/tools/selftest_choice_visuals.py
+@@ -0,0 +1,283 @@
++#!/usr/bin/env python3
++from __future__ import annotations
++
++import base64
++import io
++import json
++import os
++import re
++import shutil
++import subprocess
++import sys
++import tempfile
++from pathlib import Path
++
++from PIL import Image, ImageDraw
++
++
++RUNTIME_ROOT = Path(__file__).resolve().parents[1]
++CONVERTER = RUNTIME_ROOT / "tools" / "convert_json.py"
++GAME_TYPES = RUNTIME_ROOT / "src" / "game_types.h"
++RUNTIME_MAIN = RUNTIME_ROOT / "src" / "main.c"
++
++
++def png_data_url(image: Image.Image) -> str:
++    buffer = io.BytesIO()
++    image.save(buffer, format="PNG")
++    return "data:image/png;base64," + base64.b64encode(buffer.getvalue()).decode("ascii")
++
++
++def asset(asset_id: str, image: Image.Image, palette_mode: str) -> dict[str, object]:
++    return {
++        "id": asset_id,
++        "name": asset_id,
++        "dataUrl": png_data_url(image),
++        "origW": image.width,
++        "origH": image.height,
++        "origName": f"{asset_id}.png",
++        "mime": "image/png",
++        "paletteMode": palette_mode,
++    }
++
++
++def rgba_frame(color: tuple[int, int, int, int], offset: int = 0) -> Image.Image:
++    image = Image.new("RGBA", (224, 144), (0, 0, 0, 0))
++    draw = ImageDraw.Draw(image)
++    draw.rectangle((40 + offset, 16, 87 + offset, 95), fill=color)
++    return image
++
++
++def character_frame(color: tuple[int, int, int, int], offset: int = 0) -> Image.Image:
++    image = Image.new("RGBA", (96, 128), (0, 0, 0, 0))
++    draw = ImageDraw.Draw(image)
++    draw.rectangle((24 + offset, 16, 71 + offset, 119), fill=color)
++    return image
++
++
++def visual_fields() -> dict[str, object]:
++    return {
++        "bgImageId": "bg_choice",
++        "fgImageId": "fg_base",
++        "fgTalkImageId": "fg_talk",
++        "fgBlinkImageId": "fg_blink",
++        "bgPreset": "temple",
++        "bgColor": "#123456",
++        "bgColor2": "#654321",
++        "tbStyle": "royal",
++        "speakerColor": "#abcdef",
++        "charId": "char_base",
++        "charPos": "right",
++        "charAnim": "talk-blink",
++        "char2Id": "char_talk",
++        "char2Pos": "none",
++        "char3Id": "char_blink",
++        "particles": "sparks",
++        "screenFx": "sepia",
++        "transition": "flash",
++        "palCycleEnable": True,
++        "palCycleStart": 3,
++        "palCycleLen": 4,
++        "palCycleSpeed": 9,
++    }
++
++
++def make_project() -> dict[str, object]:
++    background = Image.new("RGB", (224, 144), (18, 52, 86))
++    visuals = visual_fields()
++    scene = {
++        "id": "scene",
++        "type": "scene",
++        "name": "Visual scene",
++        "speaker": "Guide",
++        "dialogue": "Choose now.",
++        "textSpeed": "normal",
++        "next": "choice",
++        "sceneFlagOps": [],
++        **visuals,
++    }
++    choice = {
++        "id": "choice",
++        "type": "choice",
++        "name": "Visual choice",
++        "prompt": "Which way?",
++        "choices": [{"text": "Forward", "target": "end", "flagOps": []}],
++        "defaultTarget": "end",
++        **visuals,
++    }
++    return {
++        "title": "Choice Visual Selftest",
++        "startNodeId": "scene",
++        "audioBackend": "legacy",
++        "flags": [],
++        "tracks": [],
++        "assets": {
++            "backgrounds": [asset("bg_choice", background, "image")],
++            "foregrounds": [
++                asset("fg_base", rgba_frame((220, 40, 60, 255)), "auto-tile"),
++                asset("fg_talk", rgba_frame((40, 220, 80, 255), 1), "auto-tile"),
++                asset("fg_blink", rgba_frame((40, 80, 220, 255), 2), "auto-tile"),
++            ],
++            "characters": [
++                asset("char_base", character_frame((220, 40, 60, 255)), "top-bottom"),
++                asset("char_talk", character_frame((40, 220, 80, 255), 1), "top-bottom"),
++                asset("char_blink", character_frame((40, 80, 220, 255), 2), "top-bottom"),
++            ],
++            "sfx": [],
++        },
++        "nodes": [scene, choice, {"id": "end", "type": "end", "name": "End"}],
++    }
++
++
++def node_block(generated: str, node_type: str, member: str) -> str:
++    pattern = re.compile(
++        rf"static const node_t __far NODE_\d+ = \{{ {node_type}, \{{ \.{member} = \{{(?P<body>.*?)\n  \}} \}} \}};",
++        re.S,
++    )
++    match = pattern.search(generated)
++    if not match:
++        raise AssertionError(f"missing generated {node_type} initializer")
++    return " ".join(match.group("body").split())
++
++
++def assert_generated_visuals(generated: str) -> None:
++    scene = node_block(generated, "NODE_SCENE", "scene")
++    choice = node_block(generated, "NODE_CHOICE", "choice")
++    expected = [
++        "0x123456UL, 0x654321UL, 0xABCDEFUL,",
++        "10, 10, 7, 5, 6, 7,",
++        "0, 0, 0, 1, 0, POS_RIGHT, 1, POS_NONE, 2,",
++        "SFX_KEEP, 0, 1, 3, 4, 9,",
++    ]
++    for fragment in expected:
++        if fragment not in scene:
++            raise AssertionError(f"scene lost visual fragment: {fragment}")
++        if fragment not in choice:
++            raise AssertionError(f"choice lost visual fragment: {fragment}")
++    if "true, { empty_str, empty_str, empty_str, empty_str," not in choice:
++        raise AssertionError("choice visual payload is not marked present")
++
++
++def assert_runtime_order() -> None:
++    source = RUNTIME_MAIN.read_text(encoding="utf-8", errors="replace")
++    start = source.index("static uint16_t run_choice")
++    end = source.index("static uint16_t run_branch", start)
++    body = source[start:end]
++    prepare = body.index("prepare_scene_visuals_with_transition(&c->visuals)")
++    draw = body.index("draw_box()")
++    if prepare >= draw:
++        raise AssertionError("choice visuals are not prepared before choice drawing")
++    scene_start = source.index("static uint16_t run_scene")
++    scene_end = source.index("static uint16_t run_investigation", scene_start)
++    if "prepare_scene_visuals_with_transition(s)" not in source[scene_start:scene_end]:
++        raise AssertionError("scene and choice entry do not share the visual helper")
++
++
++def assert_transition_continuity() -> None:
++    source = RUNTIME_MAIN.read_text(encoding="utf-8", errors="replace")
++    if "#define TRANSITION_FADE_LEVELS 15" not in source:
++        raise AssertionError("fade does not traverse all 15 RGB444 brightness levels")
++    if "#define TRANSITION_BLACK_HOLD_FRAMES 2" not in source:
++        raise AssertionError("fade does not retain a stable black scene-swap hold")
++    if "#define BLINK_INTERVAL_FRAMES 210" not in source:
++        raise AssertionError("eye blink cadence is too frequent or stale")
++    if "#define BLINK_CLOSED_FRAMES     8" not in source:
++        raise AssertionError("eye blink is not using the readable closed-eye dwell")
++
++    start = source.index("static void prepare_scene_visuals_with_transition")
++    end = source.index("SAVE / LOAD OVERLAY", start)
++    body = source[start:end]
++    ordered = [
++        "transition_fade_to_black(TRANSITION_FADE_LEVELS)",
++        "outportb(IO_DISPLAY_CTRL, 0)",
++        "prepare_scene_visuals(s)",
++        "pal_snapshot(g_trans_pal)",
++        "pal_apply_scaled(g_trans_pal, 0, 1)",
++        "outportb(IO_DISPLAY_CTRL, DISPLAY_SCR1_ENABLE|DISPLAY_SCR2_ENABLE)",
++        "transition_hold_black(TRANSITION_BLACK_HOLD_FRAMES)",
++        "transition_fade_from_black(TRANSITION_FADE_LEVELS)",
++    ]
++    positions = [body.index(fragment) for fragment in ordered]
++    if positions != sorted(positions):
++        raise AssertionError("scene swap is not fully hidden between fade-out and fade-in")
++    if "transition_fade_to_black(8)" in body or "transition_fade_from_black(8)" in body:
++        raise AssertionError("legacy eight-frame hard fade is still active")
++
++
++def assert_pause_animation_lifecycle() -> None:
++    source = RUNTIME_MAIN.read_text(encoding="utf-8", errors="replace")
++    show_start = source.index("static const char __far *show_text_block")
++    show_end = source.index("static void do_ops", show_start)
++    show_body = source[show_start:show_end]
++    if show_body.index("char_talk_begin();") >= show_body.index("draw_box();"):
++        raise AssertionError("talk frame is not restored before a continued text block is drawn")
++
++    finish_start = source.index("static void char_talk_finish")
++    finish_end = source.index("static void draw_box", finish_start)
++    finish_body = source[finish_start:finish_end]
++    if "if (g_talk_enabled && g_talk_blink_id" not in finish_body:
++        raise AssertionError("pause pages do not enable the blink frame")
++    if "final_page && g_talk_enabled" in finish_body:
++        raise AssertionError("blink activation is still restricted to the final dialogue page")
++    if "g_talk_frame_id = s->char2_id;" not in source:
++        raise AssertionError("talk frame ID is not retained for post-pause restoration")
++
++
++def assert_legacy_initializer_builds(temp_dir: Path) -> None:
++    compiler = shutil.which(os.environ.get("CC", "cc"))
++    if not compiler:
++        raise AssertionError("no host C compiler found for legacy initializer proof")
++    source = temp_dir / "legacy_choice.c"
++    binary = temp_dir / "legacy_choice"
++    source.write_text(
++        "#define __far\n"
++        "#include <stddef.h>\n"
++        "#include \"game_types.h\"\n"
++        "static const choice_node_t legacy = { \"Prompt\", 0, NULL, 0xFFFF };\n"
++        "int main(void) { return legacy.has_visuals ? 1 : 0; }\n",
++        encoding="ascii",
++    )
++    subprocess.run(
++        [
++            compiler,
++            "-std=c11",
++            "-Wall",
++            "-Wextra",
++            "-Werror",
++            "-Wno-missing-field-initializers",
++            "-I",
++            str(GAME_TYPES.parent),
++            str(source),
++            "-o",
++            str(binary),
++        ],
++        check=True,
++    )
++    subprocess.run([str(binary)], check=True)
++
++
++def main() -> int:
++    with tempfile.TemporaryDirectory(prefix="wscvn-choice-visuals-") as temp:
++        temp_dir = Path(temp)
++        project_path = temp_dir / "choice-visuals.wscvn.json"
++        output_dir = temp_dir / "generated"
++        project_path.write_text(json.dumps(make_project()), encoding="utf-8")
++        env = dict(os.environ)
++        env["PYTHONDONTWRITEBYTECODE"] = "1"
++        subprocess.run(
++            [sys.executable, str(CONVERTER), str(project_path), str(output_dir)],
++            check=True,
++            env=env,
++            stdout=subprocess.PIPE,
++            stderr=subprocess.PIPE,
++            text=True,
++        )
++        generated = (output_dir / "game_data.c").read_text(encoding="utf-8")
++        assert_generated_visuals(generated)
++        assert_runtime_order()
++        assert_transition_continuity()
++        assert_pause_animation_lifecycle()
++        assert_legacy_initializer_builds(temp_dir)
++    print("choice visual selftest: ok")
++    return 0
++
++
++if __name__ == "__main__":
++    raise SystemExit(main())

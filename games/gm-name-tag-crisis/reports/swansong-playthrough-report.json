@@ -4,8 +4,8 @@
   "slug": "gm-name-tag-crisis",
   "project": {
     "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json",
-    "bytes": 169587,
-    "sha256": "46d4e7a13de85cd90a8b0af609f83d8009909eef72863343fdd5cfebe12e04bf"
+    "bytes": 169599,
+    "sha256": "d8f1dc4fe0853e08a1fc1439ee2324fed5e537055adb6e67f4885d054aea9bb1"
   },
   "route_coverage": {
     "discovered": 4,
@@ -388,17 +388,17 @@
     "route-4-audio.wav",
     "route-4-ending.png"
   ],
-  "stale_evidence_quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/runtime-stale/20260722T170534755461Z/swansong-playthrough",
+  "stale_evidence_quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/runtime-stale/20260723T143600599272Z/swansong-playthrough",
   "swansong_app": {
     "path": "/Applications/SwanSong.app",
-    "version": "0.7.2",
-    "build": "15",
+    "version": "0.8.1",
+    "build": "17",
     "bundle_identifier": "com.regionallyfamous.swansong"
   },
   "swansong_engine": {
     "dylib": "/Applications/SwanSong.app/Contents/Frameworks/libSwanAresEngine.dylib",
     "dylib_bytes": 2685168,
-    "dylib_sha256": "398550794a39b6ef570569c4786ffed2da761aa2be1a0fda93fc9c403dd6295e",
+    "dylib_sha256": "134b86092d9ac9327cd821c9cf950e7371b112e18989efdd41c8687b6714d1aa",
     "backend": "ares",
     "build_id": "ares-752f747f816f725232ba462468d3d7f4ca6142e5-swan-abi10",
     "abi_version": 10,
@@ -573,7 +573,7 @@
       ],
       "mailbox_seen_at_host_frame": 1,
       "mailbox_offset": 576,
-      "frames_run": 6164,
+      "frames_run": 6163,
       "input_actions": [
         {
           "id": 1,
@@ -2449,7 +2449,7 @@
           "id": 171,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5934,
+          "queued_at_host_frame": 5933,
           "accepted_actions_before": 170,
           "accepted_actions_after": 171,
           "observed_keys": [
@@ -2461,7 +2461,7 @@
           "id": 172,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5950,
+          "queued_at_host_frame": 5949,
           "accepted_actions_before": 171,
           "accepted_actions_after": 172,
           "observed_keys": [
@@ -2473,7 +2473,7 @@
           "id": 173,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5966,
+          "queued_at_host_frame": 5965,
           "accepted_actions_before": 172,
           "accepted_actions_after": 173,
           "observed_keys": [
@@ -2485,7 +2485,7 @@
           "id": 174,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5982,
+          "queued_at_host_frame": 5981,
           "accepted_actions_before": 173,
           "accepted_actions_after": 174,
           "observed_keys": [
@@ -2497,7 +2497,7 @@
           "id": 175,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5998,
+          "queued_at_host_frame": 5997,
           "accepted_actions_before": 174,
           "accepted_actions_after": 175,
           "observed_keys": [
@@ -2509,7 +2509,7 @@
           "id": 176,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6014,
+          "queued_at_host_frame": 6013,
           "accepted_actions_before": 175,
           "accepted_actions_after": 176,
           "observed_keys": [
@@ -2520,7 +2520,7 @@
           "id": 177,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6065,
+          "queued_at_host_frame": 6064,
           "accepted_actions_before": 176,
           "accepted_actions_after": 177,
           "observed_keys": [
@@ -2532,7 +2532,7 @@
           "id": 178,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6081,
+          "queued_at_host_frame": 6080,
           "accepted_actions_before": 177,
           "accepted_actions_after": 178,
           "observed_keys": [
@@ -2544,7 +2544,7 @@
           "id": 179,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6097,
+          "queued_at_host_frame": 6096,
           "accepted_actions_before": 178,
           "accepted_actions_after": 179,
           "observed_keys": [
@@ -2556,7 +2556,7 @@
           "id": 180,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6113,
+          "queued_at_host_frame": 6112,
           "accepted_actions_before": 179,
           "accepted_actions_after": 180,
           "observed_keys": [
@@ -2568,7 +2568,7 @@
           "id": 181,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6129,
+          "queued_at_host_frame": 6128,
           "accepted_actions_before": 180,
           "accepted_actions_after": 181,
           "observed_keys": [
@@ -2580,7 +2580,7 @@
           "id": 182,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6145,
+          "queued_at_host_frame": 6144,
           "accepted_actions_before": 181,
           "accepted_actions_after": 182,
           "observed_keys": [
@@ -9732,7 +9732,7 @@
         },
         {
           "action_id": 171,
-          "host_frame": 5935,
+          "host_frame": 5934,
           "runtime_frame": 2391,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -9742,6 +9742,20 @@
           "node_index": 30,
           "node_id": "gm_c3",
           "accepted_actions_before": 170,
+          "accepted_actions_after": 171
+        },
+        {
+          "action_id": 171,
+          "host_frame": 5935,
+          "runtime_frame": 2391,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 30,
+          "node_id": "gm_c3",
+          "accepted_actions_before": 171,
           "accepted_actions_after": 171
         },
         {
@@ -9759,22 +9773,8 @@
           "accepted_actions_after": 171
         },
         {
-          "action_id": 171,
-          "host_frame": 5937,
-          "runtime_frame": 2391,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 30,
-          "node_id": "gm_c3",
-          "accepted_actions_before": 171,
-          "accepted_actions_after": 171
-        },
-        {
           "action_id": 172,
-          "host_frame": 5951,
+          "host_frame": 5950,
           "runtime_frame": 2405,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -9784,6 +9784,20 @@
           "node_index": 30,
           "node_id": "gm_c3",
           "accepted_actions_before": 171,
+          "accepted_actions_after": 172
+        },
+        {
+          "action_id": 172,
+          "host_frame": 5951,
+          "runtime_frame": 2405,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 30,
+          "node_id": "gm_c3",
+          "accepted_actions_before": 172,
           "accepted_actions_after": 172
         },
         {
@@ -9801,22 +9815,8 @@
           "accepted_actions_after": 172
         },
         {
-          "action_id": 172,
-          "host_frame": 5953,
-          "runtime_frame": 2405,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 30,
-          "node_id": "gm_c3",
-          "accepted_actions_before": 172,
-          "accepted_actions_after": 172
-        },
-        {
           "action_id": 173,
-          "host_frame": 5967,
+          "host_frame": 5966,
           "runtime_frame": 2419,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -9826,6 +9826,20 @@
           "node_index": 30,
           "node_id": "gm_c3",
           "accepted_actions_before": 172,
+          "accepted_actions_after": 173
+        },
+        {
+          "action_id": 173,
+          "host_frame": 5967,
+          "runtime_frame": 2419,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 30,
+          "node_id": "gm_c3",
+          "accepted_actions_before": 173,
           "accepted_actions_after": 173
         },
         {
@@ -9843,22 +9857,8 @@
           "accepted_actions_after": 173
         },
         {
-          "action_id": 173,
-          "host_frame": 5969,
-          "runtime_frame": 2419,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 30,
-          "node_id": "gm_c3",
-          "accepted_actions_before": 173,
-          "accepted_actions_after": 173
-        },
-        {
           "action_id": 174,
-          "host_frame": 5983,
+          "host_frame": 5982,
           "runtime_frame": 2433,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -9868,6 +9868,20 @@
           "node_index": 30,
           "node_id": "gm_c3",
           "accepted_actions_before": 173,
+          "accepted_actions_after": 174
+        },
+        {
+          "action_id": 174,
+          "host_frame": 5983,
+          "runtime_frame": 2433,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 30,
+          "node_id": "gm_c3",
+          "accepted_actions_before": 174,
           "accepted_actions_after": 174
         },
         {
@@ -9885,22 +9899,8 @@
           "accepted_actions_after": 174
         },
         {
-          "action_id": 174,
-          "host_frame": 5985,
-          "runtime_frame": 2433,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 30,
-          "node_id": "gm_c3",
-          "accepted_actions_before": 174,
-          "accepted_actions_after": 174
-        },
-        {
           "action_id": 175,
-          "host_frame": 5999,
+          "host_frame": 5998,
           "runtime_frame": 2447,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -9910,6 +9910,20 @@
           "node_index": 30,
           "node_id": "gm_c3",
           "accepted_actions_before": 174,
+          "accepted_actions_after": 175
+        },
+        {
+          "action_id": 175,
+          "host_frame": 5999,
+          "runtime_frame": 2447,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 30,
+          "node_id": "gm_c3",
+          "accepted_actions_before": 175,
           "accepted_actions_after": 175
         },
         {
@@ -9927,18 +9941,18 @@
           "accepted_actions_after": 175
         },
         {
-          "action_id": 175,
-          "host_frame": 6001,
-          "runtime_frame": 2447,
+          "action_id": 176,
+          "host_frame": 6014,
+          "runtime_frame": 2461,
           "requested": "A",
           "requested_mask": "0x00000200",
           "observed_keys": "0x0400",
           "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 30,
-          "node_id": "gm_c3",
+          "phase": "boot",
+          "node_index": 31,
+          "node_id": "gm_c4",
           "accepted_actions_before": 175,
-          "accepted_actions_after": 175
+          "accepted_actions_after": 176
         },
         {
           "action_id": 176,
@@ -9951,7 +9965,7 @@
           "phase": "boot",
           "node_index": 31,
           "node_id": "gm_c4",
-          "accepted_actions_before": 175,
+          "accepted_actions_before": 176,
           "accepted_actions_after": 176
         },
         {
@@ -9969,22 +9983,8 @@
           "accepted_actions_after": 176
         },
         {
-          "action_id": 176,
-          "host_frame": 6017,
-          "runtime_frame": 2461,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "boot",
-          "node_index": 31,
-          "node_id": "gm_c4",
-          "accepted_actions_before": 176,
-          "accepted_actions_after": 176
-        },
-        {
           "action_id": 177,
-          "host_frame": 6066,
+          "host_frame": 6065,
           "runtime_frame": 2475,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -9994,6 +9994,20 @@
           "node_index": 31,
           "node_id": "gm_c4",
           "accepted_actions_before": 176,
+          "accepted_actions_after": 177
+        },
+        {
+          "action_id": 177,
+          "host_frame": 6066,
+          "runtime_frame": 2475,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 31,
+          "node_id": "gm_c4",
+          "accepted_actions_before": 177,
           "accepted_actions_after": 177
         },
         {
@@ -10011,22 +10025,8 @@
           "accepted_actions_after": 177
         },
         {
-          "action_id": 177,
-          "host_frame": 6068,
-          "runtime_frame": 2475,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 31,
-          "node_id": "gm_c4",
-          "accepted_actions_before": 177,
-          "accepted_actions_after": 177
-        },
-        {
           "action_id": 178,
-          "host_frame": 6082,
+          "host_frame": 6081,
           "runtime_frame": 2489,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -10036,6 +10036,20 @@
           "node_index": 31,
           "node_id": "gm_c4",
           "accepted_actions_before": 177,
+          "accepted_actions_after": 178
+        },
+        {
+          "action_id": 178,
+          "host_frame": 6082,
+          "runtime_frame": 2489,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 31,
+          "node_id": "gm_c4",
+          "accepted_actions_before": 178,
           "accepted_actions_after": 178
         },
         {
@@ -10053,22 +10067,8 @@
           "accepted_actions_after": 178
         },
         {
-          "action_id": 178,
-          "host_frame": 6084,
-          "runtime_frame": 2489,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 31,
-          "node_id": "gm_c4",
-          "accepted_actions_before": 178,
-          "accepted_actions_after": 178
-        },
-        {
           "action_id": 179,
-          "host_frame": 6098,
+          "host_frame": 6097,
           "runtime_frame": 2503,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -10078,6 +10078,20 @@
           "node_index": 31,
           "node_id": "gm_c4",
           "accepted_actions_before": 178,
+          "accepted_actions_after": 179
+        },
+        {
+          "action_id": 179,
+          "host_frame": 6098,
+          "runtime_frame": 2503,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 31,
+          "node_id": "gm_c4",
+          "accepted_actions_before": 179,
           "accepted_actions_after": 179
         },
         {
@@ -10095,22 +10109,8 @@
           "accepted_actions_after": 179
         },
         {
-          "action_id": 179,
-          "host_frame": 6100,
-          "runtime_frame": 2503,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 31,
-          "node_id": "gm_c4",
-          "accepted_actions_before": 179,
-          "accepted_actions_after": 179
-        },
-        {
           "action_id": 180,
-          "host_frame": 6114,
+          "host_frame": 6113,
           "runtime_frame": 2517,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -10120,6 +10120,20 @@
           "node_index": 31,
           "node_id": "gm_c4",
           "accepted_actions_before": 179,
+          "accepted_actions_after": 180
+        },
+        {
+          "action_id": 180,
+          "host_frame": 6114,
+          "runtime_frame": 2517,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 31,
+          "node_id": "gm_c4",
+          "accepted_actions_before": 180,
           "accepted_actions_after": 180
         },
         {
@@ -10137,22 +10151,8 @@
           "accepted_actions_after": 180
         },
         {
-          "action_id": 180,
-          "host_frame": 6116,
-          "runtime_frame": 2517,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 31,
-          "node_id": "gm_c4",
-          "accepted_actions_before": 180,
-          "accepted_actions_after": 180
-        },
-        {
           "action_id": 181,
-          "host_frame": 6130,
+          "host_frame": 6129,
           "runtime_frame": 2531,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -10162,6 +10162,20 @@
           "node_index": 31,
           "node_id": "gm_c4",
           "accepted_actions_before": 180,
+          "accepted_actions_after": 181
+        },
+        {
+          "action_id": 181,
+          "host_frame": 6130,
+          "runtime_frame": 2531,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 31,
+          "node_id": "gm_c4",
+          "accepted_actions_before": 181,
           "accepted_actions_after": 181
         },
         {
@@ -10179,22 +10193,8 @@
           "accepted_actions_after": 181
         },
         {
-          "action_id": 181,
-          "host_frame": 6132,
-          "runtime_frame": 2531,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 31,
-          "node_id": "gm_c4",
-          "accepted_actions_before": 181,
-          "accepted_actions_after": 181
-        },
-        {
           "action_id": 182,
-          "host_frame": 6146,
+          "host_frame": 6145,
           "runtime_frame": 2545,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -10208,7 +10208,7 @@
         },
         {
           "action_id": 182,
-          "host_frame": 6147,
+          "host_frame": 6146,
           "runtime_frame": 2545,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -10222,7 +10222,7 @@
         },
         {
           "action_id": 182,
-          "host_frame": 6148,
+          "host_frame": 6147,
           "runtime_frame": 2545,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -20761,7 +20761,7 @@
             255,
             255
           ],
-          "host_frame": 5921
+          "host_frame": 5920
         },
         {
           "offset": 576,
@@ -20790,7 +20790,7 @@
             255,
             255
           ],
-          "host_frame": 5922
+          "host_frame": 5921
         },
         {
           "offset": 576,
@@ -20819,7 +20819,7 @@
             255,
             255
           ],
-          "host_frame": 5936
+          "host_frame": 5935
         },
         {
           "offset": 576,
@@ -20848,7 +20848,7 @@
             255,
             255
           ],
-          "host_frame": 5938
+          "host_frame": 5937
         },
         {
           "offset": 576,
@@ -20877,7 +20877,7 @@
             255,
             255
           ],
-          "host_frame": 5952
+          "host_frame": 5951
         },
         {
           "offset": 576,
@@ -20906,7 +20906,7 @@
             255,
             255
           ],
-          "host_frame": 5954
+          "host_frame": 5953
         },
         {
           "offset": 576,
@@ -20935,7 +20935,7 @@
             255,
             255
           ],
-          "host_frame": 5968
+          "host_frame": 5967
         },
         {
           "offset": 576,
@@ -20964,7 +20964,7 @@
             255,
             255
           ],
-          "host_frame": 5970
+          "host_frame": 5969
         },
         {
           "offset": 576,
@@ -20993,7 +20993,7 @@
             255,
             255
           ],
-          "host_frame": 5984
+          "host_frame": 5983
         },
         {
           "offset": 576,
@@ -21022,7 +21022,7 @@
             255,
             255
           ],
-          "host_frame": 5986
+          "host_frame": 5985
         },
         {
           "offset": 576,
@@ -21051,7 +21051,7 @@
             255,
             255
           ],
-          "host_frame": 6000
+          "host_frame": 5999
         },
         {
           "offset": 576,
@@ -21080,7 +21080,7 @@
             255,
             255
           ],
-          "host_frame": 6002
+          "host_frame": 6001
         },
         {
           "offset": 576,
@@ -21109,7 +21109,7 @@
             255,
             255
           ],
-          "host_frame": 6015
+          "host_frame": 6014
         },
         {
           "offset": 576,
@@ -21138,7 +21138,7 @@
             255,
             255
           ],
-          "host_frame": 6052
+          "host_frame": 6051
         },
         {
           "offset": 576,
@@ -21167,7 +21167,7 @@
             255,
             255
           ],
-          "host_frame": 6053
+          "host_frame": 6052
         },
         {
           "offset": 576,
@@ -21196,7 +21196,7 @@
             255,
             255
           ],
-          "host_frame": 6067
+          "host_frame": 6066
         },
         {
           "offset": 576,
@@ -21225,7 +21225,7 @@
             255,
             255
           ],
-          "host_frame": 6069
+          "host_frame": 6068
         },
         {
           "offset": 576,
@@ -21254,7 +21254,7 @@
             255,
             255
           ],
-          "host_frame": 6083
+          "host_frame": 6082
         },
         {
           "offset": 576,
@@ -21283,7 +21283,7 @@
             255,
             255
           ],
-          "host_frame": 6085
+          "host_frame": 6084
         },
         {
           "offset": 576,
@@ -21312,7 +21312,7 @@
             255,
             255
           ],
-          "host_frame": 6099
+          "host_frame": 6098
         },
         {
           "offset": 576,
@@ -21341,7 +21341,7 @@
             255,
             255
           ],
-          "host_frame": 6101
+          "host_frame": 6100
         },
         {
           "offset": 576,
@@ -21370,7 +21370,7 @@
             255,
             255
           ],
-          "host_frame": 6115
+          "host_frame": 6114
         },
         {
           "offset": 576,
@@ -21399,7 +21399,7 @@
             255,
             255
           ],
-          "host_frame": 6117
+          "host_frame": 6116
         },
         {
           "offset": 576,
@@ -21428,7 +21428,7 @@
             255,
             255
           ],
-          "host_frame": 6131
+          "host_frame": 6130
         },
         {
           "offset": 576,
@@ -21457,7 +21457,7 @@
             255,
             255
           ],
-          "host_frame": 6133
+          "host_frame": 6132
         },
         {
           "offset": 576,
@@ -21486,7 +21486,7 @@
             255,
             255
           ],
-          "host_frame": 6146
+          "host_frame": 6145
         }
       ],
       "stall": null,
@@ -21496,7 +21496,7 @@
         "bytes": 18652,
         "sha256": "6fb92f856695319b2c9230c0030c5ccfde1f2d5d837be3dff7f08f44563c1f45",
         "frame": {
-          "number": 6149,
+          "number": 6148,
           "size": [
             237,
             144
@@ -21507,7 +21507,7 @@
         "node_id": "gm_c4"
       },
       "end_frame": {
-        "number": 6164,
+        "number": 6163,
         "size": [
           237,
           144
@@ -21517,13 +21517,13 @@
       },
       "audio_evidence": {
         "backend": "SwanSong normalized native audio ABI",
-        "batches": 6160,
-        "samples": 7835522,
+        "batches": 6159,
+        "samples": 7834250,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -24.663,
-        "peak": 0.166033,
-        "silent_batch_share": 0.005682,
+        "rms_dbfs": -24.654,
+        "peak": 0.167758,
+        "silent_batch_share": 0.00552,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
         "active_nodes": [
@@ -21560,14 +21560,14 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/assets/swansong-playthrough/route-1-audio.wav",
           "bytes": 768044,
-          "sha256": "ab0e0f3306a068150558f47cb0b891051389f7c7d217d911ad0ea1ec45668a8c",
+          "sha256": "e159f091292193da7b9db19c6097d0b185a86ae55df40a69ddf995fb4d8153e2",
           "seconds": 4.0
         }
       },
       "save_state_replay": {
         "ok": true,
         "state_bytes": 332683,
-        "state_sha256": "53703a08b2313ae3c845da862a2a2586019b1d3433895804e594e7e7a7179400",
+        "state_sha256": "46e9fade4cf1100e8db33c012ffa9d02e5a24e2d60d782359cb6ee8dc40a5c0f",
         "expected_frame_sha256": "9450a1495f7335fe71d82ca72764f7e575b12951bcdef634f2b881f781c414f5",
         "restored_frame_sha256": "9450a1495f7335fe71d82ca72764f7e575b12951bcdef634f2b881f781c414f5"
       },
@@ -21583,7 +21583,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              18.471,
+              20.046,
               1.143,
               1.143,
               1.143,
@@ -21593,13 +21593,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 18.471,
-            "dynamic_range": 17.328,
+            "maximum_luma": 20.046,
+            "dynamic_range": 18.903,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.262,
+            "recovery_floor": 4.546,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -21620,18 +21620,18 @@
             "luma_samples": [
               121.416,
               121.416,
-              112.519,
-              102.711,
+              112.514,
+              102.715,
               95.368,
               86.326,
               80.1,
-              70.599,
-              62.025,
+              70.6,
+              62.027,
               53.775,
               47.358,
               39.739,
-              30.76,
-              22.051,
+              30.759,
+              22.047,
               14.366,
               5.19,
               1.644,
@@ -21704,20 +21704,20 @@
             "luma_samples": [
               96.946,
               96.946,
-              87.782,
+              87.777,
               80.689,
               74.729,
               68.501,
               63.073,
-              56.794,
+              56.791,
               50.141,
-              41.481,
+              41.482,
               35.769,
               29.986,
               23.471,
-              17.271,
+              17.269,
               11.385,
-              5.01,
+              5.015,
               1.631,
               1.143,
               1.143,
@@ -21750,7 +21750,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 30,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.867,
+            "black_basin_spike": 3.872,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -21773,18 +21773,18 @@
             "luma_samples": [
               96.894,
               96.894,
-              87.724,
+              87.73,
               80.63,
               74.668,
               68.439,
-              63.035,
+              63.031,
               56.722,
               50.07,
               41.499,
-              35.787,
-              30.023,
+              35.791,
+              30.019,
               23.479,
-              17.281,
+              17.279,
               11.391,
               5.009,
               1.631,
@@ -21843,7 +21843,7 @@
               96.466,
               96.466,
               87.296,
-              80.24,
+              80.235,
               74.316,
               68.117,
               62.742,
@@ -21852,7 +21852,7 @@
               41.278,
               35.596,
               29.863,
-              23.371,
+              23.365,
               17.195,
               11.351,
               5.002,
@@ -21912,17 +21912,17 @@
               93.958,
               93.958,
               84.788,
-              77.944,
+              77.939,
               72.218,
               66.229,
               61.041,
-              54.997,
+              55.001,
               48.587,
               39.986,
               34.514,
               28.97,
               22.694,
-              16.733,
+              16.731,
               11.087,
               4.956,
               1.631,
@@ -21982,18 +21982,18 @@
               98.129,
               88.959,
               81.766,
-              75.705,
+              75.708,
               69.377,
               63.871,
-              57.467,
+              57.463,
               50.712,
               42.117,
               36.306,
-              30.443,
+              30.439,
               23.8,
               17.502,
               11.514,
-              5.034,
+              5.039,
               1.631,
               1.143,
               1.143,
@@ -22026,7 +22026,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.891,
+            "black_basin_spike": 3.896,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -22052,7 +22052,7 @@
               86.943,
               79.918,
               74.02,
-              67.861,
+              67.858,
               62.504,
               56.275,
               49.69,
@@ -22062,7 +22062,7 @@
               23.263,
               17.128,
               11.305,
-              4.999,
+              4.993,
               1.631,
               1.143,
               1.143,
@@ -22095,7 +22095,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.855,
+            "black_basin_spike": 3.85,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -22128,7 +22128,7 @@
               38.601,
               33.353,
               28.048,
-              21.977,
+              21.972,
               16.236,
               10.811,
               4.893,
@@ -22190,16 +22190,16 @@
               85.513,
               78.602,
               72.819,
-              66.774,
+              66.771,
               61.532,
               55.417,
               48.946,
               40.366,
-              34.839,
+              34.835,
               29.238,
               22.891,
-              16.87,
-              11.166,
+              16.872,
+              11.162,
               4.965,
               1.631,
               1.143,
@@ -22258,17 +22258,17 @@
               95.915,
               86.745,
               79.728,
-              73.856,
+              73.853,
               67.699,
               62.367,
               56.146,
               49.568,
-              41.004,
+              41.003,
               35.365,
               29.675,
               23.222,
               17.096,
-              11.299,
+              11.295,
               4.991,
               1.631,
               1.143,
@@ -22327,18 +22327,18 @@
               97.685,
               88.496,
               81.333,
-              75.303,
+              75.301,
               69.007,
               63.551,
               57.153,
               50.435,
               41.921,
-              36.151,
+              36.147,
               30.323,
               23.696,
-              17.436,
+              17.437,
               11.474,
-              5.024,
+              5.029,
               1.631,
               1.143,
               1.143,
@@ -22371,7 +22371,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.881,
+            "black_basin_spike": 3.886,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -22397,16 +22397,16 @@
               87.9,
               80.792,
               74.816,
-              68.575,
+              68.573,
               63.151,
               56.828,
               50.161,
-              41.589,
+              41.587,
               35.861,
               30.079,
               23.524,
               17.311,
-              11.412,
+              11.408,
               5.013,
               1.631,
               1.143,
@@ -22464,18 +22464,18 @@
               96.496,
               96.496,
               87.327,
-              80.265,
-              74.339,
+              80.271,
+              74.337,
               68.139,
               62.761,
               56.489,
-              49.874,
+              49.869,
               41.295,
               35.615,
               29.877,
               23.373,
-              17.206,
-              11.35,
+              17.205,
+              11.354,
               5.002,
               1.631,
               1.143,
@@ -22534,18 +22534,18 @@
               94.45,
               85.28,
               78.392,
-              72.634,
+              72.632,
               66.604,
               61.375,
               55.293,
               48.843,
               40.233,
-              34.724,
+              34.72,
               29.138,
               22.822,
               16.82,
-              11.136,
-              4.966,
+              11.14,
+              4.96,
               1.631,
               1.143,
               1.143,
@@ -22578,7 +22578,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.822,
+            "black_basin_spike": 3.817,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -22601,18 +22601,18 @@
             "luma_samples": [
               95.878,
               95.878,
-              86.709,
+              86.714,
               79.696,
               73.815,
               67.667,
               62.341,
-              56.117,
+              56.113,
               49.541,
               40.992,
               35.361,
-              29.678,
+              29.674,
               23.215,
-              17.097,
+              17.098,
               11.289,
               4.989,
               1.631,
@@ -22670,16 +22670,16 @@
             "luma_samples": [
               95.403,
               95.403,
-              86.239,
+              86.234,
               79.265,
               73.425,
-              67.319,
+              67.322,
               62.022,
               55.849,
               49.321,
               40.727,
-              35.138,
-              29.487,
+              35.142,
+              29.483,
               23.078,
               17.0,
               11.234,
@@ -22743,16 +22743,16 @@
               79.947,
               74.051,
               67.89,
-              62.531,
+              62.527,
               56.311,
               49.728,
               41.069,
               35.423,
-              29.709,
+              29.705,
               23.257,
               17.121,
               11.302,
-              4.994,
+              4.999,
               1.631,
               1.143,
               1.143,
@@ -22785,7 +22785,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.85,
+            "black_basin_spike": 3.856,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -22808,16 +22808,16 @@
             "luma_samples": [
               91.678,
               91.678,
-              82.514,
+              82.509,
               75.832,
-              70.287,
+              70.289,
               64.475,
               59.485,
               53.593,
               47.358,
               38.892,
               33.597,
-              28.25,
+              28.246,
               22.123,
               16.341,
               10.869,
@@ -22879,7 +22879,7 @@
               95.247,
               86.077,
               79.125,
-              73.304,
+              73.301,
               67.209,
               61.917,
               55.771,
@@ -22890,7 +22890,7 @@
               23.03,
               16.963,
               11.216,
-              4.981,
+              4.976,
               1.631,
               1.143,
               1.143,
@@ -22923,7 +22923,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.838,
+            "black_basin_spike": 3.833,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -22946,13 +22946,13 @@
             "luma_samples": [
               95.885,
               95.885,
-              86.716,
+              86.721,
               79.701,
               73.828,
               67.677,
               62.347,
-              56.128,
-              49.558,
+              56.132,
+              49.553,
               40.988,
               35.353,
               29.666,
@@ -23016,16 +23016,16 @@
               97.918,
               97.918,
               88.749,
-              81.578,
+              81.573,
               75.528,
               69.218,
               63.727,
-              57.341,
+              57.337,
               50.602,
               42.011,
               36.217,
               30.367,
-              23.75,
+              23.745,
               17.464,
               11.492,
               5.03,
@@ -23084,13 +23084,13 @@
             "luma_samples": [
               97.298,
               97.298,
-              88.115,
+              88.11,
               80.977,
               74.976,
               68.713,
               63.288,
               56.921,
-              50.234,
+              50.239,
               41.727,
               35.984,
               30.191,
@@ -23154,16 +23154,16 @@
               96.724,
               96.724,
               87.555,
-              80.479,
+              80.474,
               74.525,
               68.31,
               62.916,
-              56.62,
+              56.624,
               49.981,
               41.414,
               35.716,
-              29.961,
-              23.44,
+              29.965,
+              23.435,
               17.249,
               11.374,
               5.006,
@@ -23218,21 +23218,21 @@
             "declared_transition": "fade",
             "expected_fade": true,
             "started_at_host_frame": 5872,
-            "sample_count": 49,
+            "sample_count": 48,
             "luma_samples": [
               95.394,
               95.394,
               86.224,
-              79.267,
+              79.262,
               73.426,
               67.324,
               62.021,
               55.865,
-              49.346,
+              49.341,
               40.696,
-              35.111,
+              35.115,
               29.452,
-              23.069,
+              23.064,
               16.987,
               11.228,
               4.979,
@@ -23254,19 +23254,18 @@
               1.143,
               1.143,
               1.143,
-              1.143,
               1.227,
               4.584,
-              10.8,
+              10.797,
               16.278,
               23.676,
               29.371,
               34.057,
-              40.541,
-              46.458,
-              53.912,
+              40.546,
+              46.456,
+              53.917,
               59.517,
-              63.937,
+              63.939,
               69.777,
               75.805
             ],
@@ -23274,7 +23273,7 @@
             "maximum_luma": 95.394,
             "dynamic_range": 94.25,
             "distinct_luma_levels": 31,
-            "dark_frame_count": 22,
+            "dark_frame_count": 21,
             "black_basin_spike": 3.836,
             "final_luma": 75.805,
             "recovery_floor": 18.108,
@@ -23293,22 +23292,22 @@
             "node_type": "scene",
             "declared_transition": "fade",
             "expected_fade": true,
-            "started_at_host_frame": 6015,
+            "started_at_host_frame": 6014,
             "sample_count": 37,
             "luma_samples": [
               94.518,
               94.518,
               85.139,
-              77.671,
+              77.675,
               71.815,
               66.029,
-              61.06,
-              55.236,
-              48.841,
+              61.058,
+              55.241,
+              48.839,
               39.641,
-              34.034,
+              34.038,
               28.775,
-              22.818,
+              22.813,
               16.641,
               10.934,
               4.847,
@@ -23320,10 +23319,10 @@
               1.143,
               1.143,
               1.227,
-              4.584,
+              4.586,
               10.797,
-              16.278,
-              23.681,
+              16.28,
+              23.676,
               29.371,
               34.057,
               40.546,
@@ -23372,14 +23371,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/runtime-local/gm-name-tag-crisis.wsc",
         "bytes": 8388608,
-        "sha256": "ec34f092defc3b3926b9903809b7989ae364f3fdfbe786e43f11c2c6378ffccf",
-        "stored_checksum": "0xb46d",
-        "computed_checksum": "0xb46d",
+        "sha256": "dcfb27bd7df83226a63576ff5fcc6d2a1c770adc6c32c8d77f2cfbdd7fb55943",
+        "stored_checksum": "0xbd7d",
+        "computed_checksum": "0xbd7d",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 19.662
+      "wall_time_seconds": 22.054
     },
     {
       "ok": true,
@@ -23541,7 +23540,7 @@
       ],
       "mailbox_seen_at_host_frame": 1,
       "mailbox_offset": 576,
-      "frames_run": 6175,
+      "frames_run": 6174,
       "input_actions": [
         {
           "id": 1,
@@ -25429,7 +25428,7 @@
           "id": 172,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5949,
+          "queued_at_host_frame": 5948,
           "accepted_actions_before": 170,
           "accepted_actions_after": 171,
           "observed_keys": [
@@ -25441,7 +25440,7 @@
           "id": 173,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5965,
+          "queued_at_host_frame": 5964,
           "accepted_actions_before": 171,
           "accepted_actions_after": 172,
           "observed_keys": [
@@ -25453,7 +25452,7 @@
           "id": 174,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5981,
+          "queued_at_host_frame": 5980,
           "accepted_actions_before": 172,
           "accepted_actions_after": 173,
           "observed_keys": [
@@ -25465,7 +25464,7 @@
           "id": 175,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5997,
+          "queued_at_host_frame": 5996,
           "accepted_actions_before": 173,
           "accepted_actions_after": 174,
           "observed_keys": [
@@ -25477,7 +25476,7 @@
           "id": 176,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6013,
+          "queued_at_host_frame": 6012,
           "accepted_actions_before": 174,
           "accepted_actions_after": 175,
           "observed_keys": [
@@ -25489,7 +25488,7 @@
           "id": 177,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6029,
+          "queued_at_host_frame": 6028,
           "accepted_actions_before": 175,
           "accepted_actions_after": 176,
           "observed_keys": [
@@ -25500,7 +25499,7 @@
           "id": 178,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6080,
+          "queued_at_host_frame": 6079,
           "accepted_actions_before": 176,
           "accepted_actions_after": 177,
           "observed_keys": [
@@ -25512,7 +25511,7 @@
           "id": 179,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6096,
+          "queued_at_host_frame": 6095,
           "accepted_actions_before": 177,
           "accepted_actions_after": 178,
           "observed_keys": [
@@ -25524,7 +25523,7 @@
           "id": 180,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6112,
+          "queued_at_host_frame": 6111,
           "accepted_actions_before": 178,
           "accepted_actions_after": 179,
           "observed_keys": [
@@ -25536,7 +25535,7 @@
           "id": 181,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6128,
+          "queued_at_host_frame": 6127,
           "accepted_actions_before": 179,
           "accepted_actions_after": 180,
           "observed_keys": [
@@ -25548,7 +25547,7 @@
           "id": 182,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6144,
+          "queued_at_host_frame": 6143,
           "accepted_actions_before": 180,
           "accepted_actions_after": 181,
           "observed_keys": [
@@ -25560,7 +25559,7 @@
           "id": 183,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6160,
+          "queued_at_host_frame": 6159,
           "accepted_actions_before": 181,
           "accepted_actions_after": 182,
           "observed_keys": [
@@ -32754,7 +32753,7 @@
         },
         {
           "action_id": 172,
-          "host_frame": 5950,
+          "host_frame": 5949,
           "runtime_frame": 2404,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -32764,6 +32763,20 @@
           "node_index": 34,
           "node_id": "gm_d3",
           "accepted_actions_before": 170,
+          "accepted_actions_after": 171
+        },
+        {
+          "action_id": 172,
+          "host_frame": 5950,
+          "runtime_frame": 2404,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 34,
+          "node_id": "gm_d3",
+          "accepted_actions_before": 171,
           "accepted_actions_after": 171
         },
         {
@@ -32781,22 +32794,8 @@
           "accepted_actions_after": 171
         },
         {
-          "action_id": 172,
-          "host_frame": 5952,
-          "runtime_frame": 2404,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 34,
-          "node_id": "gm_d3",
-          "accepted_actions_before": 171,
-          "accepted_actions_after": 171
-        },
-        {
           "action_id": 173,
-          "host_frame": 5966,
+          "host_frame": 5965,
           "runtime_frame": 2418,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -32806,6 +32805,20 @@
           "node_index": 34,
           "node_id": "gm_d3",
           "accepted_actions_before": 171,
+          "accepted_actions_after": 172
+        },
+        {
+          "action_id": 173,
+          "host_frame": 5966,
+          "runtime_frame": 2418,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 34,
+          "node_id": "gm_d3",
+          "accepted_actions_before": 172,
           "accepted_actions_after": 172
         },
         {
@@ -32823,22 +32836,8 @@
           "accepted_actions_after": 172
         },
         {
-          "action_id": 173,
-          "host_frame": 5968,
-          "runtime_frame": 2418,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 34,
-          "node_id": "gm_d3",
-          "accepted_actions_before": 172,
-          "accepted_actions_after": 172
-        },
-        {
           "action_id": 174,
-          "host_frame": 5982,
+          "host_frame": 5981,
           "runtime_frame": 2432,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -32848,6 +32847,20 @@
           "node_index": 34,
           "node_id": "gm_d3",
           "accepted_actions_before": 172,
+          "accepted_actions_after": 173
+        },
+        {
+          "action_id": 174,
+          "host_frame": 5982,
+          "runtime_frame": 2432,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 34,
+          "node_id": "gm_d3",
+          "accepted_actions_before": 173,
           "accepted_actions_after": 173
         },
         {
@@ -32865,22 +32878,8 @@
           "accepted_actions_after": 173
         },
         {
-          "action_id": 174,
-          "host_frame": 5984,
-          "runtime_frame": 2432,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 34,
-          "node_id": "gm_d3",
-          "accepted_actions_before": 173,
-          "accepted_actions_after": 173
-        },
-        {
           "action_id": 175,
-          "host_frame": 5998,
+          "host_frame": 5997,
           "runtime_frame": 2446,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -32890,6 +32889,20 @@
           "node_index": 34,
           "node_id": "gm_d3",
           "accepted_actions_before": 173,
+          "accepted_actions_after": 174
+        },
+        {
+          "action_id": 175,
+          "host_frame": 5998,
+          "runtime_frame": 2446,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 34,
+          "node_id": "gm_d3",
+          "accepted_actions_before": 174,
           "accepted_actions_after": 174
         },
         {
@@ -32907,22 +32920,8 @@
           "accepted_actions_after": 174
         },
         {
-          "action_id": 175,
-          "host_frame": 6000,
-          "runtime_frame": 2446,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 34,
-          "node_id": "gm_d3",
-          "accepted_actions_before": 174,
-          "accepted_actions_after": 174
-        },
-        {
           "action_id": 176,
-          "host_frame": 6014,
+          "host_frame": 6013,
           "runtime_frame": 2460,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -32932,6 +32931,20 @@
           "node_index": 34,
           "node_id": "gm_d3",
           "accepted_actions_before": 174,
+          "accepted_actions_after": 175
+        },
+        {
+          "action_id": 176,
+          "host_frame": 6014,
+          "runtime_frame": 2460,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 34,
+          "node_id": "gm_d3",
+          "accepted_actions_before": 175,
           "accepted_actions_after": 175
         },
         {
@@ -32949,18 +32962,18 @@
           "accepted_actions_after": 175
         },
         {
-          "action_id": 176,
-          "host_frame": 6016,
-          "runtime_frame": 2460,
+          "action_id": 177,
+          "host_frame": 6029,
+          "runtime_frame": 2474,
           "requested": "A",
           "requested_mask": "0x00000200",
           "observed_keys": "0x0400",
           "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 34,
-          "node_id": "gm_d3",
+          "phase": "boot",
+          "node_index": 35,
+          "node_id": "gm_d4",
           "accepted_actions_before": 175,
-          "accepted_actions_after": 175
+          "accepted_actions_after": 176
         },
         {
           "action_id": 177,
@@ -32973,7 +32986,7 @@
           "phase": "boot",
           "node_index": 35,
           "node_id": "gm_d4",
-          "accepted_actions_before": 175,
+          "accepted_actions_before": 176,
           "accepted_actions_after": 176
         },
         {
@@ -32991,22 +33004,8 @@
           "accepted_actions_after": 176
         },
         {
-          "action_id": 177,
-          "host_frame": 6032,
-          "runtime_frame": 2474,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "boot",
-          "node_index": 35,
-          "node_id": "gm_d4",
-          "accepted_actions_before": 176,
-          "accepted_actions_after": 176
-        },
-        {
           "action_id": 178,
-          "host_frame": 6081,
+          "host_frame": 6080,
           "runtime_frame": 2488,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -33016,6 +33015,20 @@
           "node_index": 35,
           "node_id": "gm_d4",
           "accepted_actions_before": 176,
+          "accepted_actions_after": 177
+        },
+        {
+          "action_id": 178,
+          "host_frame": 6081,
+          "runtime_frame": 2488,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 35,
+          "node_id": "gm_d4",
+          "accepted_actions_before": 177,
           "accepted_actions_after": 177
         },
         {
@@ -33033,22 +33046,8 @@
           "accepted_actions_after": 177
         },
         {
-          "action_id": 178,
-          "host_frame": 6083,
-          "runtime_frame": 2488,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 35,
-          "node_id": "gm_d4",
-          "accepted_actions_before": 177,
-          "accepted_actions_after": 177
-        },
-        {
           "action_id": 179,
-          "host_frame": 6097,
+          "host_frame": 6096,
           "runtime_frame": 2502,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -33058,6 +33057,20 @@
           "node_index": 35,
           "node_id": "gm_d4",
           "accepted_actions_before": 177,
+          "accepted_actions_after": 178
+        },
+        {
+          "action_id": 179,
+          "host_frame": 6097,
+          "runtime_frame": 2502,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 35,
+          "node_id": "gm_d4",
+          "accepted_actions_before": 178,
           "accepted_actions_after": 178
         },
         {
@@ -33075,22 +33088,8 @@
           "accepted_actions_after": 178
         },
         {
-          "action_id": 179,
-          "host_frame": 6099,
-          "runtime_frame": 2502,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 35,
-          "node_id": "gm_d4",
-          "accepted_actions_before": 178,
-          "accepted_actions_after": 178
-        },
-        {
           "action_id": 180,
-          "host_frame": 6113,
+          "host_frame": 6112,
           "runtime_frame": 2516,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -33100,6 +33099,20 @@
           "node_index": 35,
           "node_id": "gm_d4",
           "accepted_actions_before": 178,
+          "accepted_actions_after": 179
+        },
+        {
+          "action_id": 180,
+          "host_frame": 6113,
+          "runtime_frame": 2516,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 35,
+          "node_id": "gm_d4",
+          "accepted_actions_before": 179,
           "accepted_actions_after": 179
         },
         {
@@ -33117,22 +33130,8 @@
           "accepted_actions_after": 179
         },
         {
-          "action_id": 180,
-          "host_frame": 6115,
-          "runtime_frame": 2516,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 35,
-          "node_id": "gm_d4",
-          "accepted_actions_before": 179,
-          "accepted_actions_after": 179
-        },
-        {
           "action_id": 181,
-          "host_frame": 6129,
+          "host_frame": 6128,
           "runtime_frame": 2530,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -33142,6 +33141,20 @@
           "node_index": 35,
           "node_id": "gm_d4",
           "accepted_actions_before": 179,
+          "accepted_actions_after": 180
+        },
+        {
+          "action_id": 181,
+          "host_frame": 6129,
+          "runtime_frame": 2530,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 35,
+          "node_id": "gm_d4",
+          "accepted_actions_before": 180,
           "accepted_actions_after": 180
         },
         {
@@ -33159,22 +33172,8 @@
           "accepted_actions_after": 180
         },
         {
-          "action_id": 181,
-          "host_frame": 6131,
-          "runtime_frame": 2530,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 35,
-          "node_id": "gm_d4",
-          "accepted_actions_before": 180,
-          "accepted_actions_after": 180
-        },
-        {
           "action_id": 182,
-          "host_frame": 6145,
+          "host_frame": 6144,
           "runtime_frame": 2544,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -33184,6 +33183,20 @@
           "node_index": 35,
           "node_id": "gm_d4",
           "accepted_actions_before": 180,
+          "accepted_actions_after": 181
+        },
+        {
+          "action_id": 182,
+          "host_frame": 6145,
+          "runtime_frame": 2544,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 35,
+          "node_id": "gm_d4",
+          "accepted_actions_before": 181,
           "accepted_actions_after": 181
         },
         {
@@ -33201,22 +33214,8 @@
           "accepted_actions_after": 181
         },
         {
-          "action_id": 182,
-          "host_frame": 6147,
-          "runtime_frame": 2544,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 35,
-          "node_id": "gm_d4",
-          "accepted_actions_before": 181,
-          "accepted_actions_after": 181
-        },
-        {
           "action_id": 183,
-          "host_frame": 6161,
+          "host_frame": 6160,
           "runtime_frame": 2558,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -33230,7 +33229,7 @@
         },
         {
           "action_id": 183,
-          "host_frame": 6162,
+          "host_frame": 6161,
           "runtime_frame": 2558,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -33244,7 +33243,7 @@
         },
         {
           "action_id": 183,
-          "host_frame": 6163,
+          "host_frame": 6162,
           "runtime_frame": 2558,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -43812,7 +43811,7 @@
             255,
             255
           ],
-          "host_frame": 5936
+          "host_frame": 5935
         },
         {
           "offset": 576,
@@ -43841,7 +43840,7 @@
             255,
             255
           ],
-          "host_frame": 5937
+          "host_frame": 5936
         },
         {
           "offset": 576,
@@ -43870,7 +43869,7 @@
             255,
             255
           ],
-          "host_frame": 5951
+          "host_frame": 5950
         },
         {
           "offset": 576,
@@ -43899,7 +43898,7 @@
             255,
             255
           ],
-          "host_frame": 5953
+          "host_frame": 5952
         },
         {
           "offset": 576,
@@ -43928,7 +43927,7 @@
             255,
             255
           ],
-          "host_frame": 5967
+          "host_frame": 5966
         },
         {
           "offset": 576,
@@ -43957,7 +43956,7 @@
             255,
             255
           ],
-          "host_frame": 5969
+          "host_frame": 5968
         },
         {
           "offset": 576,
@@ -43986,7 +43985,7 @@
             255,
             255
           ],
-          "host_frame": 5983
+          "host_frame": 5982
         },
         {
           "offset": 576,
@@ -44015,7 +44014,7 @@
             255,
             255
           ],
-          "host_frame": 5985
+          "host_frame": 5984
         },
         {
           "offset": 576,
@@ -44044,7 +44043,7 @@
             255,
             255
           ],
-          "host_frame": 5999
+          "host_frame": 5998
         },
         {
           "offset": 576,
@@ -44073,7 +44072,7 @@
             255,
             255
           ],
-          "host_frame": 6001
+          "host_frame": 6000
         },
         {
           "offset": 576,
@@ -44102,7 +44101,7 @@
             255,
             255
           ],
-          "host_frame": 6015
+          "host_frame": 6014
         },
         {
           "offset": 576,
@@ -44131,7 +44130,7 @@
             255,
             255
           ],
-          "host_frame": 6017
+          "host_frame": 6016
         },
         {
           "offset": 576,
@@ -44160,7 +44159,7 @@
             255,
             255
           ],
-          "host_frame": 6030
+          "host_frame": 6029
         },
         {
           "offset": 576,
@@ -44189,7 +44188,7 @@
             255,
             255
           ],
-          "host_frame": 6067
+          "host_frame": 6066
         },
         {
           "offset": 576,
@@ -44218,7 +44217,7 @@
             255,
             255
           ],
-          "host_frame": 6068
+          "host_frame": 6067
         },
         {
           "offset": 576,
@@ -44247,7 +44246,7 @@
             255,
             255
           ],
-          "host_frame": 6082
+          "host_frame": 6081
         },
         {
           "offset": 576,
@@ -44276,7 +44275,7 @@
             255,
             255
           ],
-          "host_frame": 6084
+          "host_frame": 6083
         },
         {
           "offset": 576,
@@ -44305,7 +44304,7 @@
             255,
             255
           ],
-          "host_frame": 6098
+          "host_frame": 6097
         },
         {
           "offset": 576,
@@ -44334,7 +44333,7 @@
             255,
             255
           ],
-          "host_frame": 6100
+          "host_frame": 6099
         },
         {
           "offset": 576,
@@ -44363,7 +44362,7 @@
             255,
             255
           ],
-          "host_frame": 6114
+          "host_frame": 6113
         },
         {
           "offset": 576,
@@ -44392,7 +44391,7 @@
             255,
             255
           ],
-          "host_frame": 6116
+          "host_frame": 6115
         },
         {
           "offset": 576,
@@ -44421,7 +44420,7 @@
             255,
             255
           ],
-          "host_frame": 6130
+          "host_frame": 6129
         },
         {
           "offset": 576,
@@ -44450,7 +44449,7 @@
             255,
             255
           ],
-          "host_frame": 6132
+          "host_frame": 6131
         },
         {
           "offset": 576,
@@ -44479,7 +44478,7 @@
             255,
             255
           ],
-          "host_frame": 6146
+          "host_frame": 6145
         },
         {
           "offset": 576,
@@ -44508,7 +44507,7 @@
             255,
             255
           ],
-          "host_frame": 6148
+          "host_frame": 6147
         },
         {
           "offset": 576,
@@ -44537,7 +44536,7 @@
             255,
             255
           ],
-          "host_frame": 6161
+          "host_frame": 6160
         }
       ],
       "stall": null,
@@ -44547,7 +44546,7 @@
         "bytes": 18888,
         "sha256": "c7d6df89425abe02952f12b9a24d2480b10d5caba9fb4d4a56e66922697e7719",
         "frame": {
-          "number": 6160,
+          "number": 6159,
           "size": [
             237,
             144
@@ -44558,7 +44557,7 @@
         "node_id": "gm_d4"
       },
       "end_frame": {
-        "number": 6175,
+        "number": 6174,
         "size": [
           237,
           144
@@ -44568,13 +44567,13 @@
       },
       "audio_evidence": {
         "backend": "SwanSong normalized native audio ABI",
-        "batches": 6175,
-        "samples": 7854602,
+        "batches": 6174,
+        "samples": 7853330,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -24.649,
-        "peak": 0.166033,
-        "silent_batch_share": 0.005992,
+        "rms_dbfs": -24.646,
+        "peak": 0.167758,
+        "silent_batch_share": 0.005831,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
         "active_nodes": [
@@ -44611,7 +44610,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/assets/swansong-playthrough/route-2-audio.wav",
           "bytes": 768044,
-          "sha256": "ab0e0f3306a068150558f47cb0b891051389f7c7d217d911ad0ea1ec45668a8c",
+          "sha256": "e159f091292193da7b9db19c6097d0b185a86ae55df40a69ddf995fb4d8153e2",
           "seconds": 4.0
         }
       },
@@ -44628,7 +44627,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              18.471,
+              20.046,
               1.143,
               1.143,
               1.143,
@@ -44638,13 +44637,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 18.471,
-            "dynamic_range": 17.328,
+            "maximum_luma": 20.046,
+            "dynamic_range": 18.903,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.262,
+            "recovery_floor": 4.546,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -44665,18 +44664,18 @@
             "luma_samples": [
               121.416,
               121.416,
-              112.519,
-              102.711,
+              112.514,
+              102.715,
               95.368,
               86.326,
               80.1,
-              70.599,
-              62.025,
+              70.6,
+              62.027,
               53.775,
               47.358,
               39.739,
-              30.76,
-              22.051,
+              30.759,
+              22.047,
               14.366,
               5.19,
               1.644,
@@ -44749,20 +44748,20 @@
             "luma_samples": [
               96.946,
               96.946,
-              87.782,
+              87.777,
               80.689,
               74.729,
               68.501,
               63.073,
-              56.794,
+              56.791,
               50.141,
-              41.481,
+              41.482,
               35.769,
               29.986,
               23.471,
-              17.271,
+              17.269,
               11.385,
-              5.01,
+              5.015,
               1.631,
               1.143,
               1.143,
@@ -44795,7 +44794,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 30,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.867,
+            "black_basin_spike": 3.872,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -44818,18 +44817,18 @@
             "luma_samples": [
               96.894,
               96.894,
-              87.724,
+              87.73,
               80.63,
               74.668,
               68.439,
-              63.035,
+              63.031,
               56.722,
               50.07,
               41.499,
-              35.787,
-              30.023,
+              35.791,
+              30.019,
               23.479,
-              17.281,
+              17.279,
               11.391,
               5.009,
               1.631,
@@ -44888,7 +44887,7 @@
               96.466,
               96.466,
               87.296,
-              80.24,
+              80.235,
               74.316,
               68.117,
               62.742,
@@ -44897,7 +44896,7 @@
               41.278,
               35.596,
               29.863,
-              23.371,
+              23.365,
               17.195,
               11.351,
               5.002,
@@ -44957,17 +44956,17 @@
               93.958,
               93.958,
               84.788,
-              77.944,
+              77.939,
               72.218,
               66.229,
               61.041,
-              54.997,
+              55.001,
               48.587,
               39.986,
               34.514,
               28.97,
               22.694,
-              16.733,
+              16.731,
               11.087,
               4.956,
               1.631,
@@ -45027,18 +45026,18 @@
               98.129,
               88.959,
               81.766,
-              75.705,
+              75.708,
               69.377,
               63.871,
-              57.467,
+              57.463,
               50.712,
               42.117,
               36.306,
-              30.443,
+              30.439,
               23.8,
               17.502,
               11.514,
-              5.034,
+              5.039,
               1.631,
               1.143,
               1.143,
@@ -45071,7 +45070,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.891,
+            "black_basin_spike": 3.896,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -45097,7 +45096,7 @@
               86.943,
               79.918,
               74.02,
-              67.861,
+              67.858,
               62.504,
               56.275,
               49.69,
@@ -45107,7 +45106,7 @@
               23.263,
               17.128,
               11.305,
-              4.999,
+              4.993,
               1.631,
               1.143,
               1.143,
@@ -45140,7 +45139,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.855,
+            "black_basin_spike": 3.85,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -45173,7 +45172,7 @@
               38.601,
               33.353,
               28.048,
-              21.977,
+              21.972,
               16.236,
               10.811,
               4.893,
@@ -45235,16 +45234,16 @@
               85.513,
               78.602,
               72.819,
-              66.774,
+              66.771,
               61.532,
               55.417,
               48.946,
               40.366,
-              34.839,
+              34.835,
               29.238,
               22.891,
-              16.87,
-              11.166,
+              16.872,
+              11.162,
               4.965,
               1.631,
               1.143,
@@ -45303,17 +45302,17 @@
               95.915,
               86.745,
               79.728,
-              73.856,
+              73.853,
               67.699,
               62.367,
               56.146,
               49.568,
-              41.004,
+              41.003,
               35.365,
               29.675,
               23.222,
               17.096,
-              11.299,
+              11.295,
               4.991,
               1.631,
               1.143,
@@ -45372,18 +45371,18 @@
               97.685,
               88.496,
               81.333,
-              75.303,
+              75.301,
               69.007,
               63.551,
               57.153,
               50.435,
               41.921,
-              36.151,
+              36.147,
               30.323,
               23.696,
-              17.436,
+              17.437,
               11.474,
-              5.024,
+              5.029,
               1.631,
               1.143,
               1.143,
@@ -45416,7 +45415,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.881,
+            "black_basin_spike": 3.886,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -45442,16 +45441,16 @@
               87.9,
               80.792,
               74.816,
-              68.575,
+              68.573,
               63.151,
               56.828,
               50.161,
-              41.589,
+              41.587,
               35.861,
               30.079,
               23.524,
               17.311,
-              11.412,
+              11.408,
               5.013,
               1.631,
               1.143,
@@ -45509,18 +45508,18 @@
               96.496,
               96.496,
               87.327,
-              80.265,
-              74.339,
+              80.271,
+              74.337,
               68.139,
               62.761,
               56.489,
-              49.874,
+              49.869,
               41.295,
               35.615,
               29.877,
               23.373,
-              17.206,
-              11.35,
+              17.205,
+              11.354,
               5.002,
               1.631,
               1.143,
@@ -45579,18 +45578,18 @@
               94.45,
               85.28,
               78.392,
-              72.634,
+              72.632,
               66.604,
               61.375,
               55.293,
               48.843,
               40.233,
-              34.724,
+              34.72,
               29.138,
               22.822,
               16.82,
-              11.136,
-              4.966,
+              11.14,
+              4.96,
               1.631,
               1.143,
               1.143,
@@ -45623,7 +45622,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.822,
+            "black_basin_spike": 3.817,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -45646,18 +45645,18 @@
             "luma_samples": [
               95.878,
               95.878,
-              86.709,
+              86.714,
               79.696,
               73.815,
               67.667,
               62.341,
-              56.117,
+              56.113,
               49.541,
               40.992,
               35.361,
-              29.678,
+              29.674,
               23.215,
-              17.097,
+              17.098,
               11.289,
               4.989,
               1.631,
@@ -45715,16 +45714,16 @@
             "luma_samples": [
               95.403,
               95.403,
-              86.239,
+              86.234,
               79.265,
               73.425,
-              67.319,
+              67.322,
               62.022,
               55.849,
               49.321,
               40.727,
-              35.138,
-              29.487,
+              35.142,
+              29.483,
               23.078,
               17.0,
               11.234,
@@ -45788,16 +45787,16 @@
               79.947,
               74.051,
               67.89,
-              62.531,
+              62.527,
               56.311,
               49.728,
               41.069,
               35.423,
-              29.709,
+              29.705,
               23.257,
               17.121,
               11.302,
-              4.994,
+              4.999,
               1.631,
               1.143,
               1.143,
@@ -45830,7 +45829,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.85,
+            "black_basin_spike": 3.856,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -45853,16 +45852,16 @@
             "luma_samples": [
               91.678,
               91.678,
-              82.514,
+              82.509,
               75.832,
-              70.287,
+              70.289,
               64.475,
               59.485,
               53.593,
               47.358,
               38.892,
               33.597,
-              28.25,
+              28.246,
               22.123,
               16.341,
               10.869,
@@ -45924,7 +45923,7 @@
               95.247,
               86.077,
               79.125,
-              73.304,
+              73.301,
               67.209,
               61.917,
               55.771,
@@ -45935,7 +45934,7 @@
               23.03,
               16.963,
               11.216,
-              4.981,
+              4.976,
               1.631,
               1.143,
               1.143,
@@ -45968,7 +45967,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.838,
+            "black_basin_spike": 3.833,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -45991,13 +45990,13 @@
             "luma_samples": [
               95.885,
               95.885,
-              86.716,
+              86.721,
               79.701,
               73.828,
               67.677,
               62.347,
-              56.128,
-              49.558,
+              56.132,
+              49.553,
               40.988,
               35.353,
               29.666,
@@ -46061,16 +46060,16 @@
               97.918,
               97.918,
               88.749,
-              81.578,
+              81.573,
               75.528,
               69.218,
               63.727,
-              57.341,
+              57.337,
               50.602,
               42.011,
               36.217,
               30.367,
-              23.75,
+              23.745,
               17.464,
               11.492,
               5.03,
@@ -46129,18 +46128,18 @@
             "luma_samples": [
               97.298,
               97.298,
-              88.115,
+              88.11,
               80.977,
               74.976,
               68.713,
               63.288,
-              56.925,
+              56.921,
               50.234,
-              41.727,
+              41.729,
               35.984,
-              30.195,
+              30.191,
               23.596,
-              17.366,
+              17.368,
               11.435,
               5.016,
               1.631,
@@ -46198,17 +46197,17 @@
             "luma_samples": [
               97.017,
               97.017,
-              87.853,
+              87.848,
               80.743,
               74.771,
               68.533,
               63.115,
-              56.8,
+              56.796,
               50.134,
               41.561,
               35.839,
               30.061,
-              23.516,
+              23.511,
               17.302,
               11.403,
               5.012,
@@ -46263,7 +46262,7 @@
             "declared_transition": "fade",
             "expected_fade": true,
             "started_at_host_frame": 5887,
-            "sample_count": 49,
+            "sample_count": 48,
             "luma_samples": [
               95.487,
               95.487,
@@ -46276,7 +46275,7 @@
               49.382,
               40.751,
               35.156,
-              29.49,
+              29.494,
               23.092,
               17.007,
               11.24,
@@ -46300,18 +46299,17 @@
               1.143,
               1.143,
               1.143,
-              1.143,
               5.11,
-              12.91,
-              20.096,
+              12.913,
+              20.095,
               27.226,
               34.337,
               40.55,
-              47.161,
+              47.162,
               55.064,
               62.961,
               68.333,
-              76.121,
+              76.122,
               82.391,
               89.093
             ],
@@ -46319,7 +46317,7 @@
             "maximum_luma": 95.487,
             "dynamic_range": 94.344,
             "distinct_luma_levels": 30,
-            "dark_frame_count": 22,
+            "dark_frame_count": 21,
             "black_basin_spike": 3.966,
             "final_luma": 89.093,
             "recovery_floor": 18.125,
@@ -46338,23 +46336,23 @@
             "node_type": "scene",
             "declared_transition": "fade",
             "expected_fade": true,
-            "started_at_host_frame": 6030,
+            "started_at_host_frame": 6029,
             "sample_count": 37,
             "luma_samples": [
               109.205,
               109.205,
               99.383,
-              90.483,
+              90.475,
               84.183,
               76.748,
               70.655,
-              64.193,
+              64.186,
               56.35,
               45.952,
               39.612,
-              33.425,
-              26.453,
-              18.886,
+              33.432,
+              26.451,
+              18.887,
               12.314,
               4.615,
               1.143,
@@ -46366,17 +46364,17 @@
               1.143,
               1.143,
               5.11,
-              12.913,
-              20.095,
+              12.91,
+              20.096,
               27.226,
               34.337,
               40.55,
-              47.161,
-              55.067,
+              47.162,
+              55.064,
               62.959,
               68.333,
-              76.122,
-              82.391,
+              76.121,
+              82.394,
               89.093
             ],
             "minimum_luma": 1.143,
@@ -46417,14 +46415,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/runtime-local/gm-name-tag-crisis.wsc",
         "bytes": 8388608,
-        "sha256": "ec34f092defc3b3926b9903809b7989ae364f3fdfbe786e43f11c2c6378ffccf",
-        "stored_checksum": "0xb46d",
-        "computed_checksum": "0xb46d",
+        "sha256": "dcfb27bd7df83226a63576ff5fcc6d2a1c770adc6c32c8d77f2cfbdd7fb55943",
+        "stored_checksum": "0xbd7d",
+        "computed_checksum": "0xbd7d",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 18.878
+      "wall_time_seconds": 21.224
     },
     {
       "ok": true,
@@ -46586,7 +46584,7 @@
       ],
       "mailbox_seen_at_host_frame": 1,
       "mailbox_offset": 576,
-      "frames_run": 6178,
+      "frames_run": 6177,
       "input_actions": [
         {
           "id": 1,
@@ -48474,7 +48472,7 @@
           "id": 172,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5952,
+          "queued_at_host_frame": 5951,
           "accepted_actions_before": 170,
           "accepted_actions_after": 171,
           "observed_keys": [
@@ -48486,7 +48484,7 @@
           "id": 173,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5968,
+          "queued_at_host_frame": 5967,
           "accepted_actions_before": 171,
           "accepted_actions_after": 172,
           "observed_keys": [
@@ -48498,7 +48496,7 @@
           "id": 174,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5984,
+          "queued_at_host_frame": 5983,
           "accepted_actions_before": 172,
           "accepted_actions_after": 173,
           "observed_keys": [
@@ -48510,7 +48508,7 @@
           "id": 175,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6000,
+          "queued_at_host_frame": 5999,
           "accepted_actions_before": 173,
           "accepted_actions_after": 174,
           "observed_keys": [
@@ -48522,7 +48520,7 @@
           "id": 176,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6016,
+          "queued_at_host_frame": 6015,
           "accepted_actions_before": 174,
           "accepted_actions_after": 175,
           "observed_keys": [
@@ -48534,7 +48532,7 @@
           "id": 177,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6032,
+          "queued_at_host_frame": 6031,
           "accepted_actions_before": 175,
           "accepted_actions_after": 176,
           "observed_keys": [
@@ -48545,7 +48543,7 @@
           "id": 178,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6083,
+          "queued_at_host_frame": 6082,
           "accepted_actions_before": 176,
           "accepted_actions_after": 177,
           "observed_keys": [
@@ -48557,7 +48555,7 @@
           "id": 179,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6099,
+          "queued_at_host_frame": 6098,
           "accepted_actions_before": 177,
           "accepted_actions_after": 178,
           "observed_keys": [
@@ -48569,7 +48567,7 @@
           "id": 180,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6115,
+          "queued_at_host_frame": 6114,
           "accepted_actions_before": 178,
           "accepted_actions_after": 179,
           "observed_keys": [
@@ -48581,7 +48579,7 @@
           "id": 181,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6131,
+          "queued_at_host_frame": 6130,
           "accepted_actions_before": 179,
           "accepted_actions_after": 180,
           "observed_keys": [
@@ -48593,7 +48591,7 @@
           "id": 182,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6147,
+          "queued_at_host_frame": 6146,
           "accepted_actions_before": 180,
           "accepted_actions_after": 181,
           "observed_keys": [
@@ -48605,7 +48603,7 @@
           "id": 183,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6163,
+          "queued_at_host_frame": 6162,
           "accepted_actions_before": 181,
           "accepted_actions_after": 182,
           "observed_keys": [
@@ -55799,7 +55797,7 @@
         },
         {
           "action_id": 172,
-          "host_frame": 5953,
+          "host_frame": 5952,
           "runtime_frame": 2404,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -55809,6 +55807,20 @@
           "node_index": 30,
           "node_id": "gm_c3",
           "accepted_actions_before": 170,
+          "accepted_actions_after": 171
+        },
+        {
+          "action_id": 172,
+          "host_frame": 5953,
+          "runtime_frame": 2404,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 30,
+          "node_id": "gm_c3",
+          "accepted_actions_before": 171,
           "accepted_actions_after": 171
         },
         {
@@ -55826,22 +55838,8 @@
           "accepted_actions_after": 171
         },
         {
-          "action_id": 172,
-          "host_frame": 5955,
-          "runtime_frame": 2404,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 30,
-          "node_id": "gm_c3",
-          "accepted_actions_before": 171,
-          "accepted_actions_after": 171
-        },
-        {
           "action_id": 173,
-          "host_frame": 5969,
+          "host_frame": 5968,
           "runtime_frame": 2418,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -55851,6 +55849,20 @@
           "node_index": 30,
           "node_id": "gm_c3",
           "accepted_actions_before": 171,
+          "accepted_actions_after": 172
+        },
+        {
+          "action_id": 173,
+          "host_frame": 5969,
+          "runtime_frame": 2418,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 30,
+          "node_id": "gm_c3",
+          "accepted_actions_before": 172,
           "accepted_actions_after": 172
         },
         {
@@ -55868,22 +55880,8 @@
           "accepted_actions_after": 172
         },
         {
-          "action_id": 173,
-          "host_frame": 5971,
-          "runtime_frame": 2418,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 30,
-          "node_id": "gm_c3",
-          "accepted_actions_before": 172,
-          "accepted_actions_after": 172
-        },
-        {
           "action_id": 174,
-          "host_frame": 5985,
+          "host_frame": 5984,
           "runtime_frame": 2432,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -55893,6 +55891,20 @@
           "node_index": 30,
           "node_id": "gm_c3",
           "accepted_actions_before": 172,
+          "accepted_actions_after": 173
+        },
+        {
+          "action_id": 174,
+          "host_frame": 5985,
+          "runtime_frame": 2432,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 30,
+          "node_id": "gm_c3",
+          "accepted_actions_before": 173,
           "accepted_actions_after": 173
         },
         {
@@ -55910,22 +55922,8 @@
           "accepted_actions_after": 173
         },
         {
-          "action_id": 174,
-          "host_frame": 5987,
-          "runtime_frame": 2432,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 30,
-          "node_id": "gm_c3",
-          "accepted_actions_before": 173,
-          "accepted_actions_after": 173
-        },
-        {
           "action_id": 175,
-          "host_frame": 6001,
+          "host_frame": 6000,
           "runtime_frame": 2446,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -55935,6 +55933,20 @@
           "node_index": 30,
           "node_id": "gm_c3",
           "accepted_actions_before": 173,
+          "accepted_actions_after": 174
+        },
+        {
+          "action_id": 175,
+          "host_frame": 6001,
+          "runtime_frame": 2446,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 30,
+          "node_id": "gm_c3",
+          "accepted_actions_before": 174,
           "accepted_actions_after": 174
         },
         {
@@ -55952,22 +55964,8 @@
           "accepted_actions_after": 174
         },
         {
-          "action_id": 175,
-          "host_frame": 6003,
-          "runtime_frame": 2446,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 30,
-          "node_id": "gm_c3",
-          "accepted_actions_before": 174,
-          "accepted_actions_after": 174
-        },
-        {
           "action_id": 176,
-          "host_frame": 6017,
+          "host_frame": 6016,
           "runtime_frame": 2460,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -55977,6 +55975,20 @@
           "node_index": 30,
           "node_id": "gm_c3",
           "accepted_actions_before": 174,
+          "accepted_actions_after": 175
+        },
+        {
+          "action_id": 176,
+          "host_frame": 6017,
+          "runtime_frame": 2460,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 30,
+          "node_id": "gm_c3",
+          "accepted_actions_before": 175,
           "accepted_actions_after": 175
         },
         {
@@ -55994,18 +56006,18 @@
           "accepted_actions_after": 175
         },
         {
-          "action_id": 176,
-          "host_frame": 6019,
-          "runtime_frame": 2460,
+          "action_id": 177,
+          "host_frame": 6032,
+          "runtime_frame": 2474,
           "requested": "A",
           "requested_mask": "0x00000200",
           "observed_keys": "0x0400",
           "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 30,
-          "node_id": "gm_c3",
+          "phase": "boot",
+          "node_index": 31,
+          "node_id": "gm_c4",
           "accepted_actions_before": 175,
-          "accepted_actions_after": 175
+          "accepted_actions_after": 176
         },
         {
           "action_id": 177,
@@ -56018,7 +56030,7 @@
           "phase": "boot",
           "node_index": 31,
           "node_id": "gm_c4",
-          "accepted_actions_before": 175,
+          "accepted_actions_before": 176,
           "accepted_actions_after": 176
         },
         {
@@ -56036,22 +56048,8 @@
           "accepted_actions_after": 176
         },
         {
-          "action_id": 177,
-          "host_frame": 6035,
-          "runtime_frame": 2474,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "boot",
-          "node_index": 31,
-          "node_id": "gm_c4",
-          "accepted_actions_before": 176,
-          "accepted_actions_after": 176
-        },
-        {
           "action_id": 178,
-          "host_frame": 6084,
+          "host_frame": 6083,
           "runtime_frame": 2488,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -56061,6 +56059,20 @@
           "node_index": 31,
           "node_id": "gm_c4",
           "accepted_actions_before": 176,
+          "accepted_actions_after": 177
+        },
+        {
+          "action_id": 178,
+          "host_frame": 6084,
+          "runtime_frame": 2488,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 31,
+          "node_id": "gm_c4",
+          "accepted_actions_before": 177,
           "accepted_actions_after": 177
         },
         {
@@ -56078,22 +56090,8 @@
           "accepted_actions_after": 177
         },
         {
-          "action_id": 178,
-          "host_frame": 6086,
-          "runtime_frame": 2488,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 31,
-          "node_id": "gm_c4",
-          "accepted_actions_before": 177,
-          "accepted_actions_after": 177
-        },
-        {
           "action_id": 179,
-          "host_frame": 6100,
+          "host_frame": 6099,
           "runtime_frame": 2502,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -56103,6 +56101,20 @@
           "node_index": 31,
           "node_id": "gm_c4",
           "accepted_actions_before": 177,
+          "accepted_actions_after": 178
+        },
+        {
+          "action_id": 179,
+          "host_frame": 6100,
+          "runtime_frame": 2502,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 31,
+          "node_id": "gm_c4",
+          "accepted_actions_before": 178,
           "accepted_actions_after": 178
         },
         {
@@ -56120,22 +56132,8 @@
           "accepted_actions_after": 178
         },
         {
-          "action_id": 179,
-          "host_frame": 6102,
-          "runtime_frame": 2502,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 31,
-          "node_id": "gm_c4",
-          "accepted_actions_before": 178,
-          "accepted_actions_after": 178
-        },
-        {
           "action_id": 180,
-          "host_frame": 6116,
+          "host_frame": 6115,
           "runtime_frame": 2516,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -56145,6 +56143,20 @@
           "node_index": 31,
           "node_id": "gm_c4",
           "accepted_actions_before": 178,
+          "accepted_actions_after": 179
+        },
+        {
+          "action_id": 180,
+          "host_frame": 6116,
+          "runtime_frame": 2516,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 31,
+          "node_id": "gm_c4",
+          "accepted_actions_before": 179,
           "accepted_actions_after": 179
         },
         {
@@ -56162,22 +56174,8 @@
           "accepted_actions_after": 179
         },
         {
-          "action_id": 180,
-          "host_frame": 6118,
-          "runtime_frame": 2516,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 31,
-          "node_id": "gm_c4",
-          "accepted_actions_before": 179,
-          "accepted_actions_after": 179
-        },
-        {
           "action_id": 181,
-          "host_frame": 6132,
+          "host_frame": 6131,
           "runtime_frame": 2530,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -56187,6 +56185,20 @@
           "node_index": 31,
           "node_id": "gm_c4",
           "accepted_actions_before": 179,
+          "accepted_actions_after": 180
+        },
+        {
+          "action_id": 181,
+          "host_frame": 6132,
+          "runtime_frame": 2530,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 31,
+          "node_id": "gm_c4",
+          "accepted_actions_before": 180,
           "accepted_actions_after": 180
         },
         {
@@ -56204,22 +56216,8 @@
           "accepted_actions_after": 180
         },
         {
-          "action_id": 181,
-          "host_frame": 6134,
-          "runtime_frame": 2530,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 31,
-          "node_id": "gm_c4",
-          "accepted_actions_before": 180,
-          "accepted_actions_after": 180
-        },
-        {
           "action_id": 182,
-          "host_frame": 6148,
+          "host_frame": 6147,
           "runtime_frame": 2544,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -56229,6 +56227,20 @@
           "node_index": 31,
           "node_id": "gm_c4",
           "accepted_actions_before": 180,
+          "accepted_actions_after": 181
+        },
+        {
+          "action_id": 182,
+          "host_frame": 6148,
+          "runtime_frame": 2544,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 31,
+          "node_id": "gm_c4",
+          "accepted_actions_before": 181,
           "accepted_actions_after": 181
         },
         {
@@ -56246,22 +56258,8 @@
           "accepted_actions_after": 181
         },
         {
-          "action_id": 182,
-          "host_frame": 6150,
-          "runtime_frame": 2544,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 31,
-          "node_id": "gm_c4",
-          "accepted_actions_before": 181,
-          "accepted_actions_after": 181
-        },
-        {
           "action_id": 183,
-          "host_frame": 6164,
+          "host_frame": 6163,
           "runtime_frame": 2558,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -56275,7 +56273,7 @@
         },
         {
           "action_id": 183,
-          "host_frame": 6165,
+          "host_frame": 6164,
           "runtime_frame": 2558,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -56289,7 +56287,7 @@
         },
         {
           "action_id": 183,
-          "host_frame": 6166,
+          "host_frame": 6165,
           "runtime_frame": 2558,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -66857,7 +66855,7 @@
             255,
             255
           ],
-          "host_frame": 5939
+          "host_frame": 5938
         },
         {
           "offset": 576,
@@ -66886,7 +66884,7 @@
             255,
             255
           ],
-          "host_frame": 5940
+          "host_frame": 5939
         },
         {
           "offset": 576,
@@ -66915,7 +66913,7 @@
             255,
             255
           ],
-          "host_frame": 5954
+          "host_frame": 5953
         },
         {
           "offset": 576,
@@ -66944,7 +66942,7 @@
             255,
             255
           ],
-          "host_frame": 5956
+          "host_frame": 5955
         },
         {
           "offset": 576,
@@ -66973,7 +66971,7 @@
             255,
             255
           ],
-          "host_frame": 5970
+          "host_frame": 5969
         },
         {
           "offset": 576,
@@ -67002,7 +67000,7 @@
             255,
             255
           ],
-          "host_frame": 5972
+          "host_frame": 5971
         },
         {
           "offset": 576,
@@ -67031,7 +67029,7 @@
             255,
             255
           ],
-          "host_frame": 5986
+          "host_frame": 5985
         },
         {
           "offset": 576,
@@ -67060,7 +67058,7 @@
             255,
             255
           ],
-          "host_frame": 5988
+          "host_frame": 5987
         },
         {
           "offset": 576,
@@ -67089,7 +67087,7 @@
             255,
             255
           ],
-          "host_frame": 6002
+          "host_frame": 6001
         },
         {
           "offset": 576,
@@ -67118,7 +67116,7 @@
             255,
             255
           ],
-          "host_frame": 6004
+          "host_frame": 6003
         },
         {
           "offset": 576,
@@ -67147,7 +67145,7 @@
             255,
             255
           ],
-          "host_frame": 6018
+          "host_frame": 6017
         },
         {
           "offset": 576,
@@ -67176,7 +67174,7 @@
             255,
             255
           ],
-          "host_frame": 6020
+          "host_frame": 6019
         },
         {
           "offset": 576,
@@ -67205,7 +67203,7 @@
             255,
             255
           ],
-          "host_frame": 6033
+          "host_frame": 6032
         },
         {
           "offset": 576,
@@ -67234,7 +67232,7 @@
             255,
             255
           ],
-          "host_frame": 6070
+          "host_frame": 6069
         },
         {
           "offset": 576,
@@ -67263,7 +67261,7 @@
             255,
             255
           ],
-          "host_frame": 6071
+          "host_frame": 6070
         },
         {
           "offset": 576,
@@ -67292,7 +67290,7 @@
             255,
             255
           ],
-          "host_frame": 6085
+          "host_frame": 6084
         },
         {
           "offset": 576,
@@ -67321,7 +67319,7 @@
             255,
             255
           ],
-          "host_frame": 6087
+          "host_frame": 6086
         },
         {
           "offset": 576,
@@ -67350,7 +67348,7 @@
             255,
             255
           ],
-          "host_frame": 6101
+          "host_frame": 6100
         },
         {
           "offset": 576,
@@ -67379,7 +67377,7 @@
             255,
             255
           ],
-          "host_frame": 6103
+          "host_frame": 6102
         },
         {
           "offset": 576,
@@ -67408,7 +67406,7 @@
             255,
             255
           ],
-          "host_frame": 6117
+          "host_frame": 6116
         },
         {
           "offset": 576,
@@ -67437,7 +67435,7 @@
             255,
             255
           ],
-          "host_frame": 6119
+          "host_frame": 6118
         },
         {
           "offset": 576,
@@ -67466,7 +67464,7 @@
             255,
             255
           ],
-          "host_frame": 6133
+          "host_frame": 6132
         },
         {
           "offset": 576,
@@ -67495,7 +67493,7 @@
             255,
             255
           ],
-          "host_frame": 6135
+          "host_frame": 6134
         },
         {
           "offset": 576,
@@ -67524,7 +67522,7 @@
             255,
             255
           ],
-          "host_frame": 6149
+          "host_frame": 6148
         },
         {
           "offset": 576,
@@ -67553,7 +67551,7 @@
             255,
             255
           ],
-          "host_frame": 6151
+          "host_frame": 6150
         },
         {
           "offset": 576,
@@ -67582,7 +67580,7 @@
             255,
             255
           ],
-          "host_frame": 6164
+          "host_frame": 6163
         }
       ],
       "stall": null,
@@ -67592,7 +67590,7 @@
         "bytes": 18652,
         "sha256": "6fb92f856695319b2c9230c0030c5ccfde1f2d5d837be3dff7f08f44563c1f45",
         "frame": {
-          "number": 6163,
+          "number": 6162,
           "size": [
             237,
             144
@@ -67603,7 +67601,7 @@
         "node_id": "gm_c4"
       },
       "end_frame": {
-        "number": 6178,
+        "number": 6177,
         "size": [
           237,
           144
@@ -67613,13 +67611,13 @@
       },
       "audio_evidence": {
         "backend": "SwanSong normalized native audio ABI",
-        "batches": 6178,
-        "samples": 7858418,
+        "batches": 6177,
+        "samples": 7857146,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -24.655,
-        "peak": 0.166033,
-        "silent_batch_share": 0.005989,
+        "rms_dbfs": -24.659,
+        "peak": 0.167758,
+        "silent_batch_share": 0.005828,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
         "active_nodes": [
@@ -67656,7 +67654,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/assets/swansong-playthrough/route-3-audio.wav",
           "bytes": 768044,
-          "sha256": "ab0e0f3306a068150558f47cb0b891051389f7c7d217d911ad0ea1ec45668a8c",
+          "sha256": "e159f091292193da7b9db19c6097d0b185a86ae55df40a69ddf995fb4d8153e2",
           "seconds": 4.0
         }
       },
@@ -67673,7 +67671,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              18.471,
+              20.046,
               1.143,
               1.143,
               1.143,
@@ -67683,13 +67681,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 18.471,
-            "dynamic_range": 17.328,
+            "maximum_luma": 20.046,
+            "dynamic_range": 18.903,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.262,
+            "recovery_floor": 4.546,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -67710,18 +67708,18 @@
             "luma_samples": [
               121.416,
               121.416,
-              112.519,
-              102.711,
+              112.514,
+              102.715,
               95.368,
               86.326,
               80.1,
-              70.599,
-              62.025,
+              70.6,
+              62.027,
               53.775,
               47.358,
               39.739,
-              30.76,
-              22.051,
+              30.759,
+              22.047,
               14.366,
               5.19,
               1.644,
@@ -67794,20 +67792,20 @@
             "luma_samples": [
               96.946,
               96.946,
-              87.782,
+              87.777,
               80.689,
               74.729,
               68.501,
               63.073,
-              56.794,
+              56.791,
               50.141,
-              41.481,
+              41.482,
               35.769,
               29.986,
               23.471,
-              17.271,
+              17.269,
               11.385,
-              5.01,
+              5.015,
               1.631,
               1.143,
               1.143,
@@ -67840,7 +67838,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 30,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.867,
+            "black_basin_spike": 3.872,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -67863,18 +67861,18 @@
             "luma_samples": [
               96.894,
               96.894,
-              87.724,
+              87.73,
               80.63,
               74.668,
               68.439,
-              63.035,
+              63.031,
               56.722,
               50.07,
               41.499,
-              35.787,
-              30.023,
+              35.791,
+              30.019,
               23.479,
-              17.281,
+              17.279,
               11.391,
               5.009,
               1.631,
@@ -67933,7 +67931,7 @@
               96.466,
               96.466,
               87.296,
-              80.24,
+              80.235,
               74.316,
               68.117,
               62.742,
@@ -67942,7 +67940,7 @@
               41.278,
               35.596,
               29.863,
-              23.371,
+              23.365,
               17.195,
               11.351,
               5.002,
@@ -68002,17 +68000,17 @@
               93.958,
               93.958,
               84.788,
-              77.944,
+              77.939,
               72.218,
               66.229,
               61.041,
-              54.997,
+              55.001,
               48.587,
               39.986,
               34.514,
               28.97,
               22.694,
-              16.733,
+              16.731,
               11.087,
               4.956,
               1.631,
@@ -68072,18 +68070,18 @@
               98.129,
               88.959,
               81.766,
-              75.705,
+              75.708,
               69.377,
               63.871,
-              57.467,
+              57.463,
               50.712,
               42.117,
               36.306,
-              30.443,
+              30.439,
               23.8,
               17.502,
               11.514,
-              5.034,
+              5.039,
               1.631,
               1.143,
               1.143,
@@ -68116,7 +68114,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.891,
+            "black_basin_spike": 3.896,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -68142,7 +68140,7 @@
               86.943,
               79.918,
               74.02,
-              67.861,
+              67.858,
               62.504,
               56.275,
               49.69,
@@ -68152,7 +68150,7 @@
               23.263,
               17.128,
               11.305,
-              4.999,
+              4.993,
               1.631,
               1.143,
               1.143,
@@ -68185,7 +68183,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.855,
+            "black_basin_spike": 3.85,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -68218,7 +68216,7 @@
               38.601,
               33.353,
               28.048,
-              21.977,
+              21.972,
               16.236,
               10.811,
               4.893,
@@ -68280,16 +68278,16 @@
               85.513,
               78.602,
               72.819,
-              66.774,
+              66.771,
               61.532,
               55.417,
               48.946,
               40.366,
-              34.839,
+              34.835,
               29.238,
               22.891,
-              16.87,
-              11.166,
+              16.872,
+              11.162,
               4.965,
               1.631,
               1.143,
@@ -68348,17 +68346,17 @@
               95.915,
               86.745,
               79.728,
-              73.856,
+              73.853,
               67.699,
               62.367,
               56.146,
               49.568,
-              41.004,
+              41.003,
               35.365,
               29.675,
               23.222,
               17.096,
-              11.299,
+              11.295,
               4.991,
               1.631,
               1.143,
@@ -68416,7 +68414,7 @@
               97.685,
               97.685,
               88.496,
-              81.333,
+              81.338,
               75.301,
               69.007,
               63.551,
@@ -68485,18 +68483,18 @@
               95.048,
               95.048,
               85.878,
-              78.942,
+              78.947,
               73.134,
-              67.06,
+              67.058,
               61.782,
               55.651,
               49.153,
-              40.533,
+              40.531,
               34.971,
               29.341,
               22.978,
               16.928,
-              11.199,
+              11.196,
               4.972,
               1.631,
               1.143,
@@ -68554,7 +68552,7 @@
               96.215,
               96.215,
               87.045,
-              80.012,
+              80.007,
               74.1,
               67.925,
               62.57,
@@ -68565,8 +68563,8 @@
               29.781,
               23.3,
               17.154,
-              11.326,
-              4.996,
+              11.322,
+              5.001,
               1.631,
               1.143,
               1.143,
@@ -68599,7 +68597,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.853,
+            "black_basin_spike": 3.858,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -68633,7 +68631,7 @@
               35.703,
               29.95,
               23.426,
-              17.243,
+              17.245,
               11.37,
               5.005,
               1.631,
@@ -68697,13 +68695,13 @@
               67.673,
               62.346,
               56.118,
-              49.551,
+              49.546,
               40.995,
               35.364,
               29.676,
               23.217,
-              17.099,
-              11.29,
+              17.098,
+              11.294,
               4.989,
               1.631,
               1.143,
@@ -68763,8 +68761,8 @@
               86.234,
               79.265,
               73.425,
-              67.319,
-              62.026,
+              67.322,
+              62.022,
               55.849,
               49.321,
               40.727,
@@ -68830,19 +68828,19 @@
               96.138,
               96.138,
               86.968,
-              79.952,
+              79.947,
               74.051,
-              67.893,
+              67.89,
               62.527,
               56.311,
               49.728,
               41.069,
-              35.427,
+              35.423,
               29.705,
               23.257,
               17.121,
-              11.306,
-              4.994,
+              11.302,
+              4.999,
               1.631,
               1.143,
               1.143,
@@ -68875,7 +68873,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.85,
+            "black_basin_spike": 3.856,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -68900,7 +68898,7 @@
               91.678,
               82.509,
               75.832,
-              70.287,
+              70.289,
               64.475,
               59.485,
               53.593,
@@ -68911,7 +68909,7 @@
               22.123,
               16.341,
               10.869,
-              4.91,
+              4.905,
               1.631,
               1.143,
               1.143,
@@ -68944,7 +68942,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.767,
+            "black_basin_spike": 3.762,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -68973,12 +68971,12 @@
               67.209,
               61.917,
               55.771,
-              49.262,
+              49.257,
               40.631,
-              35.055,
+              35.059,
               29.408,
               23.03,
-              16.965,
+              16.963,
               11.216,
               4.976,
               1.631,
@@ -69036,8 +69034,8 @@
             "luma_samples": [
               95.885,
               95.885,
-              86.716,
-              79.706,
+              86.721,
+              79.701,
               73.828,
               67.677,
               62.347,
@@ -69047,7 +69045,7 @@
               35.353,
               29.666,
               23.215,
-              17.092,
+              17.09,
               11.293,
               4.991,
               1.631,
@@ -69105,11 +69103,11 @@
             "luma_samples": [
               97.918,
               97.918,
-              88.754,
+              88.749,
               81.573,
               75.528,
               69.218,
-              63.731,
+              63.727,
               57.337,
               50.602,
               42.011,
@@ -69118,7 +69116,7 @@
               23.745,
               17.464,
               11.492,
-              5.035,
+              5.03,
               1.631,
               1.143,
               1.143,
@@ -69151,7 +69149,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.892,
+            "black_basin_spike": 3.887,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -69178,15 +69176,15 @@
               80.977,
               74.976,
               68.713,
-              63.292,
+              63.288,
               56.921,
-              50.234,
+              50.239,
               41.727,
               35.984,
               30.191,
-              23.601,
+              23.596,
               17.366,
-              11.435,
+              11.439,
               5.016,
               1.631,
               1.143,
@@ -69247,12 +69245,12 @@
               80.474,
               74.525,
               68.31,
-              62.92,
-              56.62,
+              62.916,
+              56.624,
               49.981,
               41.414,
               35.716,
-              29.961,
+              29.965,
               23.435,
               17.249,
               11.374,
@@ -69308,7 +69306,7 @@
             "declared_transition": "fade",
             "expected_fade": true,
             "started_at_host_frame": 5890,
-            "sample_count": 49,
+            "sample_count": 48,
             "luma_samples": [
               95.394,
               95.394,
@@ -69320,8 +69318,8 @@
               55.865,
               49.341,
               40.696,
-              35.111,
-              29.456,
+              35.115,
+              29.452,
               23.064,
               16.987,
               11.228,
@@ -69344,29 +69342,28 @@
               1.143,
               1.143,
               1.143,
-              1.143,
               1.227,
-              4.586,
+              4.584,
               10.797,
               16.278,
-              23.681,
+              23.676,
               29.371,
               34.057,
               40.546,
               46.456,
-              53.912,
+              53.917,
               59.517,
-              63.937,
-              69.781,
-              75.803
+              63.939,
+              69.777,
+              75.805
             ],
             "minimum_luma": 1.143,
             "maximum_luma": 95.394,
             "dynamic_range": 94.25,
             "distinct_luma_levels": 31,
-            "dark_frame_count": 22,
+            "dark_frame_count": 21,
             "black_basin_spike": 3.836,
-            "final_luma": 75.803,
+            "final_luma": 75.805,
             "recovery_floor": 18.108,
             "checks": {
               "presented_frames_at_least_24": true,
@@ -69383,20 +69380,20 @@
             "node_type": "scene",
             "declared_transition": "fade",
             "expected_fade": true,
-            "started_at_host_frame": 6033,
+            "started_at_host_frame": 6032,
             "sample_count": 37,
             "luma_samples": [
               94.518,
               94.518,
               85.139,
-              77.671,
-              71.817,
-              66.028,
+              77.675,
+              71.815,
+              66.029,
               61.058,
               55.241,
-              48.841,
+              48.839,
               39.641,
-              34.034,
+              34.038,
               28.775,
               22.813,
               16.641,
@@ -69415,14 +69412,14 @@
               16.28,
               23.676,
               29.371,
-              34.059,
-              40.541,
+              34.057,
+              40.546,
               46.456,
               53.912,
               59.517,
               63.937,
-              69.781,
-              75.803
+              69.777,
+              75.805
             ],
             "minimum_luma": 1.143,
             "maximum_luma": 94.518,
@@ -69430,7 +69427,7 @@
             "distinct_luma_levels": 31,
             "dark_frame_count": 10,
             "black_basin_spike": 3.704,
-            "final_luma": 75.803,
+            "final_luma": 75.805,
             "recovery_floor": 17.951,
             "checks": {
               "presented_frames_at_least_24": true,
@@ -69462,14 +69459,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/runtime-local/gm-name-tag-crisis.wsc",
         "bytes": 8388608,
-        "sha256": "ec34f092defc3b3926b9903809b7989ae364f3fdfbe786e43f11c2c6378ffccf",
-        "stored_checksum": "0xb46d",
-        "computed_checksum": "0xb46d",
+        "sha256": "dcfb27bd7df83226a63576ff5fcc6d2a1c770adc6c32c8d77f2cfbdd7fb55943",
+        "stored_checksum": "0xbd7d",
+        "computed_checksum": "0xbd7d",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 18.842
+      "wall_time_seconds": 18.937
     },
     {
       "ok": true,
@@ -69631,7 +69628,7 @@
       ],
       "mailbox_seen_at_host_frame": 1,
       "mailbox_offset": 576,
-      "frames_run": 6191,
+      "frames_run": 6190,
       "input_actions": [
         {
           "id": 1,
@@ -71531,7 +71528,7 @@
           "id": 173,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5965,
+          "queued_at_host_frame": 5964,
           "accepted_actions_before": 170,
           "accepted_actions_after": 171,
           "observed_keys": [
@@ -71543,7 +71540,7 @@
           "id": 174,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5981,
+          "queued_at_host_frame": 5980,
           "accepted_actions_before": 171,
           "accepted_actions_after": 172,
           "observed_keys": [
@@ -71555,7 +71552,7 @@
           "id": 175,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5997,
+          "queued_at_host_frame": 5996,
           "accepted_actions_before": 172,
           "accepted_actions_after": 173,
           "observed_keys": [
@@ -71567,7 +71564,7 @@
           "id": 176,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6013,
+          "queued_at_host_frame": 6012,
           "accepted_actions_before": 173,
           "accepted_actions_after": 174,
           "observed_keys": [
@@ -71579,7 +71576,7 @@
           "id": 177,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6029,
+          "queued_at_host_frame": 6028,
           "accepted_actions_before": 174,
           "accepted_actions_after": 175,
           "observed_keys": [
@@ -71591,7 +71588,7 @@
           "id": 178,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6045,
+          "queued_at_host_frame": 6044,
           "accepted_actions_before": 175,
           "accepted_actions_after": 176,
           "observed_keys": [
@@ -71602,7 +71599,7 @@
           "id": 179,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6096,
+          "queued_at_host_frame": 6095,
           "accepted_actions_before": 176,
           "accepted_actions_after": 177,
           "observed_keys": [
@@ -71614,7 +71611,7 @@
           "id": 180,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6112,
+          "queued_at_host_frame": 6111,
           "accepted_actions_before": 177,
           "accepted_actions_after": 178,
           "observed_keys": [
@@ -71626,7 +71623,7 @@
           "id": 181,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6128,
+          "queued_at_host_frame": 6127,
           "accepted_actions_before": 178,
           "accepted_actions_after": 179,
           "observed_keys": [
@@ -71638,7 +71635,7 @@
           "id": 182,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6144,
+          "queued_at_host_frame": 6143,
           "accepted_actions_before": 179,
           "accepted_actions_after": 180,
           "observed_keys": [
@@ -71650,7 +71647,7 @@
           "id": 183,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6160,
+          "queued_at_host_frame": 6159,
           "accepted_actions_before": 180,
           "accepted_actions_after": 181,
           "observed_keys": [
@@ -71662,7 +71659,7 @@
           "id": 184,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6176,
+          "queued_at_host_frame": 6175,
           "accepted_actions_before": 181,
           "accepted_actions_after": 182,
           "observed_keys": [
@@ -78898,7 +78895,7 @@
         },
         {
           "action_id": 173,
-          "host_frame": 5966,
+          "host_frame": 5965,
           "runtime_frame": 2417,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -78908,6 +78905,20 @@
           "node_index": 34,
           "node_id": "gm_d3",
           "accepted_actions_before": 170,
+          "accepted_actions_after": 171
+        },
+        {
+          "action_id": 173,
+          "host_frame": 5966,
+          "runtime_frame": 2417,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 34,
+          "node_id": "gm_d3",
+          "accepted_actions_before": 171,
           "accepted_actions_after": 171
         },
         {
@@ -78925,22 +78936,8 @@
           "accepted_actions_after": 171
         },
         {
-          "action_id": 173,
-          "host_frame": 5968,
-          "runtime_frame": 2417,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 34,
-          "node_id": "gm_d3",
-          "accepted_actions_before": 171,
-          "accepted_actions_after": 171
-        },
-        {
           "action_id": 174,
-          "host_frame": 5982,
+          "host_frame": 5981,
           "runtime_frame": 2431,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -78950,6 +78947,20 @@
           "node_index": 34,
           "node_id": "gm_d3",
           "accepted_actions_before": 171,
+          "accepted_actions_after": 172
+        },
+        {
+          "action_id": 174,
+          "host_frame": 5982,
+          "runtime_frame": 2431,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 34,
+          "node_id": "gm_d3",
+          "accepted_actions_before": 172,
           "accepted_actions_after": 172
         },
         {
@@ -78967,22 +78978,8 @@
           "accepted_actions_after": 172
         },
         {
-          "action_id": 174,
-          "host_frame": 5984,
-          "runtime_frame": 2431,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 34,
-          "node_id": "gm_d3",
-          "accepted_actions_before": 172,
-          "accepted_actions_after": 172
-        },
-        {
           "action_id": 175,
-          "host_frame": 5998,
+          "host_frame": 5997,
           "runtime_frame": 2445,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -78992,6 +78989,20 @@
           "node_index": 34,
           "node_id": "gm_d3",
           "accepted_actions_before": 172,
+          "accepted_actions_after": 173
+        },
+        {
+          "action_id": 175,
+          "host_frame": 5998,
+          "runtime_frame": 2445,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 34,
+          "node_id": "gm_d3",
+          "accepted_actions_before": 173,
           "accepted_actions_after": 173
         },
         {
@@ -79009,22 +79020,8 @@
           "accepted_actions_after": 173
         },
         {
-          "action_id": 175,
-          "host_frame": 6000,
-          "runtime_frame": 2445,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 34,
-          "node_id": "gm_d3",
-          "accepted_actions_before": 173,
-          "accepted_actions_after": 173
-        },
-        {
           "action_id": 176,
-          "host_frame": 6014,
+          "host_frame": 6013,
           "runtime_frame": 2459,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -79034,6 +79031,20 @@
           "node_index": 34,
           "node_id": "gm_d3",
           "accepted_actions_before": 173,
+          "accepted_actions_after": 174
+        },
+        {
+          "action_id": 176,
+          "host_frame": 6014,
+          "runtime_frame": 2459,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 34,
+          "node_id": "gm_d3",
+          "accepted_actions_before": 174,
           "accepted_actions_after": 174
         },
         {
@@ -79051,22 +79062,8 @@
           "accepted_actions_after": 174
         },
         {
-          "action_id": 176,
-          "host_frame": 6016,
-          "runtime_frame": 2459,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 34,
-          "node_id": "gm_d3",
-          "accepted_actions_before": 174,
-          "accepted_actions_after": 174
-        },
-        {
           "action_id": 177,
-          "host_frame": 6030,
+          "host_frame": 6029,
           "runtime_frame": 2473,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -79076,6 +79073,20 @@
           "node_index": 34,
           "node_id": "gm_d3",
           "accepted_actions_before": 174,
+          "accepted_actions_after": 175
+        },
+        {
+          "action_id": 177,
+          "host_frame": 6030,
+          "runtime_frame": 2473,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 34,
+          "node_id": "gm_d3",
+          "accepted_actions_before": 175,
           "accepted_actions_after": 175
         },
         {
@@ -79093,18 +79104,18 @@
           "accepted_actions_after": 175
         },
         {
-          "action_id": 177,
-          "host_frame": 6032,
-          "runtime_frame": 2473,
+          "action_id": 178,
+          "host_frame": 6045,
+          "runtime_frame": 2487,
           "requested": "A",
           "requested_mask": "0x00000200",
           "observed_keys": "0x0400",
           "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 34,
-          "node_id": "gm_d3",
+          "phase": "boot",
+          "node_index": 35,
+          "node_id": "gm_d4",
           "accepted_actions_before": 175,
-          "accepted_actions_after": 175
+          "accepted_actions_after": 176
         },
         {
           "action_id": 178,
@@ -79117,7 +79128,7 @@
           "phase": "boot",
           "node_index": 35,
           "node_id": "gm_d4",
-          "accepted_actions_before": 175,
+          "accepted_actions_before": 176,
           "accepted_actions_after": 176
         },
         {
@@ -79135,22 +79146,8 @@
           "accepted_actions_after": 176
         },
         {
-          "action_id": 178,
-          "host_frame": 6048,
-          "runtime_frame": 2487,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "boot",
-          "node_index": 35,
-          "node_id": "gm_d4",
-          "accepted_actions_before": 176,
-          "accepted_actions_after": 176
-        },
-        {
           "action_id": 179,
-          "host_frame": 6097,
+          "host_frame": 6096,
           "runtime_frame": 2501,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -79160,6 +79157,20 @@
           "node_index": 35,
           "node_id": "gm_d4",
           "accepted_actions_before": 176,
+          "accepted_actions_after": 177
+        },
+        {
+          "action_id": 179,
+          "host_frame": 6097,
+          "runtime_frame": 2501,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 35,
+          "node_id": "gm_d4",
+          "accepted_actions_before": 177,
           "accepted_actions_after": 177
         },
         {
@@ -79177,22 +79188,8 @@
           "accepted_actions_after": 177
         },
         {
-          "action_id": 179,
-          "host_frame": 6099,
-          "runtime_frame": 2501,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 35,
-          "node_id": "gm_d4",
-          "accepted_actions_before": 177,
-          "accepted_actions_after": 177
-        },
-        {
           "action_id": 180,
-          "host_frame": 6113,
+          "host_frame": 6112,
           "runtime_frame": 2515,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -79202,6 +79199,20 @@
           "node_index": 35,
           "node_id": "gm_d4",
           "accepted_actions_before": 177,
+          "accepted_actions_after": 178
+        },
+        {
+          "action_id": 180,
+          "host_frame": 6113,
+          "runtime_frame": 2515,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 35,
+          "node_id": "gm_d4",
+          "accepted_actions_before": 178,
           "accepted_actions_after": 178
         },
         {
@@ -79219,22 +79230,8 @@
           "accepted_actions_after": 178
         },
         {
-          "action_id": 180,
-          "host_frame": 6115,
-          "runtime_frame": 2515,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 35,
-          "node_id": "gm_d4",
-          "accepted_actions_before": 178,
-          "accepted_actions_after": 178
-        },
-        {
           "action_id": 181,
-          "host_frame": 6129,
+          "host_frame": 6128,
           "runtime_frame": 2529,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -79244,6 +79241,20 @@
           "node_index": 35,
           "node_id": "gm_d4",
           "accepted_actions_before": 178,
+          "accepted_actions_after": 179
+        },
+        {
+          "action_id": 181,
+          "host_frame": 6129,
+          "runtime_frame": 2529,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 35,
+          "node_id": "gm_d4",
+          "accepted_actions_before": 179,
           "accepted_actions_after": 179
         },
         {
@@ -79261,22 +79272,8 @@
           "accepted_actions_after": 179
         },
         {
-          "action_id": 181,
-          "host_frame": 6131,
-          "runtime_frame": 2529,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 35,
-          "node_id": "gm_d4",
-          "accepted_actions_before": 179,
-          "accepted_actions_after": 179
-        },
-        {
           "action_id": 182,
-          "host_frame": 6145,
+          "host_frame": 6144,
           "runtime_frame": 2543,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -79286,6 +79283,20 @@
           "node_index": 35,
           "node_id": "gm_d4",
           "accepted_actions_before": 179,
+          "accepted_actions_after": 180
+        },
+        {
+          "action_id": 182,
+          "host_frame": 6145,
+          "runtime_frame": 2543,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 35,
+          "node_id": "gm_d4",
+          "accepted_actions_before": 180,
           "accepted_actions_after": 180
         },
         {
@@ -79303,22 +79314,8 @@
           "accepted_actions_after": 180
         },
         {
-          "action_id": 182,
-          "host_frame": 6147,
-          "runtime_frame": 2543,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 35,
-          "node_id": "gm_d4",
-          "accepted_actions_before": 180,
-          "accepted_actions_after": 180
-        },
-        {
           "action_id": 183,
-          "host_frame": 6161,
+          "host_frame": 6160,
           "runtime_frame": 2557,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -79328,6 +79325,20 @@
           "node_index": 35,
           "node_id": "gm_d4",
           "accepted_actions_before": 180,
+          "accepted_actions_after": 181
+        },
+        {
+          "action_id": 183,
+          "host_frame": 6161,
+          "runtime_frame": 2557,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 35,
+          "node_id": "gm_d4",
+          "accepted_actions_before": 181,
           "accepted_actions_after": 181
         },
         {
@@ -79345,22 +79356,8 @@
           "accepted_actions_after": 181
         },
         {
-          "action_id": 183,
-          "host_frame": 6163,
-          "runtime_frame": 2557,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 35,
-          "node_id": "gm_d4",
-          "accepted_actions_before": 181,
-          "accepted_actions_after": 181
-        },
-        {
           "action_id": 184,
-          "host_frame": 6177,
+          "host_frame": 6176,
           "runtime_frame": 2571,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -79374,7 +79371,7 @@
         },
         {
           "action_id": 184,
-          "host_frame": 6178,
+          "host_frame": 6177,
           "runtime_frame": 2571,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -79388,7 +79385,7 @@
         },
         {
           "action_id": 184,
-          "host_frame": 6179,
+          "host_frame": 6178,
           "runtime_frame": 2571,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -89985,7 +89982,7 @@
             255,
             255
           ],
-          "host_frame": 5952
+          "host_frame": 5951
         },
         {
           "offset": 576,
@@ -90014,7 +90011,7 @@
             255,
             255
           ],
-          "host_frame": 5953
+          "host_frame": 5952
         },
         {
           "offset": 576,
@@ -90043,7 +90040,7 @@
             255,
             255
           ],
-          "host_frame": 5967
+          "host_frame": 5966
         },
         {
           "offset": 576,
@@ -90072,7 +90069,7 @@
             255,
             255
           ],
-          "host_frame": 5969
+          "host_frame": 5968
         },
         {
           "offset": 576,
@@ -90101,7 +90098,7 @@
             255,
             255
           ],
-          "host_frame": 5983
+          "host_frame": 5982
         },
         {
           "offset": 576,
@@ -90130,7 +90127,7 @@
             255,
             255
           ],
-          "host_frame": 5985
+          "host_frame": 5984
         },
         {
           "offset": 576,
@@ -90159,7 +90156,7 @@
             255,
             255
           ],
-          "host_frame": 5999
+          "host_frame": 5998
         },
         {
           "offset": 576,
@@ -90188,7 +90185,7 @@
             255,
             255
           ],
-          "host_frame": 6001
+          "host_frame": 6000
         },
         {
           "offset": 576,
@@ -90217,7 +90214,7 @@
             255,
             255
           ],
-          "host_frame": 6015
+          "host_frame": 6014
         },
         {
           "offset": 576,
@@ -90246,7 +90243,7 @@
             255,
             255
           ],
-          "host_frame": 6017
+          "host_frame": 6016
         },
         {
           "offset": 576,
@@ -90275,7 +90272,7 @@
             255,
             255
           ],
-          "host_frame": 6031
+          "host_frame": 6030
         },
         {
           "offset": 576,
@@ -90304,7 +90301,7 @@
             255,
             255
           ],
-          "host_frame": 6033
+          "host_frame": 6032
         },
         {
           "offset": 576,
@@ -90333,7 +90330,7 @@
             255,
             255
           ],
-          "host_frame": 6046
+          "host_frame": 6045
         },
         {
           "offset": 576,
@@ -90362,7 +90359,7 @@
             255,
             255
           ],
-          "host_frame": 6083
+          "host_frame": 6082
         },
         {
           "offset": 576,
@@ -90391,7 +90388,7 @@
             255,
             255
           ],
-          "host_frame": 6084
+          "host_frame": 6083
         },
         {
           "offset": 576,
@@ -90420,7 +90417,7 @@
             255,
             255
           ],
-          "host_frame": 6098
+          "host_frame": 6097
         },
         {
           "offset": 576,
@@ -90449,7 +90446,7 @@
             255,
             255
           ],
-          "host_frame": 6100
+          "host_frame": 6099
         },
         {
           "offset": 576,
@@ -90478,7 +90475,7 @@
             255,
             255
           ],
-          "host_frame": 6114
+          "host_frame": 6113
         },
         {
           "offset": 576,
@@ -90507,7 +90504,7 @@
             255,
             255
           ],
-          "host_frame": 6116
+          "host_frame": 6115
         },
         {
           "offset": 576,
@@ -90536,7 +90533,7 @@
             255,
             255
           ],
-          "host_frame": 6130
+          "host_frame": 6129
         },
         {
           "offset": 576,
@@ -90565,7 +90562,7 @@
             255,
             255
           ],
-          "host_frame": 6132
+          "host_frame": 6131
         },
         {
           "offset": 576,
@@ -90594,7 +90591,7 @@
             255,
             255
           ],
-          "host_frame": 6146
+          "host_frame": 6145
         },
         {
           "offset": 576,
@@ -90623,7 +90620,7 @@
             255,
             255
           ],
-          "host_frame": 6148
+          "host_frame": 6147
         },
         {
           "offset": 576,
@@ -90652,7 +90649,7 @@
             255,
             255
           ],
-          "host_frame": 6162
+          "host_frame": 6161
         },
         {
           "offset": 576,
@@ -90681,7 +90678,7 @@
             255,
             255
           ],
-          "host_frame": 6164
+          "host_frame": 6163
         },
         {
           "offset": 576,
@@ -90710,7 +90707,7 @@
             255,
             255
           ],
-          "host_frame": 6177
+          "host_frame": 6176
         }
       ],
       "stall": null,
@@ -90720,7 +90717,7 @@
         "bytes": 18888,
         "sha256": "c7d6df89425abe02952f12b9a24d2480b10d5caba9fb4d4a56e66922697e7719",
         "frame": {
-          "number": 6176,
+          "number": 6175,
           "size": [
             237,
             144
@@ -90731,7 +90728,7 @@
         "node_id": "gm_d4"
       },
       "end_frame": {
-        "number": 6191,
+        "number": 6190,
         "size": [
           237,
           144
@@ -90741,13 +90738,13 @@
       },
       "audio_evidence": {
         "backend": "SwanSong normalized native audio ABI",
-        "batches": 6191,
-        "samples": 7874954,
+        "batches": 6190,
+        "samples": 7873682,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -24.644,
-        "peak": 0.166033,
-        "silent_batch_share": 0.005976,
+        "rms_dbfs": -24.648,
+        "peak": 0.167758,
+        "silent_batch_share": 0.005816,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
         "active_nodes": [
@@ -90784,7 +90781,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/assets/swansong-playthrough/route-4-audio.wav",
           "bytes": 768044,
-          "sha256": "ab0e0f3306a068150558f47cb0b891051389f7c7d217d911ad0ea1ec45668a8c",
+          "sha256": "e159f091292193da7b9db19c6097d0b185a86ae55df40a69ddf995fb4d8153e2",
           "seconds": 4.0
         }
       },
@@ -90801,7 +90798,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              18.471,
+              20.046,
               1.143,
               1.143,
               1.143,
@@ -90811,13 +90808,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 18.471,
-            "dynamic_range": 17.328,
+            "maximum_luma": 20.046,
+            "dynamic_range": 18.903,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.262,
+            "recovery_floor": 4.546,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -90838,18 +90835,18 @@
             "luma_samples": [
               121.416,
               121.416,
-              112.519,
-              102.711,
+              112.514,
+              102.715,
               95.368,
               86.326,
               80.1,
-              70.599,
-              62.025,
+              70.6,
+              62.027,
               53.775,
               47.358,
               39.739,
-              30.76,
-              22.051,
+              30.759,
+              22.047,
               14.366,
               5.19,
               1.644,
@@ -90922,20 +90919,20 @@
             "luma_samples": [
               96.946,
               96.946,
-              87.782,
+              87.777,
               80.689,
               74.729,
               68.501,
               63.073,
-              56.794,
+              56.791,
               50.141,
-              41.481,
+              41.482,
               35.769,
               29.986,
               23.471,
-              17.271,
+              17.269,
               11.385,
-              5.01,
+              5.015,
               1.631,
               1.143,
               1.143,
@@ -90968,7 +90965,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 30,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.867,
+            "black_basin_spike": 3.872,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -90991,18 +90988,18 @@
             "luma_samples": [
               96.894,
               96.894,
-              87.724,
+              87.73,
               80.63,
               74.668,
               68.439,
-              63.035,
+              63.031,
               56.722,
               50.07,
               41.499,
-              35.787,
-              30.023,
+              35.791,
+              30.019,
               23.479,
-              17.281,
+              17.279,
               11.391,
               5.009,
               1.631,
@@ -91061,7 +91058,7 @@
               96.466,
               96.466,
               87.296,
-              80.24,
+              80.235,
               74.316,
               68.117,
               62.742,
@@ -91070,7 +91067,7 @@
               41.278,
               35.596,
               29.863,
-              23.371,
+              23.365,
               17.195,
               11.351,
               5.002,
@@ -91130,17 +91127,17 @@
               93.958,
               93.958,
               84.788,
-              77.944,
+              77.939,
               72.218,
               66.229,
               61.041,
-              54.997,
+              55.001,
               48.587,
               39.986,
               34.514,
               28.97,
               22.694,
-              16.733,
+              16.731,
               11.087,
               4.956,
               1.631,
@@ -91200,18 +91197,18 @@
               98.129,
               88.959,
               81.766,
-              75.705,
+              75.708,
               69.377,
               63.871,
-              57.467,
+              57.463,
               50.712,
               42.117,
               36.306,
-              30.443,
+              30.439,
               23.8,
               17.502,
               11.514,
-              5.034,
+              5.039,
               1.631,
               1.143,
               1.143,
@@ -91244,7 +91241,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.891,
+            "black_basin_spike": 3.896,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -91270,7 +91267,7 @@
               86.943,
               79.918,
               74.02,
-              67.861,
+              67.858,
               62.504,
               56.275,
               49.69,
@@ -91280,7 +91277,7 @@
               23.263,
               17.128,
               11.305,
-              4.999,
+              4.993,
               1.631,
               1.143,
               1.143,
@@ -91313,7 +91310,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.855,
+            "black_basin_spike": 3.85,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -91346,7 +91343,7 @@
               38.601,
               33.353,
               28.048,
-              21.977,
+              21.972,
               16.236,
               10.811,
               4.893,
@@ -91408,16 +91405,16 @@
               85.513,
               78.602,
               72.819,
-              66.774,
+              66.771,
               61.532,
               55.417,
               48.946,
               40.366,
-              34.839,
+              34.835,
               29.238,
               22.891,
-              16.87,
-              11.166,
+              16.872,
+              11.162,
               4.965,
               1.631,
               1.143,
@@ -91476,17 +91473,17 @@
               95.915,
               86.745,
               79.728,
-              73.856,
+              73.853,
               67.699,
               62.367,
               56.146,
               49.568,
-              41.004,
+              41.003,
               35.365,
               29.675,
               23.222,
               17.096,
-              11.299,
+              11.295,
               4.991,
               1.631,
               1.143,
@@ -91544,7 +91541,7 @@
               97.685,
               97.685,
               88.496,
-              81.333,
+              81.338,
               75.301,
               69.007,
               63.551,
@@ -91613,18 +91610,18 @@
               95.048,
               95.048,
               85.878,
-              78.942,
+              78.947,
               73.134,
-              67.06,
+              67.058,
               61.782,
               55.651,
               49.153,
-              40.533,
+              40.531,
               34.971,
               29.341,
               22.978,
               16.928,
-              11.199,
+              11.196,
               4.972,
               1.631,
               1.143,
@@ -91682,7 +91679,7 @@
               96.215,
               96.215,
               87.045,
-              80.012,
+              80.007,
               74.1,
               67.925,
               62.57,
@@ -91693,8 +91690,8 @@
               29.781,
               23.3,
               17.154,
-              11.326,
-              4.996,
+              11.322,
+              5.001,
               1.631,
               1.143,
               1.143,
@@ -91727,7 +91724,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.853,
+            "black_basin_spike": 3.858,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -91761,7 +91758,7 @@
               35.703,
               29.95,
               23.426,
-              17.243,
+              17.245,
               11.37,
               5.005,
               1.631,
@@ -91825,13 +91822,13 @@
               67.673,
               62.346,
               56.118,
-              49.551,
+              49.546,
               40.995,
               35.364,
               29.676,
               23.217,
-              17.099,
-              11.29,
+              17.098,
+              11.294,
               4.989,
               1.631,
               1.143,
@@ -91891,8 +91888,8 @@
               86.234,
               79.265,
               73.425,
-              67.319,
-              62.026,
+              67.322,
+              62.022,
               55.849,
               49.321,
               40.727,
@@ -91958,19 +91955,19 @@
               96.138,
               96.138,
               86.968,
-              79.952,
+              79.947,
               74.051,
-              67.893,
+              67.89,
               62.527,
               56.311,
               49.728,
               41.069,
-              35.427,
+              35.423,
               29.705,
               23.257,
               17.121,
-              11.306,
-              4.994,
+              11.302,
+              4.999,
               1.631,
               1.143,
               1.143,
@@ -92003,7 +92000,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.85,
+            "black_basin_spike": 3.856,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -92028,7 +92025,7 @@
               91.678,
               82.509,
               75.832,
-              70.287,
+              70.289,
               64.475,
               59.485,
               53.593,
@@ -92039,7 +92036,7 @@
               22.123,
               16.341,
               10.869,
-              4.91,
+              4.905,
               1.631,
               1.143,
               1.143,
@@ -92072,7 +92069,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.767,
+            "black_basin_spike": 3.762,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -92101,12 +92098,12 @@
               67.209,
               61.917,
               55.771,
-              49.262,
+              49.257,
               40.631,
-              35.055,
+              35.059,
               29.408,
               23.03,
-              16.965,
+              16.963,
               11.216,
               4.976,
               1.631,
@@ -92164,8 +92161,8 @@
             "luma_samples": [
               95.885,
               95.885,
-              86.716,
-              79.706,
+              86.721,
+              79.701,
               73.828,
               67.677,
               62.347,
@@ -92175,7 +92172,7 @@
               35.353,
               29.666,
               23.215,
-              17.092,
+              17.09,
               11.293,
               4.991,
               1.631,
@@ -92233,11 +92230,11 @@
             "luma_samples": [
               97.918,
               97.918,
-              88.754,
+              88.749,
               81.573,
               75.528,
               69.218,
-              63.731,
+              63.727,
               57.337,
               50.602,
               42.011,
@@ -92246,7 +92243,7 @@
               23.745,
               17.464,
               11.492,
-              5.035,
+              5.03,
               1.631,
               1.143,
               1.143,
@@ -92279,7 +92276,7 @@
             "dynamic_range": 110.622,
             "distinct_luma_levels": 31,
             "dark_frame_count": 14,
-            "black_basin_spike": 3.892,
+            "black_basin_spike": 3.887,
             "final_luma": 111.765,
             "recovery_floor": 21.055,
             "checks": {
@@ -92305,16 +92302,16 @@
               88.11,
               80.977,
               74.976,
-              68.716,
+              68.713,
               63.288,
               56.921,
               50.234,
-              41.727,
+              41.729,
               35.984,
               30.191,
               23.596,
-              17.366,
-              11.439,
+              17.368,
+              11.435,
               5.016,
               1.631,
               1.143,
@@ -92379,7 +92376,7 @@
               56.796,
               50.134,
               41.561,
-              35.843,
+              35.839,
               30.061,
               23.511,
               17.302,
@@ -92436,26 +92433,25 @@
             "declared_transition": "fade",
             "expected_fade": true,
             "started_at_host_frame": 5903,
-            "sample_count": 49,
+            "sample_count": 48,
             "luma_samples": [
               95.487,
               95.487,
               86.318,
-              79.351,
+              79.346,
               73.503,
-              67.392,
+              67.395,
               62.081,
               55.915,
-              49.387,
+              49.382,
               40.751,
               35.156,
-              29.49,
+              29.494,
               23.092,
               17.007,
-              11.243,
+              11.24,
               4.981,
               1.631,
-              1.143,
               1.143,
               1.143,
               1.143,
@@ -92479,20 +92475,20 @@
               20.095,
               27.226,
               34.337,
-              40.553,
-              47.161,
-              55.067,
-              62.959,
+              40.55,
+              47.162,
+              55.064,
+              62.961,
               68.333,
-              76.121,
-              82.394,
+              76.122,
+              82.391,
               89.093
             ],
             "minimum_luma": 1.143,
             "maximum_luma": 95.487,
             "dynamic_range": 94.344,
             "distinct_luma_levels": 30,
-            "dark_frame_count": 22,
+            "dark_frame_count": 21,
             "black_basin_spike": 3.966,
             "final_luma": 89.093,
             "recovery_floor": 18.125,
@@ -92511,25 +92507,25 @@
             "node_type": "scene",
             "declared_transition": "fade",
             "expected_fade": true,
-            "started_at_host_frame": 6046,
+            "started_at_host_frame": 6045,
             "sample_count": 37,
             "luma_samples": [
               109.205,
               109.205,
               99.383,
-              90.476,
+              90.475,
               84.183,
               76.748,
-              70.653,
+              70.655,
               64.186,
               56.35,
               45.952,
-              39.614,
-              33.425,
+              39.612,
+              33.432,
               26.451,
               18.887,
               12.314,
-              4.622,
+              4.615,
               1.143,
               1.143,
               1.143,
@@ -92538,27 +92534,27 @@
               1.143,
               1.143,
               1.143,
-              5.111,
+              5.11,
               12.91,
-              20.095,
-              27.231,
+              20.096,
+              27.226,
               34.337,
               40.55,
               47.162,
               55.064,
               62.959,
-              68.335,
+              68.333,
               76.121,
-              82.391,
-              89.094
+              82.394,
+              89.093
             ],
             "minimum_luma": 1.143,
             "maximum_luma": 109.205,
             "dynamic_range": 108.062,
             "distinct_luma_levels": 29,
             "dark_frame_count": 10,
-            "black_basin_spike": 3.967,
-            "final_luma": 89.094,
+            "black_basin_spike": 3.966,
+            "final_luma": 89.093,
             "recovery_floor": 20.594,
             "checks": {
               "presented_frames_at_least_24": true,
@@ -92590,14 +92586,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/runtime-local/gm-name-tag-crisis.wsc",
         "bytes": 8388608,
-        "sha256": "ec34f092defc3b3926b9903809b7989ae364f3fdfbe786e43f11c2c6378ffccf",
-        "stored_checksum": "0xb46d",
-        "computed_checksum": "0xb46d",
+        "sha256": "dcfb27bd7df83226a63576ff5fcc6d2a1c770adc6c32c8d77f2cfbdd7fb55943",
+        "stored_checksum": "0xbd7d",
+        "computed_checksum": "0xbd7d",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 19.055
+      "wall_time_seconds": 18.98
     }
   ],
   "route_acceleration": {
@@ -92648,6 +92644,13 @@
         "sha256": "8648b877cb718742a82381a210a0a8f5e7a7f0f9c3f3d0cd5dee1a616c9db903"
       }
     },
+    "errors": []
+  },
+  "audio_soak": {
+    "configured": false,
+    "ok": true,
+    "seconds": 0,
+    "mode": null,
     "errors": []
   },
   "errors": [],

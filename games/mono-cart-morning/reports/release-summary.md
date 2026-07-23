@@ -2,12 +2,12 @@
 
 - Slug: `mono-cart-morning`
 - ROM: `mono-cart-morning.wsc`
-- ROM SHA-256: `7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471`
+- ROM SHA-256: `d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0x0117` / `0x0117`
+- Recorded/real checksum: `0x9cf6` / `0x9cf6`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (27 routes; app 0.7.2 build 15)
+- SwanSong compiled-route playthrough: pass (27 routes; app 0.8.1 build 17)
 
 ## Content
 

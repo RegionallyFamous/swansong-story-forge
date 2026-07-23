@@ -16,7 +16,8 @@ def source_errors(source: str, label: str) -> list[str]:
     required = (
         "#define TRANSITION_FADE_LEVELS 15",
         "#define TRANSITION_BLACK_HOLD_FRAMES 2",
-        "#define BLINK_CLOSED_FRAMES     4",
+        "#define BLINK_INTERVAL_FRAMES 210",
+        "#define BLINK_CLOSED_FRAMES     8",
     )
     for fragment in required:
         if fragment not in source:
@@ -41,7 +42,7 @@ def source_errors(source: str, label: str) -> list[str]:
     else:
         if positions != sorted(positions):
             errors.append(f"{label} does not hide the scene swap between fade legs")
-    if "transition_fade_to_black(8)" in source or "transition_fade_from_black(8)" in source:
+    if "transition_fade_to_black(8)" in body or "transition_fade_from_black(8)" in body:
         errors.append(f"{label} still contains the legacy eight-frame hard fade")
     if "inportb(IO_DISPLAY_CTRL)" in body or "outportb(IO_DISPLAY_CTRL, display_ctrl)" in body:
         errors.append(f"{label} restores display layers from an unreliable readback")

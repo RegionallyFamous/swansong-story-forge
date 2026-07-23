@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/releases/20260722T170349Z-590cb8833d7e.zip",
-      "bytes": 14027499,
-      "sha256": "9a19b357c72aa39e5bbcae62a5b7ec83a164f9b1806f9855f199587747564a8b"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/releases/20260723T143416Z-675e60f95217.zip",
+      "bytes": 14030648,
+      "sha256": "4dbd2df341e8b66dcd25cd8c966f9702a78d84c647407519a0e21188e494309a"
     },
     "entries": 45,
     "members": 45,
@@ -30,8 +30,8 @@
       "asset_builder": {
         "member": "source/build_eleven_bento_emergency.py",
         "exists": true,
-        "bytes": 22783,
-        "sha256": "413680629946312a7eddd6d30405a515a2dca5558a4de6d4ec3d2ad022922a57"
+        "bytes": 23181,
+        "sha256": "8ac9a961f7a8bf3090f9d184bf59e7de6b203b654e0dc2962b1fb8e84c328d67"
       },
       "qa_report": {
         "member": "reports/eleven-bento-emergency-qa-report.json",
@@ -47,18 +47,18 @@
         {
           "member": "runtime/src/main.c",
           "exists": true,
-          "bytes": 105459,
-          "sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b",
-          "manifest_bytes": 105459,
-          "manifest_sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b"
+          "bytes": 105606,
+          "sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a",
+          "manifest_bytes": 105606,
+          "manifest_sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a"
         },
         {
           "member": "runtime/src/game_types.h",
           "exists": true,
-          "bytes": 6635,
-          "sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b",
-          "manifest_bytes": 6635,
-          "manifest_sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b"
+          "bytes": 6650,
+          "sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec",
+          "manifest_bytes": 6650,
+          "manifest_sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec"
         },
         {
           "member": "runtime/src/font.h",
@@ -71,10 +71,10 @@
         {
           "member": "runtime/tools/convert_json.py",
           "exists": true,
-          "bytes": 88024,
-          "sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb",
-          "manifest_bytes": 88024,
-          "manifest_sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb"
+          "bytes": 88977,
+          "sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387",
+          "manifest_bytes": 88977,
+          "manifest_sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387"
         },
         {
           "member": "runtime/Makefile",
@@ -142,8 +142,8 @@
       "schema": "wscvn-swansong-playthrough-v2",
       "app": {
         "path": "/Applications/SwanSong.app",
-        "version": "0.7.2",
-        "build": "15",
+        "version": "0.8.1",
+        "build": "17",
         "bundle_identifier": "com.regionallyfamous.swansong"
       },
       "route_count": 4,
@@ -437,9 +437,9 @@
     "readiness_assets": {
       "contact_sheet": {
         "member": "preview/contact_sheet.png",
-        "expected_sha256": "77daec17f9bd9e229ea7e1ddfbb50768badeddad005a5d66943f9898c298fea0",
+        "expected_sha256": "133858633ea875cbc5cff60cbc5cfdd81248ccd8efedc738047d9bc065ad758a",
         "exists": true,
-        "sha256": "77daec17f9bd9e229ea7e1ddfbb50768badeddad005a5d66943f9898c298fea0"
+        "sha256": "133858633ea875cbc5cff60cbc5cfdd81248ccd8efedc738047d9bc065ad758a"
       },
       "review_sheets": {
         "scene_preview_sheet": {
@@ -494,9 +494,9 @@
         },
         {
           "member": "assets/sources/game_spec.json",
-          "expected_sha256": "8092e7efc25f80995a4ebcdfbccaf42840421be98fe6987418423c098edc089c",
+          "expected_sha256": "e7dfc7c22682e45f21cb965003bfb58f3879933b0e15cc048f58a4c590e78bbe",
           "exists": true,
-          "sha256": "8092e7efc25f80995a4ebcdfbccaf42840421be98fe6987418423c098edc089c"
+          "sha256": "e7dfc7c22682e45f21cb965003bfb58f3879933b0e15cc048f58a4c590e78bbe"
         },
         {
           "member": "assets/sources/imagegen-prompts-v1.md",
@@ -508,9 +508,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "8ad7456c1b3fc56c5d2d4aac988393cc1024f28f722a88ab19aeb1a49d35c0b9",
+        "expected_sha256": "8a2c16bf4da608206c423adbfeceb4e45ace406aad0d24c94a595ffbf8d72f5d",
         "exists": true,
-        "sha256": "8ad7456c1b3fc56c5d2d4aac988393cc1024f28f722a88ab19aeb1a49d35c0b9"
+        "sha256": "8a2c16bf4da608206c423adbfeceb4e45ace406aad0d24c94a595ffbf8d72f5d"
       },
       "packaged_source_count": 8,
       "backgrounds": {
@@ -561,9 +561,9 @@
           },
           {
             "member": "assets/characters/aerial_blink.png",
-            "expected_sha256": "5408e724e73afce2637b8febcb7818e0b0f3746c635b58fa85f069b64d87e39d",
+            "expected_sha256": "df1d28cfa92da556de93154db4d16725f75eda1a5275a69fa60e48561be673e5",
             "exists": true,
-            "sha256": "5408e724e73afce2637b8febcb7818e0b0f3746c635b58fa85f069b64d87e39d"
+            "sha256": "df1d28cfa92da556de93154db4d16725f75eda1a5275a69fa60e48561be673e5"
           }
         ],
         "packaged_count": 3,
@@ -578,22 +578,22 @@
     },
     "project": {
       "member": "project/eleven-bento-emergency.wscvn.json",
-      "bytes": 201036,
-      "sha256": "45afdb638f2474af2446ee24d90f3d2c84ede8283f4fac34ab487334debb3d88"
+      "bytes": 201064,
+      "sha256": "c788d1ee469021dc33367ff5f10c65a26e083b9892957be0ba22c72653570592"
     },
     "rom": {
       "member": "rom/eleven-bento-emergency.wsc",
       "bytes": 8388608,
-      "sha256": "590cb8833d7e41fd91c811d1d7a305db3cac1a60be1dc107c3fabbceaa151a59",
-      "md5": "0x2df455879196cf3e0ec38e218903c342"
+      "sha256": "675e60f95217123d7c59a9d98cbf870690d52f7b300b0adca1751531cbad6668",
+      "md5": "0xbdd6a8fe1c6a5d3e29e58537ad98a695"
     },
     "review_sheets_report": {
       "present": true,
       "member": "reports/review-sheets-report.json",
       "project_file": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/projects/eleven-bento-emergency.wscvn.json",
-        "bytes": 201036,
-        "sha256": "45afdb638f2474af2446ee24d90f3d2c84ede8283f4fac34ab487334debb3d88"
+        "bytes": 201064,
+        "sha256": "c788d1ee469021dc33367ff5f10c65a26e083b9892957be0ba22c72653570592"
       },
       "nodes_rendered": 36,
       "preview_node_ids": [
@@ -664,15 +664,15 @@
         "present": true,
         "member": "project/eleven-bento-emergency.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/projects/eleven-bento-emergency.wscvn.json",
-        "bytes": 201036,
-        "sha256": "45afdb638f2474af2446ee24d90f3d2c84ede8283f4fac34ab487334debb3d88"
+        "bytes": 201064,
+        "sha256": "c788d1ee469021dc33367ff5f10c65a26e083b9892957be0ba22c72653570592"
       },
       "audit": {
         "present": true,
         "member": "project/eleven-bento-emergency.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/projects/eleven-bento-emergency.wscvn.json",
-        "bytes": 201036,
-        "sha256": "45afdb638f2474af2446ee24d90f3d2c84ede8283f4fac34ab487334debb3d88"
+        "bytes": 201064,
+        "sha256": "c788d1ee469021dc33367ff5f10c65a26e083b9892957be0ba22c72653570592"
       }
     },
     "audit_rom_binding": {
@@ -680,23 +680,23 @@
       "member": "rom/eleven-bento-emergency.wsc",
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/runtime-local/eleven-bento-emergency.wsc",
       "bytes": 8388608,
-      "sha256": "590cb8833d7e41fd91c811d1d7a305db3cac1a60be1dc107c3fabbceaa151a59"
+      "sha256": "675e60f95217123d7c59a9d98cbf870690d52f7b300b0adca1751531cbad6668"
     },
     "manifest_artifacts": {
       "project": {
         "present": true,
         "member": "project/eleven-bento-emergency.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/projects/eleven-bento-emergency.wscvn.json",
-        "bytes": 201036,
-        "sha256": "45afdb638f2474af2446ee24d90f3d2c84ede8283f4fac34ab487334debb3d88"
+        "bytes": 201064,
+        "sha256": "c788d1ee469021dc33367ff5f10c65a26e083b9892957be0ba22c72653570592"
       },
       "rom": {
         "present": true,
         "member": "rom/eleven-bento-emergency.wsc",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/runtime-local/eleven-bento-emergency.wsc",
-        "sha256": "590cb8833d7e41fd91c811d1d7a305db3cac1a60be1dc107c3fabbceaa151a59",
-        "md5": "0x2df455879196cf3e0ec38e218903c342",
-        "checksum": "0x5aab"
+        "sha256": "675e60f95217123d7c59a9d98cbf870690d52f7b300b0adca1751531cbad6668",
+        "md5": "0xbdd6a8fe1c6a5d3e29e58537ad98a695",
+        "checksum": "0x192c"
       }
     },
     "release_summary": {

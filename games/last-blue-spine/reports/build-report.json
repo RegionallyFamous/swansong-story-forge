@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-22T17:10:15.581991+00:00",
+  "generated_at_utc": "2026-07-23T14:40:44.743614+00:00",
   "errors": [],
   "facts": {
     "slug": "last-blue-spine",
@@ -86,51 +86,51 @@
       "quarantined": [
         {
           "path": "src/game_data.h",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/runtime-stale/20260722T171009818551Z/src/game_data.h",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/runtime-stale/20260723T144039013291Z/src/game_data.h",
           "kind": "file"
         },
         {
           "path": "src/game_data.c",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/runtime-stale/20260722T171009818551Z/src/game_data.c",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/runtime-stale/20260723T144039013291Z/src/game_data.c",
           "kind": "file"
         },
         {
           "path": "last-blue-spine.wsc",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/runtime-stale/20260722T171009818551Z/last-blue-spine.wsc",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/runtime-stale/20260723T144039013291Z/last-blue-spine.wsc",
           "kind": "file"
         },
         {
           "path": "build/last-blue-spine/src/main.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/runtime-stale/20260722T171009818551Z/build/last-blue-spine/src/main.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/runtime-stale/20260723T144039013291Z/build/last-blue-spine/src/main.o",
           "kind": "file"
         },
         {
           "path": "build/last-blue-spine/src/main.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/runtime-stale/20260722T171009818551Z/build/last-blue-spine/src/main.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/runtime-stale/20260723T144039013291Z/build/last-blue-spine/src/main.d",
           "kind": "file"
         },
         {
           "path": "build/last-blue-spine/src/game_data.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/runtime-stale/20260722T171009818551Z/build/last-blue-spine/src/game_data.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/runtime-stale/20260723T144039013291Z/build/last-blue-spine/src/game_data.o",
           "kind": "file"
         },
         {
           "path": "build/last-blue-spine/src/game_data.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/runtime-stale/20260722T171009818551Z/build/last-blue-spine/src/game_data.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/runtime-stale/20260723T144039013291Z/build/last-blue-spine/src/game_data.d",
           "kind": "file"
         },
         {
           "path": "build/last-blue-spine/last-blue-spine_stage1.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/runtime-stale/20260722T171009818551Z/build/last-blue-spine/last-blue-spine_stage1.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/runtime-stale/20260723T144039013291Z/build/last-blue-spine/last-blue-spine_stage1.elf",
           "kind": "file"
         },
         {
           "path": "build/last-blue-spine/last-blue-spine.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/runtime-stale/20260722T171009818551Z/build/last-blue-spine/last-blue-spine.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/runtime-stale/20260723T144039013291Z/build/last-blue-spine/last-blue-spine.elf",
           "kind": "file"
         }
       ],
-      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/runtime-stale/20260722T171009818551Z"
+      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/runtime-stale/20260723T144039013291Z"
     },
     "runtime_source": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
     "asset_builder": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/build_last_blue_spine.py",
@@ -138,27 +138,27 @@
     "rom": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/runtime-local/last-blue-spine.wsc",
       "bytes": 8388608,
-      "sha256": "026e2c2891ee23ca037a1e0ab179cbc4eda4fa8c34d917cf38fec2d3cda858c3"
+      "sha256": "5bb65451668c536a7ff559ae7b9118266d27da6739267c8740235a09b22ae060"
     },
     "smoke_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/emulator-smoke-report.json",
       "bytes": 1186,
-      "sha256": "931b9738cfd34e510057af82562f5a20b7ca7073666b159a4284af2aee78ff6a"
+      "sha256": "5b96b55b24fa0566ad17ab0215245ffa69a7d0415865a675d184bd9c6890cab7"
     },
     "readiness_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/game-readiness-report.json",
       "bytes": 21523,
-      "sha256": "257e96f6706e7f1ddbb2277989cf4cc4cda02b6945c30641047808a6674ceba7"
+      "sha256": "19a3b40c8671c02b799cb5aaa8cc77aed90d50bac6b3faa4d53d41e1b3e8ac78"
     },
     "graphics_contract_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/graphics-contract-report.json",
       "bytes": 41111,
-      "sha256": "d02404cbc3151a16d247e6f2a8e00b5ae70e800c7ed25e46a336debb9aa579c5"
+      "sha256": "83daedd0460bf8f68807dfe48cfd0f7fa342df14423a5ead6d460d37f1a4b515"
     },
     "audit_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/game-audit-report.json",
       "bytes": 2988,
-      "sha256": "37c39edfd72597123186248ef622ae29953871fdf18c5e43020b569ee43f0359"
+      "sha256": "4ed44a70b248201a7be15c7ff3ed9e682ebd237d8bcadd46dd660696cea292d9"
     },
     "commands": [
       {
@@ -234,7 +234,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/convert_json.py \"/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/projects/last-blue-spine.wscvn.json\" src/\n/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/runtime-local/tools/convert_json.py:938: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  indexed = list(q.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"The Last Blue Spine\" \u2014 35 nodes, 6 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root."
+        "output_tail": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/convert_json.py \"/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/projects/last-blue-spine.wscvn.json\" src/\n/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/runtime-local/tools/convert_json.py:939: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  indexed = list(q.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/runtime-local/tools/convert_json.py:517: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/runtime-local/tools/convert_json.py:580: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/runtime-local/tools/convert_json.py:606: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/runtime-local/tools/convert_json.py:627: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"The Last Blue Spine\" \u2014 35 nodes, 6 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root."
       },
       {
         "name": "clean",
@@ -255,7 +255,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/last-blue-spine/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/last-blue-spine/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/last-blue-spine/last-blue-spine_stage1.elf build/last-blue-spine/src/main.o build/last-blue-spine/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o last-blue-spine.wsc --output-elf build/last-blue-spine/last-blue-spine.elf build/last-blue-spine/last-blue-spine_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 22 12:10 last-blue-spine.wsc"
+        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/last-blue-spine/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/last-blue-spine/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/last-blue-spine/last-blue-spine_stage1.elf build/last-blue-spine/src/main.o build/last-blue-spine/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o last-blue-spine.wsc --output-elf build/last-blue-spine/last-blue-spine.elf build/last-blue-spine/last-blue-spine_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 23 09:40 last-blue-spine.wsc"
       },
       {
         "name": "smoke",
@@ -268,7 +268,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine",
         "returncode": 0,
-        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xc967\nVisual verification not performed; no emulator screenshot proof was bound"
+        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/last-blue-spine/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x24b8\nVisual verification not performed; no emulator screenshot proof was bound"
       },
       {
         "name": "audit",

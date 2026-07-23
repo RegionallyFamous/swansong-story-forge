@@ -979,17 +979,17 @@
     "route-9-audio.wav",
     "route-9-ending.png"
   ],
-  "stale_evidence_quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260722T165731497890Z/swansong-playthrough",
+  "stale_evidence_quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/reports/runtime-stale/20260723T142756635108Z/swansong-playthrough",
   "swansong_app": {
     "path": "/Applications/SwanSong.app",
-    "version": "0.7.2",
-    "build": "15",
+    "version": "0.8.1",
+    "build": "17",
     "bundle_identifier": "com.regionallyfamous.swansong"
   },
   "swansong_engine": {
     "dylib": "/Applications/SwanSong.app/Contents/Frameworks/libSwanAresEngine.dylib",
     "dylib_bytes": 2685168,
-    "dylib_sha256": "398550794a39b6ef570569c4786ffed2da761aa2be1a0fda93fc9c403dd6295e",
+    "dylib_sha256": "134b86092d9ac9327cd821c9cf950e7371b112e18989efdd41c8687b6714d1aa",
     "backend": "ares",
     "build_id": "ares-752f747f816f725232ba462468d3d7f4ca6142e5-swan-abi10",
     "abi_version": 10,
@@ -17880,7 +17880,7 @@
         "samples": 7157546,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -22.671,
+        "rms_dbfs": -22.67,
         "peak": 0.198495,
         "silent_batch_share": 0.006042,
         "clipped_sample_share": 0.0,
@@ -17922,14 +17922,14 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/swansong-playthrough/route-1-audio.wav",
           "bytes": 768044,
-          "sha256": "e455d4abca6124b53ecf5cdc6a026f1a7d46671f540102d01e36586c8ffc3474",
+          "sha256": "a4926a021e0a5d2cecc10bf0883caf376ae5a20ed5e7de4f8849dac4c805e5a0",
           "seconds": 4.0
         }
       },
       "save_state_replay": {
         "ok": true,
         "state_bytes": 332683,
-        "state_sha256": "fc31cf6b466825367e622d8113154d206950a864abae1d64cad12b4859c140ee",
+        "state_sha256": "b4fcbef48c2bfe12f04cd35c948cf1e95037e3c4ba7afa00ea1768c2745fa1ed",
         "expected_frame_sha256": "9450a1495f7335fe71d82ca72764f7e575b12951bcdef634f2b881f781c414f5",
         "restored_frame_sha256": "9450a1495f7335fe71d82ca72764f7e575b12951bcdef634f2b881f781c414f5"
       },
@@ -17945,7 +17945,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              21.621,
+              20.046,
               1.143,
               1.143,
               1.143,
@@ -17955,13 +17955,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 21.621,
-            "dynamic_range": 20.478,
+            "maximum_luma": 20.046,
+            "dynamic_range": 18.903,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.829,
+            "recovery_floor": 4.546,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -18208,7 +18208,7 @@
               25.205,
               22.656,
               20.247,
-              14.353,
+              14.354,
               12.452,
               10.649,
               7.689,
@@ -18352,7 +18352,7 @@
               29.955,
               27.721,
               25.77,
-              23.16,
+              23.156,
               20.68,
               14.769,
               12.801,
@@ -18668,7 +18668,7 @@
               25.404,
               22.832,
               20.399,
-              14.501,
+              14.499,
               12.575,
               10.749,
               7.766,
@@ -18807,7 +18807,7 @@
             "luma_samples": [
               43.779,
               43.779,
-              34.405,
+              34.411,
               31.591,
               29.955,
               27.721,
@@ -18817,7 +18817,7 @@
               14.769,
               12.801,
               10.932,
-              7.91,
+              7.906,
               5.79,
               3.434,
               1.659,
@@ -20087,14 +20087,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
         "bytes": 8388608,
-        "sha256": "abffbc4c31a419185d58925fffbcd89f284b8876fcc957eee602639ccac9c7c0",
-        "stored_checksum": "0x031d",
-        "computed_checksum": "0x031d",
+        "sha256": "38821f7baff6ed8656338115a4b6fe479bbf91470a1bd81fa0e4f9fb58926624",
+        "stored_checksum": "0x879b",
+        "computed_checksum": "0x879b",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 19.337
+      "wall_time_seconds": 18.747
     },
     {
       "ok": true,
@@ -37055,7 +37055,7 @@
         "samples": 7175354,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -22.689,
+        "rms_dbfs": -22.687,
         "peak": 0.198495,
         "silent_batch_share": 0.006382,
         "clipped_sample_share": 0.0,
@@ -37097,7 +37097,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/swansong-playthrough/route-2-audio.wav",
           "bytes": 768044,
-          "sha256": "e455d4abca6124b53ecf5cdc6a026f1a7d46671f540102d01e36586c8ffc3474",
+          "sha256": "a4926a021e0a5d2cecc10bf0883caf376ae5a20ed5e7de4f8849dac4c805e5a0",
           "seconds": 4.0
         }
       },
@@ -37114,7 +37114,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              21.621,
+              20.046,
               1.143,
               1.143,
               1.143,
@@ -37124,13 +37124,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 21.621,
-            "dynamic_range": 20.478,
+            "maximum_luma": 20.046,
+            "dynamic_range": 18.903,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.829,
+            "recovery_floor": 4.546,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -37377,7 +37377,7 @@
               25.205,
               22.656,
               20.247,
-              14.353,
+              14.354,
               12.452,
               10.649,
               7.689,
@@ -37521,7 +37521,7 @@
               29.955,
               27.721,
               25.77,
-              23.16,
+              23.156,
               20.68,
               14.769,
               12.801,
@@ -37837,7 +37837,7 @@
               25.404,
               22.832,
               20.399,
-              14.501,
+              14.499,
               12.575,
               10.749,
               7.766,
@@ -37976,7 +37976,7 @@
             "luma_samples": [
               43.779,
               43.779,
-              34.405,
+              34.411,
               31.591,
               29.955,
               27.721,
@@ -37986,7 +37986,7 @@
               14.769,
               12.801,
               10.932,
-              7.91,
+              7.906,
               5.79,
               3.434,
               1.659,
@@ -39256,14 +39256,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
         "bytes": 8388608,
-        "sha256": "abffbc4c31a419185d58925fffbcd89f284b8876fcc957eee602639ccac9c7c0",
-        "stored_checksum": "0x031d",
-        "computed_checksum": "0x031d",
+        "sha256": "38821f7baff6ed8656338115a4b6fe479bbf91470a1bd81fa0e4f9fb58926624",
+        "stored_checksum": "0x879b",
+        "computed_checksum": "0x879b",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 17.609
+      "wall_time_seconds": 17.757
     },
     {
       "ok": true,
@@ -56307,7 +56307,7 @@
         "samples": 7191890,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -22.669,
+        "rms_dbfs": -22.67,
         "peak": 0.198495,
         "silent_batch_share": 0.006367,
         "clipped_sample_share": 0.0,
@@ -56349,7 +56349,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/swansong-playthrough/route-3-audio.wav",
           "bytes": 768044,
-          "sha256": "e455d4abca6124b53ecf5cdc6a026f1a7d46671f540102d01e36586c8ffc3474",
+          "sha256": "a4926a021e0a5d2cecc10bf0883caf376ae5a20ed5e7de4f8849dac4c805e5a0",
           "seconds": 4.0
         }
       },
@@ -56366,7 +56366,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              21.621,
+              20.046,
               1.143,
               1.143,
               1.143,
@@ -56376,13 +56376,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 21.621,
-            "dynamic_range": 20.478,
+            "maximum_luma": 20.046,
+            "dynamic_range": 18.903,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.829,
+            "recovery_floor": 4.546,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -56629,7 +56629,7 @@
               25.205,
               22.656,
               20.247,
-              14.353,
+              14.354,
               12.452,
               10.649,
               7.689,
@@ -56773,7 +56773,7 @@
               29.955,
               27.721,
               25.77,
-              23.16,
+              23.156,
               20.68,
               14.769,
               12.801,
@@ -57089,7 +57089,7 @@
               25.404,
               22.832,
               20.399,
-              14.501,
+              14.499,
               12.575,
               10.749,
               7.766,
@@ -57228,7 +57228,7 @@
             "luma_samples": [
               43.779,
               43.779,
-              34.405,
+              34.411,
               31.591,
               29.955,
               27.721,
@@ -57238,7 +57238,7 @@
               14.769,
               12.801,
               10.932,
-              7.91,
+              7.906,
               5.79,
               3.434,
               1.659,
@@ -58508,14 +58508,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
         "bytes": 8388608,
-        "sha256": "abffbc4c31a419185d58925fffbcd89f284b8876fcc957eee602639ccac9c7c0",
-        "stored_checksum": "0x031d",
-        "computed_checksum": "0x031d",
+        "sha256": "38821f7baff6ed8656338115a4b6fe479bbf91470a1bd81fa0e4f9fb58926624",
+        "stored_checksum": "0x879b",
+        "computed_checksum": "0x879b",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 17.728
+      "wall_time_seconds": 17.616
     },
     {
       "ok": true,
@@ -75476,8 +75476,8 @@
         "samples": 7177898,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -22.607,
-        "peak": 0.201261,
+        "rms_dbfs": -22.606,
+        "peak": 0.200378,
         "silent_batch_share": 0.00638,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -75518,7 +75518,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/swansong-playthrough/route-4-audio.wav",
           "bytes": 768044,
-          "sha256": "e455d4abca6124b53ecf5cdc6a026f1a7d46671f540102d01e36586c8ffc3474",
+          "sha256": "a4926a021e0a5d2cecc10bf0883caf376ae5a20ed5e7de4f8849dac4c805e5a0",
           "seconds": 4.0
         }
       },
@@ -75535,7 +75535,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              21.621,
+              20.046,
               1.143,
               1.143,
               1.143,
@@ -75545,13 +75545,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 21.621,
-            "dynamic_range": 20.478,
+            "maximum_luma": 20.046,
+            "dynamic_range": 18.903,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.829,
+            "recovery_floor": 4.546,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -75798,7 +75798,7 @@
               25.205,
               22.656,
               20.247,
-              14.353,
+              14.354,
               12.452,
               10.649,
               7.689,
@@ -75942,7 +75942,7 @@
               29.955,
               27.721,
               25.77,
-              23.16,
+              23.156,
               20.68,
               14.769,
               12.801,
@@ -76400,7 +76400,7 @@
               25.77,
               23.156,
               20.68,
-              14.769,
+              14.77,
               12.801,
               10.932,
               7.906,
@@ -77677,14 +77677,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
         "bytes": 8388608,
-        "sha256": "abffbc4c31a419185d58925fffbcd89f284b8876fcc957eee602639ccac9c7c0",
-        "stored_checksum": "0x031d",
-        "computed_checksum": "0x031d",
+        "sha256": "38821f7baff6ed8656338115a4b6fe479bbf91470a1bd81fa0e4f9fb58926624",
+        "stored_checksum": "0x879b",
+        "computed_checksum": "0x879b",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 17.593
+      "wall_time_seconds": 17.584
     },
     {
       "ok": true,
@@ -94728,8 +94728,8 @@
         "samples": 7188074,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -22.589,
-        "peak": 0.201261,
+        "rms_dbfs": -22.587,
+        "peak": 0.200378,
         "silent_batch_share": 0.006371,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -94770,7 +94770,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/swansong-playthrough/route-5-audio.wav",
           "bytes": 768044,
-          "sha256": "e455d4abca6124b53ecf5cdc6a026f1a7d46671f540102d01e36586c8ffc3474",
+          "sha256": "a4926a021e0a5d2cecc10bf0883caf376ae5a20ed5e7de4f8849dac4c805e5a0",
           "seconds": 4.0
         }
       },
@@ -94787,7 +94787,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              21.621,
+              20.046,
               1.143,
               1.143,
               1.143,
@@ -94797,13 +94797,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 21.621,
-            "dynamic_range": 20.478,
+            "maximum_luma": 20.046,
+            "dynamic_range": 18.903,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.829,
+            "recovery_floor": 4.546,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -95050,7 +95050,7 @@
               25.205,
               22.656,
               20.247,
-              14.353,
+              14.354,
               12.452,
               10.649,
               7.689,
@@ -95194,7 +95194,7 @@
               29.955,
               27.721,
               25.77,
-              23.16,
+              23.156,
               20.68,
               14.769,
               12.801,
@@ -95652,7 +95652,7 @@
               25.77,
               23.156,
               20.68,
-              14.769,
+              14.77,
               12.801,
               10.932,
               7.906,
@@ -96925,14 +96925,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
         "bytes": 8388608,
-        "sha256": "abffbc4c31a419185d58925fffbcd89f284b8876fcc957eee602639ccac9c7c0",
-        "stored_checksum": "0x031d",
-        "computed_checksum": "0x031d",
+        "sha256": "38821f7baff6ed8656338115a4b6fe479bbf91470a1bd81fa0e4f9fb58926624",
+        "stored_checksum": "0x879b",
+        "computed_checksum": "0x879b",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 17.995
+      "wall_time_seconds": 17.603
     },
     {
       "ok": true,
@@ -114060,7 +114060,7 @@
         "channels": 2,
         "sample_rate": 48000,
         "rms_dbfs": -22.599,
-        "peak": 0.201261,
+        "peak": 0.200378,
         "silent_batch_share": 0.006351,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -114101,7 +114101,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/swansong-playthrough/route-6-audio.wav",
           "bytes": 768044,
-          "sha256": "e455d4abca6124b53ecf5cdc6a026f1a7d46671f540102d01e36586c8ffc3474",
+          "sha256": "a4926a021e0a5d2cecc10bf0883caf376ae5a20ed5e7de4f8849dac4c805e5a0",
           "seconds": 4.0
         }
       },
@@ -114118,7 +114118,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              21.621,
+              20.046,
               1.143,
               1.143,
               1.143,
@@ -114128,13 +114128,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 21.621,
-            "dynamic_range": 20.478,
+            "maximum_luma": 20.046,
+            "dynamic_range": 18.903,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.829,
+            "recovery_floor": 4.546,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -114381,7 +114381,7 @@
               25.205,
               22.656,
               20.247,
-              14.353,
+              14.354,
               12.452,
               10.649,
               7.689,
@@ -114525,7 +114525,7 @@
               29.955,
               27.721,
               25.77,
-              23.16,
+              23.156,
               20.68,
               14.769,
               12.801,
@@ -114983,7 +114983,7 @@
               25.77,
               23.156,
               20.68,
-              14.769,
+              14.77,
               12.801,
               10.932,
               7.906,
@@ -116260,14 +116260,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
         "bytes": 8388608,
-        "sha256": "abffbc4c31a419185d58925fffbcd89f284b8876fcc957eee602639ccac9c7c0",
-        "stored_checksum": "0x031d",
-        "computed_checksum": "0x031d",
+        "sha256": "38821f7baff6ed8656338115a4b6fe479bbf91470a1bd81fa0e4f9fb58926624",
+        "stored_checksum": "0x879b",
+        "computed_checksum": "0x879b",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 17.77
+      "wall_time_seconds": 17.601
     },
     {
       "ok": true,
@@ -133311,7 +133311,7 @@
         "samples": 7193162,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -22.463,
+        "rms_dbfs": -22.462,
         "peak": 0.200378,
         "silent_batch_share": 0.006366,
         "clipped_sample_share": 0.0,
@@ -133353,7 +133353,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/swansong-playthrough/route-7-audio.wav",
           "bytes": 768044,
-          "sha256": "e455d4abca6124b53ecf5cdc6a026f1a7d46671f540102d01e36586c8ffc3474",
+          "sha256": "a4926a021e0a5d2cecc10bf0883caf376ae5a20ed5e7de4f8849dac4c805e5a0",
           "seconds": 4.0
         }
       },
@@ -133370,7 +133370,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              21.621,
+              20.046,
               1.143,
               1.143,
               1.143,
@@ -133380,13 +133380,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 21.621,
-            "dynamic_range": 20.478,
+            "maximum_luma": 20.046,
+            "dynamic_range": 18.903,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.829,
+            "recovery_floor": 4.546,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -133633,7 +133633,7 @@
               25.205,
               22.656,
               20.247,
-              14.353,
+              14.354,
               12.452,
               10.649,
               7.689,
@@ -133777,7 +133777,7 @@
               29.955,
               27.721,
               25.77,
-              23.16,
+              23.156,
               20.68,
               14.769,
               12.801,
@@ -135512,14 +135512,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
         "bytes": 8388608,
-        "sha256": "abffbc4c31a419185d58925fffbcd89f284b8876fcc957eee602639ccac9c7c0",
-        "stored_checksum": "0x031d",
-        "computed_checksum": "0x031d",
+        "sha256": "38821f7baff6ed8656338115a4b6fe479bbf91470a1bd81fa0e4f9fb58926624",
+        "stored_checksum": "0x879b",
+        "computed_checksum": "0x879b",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 17.66
+      "wall_time_seconds": 17.633
     },
     {
       "ok": true,
@@ -152646,8 +152646,8 @@
         "samples": 7214786,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -22.477,
-        "peak": 0.198495,
+        "rms_dbfs": -22.475,
+        "peak": 0.200378,
         "silent_batch_share": 0.006347,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -152688,7 +152688,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/swansong-playthrough/route-8-audio.wav",
           "bytes": 768044,
-          "sha256": "e455d4abca6124b53ecf5cdc6a026f1a7d46671f540102d01e36586c8ffc3474",
+          "sha256": "a4926a021e0a5d2cecc10bf0883caf376ae5a20ed5e7de4f8849dac4c805e5a0",
           "seconds": 4.0
         }
       },
@@ -152705,7 +152705,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              21.621,
+              20.046,
               1.143,
               1.143,
               1.143,
@@ -152715,13 +152715,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 21.621,
-            "dynamic_range": 20.478,
+            "maximum_luma": 20.046,
+            "dynamic_range": 18.903,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.829,
+            "recovery_floor": 4.546,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -152968,7 +152968,7 @@
               25.205,
               22.656,
               20.247,
-              14.353,
+              14.354,
               12.452,
               10.649,
               7.689,
@@ -153112,7 +153112,7 @@
               29.955,
               27.721,
               25.77,
-              23.16,
+              23.156,
               20.68,
               14.769,
               12.801,
@@ -154851,14 +154851,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
         "bytes": 8388608,
-        "sha256": "abffbc4c31a419185d58925fffbcd89f284b8876fcc957eee602639ccac9c7c0",
-        "stored_checksum": "0x031d",
-        "computed_checksum": "0x031d",
+        "sha256": "38821f7baff6ed8656338115a4b6fe479bbf91470a1bd81fa0e4f9fb58926624",
+        "stored_checksum": "0x879b",
+        "computed_checksum": "0x879b",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 17.883
+      "wall_time_seconds": 17.758
     },
     {
       "ok": true,
@@ -172068,7 +172068,7 @@
         "samples": 7226234,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -22.474,
+        "rms_dbfs": -22.469,
         "peak": 0.200378,
         "silent_batch_share": 0.006337,
         "clipped_sample_share": 0.0,
@@ -172110,7 +172110,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/assets/swansong-playthrough/route-9-audio.wav",
           "bytes": 768044,
-          "sha256": "e455d4abca6124b53ecf5cdc6a026f1a7d46671f540102d01e36586c8ffc3474",
+          "sha256": "a4926a021e0a5d2cecc10bf0883caf376ae5a20ed5e7de4f8849dac4c805e5a0",
           "seconds": 4.0
         }
       },
@@ -172127,7 +172127,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              21.621,
+              20.046,
               1.143,
               1.143,
               1.143,
@@ -172137,13 +172137,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 21.621,
-            "dynamic_range": 20.478,
+            "maximum_luma": 20.046,
+            "dynamic_range": 18.903,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.829,
+            "recovery_floor": 4.546,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -172390,7 +172390,7 @@
               25.205,
               22.656,
               20.247,
-              14.353,
+              14.354,
               12.452,
               10.649,
               7.689,
@@ -172534,7 +172534,7 @@
               29.955,
               27.721,
               25.77,
-              23.16,
+              23.156,
               20.68,
               14.769,
               12.801,
@@ -174269,9 +174269,9 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/catalog-after-midnight/runtime-local/catalog-after-midnight.wsc",
         "bytes": 8388608,
-        "sha256": "abffbc4c31a419185d58925fffbcd89f284b8876fcc957eee602639ccac9c7c0",
-        "stored_checksum": "0x031d",
-        "computed_checksum": "0x031d",
+        "sha256": "38821f7baff6ed8656338115a4b6fe479bbf91470a1bd81fa0e4f9fb58926624",
+        "stored_checksum": "0x879b",
+        "computed_checksum": "0x879b",
         "checksum_valid": true,
         "footer_valid": true
       },
@@ -174327,6 +174327,13 @@
         "sha256": "cd62df9bb526e800902264912ae08abbb989a0a6bc37fd0e9308304518b7e468"
       }
     },
+    "errors": []
+  },
+  "audio_soak": {
+    "configured": false,
+    "ok": true,
+    "seconds": 0,
+    "mode": null,
     "errors": []
   },
   "errors": [],

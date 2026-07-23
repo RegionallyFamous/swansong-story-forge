@@ -26,15 +26,26 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--approve", action="store_true", help="Write an approval after visual inspection.")
     parser.add_argument("--reviewer", default="codex", help="Reviewer recorded when --approve is used.")
     parser.add_argument("--notes", default="Runtime-ready neutral/talk/blink families visually inspected.")
+    parser.add_argument(
+        "--blink-only",
+        action="store_true",
+        help="Allow a neutral legacy talk slot when the project stages only neutral/blink.",
+    )
     return parser.parse_args()
 
 
-def animation_families(character_root: Path) -> list[tuple[str, tuple[Path, Path, Path]]]:
+def animation_families(
+    character_root: Path,
+    *,
+    blink_only: bool,
+) -> list[tuple[str, tuple[Path, Path, Path]]]:
     families: list[tuple[str, tuple[Path, Path, Path]]] = []
     for neutral in sorted(character_root.glob("*_neutral.png")):
         stem = neutral.name.removesuffix("_neutral.png")
         talk = character_root / f"{stem}_talk.png"
         blink = character_root / f"{stem}_blink.png"
+        if blink_only and not talk.exists():
+            talk = neutral
         if not talk.exists() or not blink.exists():
             raise SystemExit(f"Incomplete runtime animation family: {stem}")
         families.append((stem, (neutral, talk, blink)))
@@ -58,7 +69,7 @@ def run(args: argparse.Namespace) -> tuple[Path, Path, Path | None]:
     game_root = ROOT / "games" / args.slug
     character_root = game_root / "assets" / "characters"
     audition_root = game_root / "assets" / "auditions"
-    families = animation_families(character_root)
+    families = animation_families(character_root, blink_only=args.blink_only)
     sources: list[tuple[str, Path]] = []
     for stem, paths in families:
         strip_path = audition_root / f"{stem}-runtime-animation.png"
@@ -82,6 +93,8 @@ def run(args: argparse.Namespace) -> tuple[Path, Path, Path | None]:
         "--report-json",
         str(report),
     ]
+    if args.blink_only:
+        command.extend(("--min-talk-face-delta", "0"))
     for label, source in sources:
         command.extend(("--source", f"{label}={source}"))
     subprocess.run(command, cwd=ROOT, check=True)
@@ -104,7 +117,7 @@ def run(args: argparse.Namespace) -> tuple[Path, Path, Path | None]:
             args.notes,
         ]
         for _stem, paths in families:
-            for path in paths:
+            for path in dict.fromkeys(paths):
                 approve_command.extend(("--covers", str(path)))
         subprocess.run(approve_command, cwd=ROOT, check=True)
     return sheet, report, approval

@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/releases/20260722T172318Z-b4ba4f46d756.zip",
-      "bytes": 12764274,
-      "sha256": "f2499e86af328acd0f17ff9325ec340ee87bb17cc0115c7830956f25769e773e"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/releases/20260723T145756Z-c21dfbbdec5c.zip",
+      "bytes": 12763130,
+      "sha256": "b7786bfaa37ef4166af5a9796d321901a3789495e67e203f8332744e5d564eb5"
     },
     "entries": 45,
     "members": 45,
@@ -30,8 +30,8 @@
       "asset_builder": {
         "member": "source/build_one_sock_offensive.py",
         "exists": true,
-        "bytes": 22783,
-        "sha256": "413680629946312a7eddd6d30405a515a2dca5558a4de6d4ec3d2ad022922a57"
+        "bytes": 23181,
+        "sha256": "8ac9a961f7a8bf3090f9d184bf59e7de6b203b654e0dc2962b1fb8e84c328d67"
       },
       "qa_report": {
         "member": "reports/one-sock-offensive-qa-report.json",
@@ -47,18 +47,18 @@
         {
           "member": "runtime/src/main.c",
           "exists": true,
-          "bytes": 105459,
-          "sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b",
-          "manifest_bytes": 105459,
-          "manifest_sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b"
+          "bytes": 105606,
+          "sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a",
+          "manifest_bytes": 105606,
+          "manifest_sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a"
         },
         {
           "member": "runtime/src/game_types.h",
           "exists": true,
-          "bytes": 6635,
-          "sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b",
-          "manifest_bytes": 6635,
-          "manifest_sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b"
+          "bytes": 6650,
+          "sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec",
+          "manifest_bytes": 6650,
+          "manifest_sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec"
         },
         {
           "member": "runtime/src/font.h",
@@ -71,10 +71,10 @@
         {
           "member": "runtime/tools/convert_json.py",
           "exists": true,
-          "bytes": 88024,
-          "sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb",
-          "manifest_bytes": 88024,
-          "manifest_sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb"
+          "bytes": 88977,
+          "sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387",
+          "manifest_bytes": 88977,
+          "manifest_sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387"
         },
         {
           "member": "runtime/Makefile",
@@ -142,8 +142,8 @@
       "schema": "wscvn-swansong-playthrough-v2",
       "app": {
         "path": "/Applications/SwanSong.app",
-        "version": "0.7.2",
-        "build": "15",
+        "version": "0.8.1",
+        "build": "17",
         "bundle_identifier": "com.regionallyfamous.swansong"
       },
       "route_count": 4,
@@ -509,9 +509,9 @@
     "readiness_assets": {
       "contact_sheet": {
         "member": "preview/contact_sheet.png",
-        "expected_sha256": "68452922fa7a83d28ac9e3bcfbbb5ccd7ee8c1f41515be2b5986c2ff9448ba7d",
+        "expected_sha256": "98af173976909fe8c7b9c8a7715384302384a27a873c4cb625979ba9368260b2",
         "exists": true,
-        "sha256": "68452922fa7a83d28ac9e3bcfbbb5ccd7ee8c1f41515be2b5986c2ff9448ba7d"
+        "sha256": "98af173976909fe8c7b9c8a7715384302384a27a873c4cb625979ba9368260b2"
       },
       "review_sheets": {
         "scene_preview_sheet": {
@@ -566,9 +566,9 @@
         },
         {
           "member": "assets/sources/game_spec.json",
-          "expected_sha256": "3e8640b8c750aff7d5da198535dc94773093d545ce73c3176c84e8d1bb1a7be0",
+          "expected_sha256": "6f9d66ae9f0630a4d32f52b58d1c6d64de238909d38f2cc6ae1481c647d98ab9",
           "exists": true,
-          "sha256": "3e8640b8c750aff7d5da198535dc94773093d545ce73c3176c84e8d1bb1a7be0"
+          "sha256": "6f9d66ae9f0630a4d32f52b58d1c6d64de238909d38f2cc6ae1481c647d98ab9"
         },
         {
           "member": "assets/sources/imagegen-prompts-v1.md",
@@ -580,9 +580,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "3dc9a7993acb17e2d49db725227bd410645ae871973b0fe92e553ad2b7676d37",
+        "expected_sha256": "6536c52e7433b3d4913a386964db937f42e5dd3647a73d1ed79d5ee7c32f26d4",
         "exists": true,
-        "sha256": "3dc9a7993acb17e2d49db725227bd410645ae871973b0fe92e553ad2b7676d37"
+        "sha256": "6536c52e7433b3d4913a386964db937f42e5dd3647a73d1ed79d5ee7c32f26d4"
       },
       "packaged_source_count": 8,
       "backgrounds": {
@@ -633,9 +633,9 @@
           },
           {
             "member": "assets/characters/zaku_blink.png",
-            "expected_sha256": "12d4f3423a7488aad303d5e87c097bcaf080c32a32fb1e4b7aedacc189e8b1c9",
+            "expected_sha256": "443789e3c22d277af14552295107cf23d54e2523a287b4fef64ae551e4803866",
             "exists": true,
-            "sha256": "12d4f3423a7488aad303d5e87c097bcaf080c32a32fb1e4b7aedacc189e8b1c9"
+            "sha256": "443789e3c22d277af14552295107cf23d54e2523a287b4fef64ae551e4803866"
           }
         ],
         "packaged_count": 3,
@@ -650,22 +650,22 @@
     },
     "project": {
       "member": "project/one-sock-offensive.wscvn.json",
-      "bytes": 183601,
-      "sha256": "e088c54a7a017ad1edb29ec2e981403cf1b0e86f3bd92fab44b459e1a98ae5da"
+      "bytes": 183625,
+      "sha256": "6aa70a5872b6c217de1127256348feaa004e9885c6bc6e8b8c794977d183a51f"
     },
     "rom": {
       "member": "rom/one-sock-offensive.wsc",
       "bytes": 8388608,
-      "sha256": "b4ba4f46d7566392fa86680d2310f620e5969aef45ed14d56dd2534c29f8b777",
-      "md5": "0xd9d022be274faf3ff5cc34f3c5805853"
+      "sha256": "c21dfbbdec5ccdbfd6b2ab31149f102fca2aac076b852974ab87afb7436ffb95",
+      "md5": "0x4ad814ea0344944da31e7c277da90c78"
     },
     "review_sheets_report": {
       "present": true,
       "member": "reports/review-sheets-report.json",
       "project_file": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/projects/one-sock-offensive.wscvn.json",
-        "bytes": 183601,
-        "sha256": "e088c54a7a017ad1edb29ec2e981403cf1b0e86f3bd92fab44b459e1a98ae5da"
+        "bytes": 183625,
+        "sha256": "6aa70a5872b6c217de1127256348feaa004e9885c6bc6e8b8c794977d183a51f"
       },
       "nodes_rendered": 43,
       "preview_node_ids": [
@@ -743,15 +743,15 @@
         "present": true,
         "member": "project/one-sock-offensive.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/projects/one-sock-offensive.wscvn.json",
-        "bytes": 183601,
-        "sha256": "e088c54a7a017ad1edb29ec2e981403cf1b0e86f3bd92fab44b459e1a98ae5da"
+        "bytes": 183625,
+        "sha256": "6aa70a5872b6c217de1127256348feaa004e9885c6bc6e8b8c794977d183a51f"
       },
       "audit": {
         "present": true,
         "member": "project/one-sock-offensive.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/projects/one-sock-offensive.wscvn.json",
-        "bytes": 183601,
-        "sha256": "e088c54a7a017ad1edb29ec2e981403cf1b0e86f3bd92fab44b459e1a98ae5da"
+        "bytes": 183625,
+        "sha256": "6aa70a5872b6c217de1127256348feaa004e9885c6bc6e8b8c794977d183a51f"
       }
     },
     "audit_rom_binding": {
@@ -759,23 +759,23 @@
       "member": "rom/one-sock-offensive.wsc",
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/runtime-local/one-sock-offensive.wsc",
       "bytes": 8388608,
-      "sha256": "b4ba4f46d7566392fa86680d2310f620e5969aef45ed14d56dd2534c29f8b777"
+      "sha256": "c21dfbbdec5ccdbfd6b2ab31149f102fca2aac076b852974ab87afb7436ffb95"
     },
     "manifest_artifacts": {
       "project": {
         "present": true,
         "member": "project/one-sock-offensive.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/projects/one-sock-offensive.wscvn.json",
-        "bytes": 183601,
-        "sha256": "e088c54a7a017ad1edb29ec2e981403cf1b0e86f3bd92fab44b459e1a98ae5da"
+        "bytes": 183625,
+        "sha256": "6aa70a5872b6c217de1127256348feaa004e9885c6bc6e8b8c794977d183a51f"
       },
       "rom": {
         "present": true,
         "member": "rom/one-sock-offensive.wsc",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/runtime-local/one-sock-offensive.wsc",
-        "sha256": "b4ba4f46d7566392fa86680d2310f620e5969aef45ed14d56dd2534c29f8b777",
-        "md5": "0xd9d022be274faf3ff5cc34f3c5805853",
-        "checksum": "0xb563"
+        "sha256": "c21dfbbdec5ccdbfd6b2ab31149f102fca2aac076b852974ab87afb7436ffb95",
+        "md5": "0x4ad814ea0344944da31e7c277da90c78",
+        "checksum": "0x2f81"
       }
     },
     "release_summary": {

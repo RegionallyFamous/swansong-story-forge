@@ -1,21 +1,21 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-22T19:36:49.767199+00:00",
-  "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260722T193122Z-b86580365cb5.zip",
+  "generated_at_utc": "2026-07-23T15:32:20.293874+00:00",
+  "release_zip": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260723T141921Z-7f35e21bc7ce.zip",
   "errors": [],
   "cases": [
     {
       "name": "valid-release",
-      "zip": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260722T193122Z-b86580365cb5.zip",
+      "zip": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260723T141921Z-7f35e21bc7ce.zip",
       "expected_ok": true,
       "actual_ok": true,
       "passed": true,
       "errors": [],
       "facts": {
         "zip": {
-          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260722T193122Z-b86580365cb5.zip",
-          "bytes": 52809935,
-          "sha256": "e10b624adb0d910a7af1e490316bd088f13fd2b02a717381516d3179022b2f6e"
+          "path": "/Users/nick/Documents/GitHub/swansong-story-forge/releases/signal-before-dawn-slice/20260723T141921Z-7f35e21bc7ce.zip",
+          "bytes": 52815461,
+          "sha256": "965e7a8e081b03db8976dcd589c1c15651e695dc8d068499ae98dd122e5318a0"
         },
         "entries": 201,
         "members": 201,
@@ -213,8 +213,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -265,13 +265,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -288,13 +288,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -328,16 +328,16 @@
     },
     {
       "name": "valid-noisy-source-tree-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/valid-noisy-source-tree-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/valid-noisy-source-tree-report.zip",
       "expected_ok": true,
       "actual_ok": true,
       "passed": true,
       "errors": [],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/valid-noisy-source-tree-report.zip",
-          "bytes": 52809955,
-          "sha256": "c049b9725650e1de5585ba99ef9150aed11a2313a7be28c6100db6ea6912f54d"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/valid-noisy-source-tree-report.zip",
+          "bytes": 52815478,
+          "sha256": "d4ba6940a80e0126eb3d285b039671126369501ea48aba4d843c21acd53f51b6"
         },
         "entries": 201,
         "members": 201,
@@ -535,8 +535,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -587,13 +587,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -610,13 +610,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -650,7 +650,7 @@
     },
     {
       "name": "invalid-zip",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/invalid.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/invalid.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -659,7 +659,7 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/invalid.zip",
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/invalid.zip",
           "bytes": 23,
           "sha256": "7501a6005d2666b2af31abe0a73d69b67983fa969cf6872fa42763180ed237a3"
         }
@@ -667,7 +667,7 @@
     },
     {
       "name": "missing-manifest",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-manifest.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-manifest.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -676,9 +676,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-manifest.zip",
-          "bytes": 52798480,
-          "sha256": "240908b4dbdac4c1b074225368fa9925460aaa5d0c0b1c215998e0195d28f2fe"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-manifest.zip",
+          "bytes": 52804021,
+          "sha256": "adaee74261f4175f2800e2e4f55e89eb30f37e79decc0b629fd2262f2f454af2"
         },
         "entries": 200,
         "members": 200,
@@ -688,7 +688,7 @@
     },
     {
       "name": "invalid-manifest-json",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/invalid-manifest-json.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/invalid-manifest-json.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -697,9 +697,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/invalid-manifest-json.zip",
-          "bytes": 52798604,
-          "sha256": "82887cf6586f339d74f54afc3440b519b0a21e066f4f046f5b0c8b9d7386f4fc"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/invalid-manifest-json.zip",
+          "bytes": 52804145,
+          "sha256": "a183198c4893b3b3a6f728ea21426b26be62a3cf018ba21631cb9efe04151471"
         },
         "entries": 201,
         "members": 201,
@@ -709,7 +709,7 @@
     },
     {
       "name": "invalid-report-json",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/invalid-report-json.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/invalid-report-json.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -719,9 +719,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/invalid-report-json.zip",
-          "bytes": 52804027,
-          "sha256": "5b651d4023a0d5f23c8874a1fec3f55b9ad0a439b43d942c4355692c54966527"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/invalid-report-json.zip",
+          "bytes": 52809551,
+          "sha256": "1107c51bc5900a680dc1f1202f440608b6be212393153c45ae08fddff07df6d0"
         },
         "entries": 201,
         "members": 201,
@@ -743,7 +743,7 @@
               "member": "reports/qa-report.json",
               "current": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/qa-report.json",
               "packaged_sha256": "e1a1fdc9fc1f4a4bb1ade5d3d5737f607901505927073603291f5a525e444657",
-              "current_sha256": "8f78ec185a9b91de2f68bcaaab310aab8e3f8bdfa44fe20d843ac4b3236d8d42"
+              "current_sha256": "8e8b4d022421a6bad9e56ba9468a9af906fdaf1ca211bc8cbe3fc2237216e78a"
             }
           ],
           "stable_report_diffs": [
@@ -926,8 +926,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -978,13 +978,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -1001,13 +1001,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -1041,7 +1041,7 @@
     },
     {
       "name": "stale-build-report-graphics-contract",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/stale-build-report-graphics-contract.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/stale-build-report-graphics-contract.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -1051,9 +1051,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/stale-build-report-graphics-contract.zip",
-          "bytes": 52809971,
-          "sha256": "2f15911d6822d3084f6a8da921eb4b620c6faa25ffb7accf015d5208d176715e"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/stale-build-report-graphics-contract.zip",
+          "bytes": 52815500,
+          "sha256": "e276df3ae9957e384ad14826af4e15b196bf91a5be5a88d33b55a350f3189ef1"
         },
         "entries": 201,
         "members": 201,
@@ -1074,8 +1074,8 @@
             {
               "member": "reports/build-report.json",
               "current": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/build-report.json",
-              "packaged_sha256": "82b82349352abca5272506d3d3529be4e3396c840c4159a2cc7ba35f260cce61",
-              "current_sha256": "dd8125fadd6d38e83b396af0b5a046b0bcbe2a691e3ef35c61c607aac0881fff"
+              "packaged_sha256": "07adf5fe974fa2763a9f8950bfb52442513106230c7a55aa059440cec701b78a",
+              "current_sha256": "32641fa257b26eccb4b16a3279fafff07f15469bf749c8b0e6fda50b8510f2b1"
             }
           ],
           "stable_report_diffs": [
@@ -1258,8 +1258,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -1310,13 +1310,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -1333,13 +1333,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -1373,7 +1373,7 @@
     },
     {
       "name": "stale-build-report-light-novel-readiness",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/stale-build-report-light-novel-readiness.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/stale-build-report-light-novel-readiness.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -1383,9 +1383,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/stale-build-report-light-novel-readiness.zip",
-          "bytes": 52809968,
-          "sha256": "c3bfa31eb87ea7061946e8f905a4f85ffa1cd1a8bff6139c3db5187ab3daeff2"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/stale-build-report-light-novel-readiness.zip",
+          "bytes": 52815494,
+          "sha256": "10586cf094591fa35275f752f4c23cfacada0f2f49e0e653f90bdf338ab9e50c"
         },
         "entries": 201,
         "members": 201,
@@ -1406,8 +1406,8 @@
             {
               "member": "reports/build-report.json",
               "current": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/build-report.json",
-              "packaged_sha256": "cf4eb5b7785e0da393e2ea71f62a2b1257d7fe629351933dd72507de765e261d",
-              "current_sha256": "dd8125fadd6d38e83b396af0b5a046b0bcbe2a691e3ef35c61c607aac0881fff"
+              "packaged_sha256": "a979fa8c5298a7020874afe86cc0cb55e67a61966346f38c8af3c5863b0cabff",
+              "current_sha256": "32641fa257b26eccb4b16a3279fafff07f15469bf749c8b0e6fda50b8510f2b1"
             }
           ],
           "stable_report_diffs": [
@@ -1590,8 +1590,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -1642,13 +1642,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -1665,13 +1665,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -1705,7 +1705,7 @@
     },
     {
       "name": "stale-build-report-rom-byte-count",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/stale-build-report-rom-byte-count.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/stale-build-report-rom-byte-count.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -1715,9 +1715,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/stale-build-report-rom-byte-count.zip",
-          "bytes": 52809935,
-          "sha256": "4411e7d6fe37c02c968e6cc2d8063194019f3c2fa2a8819e813364d1b07f2ce3"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/stale-build-report-rom-byte-count.zip",
+          "bytes": 52815463,
+          "sha256": "3d02412bfc957762e35920d7a5f16b747a0d476b25f06c73e74d2a5e680bcca5"
         },
         "entries": 201,
         "members": 201,
@@ -1738,8 +1738,8 @@
             {
               "member": "reports/build-report.json",
               "current": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/build-report.json",
-              "packaged_sha256": "56cb85344b1c4a5509b67215ba8ecbdb02770293cc04afab1c355ef54ad3bff2",
-              "current_sha256": "dd8125fadd6d38e83b396af0b5a046b0bcbe2a691e3ef35c61c607aac0881fff"
+              "packaged_sha256": "ca1ef750f6336558cace2fb33af7e56f371a48da71e78b8afb12d10d2ec8bf62",
+              "current_sha256": "32641fa257b26eccb4b16a3279fafff07f15469bf749c8b0e6fda50b8510f2b1"
             }
           ],
           "stable_report_diffs": [
@@ -1922,8 +1922,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -1974,13 +1974,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -1997,13 +1997,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -2039,7 +2039,7 @@
     },
     {
       "name": "stale-build-report-project-byte-count",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/stale-build-report-project-byte-count.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/stale-build-report-project-byte-count.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -2049,9 +2049,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/stale-build-report-project-byte-count.zip",
-          "bytes": 52809937,
-          "sha256": "924de544b3bbc4c0310559ed01a9123b2adfa020f93f651edb05e6debb31978d"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/stale-build-report-project-byte-count.zip",
+          "bytes": 52815463,
+          "sha256": "0309635ef6b1d5b02438867e5cf054fea44d0a13fb6e09438c36f125816d7b9e"
         },
         "entries": 201,
         "members": 201,
@@ -2072,8 +2072,8 @@
             {
               "member": "reports/build-report.json",
               "current": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/build-report.json",
-              "packaged_sha256": "f1665c67700750a2daa962d915d5a68cb77cd686748b0d61b6a1ce92624f0593",
-              "current_sha256": "dd8125fadd6d38e83b396af0b5a046b0bcbe2a691e3ef35c61c607aac0881fff"
+              "packaged_sha256": "8a3eab17b88e12f4b11b66aeaa64c59096feec040a654d88863fd2a45e85b76c",
+              "current_sha256": "32641fa257b26eccb4b16a3279fafff07f15469bf749c8b0e6fda50b8510f2b1"
             }
           ],
           "stable_report_diffs": [
@@ -2256,8 +2256,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -2308,13 +2308,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -2331,13 +2331,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -2373,7 +2373,7 @@
     },
     {
       "name": "tampered-text-preview",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/tampered-text-preview.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/tampered-text-preview.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -2383,9 +2383,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/tampered-text-preview.zip",
-          "bytes": 52809934,
-          "sha256": "16a28d621381b56180fb8b01c07ac0a4cc13748d756fb8a0acbba2faac20c1f9"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/tampered-text-preview.zip",
+          "bytes": 52815458,
+          "sha256": "bb4cb79d1e0c3a214bc881b81de14dfd250ef419c9fa33c42938fd2a187eb31b"
         },
         "entries": 201,
         "members": 201,
@@ -2590,8 +2590,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -2642,13 +2642,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -2665,13 +2665,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -2705,7 +2705,7 @@
     },
     {
       "name": "tampered-project",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/tampered-project.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/tampered-project.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -2720,9 +2720,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/tampered-project.zip",
-          "bytes": 52809929,
-          "sha256": "f59438d19673acf36007bc5950f28629f59240bf4eb5f2d06d72c73e9c482864"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/tampered-project.zip",
+          "bytes": 52815453,
+          "sha256": "d16235fadd35f2ce7dac552a6fba424b48647ba137800ccb915b41ebbfcac111"
         },
         "entries": 201,
         "members": 201,
@@ -2927,8 +2927,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -2979,13 +2979,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -3002,13 +3002,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474453,
@@ -3042,7 +3042,7 @@
     },
     {
       "name": "tampered-visual-contract",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/tampered-visual-contract.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/tampered-visual-contract.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -3052,9 +3052,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/tampered-visual-contract.zip",
-          "bytes": 52809935,
-          "sha256": "2ede4ffa2df5258d006086ebfb9ea00eff0ec0a0305c8aaf0cb4d05c9d3800a5"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/tampered-visual-contract.zip",
+          "bytes": 52815461,
+          "sha256": "0c71b8827a5c9f94ee9dcb1daf6105d309bdbf2d80b7277229e83ac175983ab4"
         },
         "entries": 201,
         "members": 201,
@@ -3259,8 +3259,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -3311,13 +3311,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -3334,13 +3334,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -3374,7 +3374,7 @@
     },
     {
       "name": "tampered-skill-mirror",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/tampered-skill-mirror.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/tampered-skill-mirror.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -3385,9 +3385,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/tampered-skill-mirror.zip",
-          "bytes": 52809950,
-          "sha256": "6404a9b75da7efbea790e063b4aee9674680bcf052e8d05e2562bdb6d3b93a28"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/tampered-skill-mirror.zip",
+          "bytes": 52815474,
+          "sha256": "ddb491b58de5e15d265032012b1bf9b94b9d673ae85a2528c1ba60e5ff2b04c2"
         },
         "entries": 201,
         "members": 201,
@@ -3408,8 +3408,8 @@
             {
               "member": "skill/build-wonderswan-vn/references/graphics-quality.md",
               "current": "/Users/nick/Documents/GitHub/swansong-story-forge/skills/build-wonderswan-vn/references/graphics-quality.md",
-              "packaged_sha256": "ca4cc73794c01c944d9e918c860af471d84a0ab59c2a615fadb9ce02a40349e3",
-              "current_sha256": "9623ea44cbfcb7307387ec97d8bb642a0957717b9be0679566215ff79b9e57f6"
+              "packaged_sha256": "33a28fba4e3610b7e6a51bec491fb0a01a5a124ab8fa665a4693e33937ea6cea",
+              "current_sha256": "5a5ab6cfe4306be93eca8a5b0b8bab5ae849db6bd7fad51e612970262fb59795"
             }
           ],
           "stable_report_diffs": [
@@ -3592,8 +3592,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -3644,13 +3644,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -3667,13 +3667,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -3707,7 +3707,7 @@
     },
     {
       "name": "tampered-novel-skill",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/tampered-novel-skill.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/tampered-novel-skill.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -3716,9 +3716,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/tampered-novel-skill.zip",
-          "bytes": 52809954,
-          "sha256": "6ae33a5b030de08b45cf1bd6f2051d7d160f60bfb895da7b2c37379bdfcc9a09"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/tampered-novel-skill.zip",
+          "bytes": 52815480,
+          "sha256": "ad2c230152a07819e6f6986f26a08afbb5f022fc361d53d65d6d8613b0c5136c"
         },
         "entries": 201,
         "members": 201,
@@ -3923,8 +3923,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -3975,13 +3975,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -3998,13 +3998,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -4038,7 +4038,7 @@
     },
     {
       "name": "tampered-readme-current-workspace",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/tampered-readme-current-workspace.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/tampered-readme-current-workspace.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -4047,9 +4047,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/tampered-readme-current-workspace.zip",
-          "bytes": 52809955,
-          "sha256": "8bb3fa85b70e0df16bad6e73b7e17ace5f7fc50283bc258d27c795e3a31fe70c"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/tampered-readme-current-workspace.zip",
+          "bytes": 52815475,
+          "sha256": "569f787ec85d756760228b00ffc23548abd7dacbf027bccfb3b6733a99f0dd05"
         },
         "entries": 201,
         "members": 201,
@@ -4254,8 +4254,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -4306,13 +4306,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -4329,13 +4329,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -4369,22 +4369,22 @@
     },
     {
       "name": "archive-only-cli-skips-current-workspace",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/archive-only-current-workspace-drift.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/archive-only-current-workspace-drift.zip",
       "expected_ok": true,
       "actual_ok": true,
       "passed": true,
       "errors": [],
       "returncode": 0,
-      "output": "Release verify report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/archive-only-report.json\nRelease verification passed",
-      "archive_report": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/archive-only-report.json",
+      "output": "Release verify report: /private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/archive-only-report.json\nRelease verification passed",
+      "archive_report": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/archive-only-report.json",
       "default_report": "/private/tmp/wscvn-signal-archive-verify-report.json",
       "default_report_is_temp": true,
       "live_report_unchanged": true,
       "facts": {
         "zip": {
-          "path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/archive-only-current-workspace-drift.zip",
-          "bytes": 52809955,
-          "sha256": "1c5a7d535867a5d7fff105f0cd8fb49469e665c23bd810f3af37bd1b5e3a61c0"
+          "path": "/private/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/archive-only-current-workspace-drift.zip",
+          "bytes": 52815475,
+          "sha256": "f72f3bb8a202ad8e3d53e5c3966bb67002f5bc68193fd32184968f3cced6d80d"
         },
         "entries": 201,
         "members": 201,
@@ -4559,8 +4559,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -4611,13 +4611,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -4634,13 +4634,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -4675,7 +4675,7 @@
     },
     {
       "name": "tampered-rom",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/tampered-rom.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/tampered-rom.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -4693,9 +4693,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/tampered-rom.zip",
-          "bytes": 52809936,
-          "sha256": "0a01ec18b9ee3771d6434a571e7a4b2a2c122e44fa6b518fb5f1968045b1bbed"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/tampered-rom.zip",
+          "bytes": 52815462,
+          "sha256": "51a771eae9a425e5f7e59b460f191317fa345fb7533315844bb25a8b92694d13"
         },
         "entries": 201,
         "members": 201,
@@ -4716,8 +4716,8 @@
             {
               "member": "rom/signal-before-dawn-slice.wsc",
               "current": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/signal-before-dawn-slice.wsc",
-              "packaged_sha256": "d06bcfb555112578632a79d1676e17689ea4a533591e16738588ee08a4c887c4",
-              "current_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "packaged_sha256": "b4b43790e413d8be918994481c24e879137124fb6e3e9bceaa203b3ebddded55",
+              "current_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             }
           ],
           "stable_report_diffs": [
@@ -4900,8 +4900,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -4952,13 +4952,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "d06bcfb555112578632a79d1676e17689ea4a533591e16738588ee08a4c887c4"
+              "sha256": "b4b43790e413d8be918994481c24e879137124fb6e3e9bceaa203b3ebddded55"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -4975,13 +4975,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "d06bcfb555112578632a79d1676e17689ea4a533591e16738588ee08a4c887c4",
-          "md5": "0x90c02ad2e208c92a4358b557565219f7"
+          "sha256": "b4b43790e413d8be918994481c24e879137124fb6e3e9bceaa203b3ebddded55",
+          "md5": "0x1ceed7e33f5f703a83888f4aa5cf4888"
         },
         "project": {
           "bytes": 474460,
@@ -5015,7 +5015,7 @@
     },
     {
       "name": "tampered-manifest",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/tampered-manifest.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/tampered-manifest.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -5024,9 +5024,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/tampered-manifest.zip",
-          "bytes": 52809897,
-          "sha256": "13e0e2303230b67d2c1bf5823dd48907c881f5e40797eed4bc34bcc7592da545"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/tampered-manifest.zip",
+          "bytes": 52815423,
+          "sha256": "77ca2735c062b694766cfba1f4eeef714ba2f7f9f8fcfbec5aeb8a799a1a6ff7"
         },
         "entries": 201,
         "members": 201,
@@ -5224,8 +5224,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -5276,13 +5276,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -5299,13 +5299,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -5339,7 +5339,7 @@
     },
     {
       "name": "duplicate-manifest-entry",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/duplicate-manifest-entry.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/duplicate-manifest-entry.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -5348,9 +5348,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/duplicate-manifest-entry.zip",
-          "bytes": 52809993,
-          "sha256": "1e41c67cf0c142c9d7da1016f8ae5bbea9cfaceda142f591591727be366f3bc6"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/duplicate-manifest-entry.zip",
+          "bytes": 52815518,
+          "sha256": "a05595c65a27a58458dd0f4d193a69a5a3cb38369b16e119b4d9d9d6d5292fdc"
         },
         "entries": 201,
         "members": 201,
@@ -5550,8 +5550,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -5602,13 +5602,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -5625,13 +5625,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -5665,7 +5665,7 @@
     },
     {
       "name": "extra-member",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/extra-member.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/extra-member.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -5674,9 +5674,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/extra-member.zip",
-          "bytes": 52810096,
-          "sha256": "3e4c8710d327a93aa5241ece8667e46602dc2ad06ffea7c521deaeb1d7668173"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/extra-member.zip",
+          "bytes": 52815622,
+          "sha256": "16c39ee2b853b2169f4007659617f68572a69cc596b4f127091e573504594901"
         },
         "entries": 202,
         "members": 202,
@@ -5874,8 +5874,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -5926,13 +5926,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -5949,13 +5949,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -5989,7 +5989,7 @@
     },
     {
       "name": "missing-audit-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-audit-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-audit-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -5998,9 +5998,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-audit-guard-report.zip",
-          "bytes": 52808143,
-          "sha256": "2c23f0b43a2cfd2220055ba5d9ed7d9e769825adc2f370c5c57481718f3f21ae"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-audit-guard-report.zip",
+          "bytes": 52813670,
+          "sha256": "f39a4e5f4d9e1e87d159247f28828d384ea0d889e73c0cf9183ae9e2b514d79f"
         },
         "entries": 200,
         "members": 200,
@@ -6197,8 +6197,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -6249,13 +6249,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -6272,13 +6272,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -6312,7 +6312,7 @@
     },
     {
       "name": "missing-source-tree-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-source-tree-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-source-tree-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -6321,9 +6321,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-source-tree-guard-report.zip",
-          "bytes": 52807111,
-          "sha256": "b3f05515d5201dd9b402f70f91d6007ef069626741929c3c1c69e5ce2e70dd84"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-source-tree-guard-report.zip",
+          "bytes": 52812635,
+          "sha256": "e9c9a53612a2051c7de872a2511dcd25d291cc21785e3f665d3247eb4566d1e2"
         },
         "entries": 200,
         "members": 200,
@@ -6520,8 +6520,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -6572,13 +6572,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -6595,13 +6595,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -6635,7 +6635,7 @@
     },
     {
       "name": "missing-sprite-approval-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-sprite-approval-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-sprite-approval-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -6644,9 +6644,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-sprite-approval-guard-report.zip",
-          "bytes": 52808848,
-          "sha256": "8d85783089ff6c2d964fab9a991c699cc197aca7566224a93b0ca6d6fcd2d2d1"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-sprite-approval-guard-report.zip",
+          "bytes": 52814375,
+          "sha256": "1ddd9c78fec0ac2c3d336d45ecb9c7ce84394645b1855f14f94dd49141a9da24"
         },
         "entries": 200,
         "members": 200,
@@ -6843,8 +6843,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -6895,13 +6895,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -6918,13 +6918,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -6958,7 +6958,7 @@
     },
     {
       "name": "missing-skill-mirror-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-skill-mirror-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-skill-mirror-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -6967,9 +6967,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-skill-mirror-guard-report.zip",
-          "bytes": 52808410,
-          "sha256": "9367efa93f139767a455c51dc0a2e987de835d8def8b63be8c07190bb135c19c"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-skill-mirror-guard-report.zip",
+          "bytes": 52813936,
+          "sha256": "17057eec9dda9c87d776747f3a0e59f9f3c6165f04a90e76a774c55027097d8e"
         },
         "entries": 200,
         "members": 200,
@@ -7166,8 +7166,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -7218,13 +7218,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -7241,13 +7241,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -7281,7 +7281,7 @@
     },
     {
       "name": "missing-signal-ship-gate-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-signal-ship-gate-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-signal-ship-gate-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -7290,9 +7290,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-signal-ship-gate-guard-report.zip",
-          "bytes": 52807634,
-          "sha256": "3f1baad249c2721366007689b1548a6aa0ceaafc491eb7cdc5ebf5bdf4b14459"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-signal-ship-gate-guard-report.zip",
+          "bytes": 52813162,
+          "sha256": "bd9f7b960004b105aa39bf61452805e511d7d452b6ae76bdd675be124d0fa092"
         },
         "entries": 200,
         "members": 200,
@@ -7489,8 +7489,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -7541,13 +7541,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -7564,13 +7564,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -7604,7 +7604,7 @@
     },
     {
       "name": "missing-graphics-contract-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-graphics-contract-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-graphics-contract-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -7613,9 +7613,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-graphics-contract-report.zip",
-          "bytes": 52801309,
-          "sha256": "31001011f6e67181ea65c7919b33a9cd208d9618e65bdfeee33c2e6a2ae784a3"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-graphics-contract-report.zip",
+          "bytes": 52806839,
+          "sha256": "bb471c9c5cf0ce7195fcdbb62a7daae04bb8c6ea9b33b8ae7c4bb820ee7e74d2"
         },
         "entries": 200,
         "members": 200,
@@ -7812,8 +7812,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -7864,13 +7864,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -7887,13 +7887,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -7927,7 +7927,7 @@
     },
     {
       "name": "missing-graphics-contract-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-graphics-contract-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-graphics-contract-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -7936,9 +7936,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-graphics-contract-guard-report.zip",
-          "bytes": 52808234,
-          "sha256": "2e28ce90a650b2fce96a75b187a0a8c57ec0018de94880ba31a24bac74a0f01d"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-graphics-contract-guard-report.zip",
+          "bytes": 52813756,
+          "sha256": "3a1d1d8eb06b3ef580a6cb093cf3475c5e4caf1c6310931a0426ea672aa52446"
         },
         "entries": 200,
         "members": 200,
@@ -8135,8 +8135,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -8187,13 +8187,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -8210,13 +8210,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -8250,7 +8250,7 @@
     },
     {
       "name": "missing-text-contract-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-text-contract-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-text-contract-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -8261,9 +8261,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-text-contract-report.zip",
-          "bytes": 52807868,
-          "sha256": "ed4d33ac5e559c851882df892ed7ac41f74e206a3a267ac10b61024bfb265431"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-text-contract-report.zip",
+          "bytes": 52813395,
+          "sha256": "14a937147b8eb0f24b196ef5e6b177c3fb3382ad66852116eceaa53afda46032"
         },
         "entries": 200,
         "members": 200,
@@ -8460,8 +8460,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -8512,13 +8512,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -8535,13 +8535,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -8555,7 +8555,7 @@
     },
     {
       "name": "missing-text-contract-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-text-contract-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-text-contract-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -8564,9 +8564,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-text-contract-guard-report.zip",
-          "bytes": 52808967,
-          "sha256": "ef4f3c9f974f3bc2a075919f3459d6c7fc9bb64ccb96886066647aec33accf95"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-text-contract-guard-report.zip",
+          "bytes": 52814492,
+          "sha256": "0627707a971c5542279be8520632f769a86bb7d123470fa8b225027013a7ab3a"
         },
         "entries": 200,
         "members": 200,
@@ -8763,8 +8763,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -8815,13 +8815,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -8838,13 +8838,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -8878,7 +8878,7 @@
     },
     {
       "name": "missing-visual-contract-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-visual-contract-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-visual-contract-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -8887,9 +8887,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-visual-contract-report.zip",
-          "bytes": 52804981,
-          "sha256": "80d5f96dc2ddb2f54939a53dd1cb42022ec3abe2a690fe1427a17473c8a60316"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-visual-contract-report.zip",
+          "bytes": 52810490,
+          "sha256": "8681a9e4eaa16fb8f5059cbee9cccdb8d4570f7b4f55100ee4398a5ea5628015"
         },
         "entries": 200,
         "members": 200,
@@ -9086,8 +9086,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -9138,13 +9138,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -9161,13 +9161,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -9197,7 +9197,7 @@
     },
     {
       "name": "missing-visual-contract-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-visual-contract-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-visual-contract-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -9206,9 +9206,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-visual-contract-guard-report.zip",
-          "bytes": 52808483,
-          "sha256": "2273b0229eff5d66287e599fd22e2ec0570db16f6be157068d05ab35e0ede761"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-visual-contract-guard-report.zip",
+          "bytes": 52813872,
+          "sha256": "40bd477305346971c0a7f5aff7519287abc153d932e366407e54f8b4afbf0a2e"
         },
         "entries": 200,
         "members": 200,
@@ -9405,8 +9405,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -9457,13 +9457,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -9480,13 +9480,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -9520,7 +9520,7 @@
     },
     {
       "name": "missing-light-novel-readiness-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-light-novel-readiness-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-light-novel-readiness-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -9529,9 +9529,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-light-novel-readiness-report.zip",
-          "bytes": 52806569,
-          "sha256": "eeef2f278f50cbddb4da6511ed82586bff1c7cd88676a2a66b33d645e6c5bff6"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-light-novel-readiness-report.zip",
+          "bytes": 52812096,
+          "sha256": "36b31d1da97caa1c468a177ff69ecc8273f80b960832c0dd326094dfc65f300d"
         },
         "entries": 200,
         "members": 200,
@@ -9728,8 +9728,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -9780,13 +9780,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -9803,13 +9803,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -9843,7 +9843,7 @@
     },
     {
       "name": "missing-light-novel-readiness-guard-report",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-light-novel-readiness-guard-report.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-light-novel-readiness-guard-report.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -9852,9 +9852,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/missing-light-novel-readiness-guard-report.zip",
-          "bytes": 52809123,
-          "sha256": "2e42f227de17597c5e081c5cc04a447f96b03d52c936a9902d5179bf47cb5f7e"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/missing-light-novel-readiness-guard-report.zip",
+          "bytes": 52814647,
+          "sha256": "d7ff10baca9e0e577e43a610bdb956d238c831e1824bbd97bb4688adc3a70ed2"
         },
         "entries": 200,
         "members": 200,
@@ -10051,8 +10051,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -10103,13 +10103,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -10126,13 +10126,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -10166,7 +10166,7 @@
     },
     {
       "name": "duplicate-member",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/duplicate-member.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/duplicate-member.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -10175,9 +10175,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/duplicate-member.zip",
-          "bytes": 52811181,
-          "sha256": "ef694dcc0c28ff986c6d06cfd271f74b4589432541b647775b1f3d2faeefd013"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/duplicate-member.zip",
+          "bytes": 52816707,
+          "sha256": "b538b737a8de732ae36779bbf5e64718fc3364aff525f18ba67bf557bb95a5bd"
         },
         "entries": 202,
         "members": 201,
@@ -10377,8 +10377,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -10429,13 +10429,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -10452,13 +10452,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -10492,7 +10492,7 @@
     },
     {
       "name": "unsafe-member-path",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/unsafe-member.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/unsafe-member.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -10502,9 +10502,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/unsafe-member.zip",
-          "bytes": 52810062,
-          "sha256": "693fa6d210872f96c5c18ee756858a0fb2c41756728580e4a354bdea54244d2e"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/unsafe-member.zip",
+          "bytes": 52815588,
+          "sha256": "5340ac389ac3442953999c88c1a0d1541bfaac58e94b0332bd793fa958dc72c7"
         },
         "entries": 202,
         "members": 202,
@@ -10704,8 +10704,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -10756,13 +10756,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -10779,13 +10779,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,
@@ -10819,7 +10819,7 @@
     },
     {
       "name": "unsafe-manifest-path",
-      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/unsafe-manifest.zip",
+      "zip": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/unsafe-manifest.zip",
       "expected_ok": false,
       "actual_ok": false,
       "passed": true,
@@ -10830,9 +10830,9 @@
       ],
       "facts": {
         "zip": {
-          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-r4vn9uyj/unsafe-manifest.zip",
-          "bytes": 52810120,
-          "sha256": "3f5121b8847edb1aae3a9a339245c2dec9e49e6bd51e3df3ccc8c1e00bb741bb"
+          "path": "/var/folders/0v/_lf7xdcn0753ytv7d33k152c0000gn/T/wsc-vn-guard-selftest-ii6l9acd/unsafe-manifest.zip",
+          "bytes": 52815645,
+          "sha256": "25ae82ba4f1ad9b708307a6c8e0118ba3e67d5cfa277b45f01fd65989f0a4ca9"
         },
         "entries": 202,
         "members": 202,
@@ -11032,8 +11032,8 @@
               "hatch": {
                 "member": "preview/emulator-ending-hatch.png",
                 "exists": true,
-                "bytes": 13090,
-                "sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+                "bytes": 13089,
+                "sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
                 "size": [
                   237,
                   144
@@ -11084,13 +11084,13 @@
               "member": "reports/playthrough-manifest.json",
               "exists": true,
               "bytes": 20499,
-              "sha256": "8607420b787880c2ffd68d76486f2899d4298ce996625c1a4ffc94c6b13d0727"
+              "sha256": "c63c6697eab05893118d58e87c1937245ccca65c07809ea1cab7d2838d7f0db5"
             },
             "rom": {
               "member": "rom/signal-before-dawn-slice.wsc",
               "exists": true,
               "bytes": 8388608,
-              "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+              "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
             },
             "save_load": {
               "member": "preview/emulator-save-load.png",
@@ -11107,13 +11107,13 @@
             "member": "docs/hardware-test-report.json",
             "status": "pending",
             "tested": false,
-            "rom_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+            "rom_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
           }
         },
         "rom": {
           "bytes": 8388608,
-          "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-          "md5": "0x8323a5218405025028d37e42abdcebf0"
+          "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+          "md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb"
         },
         "project": {
           "bytes": 474460,

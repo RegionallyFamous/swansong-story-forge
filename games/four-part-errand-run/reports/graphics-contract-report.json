@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-22T17:03:51.834143+00:00",
+  "generated_at_utc": "2026-07-23T14:34:18.803660+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
@@ -135,7 +135,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.7778,
         "darkest_visible_luma": 0.0,
-        "visible_luma_stddev": 73.83,
+        "visible_luma_stddev": 73.7,
         "face_detail": {
           "box": [
             28,
@@ -153,7 +153,7 @@
           "largest_component_share": 0.9996,
           "tiny_component_count": 2
         },
-        "sha256": "62920ed8dc7d96c5fb79ddf16f28f1c57156d6898b7c414aa4ce1abac7e74904"
+        "sha256": "edbedf5cba2ac86d6cde4f207cdd2662fd69177363da024454ac71ce2718fca1"
       },
       "characters/impulse_neutral.png": {
         "kind": "character",
@@ -331,7 +331,7 @@
             "alpha_center_drift": 0.0,
             "alpha_scale_drift": 0.0,
             "delta_from_neutral": {
-              "changed_pixels": 21,
+              "changed_pixels": 19,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
                 34,
@@ -342,7 +342,7 @@
               "changed_bbox_area": 52
             },
             "face_delta_from_neutral": {
-              "changed_pixels": 21,
+              "changed_pixels": 19,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
                 10,
@@ -364,7 +364,7 @@
       "covered_outputs": {
         "characters/impulse_blink.png": {
           "approval": "games/four-part-errand-run/assets/auditions/four-part-errand-run-runtime_approval.json",
-          "sha256": "62920ed8dc7d96c5fb79ddf16f28f1c57156d6898b7c414aa4ce1abac7e74904"
+          "sha256": "edbedf5cba2ac86d6cde4f207cdd2662fd69177363da024454ac71ce2718fca1"
         },
         "characters/impulse_neutral.png": {
           "approval": "games/four-part-errand-run/assets/auditions/four-part-errand-run-runtime_approval.json",

@@ -3551,6 +3551,20 @@
     "route-2-ending.png",
     "route-20-audio.wav",
     "route-20-ending.png",
+    "route-21-audio.wav",
+    "route-21-ending.png",
+    "route-22-audio.wav",
+    "route-22-ending.png",
+    "route-23-audio.wav",
+    "route-23-ending.png",
+    "route-24-audio.wav",
+    "route-24-ending.png",
+    "route-25-audio.wav",
+    "route-25-ending.png",
+    "route-26-audio.wav",
+    "route-26-ending.png",
+    "route-27-audio.wav",
+    "route-27-ending.png",
     "route-3-audio.wav",
     "route-3-ending.png",
     "route-4-audio.wav",
@@ -3566,17 +3580,17 @@
     "route-9-audio.wav",
     "route-9-ending.png"
   ],
-  "stale_evidence_quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/runtime-stale/20260722T175310908879Z/swansong-playthrough",
+  "stale_evidence_quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/reports/runtime-stale/20260723T144533059897Z/swansong-playthrough",
   "swansong_app": {
     "path": "/Applications/SwanSong.app",
-    "version": "0.7.2",
-    "build": "15",
+    "version": "0.8.1",
+    "build": "17",
     "bundle_identifier": "com.regionallyfamous.swansong"
   },
   "swansong_engine": {
     "dylib": "/Applications/SwanSong.app/Contents/Frameworks/libSwanAresEngine.dylib",
     "dylib_bytes": 2685168,
-    "dylib_sha256": "398550794a39b6ef570569c4786ffed2da761aa2be1a0fda93fc9c403dd6295e",
+    "dylib_sha256": "134b86092d9ac9327cd821c9cf950e7371b112e18989efdd41c8687b6714d1aa",
     "backend": "ares",
     "build_id": "ares-752f747f816f725232ba462468d3d7f4ca6142e5-swan-abi10",
     "abi_version": 10,
@@ -29056,8 +29070,8 @@
         "samples": 9975026,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.266,
-        "peak": 0.190526,
+        "rms_dbfs": -23.271,
+        "peak": 0.191804,
         "silent_batch_share": 0.004336,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -29104,14 +29118,14 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-1-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
       "save_state_replay": {
         "ok": true,
         "state_bytes": 332683,
-        "state_sha256": "a45f7917e8e60165357b2362522309e5ee3117f1b4913f6609bedc00cc8e0f5a",
+        "state_sha256": "9975ebf7abdd9e5cd6e087de926944f30d28c5abf4901eff79d63a055f4cd8f9",
         "expected_frame_sha256": "9450a1495f7335fe71d82ca72764f7e575b12951bcdef634f2b881f781c414f5",
         "restored_frame_sha256": "9450a1495f7335fe71d82ca72764f7e575b12951bcdef634f2b881f781c414f5"
       },
@@ -29244,7 +29258,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -29382,7 +29396,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -29448,7 +29462,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -29524,7 +29538,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -29808,7 +29822,7 @@
             "luma_samples": [
               53.287,
               53.287,
-              43.404,
+              43.399,
               40.36,
               37.396,
               34.248,
@@ -31546,14 +31560,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 24.727
+      "wall_time_seconds": 25.067
     },
     {
       "ok": true,
@@ -57214,8 +57228,8 @@
         "samples": 10024634,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.294,
-        "peak": 0.190756,
+        "rms_dbfs": -23.299,
+        "peak": 0.191804,
         "silent_batch_share": 0.004568,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -57262,7 +57276,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-2-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -57396,7 +57410,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -57534,7 +57548,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -57600,7 +57614,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -57676,7 +57690,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -57960,7 +57974,7 @@
             "luma_samples": [
               53.287,
               53.287,
-              43.404,
+              43.399,
               40.36,
               37.396,
               34.248,
@@ -59698,14 +59712,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 23.808
+      "wall_time_seconds": 23.927
     },
     {
       "ok": true,
@@ -85227,8 +85241,8 @@
         "samples": 9994106,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.24,
-        "peak": 0.190526,
+        "rms_dbfs": -23.245,
+        "peak": 0.191804,
         "silent_batch_share": 0.004582,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -85275,7 +85289,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-3-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -85409,7 +85423,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -85547,7 +85561,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -85613,7 +85627,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -85689,7 +85703,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -85973,7 +85987,7 @@
             "luma_samples": [
               53.287,
               53.287,
-              43.404,
+              43.399,
               40.36,
               37.396,
               34.248,
@@ -87722,14 +87736,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 23.719
+      "wall_time_seconds": 24.084
     },
     {
       "ok": true,
@@ -112835,8 +112849,8 @@
         "samples": 9875810,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.274,
-        "peak": 0.190526,
+        "rms_dbfs": -23.278,
+        "peak": 0.190756,
         "silent_batch_share": 0.004637,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -112883,7 +112897,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-4-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -113017,7 +113031,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -113155,7 +113169,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -113221,7 +113235,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -113297,7 +113311,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -113581,7 +113595,7 @@
             "luma_samples": [
               53.287,
               53.287,
-              43.404,
+              43.399,
               40.36,
               37.396,
               34.248,
@@ -114098,7 +114112,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -114167,7 +114181,7 @@
             "luma_samples": [
               51.411,
               51.411,
-              41.53,
+              41.524,
               38.4,
               35.631,
               32.452,
@@ -115326,14 +115340,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 23.55
+      "wall_time_seconds": 23.691
     },
     {
       "ok": true,
@@ -140633,8 +140647,8 @@
         "samples": 9922874,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.291,
-        "peak": 0.19002,
+        "rms_dbfs": -23.29,
+        "peak": 0.190756,
         "silent_batch_share": 0.004615,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -140681,7 +140695,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-5-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -140815,7 +140829,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -140953,7 +140967,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -141019,7 +141033,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -141095,7 +141109,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -141379,7 +141393,7 @@
             "luma_samples": [
               53.287,
               53.287,
-              43.404,
+              43.399,
               40.36,
               37.396,
               34.248,
@@ -141896,7 +141910,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -141965,7 +141979,7 @@
             "luma_samples": [
               51.411,
               51.411,
-              41.53,
+              41.524,
               38.4,
               35.631,
               32.452,
@@ -143124,14 +143138,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 23.611
+      "wall_time_seconds": 23.677
     },
     {
       "ok": true,
@@ -168292,8 +168306,8 @@
         "samples": 9892346,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.303,
-        "peak": 0.190526,
+        "rms_dbfs": -23.301,
+        "peak": 0.190756,
         "silent_batch_share": 0.004629,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -168340,7 +168354,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-6-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -168474,7 +168488,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -168612,7 +168626,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -168678,7 +168692,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -168754,7 +168768,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -169038,7 +169052,7 @@
             "luma_samples": [
               53.287,
               53.287,
-              43.404,
+              43.399,
               40.36,
               37.396,
               34.248,
@@ -169555,7 +169569,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -169624,7 +169638,7 @@
             "luma_samples": [
               51.411,
               51.411,
-              41.53,
+              41.524,
               38.4,
               35.631,
               32.452,
@@ -170646,7 +170660,7 @@
             "luma_samples": [
               61.533,
               61.533,
-              51.649,
+              51.645,
               47.946,
               44.322,
               40.515,
@@ -170794,14 +170808,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 23.532
+      "wall_time_seconds": 23.567
     },
     {
       "ok": true,
@@ -196545,8 +196559,8 @@
         "samples": 10055162,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.263,
-        "peak": 0.190021,
+        "rms_dbfs": -23.266,
+        "peak": 0.190756,
         "silent_batch_share": 0.004554,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -196593,7 +196607,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-7-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -196727,7 +196741,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -196865,7 +196879,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -196931,7 +196945,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -197007,7 +197021,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -197291,7 +197305,7 @@
             "luma_samples": [
               53.287,
               53.287,
-              43.404,
+              43.399,
               40.36,
               37.396,
               34.248,
@@ -197884,7 +197898,7 @@
               31.74,
               29.07,
               26.293,
-              18.299,
+              18.297,
               16.568,
               14.379,
               10.936,
@@ -199040,14 +199054,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 23.966
+      "wall_time_seconds": 23.963
     },
     {
       "ok": true,
@@ -224985,8 +224999,8 @@
         "samples": 10102226,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.306,
-        "peak": 0.190021,
+        "rms_dbfs": -23.307,
+        "peak": 0.190756,
         "silent_batch_share": 0.004533,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -225033,7 +225047,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-8-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -225167,7 +225181,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -225305,7 +225319,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -225371,7 +225385,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -225447,7 +225461,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -225731,7 +225745,7 @@
             "luma_samples": [
               53.287,
               53.287,
-              43.404,
+              43.399,
               40.36,
               37.396,
               34.248,
@@ -226324,7 +226338,7 @@
               31.74,
               29.07,
               26.293,
-              18.299,
+              18.297,
               16.568,
               14.379,
               10.936,
@@ -227480,14 +227494,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 24.446
+      "wall_time_seconds": 23.941
     },
     {
       "ok": true,
@@ -253286,8 +253300,8 @@
         "samples": 10071698,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.299,
-        "peak": 0.190021,
+        "rms_dbfs": -23.298,
+        "peak": 0.190756,
         "silent_batch_share": 0.004547,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -253334,7 +253348,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-9-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -253468,7 +253482,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -253606,7 +253620,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -253672,7 +253686,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -253748,7 +253762,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -254032,7 +254046,7 @@
             "luma_samples": [
               53.287,
               53.287,
-              43.404,
+              43.399,
               40.36,
               37.396,
               34.248,
@@ -254625,7 +254639,7 @@
               31.74,
               29.07,
               26.293,
-              18.299,
+              18.297,
               16.568,
               14.379,
               10.936,
@@ -255651,7 +255665,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -255713,7 +255727,7 @@
             "luma_samples": [
               53.258,
               53.258,
-              43.375,
+              43.37,
               40.333,
               37.371,
               34.226,
@@ -255792,14 +255806,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 24.079
+      "wall_time_seconds": 24.074
     },
     {
       "ok": true,
@@ -281238,8 +281252,8 @@
         "samples": 9958490,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.258,
-        "peak": 0.190042,
+        "rms_dbfs": -23.267,
+        "peak": 0.190021,
         "silent_batch_share": 0.004598,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -281286,7 +281300,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-10-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -281420,7 +281434,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -281558,7 +281572,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -281624,7 +281638,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -281700,7 +281714,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -281922,7 +281936,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -281984,7 +281998,7 @@
             "luma_samples": [
               51.443,
               51.443,
-              41.562,
+              41.557,
               38.43,
               35.659,
               32.477,
@@ -283718,14 +283732,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 23.685
+      "wall_time_seconds": 24.02
     },
     {
       "ok": true,
@@ -309358,8 +309372,8 @@
         "samples": 10005554,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.239,
-        "peak": 0.190042,
+        "rms_dbfs": -23.245,
+        "peak": 0.190526,
         "silent_batch_share": 0.004577,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -309406,7 +309420,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-11-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -309540,7 +309554,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -309678,7 +309692,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -309744,7 +309758,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -309820,7 +309834,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -310042,7 +310056,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -310104,7 +310118,7 @@
             "luma_samples": [
               51.443,
               51.443,
-              41.562,
+              41.557,
               38.43,
               35.659,
               32.477,
@@ -311838,14 +311852,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 24.262
+      "wall_time_seconds": 24.312
     },
     {
       "ok": true,
@@ -337339,8 +337353,8 @@
         "samples": 9975026,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.221,
-        "peak": 0.190757,
+        "rms_dbfs": -23.227,
+        "peak": 0.190021,
         "silent_batch_share": 0.004591,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -337387,7 +337401,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-12-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -337521,7 +337535,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -337659,7 +337673,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -337725,7 +337739,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -337801,7 +337815,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -338023,7 +338037,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -338085,7 +338099,7 @@
             "luma_samples": [
               51.443,
               51.443,
-              41.562,
+              41.557,
               38.43,
               35.659,
               32.477,
@@ -339682,7 +339696,7 @@
             "luma_samples": [
               61.533,
               61.533,
-              51.649,
+              51.645,
               47.946,
               44.322,
               40.515,
@@ -339751,7 +339765,7 @@
             "luma_samples": [
               53.258,
               53.258,
-              43.375,
+              43.37,
               40.333,
               37.371,
               34.226,
@@ -339830,14 +339844,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 23.836
+      "wall_time_seconds": 24.061
     },
     {
       "ok": true,
@@ -364915,8 +364929,8 @@
         "samples": 9856730,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.218,
-        "peak": 0.190756,
+        "rms_dbfs": -23.219,
+        "peak": 0.190021,
         "silent_batch_share": 0.004646,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -364963,7 +364977,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-13-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -365097,7 +365111,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -365235,7 +365249,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -365301,7 +365315,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -365377,7 +365391,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -365599,7 +365613,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -365661,7 +365675,7 @@
             "luma_samples": [
               51.443,
               51.443,
-              41.562,
+              41.557,
               38.43,
               35.659,
               32.477,
@@ -367402,14 +367416,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 23.498
+      "wall_time_seconds": 23.607
     },
     {
       "ok": true,
@@ -392681,8 +392695,8 @@
         "samples": 9903794,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.249,
-        "peak": 0.190756,
+        "rms_dbfs": -23.25,
+        "peak": 0.190021,
         "silent_batch_share": 0.004624,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -392729,7 +392743,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-14-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -392863,7 +392877,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -393001,7 +393015,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -393067,7 +393081,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -393143,7 +393157,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -393365,7 +393379,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -393427,7 +393441,7 @@
             "luma_samples": [
               51.443,
               51.443,
-              41.562,
+              41.557,
               38.43,
               35.659,
               32.477,
@@ -395168,14 +395182,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 23.608
+      "wall_time_seconds": 23.692
     },
     {
       "ok": true,
@@ -420308,8 +420322,8 @@
         "samples": 9873266,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.23,
-        "peak": 0.190756,
+        "rms_dbfs": -23.237,
+        "peak": 0.190021,
         "silent_batch_share": 0.004638,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -420356,7 +420370,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-15-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -420490,7 +420504,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -420628,7 +420642,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -420694,7 +420708,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -420770,7 +420784,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -420992,7 +421006,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -421054,7 +421068,7 @@
             "luma_samples": [
               51.443,
               51.443,
-              41.562,
+              41.557,
               38.43,
               35.659,
               32.477,
@@ -422806,14 +422820,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 23.529
+      "wall_time_seconds": 23.855
     },
     {
       "ok": true,
@@ -448529,8 +448543,8 @@
         "samples": 10036082,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.23,
-        "peak": 0.190042,
+        "rms_dbfs": -23.232,
+        "peak": 0.190021,
         "silent_batch_share": 0.004563,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -448577,7 +448591,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-16-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -448711,7 +448725,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -448849,7 +448863,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -448915,7 +448929,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -448991,7 +449005,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -449213,7 +449227,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -449275,7 +449289,7 @@
             "luma_samples": [
               51.443,
               51.443,
-              41.562,
+              41.557,
               38.43,
               35.659,
               32.477,
@@ -449857,7 +449871,7 @@
             "luma_samples": [
               53.258,
               53.258,
-              43.375,
+              43.37,
               40.333,
               37.371,
               34.226,
@@ -451020,14 +451034,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 23.862
+      "wall_time_seconds": 23.939
     },
     {
       "ok": true,
@@ -476937,8 +476951,8 @@
         "samples": 10083146,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.257,
-        "peak": 0.190526,
+        "rms_dbfs": -23.26,
+        "peak": 0.190042,
         "silent_batch_share": 0.004541,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -476985,7 +476999,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-17-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -477119,7 +477133,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -477257,7 +477271,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -477323,7 +477337,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -477399,7 +477413,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -477621,7 +477635,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -477683,7 +477697,7 @@
             "luma_samples": [
               51.443,
               51.443,
-              41.562,
+              41.557,
               38.43,
               35.659,
               32.477,
@@ -478265,7 +478279,7 @@
             "luma_samples": [
               53.258,
               53.258,
-              43.375,
+              43.37,
               40.333,
               37.371,
               34.226,
@@ -479428,14 +479442,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 24.041
+      "wall_time_seconds": 24.762
     },
     {
       "ok": true,
@@ -505206,8 +505220,8 @@
         "samples": 10052618,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.24,
-        "peak": 0.190042,
+        "rms_dbfs": -23.243,
+        "peak": 0.190756,
         "silent_batch_share": 0.004555,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -505254,7 +505268,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-18-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -505388,7 +505402,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -505526,7 +505540,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -505592,7 +505606,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -505668,7 +505682,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -505890,7 +505904,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -505952,7 +505966,7 @@
             "luma_samples": [
               51.443,
               51.443,
-              41.562,
+              41.557,
               38.43,
               35.659,
               32.477,
@@ -506534,7 +506548,7 @@
             "luma_samples": [
               53.258,
               53.258,
-              43.375,
+              43.37,
               40.333,
               37.371,
               34.226,
@@ -507560,7 +507574,7 @@
             "luma_samples": [
               61.533,
               61.533,
-              51.649,
+              51.645,
               47.946,
               44.322,
               40.515,
@@ -507708,14 +507722,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 23.925
+      "wall_time_seconds": 24.365
     },
     {
       "ok": true,
@@ -533348,8 +533362,8 @@
         "samples": 10010642,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.269,
-        "peak": 0.190526,
+        "rms_dbfs": -23.274,
+        "peak": 0.190042,
         "silent_batch_share": 0.004574,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -533396,7 +533410,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-19-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -533530,7 +533544,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -533668,7 +533682,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -533734,7 +533748,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -533810,7 +533824,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -535832,14 +535846,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 23.87
+      "wall_time_seconds": 23.827
     },
     {
       "ok": true,
@@ -561666,8 +561680,8 @@
         "samples": 10057706,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.235,
-        "peak": 0.19002,
+        "rms_dbfs": -23.239,
+        "peak": 0.190042,
         "silent_batch_share": 0.004553,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -561714,7 +561728,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-20-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -561848,7 +561862,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -561986,7 +562000,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -562052,7 +562066,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -562128,7 +562142,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -564150,14 +564164,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 23.9
+      "wall_time_seconds": 23.902
     },
     {
       "ok": true,
@@ -589845,8 +589859,8 @@
         "samples": 10027178,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.293,
-        "peak": 0.19002,
+        "rms_dbfs": -23.296,
+        "peak": 0.190042,
         "silent_batch_share": 0.004567,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -589893,7 +589907,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-21-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -590027,7 +590041,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -590165,7 +590179,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -590231,7 +590245,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -590307,7 +590321,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -592261,7 +592275,7 @@
             "luma_samples": [
               53.258,
               53.258,
-              43.375,
+              43.37,
               40.333,
               37.371,
               34.226,
@@ -592340,14 +592354,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 23.887
+      "wall_time_seconds": 23.867
     },
     {
       "ok": true,
@@ -617619,7 +617633,7 @@
         "samples": 9908882,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.261,
+        "rms_dbfs": -23.269,
         "peak": 0.190756,
         "silent_batch_share": 0.004621,
         "clipped_sample_share": 0.0,
@@ -617667,7 +617681,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-22-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -617801,7 +617815,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -617939,7 +617953,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -618005,7 +618019,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -618081,7 +618095,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -620110,14 +620124,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 23.611
+      "wall_time_seconds": 23.538
     },
     {
       "ok": true,
@@ -645583,7 +645597,7 @@
         "samples": 9955946,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.226,
+        "rms_dbfs": -23.231,
         "peak": 0.190756,
         "silent_batch_share": 0.004599,
         "clipped_sample_share": 0.0,
@@ -645631,7 +645645,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-23-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -645765,7 +645779,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -645903,7 +645917,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -645969,7 +645983,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -646045,7 +646059,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -648074,14 +648088,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 23.713
+      "wall_time_seconds": 23.744
     },
     {
       "ok": true,
@@ -673408,7 +673422,7 @@
         "samples": 9925418,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.268,
+        "rms_dbfs": -23.273,
         "peak": 0.190756,
         "silent_batch_share": 0.004614,
         "clipped_sample_share": 0.0,
@@ -673456,7 +673470,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-24-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -673590,7 +673604,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -673728,7 +673742,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -673794,7 +673808,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -673870,7 +673884,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -675910,14 +675924,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 23.659
+      "wall_time_seconds": 23.727
     },
     {
       "ok": true,
@@ -701827,7 +701841,7 @@
         "samples": 10088234,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.298,
+        "rms_dbfs": -23.299,
         "peak": 0.190042,
         "silent_batch_share": 0.004539,
         "clipped_sample_share": 0.0,
@@ -701875,7 +701889,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-25-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -702009,7 +702023,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -702147,7 +702161,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -702213,7 +702227,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -702289,7 +702303,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -703097,7 +703111,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -703235,7 +703249,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -704322,14 +704336,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 24.041
+      "wall_time_seconds": 24.006
     },
     {
       "ok": true,
@@ -730433,8 +730447,8 @@
         "samples": 10135298,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.249,
-        "peak": 0.19002,
+        "rms_dbfs": -23.251,
+        "peak": 0.190042,
         "silent_batch_share": 0.004518,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -730481,7 +730495,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-26-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -730615,7 +730629,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -730753,7 +730767,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -730819,7 +730833,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -730895,7 +730909,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -731703,7 +731717,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -731841,7 +731855,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -732928,14 +732942,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 24.14
+      "wall_time_seconds": 24.098
     },
     {
       "ok": true,
@@ -758900,8 +758914,8 @@
         "samples": 10104770,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.273,
-        "peak": 0.19002,
+        "rms_dbfs": -23.275,
+        "peak": 0.190042,
         "silent_batch_share": 0.004532,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -758948,7 +758962,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/assets/swansong-playthrough/route-27-audio.wav",
           "bytes": 768044,
-          "sha256": "d6eceae7abb56d4760cd5037c1870be47dade3e2bb4d2a7472a6b63fa2157d1a",
+          "sha256": "16a0f377cf203cd17abcb9f649c8b14d4b19f4cc1daa2193e08f5578d6e5fdb1",
           "seconds": 4.0
         }
       },
@@ -759082,7 +759096,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -759220,7 +759234,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -759286,7 +759300,7 @@
             "luma_samples": [
               60.513,
               60.513,
-              50.632,
+              50.627,
               46.841,
               43.409,
               39.568,
@@ -759362,7 +759376,7 @@
               29.706,
               27.274,
               24.226,
-              18.544,
+              18.543,
               16.768,
               14.41,
               10.912,
@@ -760170,7 +760184,7 @@
               37.367,
               34.035,
               30.596,
-              22.436,
+              22.435,
               20.043,
               17.192,
               13.087,
@@ -760308,7 +760322,7 @@
               31.76,
               29.088,
               26.308,
-              18.313,
+              18.312,
               16.58,
               14.389,
               10.943,
@@ -761334,7 +761348,7 @@
               31.74,
               29.07,
               26.293,
-              18.299,
+              18.297,
               16.568,
               14.379,
               10.936,
@@ -761406,14 +761420,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
         "bytes": 8388608,
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "stored_checksum": "0x0117",
-        "computed_checksum": "0x0117",
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "stored_checksum": "0x9cf6",
+        "computed_checksum": "0x9cf6",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 24.073
+      "wall_time_seconds": 24.063
     }
   ],
   "route_acceleration": {
@@ -761464,6 +761478,13 @@
         "sha256": "d1c78a53ec22e3baee20346ce365f4b1630753f7935d131c0ef4eeed7045df41"
       }
     },
+    "errors": []
+  },
+  "audio_soak": {
+    "configured": false,
+    "ok": true,
+    "seconds": 0,
+    "mode": null,
     "errors": []
   },
   "errors": [],

@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-22T18:04:16.395461+00:00",
+  "generated_at_utc": "2026-07-23T14:59:28.306932+00:00",
   "errors": [],
   "facts": {
     "slug": "pocket-harbor",
@@ -86,51 +86,51 @@
       "quarantined": [
         {
           "path": "src/game_data.h",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/runtime-stale/20260722T180410648176Z/src/game_data.h",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/runtime-stale/20260723T145922558634Z/src/game_data.h",
           "kind": "file"
         },
         {
           "path": "src/game_data.c",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/runtime-stale/20260722T180410648176Z/src/game_data.c",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/runtime-stale/20260723T145922558634Z/src/game_data.c",
           "kind": "file"
         },
         {
           "path": "pocket-harbor.wsc",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/runtime-stale/20260722T180410648176Z/pocket-harbor.wsc",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/runtime-stale/20260723T145922558634Z/pocket-harbor.wsc",
           "kind": "file"
         },
         {
           "path": "build/pocket-harbor/src/main.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/runtime-stale/20260722T180410648176Z/build/pocket-harbor/src/main.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/runtime-stale/20260723T145922558634Z/build/pocket-harbor/src/main.o",
           "kind": "file"
         },
         {
           "path": "build/pocket-harbor/src/main.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/runtime-stale/20260722T180410648176Z/build/pocket-harbor/src/main.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/runtime-stale/20260723T145922558634Z/build/pocket-harbor/src/main.d",
           "kind": "file"
         },
         {
           "path": "build/pocket-harbor/src/game_data.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/runtime-stale/20260722T180410648176Z/build/pocket-harbor/src/game_data.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/runtime-stale/20260723T145922558634Z/build/pocket-harbor/src/game_data.o",
           "kind": "file"
         },
         {
           "path": "build/pocket-harbor/src/game_data.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/runtime-stale/20260722T180410648176Z/build/pocket-harbor/src/game_data.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/runtime-stale/20260723T145922558634Z/build/pocket-harbor/src/game_data.d",
           "kind": "file"
         },
         {
           "path": "build/pocket-harbor/pocket-harbor_stage1.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/runtime-stale/20260722T180410648176Z/build/pocket-harbor/pocket-harbor_stage1.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/runtime-stale/20260723T145922558634Z/build/pocket-harbor/pocket-harbor_stage1.elf",
           "kind": "file"
         },
         {
           "path": "build/pocket-harbor/pocket-harbor.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/runtime-stale/20260722T180410648176Z/build/pocket-harbor/pocket-harbor.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/runtime-stale/20260723T145922558634Z/build/pocket-harbor/pocket-harbor.elf",
           "kind": "file"
         }
       ],
-      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/runtime-stale/20260722T180410648176Z"
+      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/runtime-stale/20260723T145922558634Z"
     },
     "runtime_source": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
     "asset_builder": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/build_pocket_harbor.py",
@@ -138,27 +138,27 @@
     "rom": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local/pocket-harbor.wsc",
       "bytes": 8388608,
-      "sha256": "f931bbe9f37b9481d0176fcbc070c1bad28976c3d02d2a3df004e861599196d7"
+      "sha256": "371e19ad3ee81ea43f420fc49e59ea6d81e7ce52795abdf0b8a007d5a337c275"
     },
     "smoke_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/emulator-smoke-report.json",
       "bytes": 1182,
-      "sha256": "42380cc90b641288650f1dc1b0e0311172e06a69a70c92637cff812eb7c796b4"
+      "sha256": "aa3469ce928073fbcfe4d11008d7106508eb8e6d0a8b8f091ee9a753b19539c7"
     },
     "readiness_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/game-readiness-report.json",
       "bytes": 27583,
-      "sha256": "1f7efdd1111397c02fddd56a3ebe53f4024113b1a8a8e320bc8f475e7f03c1dd"
+      "sha256": "f1483b8d737d0a244441c40fa96844091a0367a95c3170b49ea6de24750ad7b9"
     },
     "graphics_contract_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/graphics-contract-report.json",
       "bytes": 58131,
-      "sha256": "652e55946ddf45d48df5d6fa65034cbf6ca3eb0f51ff6db50317fb9cf729ec41"
+      "sha256": "c61143c15f40fdd442ad3bc764eedec8e9ed69ab9c074ce2dc8aa8676263b965"
     },
     "audit_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/game-audit-report.json",
       "bytes": 2940,
-      "sha256": "592ba05c77ca9d800d690b8916e8945535300f81abd9657afad304e05148b171"
+      "sha256": "b2c235767bc3e2daff94f7613f5dfddbd8edf083097f78d3401a712b821534b4"
     },
     "commands": [
       {
@@ -234,7 +234,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/convert_json.py \"/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/projects/pocket-harbor.wscvn.json\" src/\n/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local/tools/convert_json.py:938: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  indexed = list(q.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Pocket Harbor\" \u2014 63 nodes, 9 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root."
+        "output_tail": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/convert_json.py \"/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/projects/pocket-harbor.wscvn.json\" src/\n/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local/tools/convert_json.py:939: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  indexed = list(q.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local/tools/convert_json.py:517: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local/tools/convert_json.py:580: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local/tools/convert_json.py:606: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local/tools/convert_json.py:627: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Pocket Harbor\" \u2014 63 nodes, 9 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root."
       },
       {
         "name": "clean",
@@ -255,7 +255,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/pocket-harbor/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/pocket-harbor/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/pocket-harbor/pocket-harbor_stage1.elf build/pocket-harbor/src/main.o build/pocket-harbor/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o pocket-harbor.wsc --output-elf build/pocket-harbor/pocket-harbor.elf build/pocket-harbor/pocket-harbor_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 22 13:04 pocket-harbor.wsc"
+        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/pocket-harbor/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/pocket-harbor/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/pocket-harbor/pocket-harbor_stage1.elf build/pocket-harbor/src/main.o build/pocket-harbor/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o pocket-harbor.wsc --output-elf build/pocket-harbor/pocket-harbor.elf build/pocket-harbor/pocket-harbor_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 23 09:59 pocket-harbor.wsc"
       },
       {
         "name": "smoke",
@@ -268,7 +268,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor",
         "returncode": 0,
-        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x1f7b\nVisual verification not performed; no emulator screenshot proof was bound"
+        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/pocket-harbor/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x2755\nVisual verification not performed; no emulator screenshot proof was bound"
       },
       {
         "name": "audit",

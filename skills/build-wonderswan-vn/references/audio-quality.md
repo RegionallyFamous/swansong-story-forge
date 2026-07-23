@@ -8,7 +8,9 @@ replace the known-good ROM pipeline.
 
 The current legacy VN runtime accepts:
 
-- 32 tracker steps per cue on a 16th-note grid.
+- 1–192 tracker steps per cue on a 16th-note grid, declared with
+  `lengthSteps`. Use 32 only for a deliberately short sting; 96–192 steps are
+  the normal range for music that sits beneath reading.
 - BPM clamped to 30 through 300.
 - Up to four channels.
 - One fixed wave and base volume per channel.
@@ -18,7 +20,9 @@ The current legacy VN runtime accepts:
 The editor may call channel four `noise`, but the current converter maps that
 label to `WAVE_SQUARE`. Do not write a drum part that depends on true noise.
 PCM sound effects temporarily use channel two voice mode; the runtime restores
-the current tracker step after the effect ends.
+the current tracker step after the effect ends. Reserve tracker channel two
+when a scene uses PCM unless an explicit, tested arbitration plan makes the
+interruption musically harmless.
 
 ## Hardware Timing And Channel Arbitration
 
@@ -38,9 +42,10 @@ reduced by their common divisor. At 4 kHz, one default frame spans exactly 53
 PCM samples, so one-shot lifetime is `ceil(length / 53)` frames.
 
 Channel 2 is also the hardware PCM voice. Do not let typewriter blips restart
-DMA while authored scene audio is active or while a score depends on channel
-2. The proven patch suppresses PCM text ticks during scored scenes and active
-scene SFX; cursor and confirm sounds remain available at interactions.
+DMA while authored scene audio is active. The proven patch suppresses PCM text
+ticks during scored scenes and active scene SFX; cursor and confirm sounds
+remain available at interactions. A reserved channel makes authored object SFX
+far less likely to cut a musically essential line.
 
 ## Compose For Story
 
@@ -56,6 +61,13 @@ arrangements:
 Change cues at those pivots and use `musicAction: "keep"` between them. A
 five-minute VN does not need new music every dialogue box, but materially
 different endings should not all inherit the same loop.
+
+Give a long reading cue an A/B contour: statement, thinner variation,
+counterline or register change, then a composed return. Silence is useful when
+the story asks for it, but total silence is not a substitute for solving loop
+fatigue. Longer forms, motif transformations, sparse orchestration, and
+alternate ending arrangements keep the score present without making it
+foreground noise.
 
 Prefer triangle for bass, sine for soft melody or glints, and low-volume square
 for definition. Sawtooth is useful sparingly. Keep sustained notes from
@@ -85,6 +97,11 @@ clipped-sample share above 0.1%, reject silence when the project defines audio,
 and retain `assets/swansong-playthrough/route-N-audio.wav` by hash. Keep the
 Mednafen recording as independent proof; it does not replace this player-native
 stream check.
+
+For a looping score, declare a `continuous-music` soak long enough to cross
+several seams and multiple one-shot effects. Reject any unplanned ten-second
+window below the project's silence threshold. SFX-only projects may instead
+use a one-shot release soak that proves the PCM voice returns fully to silence.
 
 Check harmony step by step. Sparse retro voices make accidental semitone
 collisions unusually obvious. Major sevenths and suspensions may be deliberate;

@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-22T17:08:36.841196+00:00",
+  "generated_at_utc": "2026-07-23T14:39:06.533843+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
@@ -135,7 +135,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.6347,
         "darkest_visible_luma": 0.0,
-        "visible_luma_stddev": 59.78,
+        "visible_luma_stddev": 59.75,
         "face_detail": {
           "box": [
             28,
@@ -144,7 +144,7 @@
             72
           ],
           "visible_colors": 13,
-          "luma_stddev": 74.34
+          "luma_stddev": 74.12
         },
         "green_fringe_pixels": 0,
         "alpha_components": {
@@ -153,7 +153,7 @@
           "largest_component_share": 1.0,
           "tiny_component_count": 0
         },
-        "sha256": "452132eb9d89a2d172a396deaf0209e61c539c8485b913bbf685485e31bb3d9c"
+        "sha256": "abb4c6d5ae8a106724f04490d21db4953a117edd35c604f9b59cdfcdb566aebe"
       },
       "characters/guntank_neutral.png": {
         "kind": "character",
@@ -331,7 +331,7 @@
             "alpha_center_drift": 0.0,
             "alpha_scale_drift": 0.0,
             "delta_from_neutral": {
-              "changed_pixels": 156,
+              "changed_pixels": 148,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
                 33,
@@ -342,7 +342,7 @@
               "changed_bbox_area": 250
             },
             "face_delta_from_neutral": {
-              "changed_pixels": 156,
+              "changed_pixels": 148,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
                 9,
@@ -364,7 +364,7 @@
       "covered_outputs": {
         "characters/guntank_blink.png": {
           "approval": "games/guntank-takes-the-stairs/assets/auditions/guntank-takes-the-stairs-runtime_approval.json",
-          "sha256": "452132eb9d89a2d172a396deaf0209e61c539c8485b913bbf685485e31bb3d9c"
+          "sha256": "abb4c6d5ae8a106724f04490d21db4953a117edd35c604f9b59cdfcdb566aebe"
         },
         "characters/guntank_neutral.png": {
           "approval": "games/guntank-takes-the-stairs/assets/auditions/guntank-takes-the-stairs-runtime_approval.json",

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import os
+import importlib.util
 import subprocess
 import sys
 import tempfile
@@ -255,8 +256,48 @@ def write_report(payload: dict[str, Any]) -> None:
     REPORT.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
 
 
+def helper_contract_cases() -> list[dict[str, Any]]:
+    spec = importlib.util.spec_from_file_location("visual_contract_helpers", CHECKER)
+    if spec is None or spec.loader is None:
+        raise RuntimeError("Could not load visual-contract helpers")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    pages = module.wrap_runtime_pages(
+        "A complete three-line page remains valid.{pause}A second complete page is measured separately.",
+        26,
+    )
+    compact_size = module.storyboard_expected_size(
+        41,
+        {
+            "cols": 4,
+            "thumb_width": 112,
+            "thumb_height": 72,
+            "label_height": 16,
+            "gap": 8,
+            "margin": 8,
+        },
+    )
+    return [
+        {
+            "name": "multi-page-text-measured-per-page",
+            "expected_ok": True,
+            "actual_ok": max(map(len, pages), default=0) <= 3 and len(pages) == 2,
+            "passed": max(map(len, pages), default=0) <= 3 and len(pages) == 2,
+            "pages": pages,
+        },
+        {
+            "name": "compact-storyboard-size",
+            "expected_ok": True,
+            "actual_ok": compact_size == [488, 1064],
+            "passed": compact_size == [488, 1064],
+            "actual_size": compact_size,
+            "expected_size": [488, 1064],
+        },
+    ]
+
+
 def main() -> int:
-    cases: list[dict[str, Any]] = []
+    cases: list[dict[str, Any]] = helper_contract_cases()
     current = run_contract(
         ROOT / "projects" / "signal-before-dawn-slice.wscvn.json",
         ASSET_ROOT,

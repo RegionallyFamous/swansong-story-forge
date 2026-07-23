@@ -1,0 +1,109 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-22T20:00:00-05:00",
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "project": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/projects/mobile-suit-gundam-summary.wscvn.json",
+    "contact_sheet": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets/contact_sheet.png",
+    "nodes": 42,
+    "flags": 0,
+    "tracks": [
+      {
+        "id": "track_last_tour",
+        "name": "Last Tour, Lights Low",
+        "bpm": 58,
+        "length_steps": 192
+      },
+      {
+        "id": "track_war_map",
+        "name": "Arrows Across the Glass",
+        "bpm": 84,
+        "length_steps": 192
+      },
+      {
+        "id": "track_white_base",
+        "name": "Whoever Kept Moving",
+        "bpm": 72,
+        "length_steps": 192
+      },
+      {
+        "id": "track_archive_threshold",
+        "name": "The Next Door Opens",
+        "bpm": 64,
+        "length_steps": 192
+      },
+      {
+        "id": "track_memorial",
+        "name": "Names Under the Victory Lamp",
+        "bpm": 52,
+        "length_steps": 192
+      },
+      {
+        "id": "track_names_carried",
+        "name": "Carry Every Name Home",
+        "bpm": 58,
+        "length_steps": 192
+      },
+      {
+        "id": "track_power_reckoning",
+        "name": "What the Machines Could Not Decide",
+        "bpm": 68,
+        "length_steps": 192
+      }
+    ],
+    "audio_policy": "long-form three-voice reading score with hardware channel 2 reserved for diegetic PCM one-shots",
+    "audio_soak_seconds": 180,
+    "sfx": [
+      {
+        "id": "sfx_gallery_chime",
+        "name": "Gallery Chime"
+      },
+      {
+        "id": "sfx_relay_tick",
+        "name": "Relay Tick"
+      },
+      {
+        "id": "sfx_badge_click",
+        "name": "Badge Click"
+      },
+      {
+        "id": "sfx_projector_relay",
+        "name": "Projector Relay"
+      },
+      {
+        "id": "sfx_map_servo",
+        "name": "Map Servo"
+      },
+      {
+        "id": "sfx_archive_scan",
+        "name": "Archive Scan"
+      },
+      {
+        "id": "sfx_memorial_glass",
+        "name": "Memorial Glass"
+      },
+      {
+        "id": "sfx_door_latch",
+        "name": "Door Latch"
+      }
+    ],
+    "imagegen_source_sha256": {
+      "background_title_imagegen_v1.png": "12cf618490a5cb324be188004d86a90d4faa6c6efe4917a70843b7ec54aa29dd",
+      "background_main_imagegen_v1.png": "d7af7de7ed5a8e090a7e79bd0f451617329df92d212accaf10e2f7974176b241",
+      "background_ending_a_imagegen_v1.png": "e6052c7fbac3053645b40fe8bd6756d91d10dd7e98e15319e15fc419a53aff7a",
+      "background_ending_b_imagegen_v1.png": "7b47a1162288c29d5f30e94287633f2134b05dc82e7f0b01892f0707f64e7b9a",
+      "docent-rx78-cutout-imagegen-v1.png": "68620bbdd0947dd45471bd91b810cae4764a88c4affa37a43b92fd2f2f178f31",
+      "docent-zaku-cutout-imagegen-v1.png": "69e14eaba286ea68f7b2df41b2caf415ac7de226f22d3b3da3bbf327c1d5d2bd",
+      "docent-rx78-imagegen-v1.png": "c6760ec309fce4971f75143a0a23ac28ae97eee1b2b3af3bf8d461ed163feb19",
+      "docent-zaku-imagegen-v1.png": "a7b578c65db15bf4c1984f93f95073ea69ea795e0b6660e401755d52f49b20bd"
+    },
+    "source_master_count": 8,
+    "background_count": 4,
+    "character_frame_count": 4,
+    "animation_policy": "body-locked blink-only; no talk-frame substitution",
+    "art_policy": "ImageGen-first; no procedural pictorial fallback",
+    "story_proof_contract": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets/sources/story-proof.json",
+    "story_proof_checkpoints": 8
+  }
+}

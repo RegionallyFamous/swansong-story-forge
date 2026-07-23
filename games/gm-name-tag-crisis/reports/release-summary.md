@@ -2,12 +2,12 @@
 
 - Slug: `gm-name-tag-crisis`
 - ROM: `gm-name-tag-crisis.wsc`
-- ROM SHA-256: `ec34f092defc3b3926b9903809b7989ae364f3fdfbe786e43f11c2c6378ffccf`
+- ROM SHA-256: `dcfb27bd7df83226a63576ff5fcc6d2a1c770adc6c32c8d77f2cfbdd7fb55943`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0xb46d` / `0xb46d`
+- Recorded/real checksum: `0xbd7d` / `0xbd7d`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (4 routes; app 0.7.2 build 15)
+- SwanSong compiled-route playthrough: pass (4 routes; app 0.8.1 build 17)
 
 ## Content
 
@@ -29,7 +29,7 @@
 ## Visual Evidence
 
 - Contact sheet: `contact_sheet.png` (478x510)
-- Contact sheet SHA-256: `8feb22c3632aa4d707448ef6b557ec96c7337930d95895f630960e0fed77cb5f`
+- Contact sheet SHA-256: `efcac4f12e89169955e137717569659ef5b720784861196ec2a2316d575113ea`
 - Scene preview sheet: `scene_preview_sheet.png` (712x2050)
 - Scene preview sheet SHA-256: `86e3bd9b5cad83f66d2198e4715b3acf54c554db5356c9343ee7923c2651e610`
 - Storyboard sheet: `storyboard_sheet.png` (488x872)

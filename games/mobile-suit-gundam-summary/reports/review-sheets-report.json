@@ -1,0 +1,996 @@
+{
+  "ok": true,
+  "generated_at_utc": "2026-07-23T14:43:36.710021+00:00",
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "review_sheet_schema_version": 2,
+    "slug": "mobile-suit-gundam-summary",
+    "project": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/projects/mobile-suit-gundam-summary.wscvn.json",
+    "project_file": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/projects/mobile-suit-gundam-summary.wscvn.json",
+      "exists": true,
+      "bytes": 303289,
+      "sha256": "9f918c5e15458b50ea9d8f969e1d45f24ac4405e25a69a9a1b305b9725ea4261"
+    },
+    "asset_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets",
+    "font": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/src/font.h",
+      "exists": true,
+      "bytes": 5470,
+      "sha256": "a097f12dc046bcf4de3ec96b2c9b502eea287e2e9fa9c81bd953d2efce18eade"
+    },
+    "nodes_rendered": 41,
+    "preview_node_ids": [
+      "tour_title",
+      "tour_01",
+      "tour_02",
+      "tour_03",
+      "tour_04",
+      "tour_05",
+      "tour_06",
+      "tour_07",
+      "tour_07b",
+      "tour_08",
+      "tour_09",
+      "lens_choice",
+      "whitebase_01",
+      "whitebase_02",
+      "warmap_01",
+      "warmap_02",
+      "earth_01",
+      "earth_02",
+      "earth_03",
+      "earth_04",
+      "earth_05",
+      "earth_05b",
+      "earth_06",
+      "earth_07",
+      "earth_07b",
+      "space_01",
+      "meaning_choice",
+      "people_01",
+      "people_02",
+      "people_03",
+      "people_04",
+      "people_05",
+      "people_06",
+      "people_07",
+      "power_01",
+      "power_02",
+      "power_03",
+      "power_04",
+      "power_05",
+      "power_06",
+      "power_07"
+    ],
+    "scene_preview_sheet": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets/scene_preview_sheet.png",
+      "exists": true,
+      "bytes": 423672,
+      "sha256": "73118dc94c1220192576fbda9e332879807f9f72edecb60076973c6e7db2cf8c",
+      "size": [
+        712,
+        2390
+      ],
+      "mode": "RGB"
+    },
+    "storyboard_sheet": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets/storyboard_sheet.png",
+      "exists": true,
+      "bytes": 147254,
+      "sha256": "2d3725db696bf24caefe884572f6e4f364ef5494b970f77b778d864a84a9c570",
+      "size": [
+        488,
+        1064
+      ],
+      "mode": "RGB"
+    },
+    "scene_preview_cells": [
+      {
+        "index": 0,
+        "node_id": "tour_title",
+        "rect": [
+          10,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "0bea75faa47caade9cec1fe2598018c89494b1e3e2001bf80181fc2a2e280614"
+      },
+      {
+        "index": 1,
+        "node_id": "tour_01",
+        "rect": [
+          244,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "045df92c8fdb0caabcdaefdc2f1eb4446aaf8e3bce8de26cf12f7d21153c8317"
+      },
+      {
+        "index": 2,
+        "node_id": "tour_02",
+        "rect": [
+          478,
+          26,
+          224,
+          144
+        ],
+        "image_sha256": "71ca4d2cf6a295ed23aba3ebb66c41afca604d43fe000cfa09dc140ff6b6a7df"
+      },
+      {
+        "index": 3,
+        "node_id": "tour_03",
+        "rect": [
+          10,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "f168d05be0f5ca69f0b953c78b9539d11597652fdf2075861d3da0f40c42e8be"
+      },
+      {
+        "index": 4,
+        "node_id": "tour_04",
+        "rect": [
+          244,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "b8e8e7851d4efeee4ab7b664e2ace8ad6e4d3e584cd03ae79f4bb80c65e1db63"
+      },
+      {
+        "index": 5,
+        "node_id": "tour_05",
+        "rect": [
+          478,
+          196,
+          224,
+          144
+        ],
+        "image_sha256": "ea63dc027df7749cb40bb0cf6cecd480b4180123f9305139dbe14137d038d681"
+      },
+      {
+        "index": 6,
+        "node_id": "tour_06",
+        "rect": [
+          10,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "880138e64285b9ab36a5df8ca5394c44856c9d71266b8631638c6849da6c82db"
+      },
+      {
+        "index": 7,
+        "node_id": "tour_07",
+        "rect": [
+          244,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "6f37de46f1bd705da8de0e869715be31e27fb894919b3261262c5765c6dd2f40"
+      },
+      {
+        "index": 8,
+        "node_id": "tour_07b",
+        "rect": [
+          478,
+          366,
+          224,
+          144
+        ],
+        "image_sha256": "eb0673ab21a81a15525106784d88c01102fd5c3aac1feaae6f296a69189d725a"
+      },
+      {
+        "index": 9,
+        "node_id": "tour_08",
+        "rect": [
+          10,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "79ecc58a75d71e41a057aacf0bcddac12b8a3fa61cd6a3f0d821f142cc0324f0"
+      },
+      {
+        "index": 10,
+        "node_id": "tour_09",
+        "rect": [
+          244,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "3a4f05a2a630ddaddd87fc53f18806f77599515824e757a850ba9d7f839d8703"
+      },
+      {
+        "index": 11,
+        "node_id": "lens_choice",
+        "rect": [
+          478,
+          536,
+          224,
+          144
+        ],
+        "image_sha256": "2763783a50ac69587a6ded1ad8d71da60a8681b8bcd4647c9b68adfd4b2ae0d2"
+      },
+      {
+        "index": 12,
+        "node_id": "whitebase_01",
+        "rect": [
+          10,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "33b64da6feca3bcb007dd65ec884d28d972f38563e2a1b3244307aa6db5e140c"
+      },
+      {
+        "index": 13,
+        "node_id": "whitebase_02",
+        "rect": [
+          244,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "c85f232d7c0c3d83eeaaafb681256bfc1ec17bd1fba3d319c3ea7e9f530ac800"
+      },
+      {
+        "index": 14,
+        "node_id": "warmap_01",
+        "rect": [
+          478,
+          706,
+          224,
+          144
+        ],
+        "image_sha256": "d460fc897c2fc950002da4bffbc9681afe1071c9c077d3d528ecdf3fcdd11886"
+      },
+      {
+        "index": 15,
+        "node_id": "warmap_02",
+        "rect": [
+          10,
+          876,
+          224,
+          144
+        ],
+        "image_sha256": "067956fd71de334161c8618b769bdb28750035d8c8672e6af5a565595a79b11e"
+      },
+      {
+        "index": 16,
+        "node_id": "earth_01",
+        "rect": [
+          244,
+          876,
+          224,
+          144
+        ],
+        "image_sha256": "b36bc26e87e03d0c4512d0acb2ea6d3d0c682f1ccdbd433a6ccfb247c4db38d8"
+      },
+      {
+        "index": 17,
+        "node_id": "earth_02",
+        "rect": [
+          478,
+          876,
+          224,
+          144
+        ],
+        "image_sha256": "a24dd251e0542bcfdc090a16f88db0d5e2bdf8ea1c7c93e0aae9a52281888aaf"
+      },
+      {
+        "index": 18,
+        "node_id": "earth_03",
+        "rect": [
+          10,
+          1046,
+          224,
+          144
+        ],
+        "image_sha256": "6a6d724e41c35e9d162a828cdc6fb2c77919d6552fa3bbdf30c8556244f37da4"
+      },
+      {
+        "index": 19,
+        "node_id": "earth_04",
+        "rect": [
+          244,
+          1046,
+          224,
+          144
+        ],
+        "image_sha256": "30be5ce9294a9026a983c97789ed16be66f8333fbe96fc1ac18a5bbfe9e14d8b"
+      },
+      {
+        "index": 20,
+        "node_id": "earth_05",
+        "rect": [
+          478,
+          1046,
+          224,
+          144
+        ],
+        "image_sha256": "e9a0c4a5b0a6811baf0d8d4c5ce5f38cf9dd65d0a513dd8ec5c6efb83a0189c4"
+      },
+      {
+        "index": 21,
+        "node_id": "earth_05b",
+        "rect": [
+          10,
+          1216,
+          224,
+          144
+        ],
+        "image_sha256": "ba8b80745122f29b89125d9fcfe5233b3821a3072d8ba3c2afcffd6d84f19777"
+      },
+      {
+        "index": 22,
+        "node_id": "earth_06",
+        "rect": [
+          244,
+          1216,
+          224,
+          144
+        ],
+        "image_sha256": "e826a14916d85077c08f1b77e477fc40c85e26740188308ae3da312455d6f733"
+      },
+      {
+        "index": 23,
+        "node_id": "earth_07",
+        "rect": [
+          478,
+          1216,
+          224,
+          144
+        ],
+        "image_sha256": "c0322e18fbbe8269d35d7d4e879bf6fc633896df98aca23d866dd6dc383b5b60"
+      },
+      {
+        "index": 24,
+        "node_id": "earth_07b",
+        "rect": [
+          10,
+          1386,
+          224,
+          144
+        ],
+        "image_sha256": "bf545d11f142b30dae673c73f43aa2455bde9467ffb72d7fd0ba9df10f777d94"
+      },
+      {
+        "index": 25,
+        "node_id": "space_01",
+        "rect": [
+          244,
+          1386,
+          224,
+          144
+        ],
+        "image_sha256": "e01588ff90d68bfb3429d4d857ed13823c9a70a30594d78a97c1a7982cdecfc9"
+      },
+      {
+        "index": 26,
+        "node_id": "meaning_choice",
+        "rect": [
+          478,
+          1386,
+          224,
+          144
+        ],
+        "image_sha256": "424f9a5bcec3b53c62d6009c9a4549cb1a558da949e3c39c5b5236851d2bf08e"
+      },
+      {
+        "index": 27,
+        "node_id": "people_01",
+        "rect": [
+          10,
+          1556,
+          224,
+          144
+        ],
+        "image_sha256": "e8f598275be61194a980b3c5f06b97cc992e53cc917fccdb74b27653a7841ea6"
+      },
+      {
+        "index": 28,
+        "node_id": "people_02",
+        "rect": [
+          244,
+          1556,
+          224,
+          144
+        ],
+        "image_sha256": "944d6266408324e57f129b39e668f5e423da9aaeb14700364a21a0e7f6a7f66b"
+      },
+      {
+        "index": 29,
+        "node_id": "people_03",
+        "rect": [
+          478,
+          1556,
+          224,
+          144
+        ],
+        "image_sha256": "248ef50f85afc3550bd3b971ce5a983bb56cc79f76ce546d2e789d84b2f00616"
+      },
+      {
+        "index": 30,
+        "node_id": "people_04",
+        "rect": [
+          10,
+          1726,
+          224,
+          144
+        ],
+        "image_sha256": "f0f2476a332444c18de00e4768c1516da503056a6d988e2cda22bb953dde3cd6"
+      },
+      {
+        "index": 31,
+        "node_id": "people_05",
+        "rect": [
+          244,
+          1726,
+          224,
+          144
+        ],
+        "image_sha256": "237154afa5f23efd175111dfe56f6db3d4b4b22a5012665b0117a5c2a34cb199"
+      },
+      {
+        "index": 32,
+        "node_id": "people_06",
+        "rect": [
+          478,
+          1726,
+          224,
+          144
+        ],
+        "image_sha256": "ed83d394b3094607024a2ca44f37a7422ed908c94bf36b66a1e71cfefa9cafba"
+      },
+      {
+        "index": 33,
+        "node_id": "people_07",
+        "rect": [
+          10,
+          1896,
+          224,
+          144
+        ],
+        "image_sha256": "ec0b031d8f1f284778257531ef457e4226022ddc87e0a7139a4cfdb7b848ee65"
+      },
+      {
+        "index": 34,
+        "node_id": "power_01",
+        "rect": [
+          244,
+          1896,
+          224,
+          144
+        ],
+        "image_sha256": "6e097f328aae72daf71023a794336160ad811254bf8f3cec14abdae599d09558"
+      },
+      {
+        "index": 35,
+        "node_id": "power_02",
+        "rect": [
+          478,
+          1896,
+          224,
+          144
+        ],
+        "image_sha256": "11f0f827ff3b70e2565ea603a2c755ddaf652d22064477b5678c69077b04c9b0"
+      },
+      {
+        "index": 36,
+        "node_id": "power_03",
+        "rect": [
+          10,
+          2066,
+          224,
+          144
+        ],
+        "image_sha256": "774d0ad0b433987c54f15cb8b905ffe2cbbeaa805827da6a416a39e12a604333"
+      },
+      {
+        "index": 37,
+        "node_id": "power_04",
+        "rect": [
+          244,
+          2066,
+          224,
+          144
+        ],
+        "image_sha256": "6640289deb3b65d94311c47e940c02dc867724e1f31c1a92adaa239ce04de99b"
+      },
+      {
+        "index": 38,
+        "node_id": "power_05",
+        "rect": [
+          478,
+          2066,
+          224,
+          144
+        ],
+        "image_sha256": "ffb69d7392cc2b3146563066152009c092d6419572077d8e033c07a388bcbbfc"
+      },
+      {
+        "index": 39,
+        "node_id": "power_06",
+        "rect": [
+          10,
+          2236,
+          224,
+          144
+        ],
+        "image_sha256": "99c49dbc38c13ce5c3a749ae019ba3f39dce70bd147a60a4a53ba6a58fba2c97"
+      },
+      {
+        "index": 40,
+        "node_id": "power_07",
+        "rect": [
+          244,
+          2236,
+          224,
+          144
+        ],
+        "image_sha256": "71045dcf1690f4fb40249b4dab9a88dd524fe02a1d572312d22e46e520d330b8"
+      }
+    ],
+    "storyboard_cells": [
+      {
+        "index": 0,
+        "node_id": "tour_title",
+        "rect": [
+          8,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "9d3d6199705085c83371f0ad45f19808d8bd3bbdd97af00ddfd577302b9a648d"
+      },
+      {
+        "index": 1,
+        "node_id": "tour_01",
+        "rect": [
+          128,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "4140af4f529dec798de6cece59de2f2e940bb7fa823525bc284c88a232c970bc"
+      },
+      {
+        "index": 2,
+        "node_id": "tour_02",
+        "rect": [
+          248,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "6821d6d5c63ca664813726cbfa8013846042bbba15ef76eb65717f1cf9a2399f"
+      },
+      {
+        "index": 3,
+        "node_id": "tour_03",
+        "rect": [
+          368,
+          8,
+          112,
+          72
+        ],
+        "image_sha256": "70a4912dce221332ef387ff630dd205fd2e1ac5ec7ee07eabb7ccb29c2e20aae"
+      },
+      {
+        "index": 4,
+        "node_id": "tour_04",
+        "rect": [
+          8,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "2457da929e4beba2fe93cfe53b5fb92961c47677ddfb81ffa8cc21683282bdc6"
+      },
+      {
+        "index": 5,
+        "node_id": "tour_05",
+        "rect": [
+          128,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "dbe3336529601349d7091f6e7744e7d3aa65e6eed052de22ee4a7d2ccacad419"
+      },
+      {
+        "index": 6,
+        "node_id": "tour_06",
+        "rect": [
+          248,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "635c5aa930fb0409f33c12fc555a0bcb9bfc771297609ae6dd0ac07fd53e8001"
+      },
+      {
+        "index": 7,
+        "node_id": "tour_07",
+        "rect": [
+          368,
+          104,
+          112,
+          72
+        ],
+        "image_sha256": "321fcd5676d800be92cdc840730ace154cc32a499932a56e52d1b82c25ca8786"
+      },
+      {
+        "index": 8,
+        "node_id": "tour_07b",
+        "rect": [
+          8,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "dc2b4a5069ca49b9d5e4fcf0b23fec0cea880eed110defa32d7aaf076e86e410"
+      },
+      {
+        "index": 9,
+        "node_id": "tour_08",
+        "rect": [
+          128,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "62d512967cb27806164f44a3b2836b9755a7825c468e1ee89e94253a01f7d338"
+      },
+      {
+        "index": 10,
+        "node_id": "tour_09",
+        "rect": [
+          248,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "8fd7ffb56da8381142241821cd1620c24f5725494c9022df5d2c898478d03282"
+      },
+      {
+        "index": 11,
+        "node_id": "lens_choice",
+        "rect": [
+          368,
+          200,
+          112,
+          72
+        ],
+        "image_sha256": "9bc4cd4c6deb1641ccb8f1a8f6540fdf328b5819b981d38367dbaab48f19a3a8"
+      },
+      {
+        "index": 12,
+        "node_id": "whitebase_01",
+        "rect": [
+          8,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "44c71a72511e50647a54bd1d2894329ded9677ade8a11aae30cf01787fa0cbd6"
+      },
+      {
+        "index": 13,
+        "node_id": "whitebase_02",
+        "rect": [
+          128,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "22f6c97eb1604ab79f44b98400caf7d3c0fbcf24606b6ea90e3f89ffadfdf6d1"
+      },
+      {
+        "index": 14,
+        "node_id": "warmap_01",
+        "rect": [
+          248,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "cedb644e379c1b1d240b546f523eea2fb3bea0cd13ff1a0e9279e7e377472b35"
+      },
+      {
+        "index": 15,
+        "node_id": "warmap_02",
+        "rect": [
+          368,
+          296,
+          112,
+          72
+        ],
+        "image_sha256": "c03edb26668165e7d3f2ac6c354226b79208e046c81e22d8f91d2ff798feba4a"
+      },
+      {
+        "index": 16,
+        "node_id": "earth_01",
+        "rect": [
+          8,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "1d2d92676462359f29542f05dcba85a5a8f1edd425568de9147176cf587eccd3"
+      },
+      {
+        "index": 17,
+        "node_id": "earth_02",
+        "rect": [
+          128,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "fb5a4bde44417f348cdc0435623a062404eed9118e983c5afba75bf11392171b"
+      },
+      {
+        "index": 18,
+        "node_id": "earth_03",
+        "rect": [
+          248,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "edb5faccb9af6b291e9a03553ab0a62059da659b2358a0ae0be746f8ea402ac4"
+      },
+      {
+        "index": 19,
+        "node_id": "earth_04",
+        "rect": [
+          368,
+          392,
+          112,
+          72
+        ],
+        "image_sha256": "984044534a6231a559c74ad191dc16c6084193c745695c0170fb09a2d32191b0"
+      },
+      {
+        "index": 20,
+        "node_id": "earth_05",
+        "rect": [
+          8,
+          488,
+          112,
+          72
+        ],
+        "image_sha256": "ca8f973d8bc76b9be53529cc65795395c9673652e7fad19293596f90ad303635"
+      },
+      {
+        "index": 21,
+        "node_id": "earth_05b",
+        "rect": [
+          128,
+          488,
+          112,
+          72
+        ],
+        "image_sha256": "f3a1a2d2faac8bb7d97e7c1bac10e7e94a18bf9e3e3b990cb363e06fa50813ea"
+      },
+      {
+        "index": 22,
+        "node_id": "earth_06",
+        "rect": [
+          248,
+          488,
+          112,
+          72
+        ],
+        "image_sha256": "fc7df18c2922b8fac9a553154b90bb848b9112384d5d96381516cbd4247ee4f0"
+      },
+      {
+        "index": 23,
+        "node_id": "earth_07",
+        "rect": [
+          368,
+          488,
+          112,
+          72
+        ],
+        "image_sha256": "80e2027000ec5c525ebc9b1d460e1c087cc0ec7b44566467a385666a7b5b7153"
+      },
+      {
+        "index": 24,
+        "node_id": "earth_07b",
+        "rect": [
+          8,
+          584,
+          112,
+          72
+        ],
+        "image_sha256": "b19bc45bf234603cf5f7e09a1b1f5f0bf11f729592a3b0101c276902d408f8f4"
+      },
+      {
+        "index": 25,
+        "node_id": "space_01",
+        "rect": [
+          128,
+          584,
+          112,
+          72
+        ],
+        "image_sha256": "db6a11c17a0e346316db0af692052e841817b3de040e97a45c6e98fd4b6fd302"
+      },
+      {
+        "index": 26,
+        "node_id": "meaning_choice",
+        "rect": [
+          248,
+          584,
+          112,
+          72
+        ],
+        "image_sha256": "f6f27a653c0d1d92b98a3352bb2a8d784d37d05844d0caa4319e04797202f4a3"
+      },
+      {
+        "index": 27,
+        "node_id": "people_01",
+        "rect": [
+          368,
+          584,
+          112,
+          72
+        ],
+        "image_sha256": "2b10f14d2a5256c38e64d198707aec1e31847ffcd9da4835a3904c83ab9e4abe"
+      },
+      {
+        "index": 28,
+        "node_id": "people_02",
+        "rect": [
+          8,
+          680,
+          112,
+          72
+        ],
+        "image_sha256": "b09e27ebdccda9f53e4625e1cbe2808b294bfcf6220c8370270cc3661cc89738"
+      },
+      {
+        "index": 29,
+        "node_id": "people_03",
+        "rect": [
+          128,
+          680,
+          112,
+          72
+        ],
+        "image_sha256": "6e9eb6bc58b6f0ffa6e06576cdc8929f2fdb7d66782ae6a382c691bd53edff24"
+      },
+      {
+        "index": 30,
+        "node_id": "people_04",
+        "rect": [
+          248,
+          680,
+          112,
+          72
+        ],
+        "image_sha256": "5932cd4577e02b524b4a9275f8c800df1777701c3d0aaa14def344c2996438b2"
+      },
+      {
+        "index": 31,
+        "node_id": "people_05",
+        "rect": [
+          368,
+          680,
+          112,
+          72
+        ],
+        "image_sha256": "b85555640914ce1f916e73dc3713bffbb986762c1c86f761dcd6d39e16635aae"
+      },
+      {
+        "index": 32,
+        "node_id": "people_06",
+        "rect": [
+          8,
+          776,
+          112,
+          72
+        ],
+        "image_sha256": "0fc79a74fed9e1383b74c6eb183cb99098f1a04a49a440b65f038bab8259e244"
+      },
+      {
+        "index": 33,
+        "node_id": "people_07",
+        "rect": [
+          128,
+          776,
+          112,
+          72
+        ],
+        "image_sha256": "4f964f8e33ba0c0da75b2b03c941fdb80acea911aa627fa92faa430ca2a3c491"
+      },
+      {
+        "index": 34,
+        "node_id": "power_01",
+        "rect": [
+          248,
+          776,
+          112,
+          72
+        ],
+        "image_sha256": "c1a20a1e26ae8c5bff62f628b8c040bd06be7a372c365c629de3336d263df69c"
+      },
+      {
+        "index": 35,
+        "node_id": "power_02",
+        "rect": [
+          368,
+          776,
+          112,
+          72
+        ],
+        "image_sha256": "eb0584a88734d77400a0cc2bbf4c2706b3a372df57c7483184a0700bbf221e12"
+      },
+      {
+        "index": 36,
+        "node_id": "power_03",
+        "rect": [
+          8,
+          872,
+          112,
+          72
+        ],
+        "image_sha256": "91ab9dc8d85658e2381de2d79c5bed7b01cf64be47602f08ba43e5b9a9080bd8"
+      },
+      {
+        "index": 37,
+        "node_id": "power_04",
+        "rect": [
+          128,
+          872,
+          112,
+          72
+        ],
+        "image_sha256": "8cb14e3d3e37d3fefe024b54b210eef8bceaaedf567161c23c8ff302e373ab28"
+      },
+      {
+        "index": 38,
+        "node_id": "power_05",
+        "rect": [
+          248,
+          872,
+          112,
+          72
+        ],
+        "image_sha256": "272b943d2465d2abd65bdcca1ebca8fb4e315d21384a6f2c2a319696eaa2710f"
+      },
+      {
+        "index": 39,
+        "node_id": "power_06",
+        "rect": [
+          368,
+          872,
+          112,
+          72
+        ],
+        "image_sha256": "ddf05228a91ab2821711f496f9dc0a08551e0504697d0f0e45fcf99f6c74b323"
+      },
+      {
+        "index": 40,
+        "node_id": "power_07",
+        "rect": [
+          8,
+          968,
+          112,
+          72
+        ],
+        "image_sha256": "6c8e66fb015e75dd4bb2f79d0e02ed003b401561911a87e6a41405890172d049"
+      }
+    ]
+  }
+}

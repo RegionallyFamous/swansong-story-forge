@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/releases/20260722T174726Z-62665ee9f5e4.zip",
-      "bytes": 12582564,
-      "sha256": "42b1aa59b60bbe6ad6bb33aa6a097de5931a5ad7be5fd71c7789639d377d2c84"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/releases/20260723T152326Z-394443c25b70.zip",
+      "bytes": 12575005,
+      "sha256": "eaace9bfa216691718292ac185eea2a9550ebb663f47c10ca1766cdbc2940b77"
     },
     "entries": 45,
     "members": 45,
@@ -30,8 +30,8 @@
       "asset_builder": {
         "member": "source/build_three_coats_of_white.py",
         "exists": true,
-        "bytes": 22783,
-        "sha256": "413680629946312a7eddd6d30405a515a2dca5558a4de6d4ec3d2ad022922a57"
+        "bytes": 23181,
+        "sha256": "8ac9a961f7a8bf3090f9d184bf59e7de6b203b654e0dc2962b1fb8e84c328d67"
       },
       "qa_report": {
         "member": "reports/three-coats-of-white-qa-report.json",
@@ -47,18 +47,18 @@
         {
           "member": "runtime/src/main.c",
           "exists": true,
-          "bytes": 105459,
-          "sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b",
-          "manifest_bytes": 105459,
-          "manifest_sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b"
+          "bytes": 105606,
+          "sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a",
+          "manifest_bytes": 105606,
+          "manifest_sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a"
         },
         {
           "member": "runtime/src/game_types.h",
           "exists": true,
-          "bytes": 6635,
-          "sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b",
-          "manifest_bytes": 6635,
-          "manifest_sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b"
+          "bytes": 6650,
+          "sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec",
+          "manifest_bytes": 6650,
+          "manifest_sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec"
         },
         {
           "member": "runtime/src/font.h",
@@ -71,10 +71,10 @@
         {
           "member": "runtime/tools/convert_json.py",
           "exists": true,
-          "bytes": 88024,
-          "sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb",
-          "manifest_bytes": 88024,
-          "manifest_sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb"
+          "bytes": 88977,
+          "sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387",
+          "manifest_bytes": 88977,
+          "manifest_sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387"
         },
         {
           "member": "runtime/Makefile",
@@ -142,8 +142,8 @@
       "schema": "wscvn-swansong-playthrough-v2",
       "app": {
         "path": "/Applications/SwanSong.app",
-        "version": "0.7.2",
-        "build": "15",
+        "version": "0.8.1",
+        "build": "17",
         "bundle_identifier": "com.regionallyfamous.swansong"
       },
       "route_count": 4,
@@ -509,9 +509,9 @@
     "readiness_assets": {
       "contact_sheet": {
         "member": "preview/contact_sheet.png",
-        "expected_sha256": "dcef217a3c52a0f2abde7543f85ecded09331b675c8847510306cd65dc80c381",
+        "expected_sha256": "19da16ee08b5375ccbd81dca1536a933b6465c1714fc25311a06c90dc795515f",
         "exists": true,
-        "sha256": "dcef217a3c52a0f2abde7543f85ecded09331b675c8847510306cd65dc80c381"
+        "sha256": "19da16ee08b5375ccbd81dca1536a933b6465c1714fc25311a06c90dc795515f"
       },
       "review_sheets": {
         "scene_preview_sheet": {
@@ -566,9 +566,9 @@
         },
         {
           "member": "assets/sources/game_spec.json",
-          "expected_sha256": "785be7dbad56ae722a243b286b693dd0ac083c07712d34dc09a275bc42a32ed6",
+          "expected_sha256": "f984f7a6295f79b780dbcc0cdc31db4769bb0a2b90a9b437af6138bd55fe08fc",
           "exists": true,
-          "sha256": "785be7dbad56ae722a243b286b693dd0ac083c07712d34dc09a275bc42a32ed6"
+          "sha256": "f984f7a6295f79b780dbcc0cdc31db4769bb0a2b90a9b437af6138bd55fe08fc"
         },
         {
           "member": "assets/sources/imagegen-prompts-v1.md",
@@ -580,9 +580,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "f26d14fa48acea1cf263ee0f1991ea57046539f20a197f7ecdb876f6666cabb7",
+        "expected_sha256": "eef0414b9f93de418308d4b18df97bad0ef8b287969630a2e31246c74dfcdb54",
         "exists": true,
-        "sha256": "f26d14fa48acea1cf263ee0f1991ea57046539f20a197f7ecdb876f6666cabb7"
+        "sha256": "eef0414b9f93de418308d4b18df97bad0ef8b287969630a2e31246c74dfcdb54"
       },
       "packaged_source_count": 8,
       "backgrounds": {
@@ -633,9 +633,9 @@
           },
           {
             "member": "assets/characters/mkii_blink.png",
-            "expected_sha256": "d2e501748d144833e3b14991c9c2bdba4bf11dccbc9e111babddf7b8ecfea857",
+            "expected_sha256": "fec781460e847af89e27266f8f871b1bc793a02ae3a79ec01ed93e9a10d5ea62",
             "exists": true,
-            "sha256": "d2e501748d144833e3b14991c9c2bdba4bf11dccbc9e111babddf7b8ecfea857"
+            "sha256": "fec781460e847af89e27266f8f871b1bc793a02ae3a79ec01ed93e9a10d5ea62"
           }
         ],
         "packaged_count": 3,
@@ -650,22 +650,22 @@
     },
     "project": {
       "member": "project/three-coats-of-white.wscvn.json",
-      "bytes": 163278,
-      "sha256": "a3b659a62343d6fa79b74cd4f0fede6faa749b11635b784d53ca303e463ffef9"
+      "bytes": 163302,
+      "sha256": "f48f51cfb115d271167aa23629b4a801ccd16c638c4ac4a59e8b4ea4dcc550d5"
     },
     "rom": {
       "member": "rom/three-coats-of-white.wsc",
       "bytes": 8388608,
-      "sha256": "62665ee9f5e468f567006b8b16ac54a4de2fcb56fac4c8b50ba5d06024b6f1b9",
-      "md5": "0xb50c712a1e88d23e7c8935d2bd9d267c"
+      "sha256": "394443c25b70903ba035c809abddd3a6ddf479bc474f67e75718a6c58de61bc2",
+      "md5": "0xb73fd443281a5476bae05255416f1187"
     },
     "review_sheets_report": {
       "present": true,
       "member": "reports/review-sheets-report.json",
       "project_file": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/projects/three-coats-of-white.wscvn.json",
-        "bytes": 163278,
-        "sha256": "a3b659a62343d6fa79b74cd4f0fede6faa749b11635b784d53ca303e463ffef9"
+        "bytes": 163302,
+        "sha256": "f48f51cfb115d271167aa23629b4a801ccd16c638c4ac4a59e8b4ea4dcc550d5"
       },
       "nodes_rendered": 43,
       "preview_node_ids": [
@@ -743,15 +743,15 @@
         "present": true,
         "member": "project/three-coats-of-white.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/projects/three-coats-of-white.wscvn.json",
-        "bytes": 163278,
-        "sha256": "a3b659a62343d6fa79b74cd4f0fede6faa749b11635b784d53ca303e463ffef9"
+        "bytes": 163302,
+        "sha256": "f48f51cfb115d271167aa23629b4a801ccd16c638c4ac4a59e8b4ea4dcc550d5"
       },
       "audit": {
         "present": true,
         "member": "project/three-coats-of-white.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/projects/three-coats-of-white.wscvn.json",
-        "bytes": 163278,
-        "sha256": "a3b659a62343d6fa79b74cd4f0fede6faa749b11635b784d53ca303e463ffef9"
+        "bytes": 163302,
+        "sha256": "f48f51cfb115d271167aa23629b4a801ccd16c638c4ac4a59e8b4ea4dcc550d5"
       }
     },
     "audit_rom_binding": {
@@ -759,23 +759,23 @@
       "member": "rom/three-coats-of-white.wsc",
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/runtime-local/three-coats-of-white.wsc",
       "bytes": 8388608,
-      "sha256": "62665ee9f5e468f567006b8b16ac54a4de2fcb56fac4c8b50ba5d06024b6f1b9"
+      "sha256": "394443c25b70903ba035c809abddd3a6ddf479bc474f67e75718a6c58de61bc2"
     },
     "manifest_artifacts": {
       "project": {
         "present": true,
         "member": "project/three-coats-of-white.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/projects/three-coats-of-white.wscvn.json",
-        "bytes": 163278,
-        "sha256": "a3b659a62343d6fa79b74cd4f0fede6faa749b11635b784d53ca303e463ffef9"
+        "bytes": 163302,
+        "sha256": "f48f51cfb115d271167aa23629b4a801ccd16c638c4ac4a59e8b4ea4dcc550d5"
       },
       "rom": {
         "present": true,
         "member": "rom/three-coats-of-white.wsc",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/runtime-local/three-coats-of-white.wsc",
-        "sha256": "62665ee9f5e468f567006b8b16ac54a4de2fcb56fac4c8b50ba5d06024b6f1b9",
-        "md5": "0xb50c712a1e88d23e7c8935d2bd9d267c",
-        "checksum": "0x0964"
+        "sha256": "394443c25b70903ba035c809abddd3a6ddf479bc474f67e75718a6c58de61bc2",
+        "md5": "0xb73fd443281a5476bae05255416f1187",
+        "checksum": "0x5c80"
       }
     },
     "release_summary": {

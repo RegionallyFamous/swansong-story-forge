@@ -5,7 +5,7 @@
   "rom": {
     "path": "runtime-local/signal-before-dawn-slice.wsc",
     "required_bytes": 8388608,
-    "required_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+    "required_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
   },
   "capture_runtime": {
     "runner": "scripts/playtest_signal_before_dawn_routes.py",
@@ -321,7 +321,7 @@
           237,
           144
         ],
-        "approved_sha256": "aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575"
+        "approved_sha256": "87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9"
       },
       "input_schedule": {
         "press_duration_frames": 2,

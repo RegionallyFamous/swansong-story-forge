@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-22T17:01:56.638568+00:00",
+  "generated_at_utc": "2026-07-23T14:32:20.617038+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
@@ -135,7 +135,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.7317,
         "darkest_visible_luma": 0.0,
-        "visible_luma_stddev": 76.68,
+        "visible_luma_stddev": 76.57,
         "face_detail": {
           "box": [
             28,
@@ -144,7 +144,7 @@
             72
           ],
           "visible_colors": 15,
-          "luma_stddev": 75.92
+          "luma_stddev": 75.5
         },
         "green_fringe_pixels": 0,
         "alpha_components": {
@@ -153,7 +153,7 @@
           "largest_component_share": 1.0,
           "tiny_component_count": 0
         },
-        "sha256": "5408e724e73afce2637b8febcb7818e0b0f3746c635b58fa85f069b64d87e39d"
+        "sha256": "df1d28cfa92da556de93154db4d16725f75eda1a5275a69fa60e48561be673e5"
       },
       "characters/aerial_neutral.png": {
         "kind": "character",
@@ -331,7 +331,7 @@
             "alpha_center_drift": 0.0,
             "alpha_scale_drift": 0.0,
             "delta_from_neutral": {
-              "changed_pixels": 89,
+              "changed_pixels": 92,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
                 37,
@@ -342,7 +342,7 @@
               "changed_bbox_area": 207
             },
             "face_delta_from_neutral": {
-              "changed_pixels": 89,
+              "changed_pixels": 92,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
                 13,
@@ -364,7 +364,7 @@
       "covered_outputs": {
         "characters/aerial_blink.png": {
           "approval": "games/eleven-bento-emergency/assets/auditions/eleven-bento-emergency-runtime_approval.json",
-          "sha256": "5408e724e73afce2637b8febcb7818e0b0f3746c635b58fa85f069b64d87e39d"
+          "sha256": "df1d28cfa92da556de93154db4d16725f75eda1a5275a69fa60e48561be673e5"
         },
         "characters/aerial_neutral.png": {
           "approval": "games/eleven-bento-emergency/assets/auditions/eleven-bento-emergency-runtime_approval.json",

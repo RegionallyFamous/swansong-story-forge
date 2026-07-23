@@ -2,12 +2,12 @@
 
 - Slug: `gouf-strings-attached`
 - ROM: `gouf-strings-attached.wsc`
-- ROM SHA-256: `16ad18e09154473a021d93ea497c2f4195385700d97f24b30b3fc9021016af6d`
+- ROM SHA-256: `2ccf3c810537473400d3be825e89fc790bab6a99b5c4967789067cb76268d073`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0x98d0` / `0x98d0`
+- Recorded/real checksum: `0x7ccc` / `0x7ccc`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (4 routes; app 0.7.2 build 15)
+- SwanSong compiled-route playthrough: pass (4 routes; app 0.8.1 build 17)
 
 ## Content
 
@@ -29,7 +29,7 @@
 ## Visual Evidence
 
 - Contact sheet: `contact_sheet.png` (478x510)
-- Contact sheet SHA-256: `4412e43294b9561ecfe57235e848bff67dc129767505f6dd2ab236067a1fa1e3`
+- Contact sheet SHA-256: `ae7cc1c6fa5bf57c7abbd2077381696b0bb58c7728a7f10e0cf49e07519531fd`
 - Scene preview sheet: `scene_preview_sheet.png` (712x2050)
 - Scene preview sheet SHA-256: `a7dbc534207a9a340fc05b7b79b02159a0eb849e575c53353b0485c9932daad5`
 - Storyboard sheet: `storyboard_sheet.png` (488x872)

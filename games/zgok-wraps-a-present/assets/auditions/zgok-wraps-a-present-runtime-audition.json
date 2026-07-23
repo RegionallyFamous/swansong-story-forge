@@ -25,7 +25,7 @@
     },
     {
       "path": "scripts/wscvn_sprite_family.py",
-      "sha256": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
+      "sha256": "3ebf274e1f493bd10bc06be29936eda8c43d6e85e0d7cd5d4ddcd980d1bbc1aa"
     }
   ],
   "quality": {
@@ -57,14 +57,14 @@
     {
       "label": "zgok",
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/assets/auditions/zgok-runtime-animation.png",
-      "sha256": "c34dccf3e1f2d6fb19361ea99cefc7dc706b3a937ff136dc3a7e725d1d880436"
+      "sha256": "42f5d58bee2ed8e7278b3aad428cadbcd20ce42568de9a0ca4aa76494e99cb45"
     }
   ],
   "frames": [
     {
       "source_label": "zgok",
       "source_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/assets/auditions/zgok-runtime-animation.png",
-      "source_sha256": "c34dccf3e1f2d6fb19361ea99cefc7dc706b3a937ff136dc3a7e725d1d880436",
+      "source_sha256": "42f5d58bee2ed8e7278b3aad428cadbcd20ce42568de9a0ca4aa76494e99cb45",
       "source_size": [
         288,
         128
@@ -169,11 +169,11 @@
         },
         "blink": {
           "full": {
-            "changed_pixels": 36,
-            "changed_pixel_ratio": 0.0029296875,
+            "changed_pixels": 31,
+            "changed_pixel_ratio": 0.0025227864583333335,
             "alpha_changed_pixels": 0,
-            "changed_visible_pixels": 36,
-            "changed_visible_ratio": 0.004744333157617291,
+            "changed_visible_pixels": 31,
+            "changed_visible_ratio": 0.004085397996837111,
             "changed_bbox": [
               43,
               34,
@@ -181,14 +181,14 @@
               41
             ],
             "changed_bbox_area": 49,
-            "mean_abs_rgba_delta": 0.385986328125
+            "mean_abs_rgba_delta": 0.3323771158854167
           },
           "face": {
-            "changed_pixels": 30,
-            "changed_pixel_ratio": 0.020833333333333332,
+            "changed_pixels": 25,
+            "changed_pixel_ratio": 0.017361111111111112,
             "alpha_changed_pixels": 0,
-            "changed_visible_pixels": 30,
-            "changed_visible_ratio": 0.02102312543798178,
+            "changed_visible_pixels": 25,
+            "changed_visible_ratio": 0.01751927119831815,
             "changed_bbox": [
               15,
               0,
@@ -196,7 +196,7 @@
               5
             ],
             "changed_bbox_area": 35,
-            "mean_abs_rgba_delta": 2.7447916666666665
+            "mean_abs_rgba_delta": 2.287326388888889
           }
         }
       },

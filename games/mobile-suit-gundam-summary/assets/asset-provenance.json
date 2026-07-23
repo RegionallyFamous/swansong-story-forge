@@ -1,0 +1,295 @@
+{
+  "ok": true,
+  "schema_version": 1,
+  "generated_at_utc": "2026-07-22T20:00:00-05:00",
+  "art_policy": "Every production master was generated with built-in ImageGen; local code only removes chroma, crops, resizes, quantizes, snaps RGB444, derives sensor animation, and assembles review evidence.",
+  "prompt_record": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets/sources/imagegen-prompts-v1.md",
+  "source_masters": {
+    "background_title_imagegen_v1.png": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets/sources/background_title_imagegen_v1.png",
+      "sha256": "12cf618490a5cb324be188004d86a90d4faa6c6efe4917a70843b7ec54aa29dd"
+    },
+    "background_main_imagegen_v1.png": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets/sources/background_main_imagegen_v1.png",
+      "sha256": "d7af7de7ed5a8e090a7e79bd0f451617329df92d212accaf10e2f7974176b241"
+    },
+    "background_ending_a_imagegen_v1.png": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets/sources/background_ending_a_imagegen_v1.png",
+      "sha256": "e6052c7fbac3053645b40fe8bd6756d91d10dd7e98e15319e15fc419a53aff7a"
+    },
+    "background_ending_b_imagegen_v1.png": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets/sources/background_ending_b_imagegen_v1.png",
+      "sha256": "7b47a1162288c29d5f30e94287633f2134b05dc82e7f0b01892f0707f64e7b9a"
+    },
+    "docent-rx78-cutout-imagegen-v1.png": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets/sources/docent-rx78-cutout-imagegen-v1.png",
+      "sha256": "68620bbdd0947dd45471bd91b810cae4764a88c4affa37a43b92fd2f2f178f31"
+    },
+    "docent-zaku-cutout-imagegen-v1.png": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets/sources/docent-zaku-cutout-imagegen-v1.png",
+      "sha256": "69e14eaba286ea68f7b2df41b2caf415ac7de226f22d3b3da3bbf327c1d5d2bd"
+    },
+    "docent-rx78-imagegen-v1.png": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets/sources/docent-rx78-imagegen-v1.png",
+      "sha256": "c6760ec309fce4971f75143a0a23ac28ae97eee1b2b3af3bf8d461ed163feb19"
+    },
+    "docent-zaku-imagegen-v1.png": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets/sources/docent-zaku-imagegen-v1.png",
+      "sha256": "a7b578c65db15bf4c1984f93f95073ea69ea795e0b6660e401755d52f49b20bd"
+    }
+  },
+  "outputs": {
+    "backgrounds/bg_title.png": {
+      "tool": "image_gen.imagegen",
+      "source": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets/sources/background_title_imagegen_v1.png",
+      "source_sha256": "12cf618490a5cb324be188004d86a90d4faa6c6efe4917a70843b7ec54aa29dd",
+      "output_sha256": "44869fdda1094cec21e78a13ca28feabe1fc2121f8f32cac9201288a6e351c1c",
+      "output_metrics": {
+        "kind": "background",
+        "size": [
+          224,
+          144
+        ],
+        "tiles": 504,
+        "visible_colors": 10,
+        "wsc_12bit_snapped": true,
+        "textbox_zone_luma": 38.02
+      },
+      "conversion": "crop/resize, palette quantize, RGB444 snap"
+    },
+    "backgrounds/bg_main.png": {
+      "tool": "image_gen.imagegen",
+      "source": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets/sources/background_main_imagegen_v1.png",
+      "source_sha256": "d7af7de7ed5a8e090a7e79bd0f451617329df92d212accaf10e2f7974176b241",
+      "output_sha256": "b251ce8d39721883ae0d8f52127e05b583ae4109c0b781411011ef27774a3862",
+      "output_metrics": {
+        "kind": "background",
+        "size": [
+          224,
+          144
+        ],
+        "tiles": 504,
+        "visible_colors": 12,
+        "wsc_12bit_snapped": true,
+        "textbox_zone_luma": 25.37
+      },
+      "conversion": "crop/resize, palette quantize, RGB444 snap"
+    },
+    "backgrounds/bg_end_a.png": {
+      "tool": "image_gen.imagegen",
+      "source": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets/sources/background_ending_a_imagegen_v1.png",
+      "source_sha256": "e6052c7fbac3053645b40fe8bd6756d91d10dd7e98e15319e15fc419a53aff7a",
+      "output_sha256": "1771dd6860c3a2261303253b0554813b6e107d8b43b06090f9df632deb908a45",
+      "output_metrics": {
+        "kind": "background",
+        "size": [
+          224,
+          144
+        ],
+        "tiles": 504,
+        "visible_colors": 13,
+        "wsc_12bit_snapped": true,
+        "textbox_zone_luma": 30.38
+      },
+      "conversion": "crop/resize, palette quantize, RGB444 snap"
+    },
+    "backgrounds/bg_end_b.png": {
+      "tool": "image_gen.imagegen",
+      "source": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets/sources/background_ending_b_imagegen_v1.png",
+      "source_sha256": "7b47a1162288c29d5f30e94287633f2134b05dc82e7f0b01892f0707f64e7b9a",
+      "output_sha256": "86dd18e6de4e0652b04b9c87602e5ad489b20abb3bf93394b368b1a59fbc1355",
+      "output_metrics": {
+        "kind": "background",
+        "size": [
+          224,
+          144
+        ],
+        "tiles": 504,
+        "visible_colors": 13,
+        "wsc_12bit_snapped": true,
+        "textbox_zone_luma": 90.42
+      },
+      "conversion": "crop/resize, palette quantize, RGB444 snap"
+    },
+    "characters/rx78_neutral.png": {
+      "tool": "image_gen.imagegen",
+      "source": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets/sources/docent-rx78-cutout-imagegen-v1.png",
+      "source_sha256": "68620bbdd0947dd45471bd91b810cae4764a88c4affa37a43b92fd2f2f178f31",
+      "output_sha256": "e221a4d2d36a741614c2aec556c2c4c2d29a8bb0e93fa05eea590cfed529fc87",
+      "output_metrics": {
+        "kind": "character",
+        "size": [
+          96,
+          128
+        ],
+        "tiles": 192,
+        "visible_colors": 14,
+        "wsc_12bit_snapped": true,
+        "bbox": [
+          3,
+          3,
+          93,
+          127
+        ],
+        "alpha_coverage": 0.4967,
+        "binary_alpha": true,
+        "visible_above_runtime_textbox": 0.7524,
+        "darkest_visible_luma": 0.0,
+        "visible_luma_stddev": 70.31,
+        "face_detail": {
+          "box": [
+            28,
+            36,
+            68,
+            72
+          ],
+          "visible_colors": 14,
+          "luma_stddev": 70.75
+        },
+        "green_fringe_pixels": 0,
+        "alpha_components": {
+          "component_count": 1,
+          "largest_component_pixels": 6103,
+          "largest_component_share": 1.0,
+          "tiny_component_count": 0
+        }
+      },
+      "conversion": "chroma cutout, fit, locked palette, local mechanical talk/blink"
+    },
+    "characters/rx78_blink.png": {
+      "tool": "image_gen.imagegen",
+      "source": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets/sources/docent-rx78-cutout-imagegen-v1.png",
+      "source_sha256": "68620bbdd0947dd45471bd91b810cae4764a88c4affa37a43b92fd2f2f178f31",
+      "output_sha256": "76ffd55741b5cb20e9a9b82ed652ac695c41a05b31301021abf1440763ccde44",
+      "output_metrics": {
+        "kind": "character",
+        "size": [
+          96,
+          128
+        ],
+        "tiles": 192,
+        "visible_colors": 14,
+        "wsc_12bit_snapped": true,
+        "bbox": [
+          3,
+          3,
+          93,
+          127
+        ],
+        "alpha_coverage": 0.4967,
+        "binary_alpha": true,
+        "visible_above_runtime_textbox": 0.7524,
+        "darkest_visible_luma": 0.0,
+        "visible_luma_stddev": 70.52,
+        "face_detail": {
+          "box": [
+            28,
+            36,
+            68,
+            72
+          ],
+          "visible_colors": 14,
+          "luma_stddev": 71.49
+        },
+        "green_fringe_pixels": 0,
+        "alpha_components": {
+          "component_count": 1,
+          "largest_component_pixels": 6103,
+          "largest_component_share": 1.0,
+          "tiny_component_count": 0
+        }
+      },
+      "conversion": "chroma cutout, fit, locked palette, local mechanical talk/blink"
+    },
+    "characters/zaku_neutral.png": {
+      "tool": "image_gen.imagegen",
+      "source": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets/sources/docent-zaku-cutout-imagegen-v1.png",
+      "source_sha256": "69e14eaba286ea68f7b2df41b2caf415ac7de226f22d3b3da3bbf327c1d5d2bd",
+      "output_sha256": "83d4bfd9425fa2c81b930c314b23154489bfb0295d4a61472e1407324d92daf3",
+      "output_metrics": {
+        "kind": "character",
+        "size": [
+          96,
+          128
+        ],
+        "tiles": 192,
+        "visible_colors": 15,
+        "wsc_12bit_snapped": true,
+        "bbox": [
+          3,
+          25,
+          93,
+          127
+        ],
+        "alpha_coverage": 0.4189,
+        "binary_alpha": true,
+        "visible_above_runtime_textbox": 0.7072,
+        "darkest_visible_luma": 0.0,
+        "visible_luma_stddev": 53.65,
+        "face_detail": {
+          "box": [
+            28,
+            36,
+            68,
+            72
+          ],
+          "visible_colors": 15,
+          "luma_stddev": 56.17
+        },
+        "green_fringe_pixels": 0,
+        "alpha_components": {
+          "component_count": 1,
+          "largest_component_pixels": 5147,
+          "largest_component_share": 1.0,
+          "tiny_component_count": 0
+        }
+      },
+      "conversion": "chroma cutout, fit, locked palette, local mechanical talk/blink"
+    },
+    "characters/zaku_blink.png": {
+      "tool": "image_gen.imagegen",
+      "source": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets/sources/docent-zaku-cutout-imagegen-v1.png",
+      "source_sha256": "69e14eaba286ea68f7b2df41b2caf415ac7de226f22d3b3da3bbf327c1d5d2bd",
+      "output_sha256": "2a368739769b48135e953aaad1cb31925572d59e91bc1c29c36727c4725f5e2b",
+      "output_metrics": {
+        "kind": "character",
+        "size": [
+          96,
+          128
+        ],
+        "tiles": 192,
+        "visible_colors": 15,
+        "wsc_12bit_snapped": true,
+        "bbox": [
+          3,
+          25,
+          93,
+          127
+        ],
+        "alpha_coverage": 0.4189,
+        "binary_alpha": true,
+        "visible_above_runtime_textbox": 0.7072,
+        "darkest_visible_luma": 0.0,
+        "visible_luma_stddev": 53.62,
+        "face_detail": {
+          "box": [
+            28,
+            36,
+            68,
+            72
+          ],
+          "visible_colors": 15,
+          "luma_stddev": 56.22
+        },
+        "green_fringe_pixels": 0,
+        "alpha_components": {
+          "component_count": 1,
+          "largest_component_pixels": 5147,
+          "largest_component_share": 1.0,
+          "tiny_component_count": 0
+        }
+      },
+      "conversion": "chroma cutout, fit, locked palette, local mechanical talk/blink"
+    }
+  }
+}

@@ -11,7 +11,7 @@
   "ending_a_entry": "dom_a1",
   "ending_b_entry": "dom_b1",
   "sprite_lane": "light",
-  "character": {"id": "dom", "name": "Lead Dom", "talk_regions": [[46, 22, 53, 30], [42, 36, 54, 42], [35, 39, 42, 44], [48, 44, 53, 45]], "talk_sensor_points": [[49, 25], [47, 39], [35, 39], [48, 44]], "talk_pulse_points": [[55, 12], [24, 46], [24, 46], [24, 46]], "blink_regions": [[46, 22, 53, 30]], "blink_sensor_points": [[49, 25]], "blink_socket_points": [[45, 25]]},
+  "character": {"id": "dom", "name": "Lead Dom", "talk_regions": [[46, 22, 53, 30], [42, 36, 54, 42], [35, 39, 42, 44], [48, 44, 53, 45]], "talk_sensor_points": [[49, 25], [47, 39], [35, 39], [48, 44]], "talk_pulse_points": [[55, 12], [24, 46], [24, 46], [24, 46]], "blink_regions": [[46, 22, 53, 30]], "blink_sensor_points": [[49, 25]], "blink_socket_points": [[45, 25]], "blink_shutter_points": [[49, 25]], "blink_shutter_segments": [[47, 26, 51, 26]]},
   "nodes": [
     {"id":"dom_title","type":"title","next":"dom_01","music":"dom_title"},
     {"id":"dom_01","type":"scene","speaker":"Narrator","text":"Three Doms enter the community hall carrying one uncovered soup pot.{pause}The pot is wide, the doorway is narrow, and nobody packed a lid.{pause}Lead Dom calls this a delivery challenge, not a planning failure.{pause}Second Dom carries bowls stacked high enough to hide his mono-eye.{pause}Third Dom has the bread and keeps counting it whenever nerves strike.{pause}Somewhere upstairs, forty hungry volunteers are setting out spoons.{pause}A handwritten schedule gives lunch exactly one hour to become a fond memory.","bg":"bg_main","next":"dom_02","music":"dom_main"},

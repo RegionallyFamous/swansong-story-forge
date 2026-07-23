@@ -2,12 +2,12 @@
 
 - Slug: `pocket-harbor`
 - ROM: `pocket-harbor.wsc`
-- ROM SHA-256: `f931bbe9f37b9481d0176fcbc070c1bad28976c3d02d2a3df004e861599196d7`
+- ROM SHA-256: `371e19ad3ee81ea43f420fc49e59ea6d81e7ce52795abdf0b8a007d5a337c275`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0x1f7b` / `0x1f7b`
+- Recorded/real checksum: `0x2755` / `0x2755`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (27 routes; app 0.7.2 build 15)
+- SwanSong compiled-route playthrough: pass (27 routes; app 0.8.1 build 17)
 
 ## Content
 

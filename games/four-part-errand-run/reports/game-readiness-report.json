@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-22T17:03:51.560816+00:00",
+  "generated_at_utc": "2026-07-23T14:34:18.559250+00:00",
   "readiness_scope": "Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.",
   "errors": [],
   "warnings": [],
@@ -54,8 +54,8 @@
     },
     "project_file": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/projects/four-part-errand-run.wscvn.json",
-      "bytes": 180141,
-      "sha256": "ba19e3947fd6fd3b71a9d8e232a03cbc6ca6c1e16cdf00812ca6f30f40db1265"
+      "bytes": 180149,
+      "sha256": "009d553892424951f5929ddb5f76bb705c7d79a0706504b8331eac48515c7913"
     },
     "project_counts": {
       "name": "The Four-Part Errand Run",
@@ -279,7 +279,7 @@
       {
         "id": "char_impulse_blink",
         "orig_name": "impulse_blink.png",
-        "embedded_sha256": "62920ed8dc7d96c5fb79ddf16f28f1c57156d6898b7c414aa4ce1abac7e74904",
+        "embedded_sha256": "edbedf5cba2ac86d6cde4f207cdd2662fd69177363da024454ac71ce2718fca1",
         "size": [
           96,
           128
@@ -290,7 +290,7 @@
         "rgb444_snapped": true,
         "alpha_coverage": 0.4224,
         "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/assets/characters/impulse_blink.png",
-        "local_sha256": "62920ed8dc7d96c5fb79ddf16f28f1c57156d6898b7c414aa4ce1abac7e74904"
+        "local_sha256": "edbedf5cba2ac86d6cde4f207cdd2662fd69177363da024454ac71ce2718fca1"
       }
     ],
     "sfx": [],
@@ -386,7 +386,7 @@
               96,
               128
             ],
-            "changed_pixels": 21,
+            "changed_pixels": 19,
             "changed_bbox": [
               34,
               27,
@@ -395,12 +395,12 @@
             ],
             "changed_bbox_area": 52,
             "changed_region_share": 0.004232,
-            "global_changed_share": 0.001709,
+            "global_changed_share": 0.001546,
             "face_changed_pixels": 0,
             "face_changed_share": 0.0,
             "outside_face_pixels": 10176,
-            "outside_face_changed_pixels": 21,
-            "outside_face_changed_share": 0.002064
+            "outside_face_changed_pixels": 19,
+            "outside_face_changed_share": 0.001867
           },
           "blink_outside_eye_band_changed_pixels": 0
         }
@@ -493,8 +493,8 @@
         },
         {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/assets/sources/game_spec.json",
-          "bytes": 22174,
-          "sha256": "c6db91546068395cdb5789f8693b963691cdf22b691b70fc06122a7a1adcfdda",
+          "bytes": 22284,
+          "sha256": "202380b0d2e21ea24c2c8e52bb378e9fc81f6d3c3a1dcc76baa7bbfcf3a7890d",
           "categories": []
         },
         {
@@ -508,8 +508,8 @@
     "contact_sheet": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/assets/contact_sheet.png",
       "exists": true,
-      "bytes": 68782,
-      "sha256": "c1eebfb9963f53772706e281bc933e4afb9f1b7366060f2c4b870308b27d5d8c",
+      "bytes": 68792,
+      "sha256": "172125786b52a36575b1be743d42b8261bf971ea3de401f26e604bee39abd69a",
       "size": [
         478,
         510
@@ -547,7 +547,7 @@
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/reports/review-sheets-report.json",
         "exists": true,
         "bytes": 20389,
-        "sha256": "01020c76d228e0dee68ec9082982b0c99da6c3116a9ec650609e589be6965d2f",
+        "sha256": "c67dbbe4fbcb334000a867e6229e0f158d334ec6ca2bc0bd91620429042b75dd",
         "ok": true,
         "review_sheet_schema_version": 2,
         "font": {
@@ -559,8 +559,8 @@
         "project_file": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/projects/four-part-errand-run.wscvn.json",
           "exists": true,
-          "bytes": 180141,
-          "sha256": "ba19e3947fd6fd3b71a9d8e232a03cbc6ca6c1e16cdf00812ca6f30f40db1265"
+          "bytes": 180149,
+          "sha256": "009d553892424951f5929ddb5f76bb705c7d79a0706504b8331eac48515c7913"
         },
         "nodes_rendered": 36,
         "preview_node_ids": [

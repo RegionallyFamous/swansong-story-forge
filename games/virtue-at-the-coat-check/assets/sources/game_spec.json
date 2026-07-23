@@ -11,7 +11,7 @@
   "ending_a_entry": "virtue_a1",
   "ending_b_entry": "virtue_b1",
   "sprite_lane": "dark",
-  "character": {"id": "virtue", "name": "Virtue", "talk_regions": [[38, 53, 44, 58], [49, 53, 56, 58], [42, 63, 46, 67]], "talk_sensor_points": [[39, 54], [50, 54], [43, 66]], "talk_pulse_points": [[46, 35], [46, 35], [46, 35]], "blink_regions": [[38, 53, 44, 58], [49, 53, 56, 58]], "blink_sensor_points": [[40, 54], [50, 54]], "blink_socket_points": [[38, 54], [51, 54]]},
+  "character": {"id": "virtue", "name": "Virtue", "talk_regions": [[38, 53, 44, 58], [49, 53, 56, 58], [42, 63, 46, 67]], "talk_sensor_points": [[39, 54], [50, 54], [43, 66]], "talk_pulse_points": [[46, 35], [46, 35], [46, 35]], "blink_regions": [[38, 53, 44, 58], [49, 53, 56, 58]], "blink_sensor_points": [[40, 54], [50, 54]], "blink_socket_points": [[38, 54], [51, 54]], "blink_shutter_points": [[40, 54], [50, 54]], "blink_shutter_segments": [[39, 55, 43, 55], [50, 55, 54, 55]]},
   "nodes": [
     {"id": "virtue_title", "type": "title", "next": "virtue_01", "music": "virtue_title"},
     {"id": "virtue_01", "type": "scene", "speaker": "Attendant", "text": "Movie-night guests hand over scarves, coats, umbrellas, and one cape with legal opinions.{pause}Then Virtue Gundam arrives, filling the coat-check doorway with several layers of armor.{pause}The attendant asks, as trained, whether the guest would like to check a coat.{pause}Virtue looks down at itself and asks which one the building considers a coat.", "bg": "bg_main", "next": "virtue_02", "music": "virtue_main"},

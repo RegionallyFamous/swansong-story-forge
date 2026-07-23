@@ -1,14 +1,14 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-22T17:02:02.371427+00:00",
+  "generated_at_utc": "2026-07-23T14:32:26.311983+00:00",
   "errors": [],
   "facts": {
     "slug": "eleven-bento-emergency",
     "game_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency",
     "project": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/projects/eleven-bento-emergency.wscvn.json",
-      "bytes": 201036,
-      "sha256": "45afdb638f2474af2446ee24d90f3d2c84ede8283f4fac34ab487334debb3d88"
+      "bytes": 201064,
+      "sha256": "c788d1ee469021dc33367ff5f10c65a26e083b9892957be0ba22c72653570592"
     },
     "project_counts": {
       "name": "Eleven Bento Emergency",
@@ -86,51 +86,51 @@
       "quarantined": [
         {
           "path": "src/game_data.h",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/runtime-stale/20260722T170156646469Z/src/game_data.h",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/runtime-stale/20260723T143220624337Z/src/game_data.h",
           "kind": "file"
         },
         {
           "path": "src/game_data.c",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/runtime-stale/20260722T170156646469Z/src/game_data.c",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/runtime-stale/20260723T143220624337Z/src/game_data.c",
           "kind": "file"
         },
         {
           "path": "eleven-bento-emergency.wsc",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/runtime-stale/20260722T170156646469Z/eleven-bento-emergency.wsc",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/runtime-stale/20260723T143220624337Z/eleven-bento-emergency.wsc",
           "kind": "file"
         },
         {
           "path": "build/eleven-bento-emergency/src/main.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/runtime-stale/20260722T170156646469Z/build/eleven-bento-emergency/src/main.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/runtime-stale/20260723T143220624337Z/build/eleven-bento-emergency/src/main.o",
           "kind": "file"
         },
         {
           "path": "build/eleven-bento-emergency/src/main.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/runtime-stale/20260722T170156646469Z/build/eleven-bento-emergency/src/main.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/runtime-stale/20260723T143220624337Z/build/eleven-bento-emergency/src/main.d",
           "kind": "file"
         },
         {
           "path": "build/eleven-bento-emergency/src/game_data.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/runtime-stale/20260722T170156646469Z/build/eleven-bento-emergency/src/game_data.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/runtime-stale/20260723T143220624337Z/build/eleven-bento-emergency/src/game_data.o",
           "kind": "file"
         },
         {
           "path": "build/eleven-bento-emergency/src/game_data.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/runtime-stale/20260722T170156646469Z/build/eleven-bento-emergency/src/game_data.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/runtime-stale/20260723T143220624337Z/build/eleven-bento-emergency/src/game_data.d",
           "kind": "file"
         },
         {
           "path": "build/eleven-bento-emergency/eleven-bento-emergency_stage1.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/runtime-stale/20260722T170156646469Z/build/eleven-bento-emergency/eleven-bento-emergency_stage1.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/runtime-stale/20260723T143220624337Z/build/eleven-bento-emergency/eleven-bento-emergency_stage1.elf",
           "kind": "file"
         },
         {
           "path": "build/eleven-bento-emergency/eleven-bento-emergency.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/runtime-stale/20260722T170156646469Z/build/eleven-bento-emergency/eleven-bento-emergency.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/runtime-stale/20260723T143220624337Z/build/eleven-bento-emergency/eleven-bento-emergency.elf",
           "kind": "file"
         }
       ],
-      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/runtime-stale/20260722T170156646469Z"
+      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/runtime-stale/20260723T143220624337Z"
     },
     "runtime_source": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
     "asset_builder": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/build_eleven_bento_emergency.py",
@@ -138,27 +138,27 @@
     "rom": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/runtime-local/eleven-bento-emergency.wsc",
       "bytes": 8388608,
-      "sha256": "590cb8833d7e41fd91c811d1d7a305db3cac1a60be1dc107c3fabbceaa151a59"
+      "sha256": "675e60f95217123d7c59a9d98cbf870690d52f7b300b0adca1751531cbad6668"
     },
     "smoke_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/emulator-smoke-report.json",
       "bytes": 1200,
-      "sha256": "db4d42f5b5fbdcd2903bb58a786faead5c7d5c4eb59010ccd1f7d2a18e7a1c7f"
+      "sha256": "d03be91a9e6d0c62a4989475ce8753b5445b7f4c169ed122631ed7a46ab2468c"
     },
     "readiness_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/game-readiness-report.json",
-      "bytes": 20078,
-      "sha256": "ad0e22f61e26ea12ea84f294d9cd5c008c7ac7fc7ed71ca423f85ab726d81bbd"
+      "bytes": 20079,
+      "sha256": "32eac9df43ee47e5f5bc3e03f9e0325ac5c52fc3844c7380ee5f40afe39da06e"
     },
     "graphics_contract_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/graphics-contract-report.json",
-      "bytes": 34375,
-      "sha256": "1f73f1d0cdee5473f4e1ee7b7402242b6c34bf60ad98345f07d2c770c5d88568"
+      "bytes": 34374,
+      "sha256": "fd6da6e7e839936f4ac25bfcdda4f5a0971cd24c976c6b9a485ad8e7d3cf7a7b"
     },
     "audit_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/game-audit-report.json",
       "bytes": 3138,
-      "sha256": "fa81e255fc81f1bbd1b3d3a0e2c4e359d102a4df0442074f390e3afa5771bc22"
+      "sha256": "c76d96aa08d2b663ded4dc7daeefc692922d2d6c8f3a3192f400e7fb4d54b258"
     },
     "commands": [
       {
@@ -234,7 +234,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/convert_json.py \"/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/projects/eleven-bento-emergency.wscvn.json\" src/\n/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/runtime-local/tools/convert_json.py:938: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  indexed = list(q.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Eleven Bento Emergency\" \u2014 37 nodes, 0 flags, 4 tracks, 4 backgrounds, 3 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root."
+        "output_tail": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/convert_json.py \"/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/projects/eleven-bento-emergency.wscvn.json\" src/\n/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/runtime-local/tools/convert_json.py:939: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  indexed = list(q.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/runtime-local/tools/convert_json.py:517: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/runtime-local/tools/convert_json.py:580: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/runtime-local/tools/convert_json.py:606: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/runtime-local/tools/convert_json.py:627: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Eleven Bento Emergency\" \u2014 37 nodes, 0 flags, 4 tracks, 4 backgrounds, 3 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root."
       },
       {
         "name": "clean",
@@ -255,7 +255,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/eleven-bento-emergency/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/eleven-bento-emergency/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/eleven-bento-emergency/eleven-bento-emergency_stage1.elf build/eleven-bento-emergency/src/main.o build/eleven-bento-emergency/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o eleven-bento-emergency.wsc --output-elf build/eleven-bento-emergency/eleven-bento-emergency.elf build/eleven-bento-emergency/eleven-bento-emergency_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 22 12:01 eleven-bento-emergency.wsc"
+        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/eleven-bento-emergency/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/eleven-bento-emergency/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/eleven-bento-emergency/eleven-bento-emergency_stage1.elf build/eleven-bento-emergency/src/main.o build/eleven-bento-emergency/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o eleven-bento-emergency.wsc --output-elf build/eleven-bento-emergency/eleven-bento-emergency.elf build/eleven-bento-emergency/eleven-bento-emergency_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 23 09:32 eleven-bento-emergency.wsc"
       },
       {
         "name": "smoke",
@@ -268,7 +268,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency",
         "returncode": 0,
-        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x5aab\nVisual verification not performed; no emulator screenshot proof was bound"
+        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/eleven-bento-emergency/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x192c\nVisual verification not performed; no emulator screenshot proof was bound"
       },
       {
         "name": "audit",

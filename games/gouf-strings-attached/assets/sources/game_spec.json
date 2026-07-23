@@ -11,7 +11,7 @@
   "ending_a_entry": "gouf_a1",
   "ending_b_entry": "gouf_b1",
   "sprite_lane": "light",
-  "character": {"id": "gouf", "name": "Gouf", "talk_regions": [[45, 39, 52, 45], [46, 42, 50, 45], [51, 45, 59, 48]], "talk_sensor_points": [[47, 40], [47, 43], [56, 45]], "talk_pulse_points": [[47, 43], [55, 39], [57, 39]], "blink_regions": [[46, 42, 50, 45]], "blink_sensor_points": [[47, 43]], "blink_socket_points": [[51, 43]]},
+  "character": {"id": "gouf", "name": "Gouf", "talk_regions": [[45, 39, 52, 45], [46, 42, 50, 45], [51, 45, 59, 48]], "talk_sensor_points": [[47, 40], [47, 43], [56, 45]], "talk_pulse_points": [[47, 43], [55, 39], [57, 39]], "blink_regions": [[46, 42, 50, 45]], "blink_sensor_points": [[47, 43]], "blink_socket_points": [[51, 43]], "blink_shutter_points": [[55, 39]], "blink_shutter_segments": [[46, 43, 49, 43]]},
   "nodes": [
     {"id":"gouf_title","type":"title","next":"gouf_01","music":"gouf_title"},
     {"id":"gouf_01","type":"scene","speaker":"Narrator","text":"At dusk, Gouf volunteers to hang every courtyard fairy light.{pause}Forty bulbs wait in a box labeled WARM WHITE, GENTLE MOOD.{pause}The courtyard committee provides clips, extension cords, and no ladder.{pause}Gouf uncoils his long cable with unmistakable professional pride.{pause}A neighbor moves the fern three feet away for emotional safety.{pause}The block party begins in one hour, whether the lights cooperate or not.{pause}Somebody starts the snack table early, creating immediate tactical pressure.","bg":"bg_main","next":"gouf_02","music":"gouf_main"},

@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-22T17:48:59.912005+00:00",
+  "generated_at_utc": "2026-07-23T15:24:57.409060+00:00",
   "readiness_scope": "Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.",
   "errors": [],
   "warnings": [],
@@ -54,8 +54,8 @@
     },
     "project_file": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/projects/zgok-wraps-a-present.wscvn.json",
-      "bytes": 171140,
-      "sha256": "1f3a14bce4c6ca4bf264e3cf3042c513394f8cd628637fb0afadcda7a3cce156"
+      "bytes": 171156,
+      "sha256": "f1a6999c32e90ec6b8e7a26383afea025c04ec52dde9a3525c126059f37f8f86"
     },
     "project_counts": {
       "name": "Z'Gok Wraps a Present",
@@ -275,7 +275,7 @@
       {
         "id": "char_zgok_blink",
         "orig_name": "zgok_blink.png",
-        "embedded_sha256": "5e6a9bcd1927901d724d61d804b8d96611adce308b7c77dcb427cb9ca48cf5de",
+        "embedded_sha256": "2cb7cea23c621236cc31ac7855909b079429d591f0533e739a6aef5874b4d626",
         "size": [
           96,
           128
@@ -286,7 +286,7 @@
         "rgb444_snapped": true,
         "alpha_coverage": 0.6175,
         "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/assets/characters/zgok_blink.png",
-        "local_sha256": "5e6a9bcd1927901d724d61d804b8d96611adce308b7c77dcb427cb9ca48cf5de"
+        "local_sha256": "2cb7cea23c621236cc31ac7855909b079429d591f0533e739a6aef5874b4d626"
       }
     ],
     "sfx": [],
@@ -353,7 +353,7 @@
           "talk": "char_zgok_talk",
           "blink": "char_zgok_blink",
           "talk_face_delta": 1.824,
-          "blink_face_delta": 3.034,
+          "blink_face_delta": 2.613,
           "talk_alpha_delta": 0.0,
           "blink_alpha_delta": 0.0,
           "talk_animation_change": {
@@ -382,7 +382,7 @@
               96,
               128
             ],
-            "changed_pixels": 36,
+            "changed_pixels": 31,
             "changed_bbox": [
               43,
               34,
@@ -391,9 +391,9 @@
             ],
             "changed_bbox_area": 49,
             "changed_region_share": 0.003988,
-            "global_changed_share": 0.00293,
-            "face_changed_pixels": 36,
-            "face_changed_share": 0.017045,
+            "global_changed_share": 0.002523,
+            "face_changed_pixels": 31,
+            "face_changed_share": 0.014678,
             "outside_face_pixels": 10176,
             "outside_face_changed_pixels": 0,
             "outside_face_changed_share": 0.0
@@ -489,8 +489,8 @@
         },
         {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/assets/sources/game_spec.json",
-          "bytes": 21028,
-          "sha256": "246a6ef6a3ed4e80883abf311b4cac6e86e78e9b911f1014ef1b0dfb36bc64ae",
+          "bytes": 21110,
+          "sha256": "f8a7b62e43defeab77bb8d29be69b786799918302cd84f9264663a7f97fba210",
           "categories": []
         },
         {
@@ -504,8 +504,8 @@
     "contact_sheet": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/assets/contact_sheet.png",
       "exists": true,
-      "bytes": 57876,
-      "sha256": "09bae807c441d1513c5f03d1d3bf7c844b0549894a5b0dcd2b24662c3d021788",
+      "bytes": 57905,
+      "sha256": "c9351513d6edf3dcbc776e7adf048da0dcd15b426786ad49fadd1f8cac42c48d",
       "size": [
         478,
         510
@@ -543,7 +543,7 @@
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/reports/review-sheets-report.json",
         "exists": true,
         "bytes": 23810,
-        "sha256": "389b0ea8aec9c3c9f2c15a081b0ee690a50c490408f1c68f9c1f180fcb40ffda",
+        "sha256": "d5a0bf1b613a837d67f78c2a1de6aa311521e83ba094b96bacf49e98c54c8e70",
         "ok": true,
         "review_sheet_schema_version": 2,
         "font": {
@@ -555,8 +555,8 @@
         "project_file": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/projects/zgok-wraps-a-present.wscvn.json",
           "exists": true,
-          "bytes": 171140,
-          "sha256": "1f3a14bce4c6ca4bf264e3cf3042c513394f8cd628637fb0afadcda7a3cce156"
+          "bytes": 171156,
+          "sha256": "f1a6999c32e90ec6b8e7a26383afea025c04ec52dde9a3525c126059f37f8f86"
         },
         "nodes_rendered": 43,
         "preview_node_ids": [

@@ -129,6 +129,8 @@ def main() -> int:
         eye_regions=mechanical_regions,
         sensor_points=((38, 39), (55, 39)),
         socket_points=((33, 39), (50, 39)),
+        shutter_points=((38, 39), (55, 39)),
+        shutter_segments=((36, 40, 43, 40), (53, 40, 60, 40)),
     )
     mechanical_changes = changed_points(mechanical_master, derived_mechanical)
     facts["derived_mechanical_blink_changed_pixels"] = len(mechanical_changes)
@@ -138,6 +140,8 @@ def main() -> int:
         errors.append("Derived mechanical blink escaped the authored sensor masks")
     if alpha_bytes(derived_mechanical) != alpha_bytes(mechanical_master):
         errors.append("Derived mechanical blink changes alpha")
+    if derived_mechanical.getpixel((39, 40)) == mechanical_master.getpixel((33, 39)):
+        errors.append("Derived mechanical blink powers off the eye instead of retaining a shutter slit")
 
     derived_mechanical_talk = derive_mechanical_talk(
         mechanical_master,

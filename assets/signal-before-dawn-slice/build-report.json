@@ -2,7 +2,7 @@
   "schema_version": 5,
   "ok": true,
   "build_mode": "full",
-  "built_at_utc": "2026-07-22T19:23:56.744082+00:00",
+  "built_at_utc": "2026-07-23T14:12:04.806760+00:00",
   "runtime": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
   "project": {
     "path": "/Users/nick/Documents/GitHub/swansong-story-forge/projects/signal-before-dawn-slice.wscvn.json",
@@ -12,7 +12,7 @@
   "rom": {
     "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/signal-before-dawn-slice.wsc",
     "size_bytes": 8388608,
-    "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+    "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
   },
   "toolchain": {
     "wonderful_toolchain": "/opt/wonderful",
@@ -59,13 +59,13 @@
     },
     "src/game_types.h": {
       "path": "src/game_types.h",
-      "bytes": 6635,
-      "sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b"
+      "bytes": 6650,
+      "sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec"
     },
     "src/main.c": {
       "path": "src/main.c",
-      "bytes": 105459,
-      "sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b"
+      "bytes": 105606,
+      "sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a"
     },
     "third_party/README.md": {
       "path": "third_party/README.md",
@@ -79,8 +79,8 @@
     },
     "tools/convert_json.py": {
       "path": "tools/convert_json.py",
-      "bytes": 88024,
-      "sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb"
+      "bytes": 88977,
+      "sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387"
     },
     "tools/convert_nscripter_proof.py": {
       "path": "tools/convert_nscripter_proof.py",
@@ -114,8 +114,8 @@
     },
     "tools/selftest_choice_visuals.py": {
       "path": "tools/selftest_choice_visuals.py",
-      "bytes": 10533,
-      "sha256": "614baf5f3411d37760def3e28520b3c947575ddc48434831acb1077a22df4a88"
+      "bytes": 10669,
+      "sha256": "6709c7976dbef76a82fe9c82afe32c9647b30ee0564f75184e4558749679d684"
     },
     "tools/wsc_image_prep.py": {
       "path": "tools/wsc_image_prep.py",
@@ -131,8 +131,8 @@
   "generated_runtime_files": {
     "src/game_data.c": {
       "path": "src/game_data.c",
-      "bytes": 2449474,
-      "sha256": "12047680fc88722106b7c047593fcf816ea4b4ab9f5449a3b00ac0034b7eacda"
+      "bytes": 2505794,
+      "sha256": "ea5996e9dd1b27d015f095c6a27e4d1dc70d3e579783f18874a3ec49713021d2"
     },
     "src/game_data.h": {
       "path": "src/game_data.h",
@@ -143,13 +143,13 @@
   "build_output_files": {
     "stage1_elf": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/build/signal-before-dawn-slice/signal-before-dawn-slice_stage1.elf",
-      "bytes": 809364,
-      "sha256": "cbb312e5ef299152a8ebbf7a648280abc1cf056c8c818ff98e9f2cb0915e4add"
+      "bytes": 824716,
+      "sha256": "8fc7062c2e90bb4aac9979d1be265fddce59d8e2bb7b9cfd8eb6fa4a2b2a2826"
     },
     "rom_output_elf": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/build/signal-before-dawn-slice/signal-before-dawn-slice.elf",
-      "bytes": 787249,
-      "sha256": "21d38591c4af7860f2568bad28115405f6248ce02701e33b3b1689e00e1d7711"
+      "bytes": 802587,
+      "sha256": "54f6ba670d457895a84640a30a01bc810b2409ec73532601c77dcf4d69dd7e67"
     }
   },
   "generated_header_counts": {
@@ -464,7 +464,7 @@
           "tool_provenance": {
             "scripts/audition_wscvn_sprite_sheet.py": "06f204ed6bb586a2a642c26271481240ac5bd26645c0335dd0a3e2e7f6068cba",
             "scripts/make_signal_before_dawn_slice.py": "c48f872b41a2bbe0310229ffd35ed4786096e7d886595f950605efcf622afc90",
-            "scripts/wscvn_sprite_family.py": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
+            "scripts/wscvn_sprite_family.py": "3ebf274e1f493bd10bc06be29936eda8c43d6e85e0d7cd5d4ddcd980d1bbc1aa"
           }
         },
         "lune_base": {
@@ -483,7 +483,7 @@
           "tool_provenance": {
             "scripts/audition_wscvn_sprite_sheet.py": "06f204ed6bb586a2a642c26271481240ac5bd26645c0335dd0a3e2e7f6068cba",
             "scripts/make_signal_before_dawn_slice.py": "c48f872b41a2bbe0310229ffd35ed4786096e7d886595f950605efcf622afc90",
-            "scripts/wscvn_sprite_family.py": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
+            "scripts/wscvn_sprite_family.py": "3ebf274e1f493bd10bc06be29936eda8c43d6e85e0d7cd5d4ddcd980d1bbc1aa"
           }
         },
         "mira_expression": {
@@ -508,7 +508,7 @@
           "tool_provenance": {
             "scripts/audition_wscvn_sprite_sheet.py": "06f204ed6bb586a2a642c26271481240ac5bd26645c0335dd0a3e2e7f6068cba",
             "scripts/make_signal_before_dawn_slice.py": "c48f872b41a2bbe0310229ffd35ed4786096e7d886595f950605efcf622afc90",
-            "scripts/wscvn_sprite_family.py": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
+            "scripts/wscvn_sprite_family.py": "3ebf274e1f493bd10bc06be29936eda8c43d6e85e0d7cd5d4ddcd980d1bbc1aa"
           }
         },
         "lune_expression": {
@@ -533,7 +533,7 @@
           "tool_provenance": {
             "scripts/audition_wscvn_sprite_sheet.py": "06f204ed6bb586a2a642c26271481240ac5bd26645c0335dd0a3e2e7f6068cba",
             "scripts/make_signal_before_dawn_slice.py": "c48f872b41a2bbe0310229ffd35ed4786096e7d886595f950605efcf622afc90",
-            "scripts/wscvn_sprite_family.py": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
+            "scripts/wscvn_sprite_family.py": "3ebf274e1f493bd10bc06be29936eda8c43d6e85e0d7cd5d4ddcd980d1bbc1aa"
           }
         },
         "mira_action_pose": {
@@ -552,7 +552,7 @@
           "tool_provenance": {
             "scripts/audition_wscvn_sprite_sheet.py": "06f204ed6bb586a2a642c26271481240ac5bd26645c0335dd0a3e2e7f6068cba",
             "scripts/make_signal_before_dawn_slice.py": "c48f872b41a2bbe0310229ffd35ed4786096e7d886595f950605efcf622afc90",
-            "scripts/wscvn_sprite_family.py": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
+            "scripts/wscvn_sprite_family.py": "3ebf274e1f493bd10bc06be29936eda8c43d6e85e0d7cd5d4ddcd980d1bbc1aa"
           }
         },
         "lune_radio_pose": {
@@ -571,7 +571,7 @@
           "tool_provenance": {
             "scripts/audition_wscvn_sprite_sheet.py": "06f204ed6bb586a2a642c26271481240ac5bd26645c0335dd0a3e2e7f6068cba",
             "scripts/make_signal_before_dawn_slice.py": "c48f872b41a2bbe0310229ffd35ed4786096e7d886595f950605efcf622afc90",
-            "scripts/wscvn_sprite_family.py": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
+            "scripts/wscvn_sprite_family.py": "3ebf274e1f493bd10bc06be29936eda8c43d6e85e0d7cd5d4ddcd980d1bbc1aa"
           }
         }
       },
@@ -1037,7 +1037,7 @@
       "asset_provenance": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/asset-provenance.json",
         "bytes": 100112,
-        "sha256": "3fd7f9b359494731c8a1b3fbb485757dba8607abcc279c332e9cc7b0d1668551",
+        "sha256": "2ee2314274b9299291a5f854e569adfb8ed88517a93ea10cb6c2110203f2b0d7",
         "outputs": 38
       },
       "node_count": 46,
@@ -1049,7 +1049,7 @@
   },
   "graphics_contract": {
     "ok": true,
-    "generated_at_utc": "2026-07-22T19:23:35.517728+00:00",
+    "generated_at_utc": "2026-07-23T14:11:46.937665+00:00",
     "errors": [],
     "warnings": [],
     "facts": {
@@ -4616,7 +4616,7 @@
   },
   "text_contract": {
     "ok": true,
-    "generated_at_utc": "2026-07-22T19:23:35.626557+00:00",
+    "generated_at_utc": "2026-07-23T14:11:47.025807+00:00",
     "errors": [],
     "warnings": [],
     "facts": {
@@ -4657,8 +4657,8 @@
       },
       "runtime": {
         "main_c": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/src/main.c",
-        "main_c_bytes": 105459,
-        "main_c_sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b"
+        "main_c_bytes": 105606,
+        "main_c_sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a"
       },
       "wonder_swan_text_surface": {
         "visible_screen_tiles": [
@@ -4922,7 +4922,7 @@
   },
   "visual_contract": {
     "ok": true,
-    "generated_at_utc": "2026-07-22T19:23:36.897377+00:00",
+    "generated_at_utc": "2026-07-23T14:11:48.040667+00:00",
     "errors": [],
     "warnings": [],
     "facts": {
@@ -6673,6 +6673,7 @@
           "char_id": "char_mira_action_neutral",
           "char_pos": "right",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 6,
           "mood": "action",
           "sprite_bg_luma_delta": 64.5,
@@ -6685,6 +6686,7 @@
           "char_id": "char_mira_worried_neutral",
           "char_pos": "right",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 7,
           "mood": "worried",
           "sprite_bg_luma_delta": 74.66,
@@ -6697,6 +6699,7 @@
           "char_id": "char_lune_radio_neutral",
           "char_pos": "left",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 6,
           "mood": "radio",
           "sprite_bg_luma_delta": 52.97,
@@ -6709,6 +6712,7 @@
           "char_id": "char_mira_resolved_neutral",
           "char_pos": "left",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 6,
           "mood": "resolved",
           "sprite_bg_luma_delta": 67.05,
@@ -6721,6 +6725,7 @@
           "char_id": "char_lune_alert_neutral",
           "char_pos": "left",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 7,
           "mood": "alert",
           "sprite_bg_luma_delta": 60.78,
@@ -6733,6 +6738,7 @@
           "char_id": "char_lune_radio_neutral",
           "char_pos": "right",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 7,
           "mood": "radio",
           "sprite_bg_luma_delta": 62.93,
@@ -6745,6 +6751,7 @@
           "char_id": "char_mira_worried_neutral",
           "char_pos": "right",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 7,
           "mood": "worried",
           "sprite_bg_luma_delta": 74.66,
@@ -6757,6 +6764,7 @@
           "char_id": "char_mira_resolved_neutral",
           "char_pos": "left",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 10,
           "mood": "resolved",
           "sprite_bg_luma_delta": 67.05,
@@ -6769,6 +6777,7 @@
           "char_id": "char_lune_resolved_neutral",
           "char_pos": "right",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 10,
           "mood": "resolved",
           "sprite_bg_luma_delta": 62.24,
@@ -6781,6 +6790,7 @@
           "char_id": "char_lune_radio_neutral",
           "char_pos": "left",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 8,
           "mood": "radio",
           "sprite_bg_luma_delta": 51.2,
@@ -6793,6 +6803,7 @@
           "char_id": "char_mira_resolved_neutral",
           "char_pos": "left",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 8,
           "mood": "resolved",
           "sprite_bg_luma_delta": 67.05,
@@ -6805,6 +6816,7 @@
           "char_id": "char_lune_resolved_neutral",
           "char_pos": "right",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 9,
           "mood": "resolved",
           "sprite_bg_luma_delta": 62.24,
@@ -6817,6 +6829,7 @@
           "char_id": "char_lune_radio_neutral",
           "char_pos": "left",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 7,
           "mood": "radio",
           "sprite_bg_luma_delta": 51.2,
@@ -6829,6 +6842,7 @@
           "char_id": "char_mira_resolved_neutral",
           "char_pos": "right",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 11,
           "mood": "resolved",
           "sprite_bg_luma_delta": 168.02,
@@ -6841,6 +6855,7 @@
           "char_id": "char_mira_resolved_neutral",
           "char_pos": "right",
           "wrapped_lines": 2,
+          "page_count": 1,
           "longest_word": 10,
           "mood": "resolved",
           "sprite_bg_luma_delta": 168.02,
@@ -6853,6 +6868,7 @@
           "char_id": "char_mira_resolved_neutral",
           "char_pos": "right",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 9,
           "mood": "resolved",
           "sprite_bg_luma_delta": 168.02,
@@ -6865,6 +6881,7 @@
           "char_id": "char_lune_warm_neutral",
           "char_pos": "right",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 10,
           "mood": "warm",
           "sprite_bg_luma_delta": 59.48,
@@ -6877,6 +6894,7 @@
           "char_id": "char_lune_radio_neutral",
           "char_pos": "right",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 8,
           "mood": "radio",
           "sprite_bg_luma_delta": 158.21,
@@ -6889,6 +6907,7 @@
           "char_id": "char_lune_alert_neutral",
           "char_pos": "left",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 7,
           "mood": "alert",
           "sprite_bg_luma_delta": 55.22,
@@ -6901,6 +6920,7 @@
           "char_id": "char_lune_warm_neutral",
           "char_pos": "left",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 10,
           "mood": "warm",
           "sprite_bg_luma_delta": 60.94,
@@ -6913,6 +6933,7 @@
           "char_id": "char_lune_warm_neutral",
           "char_pos": "left",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 8,
           "mood": "warm",
           "sprite_bg_luma_delta": 55.19,
@@ -6925,6 +6946,7 @@
           "char_id": "char_mira_resolved_neutral",
           "char_pos": "right",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 8,
           "mood": "resolved",
           "sprite_bg_luma_delta": 70.65,
@@ -6937,6 +6959,7 @@
           "char_id": "char_lune_resolved_neutral",
           "char_pos": "left",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 6,
           "mood": "resolved",
           "sprite_bg_luma_delta": 55.47,
@@ -6949,6 +6972,7 @@
           "char_id": "char_lune_radio_neutral",
           "char_pos": "left",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 8,
           "mood": "radio",
           "sprite_bg_luma_delta": 52.97,
@@ -6961,6 +6985,7 @@
           "char_id": "char_mira_action_neutral",
           "char_pos": "right",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 9,
           "mood": "action",
           "sprite_bg_luma_delta": 112.66,
@@ -6973,6 +6998,7 @@
           "char_id": "char_mira_smile_neutral",
           "char_pos": "right",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 10,
           "mood": "smile",
           "sprite_bg_luma_delta": 70.19,
@@ -6985,6 +7011,7 @@
           "char_id": "char_mira_smile_neutral",
           "char_pos": "right",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 9,
           "mood": "smile",
           "sprite_bg_luma_delta": 70.19,
@@ -6997,6 +7024,7 @@
           "char_id": "char_mira_smile_neutral",
           "char_pos": "right",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 6,
           "mood": "smile",
           "sprite_bg_luma_delta": 70.19,
@@ -7009,6 +7037,7 @@
           "char_id": "char_lune_warm_neutral",
           "char_pos": "left",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 9,
           "mood": "warm",
           "sprite_bg_luma_delta": 74.48,
@@ -7021,6 +7050,7 @@
           "char_id": "char_lune_resolved_neutral",
           "char_pos": "left",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 7,
           "mood": "resolved",
           "sprite_bg_luma_delta": 55.47,
@@ -7033,6 +7063,7 @@
           "char_id": "char_lune_resolved_neutral",
           "char_pos": "left",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 8,
           "mood": "resolved",
           "sprite_bg_luma_delta": 55.47,
@@ -7045,6 +7076,7 @@
           "char_id": "char_lune_warm_neutral",
           "char_pos": "right",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 7,
           "mood": "warm",
           "sprite_bg_luma_delta": 59.48,
@@ -7057,6 +7089,7 @@
           "char_id": "char_lune_warm_neutral",
           "char_pos": "right",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 7,
           "mood": "warm",
           "sprite_bg_luma_delta": 111.01,
@@ -7069,6 +7102,7 @@
           "char_id": "char_mira_smile_neutral",
           "char_pos": "right",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 7,
           "mood": "smile",
           "sprite_bg_luma_delta": 121.77,
@@ -7081,6 +7115,7 @@
           "char_id": "char_mira_smile_neutral",
           "char_pos": "left",
           "wrapped_lines": 3,
+          "page_count": 1,
           "longest_word": 6,
           "mood": "smile",
           "sprite_bg_luma_delta": 88.07,
@@ -7117,7 +7152,7 @@
   },
   "visual_review": {
     "ok": true,
-    "generated_at_utc": "2026-07-22T19:23:38.171514+00:00",
+    "generated_at_utc": "2026-07-23T14:11:49.062052+00:00",
     "errors": [],
     "warnings": [],
     "facts": {
@@ -9480,7 +9515,7 @@
     "schema_version": 1,
     "ok": true,
     "ready_for_small_light_novel": true,
-    "generated_at_utc": "2026-07-22T19:23:44.013260+00:00",
+    "generated_at_utc": "2026-07-23T14:11:53.741433+00:00",
     "errors": [],
     "warnings": [],
     "facts": {
@@ -10057,7 +10092,7 @@
         "qa": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/qa-report.json",
           "ok": true,
-          "stable_sha256": "f18bbed9b2bdda952487868cc1c1737713b76977599e7ea1971e41d9c6cd1bb9"
+          "stable_sha256": "c62683d8a3014da2359d36eecbbdc6747abb21f1008c6a24bf2c74dd2fe71eb5"
         },
         "graphics_contract": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/graphics-contract-report.json",
@@ -10067,12 +10102,12 @@
         "text_contract": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/text-contract-report.json",
           "ok": true,
-          "stable_sha256": "a17eed47f4f9d33b195500b35374f8e9b5f9b8d344f58458738b77488fd084b5"
+          "stable_sha256": "4c4090662dbd547a88d307efb096bdcf8456276bb6eb7bcae2c6bc067bd84251"
         },
         "visual_contract": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/visual-contract-report.json",
           "ok": true,
-          "stable_sha256": "773117ff900176e8e012bfe53f50c1c98f56decef9f16615e4d3d97ba6e94c18"
+          "stable_sha256": "95f0107f13df7a6a6ac210c6c7d6faa4371bf9dee911475127a227f9a07dbde9"
         },
         "visual_review": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/assets/signal-before-dawn-slice/visual-review-report.json",
@@ -10099,9 +10134,9 @@
       "mednafen_version": "1.32.1",
       "module": "wswan(WonderSwan)",
       "rom_size_reported": "8192KiB",
-      "rom_md5": "0x8323a5218405025028d37e42abdcebf0",
-      "recorded_checksum": "0x63bf",
-      "real_checksum": "0x63bf"
+      "rom_md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb",
+      "recorded_checksum": "0x052b",
+      "real_checksum": "0x052b"
     },
     "verification": {
       "boot": {
@@ -10132,6 +10167,6 @@
     "result_scope": "boot-and-checksum",
     "exit_mode": "metadata-timeout-terminated",
     "rom": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/signal-before-dawn-slice.wsc",
-    "output_excerpt": "Starting Mednafen 1.32.1\n  Using module: wswan(WonderSwan)\n   ROM:       8192KiB\n   ROM MD5:   0x8323a5218405025028d37e42abdcebf0\n   Recorded Checksum:  0x63bf\n   Real Checksum:      0x63bf"
+    "output_excerpt": "Starting Mednafen 1.32.1\n  Using module: wswan(WonderSwan)\n   ROM:       8192KiB\n   ROM MD5:   0xf5e9fbafa45aa8e4d0b421256f9da6fb\n   Recorded Checksum:  0x052b\n   Real Checksum:      0x052b"
   }
 }

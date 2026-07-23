@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-22T16:54:31.131496+00:00",
+  "generated_at_utc": "2026-07-23T14:24:47.940554+00:00",
   "errors": [],
   "facts": {
     "slug": "backlight-bazaar",
@@ -86,51 +86,51 @@
       "quarantined": [
         {
           "path": "src/game_data.h",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260722T165425384716Z/src/game_data.h",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260723T142442154529Z/src/game_data.h",
           "kind": "file"
         },
         {
           "path": "src/game_data.c",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260722T165425384716Z/src/game_data.c",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260723T142442154529Z/src/game_data.c",
           "kind": "file"
         },
         {
           "path": "build/backlight-bazaar/src/main.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260722T165425384716Z/build/backlight-bazaar/src/main.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260723T142442154529Z/build/backlight-bazaar/src/main.o",
           "kind": "file"
         },
         {
           "path": "build/backlight-bazaar/src/main.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260722T165425384716Z/build/backlight-bazaar/src/main.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260723T142442154529Z/build/backlight-bazaar/src/main.d",
           "kind": "file"
         },
         {
           "path": "build/backlight-bazaar/src/game_data.o",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260722T165425384716Z/build/backlight-bazaar/src/game_data.o",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260723T142442154529Z/build/backlight-bazaar/src/game_data.o",
           "kind": "file"
         },
         {
           "path": "build/backlight-bazaar/src/game_data.d",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260722T165425384716Z/build/backlight-bazaar/src/game_data.d",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260723T142442154529Z/build/backlight-bazaar/src/game_data.d",
           "kind": "file"
         },
         {
           "path": "build/backlight-bazaar/backlight-bazaar_stage1.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260722T165425384716Z/build/backlight-bazaar/backlight-bazaar_stage1.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260723T142442154529Z/build/backlight-bazaar/backlight-bazaar_stage1.elf",
           "kind": "file"
         },
         {
           "path": "build/backlight-bazaar/backlight-bazaar.elf",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260722T165425384716Z/build/backlight-bazaar/backlight-bazaar.elf",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260723T142442154529Z/build/backlight-bazaar/backlight-bazaar.elf",
           "kind": "file"
         },
         {
           "path": "backlight-bazaar.wsc",
-          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260722T165425384716Z/backlight-bazaar.wsc",
+          "quarantine_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260723T142442154529Z/backlight-bazaar.wsc",
           "kind": "file"
         }
       ],
-      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260722T165425384716Z"
+      "quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/runtime-stale/20260723T142442154529Z"
     },
     "runtime_source": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
     "asset_builder": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/build_backlight_bazaar.py",
@@ -138,27 +138,27 @@
     "rom": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc",
       "bytes": 8388608,
-      "sha256": "bcf867e7caa82a1e00cc47bda8ff70af0c38a2b27be32880a3b1e5e40c1d6fbd"
+      "sha256": "4989b1f6f04661182e83ea302298a9a9e75da6df66fd1a4d9d407ff8679e826c"
     },
     "smoke_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/emulator-smoke-report.json",
       "bytes": 1188,
-      "sha256": "a765bc2b74d87a7adec2aeb1e8a66894e65480f8f737c51b88ff2b83a60a12d7"
+      "sha256": "8225b48b99e2455959fb771c5b22ee310b1e95611ca39342796b64d5933a725d"
     },
     "readiness_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/game-readiness-report.json",
       "bytes": 22540,
-      "sha256": "63bffb6a00707e14eca65c0ac5a3fbeaa11fd3c866eb58ec6aec0ad7a66efe3f"
+      "sha256": "bb5aa2392999159dde6081b7b129bd192c7a4c87d5c79ef9b7ca0a3192574468"
     },
     "graphics_contract_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/graphics-contract-report.json",
       "bytes": 45189,
-      "sha256": "72b11288a9247a14754952535789cffb0a7003f5ee19e7f48a3d3da97094eecb"
+      "sha256": "2397228c4018670064fdcc3e511cd11ddf912ad2039ebdfaa178ba7ec4995233"
     },
     "audit_report": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/game-audit-report.json",
       "bytes": 3005,
-      "sha256": "d8b61ee2706a2b3b4b6e02fc4cfac6e284af0ffa6c7d70a6f152ec16ea4b026a"
+      "sha256": "747053b6ebabc6d00d6ee78b996f8b9e27d8ad8ba595382ae03828c8a27f12b3"
     },
     "commands": [
       {
@@ -234,7 +234,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/convert_json.py \"/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/projects/backlight-bazaar.wscvn.json\" src/\n/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/tools/convert_json.py:938: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  indexed = list(q.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/tools/convert_json.py:516: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/tools/convert_json.py:579: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/tools/convert_json.py:605: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/tools/convert_json.py:626: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Backlight Bazaar\" \u2014 44 nodes, 6 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root."
+        "output_tail": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/convert_json.py \"/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/projects/backlight-bazaar.wscvn.json\" src/\n/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/tools/convert_json.py:939: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  indexed = list(q.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/tools/convert_json.py:517: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/tools/convert_json.py:580: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(frame.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/tools/convert_json.py:606: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgba.getdata())\n/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/tools/convert_json.py:627: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.\n  pix = list(rgb.getdata())\n[+] Loaded \"Backlight Bazaar\" \u2014 44 nodes, 6 flags, 1 tracks, 3 backgrounds, 6 characters\n[+] Wrote src//game_data.h and src//game_data.c\n[+] Ready: run \"make\" from the project root."
       },
       {
         "name": "clean",
@@ -255,7 +255,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local",
         "returncode": 0,
-        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/backlight-bazaar/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/backlight-bazaar/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/backlight-bazaar/backlight-bazaar_stage1.elf build/backlight-bazaar/src/main.o build/backlight-bazaar/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o backlight-bazaar.wsc --output-elf build/backlight-bazaar/backlight-bazaar.elf build/backlight-bazaar/backlight-bazaar_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 22 11:54 backlight-bazaar.wsc"
+        "output_tail": "/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/backlight-bazaar/src/main.o src/main.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -std=gnu11 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-type-limits -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -march=v30mz -mtune=v30mz -mregparmcall -ffreestanding -mcmodel=medium -msegelf -mcs-jump-tables -Isrc -isystem /opt/wonderful/target/wswan/medium/include -ffunction-sections -fdata-sections -fno-common -Os -MMD -MP  -c -o build/backlight-bazaar/src/game_data.o src/game_data.c\n/opt/wonderful/toolchain/gcc-ia16-elf/bin/ia16-elf-gcc -r -o build/backlight-bazaar/backlight-bazaar_stage1.elf build/backlight-bazaar/src/main.o build/backlight-bazaar/src/game_data.o /opt/wonderful/target/wswan/medium/lib/crt0.o -T/opt/wonderful/target/wswan/medium/link.ld -L/opt/wonderful/target/wswan/medium/lib -D__WONDERFUL__ -D__WONDERFUL_WSWAN__ -u __wse_tiles_2bpp -u __wse_color_palette -L/opt/wonderful/toolchain/gcc-ia16-elf/lib/v30mz-segelf/medium -lwse -lwsx -lws -lgcc\n/opt/wonderful/bin/wf-wswantool build rom -c wfconfig.toml -o backlight-bazaar.wsc --output-elf build/backlight-bazaar/backlight-bazaar.elf build/backlight-bazaar/backlight-bazaar_stage1.elf\n=== BUILD COMPLETE ===\n-rw-r--r--@ 1 nick  staff   8.0M Jul 23 09:24 backlight-bazaar.wsc"
       },
       {
         "name": "smoke",
@@ -268,7 +268,7 @@
         ],
         "cwd": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar",
         "returncode": 0,
-        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0xd075\nVisual verification not performed; no emulator screenshot proof was bound"
+        "output_tail": "Emulator smoke report: /Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/reports/emulator-smoke-report.json\nBoot/checksum smoke passed (no pixels observed): wswan(WonderSwan) 8192KiB checksum 0x5adc\nVisual verification not performed; no emulator screenshot proof was bound"
       },
       {
         "name": "audit",

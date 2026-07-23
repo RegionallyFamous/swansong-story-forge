@@ -1022,13 +1022,20 @@ def check_sprite_families(project: dict[str, Any], errors: list[str], thresholds
         facts["animated_nodes_checked"] += 1
         node_id = str(node.get("id") or "<missing-node>")
         neutral_id = str(node.get("charId") or "")
-        talk_id = str(node.get("char2Id") or "")
-        blink_id = str(node.get("char3Id") or "")
-        if not talk_id or not blink_id:
-            errors.append(f"{node_id} animated sprite is missing talk or blink frame IDs")
-            continue
+        if char_anim == "blink":
+            talk_id = ""
+            blink_id = str(node.get("char2Id") or "")
+            if not blink_id or node.get("char3Id"):
+                errors.append(f"{node_id} blink-only sprite needs char2Id=blink and an empty char3Id")
+                continue
+        else:
+            talk_id = str(node.get("char2Id") or "")
+            blink_id = str(node.get("char3Id") or "")
+            if not talk_id or not blink_id:
+                errors.append(f"{node_id} talk-blink sprite is missing talk or blink frame IDs")
+                continue
         neutral_stem = sprite_stem(neutral_id, "_neutral")
-        talk_stem = sprite_stem(talk_id, "_talk")
+        talk_stem = sprite_stem(talk_id, "_talk") if talk_id else neutral_stem
         blink_stem = sprite_stem(blink_id, "_blink")
         if neutral_stem is None:
             errors.append(f"{node_id} base sprite {neutral_id!r} must end with '_neutral'")
@@ -1041,16 +1048,17 @@ def check_sprite_families(project: dict[str, Any], errors: list[str], thresholds
         if not (neutral_stem == talk_stem == blink_stem):
             errors.append(f"{node_id} sprite frames do not share one neutral/talk/blink family")
             continue
-        for asset_id in (neutral_id, talk_id, blink_id):
+        family_asset_ids = (neutral_id, blink_id) if not talk_id else (neutral_id, talk_id, blink_id)
+        for asset_id in family_asset_ids:
             if asset_id not in assets:
                 errors.append(f"{node_id} references missing character asset {asset_id!r}")
-        if all(asset_id in assets for asset_id in (neutral_id, talk_id, blink_id)):
+        if all(asset_id in assets for asset_id in family_asset_ids):
             family_ids.add((neutral_id, talk_id, blink_id))
 
     for neutral_id, talk_id, blink_id in sorted(family_ids):
         family_errors: list[str] = []
         neutral = decode_asset_image(assets[neutral_id], family_errors)
-        talk = decode_asset_image(assets[talk_id], family_errors)
+        talk = decode_asset_image(assets[talk_id], family_errors) if talk_id else neutral
         blink = decode_asset_image(assets[blink_id], family_errors)
         errors.extend(family_errors)
         if neutral is None or talk is None or blink is None:
@@ -1064,7 +1072,7 @@ def check_sprite_families(project: dict[str, Any], errors: list[str], thresholds
         blink_outside_eye_band = changed_pixels_outside_box(neutral, blink, eye_band)
         fact = {
             "neutral": neutral_id,
-            "talk": talk_id,
+            "talk": talk_id or None,
             "blink": blink_id,
             "talk_face_delta": round(talk_face_delta, 3),
             "blink_face_delta": round(blink_face_delta, 3),
@@ -1075,7 +1083,7 @@ def check_sprite_families(project: dict[str, Any], errors: list[str], thresholds
             "blink_outside_eye_band_changed_pixels": blink_outside_eye_band,
         }
         facts["families"].append(fact)
-        if talk_face_delta < thresholds["min_talk_face_delta"]:
+        if talk_id and talk_face_delta < thresholds["min_talk_face_delta"]:
             errors.append(
                 f"{talk_id} face luma delta {talk_face_delta:.2f} is below the technical talk-frame minimum "
                 f"{thresholds['min_talk_face_delta']:.2f}"
@@ -1090,7 +1098,7 @@ def check_sprite_families(project: dict[str, Any], errors: list[str], thresholds
                 f"{blink_id} changes {blink_change['changed_pixels']} pixels, min "
                 f"{thresholds['min_blink_changed_pixels']} for a visible blink"
             )
-        if talk_alpha_delta > thresholds["max_family_alpha_delta"]:
+        if talk_id and talk_alpha_delta > thresholds["max_family_alpha_delta"]:
             errors.append(
                 f"{talk_id} alpha delta {talk_alpha_delta:.3f} is too large for the same sprite family"
             )
@@ -1098,7 +1106,8 @@ def check_sprite_families(project: dict[str, Any], errors: list[str], thresholds
             errors.append(
                 f"{blink_id} alpha delta {blink_alpha_delta:.3f} is too large for the same sprite family"
             )
-        check_animation_change_limits(talk_id, talk_change, errors, thresholds)
+        if talk_id:
+            check_animation_change_limits(talk_id, talk_change, errors, thresholds)
         check_animation_change_limits(blink_id, blink_change, errors, thresholds)
         blink_bbox = blink_change.get("changed_bbox")
         blink_bbox_height = int(blink_bbox[3] - blink_bbox[1]) if blink_bbox else 0
@@ -1166,7 +1175,10 @@ def source_categories(path: Path) -> list[str]:
     categories: set[str] = set()
     if any(token in name for token in ("background", "bg", "scene", "scenery", "environment", "location", "room")):
         categories.add("background")
-    if any(token in name for token in ("character", "char", "sprite", "portrait", "expression", "cast", "hero")):
+    if any(
+        token in name
+        for token in ("character", "char", "sprite", "portrait", "expression", "cast", "hero", "docent")
+    ):
         categories.add("character")
     return sorted(categories)
 

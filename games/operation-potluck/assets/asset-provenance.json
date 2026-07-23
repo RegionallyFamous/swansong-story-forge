@@ -1,7 +1,7 @@
 {
   "ok": true,
   "schema_version": 1,
-  "generated_at_utc": "2026-07-17T01:55:00+00:00",
+  "generated_at_utc": "2026-07-23T13:09:19+00:00",
   "art_policy": "Pictorial masters are built-in ImageGen outputs; runtime frames are deterministic local derivatives.",
   "outputs": {
     "backgrounds/checklist.png": {
@@ -98,7 +98,7 @@
       "tool": "image_gen.imagegen + deterministic local conversion",
       "source": "/Users/nick/Documents/GitHub/swansong-story-forge/games/operation-potluck/assets/sources/character_rx78_checklist_master_cutout_imagegen_v2.png",
       "source_sha256": "3d8a8a28de6f7bc4707d76ff546c44d93eb9b5bfa18459714297c8254196c333",
-      "output_sha256": "609162e88a8f268582191c911b1d89ce7faf8396950f0234d068ff3c4922da50",
+      "output_sha256": "90c88b61ebb8c9bb886aa4b989903cbac7738631945deda13093b1b127d426f7",
       "output_metrics": {
         "kind": "character",
         "size": [
@@ -118,7 +118,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.7595,
         "darkest_visible_luma": 0.0,
-        "visible_luma_stddev": 83.66,
+        "visible_luma_stddev": 83.52,
         "face_detail": {
           "box": [
             28,
@@ -127,7 +127,7 @@
             72
           ],
           "visible_colors": 14,
-          "luma_stddev": 83.12
+          "luma_stddev": 82.89
         },
         "green_fringe_pixels": 0,
         "alpha_components": {

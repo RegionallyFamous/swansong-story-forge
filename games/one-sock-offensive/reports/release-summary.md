@@ -2,12 +2,12 @@
 
 - Slug: `one-sock-offensive`
 - ROM: `one-sock-offensive.wsc`
-- ROM SHA-256: `b4ba4f46d7566392fa86680d2310f620e5969aef45ed14d56dd2534c29f8b777`
+- ROM SHA-256: `c21dfbbdec5ccdbfd6b2ab31149f102fca2aac076b852974ab87afb7436ffb95`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0xb563` / `0xb563`
+- Recorded/real checksum: `0x2f81` / `0x2f81`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (4 routes; app 0.7.2 build 15)
+- SwanSong compiled-route playthrough: pass (4 routes; app 0.8.1 build 17)
 
 ## Content
 
@@ -29,7 +29,7 @@
 ## Visual Evidence
 
 - Contact sheet: `contact_sheet.png` (478x510)
-- Contact sheet SHA-256: `68452922fa7a83d28ac9e3bcfbbb5ccd7ee8c1f41515be2b5986c2ff9448ba7d`
+- Contact sheet SHA-256: `98af173976909fe8c7b9c8a7715384302384a27a873c4cb625979ba9368260b2`
 - Scene preview sheet: `scene_preview_sheet.png` (712x2560)
 - Scene preview sheet SHA-256: `2dbe777b516caa6b6b0253a1c9fd56efd5c08c6ae6bc9939c0b0ced0c1a364dd`
 - Storyboard sheet: `storyboard_sheet.png` (488x1064)

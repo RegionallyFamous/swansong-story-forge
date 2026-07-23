@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260722T180403Z-7f01943ced46.zip",
-      "bytes": 3306420,
-      "sha256": "c1bd8f6a8e0be3d7d6ca842fcfdb18cca570a8582ef090314f7eb232349eddc7"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/releases/20260723T145628Z-d983f31324d4.zip",
+      "bytes": 3305561,
+      "sha256": "834015cf575265d1f519e3a0baa5d2e5fe13a75cb57198ae9609d11cf977817c"
     },
     "entries": 87,
     "members": 87,
@@ -37,7 +37,7 @@
         "member": "reports/mono-cart-morning-qa-report.json",
         "exists": true,
         "bytes": 2824,
-        "sha256": "4c7d336ff744a463bab1e35956a950f86b82fc962e3020ae4d24091a3311d859"
+        "sha256": "e5240d951e8741130a1766c51a5970c46ff7431a7cfa7612f1712108e45e7a63"
       }
     },
     "runtime_inputs": {
@@ -47,18 +47,18 @@
         {
           "member": "runtime/src/main.c",
           "exists": true,
-          "bytes": 105459,
-          "sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b",
-          "manifest_bytes": 105459,
-          "manifest_sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b"
+          "bytes": 105606,
+          "sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a",
+          "manifest_bytes": 105606,
+          "manifest_sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a"
         },
         {
           "member": "runtime/src/game_types.h",
           "exists": true,
-          "bytes": 6635,
-          "sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b",
-          "manifest_bytes": 6635,
-          "manifest_sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b"
+          "bytes": 6650,
+          "sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec",
+          "manifest_bytes": 6650,
+          "manifest_sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec"
         },
         {
           "member": "runtime/src/font.h",
@@ -71,10 +71,10 @@
         {
           "member": "runtime/tools/convert_json.py",
           "exists": true,
-          "bytes": 88024,
-          "sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb",
-          "manifest_bytes": 88024,
-          "manifest_sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb"
+          "bytes": 88977,
+          "sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387",
+          "manifest_bytes": 88977,
+          "manifest_sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387"
         },
         {
           "member": "runtime/Makefile",
@@ -142,8 +142,8 @@
       "schema": "wscvn-swansong-playthrough-v2",
       "app": {
         "path": "/Applications/SwanSong.app",
-        "version": "0.7.2",
-        "build": "15",
+        "version": "0.8.1",
+        "build": "17",
         "bundle_identifier": "com.regionallyfamous.swansong"
       },
       "route_count": 27,
@@ -2591,9 +2591,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "bbb08782a9bb2f2d4f83f89d0869e2d180fd2dbc3d234ebf5bb47a6e4447cf8c",
+        "expected_sha256": "b34b32b8ede999ab02003b3ad78f6440cffeb6d3d538138a123c45a25dfa641a",
         "exists": true,
-        "sha256": "bbb08782a9bb2f2d4f83f89d0869e2d180fd2dbc3d234ebf5bb47a6e4447cf8c"
+        "sha256": "b34b32b8ede999ab02003b3ad78f6440cffeb6d3d538138a123c45a25dfa641a"
       },
       "packaged_source_count": 2,
       "backgrounds": {
@@ -2679,8 +2679,8 @@
     "rom": {
       "member": "rom/mono-cart-morning.wsc",
       "bytes": 8388608,
-      "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-      "md5": "0x75807d311710392142a649ff011a30b9"
+      "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+      "md5": "0xb4355214144af0239a73014db7263fb5"
     },
     "review_sheets_report": {
       "present": true,
@@ -2800,7 +2800,7 @@
       "member": "rom/mono-cart-morning.wsc",
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
       "bytes": 8388608,
-      "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471"
+      "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f"
     },
     "manifest_artifacts": {
       "project": {
@@ -2814,9 +2814,9 @@
         "present": true,
         "member": "rom/mono-cart-morning.wsc",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mono-cart-morning/runtime-local/mono-cart-morning.wsc",
-        "sha256": "7f01943ced463552fdc2b6e71b2478bae69bcc6aedf25c995ebe03c0cd595471",
-        "md5": "0x75807d311710392142a649ff011a30b9",
-        "checksum": "0x0117"
+        "sha256": "d983f31324d4fedab36673a209c2694eb3e20a872129a716808599187f6e4e9f",
+        "md5": "0xb4355214144af0239a73014db7263fb5",
+        "checksum": "0x9cf6"
       }
     },
     "release_summary": {

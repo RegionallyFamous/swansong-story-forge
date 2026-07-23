@@ -755,7 +755,7 @@ talk delta: >=18 changed pixels globally and in the face band
 mechanical talk source: derive from locked neutral with authored sensor masks + sensor/pulse points; never draw a broad face/visor bar
 blink delta: >=8 useful changed pixels globally and in the eye/sensor band
 blink: <=240 changed pixels, <=18 px change height, 0 changes outside eye/sensor band
-blink source: derive from locked neutral; people use compact eyelids + explicit skin points, robots use authored sensor masks + sensor/socket points
+blink source: derive from locked neutral; people use compact eyelids + explicit skin points, robots use authored sensor masks + sensor/socket/shutter-color points and explicit 3-8 pixel shutter segments (a vanished sensor is power-off, not blink)
 audition: inspect the exact runtime PNG strip with --runtime-ready and hash-lock every covered output
 scene fade: 15 RGB444 levels, display-off scene swap, explicit SCR1|SCR2 restore, >=2 black frames, no bright swap spike or black-screen fade-in
 finished route pacing: >=25 scene beats and about 1,800-3,000 words per ending route

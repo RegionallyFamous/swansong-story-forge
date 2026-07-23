@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-22T17:07:01.904617+00:00",
+  "generated_at_utc": "2026-07-23T14:37:32.533661+00:00",
   "readiness_scope": "Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.",
   "errors": [],
   "warnings": [],
@@ -54,8 +54,8 @@
     },
     "project_file": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/projects/gouf-strings-attached.wscvn.json",
-      "bytes": 187412,
-      "sha256": "b2199c64a6bc4c632b144fbf3961644c6b0820b42153d4a094dfe29339e2faca"
+      "bytes": 187420,
+      "sha256": "83dc2a9e0978f6c9cbf34bb1eb427f309245334e97095c56987d83379f3cbf93"
     },
     "project_counts": {
       "name": "Gouf: Strings Attached",
@@ -278,7 +278,7 @@
       {
         "id": "char_gouf_blink",
         "orig_name": "gouf_blink.png",
-        "embedded_sha256": "18231fc4d65a79dd9a1cc44a4b4ff3c0f3f66a994e19be1b5393c47eea9e4854",
+        "embedded_sha256": "2c8d4a0bb0e4662e2ae14acb13e00ab9e071c5858df438a8873e964407b8f370",
         "size": [
           96,
           128
@@ -289,7 +289,7 @@
         "rgb444_snapped": true,
         "alpha_coverage": 0.4929,
         "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/assets/characters/gouf_blink.png",
-        "local_sha256": "18231fc4d65a79dd9a1cc44a4b4ff3c0f3f66a994e19be1b5393c47eea9e4854"
+        "local_sha256": "2c8d4a0bb0e4662e2ae14acb13e00ab9e071c5858df438a8873e964407b8f370"
       }
     ],
     "sfx": [],
@@ -356,7 +356,7 @@
           "talk": "char_gouf_talk",
           "blink": "char_gouf_blink",
           "talk_face_delta": 1.757,
-          "blink_face_delta": 0.89,
+          "blink_face_delta": 0.811,
           "talk_alpha_delta": 0.0,
           "blink_alpha_delta": 0.0,
           "talk_animation_change": {
@@ -492,8 +492,8 @@
         },
         {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/assets/sources/game_spec.json",
-          "bytes": 21635,
-          "sha256": "801440bb25c41763e3ef5f028568af62a3140ffa404b28bd7093a6e75ed70608",
+          "bytes": 21717,
+          "sha256": "20a4c447b33f81a9f9c832778bd8ea970462aec9dc8e9e44a7f3763221c2f890",
           "categories": []
         },
         {
@@ -507,8 +507,8 @@
     "contact_sheet": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/assets/contact_sheet.png",
       "exists": true,
-      "bytes": 75622,
-      "sha256": "4412e43294b9561ecfe57235e848bff67dc129767505f6dd2ab236067a1fa1e3",
+      "bytes": 75637,
+      "sha256": "ae7cc1c6fa5bf57c7abbd2077381696b0bb58c7728a7f10e0cf49e07519531fd",
       "size": [
         478,
         510
@@ -546,7 +546,7 @@
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/reports/review-sheets-report.json",
         "exists": true,
         "bytes": 20181,
-        "sha256": "f5fe9f9e1ede5e669d4eecbfb2d65d7395d96c1c9d67edf96569a77c22896f1f",
+        "sha256": "ac3ba4505e567724babc7f67cb897b13ebb13ef87242ce36f999b9369f255dc6",
         "ok": true,
         "review_sheet_schema_version": 2,
         "font": {
@@ -558,8 +558,8 @@
         "project_file": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gouf-strings-attached/projects/gouf-strings-attached.wscvn.json",
           "exists": true,
-          "bytes": 187412,
-          "sha256": "b2199c64a6bc4c632b144fbf3961644c6b0820b42153d4a094dfe29339e2faca"
+          "bytes": 187420,
+          "sha256": "83dc2a9e0978f6c9cbf34bb1eb427f309245334e97095c56987d83379f3cbf93"
         },
         "nodes_rendered": 36,
         "preview_node_ids": [

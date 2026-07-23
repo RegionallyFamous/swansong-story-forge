@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-22T17:45:58.449664+00:00",
+  "generated_at_utc": "2026-07-23T15:21:59.320407+00:00",
   "readiness_scope": "Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.",
   "errors": [],
   "warnings": [],
@@ -54,8 +54,8 @@
     },
     "project_file": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/projects/three-coats-of-white.wscvn.json",
-      "bytes": 163278,
-      "sha256": "a3b659a62343d6fa79b74cd4f0fede6faa749b11635b784d53ca303e463ffef9"
+      "bytes": 163302,
+      "sha256": "f48f51cfb115d271167aa23629b4a801ccd16c638c4ac4a59e8b4ea4dcc550d5"
     },
     "project_counts": {
       "name": "Three Coats of White",
@@ -276,7 +276,7 @@
       {
         "id": "char_mkii_blink",
         "orig_name": "mkii_blink.png",
-        "embedded_sha256": "d2e501748d144833e3b14991c9c2bdba4bf11dccbc9e111babddf7b8ecfea857",
+        "embedded_sha256": "fec781460e847af89e27266f8f871b1bc793a02ae3a79ec01ed93e9a10d5ea62",
         "size": [
           96,
           128
@@ -287,7 +287,7 @@
         "rgb444_snapped": true,
         "alpha_coverage": 0.4823,
         "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/assets/characters/mkii_blink.png",
-        "local_sha256": "d2e501748d144833e3b14991c9c2bdba4bf11dccbc9e111babddf7b8ecfea857"
+        "local_sha256": "fec781460e847af89e27266f8f871b1bc793a02ae3a79ec01ed93e9a10d5ea62"
       }
     ],
     "sfx": [],
@@ -354,7 +354,7 @@
           "talk": "char_mkii_talk",
           "blink": "char_mkii_blink",
           "talk_face_delta": 2.003,
-          "blink_face_delta": 1.277,
+          "blink_face_delta": 0.993,
           "talk_alpha_delta": 0.0,
           "blink_alpha_delta": 0.0,
           "talk_animation_change": {
@@ -383,7 +383,7 @@
               96,
               128
             ],
-            "changed_pixels": 42,
+            "changed_pixels": 34,
             "changed_bbox": [
               41,
               45,
@@ -392,9 +392,9 @@
             ],
             "changed_bbox_area": 120,
             "changed_region_share": 0.009766,
-            "global_changed_share": 0.003418,
-            "face_changed_pixels": 42,
-            "face_changed_share": 0.019886,
+            "global_changed_share": 0.002767,
+            "face_changed_pixels": 34,
+            "face_changed_share": 0.016098,
             "outside_face_pixels": 10176,
             "outside_face_changed_pixels": 0,
             "outside_face_changed_share": 0.0
@@ -490,8 +490,8 @@
         },
         {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/assets/sources/game_spec.json",
-          "bytes": 20743,
-          "sha256": "785be7dbad56ae722a243b286b693dd0ac083c07712d34dc09a275bc42a32ed6",
+          "bytes": 20853,
+          "sha256": "f984f7a6295f79b780dbcc0cdc31db4769bb0a2b90a9b437af6138bd55fe08fc",
           "categories": []
         },
         {
@@ -505,8 +505,8 @@
     "contact_sheet": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/assets/contact_sheet.png",
       "exists": true,
-      "bytes": 51165,
-      "sha256": "dcef217a3c52a0f2abde7543f85ecded09331b675c8847510306cd65dc80c381",
+      "bytes": 51191,
+      "sha256": "19da16ee08b5375ccbd81dca1536a933b6465c1714fc25311a06c90dc795515f",
       "size": [
         478,
         510
@@ -544,7 +544,7 @@
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/reports/review-sheets-report.json",
         "exists": true,
         "bytes": 23780,
-        "sha256": "f26d14fa48acea1cf263ee0f1991ea57046539f20a197f7ecdb876f6666cabb7",
+        "sha256": "eef0414b9f93de418308d4b18df97bad0ef8b287969630a2e31246c74dfcdb54",
         "ok": true,
         "review_sheet_schema_version": 2,
         "font": {
@@ -556,8 +556,8 @@
         "project_file": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/three-coats-of-white/projects/three-coats-of-white.wscvn.json",
           "exists": true,
-          "bytes": 163278,
-          "sha256": "a3b659a62343d6fa79b74cd4f0fede6faa749b11635b784d53ca303e463ffef9"
+          "bytes": 163302,
+          "sha256": "f48f51cfb115d271167aa23629b4a801ccd16c638c4ac4a59e8b4ea4dcc550d5"
         },
         "nodes_rendered": 43,
         "preview_node_ids": [

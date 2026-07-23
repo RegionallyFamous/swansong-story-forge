@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/releases/20260722T170154Z-7b1c0ecf0e11.zip",
-      "bytes": 12517943,
-      "sha256": "92166653e133918f2aaf22806f50dcbecb1d0edc85137275612ad68cb59782b8"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/releases/20260723T143218Z-edd4123d58ee.zip",
+      "bytes": 12521101,
+      "sha256": "e352d3a53627a980028556531aed64b828ff07854eddcf4424522fc8d0f0e66c"
     },
     "entries": 45,
     "members": 45,
@@ -30,8 +30,8 @@
       "asset_builder": {
         "member": "source/build_doms_soup_route.py",
         "exists": true,
-        "bytes": 22783,
-        "sha256": "413680629946312a7eddd6d30405a515a2dca5558a4de6d4ec3d2ad022922a57"
+        "bytes": 23181,
+        "sha256": "8ac9a961f7a8bf3090f9d184bf59e7de6b203b654e0dc2962b1fb8e84c328d67"
       },
       "qa_report": {
         "member": "reports/doms-soup-route-qa-report.json",
@@ -47,18 +47,18 @@
         {
           "member": "runtime/src/main.c",
           "exists": true,
-          "bytes": 105459,
-          "sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b",
-          "manifest_bytes": 105459,
-          "manifest_sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b"
+          "bytes": 105606,
+          "sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a",
+          "manifest_bytes": 105606,
+          "manifest_sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a"
         },
         {
           "member": "runtime/src/game_types.h",
           "exists": true,
-          "bytes": 6635,
-          "sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b",
-          "manifest_bytes": 6635,
-          "manifest_sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b"
+          "bytes": 6650,
+          "sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec",
+          "manifest_bytes": 6650,
+          "manifest_sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec"
         },
         {
           "member": "runtime/src/font.h",
@@ -71,10 +71,10 @@
         {
           "member": "runtime/tools/convert_json.py",
           "exists": true,
-          "bytes": 88024,
-          "sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb",
-          "manifest_bytes": 88024,
-          "manifest_sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb"
+          "bytes": 88977,
+          "sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387",
+          "manifest_bytes": 88977,
+          "manifest_sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387"
         },
         {
           "member": "runtime/Makefile",
@@ -142,8 +142,8 @@
       "schema": "wscvn-swansong-playthrough-v2",
       "app": {
         "path": "/Applications/SwanSong.app",
-        "version": "0.7.2",
-        "build": "15",
+        "version": "0.8.1",
+        "build": "17",
         "bundle_identifier": "com.regionallyfamous.swansong"
       },
       "route_count": 4,
@@ -437,9 +437,9 @@
     "readiness_assets": {
       "contact_sheet": {
         "member": "preview/contact_sheet.png",
-        "expected_sha256": "34b36a0e58d67486f1ed49d6ad01786ac22ba3cce0815d3af0eb66d75d9226f5",
+        "expected_sha256": "ffece9ddff12801b305754bb1f3ddfd524b2c742d8b3c75f20607a76f9dcf8bc",
         "exists": true,
-        "sha256": "34b36a0e58d67486f1ed49d6ad01786ac22ba3cce0815d3af0eb66d75d9226f5"
+        "sha256": "ffece9ddff12801b305754bb1f3ddfd524b2c742d8b3c75f20607a76f9dcf8bc"
       },
       "review_sheets": {
         "scene_preview_sheet": {
@@ -494,9 +494,9 @@
         },
         {
           "member": "assets/sources/game_spec.json",
-          "expected_sha256": "28d5f4a2a66a2f4a4f102be5be6d47fb4d91417a9ed23a90bc24da4a0509e699",
+          "expected_sha256": "5a6a81420afcd438e2981d6b9759e73834d28ca01898f9e374ea4a993b4c9282",
           "exists": true,
-          "sha256": "28d5f4a2a66a2f4a4f102be5be6d47fb4d91417a9ed23a90bc24da4a0509e699"
+          "sha256": "5a6a81420afcd438e2981d6b9759e73834d28ca01898f9e374ea4a993b4c9282"
         },
         {
           "member": "assets/sources/imagegen-prompts-v1.md",
@@ -508,9 +508,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "f3cdd24678e4974ed4217e4d63c81216d5f76fee28299a9382b4c1c190ef1de1",
+        "expected_sha256": "fc1af70c7d6fc133574595f70968d12afb6117c50f75ed05316b0c58efefac36",
         "exists": true,
-        "sha256": "f3cdd24678e4974ed4217e4d63c81216d5f76fee28299a9382b4c1c190ef1de1"
+        "sha256": "fc1af70c7d6fc133574595f70968d12afb6117c50f75ed05316b0c58efefac36"
       },
       "packaged_source_count": 8,
       "backgrounds": {
@@ -561,9 +561,9 @@
           },
           {
             "member": "assets/characters/dom_blink.png",
-            "expected_sha256": "56db18aff1fecd6a147e81d8fa55ce3558cf3907bf07c6a17a094658911eaa60",
+            "expected_sha256": "720acfa6a4c743fd93381130f49611c02ff73128caa7470d521734962a70046f",
             "exists": true,
-            "sha256": "56db18aff1fecd6a147e81d8fa55ce3558cf3907bf07c6a17a094658911eaa60"
+            "sha256": "720acfa6a4c743fd93381130f49611c02ff73128caa7470d521734962a70046f"
           }
         ],
         "packaged_count": 3,
@@ -578,22 +578,22 @@
     },
     "project": {
       "member": "project/doms-soup-route.wscvn.json",
-      "bytes": 174013,
-      "sha256": "5f86ee5bf9f3c9b5d387f83af59a05d6ddca8cf3db79d702036b79a631e05afd"
+      "bytes": 174041,
+      "sha256": "22aae2b3e7a965c0b81a0e16e45ade72de7cba34c4d10235967c472f55914265"
     },
     "rom": {
       "member": "rom/doms-soup-route.wsc",
       "bytes": 8388608,
-      "sha256": "7b1c0ecf0e114dce0916c16520e8eed2521fa2ab6ca584455c26415df2f09710",
-      "md5": "0x4f95d85ce2fac12a6d1d5e4735794f98"
+      "sha256": "edd4123d58ee43fa953e7ebf4d6d2981e330b1fe3ead650b09de4aa16f0bb64b",
+      "md5": "0x3ef9754113cade118159a8dcaefde736"
     },
     "review_sheets_report": {
       "present": true,
       "member": "reports/review-sheets-report.json",
       "project_file": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/projects/doms-soup-route.wscvn.json",
-        "bytes": 174013,
-        "sha256": "5f86ee5bf9f3c9b5d387f83af59a05d6ddca8cf3db79d702036b79a631e05afd"
+        "bytes": 174041,
+        "sha256": "22aae2b3e7a965c0b81a0e16e45ade72de7cba34c4d10235967c472f55914265"
       },
       "nodes_rendered": 36,
       "preview_node_ids": [
@@ -664,15 +664,15 @@
         "present": true,
         "member": "project/doms-soup-route.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/projects/doms-soup-route.wscvn.json",
-        "bytes": 174013,
-        "sha256": "5f86ee5bf9f3c9b5d387f83af59a05d6ddca8cf3db79d702036b79a631e05afd"
+        "bytes": 174041,
+        "sha256": "22aae2b3e7a965c0b81a0e16e45ade72de7cba34c4d10235967c472f55914265"
       },
       "audit": {
         "present": true,
         "member": "project/doms-soup-route.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/projects/doms-soup-route.wscvn.json",
-        "bytes": 174013,
-        "sha256": "5f86ee5bf9f3c9b5d387f83af59a05d6ddca8cf3db79d702036b79a631e05afd"
+        "bytes": 174041,
+        "sha256": "22aae2b3e7a965c0b81a0e16e45ade72de7cba34c4d10235967c472f55914265"
       }
     },
     "audit_rom_binding": {
@@ -680,23 +680,23 @@
       "member": "rom/doms-soup-route.wsc",
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/runtime-local/doms-soup-route.wsc",
       "bytes": 8388608,
-      "sha256": "7b1c0ecf0e114dce0916c16520e8eed2521fa2ab6ca584455c26415df2f09710"
+      "sha256": "edd4123d58ee43fa953e7ebf4d6d2981e330b1fe3ead650b09de4aa16f0bb64b"
     },
     "manifest_artifacts": {
       "project": {
         "present": true,
         "member": "project/doms-soup-route.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/projects/doms-soup-route.wscvn.json",
-        "bytes": 174013,
-        "sha256": "5f86ee5bf9f3c9b5d387f83af59a05d6ddca8cf3db79d702036b79a631e05afd"
+        "bytes": 174041,
+        "sha256": "22aae2b3e7a965c0b81a0e16e45ade72de7cba34c4d10235967c472f55914265"
       },
       "rom": {
         "present": true,
         "member": "rom/doms-soup-route.wsc",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/doms-soup-route/runtime-local/doms-soup-route.wsc",
-        "sha256": "7b1c0ecf0e114dce0916c16520e8eed2521fa2ab6ca584455c26415df2f09710",
-        "md5": "0x4f95d85ce2fac12a6d1d5e4735794f98",
-        "checksum": "0x3afc"
+        "sha256": "edd4123d58ee43fa953e7ebf4d6d2981e330b1fe3ead650b09de4aa16f0bb64b",
+        "md5": "0x3ef9754113cade118159a8dcaefde736",
+        "checksum": "0x7b9f"
       }
     },
     "release_summary": {

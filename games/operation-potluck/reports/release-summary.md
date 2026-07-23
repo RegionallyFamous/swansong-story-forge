@@ -2,12 +2,12 @@
 
 - Slug: `operation-potluck`
 - ROM: `operation-potluck.wsc`
-- ROM SHA-256: `ba5155e507b4a135764ad24a80807d3f8c7bc331cdfd837a0f025de648ea565f`
+- ROM SHA-256: `a582ae07506f969842b87159fe2dc2757490f7b30271fa074eedc4616de97642`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0xdbac` / `0xdbac`
+- Recorded/real checksum: `0x11fd` / `0x11fd`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (4 routes; app 0.7.2 build 15)
+- SwanSong compiled-route playthrough: pass (4 routes; app 0.8.1 build 17)
 
 ## Content
 
@@ -29,7 +29,7 @@
 ## Visual Evidence
 
 - Contact sheet: `contact_sheet.png` (478x682)
-- Contact sheet SHA-256: `3d289a2d0ed1a90a2f29102595fe82555bfd5bdf657b802fd5659373f1a7594d`
+- Contact sheet SHA-256: `9da7388425551713f75e35017334344b04ff7acdfaa67fcab0c23c10e9fe5a7c`
 - Scene preview sheet: `scene_preview_sheet.png` (712x2560)
 - Scene preview sheet SHA-256: `33484e5520fbae89f80009caaec031f58577da48e0860cbaff50770b11fd682c`
 - Storyboard sheet: `storyboard_sheet.png` (488x1064)

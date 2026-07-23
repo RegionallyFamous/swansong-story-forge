@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-22T17:21:50.823157+00:00",
+  "generated_at_utc": "2026-07-23T14:56:30.654339+00:00",
   "readiness_scope": "Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.",
   "errors": [],
   "warnings": [],
@@ -54,8 +54,8 @@
     },
     "project_file": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/projects/one-sock-offensive.wscvn.json",
-      "bytes": 183601,
-      "sha256": "e088c54a7a017ad1edb29ec2e981403cf1b0e86f3bd92fab44b459e1a98ae5da"
+      "bytes": 183625,
+      "sha256": "6aa70a5872b6c217de1127256348feaa004e9885c6bc6e8b8c794977d183a51f"
     },
     "project_counts": {
       "name": "The One-Sock Offensive",
@@ -277,7 +277,7 @@
       {
         "id": "char_zaku_blink",
         "orig_name": "zaku_blink.png",
-        "embedded_sha256": "12d4f3423a7488aad303d5e87c097bcaf080c32a32fb1e4b7aedacc189e8b1c9",
+        "embedded_sha256": "443789e3c22d277af14552295107cf23d54e2523a287b4fef64ae551e4803866",
         "size": [
           96,
           128
@@ -288,7 +288,7 @@
         "rgb444_snapped": true,
         "alpha_coverage": 0.5186,
         "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/assets/characters/zaku_blink.png",
-        "local_sha256": "12d4f3423a7488aad303d5e87c097bcaf080c32a32fb1e4b7aedacc189e8b1c9"
+        "local_sha256": "443789e3c22d277af14552295107cf23d54e2523a287b4fef64ae551e4803866"
       }
     ],
     "sfx": [],
@@ -355,7 +355,7 @@
           "talk": "char_zaku_talk",
           "blink": "char_zaku_blink",
           "talk_face_delta": 1.703,
-          "blink_face_delta": 2.297,
+          "blink_face_delta": 1.92,
           "talk_alpha_delta": 0.0,
           "blink_alpha_delta": 0.0,
           "talk_animation_change": {
@@ -384,7 +384,7 @@
               96,
               128
             ],
-            "changed_pixels": 33,
+            "changed_pixels": 28,
             "changed_bbox": [
               50,
               40,
@@ -393,9 +393,9 @@
             ],
             "changed_bbox_area": 42,
             "changed_region_share": 0.003418,
-            "global_changed_share": 0.002686,
-            "face_changed_pixels": 33,
-            "face_changed_share": 0.015625,
+            "global_changed_share": 0.002279,
+            "face_changed_pixels": 28,
+            "face_changed_share": 0.013258,
             "outside_face_pixels": 10176,
             "outside_face_changed_pixels": 0,
             "outside_face_changed_share": 0.0
@@ -491,8 +491,8 @@
         },
         {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/assets/sources/game_spec.json",
-          "bytes": 21451,
-          "sha256": "3e8640b8c750aff7d5da198535dc94773093d545ce73c3176c84e8d1bb1a7be0",
+          "bytes": 21533,
+          "sha256": "6f9d66ae9f0630a4d32f52b58d1c6d64de238909d38f2cc6ae1481c647d98ab9",
           "categories": []
         },
         {
@@ -506,8 +506,8 @@
     "contact_sheet": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/assets/contact_sheet.png",
       "exists": true,
-      "bytes": 67299,
-      "sha256": "68452922fa7a83d28ac9e3bcfbbb5ccd7ee8c1f41515be2b5986c2ff9448ba7d",
+      "bytes": 67316,
+      "sha256": "98af173976909fe8c7b9c8a7715384302384a27a873c4cb625979ba9368260b2",
       "size": [
         478,
         510
@@ -545,7 +545,7 @@
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/reports/review-sheets-report.json",
         "exists": true,
         "bytes": 23765,
-        "sha256": "3dc9a7993acb17e2d49db725227bd410645ae871973b0fe92e553ad2b7676d37",
+        "sha256": "6536c52e7433b3d4913a386964db937f42e5dd3647a73d1ed79d5ee7c32f26d4",
         "ok": true,
         "review_sheet_schema_version": 2,
         "font": {
@@ -557,8 +557,8 @@
         "project_file": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/one-sock-offensive/projects/one-sock-offensive.wscvn.json",
           "exists": true,
-          "bytes": 183601,
-          "sha256": "e088c54a7a017ad1edb29ec2e981403cf1b0e86f3bd92fab44b459e1a98ae5da"
+          "bytes": 183625,
+          "sha256": "6aa70a5872b6c217de1127256348feaa004e9885c6bc6e8b8c794977d183a51f"
         },
         "nodes_rendered": 43,
         "preview_node_ids": [

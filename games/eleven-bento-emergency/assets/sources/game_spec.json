@@ -11,7 +11,7 @@
   "ending_a_entry": "bento_a1",
   "ending_b_entry": "bento_b1",
   "sprite_lane": "dark",
-  "character": {"id": "aerial", "name": "Aerial", "talk_regions": [[37, 37, 48, 46], [51, 38, 60, 46]], "talk_sensor_points": [[37, 38], [52, 42]], "talk_pulse_points": [[37, 39], [37, 39]], "blink_regions": [[37, 37, 48, 46], [51, 38, 60, 46]], "blink_sensor_points": [[37, 38], [52, 42]], "blink_socket_points": [[35, 41], [60, 42]]},
+  "character": {"id": "aerial", "name": "Aerial", "talk_regions": [[37, 37, 48, 46], [51, 38, 60, 46]], "talk_sensor_points": [[37, 38], [52, 42]], "talk_pulse_points": [[37, 39], [37, 39]], "blink_regions": [[37, 37, 48, 46], [51, 38, 60, 46]], "blink_sensor_points": [[37, 38], [52, 42]], "blink_socket_points": [[35, 41], [60, 42]], "blink_shutter_points": [[37, 38], [52, 42]], "blink_shutter_segments": [[39, 42, 44, 42], [52, 42, 57, 42]]},
   "nodes": [
     {"id":"bento_title","type":"title","next":"bento_01","music":"bento_title"},
     {"id":"bento_01","type":"scene","speaker":"Aerial","text":"Eleven trays deployed. Every lunch is accounted for.{pause}Ten Bits hover in a neat ring, each balancing rice and vegetables.{pause}The eleventh carries pudding and wobbles like it knows it is precious.{pause}Aerial checks every label against the student lunch roster twice.{pause}Darilbalde arrives with chopsticks, napkins, and heroic concern.{pause}Lunch begins in twelve minutes, assuming lunch stops trying to fly.{pause}The cafeteria has never looked so prepared or so likely to orbit.","bg":"bg_main","next":"bento_02","music":"bento_main"},

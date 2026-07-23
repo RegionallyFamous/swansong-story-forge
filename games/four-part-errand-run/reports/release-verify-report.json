@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/releases/20260722T170527Z-18be13ed1c8d.zip",
-      "bytes": 13042119,
-      "sha256": "ff06c9ca9642d8bba0267d2648978e840a39ad0b3fc8a3df54bc2df9d986828e"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/releases/20260723T143553Z-19dc2e5afd5f.zip",
+      "bytes": 13037395,
+      "sha256": "2402e31f7652ef7db3755e449d1bf177d5243af25b74546ed9d8f4698e633609"
     },
     "entries": 45,
     "members": 45,
@@ -30,8 +30,8 @@
       "asset_builder": {
         "member": "source/build_four_part_errand_run.py",
         "exists": true,
-        "bytes": 22783,
-        "sha256": "413680629946312a7eddd6d30405a515a2dca5558a4de6d4ec3d2ad022922a57"
+        "bytes": 23181,
+        "sha256": "8ac9a961f7a8bf3090f9d184bf59e7de6b203b654e0dc2962b1fb8e84c328d67"
       },
       "qa_report": {
         "member": "reports/four-part-errand-run-qa-report.json",
@@ -47,18 +47,18 @@
         {
           "member": "runtime/src/main.c",
           "exists": true,
-          "bytes": 105459,
-          "sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b",
-          "manifest_bytes": 105459,
-          "manifest_sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b"
+          "bytes": 105606,
+          "sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a",
+          "manifest_bytes": 105606,
+          "manifest_sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a"
         },
         {
           "member": "runtime/src/game_types.h",
           "exists": true,
-          "bytes": 6635,
-          "sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b",
-          "manifest_bytes": 6635,
-          "manifest_sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b"
+          "bytes": 6650,
+          "sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec",
+          "manifest_bytes": 6650,
+          "manifest_sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec"
         },
         {
           "member": "runtime/src/font.h",
@@ -71,10 +71,10 @@
         {
           "member": "runtime/tools/convert_json.py",
           "exists": true,
-          "bytes": 88024,
-          "sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb",
-          "manifest_bytes": 88024,
-          "manifest_sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb"
+          "bytes": 88977,
+          "sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387",
+          "manifest_bytes": 88977,
+          "manifest_sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387"
         },
         {
           "member": "runtime/Makefile",
@@ -142,8 +142,8 @@
       "schema": "wscvn-swansong-playthrough-v2",
       "app": {
         "path": "/Applications/SwanSong.app",
-        "version": "0.7.2",
-        "build": "15",
+        "version": "0.8.1",
+        "build": "17",
         "bundle_identifier": "com.regionallyfamous.swansong"
       },
       "route_count": 4,
@@ -437,9 +437,9 @@
     "readiness_assets": {
       "contact_sheet": {
         "member": "preview/contact_sheet.png",
-        "expected_sha256": "c1eebfb9963f53772706e281bc933e4afb9f1b7366060f2c4b870308b27d5d8c",
+        "expected_sha256": "172125786b52a36575b1be743d42b8261bf971ea3de401f26e604bee39abd69a",
         "exists": true,
-        "sha256": "c1eebfb9963f53772706e281bc933e4afb9f1b7366060f2c4b870308b27d5d8c"
+        "sha256": "172125786b52a36575b1be743d42b8261bf971ea3de401f26e604bee39abd69a"
       },
       "review_sheets": {
         "scene_preview_sheet": {
@@ -494,9 +494,9 @@
         },
         {
           "member": "assets/sources/game_spec.json",
-          "expected_sha256": "c6db91546068395cdb5789f8693b963691cdf22b691b70fc06122a7a1adcfdda",
+          "expected_sha256": "202380b0d2e21ea24c2c8e52bb378e9fc81f6d3c3a1dcc76baa7bbfcf3a7890d",
           "exists": true,
-          "sha256": "c6db91546068395cdb5789f8693b963691cdf22b691b70fc06122a7a1adcfdda"
+          "sha256": "202380b0d2e21ea24c2c8e52bb378e9fc81f6d3c3a1dcc76baa7bbfcf3a7890d"
         },
         {
           "member": "assets/sources/imagegen-prompts-v1.md",
@@ -508,9 +508,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "01020c76d228e0dee68ec9082982b0c99da6c3116a9ec650609e589be6965d2f",
+        "expected_sha256": "c67dbbe4fbcb334000a867e6229e0f158d334ec6ca2bc0bd91620429042b75dd",
         "exists": true,
-        "sha256": "01020c76d228e0dee68ec9082982b0c99da6c3116a9ec650609e589be6965d2f"
+        "sha256": "c67dbbe4fbcb334000a867e6229e0f158d334ec6ca2bc0bd91620429042b75dd"
       },
       "packaged_source_count": 8,
       "backgrounds": {
@@ -561,9 +561,9 @@
           },
           {
             "member": "assets/characters/impulse_blink.png",
-            "expected_sha256": "62920ed8dc7d96c5fb79ddf16f28f1c57156d6898b7c414aa4ce1abac7e74904",
+            "expected_sha256": "edbedf5cba2ac86d6cde4f207cdd2662fd69177363da024454ac71ce2718fca1",
             "exists": true,
-            "sha256": "62920ed8dc7d96c5fb79ddf16f28f1c57156d6898b7c414aa4ce1abac7e74904"
+            "sha256": "edbedf5cba2ac86d6cde4f207cdd2662fd69177363da024454ac71ce2718fca1"
           }
         ],
         "packaged_count": 3,
@@ -578,22 +578,22 @@
     },
     "project": {
       "member": "project/four-part-errand-run.wscvn.json",
-      "bytes": 180141,
-      "sha256": "ba19e3947fd6fd3b71a9d8e232a03cbc6ca6c1e16cdf00812ca6f30f40db1265"
+      "bytes": 180149,
+      "sha256": "009d553892424951f5929ddb5f76bb705c7d79a0706504b8331eac48515c7913"
     },
     "rom": {
       "member": "rom/four-part-errand-run.wsc",
       "bytes": 8388608,
-      "sha256": "18be13ed1c8dc3adf06c86b5762b025df27390fd5bc8c55e525e7109a73b84fe",
-      "md5": "0xa81e7b6785a76b86cb52d33758a4dba0"
+      "sha256": "19dc2e5afd5f9d631a9d1b02e1877d48fab641a12f725e7dded4e63ce76e986d",
+      "md5": "0xb8cec462de8e1fe2af444f08a60ccbf3"
     },
     "review_sheets_report": {
       "present": true,
       "member": "reports/review-sheets-report.json",
       "project_file": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/projects/four-part-errand-run.wscvn.json",
-        "bytes": 180141,
-        "sha256": "ba19e3947fd6fd3b71a9d8e232a03cbc6ca6c1e16cdf00812ca6f30f40db1265"
+        "bytes": 180149,
+        "sha256": "009d553892424951f5929ddb5f76bb705c7d79a0706504b8331eac48515c7913"
       },
       "nodes_rendered": 36,
       "preview_node_ids": [
@@ -664,15 +664,15 @@
         "present": true,
         "member": "project/four-part-errand-run.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/projects/four-part-errand-run.wscvn.json",
-        "bytes": 180141,
-        "sha256": "ba19e3947fd6fd3b71a9d8e232a03cbc6ca6c1e16cdf00812ca6f30f40db1265"
+        "bytes": 180149,
+        "sha256": "009d553892424951f5929ddb5f76bb705c7d79a0706504b8331eac48515c7913"
       },
       "audit": {
         "present": true,
         "member": "project/four-part-errand-run.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/projects/four-part-errand-run.wscvn.json",
-        "bytes": 180141,
-        "sha256": "ba19e3947fd6fd3b71a9d8e232a03cbc6ca6c1e16cdf00812ca6f30f40db1265"
+        "bytes": 180149,
+        "sha256": "009d553892424951f5929ddb5f76bb705c7d79a0706504b8331eac48515c7913"
       }
     },
     "audit_rom_binding": {
@@ -680,23 +680,23 @@
       "member": "rom/four-part-errand-run.wsc",
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/runtime-local/four-part-errand-run.wsc",
       "bytes": 8388608,
-      "sha256": "18be13ed1c8dc3adf06c86b5762b025df27390fd5bc8c55e525e7109a73b84fe"
+      "sha256": "19dc2e5afd5f9d631a9d1b02e1877d48fab641a12f725e7dded4e63ce76e986d"
     },
     "manifest_artifacts": {
       "project": {
         "present": true,
         "member": "project/four-part-errand-run.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/projects/four-part-errand-run.wscvn.json",
-        "bytes": 180141,
-        "sha256": "ba19e3947fd6fd3b71a9d8e232a03cbc6ca6c1e16cdf00812ca6f30f40db1265"
+        "bytes": 180149,
+        "sha256": "009d553892424951f5929ddb5f76bb705c7d79a0706504b8331eac48515c7913"
       },
       "rom": {
         "present": true,
         "member": "rom/four-part-errand-run.wsc",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/four-part-errand-run/runtime-local/four-part-errand-run.wsc",
-        "sha256": "18be13ed1c8dc3adf06c86b5762b025df27390fd5bc8c55e525e7109a73b84fe",
-        "md5": "0xa81e7b6785a76b86cb52d33758a4dba0",
-        "checksum": "0x5952"
+        "sha256": "19dc2e5afd5f9d631a9d1b02e1877d48fab641a12f725e7dded4e63ce76e986d",
+        "md5": "0xb8cec462de8e1fe2af444f08a60ccbf3",
+        "checksum": "0x7453"
       }
     },
     "release_summary": {

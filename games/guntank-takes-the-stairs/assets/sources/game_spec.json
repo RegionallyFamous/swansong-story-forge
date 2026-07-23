@@ -11,7 +11,7 @@
   "ending_a_entry": "tank_a1",
   "ending_b_entry": "tank_b1",
   "sprite_lane": "dark",
-  "character": {"id": "guntank", "name": "Guntank", "talk_regions": [[35, 48, 37, 54], [37, 50, 39, 56], [51, 48, 55, 55], [52, 47, 57, 53]], "talk_sensor_points": [[35, 48], [38, 50], [52, 48], [52, 47]], "talk_pulse_points": [[36, 49], [36, 49], [53, 49], [35, 48]], "blink_regions": [[33, 46, 58, 56]], "blink_sensor_points": [[43, 51]], "blink_socket_points": [[34, 46]]},
+  "character": {"id": "guntank", "name": "Guntank", "talk_regions": [[35, 48, 37, 54], [37, 50, 39, 56], [51, 48, 55, 55], [52, 47, 57, 53]], "talk_sensor_points": [[35, 48], [38, 50], [52, 48], [52, 47]], "talk_pulse_points": [[36, 49], [36, 49], [53, 49], [35, 48]], "blink_regions": [[33, 46, 58, 56]], "blink_sensor_points": [[43, 51]], "blink_socket_points": [[34, 46]], "blink_shutter_points": [[43, 51]], "blink_shutter_segments": [[41, 51, 48, 51]]},
   "nodes": [
     {"id":"tank_title","type":"title","next":"tank_01","music":"tank_title"},
     {"id":"tank_01","type":"scene","speaker":"Narrator","text":"A punch bowl and a broken elevator meet below an upstairs party.{pause}Guntank carries the bowl on a tray fitted neatly across his treads.{pause}Guncannon carries cups, candles, and a cake with serious frosting.{pause}The elevator button glows, clicks, and displays OUT FOR THINKING.{pause}Music thumps from the second floor like a cheerful distant heartbeat.{pause}The first guest arrives in twenty-five minutes with no idea where to go.{pause}A gift balloon waits beside the bowl, confident that stairs are somebody else's problem.","bg":"bg_main","next":"tank_02","music":"tank_main"},

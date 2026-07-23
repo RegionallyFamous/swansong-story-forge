@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260722T165724Z-bcf867e7caa8.zip",
-      "bytes": 1814329,
-      "sha256": "29033dccdeae198e79b572ff9f32ffe894e42741a0a28b0ad5e69623343b1628"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/releases/20260723T142749Z-4989b1f6f046.zip",
+      "bytes": 1815892,
+      "sha256": "f8e52c5140a7994d4d9cf780b2d76b502b4994ee7d7eb9e3c6221c34a0bd4bf0"
     },
     "entries": 51,
     "members": 51,
@@ -37,7 +37,7 @@
         "member": "reports/backlight-bazaar-qa-report.json",
         "exists": true,
         "bytes": 2484,
-        "sha256": "02aafbc21f8b6e5a56be594db25251f404a7745abc15eee343b1f729dfcb0c4b"
+        "sha256": "fb2dde1a11451be93a0d109f6203e9c0f6d33ba543915c00d41de1dc29de9fda"
       }
     },
     "runtime_inputs": {
@@ -47,18 +47,18 @@
         {
           "member": "runtime/src/main.c",
           "exists": true,
-          "bytes": 105459,
-          "sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b",
-          "manifest_bytes": 105459,
-          "manifest_sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b"
+          "bytes": 105606,
+          "sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a",
+          "manifest_bytes": 105606,
+          "manifest_sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a"
         },
         {
           "member": "runtime/src/game_types.h",
           "exists": true,
-          "bytes": 6635,
-          "sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b",
-          "manifest_bytes": 6635,
-          "manifest_sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b"
+          "bytes": 6650,
+          "sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec",
+          "manifest_bytes": 6650,
+          "manifest_sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec"
         },
         {
           "member": "runtime/src/font.h",
@@ -71,10 +71,10 @@
         {
           "member": "runtime/tools/convert_json.py",
           "exists": true,
-          "bytes": 88024,
-          "sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb",
-          "manifest_bytes": 88024,
-          "manifest_sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb"
+          "bytes": 88977,
+          "sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387",
+          "manifest_bytes": 88977,
+          "manifest_sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387"
         },
         {
           "member": "runtime/Makefile",
@@ -142,8 +142,8 @@
       "schema": "wscvn-swansong-playthrough-v2",
       "app": {
         "path": "/Applications/SwanSong.app",
-        "version": "0.7.2",
-        "build": "15",
+        "version": "0.8.1",
+        "build": "17",
         "bundle_identifier": "com.regionallyfamous.swansong"
       },
       "route_count": 9,
@@ -827,9 +827,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "e21c429fcc5ba946fc1d740521d371cc42601067bc7e8ebee27db1f0817a0b4d",
+        "expected_sha256": "a483e126169a6316e26f4f459e03c830bc1eb33083945295ba55bd67c75695bb",
         "exists": true,
-        "sha256": "e21c429fcc5ba946fc1d740521d371cc42601067bc7e8ebee27db1f0817a0b4d"
+        "sha256": "a483e126169a6316e26f4f459e03c830bc1eb33083945295ba55bd67c75695bb"
       },
       "packaged_source_count": 2,
       "backgrounds": {
@@ -915,8 +915,8 @@
     "rom": {
       "member": "rom/backlight-bazaar.wsc",
       "bytes": 8388608,
-      "sha256": "bcf867e7caa82a1e00cc47bda8ff70af0c38a2b27be32880a3b1e5e40c1d6fbd",
-      "md5": "0x54fcb4c062730b21902049b250a322c3"
+      "sha256": "4989b1f6f04661182e83ea302298a9a9e75da6df66fd1a4d9d407ff8679e826c",
+      "md5": "0x8cc5111287253c4ead99ce67be06455c"
     },
     "review_sheets_report": {
       "present": true,
@@ -1015,7 +1015,7 @@
       "member": "rom/backlight-bazaar.wsc",
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc",
       "bytes": 8388608,
-      "sha256": "bcf867e7caa82a1e00cc47bda8ff70af0c38a2b27be32880a3b1e5e40c1d6fbd"
+      "sha256": "4989b1f6f04661182e83ea302298a9a9e75da6df66fd1a4d9d407ff8679e826c"
     },
     "manifest_artifacts": {
       "project": {
@@ -1029,9 +1029,9 @@
         "present": true,
         "member": "rom/backlight-bazaar.wsc",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/backlight-bazaar/runtime-local/backlight-bazaar.wsc",
-        "sha256": "bcf867e7caa82a1e00cc47bda8ff70af0c38a2b27be32880a3b1e5e40c1d6fbd",
-        "md5": "0x54fcb4c062730b21902049b250a322c3",
-        "checksum": "0xd075"
+        "sha256": "4989b1f6f04661182e83ea302298a9a9e75da6df66fd1a4d9d407ff8679e826c",
+        "md5": "0x8cc5111287253c4ead99ce67be06455c",
+        "checksum": "0x5adc"
       }
     },
     "release_summary": {

@@ -30,6 +30,22 @@
   mutate prose or canon. The human lead writer selects and merges their work.
   Preserve revision snapshots and reader disagreement instead of overwriting or
   averaging them.
+- For a full-series summary visual novel, use the three proposal-only Agent
+  Builder roles documented in `agents/series-summary-story-forge.md`: Canon
+  Cartographer, Causal Summary Storysmith, and Franchise Summary Showrunner.
+  Lock one declared continuity; record a KEEP/MERGE/NOD decision for every
+  episode; make choices alter emphasis rather than canon; and preserve source,
+  omission, contradiction, terminology, and rights ledgers. Keep player-facing
+  titles, dialogue, prompts, and choices entirely diegetic: rights notices,
+  episode totals, adaptation language, and production disclaimers belong in
+  repository documentation. Do not publish an Agent Builder draft without
+  explicit human action.
+- A series-summary route must still meet the finished-story pacing floor. It
+  needs its own framing cast, pressure, comic engine, setups/payoffs, and final
+  image rather than functioning as a narrated encyclopedia. Research claims,
+  the readable story map, exact ImageGen prompts, source hashes, audio design
+  plan, route matrix, SwanSong evidence, and honest human-approval status all
+  belong in the repository.
 - Keep `novel.json` and the manuscript as narrative source of truth. Workbench
   maps, context, research, art prompts, music auditions, and adaptation outputs
   use the fixed `scripts/forge.py` JSON contracts shared with SwanSong Desktop.
@@ -39,7 +55,7 @@
   a quality score.
 - Every Story Forge WonderSwan adaptation must keep its generated per-scene
   Story Proof contract. Production fills in route variants, reachable next
-  states, approved ImageGen presentation, effective music, fade/audio/input
+  states, approved ImageGen presentation, intentional audio, fade/audio/input
   requirements, and ending captures. When a game declares
   `assets/sources/story-proof.json`, shipping must run
   `scripts/check_wscvn_story_proof.py` after the exhaustive SwanSong playthrough
@@ -69,13 +85,27 @@
 - Generate one master per pose and derive animation locally. Human blinks use
   compact one-pixel eyelids inside actual eye apertures with explicit skin
   sample points; mechanical blinks use per-character authored camera/sensor
-  masks with explicit sensor/socket samples. Mechanical talk frames use the
+  masks with explicit sensor/socket samples plus a 3-8 pixel, one-pixel-high
+  shutter segment in a distinct existing palette color. A sensor that merely
+  vanishes into its socket is a power-off frame, not a blink. Mechanical talk frames use the
   same locked neutral and tight authored sensor masks, but pulse only the
   connected sensor component toward an existing sampled palette color. Never
   ImageGen a separate blink face, invert fixed face rectangles, draw broad
   face/visor bars, move glasses, or change pixels outside the approved
   eye/sensor band. Visually approve the exact runtime-ready neutral/talk/blink
   PNG strip and bind its hashes before integration.
+- If mechanical talk motion is not convincingly localized, stage the character
+  as blink-only: neutral is the body-locked base, frame two is the aligned
+  blink, and no talk frame may be substituted while text prints. Release QA
+  must reject `talk-blink` when the project declares blink-only staging.
+- Background music is optional, but never choose between a tiny foreground loop
+  and undifferentiated silence. For reading-heavy museum or archive framing,
+  prefer long, low-density cues with a shared motif, internal A/B contrast, and
+  changes only at narrative pivots. Use intentional silence as punctuation.
+  When one-shot PCM effects are present, reserve tracker channel 2 unless a
+  proven arbitration plan protects every important voice. Scored projects must
+  pass a long continuous-music SwanSong soak with no accidental silent windows,
+  non-finite samples, material clipping, or stuck PCM state.
 - Treat fades as compiled-raster behavior. The runtime must traverse all 15
   RGB444 levels, hide display layers during scene VRAM/palette work, restore
   the known `SCR1|SCR2` layer state without trusting display-register readback,

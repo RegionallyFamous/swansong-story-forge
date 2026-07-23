@@ -2,12 +2,12 @@
 
 - Slug: `three-coats-of-white`
 - ROM: `three-coats-of-white.wsc`
-- ROM SHA-256: `62665ee9f5e468f567006b8b16ac54a4de2fcb56fac4c8b50ba5d06024b6f1b9`
+- ROM SHA-256: `394443c25b70903ba035c809abddd3a6ddf479bc474f67e75718a6c58de61bc2`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0x0964` / `0x0964`
+- Recorded/real checksum: `0x5c80` / `0x5c80`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (4 routes; app 0.7.2 build 15)
+- SwanSong compiled-route playthrough: pass (4 routes; app 0.8.1 build 17)
 
 ## Content
 
@@ -29,7 +29,7 @@
 ## Visual Evidence
 
 - Contact sheet: `contact_sheet.png` (478x510)
-- Contact sheet SHA-256: `dcef217a3c52a0f2abde7543f85ecded09331b675c8847510306cd65dc80c381`
+- Contact sheet SHA-256: `19da16ee08b5375ccbd81dca1536a933b6465c1714fc25311a06c90dc795515f`
 - Scene preview sheet: `scene_preview_sheet.png` (712x2560)
 - Scene preview sheet SHA-256: `84827ed4935382b14b4bfc8a277948d778d514b218073d91851b20d720f356ee`
 - Storyboard sheet: `storyboard_sheet.png` (488x1064)

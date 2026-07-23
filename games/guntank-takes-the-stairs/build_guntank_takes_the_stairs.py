@@ -264,11 +264,21 @@ def build_characters() -> dict[str, Path]:
         tuple(int(value) for value in point)
         for point in (SPEC["character"].get("blink_socket_points") or [])
     )
+    shutter_points = tuple(
+        tuple(int(value) for value in point)
+        for point in (SPEC["character"].get("blink_shutter_points") or [])
+    )
+    shutter_segments = tuple(
+        tuple(int(value) for value in segment)
+        for segment in (SPEC["character"].get("blink_shutter_segments") or [])
+    )
     blink = derive_mechanical_blink(
         seed,
         eye_regions=blink_regions,
         sensor_points=blink_sensor_points,
         socket_points=socket_points,
+        shutter_points=shutter_points,
+        shutter_segments=shutter_segments,
     )
     family = build_locked_sprite_family(
         seed,

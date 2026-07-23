@@ -1006,17 +1006,17 @@
     "route-9-audio.wav",
     "route-9-ending.png"
   ],
-  "stale_evidence_quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/runtime-stale/20260722T173947064128Z/swansong-playthrough",
+  "stale_evidence_quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/reports/runtime-stale/20260723T151541655452Z/swansong-playthrough",
   "swansong_app": {
     "path": "/Applications/SwanSong.app",
-    "version": "0.7.2",
-    "build": "15",
+    "version": "0.8.1",
+    "build": "17",
     "bundle_identifier": "com.regionallyfamous.swansong"
   },
   "swansong_engine": {
     "dylib": "/Applications/SwanSong.app/Contents/Frameworks/libSwanAresEngine.dylib",
     "dylib_bytes": 2685168,
-    "dylib_sha256": "398550794a39b6ef570569c4786ffed2da761aa2be1a0fda93fc9c403dd6295e",
+    "dylib_sha256": "134b86092d9ac9327cd821c9cf950e7371b112e18989efdd41c8687b6714d1aa",
     "backend": "ares",
     "build_id": "ares-752f747f816f725232ba462468d3d7f4ca6142e5-swan-abi10",
     "abi_version": 10,
@@ -20747,8 +20747,8 @@
         "samples": 8021234,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.058,
-        "peak": 0.186783,
+        "rms_dbfs": -23.057,
+        "peak": 0.186357,
         "silent_batch_share": 0.005392,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -20791,14 +20791,14 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/swansong-playthrough/route-1-audio.wav",
           "bytes": 768044,
-          "sha256": "60ede4ba8ab73f37948b6918d61da64124ae3db1f2ce5ef6f686654699481d82",
+          "sha256": "5ef5893ab1ac97f2bbf6995d009660feccd1473f3e56305496e0eeaece7dc122",
           "seconds": 4.0
         }
       },
       "save_state_replay": {
         "ok": true,
         "state_bytes": 332683,
-        "state_sha256": "14e4426e495e9eac7bdf7c51e5463bd9a6c598e1231ed93096b5175edf7e6646",
+        "state_sha256": "5cc69d1004fbee3f36744d8c723b4e4f2bfba174e6c7fa3bbef391a47de51a07",
         "expected_frame_sha256": "9450a1495f7335fe71d82ca72764f7e575b12951bcdef634f2b881f781c414f5",
         "restored_frame_sha256": "9450a1495f7335fe71d82ca72764f7e575b12951bcdef634f2b881f781c414f5"
       },
@@ -20814,7 +20814,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              21.621,
+              16.896,
               1.143,
               1.143,
               1.143,
@@ -20824,13 +20824,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 21.621,
-            "dynamic_range": 20.478,
+            "maximum_luma": 16.896,
+            "dynamic_range": 15.752,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.829,
+            "recovery_floor": 3.979,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -22200,7 +22200,7 @@
               31.045,
               28.369,
               25.473,
-              19.568,
+              19.569,
               16.017,
               13.045,
               10.551,
@@ -22618,7 +22618,7 @@
               31.045,
               28.369,
               25.473,
-              19.569,
+              19.568,
               16.017,
               13.045,
               10.551,
@@ -22977,14 +22977,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/swan-case-club.wsc",
         "bytes": 8388608,
-        "sha256": "471caba3cc8167b623391367dcbdb80cb3d8af60fb566ce117e7575bbf6a02be",
-        "stored_checksum": "0xd052",
-        "computed_checksum": "0xd052",
+        "sha256": "e7f691165b42ec2823f438c9b5321a359a93c612c942f067509c2c09e6730d08",
+        "stored_checksum": "0xfe91",
+        "computed_checksum": "0xfe91",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 20.438
+      "wall_time_seconds": 20.544
     },
     {
       "ok": true,
@@ -42786,7 +42786,7 @@
         "channels": 2,
         "sample_rate": 48000,
         "rms_dbfs": -23.074,
-        "peak": 0.186172,
+        "peak": 0.186783,
         "silent_batch_share": 0.00569,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -42829,7 +42829,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/swansong-playthrough/route-2-audio.wav",
           "bytes": 768044,
-          "sha256": "60ede4ba8ab73f37948b6918d61da64124ae3db1f2ce5ef6f686654699481d82",
+          "sha256": "5ef5893ab1ac97f2bbf6995d009660feccd1473f3e56305496e0eeaece7dc122",
           "seconds": 4.0
         }
       },
@@ -42846,7 +42846,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              21.621,
+              16.896,
               1.143,
               1.143,
               1.143,
@@ -42856,13 +42856,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 21.621,
-            "dynamic_range": 20.478,
+            "maximum_luma": 16.896,
+            "dynamic_range": 15.752,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.829,
+            "recovery_floor": 3.979,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -44232,7 +44232,7 @@
               31.045,
               28.369,
               25.473,
-              19.568,
+              19.569,
               16.017,
               13.045,
               10.551,
@@ -45013,14 +45013,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/swan-case-club.wsc",
         "bytes": 8388608,
-        "sha256": "471caba3cc8167b623391367dcbdb80cb3d8af60fb566ce117e7575bbf6a02be",
-        "stored_checksum": "0xd052",
-        "computed_checksum": "0xd052",
+        "sha256": "e7f691165b42ec2823f438c9b5321a359a93c612c942f067509c2c09e6730d08",
+        "stored_checksum": "0xfe91",
+        "computed_checksum": "0xfe91",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 19.533
+      "wall_time_seconds": 20.074
     },
     {
       "ok": true,
@@ -64904,8 +64904,8 @@
         "samples": 8065754,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.093,
-        "peak": 0.186545,
+        "rms_dbfs": -23.095,
+        "peak": 0.186357,
         "silent_batch_share": 0.005677,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -64948,7 +64948,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/swansong-playthrough/route-3-audio.wav",
           "bytes": 768044,
-          "sha256": "60ede4ba8ab73f37948b6918d61da64124ae3db1f2ce5ef6f686654699481d82",
+          "sha256": "5ef5893ab1ac97f2bbf6995d009660feccd1473f3e56305496e0eeaece7dc122",
           "seconds": 4.0
         }
       },
@@ -64965,7 +64965,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              21.621,
+              16.896,
               1.143,
               1.143,
               1.143,
@@ -64975,13 +64975,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 21.621,
-            "dynamic_range": 20.478,
+            "maximum_luma": 16.896,
+            "dynamic_range": 15.752,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.829,
+            "recovery_floor": 3.979,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -66351,7 +66351,7 @@
               31.045,
               28.369,
               25.473,
-              19.568,
+              19.569,
               16.017,
               13.045,
               10.551,
@@ -66835,7 +66835,7 @@
             "luma_samples": [
               51.261,
               51.261,
-              42.309,
+              42.307,
               37.426,
               35.522,
               31.771,
@@ -67136,14 +67136,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/swan-case-club.wsc",
         "bytes": 8388608,
-        "sha256": "471caba3cc8167b623391367dcbdb80cb3d8af60fb566ce117e7575bbf6a02be",
-        "stored_checksum": "0xd052",
-        "computed_checksum": "0xd052",
+        "sha256": "e7f691165b42ec2823f438c9b5321a359a93c612c942f067509c2c09e6730d08",
+        "stored_checksum": "0xfe91",
+        "computed_checksum": "0xfe91",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 19.588
+      "wall_time_seconds": 19.875
     },
     {
       "ok": true,
@@ -87055,8 +87055,8 @@
         "samples": 8069570,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.058,
-        "peak": 0.186177,
+        "rms_dbfs": -23.066,
+        "peak": 0.186357,
         "silent_batch_share": 0.005675,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -87099,7 +87099,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/swansong-playthrough/route-4-audio.wav",
           "bytes": 768044,
-          "sha256": "60ede4ba8ab73f37948b6918d61da64124ae3db1f2ce5ef6f686654699481d82",
+          "sha256": "5ef5893ab1ac97f2bbf6995d009660feccd1473f3e56305496e0eeaece7dc122",
           "seconds": 4.0
         }
       },
@@ -87116,7 +87116,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              21.621,
+              16.896,
               1.143,
               1.143,
               1.143,
@@ -87126,13 +87126,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 21.621,
-            "dynamic_range": 20.478,
+            "maximum_luma": 16.896,
+            "dynamic_range": 15.752,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.829,
+            "recovery_floor": 3.979,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -88775,7 +88775,7 @@
             "luma_samples": [
               51.261,
               51.261,
-              42.309,
+              42.307,
               37.426,
               35.522,
               31.771,
@@ -88913,14 +88913,14 @@
             "luma_samples": [
               53.15,
               53.15,
-              44.224,
+              44.222,
               39.253,
               37.256,
               33.528,
               31.045,
               28.369,
               25.473,
-              19.569,
+              19.568,
               16.017,
               13.045,
               10.551,
@@ -89051,7 +89051,7 @@
             "luma_samples": [
               44.6,
               44.6,
-              35.674,
+              35.672,
               31.387,
               30.074,
               27.03,
@@ -89279,14 +89279,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/swan-case-club.wsc",
         "bytes": 8388608,
-        "sha256": "471caba3cc8167b623391367dcbdb80cb3d8af60fb566ce117e7575bbf6a02be",
-        "stored_checksum": "0xd052",
-        "computed_checksum": "0xd052",
+        "sha256": "e7f691165b42ec2823f438c9b5321a359a93c612c942f067509c2c09e6730d08",
+        "stored_checksum": "0xfe91",
+        "computed_checksum": "0xfe91",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 19.732
+      "wall_time_seconds": 20.056
     },
     {
       "ok": true,
@@ -109281,8 +109281,8 @@
         "samples": 8093738,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.085,
-        "peak": 0.186177,
+        "rms_dbfs": -23.095,
+        "peak": 0.186357,
         "silent_batch_share": 0.005658,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -109325,7 +109325,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/swansong-playthrough/route-5-audio.wav",
           "bytes": 768044,
-          "sha256": "60ede4ba8ab73f37948b6918d61da64124ae3db1f2ce5ef6f686654699481d82",
+          "sha256": "5ef5893ab1ac97f2bbf6995d009660feccd1473f3e56305496e0eeaece7dc122",
           "seconds": 4.0
         }
       },
@@ -109342,7 +109342,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              21.621,
+              16.896,
               1.143,
               1.143,
               1.143,
@@ -109352,13 +109352,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 21.621,
-            "dynamic_range": 20.478,
+            "maximum_luma": 16.896,
+            "dynamic_range": 15.752,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.829,
+            "recovery_floor": 3.979,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -111001,7 +111001,7 @@
             "luma_samples": [
               51.261,
               51.261,
-              42.309,
+              42.307,
               37.426,
               35.522,
               31.771,
@@ -111143,7 +111143,7 @@
             "luma_samples": [
               51.719,
               51.719,
-              42.767,
+              42.765,
               37.851,
               35.913,
               32.129,
@@ -111509,14 +111509,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/swan-case-club.wsc",
         "bytes": 8388608,
-        "sha256": "471caba3cc8167b623391367dcbdb80cb3d8af60fb566ce117e7575bbf6a02be",
-        "stored_checksum": "0xd052",
-        "computed_checksum": "0xd052",
+        "sha256": "e7f691165b42ec2823f438c9b5321a359a93c612c942f067509c2c09e6730d08",
+        "stored_checksum": "0xfe91",
+        "computed_checksum": "0xfe91",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 19.741
+      "wall_time_seconds": 20.096
     },
     {
       "ok": true,
@@ -131594,8 +131594,8 @@
         "samples": 8111546,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.084,
-        "peak": 0.186177,
+        "rms_dbfs": -23.092,
+        "peak": 0.186357,
         "silent_batch_share": 0.005645,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -131638,7 +131638,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/swansong-playthrough/route-6-audio.wav",
           "bytes": 768044,
-          "sha256": "60ede4ba8ab73f37948b6918d61da64124ae3db1f2ce5ef6f686654699481d82",
+          "sha256": "5ef5893ab1ac97f2bbf6995d009660feccd1473f3e56305496e0eeaece7dc122",
           "seconds": 4.0
         }
       },
@@ -131655,7 +131655,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              21.621,
+              16.896,
               1.143,
               1.143,
               1.143,
@@ -131665,13 +131665,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 21.621,
-            "dynamic_range": 20.478,
+            "maximum_luma": 16.896,
+            "dynamic_range": 15.752,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.829,
+            "recovery_floor": 3.979,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -133314,7 +133314,7 @@
             "luma_samples": [
               51.261,
               51.261,
-              42.309,
+              42.307,
               37.426,
               35.522,
               31.771,
@@ -133594,7 +133594,7 @@
             "luma_samples": [
               42.314,
               42.314,
-              33.362,
+              33.36,
               29.13,
               27.876,
               24.776,
@@ -133826,14 +133826,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/swan-case-club.wsc",
         "bytes": 8388608,
-        "sha256": "471caba3cc8167b623391367dcbdb80cb3d8af60fb566ce117e7575bbf6a02be",
-        "stored_checksum": "0xd052",
-        "computed_checksum": "0xd052",
+        "sha256": "e7f691165b42ec2823f438c9b5321a359a93c612c942f067509c2c09e6730d08",
+        "stored_checksum": "0xfe91",
+        "computed_checksum": "0xfe91",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 19.709
+      "wall_time_seconds": 20.147
     },
     {
       "ok": true,
@@ -153717,8 +153717,8 @@
         "samples": 8058122,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.09,
-        "peak": 0.186783,
+        "rms_dbfs": -23.1,
+        "peak": 0.18706,
         "silent_batch_share": 0.005683,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -153761,7 +153761,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/swansong-playthrough/route-7-audio.wav",
           "bytes": 768044,
-          "sha256": "60ede4ba8ab73f37948b6918d61da64124ae3db1f2ce5ef6f686654699481d82",
+          "sha256": "5ef5893ab1ac97f2bbf6995d009660feccd1473f3e56305496e0eeaece7dc122",
           "seconds": 4.0
         }
       },
@@ -153778,7 +153778,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              21.621,
+              16.896,
               1.143,
               1.143,
               1.143,
@@ -153788,13 +153788,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 21.621,
-            "dynamic_range": 20.478,
+            "maximum_luma": 16.896,
+            "dynamic_range": 15.752,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.829,
+            "recovery_floor": 3.979,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -155644,7 +155644,7 @@
             "luma_samples": [
               52.734,
               52.734,
-              43.808,
+              43.806,
               38.871,
               36.907,
               33.212,
@@ -155713,7 +155713,7 @@
             "luma_samples": [
               44.6,
               44.6,
-              35.674,
+              35.672,
               31.387,
               30.074,
               27.03,
@@ -155941,14 +155941,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/swan-case-club.wsc",
         "bytes": 8388608,
-        "sha256": "471caba3cc8167b623391367dcbdb80cb3d8af60fb566ce117e7575bbf6a02be",
-        "stored_checksum": "0xd052",
-        "computed_checksum": "0xd052",
+        "sha256": "e7f691165b42ec2823f438c9b5321a359a93c612c942f067509c2c09e6730d08",
+        "stored_checksum": "0xfe91",
+        "computed_checksum": "0xfe91",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 19.569
+      "wall_time_seconds": 20.004
     },
     {
       "ok": true,
@@ -175915,8 +175915,8 @@
         "samples": 8082290,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.085,
-        "peak": 0.186269,
+        "rms_dbfs": -23.098,
+        "peak": 0.18706,
         "silent_batch_share": 0.005666,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -175959,7 +175959,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/swansong-playthrough/route-8-audio.wav",
           "bytes": 768044,
-          "sha256": "60ede4ba8ab73f37948b6918d61da64124ae3db1f2ce5ef6f686654699481d82",
+          "sha256": "5ef5893ab1ac97f2bbf6995d009660feccd1473f3e56305496e0eeaece7dc122",
           "seconds": 4.0
         }
       },
@@ -175976,7 +175976,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              21.621,
+              16.896,
               1.143,
               1.143,
               1.143,
@@ -175986,13 +175986,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 21.621,
-            "dynamic_range": 20.478,
+            "maximum_luma": 16.896,
+            "dynamic_range": 15.752,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.829,
+            "recovery_floor": 3.979,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -178143,14 +178143,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/swan-case-club.wsc",
         "bytes": 8388608,
-        "sha256": "471caba3cc8167b623391367dcbdb80cb3d8af60fb566ce117e7575bbf6a02be",
-        "stored_checksum": "0xd052",
-        "computed_checksum": "0xd052",
+        "sha256": "e7f691165b42ec2823f438c9b5321a359a93c612c942f067509c2c09e6730d08",
+        "stored_checksum": "0xfe91",
+        "computed_checksum": "0xfe91",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 20.266
+      "wall_time_seconds": 19.896
     },
     {
       "ok": true,
@@ -198200,8 +198200,8 @@
         "samples": 8100098,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -23.062,
-        "peak": 0.186269,
+        "rms_dbfs": -23.076,
+        "peak": 0.18706,
         "silent_batch_share": 0.005653,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
@@ -198244,7 +198244,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/assets/swansong-playthrough/route-9-audio.wav",
           "bytes": 768044,
-          "sha256": "60ede4ba8ab73f37948b6918d61da64124ae3db1f2ce5ef6f686654699481d82",
+          "sha256": "5ef5893ab1ac97f2bbf6995d009660feccd1473f3e56305496e0eeaece7dc122",
           "seconds": 4.0
         }
       },
@@ -198261,7 +198261,7 @@
             "started_at_host_frame": 1,
             "sample_count": 8,
             "luma_samples": [
-              21.621,
+              16.896,
               1.143,
               1.143,
               1.143,
@@ -198271,13 +198271,13 @@
               1.143
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 21.621,
-            "dynamic_range": 20.478,
+            "maximum_luma": 16.896,
+            "dynamic_range": 15.752,
             "distinct_luma_levels": 2,
             "dark_frame_count": 7,
             "black_basin_spike": 0.0,
             "final_luma": 1.143,
-            "recovery_floor": 4.829,
+            "recovery_floor": 3.979,
             "checks": {
               "presented_frames_at_least_24": false,
               "distinct_luma_levels_at_least_6": false,
@@ -200432,14 +200432,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/swan-case-club/runtime-local/swan-case-club.wsc",
         "bytes": 8388608,
-        "sha256": "471caba3cc8167b623391367dcbdb80cb3d8af60fb566ce117e7575bbf6a02be",
-        "stored_checksum": "0xd052",
-        "computed_checksum": "0xd052",
+        "sha256": "e7f691165b42ec2823f438c9b5321a359a93c612c942f067509c2c09e6730d08",
+        "stored_checksum": "0xfe91",
+        "computed_checksum": "0xfe91",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 19.737
+      "wall_time_seconds": 20.231
     }
   ],
   "route_acceleration": {
@@ -200490,6 +200490,13 @@
         "sha256": "17691c8545c14ffd43f30695e419f7e9ca8f18e2b35c9a6a7d7d0a7726f094bf"
       }
     },
+    "errors": []
+  },
+  "audio_soak": {
+    "configured": false,
+    "ok": true,
+    "seconds": 0,
+    "mode": null,
     "errors": []
   },
   "errors": [],

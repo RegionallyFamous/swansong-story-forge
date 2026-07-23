@@ -2,12 +2,12 @@
 
 - Slug: `virtue-at-the-coat-check`
 - ROM: `virtue-at-the-coat-check.wsc`
-- ROM SHA-256: `dca321470d4c1d0039fb6dc1b4173ac2da5180222c6bb65137c0f5eb93c94a9b`
+- ROM SHA-256: `615b480d51edf0e9a041a8bf5f32a0526593005a1761dd8f95838d7d177044d5`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0xfeb2` / `0xfeb2`
+- Recorded/real checksum: `0x2c34` / `0x2c34`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (4 routes; app 0.7.2 build 15)
+- SwanSong compiled-route playthrough: pass (4 routes; app 0.8.1 build 17)
 
 ## Content
 
@@ -29,7 +29,7 @@
 ## Visual Evidence
 
 - Contact sheet: `contact_sheet.png` (478x510)
-- Contact sheet SHA-256: `eb7ca79131416273e475f0b1779ae759e55e1274181552b8ddc10f0fa408a4b5`
+- Contact sheet SHA-256: `88f14c6b5daca91d85e224b1de91c0b313a80f58624e96ef6dd51a140c6cdcb0`
 - Scene preview sheet: `scene_preview_sheet.png` (712x2560)
 - Scene preview sheet SHA-256: `50941d647f21c80aa6c4b6d0815698b0724b1d955cd3570f91d39ff5afe788b5`
 - Storyboard sheet: `storyboard_sheet.png` (488x1064)

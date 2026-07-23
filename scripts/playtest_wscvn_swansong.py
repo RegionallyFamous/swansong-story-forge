@@ -791,6 +791,158 @@ class AudioEvidence:
         return evidence, errors
 
 
+def project_defines_audio(project: dict[str, Any]) -> bool:
+    assets = project.get("assets") or {}
+    return bool(
+        project.get("tracks")
+        or project.get("sfx")
+        or assets.get("music")
+        or assets.get("sfx")
+        or assets.get("musicFur")
+        or assets.get("sfxFur")
+    )
+
+
+def run_audio_soak(
+    *,
+    project: dict[str, Any],
+    rom_path: Path,
+    dylib: Path,
+) -> dict[str, Any]:
+    seconds = int(project.get("audioSoakSeconds") or 0)
+    mode = str(project.get("audioSoakMode") or "")
+    if seconds <= 0:
+        return {
+            "configured": False,
+            "ok": True,
+            "seconds": 0,
+            "mode": None,
+            "errors": [],
+        }
+
+    errors: list[str] = []
+    if mode not in {"oneshot-silence", "continuous-music"}:
+        errors.append(f"unsupported audio soak mode {mode!r}")
+    engine = SwanSongEngine(dylib, rom_path)
+    channels = 0
+    sample_rate = 0
+    audio_frames = 0
+    samples_seen = 0
+    nonfinite = 0
+    clipped = 0
+    peak = 0.0
+    initial_peak = 0.0
+    tail_peak = 0.0
+    windows: list[dict[str, Any]] = []
+    window_samples = 0
+    window_squares = 0.0
+    window_peak = 0.0
+    window_index = 0
+
+    def finish_window() -> None:
+        nonlocal window_samples, window_squares, window_peak, window_index
+        if not window_samples:
+            return
+        rms = math.sqrt(window_squares / window_samples)
+        windows.append(
+            {
+                "start_seconds": window_index * 10,
+                "end_seconds": min(seconds, (window_index + 1) * 10),
+                "rms_dbfs": round(20.0 * math.log10(rms), 3) if rms > 0 else None,
+                "peak": round(window_peak, 6),
+                "samples": window_samples,
+            }
+        )
+        window_index += 1
+        window_samples = 0
+        window_squares = 0.0
+        window_peak = 0.0
+
+    try:
+        maximum_frames = max(600, math.ceil(seconds * 80) + 600)
+        for _host_frame in range(maximum_frames):
+            engine.run_frame(0)
+            samples, batch_channels, batch_rate = engine.audio()
+            if batch_channels:
+                channels = batch_channels
+            if batch_rate:
+                sample_rate = batch_rate
+            if not samples or not channels or not sample_rate:
+                continue
+            finite = [sample for sample in samples if math.isfinite(sample)]
+            nonfinite += len(samples) - len(finite)
+            batch_peak = max((abs(sample) for sample in finite), default=0.0)
+            peak = max(peak, batch_peak)
+            clipped += sum(1 for sample in finite if abs(sample) >= 0.999)
+            samples_seen += len(finite)
+            batch_audio_frames = len(finite) // channels
+            batch_start_seconds = audio_frames / sample_rate
+            audio_frames += batch_audio_frames
+            if batch_start_seconds < 5.0:
+                initial_peak = max(initial_peak, batch_peak)
+            else:
+                tail_peak = max(tail_peak, batch_peak)
+            window_samples += len(finite)
+            window_squares += sum(sample * sample for sample in finite)
+            window_peak = max(window_peak, batch_peak)
+            while audio_frames >= (window_index + 1) * 10 * sample_rate:
+                finish_window()
+            if audio_frames >= seconds * sample_rate:
+                break
+        finish_window()
+    except RuntimeError as error:
+        errors.append(str(error))
+    finally:
+        engine.close()
+
+    actual_seconds = audio_frames / sample_rate if sample_rate else 0.0
+    clipped_share = clipped / samples_seen if samples_seen else 0.0
+    if actual_seconds + 0.1 < seconds:
+        errors.append(f"audio soak captured only {actual_seconds:.3f}/{seconds} seconds")
+    if nonfinite:
+        errors.append(f"audio soak contained {nonfinite} non-finite samples")
+    if clipped_share > 0.001:
+        errors.append(f"audio soak clipping share is {clipped_share:.4%}")
+    if project_defines_audio(project) and initial_peak < 1e-5:
+        errors.append("audio soak did not hear the expected opening audio")
+    if mode == "oneshot-silence" and tail_peak >= 1e-5:
+        errors.append(
+            f"one-shot audio did not return to silence after five seconds (tail peak {tail_peak:.6f})"
+        )
+    if mode == "continuous-music":
+        if tail_peak < 1e-5:
+            errors.append("continuous music disappeared after the opening five seconds")
+        quiet_windows = [
+            window
+            for window in windows
+            if window["rms_dbfs"] is None or window["rms_dbfs"] < -60.0
+        ]
+        if quiet_windows:
+            starts = ", ".join(str(window["start_seconds"]) for window in quiet_windows)
+            errors.append(
+                "continuous music produced silent ten-second windows beginning at "
+                + starts
+                + " seconds"
+            )
+    return {
+        "configured": True,
+        "ok": not errors,
+        "seconds": seconds,
+        "captured_seconds": round(actual_seconds, 3),
+        "mode": mode,
+        "sample_rate": sample_rate,
+        "channels": channels,
+        "samples": samples_seen,
+        "peak": round(peak, 6),
+        "initial_peak": round(initial_peak, 6),
+        "tail_peak_after_five_seconds": round(tail_peak, 6),
+        "clipped_sample_share": round(clipped_share, 8),
+        "nonfinite_samples": nonfinite,
+        "windows": windows,
+        "errors": errors,
+    }
+
+
 def app_version(app: Path) -> dict[str, Any]:
     info_path = app / "Contents/Info.plist"
     if not info_path.is_file():
@@ -1194,7 +1346,7 @@ def run_route(
                 "node_id": last_scene_node,
             }
 
-        expected_audio = bool(project.get("tracks") or project.get("sfx"))
+        expected_audio = project_defines_audio(project)
         audio_evidence, audio_errors = audio.finish(audio_path, expected_audio)
         errors.extend(audio_errors)
         return {
@@ -1574,6 +1726,11 @@ def playtest_project(
         rom_path=rom_path,
         dylib=dylib,
     )
+    audio_soak = run_audio_soak(
+        project=project,
+        rom_path=rom_path,
+        dylib=dylib,
+    )
     errors = list(planning_errors)
     errors.extend(
         f"route {route_report['route_index'] + 1}: {error}"
@@ -1581,6 +1738,7 @@ def playtest_project(
         for error in route_report.get("errors", [])
     )
     errors.extend(f"persistence: {error}" for error in persistence["errors"])
+    errors.extend(f"audio soak: {error}" for error in audio_soak["errors"])
 
     captures = [route_report.get("ending_capture") for route_report in route_reports]
     for left_index, left in enumerate(captures):
@@ -1627,6 +1785,7 @@ def playtest_project(
         "routes": route_reports,
         "route_acceleration": route_acceleration,
         "persistence_test": persistence,
+        "audio_soak": audio_soak,
         "errors": errors,
         "hardware_test": "pending",
     }
@@ -1667,13 +1826,17 @@ def print_report_summary(name: str, report: dict[str, Any]) -> None:
     print(
         f"{name}: {route_summary}; "
         f"coverage={report['route_coverage']['tested']}/{report['route_coverage']['discovered']}; "
-        f"persistence={'ok' if report['persistence_test']['ok'] else 'FAILED'}"
+        f"persistence={'ok' if report['persistence_test']['ok'] else 'FAILED'}; "
+        f"audio-soak={'ok' if report.get('audio_soak', {}).get('ok', True) else 'FAILED'}"
     )
     for error in report["errors"]:
         print(f"  [x] {error}")
 
 
 def self_test() -> None:
+    assert not project_defines_audio({})
+    assert project_defines_audio({"tracks": [{"id": "music"}]})
+    assert project_defines_audio({"assets": {"sfx": [{"id": "click"}]}})
     candidates = engine_abi_candidates()
     assert candidates[:5] == [7, 8, 6, 9, 5]
     assert len(candidates) == SWAN_ENGINE_ABI_PROBE_MAX

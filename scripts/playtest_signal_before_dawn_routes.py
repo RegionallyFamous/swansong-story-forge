@@ -196,7 +196,7 @@ ROUTES = (
         coda_node="hatch_coda",
         speaker="Lune",
         dialogue="Lune steps in first. The machine writes tomorrow across the wall.",
-        screenshot_sha256="aa9cf0195e2beae7c18f6ca7b86764b1b49ba9e88ead9e2a8525a21f02dd8575",
+        screenshot_sha256="87647196448ae811807e4d2c25e1987b5681df94b004abbdf4a0ee8e2edf39f9",
         visual_observation="Lune, the brass key, and the open hatch appear with the full Hatch coda.",
     ),
     Route(

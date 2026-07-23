@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/releases/20260722T170700Z-ec34f092defc.zip",
-      "bytes": 12355338,
-      "sha256": "9601410b6b0f19297f869d39bfdb8a9adcaffe06e358e3337b740dfd4787522b"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/releases/20260723T143730Z-dcfb27bd7df8.zip",
+      "bytes": 12355992,
+      "sha256": "336a987d158dbe91ea783fa44b9fb4fce8debe077933e46bae697124af85e32a"
     },
     "entries": 45,
     "members": 45,
@@ -30,8 +30,8 @@
       "asset_builder": {
         "member": "source/build_gm_name_tag_crisis.py",
         "exists": true,
-        "bytes": 22783,
-        "sha256": "413680629946312a7eddd6d30405a515a2dca5558a4de6d4ec3d2ad022922a57"
+        "bytes": 23181,
+        "sha256": "8ac9a961f7a8bf3090f9d184bf59e7de6b203b654e0dc2962b1fb8e84c328d67"
       },
       "qa_report": {
         "member": "reports/gm-name-tag-crisis-qa-report.json",
@@ -47,18 +47,18 @@
         {
           "member": "runtime/src/main.c",
           "exists": true,
-          "bytes": 105459,
-          "sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b",
-          "manifest_bytes": 105459,
-          "manifest_sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b"
+          "bytes": 105606,
+          "sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a",
+          "manifest_bytes": 105606,
+          "manifest_sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a"
         },
         {
           "member": "runtime/src/game_types.h",
           "exists": true,
-          "bytes": 6635,
-          "sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b",
-          "manifest_bytes": 6635,
-          "manifest_sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b"
+          "bytes": 6650,
+          "sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec",
+          "manifest_bytes": 6650,
+          "manifest_sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec"
         },
         {
           "member": "runtime/src/font.h",
@@ -71,10 +71,10 @@
         {
           "member": "runtime/tools/convert_json.py",
           "exists": true,
-          "bytes": 88024,
-          "sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb",
-          "manifest_bytes": 88024,
-          "manifest_sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb"
+          "bytes": 88977,
+          "sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387",
+          "manifest_bytes": 88977,
+          "manifest_sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387"
         },
         {
           "member": "runtime/Makefile",
@@ -142,8 +142,8 @@
       "schema": "wscvn-swansong-playthrough-v2",
       "app": {
         "path": "/Applications/SwanSong.app",
-        "version": "0.7.2",
-        "build": "15",
+        "version": "0.8.1",
+        "build": "17",
         "bundle_identifier": "com.regionallyfamous.swansong"
       },
       "route_count": 4,
@@ -437,9 +437,9 @@
     "readiness_assets": {
       "contact_sheet": {
         "member": "preview/contact_sheet.png",
-        "expected_sha256": "8feb22c3632aa4d707448ef6b557ec96c7337930d95895f630960e0fed77cb5f",
+        "expected_sha256": "efcac4f12e89169955e137717569659ef5b720784861196ec2a2316d575113ea",
         "exists": true,
-        "sha256": "8feb22c3632aa4d707448ef6b557ec96c7337930d95895f630960e0fed77cb5f"
+        "sha256": "efcac4f12e89169955e137717569659ef5b720784861196ec2a2316d575113ea"
       },
       "review_sheets": {
         "scene_preview_sheet": {
@@ -494,9 +494,9 @@
         },
         {
           "member": "assets/sources/game_spec.json",
-          "expected_sha256": "5f973187a29e60f51386a1fa114b9995d79e76ef38855368c400051af15ba684",
+          "expected_sha256": "368320c83a64b6ba44ecb6b8ab950745252d9ae35023a8acce4f8af889954a43",
           "exists": true,
-          "sha256": "5f973187a29e60f51386a1fa114b9995d79e76ef38855368c400051af15ba684"
+          "sha256": "368320c83a64b6ba44ecb6b8ab950745252d9ae35023a8acce4f8af889954a43"
         },
         {
           "member": "assets/sources/imagegen-prompts-v1.md",
@@ -508,9 +508,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "00ebadc78633ef5df5cf303744c803bf50918a08f4098c4d444df9371d2b3199",
+        "expected_sha256": "9c4054de432bb9dbb95f2820d3d3864de077b9abc809fd512fa1861f1e94e9a0",
         "exists": true,
-        "sha256": "00ebadc78633ef5df5cf303744c803bf50918a08f4098c4d444df9371d2b3199"
+        "sha256": "9c4054de432bb9dbb95f2820d3d3864de077b9abc809fd512fa1861f1e94e9a0"
       },
       "packaged_source_count": 8,
       "backgrounds": {
@@ -561,9 +561,9 @@
           },
           {
             "member": "assets/characters/gm_blink.png",
-            "expected_sha256": "a8f14a7e83464bbd7b6acffb905001c02c1211ad7e8b339e15d58e85737b9826",
+            "expected_sha256": "3c0f4da1154a60025c6f6941ad7027b116c4699f7bf2fc402510fc74b93c333e",
             "exists": true,
-            "sha256": "a8f14a7e83464bbd7b6acffb905001c02c1211ad7e8b339e15d58e85737b9826"
+            "sha256": "3c0f4da1154a60025c6f6941ad7027b116c4699f7bf2fc402510fc74b93c333e"
           }
         ],
         "packaged_count": 3,
@@ -578,22 +578,22 @@
     },
     "project": {
       "member": "project/gm-name-tag-crisis.wscvn.json",
-      "bytes": 169587,
-      "sha256": "46d4e7a13de85cd90a8b0af609f83d8009909eef72863343fdd5cfebe12e04bf"
+      "bytes": 169599,
+      "sha256": "d8f1dc4fe0853e08a1fc1439ee2324fed5e537055adb6e67f4885d054aea9bb1"
     },
     "rom": {
       "member": "rom/gm-name-tag-crisis.wsc",
       "bytes": 8388608,
-      "sha256": "ec34f092defc3b3926b9903809b7989ae364f3fdfbe786e43f11c2c6378ffccf",
-      "md5": "0x424d4edea540b49849c047ca3df079de"
+      "sha256": "dcfb27bd7df83226a63576ff5fcc6d2a1c770adc6c32c8d77f2cfbdd7fb55943",
+      "md5": "0x9e96393c8a94bc1412395603e5ee4015"
     },
     "review_sheets_report": {
       "present": true,
       "member": "reports/review-sheets-report.json",
       "project_file": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json",
-        "bytes": 169587,
-        "sha256": "46d4e7a13de85cd90a8b0af609f83d8009909eef72863343fdd5cfebe12e04bf"
+        "bytes": 169599,
+        "sha256": "d8f1dc4fe0853e08a1fc1439ee2324fed5e537055adb6e67f4885d054aea9bb1"
       },
       "nodes_rendered": 36,
       "preview_node_ids": [
@@ -664,15 +664,15 @@
         "present": true,
         "member": "project/gm-name-tag-crisis.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json",
-        "bytes": 169587,
-        "sha256": "46d4e7a13de85cd90a8b0af609f83d8009909eef72863343fdd5cfebe12e04bf"
+        "bytes": 169599,
+        "sha256": "d8f1dc4fe0853e08a1fc1439ee2324fed5e537055adb6e67f4885d054aea9bb1"
       },
       "audit": {
         "present": true,
         "member": "project/gm-name-tag-crisis.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json",
-        "bytes": 169587,
-        "sha256": "46d4e7a13de85cd90a8b0af609f83d8009909eef72863343fdd5cfebe12e04bf"
+        "bytes": 169599,
+        "sha256": "d8f1dc4fe0853e08a1fc1439ee2324fed5e537055adb6e67f4885d054aea9bb1"
       }
     },
     "audit_rom_binding": {
@@ -680,23 +680,23 @@
       "member": "rom/gm-name-tag-crisis.wsc",
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/runtime-local/gm-name-tag-crisis.wsc",
       "bytes": 8388608,
-      "sha256": "ec34f092defc3b3926b9903809b7989ae364f3fdfbe786e43f11c2c6378ffccf"
+      "sha256": "dcfb27bd7df83226a63576ff5fcc6d2a1c770adc6c32c8d77f2cfbdd7fb55943"
     },
     "manifest_artifacts": {
       "project": {
         "present": true,
         "member": "project/gm-name-tag-crisis.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json",
-        "bytes": 169587,
-        "sha256": "46d4e7a13de85cd90a8b0af609f83d8009909eef72863343fdd5cfebe12e04bf"
+        "bytes": 169599,
+        "sha256": "d8f1dc4fe0853e08a1fc1439ee2324fed5e537055adb6e67f4885d054aea9bb1"
       },
       "rom": {
         "present": true,
         "member": "rom/gm-name-tag-crisis.wsc",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/runtime-local/gm-name-tag-crisis.wsc",
-        "sha256": "ec34f092defc3b3926b9903809b7989ae364f3fdfbe786e43f11c2c6378ffccf",
-        "md5": "0x424d4edea540b49849c047ca3df079de",
-        "checksum": "0xb46d"
+        "sha256": "dcfb27bd7df83226a63576ff5fcc6d2a1c770adc6c32c8d77f2cfbdd7fb55943",
+        "md5": "0x9e96393c8a94bc1412395603e5ee4015",
+        "checksum": "0xbd7d"
       }
     },
     "release_summary": {

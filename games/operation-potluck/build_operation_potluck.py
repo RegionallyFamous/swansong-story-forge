@@ -398,6 +398,8 @@ def derive_rx78_family(master: Image.Image) -> dict[str, Image.Image]:
         eye_regions=blink_regions,
         sensor_points=((38, 37), (56, 35)),
         socket_points=((44, 38), (58, 38)),
+        shutter_points=((38, 37), (56, 35)),
+        shutter_segments=((38, 38, 42, 38), (52, 38, 56, 38)),
     )
     return build_locked_sprite_family(
         neutral,

@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-22T17:47:28.192584+00:00",
+  "generated_at_utc": "2026-07-23T15:23:28.355086+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
@@ -135,7 +135,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.7192,
         "darkest_visible_luma": 0.0,
-        "visible_luma_stddev": 81.7,
+        "visible_luma_stddev": 81.62,
         "face_detail": {
           "box": [
             28,
@@ -144,7 +144,7 @@
             72
           ],
           "visible_colors": 12,
-          "luma_stddev": 83.02
+          "luma_stddev": 82.65
         },
         "green_fringe_pixels": 0,
         "alpha_components": {
@@ -153,7 +153,7 @@
           "largest_component_share": 1.0,
           "tiny_component_count": 0
         },
-        "sha256": "929721052cffd49a7ceff9e7b648167b911254c15a68b60b6f506890557bd848"
+        "sha256": "7ffd086e330fec2f6a87360a4c3618349c8237ffc175e95ec7d4a894d635ba5e"
       },
       "characters/virtue_neutral.png": {
         "kind": "character",
@@ -331,26 +331,26 @@
             "alpha_center_drift": 0.0,
             "alpha_scale_drift": 0.0,
             "delta_from_neutral": {
-              "changed_pixels": 13,
+              "changed_pixels": 18,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
                 39,
                 54,
-                51,
+                55,
                 58
               ],
-              "changed_bbox_area": 48
+              "changed_bbox_area": 64
             },
             "face_delta_from_neutral": {
-              "changed_pixels": 13,
+              "changed_pixels": 18,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
                 15,
                 34,
-                27,
+                31,
                 38
               ],
-              "changed_bbox_area": 48
+              "changed_bbox_area": 64
             },
             "outside_eye_band_changed_pixels": 0
           }
@@ -364,7 +364,7 @@
       "covered_outputs": {
         "characters/virtue_blink.png": {
           "approval": "games/virtue-at-the-coat-check/assets/auditions/virtue-at-the-coat-check-runtime_approval.json",
-          "sha256": "929721052cffd49a7ceff9e7b648167b911254c15a68b60b6f506890557bd848"
+          "sha256": "7ffd086e330fec2f6a87360a4c3618349c8237ffc175e95ec7d4a894d635ba5e"
         },
         "characters/virtue_neutral.png": {
           "approval": "games/virtue-at-the-coat-check/assets/auditions/virtue-at-the-coat-check-runtime_approval.json",

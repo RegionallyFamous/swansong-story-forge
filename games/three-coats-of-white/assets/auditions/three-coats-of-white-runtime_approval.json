@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "approval_type": "wscvn_sprite_audition_approval",
-  "approved_at": "2026-07-17T02:40:36+00:00",
+  "approved_at": "2026-07-23T13:09:20+00:00",
   "reviewer": "codex",
-  "notes": "Runtime-ready neutral/talk/blink families visually inspected.",
+  "notes": "Inspected exact runtime neutral/talk/blink family at native and enlarged scale after shutter migration. Mechanical sensors compress to localized one-pixel shutter slits; bodies, sockets, palettes, alpha, and silhouettes stay locked.",
   "character": "generic",
   "sheet_kind": "animation",
   "runtime_ready": true,
@@ -23,7 +23,7 @@
     },
     {
       "path": "scripts/wscvn_sprite_family.py",
-      "sha256": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
+      "sha256": "3ebf274e1f493bd10bc06be29936eda8c43d6e85e0d7cd5d4ddcd980d1bbc1aa"
     }
   ],
   "quality": {
@@ -53,17 +53,17 @@
   },
   "audition_report": {
     "path": "games/three-coats-of-white/assets/auditions/three-coats-of-white-runtime-audition.json",
-    "sha256": "ec4e905df8a83cb2b37e9e851a3765b14e7df1a8db3d36ff86a2c3fc753297b5"
+    "sha256": "27055f4e38ece8b0dddbaeb38a2abdb3a1f17f42c2536341627e799f60b53c76"
   },
   "audition_png": {
     "path": "games/three-coats-of-white/assets/auditions/three-coats-of-white-runtime-audition.png",
-    "sha256": "2ca146c1f092cbe359e43222b813d133434c7b88c09fdcecb715f84e8d3fbbc8"
+    "sha256": "a4f2b0017e1cceead84018fc7f7f8d5c6040ca70abc60356d5f7934e58b3ad2a"
   },
   "sources": [
     {
       "label": "mkii",
       "path": "games/three-coats-of-white/assets/auditions/mkii-runtime-animation.png",
-      "sha256": "5ede56937a1ee5343ce9510de80324882c05a75d0ddbc89ea2bbf62387038d4f"
+      "sha256": "b0956a44c27d9c65b3a0d4138e84b806b4877fe87efb23429ad2d361966d5e3f"
     }
   ],
   "covered_outputs": [
@@ -77,7 +77,7 @@
     },
     {
       "path": "games/three-coats-of-white/assets/characters/mkii_blink.png",
-      "sha256": "d2e501748d144833e3b14991c9c2bdba4bf11dccbc9e111babddf7b8ecfea857"
+      "sha256": "fec781460e847af89e27266f8f871b1bc793a02ae3a79ec01ed93e9a10d5ea62"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-22T17:47:27.927064+00:00",
+  "generated_at_utc": "2026-07-23T15:23:28.094561+00:00",
   "readiness_scope": "Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.",
   "errors": [],
   "warnings": [],
@@ -54,8 +54,8 @@
     },
     "project_file": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/projects/virtue-at-the-coat-check.wscvn.json",
-      "bytes": 172517,
-      "sha256": "33a3c613441c696c5793039edd0ba10f0c64abbb35eb33f523bb0386091245dd"
+      "bytes": 172513,
+      "sha256": "f340b0307c3c34057a4db790a5a0e5a8dbd671d00f402a6d6c87ded19564e938"
     },
     "project_counts": {
       "name": "Virtue at the Coat Check",
@@ -277,7 +277,7 @@
       {
         "id": "char_virtue_blink",
         "orig_name": "virtue_blink.png",
-        "embedded_sha256": "929721052cffd49a7ceff9e7b648167b911254c15a68b60b6f506890557bd848",
+        "embedded_sha256": "7ffd086e330fec2f6a87360a4c3618349c8237ffc175e95ec7d4a894d635ba5e",
         "size": [
           96,
           128
@@ -288,7 +288,7 @@
         "rgb444_snapped": true,
         "alpha_coverage": 0.4753,
         "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/assets/characters/virtue_blink.png",
-        "local_sha256": "929721052cffd49a7ceff9e7b648167b911254c15a68b60b6f506890557bd848"
+        "local_sha256": "7ffd086e330fec2f6a87360a4c3618349c8237ffc175e95ec7d4a894d635ba5e"
       }
     ],
     "sfx": [],
@@ -355,7 +355,7 @@
           "talk": "char_virtue_talk",
           "blink": "char_virtue_blink",
           "talk_face_delta": 1.757,
-          "blink_face_delta": 0.348,
+          "blink_face_delta": 0.551,
           "talk_alpha_delta": 0.0,
           "blink_alpha_delta": 0.0,
           "talk_animation_change": {
@@ -384,18 +384,18 @@
               96,
               128
             ],
-            "changed_pixels": 13,
+            "changed_pixels": 18,
             "changed_bbox": [
               39,
               54,
-              51,
+              55,
               58
             ],
-            "changed_bbox_area": 48,
-            "changed_region_share": 0.003906,
-            "global_changed_share": 0.001058,
-            "face_changed_pixels": 13,
-            "face_changed_share": 0.006155,
+            "changed_bbox_area": 64,
+            "changed_region_share": 0.005208,
+            "global_changed_share": 0.001465,
+            "face_changed_pixels": 18,
+            "face_changed_share": 0.008523,
             "outside_face_pixels": 10176,
             "outside_face_changed_pixels": 0,
             "outside_face_changed_share": 0.0
@@ -491,8 +491,8 @@
         },
         {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/assets/sources/game_spec.json",
-          "bytes": 21523,
-          "sha256": "9222aa883b7216b00702cc1487b1386bfea75ac664348c245f24d3c55f43f737",
+          "bytes": 21633,
+          "sha256": "9e5a3460901f8e35bad4efc8d4d38c7cbfb33d2dd76c20d50eed6699bd9280e6",
           "categories": []
         },
         {
@@ -506,8 +506,8 @@
     "contact_sheet": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/assets/contact_sheet.png",
       "exists": true,
-      "bytes": 60496,
-      "sha256": "eb7ca79131416273e475f0b1779ae759e55e1274181552b8ddc10f0fa408a4b5",
+      "bytes": 60507,
+      "sha256": "88f14c6b5daca91d85e224b1de91c0b313a80f58624e96ef6dd51a140c6cdcb0",
       "size": [
         478,
         510
@@ -545,7 +545,7 @@
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/reports/review-sheets-report.json",
         "exists": true,
         "bytes": 24076,
-        "sha256": "7122ff2871ffce06d7f97b43a73941d4106fa2122f3a3f1561f30829f7bebb24",
+        "sha256": "bc7ddd748e893b61838dc492825e0b669a77aa13f6c016e5a00e8b5d07b1def0",
         "ok": true,
         "review_sheet_schema_version": 2,
         "font": {
@@ -557,8 +557,8 @@
         "project_file": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/projects/virtue-at-the-coat-check.wscvn.json",
           "exists": true,
-          "bytes": 172517,
-          "sha256": "33a3c613441c696c5793039edd0ba10f0c64abbb35eb33f523bb0386091245dd"
+          "bytes": 172513,
+          "sha256": "f340b0307c3c34057a4db790a5a0e5a8dbd671d00f402a6d6c87ded19564e938"
         },
         "nodes_rendered": 43,
         "preview_node_ids": [

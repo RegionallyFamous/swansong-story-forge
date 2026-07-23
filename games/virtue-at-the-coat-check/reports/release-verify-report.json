@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/releases/20260722T174858Z-dca321470d4c.zip",
-      "bytes": 12875877,
-      "sha256": "d4be3f1c3a046a9c4d0d89bb989a5cf2ca52a9dd9df782a94d379e693cafca89"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/releases/20260723T152455Z-615b480d51ed.zip",
+      "bytes": 12872771,
+      "sha256": "de73e4a8c83bcefb1cf3e6b15065831e55baa388a0cafd01bea20b025bf509f6"
     },
     "entries": 45,
     "members": 45,
@@ -30,8 +30,8 @@
       "asset_builder": {
         "member": "source/build_virtue_at_the_coat_check.py",
         "exists": true,
-        "bytes": 22783,
-        "sha256": "413680629946312a7eddd6d30405a515a2dca5558a4de6d4ec3d2ad022922a57"
+        "bytes": 23181,
+        "sha256": "8ac9a961f7a8bf3090f9d184bf59e7de6b203b654e0dc2962b1fb8e84c328d67"
       },
       "qa_report": {
         "member": "reports/virtue-at-the-coat-check-qa-report.json",
@@ -47,18 +47,18 @@
         {
           "member": "runtime/src/main.c",
           "exists": true,
-          "bytes": 105459,
-          "sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b",
-          "manifest_bytes": 105459,
-          "manifest_sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b"
+          "bytes": 105606,
+          "sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a",
+          "manifest_bytes": 105606,
+          "manifest_sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a"
         },
         {
           "member": "runtime/src/game_types.h",
           "exists": true,
-          "bytes": 6635,
-          "sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b",
-          "manifest_bytes": 6635,
-          "manifest_sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b"
+          "bytes": 6650,
+          "sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec",
+          "manifest_bytes": 6650,
+          "manifest_sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec"
         },
         {
           "member": "runtime/src/font.h",
@@ -71,10 +71,10 @@
         {
           "member": "runtime/tools/convert_json.py",
           "exists": true,
-          "bytes": 88024,
-          "sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb",
-          "manifest_bytes": 88024,
-          "manifest_sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb"
+          "bytes": 88977,
+          "sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387",
+          "manifest_bytes": 88977,
+          "manifest_sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387"
         },
         {
           "member": "runtime/Makefile",
@@ -142,8 +142,8 @@
       "schema": "wscvn-swansong-playthrough-v2",
       "app": {
         "path": "/Applications/SwanSong.app",
-        "version": "0.7.2",
-        "build": "15",
+        "version": "0.8.1",
+        "build": "17",
         "bundle_identifier": "com.regionallyfamous.swansong"
       },
       "route_count": 4,
@@ -509,9 +509,9 @@
     "readiness_assets": {
       "contact_sheet": {
         "member": "preview/contact_sheet.png",
-        "expected_sha256": "eb7ca79131416273e475f0b1779ae759e55e1274181552b8ddc10f0fa408a4b5",
+        "expected_sha256": "88f14c6b5daca91d85e224b1de91c0b313a80f58624e96ef6dd51a140c6cdcb0",
         "exists": true,
-        "sha256": "eb7ca79131416273e475f0b1779ae759e55e1274181552b8ddc10f0fa408a4b5"
+        "sha256": "88f14c6b5daca91d85e224b1de91c0b313a80f58624e96ef6dd51a140c6cdcb0"
       },
       "review_sheets": {
         "scene_preview_sheet": {
@@ -566,9 +566,9 @@
         },
         {
           "member": "assets/sources/game_spec.json",
-          "expected_sha256": "9222aa883b7216b00702cc1487b1386bfea75ac664348c245f24d3c55f43f737",
+          "expected_sha256": "9e5a3460901f8e35bad4efc8d4d38c7cbfb33d2dd76c20d50eed6699bd9280e6",
           "exists": true,
-          "sha256": "9222aa883b7216b00702cc1487b1386bfea75ac664348c245f24d3c55f43f737"
+          "sha256": "9e5a3460901f8e35bad4efc8d4d38c7cbfb33d2dd76c20d50eed6699bd9280e6"
         },
         {
           "member": "assets/sources/imagegen-prompts-v1.md",
@@ -580,9 +580,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "7122ff2871ffce06d7f97b43a73941d4106fa2122f3a3f1561f30829f7bebb24",
+        "expected_sha256": "bc7ddd748e893b61838dc492825e0b669a77aa13f6c016e5a00e8b5d07b1def0",
         "exists": true,
-        "sha256": "7122ff2871ffce06d7f97b43a73941d4106fa2122f3a3f1561f30829f7bebb24"
+        "sha256": "bc7ddd748e893b61838dc492825e0b669a77aa13f6c016e5a00e8b5d07b1def0"
       },
       "packaged_source_count": 8,
       "backgrounds": {
@@ -633,9 +633,9 @@
           },
           {
             "member": "assets/characters/virtue_blink.png",
-            "expected_sha256": "929721052cffd49a7ceff9e7b648167b911254c15a68b60b6f506890557bd848",
+            "expected_sha256": "7ffd086e330fec2f6a87360a4c3618349c8237ffc175e95ec7d4a894d635ba5e",
             "exists": true,
-            "sha256": "929721052cffd49a7ceff9e7b648167b911254c15a68b60b6f506890557bd848"
+            "sha256": "7ffd086e330fec2f6a87360a4c3618349c8237ffc175e95ec7d4a894d635ba5e"
           }
         ],
         "packaged_count": 3,
@@ -650,22 +650,22 @@
     },
     "project": {
       "member": "project/virtue-at-the-coat-check.wscvn.json",
-      "bytes": 172517,
-      "sha256": "33a3c613441c696c5793039edd0ba10f0c64abbb35eb33f523bb0386091245dd"
+      "bytes": 172513,
+      "sha256": "f340b0307c3c34057a4db790a5a0e5a8dbd671d00f402a6d6c87ded19564e938"
     },
     "rom": {
       "member": "rom/virtue-at-the-coat-check.wsc",
       "bytes": 8388608,
-      "sha256": "dca321470d4c1d0039fb6dc1b4173ac2da5180222c6bb65137c0f5eb93c94a9b",
-      "md5": "0x40502185a65d77faf6132d7669b52094"
+      "sha256": "615b480d51edf0e9a041a8bf5f32a0526593005a1761dd8f95838d7d177044d5",
+      "md5": "0x33d37f7535e8953487d2748e8f08e33d"
     },
     "review_sheets_report": {
       "present": true,
       "member": "reports/review-sheets-report.json",
       "project_file": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/projects/virtue-at-the-coat-check.wscvn.json",
-        "bytes": 172517,
-        "sha256": "33a3c613441c696c5793039edd0ba10f0c64abbb35eb33f523bb0386091245dd"
+        "bytes": 172513,
+        "sha256": "f340b0307c3c34057a4db790a5a0e5a8dbd671d00f402a6d6c87ded19564e938"
       },
       "nodes_rendered": 43,
       "preview_node_ids": [
@@ -743,15 +743,15 @@
         "present": true,
         "member": "project/virtue-at-the-coat-check.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/projects/virtue-at-the-coat-check.wscvn.json",
-        "bytes": 172517,
-        "sha256": "33a3c613441c696c5793039edd0ba10f0c64abbb35eb33f523bb0386091245dd"
+        "bytes": 172513,
+        "sha256": "f340b0307c3c34057a4db790a5a0e5a8dbd671d00f402a6d6c87ded19564e938"
       },
       "audit": {
         "present": true,
         "member": "project/virtue-at-the-coat-check.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/projects/virtue-at-the-coat-check.wscvn.json",
-        "bytes": 172517,
-        "sha256": "33a3c613441c696c5793039edd0ba10f0c64abbb35eb33f523bb0386091245dd"
+        "bytes": 172513,
+        "sha256": "f340b0307c3c34057a4db790a5a0e5a8dbd671d00f402a6d6c87ded19564e938"
       }
     },
     "audit_rom_binding": {
@@ -759,23 +759,23 @@
       "member": "rom/virtue-at-the-coat-check.wsc",
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/runtime-local/virtue-at-the-coat-check.wsc",
       "bytes": 8388608,
-      "sha256": "dca321470d4c1d0039fb6dc1b4173ac2da5180222c6bb65137c0f5eb93c94a9b"
+      "sha256": "615b480d51edf0e9a041a8bf5f32a0526593005a1761dd8f95838d7d177044d5"
     },
     "manifest_artifacts": {
       "project": {
         "present": true,
         "member": "project/virtue-at-the-coat-check.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/projects/virtue-at-the-coat-check.wscvn.json",
-        "bytes": 172517,
-        "sha256": "33a3c613441c696c5793039edd0ba10f0c64abbb35eb33f523bb0386091245dd"
+        "bytes": 172513,
+        "sha256": "f340b0307c3c34057a4db790a5a0e5a8dbd671d00f402a6d6c87ded19564e938"
       },
       "rom": {
         "present": true,
         "member": "rom/virtue-at-the-coat-check.wsc",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/runtime-local/virtue-at-the-coat-check.wsc",
-        "sha256": "dca321470d4c1d0039fb6dc1b4173ac2da5180222c6bb65137c0f5eb93c94a9b",
-        "md5": "0x40502185a65d77faf6132d7669b52094",
-        "checksum": "0xfeb2"
+        "sha256": "615b480d51edf0e9a041a8bf5f32a0526593005a1761dd8f95838d7d177044d5",
+        "md5": "0x33d37f7535e8953487d2748e8f08e33d",
+        "checksum": "0x2c34"
       }
     },
     "release_summary": {

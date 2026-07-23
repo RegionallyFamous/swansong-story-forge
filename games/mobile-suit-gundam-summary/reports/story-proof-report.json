@@ -1,0 +1,1883 @@
+{
+  "schema": "wscvn-story-proof-report-v1",
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "bindings": {
+    "contract": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/assets/sources/story-proof.json",
+      "sha256": "9185b6f30302dbb76199c49121177d8436dbc311bf46781b53cb173be16cf4bb"
+    },
+    "project": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/projects/mobile-suit-gundam-summary.wscvn.json",
+      "sha256": "9f918c5e15458b50ea9d8f969e1d45f24ac4405e25a69a9a1b305b9725ea4261"
+    },
+    "playthrough": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/reports/swansong-playthrough-report.json",
+      "sha256": "4a3cea6248c64bb9366c1ed01df17bdcc4635f594a4318a3db5db9ec4c20ba22"
+    },
+    "rom": {
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/mobile-suit-gundam-summary/runtime-local/mobile-suit-gundam-summary.wsc",
+      "bytes": 8388608,
+      "sha256": "beb02fecfff5f1c4e6e45fd06c688e17a9f3d97fe10fa67332f1cb8f3fcc30d7",
+      "stored_checksum": "0x4bb0",
+      "computed_checksum": "0x4bb0",
+      "checksum_valid": true,
+      "footer_valid": true
+    },
+    "swansong_engine": {
+      "dylib": "/Applications/SwanSong.app/Contents/Frameworks/libSwanAresEngine.dylib",
+      "dylib_bytes": 2685168,
+      "dylib_sha256": "134b86092d9ac9327cd821c9cf950e7371b112e18989efdd41c8687b6714d1aa",
+      "backend": "ares",
+      "build_id": "ares-752f747f816f725232ba462468d3d7f4ca6142e5-swan-abi10",
+      "abi_version": 10,
+      "abi_probe_attempts": [
+        7,
+        8,
+        6,
+        9,
+        5,
+        10
+      ],
+      "internal_ram_bytes": 65536
+    }
+  },
+  "coverage": {
+    "checkpoints_proven": 8,
+    "checkpoints_declared": 8,
+    "routes_proven": 4,
+    "routes_executed": 4,
+    "complete": true
+  },
+  "checkpoints": [
+    {
+      "id": "proof-tour-contract",
+      "label": "The museum promises complete causal coverage",
+      "story": {
+        "turn": "The docents accept a twenty-minute closing deadline without reducing the war to trophy labels.",
+        "consequence": "Every omission must be justified rather than hidden.",
+        "setup_ids": [
+          "closing-clock",
+          "tour-ticket"
+        ],
+        "payoff_ids": []
+      },
+      "ok": true,
+      "errors": [],
+      "variants": [
+        {
+          "id": "all-routes",
+          "node_id": "tour_01",
+          "routes": [
+            "route-1",
+            "route-2",
+            "route-3",
+            "route-4"
+          ],
+          "ok": true,
+          "errors": [],
+          "checks": [
+            {
+              "name": "project-node",
+              "ok": true,
+              "expected": "tour_01",
+              "actual": "tour_01"
+            },
+            {
+              "name": "route-selection",
+              "ok": true,
+              "expected": "one or more executed routes",
+              "actual": [
+                "route-1",
+                "route-2",
+                "route-3",
+                "route-4"
+              ]
+            },
+            {
+              "name": "background",
+              "ok": true,
+              "expected": "bg_main",
+              "actual": "bg_main"
+            },
+            {
+              "name": "character",
+              "ok": true,
+              "expected": "char_rx78_neutral",
+              "actual": "char_rx78_neutral"
+            },
+            {
+              "name": "animation",
+              "ok": true,
+              "expected": "blink",
+              "actual": "blink"
+            },
+            {
+              "name": "transition",
+              "ok": true,
+              "expected": "fade",
+              "actual": "fade"
+            },
+            {
+              "name": "reachable-next",
+              "ok": true,
+              "expected": [
+                "tour_02"
+              ],
+              "actual": [
+                "tour_02"
+              ]
+            },
+            {
+              "name": "route-1:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-1:runtime-node",
+              "ok": true,
+              "expected": "tour_01",
+              "actual": "tour_01"
+            },
+            {
+              "name": "route-1:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-1:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-1:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.169995
+              }
+            },
+            {
+              "name": "route-2:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-2:runtime-node",
+              "ok": true,
+              "expected": "tour_01",
+              "actual": "tour_01"
+            },
+            {
+              "name": "route-2:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-2:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-2:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.170128
+              }
+            },
+            {
+              "name": "route-3:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-3:runtime-node",
+              "ok": true,
+              "expected": "tour_01",
+              "actual": "tour_01"
+            },
+            {
+              "name": "route-3:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-3:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-3:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.169995
+              }
+            },
+            {
+              "name": "route-4:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-4:runtime-node",
+              "ok": true,
+              "expected": "tour_01",
+              "actual": "tour_01"
+            },
+            {
+              "name": "route-4:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-4:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-4:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.169995
+              }
+            }
+          ]
+        }
+      ],
+      "interaction_proof": null
+    },
+    {
+      "id": "proof-side-seven",
+      "label": "The war becomes a refugee story",
+      "story": {
+        "turn": "An unauthorized attack forces Amuro into Gundam.",
+        "consequence": "White Base is crewed by whoever survived.",
+        "setup_ids": [],
+        "payoff_ids": []
+      },
+      "ok": true,
+      "errors": [],
+      "variants": [
+        {
+          "id": "all-routes",
+          "node_id": "tour_04",
+          "routes": [
+            "route-1",
+            "route-2",
+            "route-3",
+            "route-4"
+          ],
+          "ok": true,
+          "errors": [],
+          "checks": [
+            {
+              "name": "project-node",
+              "ok": true,
+              "expected": "tour_04",
+              "actual": "tour_04"
+            },
+            {
+              "name": "route-selection",
+              "ok": true,
+              "expected": "one or more executed routes",
+              "actual": [
+                "route-1",
+                "route-2",
+                "route-3",
+                "route-4"
+              ]
+            },
+            {
+              "name": "background",
+              "ok": true,
+              "expected": "bg_end_a",
+              "actual": "bg_end_a"
+            },
+            {
+              "name": "character",
+              "ok": true,
+              "expected": "char_rx78_neutral",
+              "actual": "char_rx78_neutral"
+            },
+            {
+              "name": "animation",
+              "ok": true,
+              "expected": "blink",
+              "actual": "blink"
+            },
+            {
+              "name": "transition",
+              "ok": true,
+              "expected": "fade",
+              "actual": "fade"
+            },
+            {
+              "name": "reachable-next",
+              "ok": true,
+              "expected": [
+                "tour_05"
+              ],
+              "actual": [
+                "tour_05"
+              ]
+            },
+            {
+              "name": "route-1:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-1:runtime-node",
+              "ok": true,
+              "expected": "tour_04",
+              "actual": "tour_04"
+            },
+            {
+              "name": "route-1:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-1:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-1:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.169995
+              }
+            },
+            {
+              "name": "route-2:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-2:runtime-node",
+              "ok": true,
+              "expected": "tour_04",
+              "actual": "tour_04"
+            },
+            {
+              "name": "route-2:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-2:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-2:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.170128
+              }
+            },
+            {
+              "name": "route-3:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-3:runtime-node",
+              "ok": true,
+              "expected": "tour_04",
+              "actual": "tour_04"
+            },
+            {
+              "name": "route-3:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-3:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-3:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.169995
+              }
+            },
+            {
+              "name": "route-4:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-4:runtime-node",
+              "ok": true,
+              "expected": "tour_04",
+              "actual": "tour_04"
+            },
+            {
+              "name": "route-4:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-4:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-4:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.169995
+              }
+            }
+          ]
+        }
+      ],
+      "interaction_proof": null
+    },
+    {
+      "id": "proof-first-lens",
+      "label": "The player chooses emphasis without rewriting canon",
+      "story": {
+        "turn": "The same Earth campaign can be read through crew or strategy.",
+        "consequence": "Both paths preserve Garma's fall and the full chronology.",
+        "interaction": {
+          "kind": "canon-safe lens choice",
+          "failure_progresses": true
+        },
+        "setup_ids": [],
+        "payoff_ids": []
+      },
+      "ok": true,
+      "errors": [],
+      "variants": [
+        {
+          "id": "all-routes",
+          "node_id": "lens_choice",
+          "routes": [
+            "route-1",
+            "route-2",
+            "route-3",
+            "route-4"
+          ],
+          "ok": true,
+          "errors": [],
+          "checks": [
+            {
+              "name": "project-node",
+              "ok": true,
+              "expected": "lens_choice",
+              "actual": "lens_choice"
+            },
+            {
+              "name": "route-selection",
+              "ok": true,
+              "expected": "one or more executed routes",
+              "actual": [
+                "route-1",
+                "route-2",
+                "route-3",
+                "route-4"
+              ]
+            },
+            {
+              "name": "background",
+              "ok": true,
+              "expected": "bg_main",
+              "actual": "bg_main"
+            },
+            {
+              "name": "character",
+              "ok": true,
+              "expected": "char_rx78_neutral",
+              "actual": "char_rx78_neutral"
+            },
+            {
+              "name": "animation",
+              "ok": true,
+              "expected": "blink",
+              "actual": "blink"
+            },
+            {
+              "name": "transition",
+              "ok": true,
+              "expected": "fade",
+              "actual": "fade"
+            },
+            {
+              "name": "reachable-next",
+              "ok": true,
+              "expected": [
+                "warmap_01",
+                "whitebase_01"
+              ],
+              "actual": [
+                "warmap_01",
+                "whitebase_01"
+              ]
+            },
+            {
+              "name": "route-1:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-1:runtime-node",
+              "ok": true,
+              "expected": "lens_choice",
+              "actual": "lens_choice"
+            },
+            {
+              "name": "route-1:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-2:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-2:runtime-node",
+              "ok": true,
+              "expected": "lens_choice",
+              "actual": "lens_choice"
+            },
+            {
+              "name": "route-2:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-3:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-3:runtime-node",
+              "ok": true,
+              "expected": "lens_choice",
+              "actual": "lens_choice"
+            },
+            {
+              "name": "route-3:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-4:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-4:runtime-node",
+              "ok": true,
+              "expected": "lens_choice",
+              "actual": "lens_choice"
+            },
+            {
+              "name": "route-4:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            }
+          ]
+        }
+      ],
+      "interaction_proof": {
+        "kind": "canon-safe lens choice",
+        "failure_progresses_declared": true,
+        "choice_targets": [
+          "warmap_01",
+          "whitebase_01"
+        ],
+        "targets_reaching_completed_routes": [
+          "warmap_01",
+          "whitebase_01"
+        ],
+        "ok": true
+      }
+    },
+    {
+      "id": "proof-earth-cost",
+      "label": "Victory accumulates human cost",
+      "story": {
+        "turn": "Ryu and Matilda die as White Base becomes strategically important.",
+        "consequence": "Amuro experiences Odessa as bereavement, not triumph.",
+        "setup_ids": [],
+        "payoff_ids": [
+          "names-on-glass"
+        ]
+      },
+      "ok": true,
+      "errors": [],
+      "variants": [
+        {
+          "id": "all-routes",
+          "node_id": "earth_04",
+          "routes": [
+            "route-1",
+            "route-2",
+            "route-3",
+            "route-4"
+          ],
+          "ok": true,
+          "errors": [],
+          "checks": [
+            {
+              "name": "project-node",
+              "ok": true,
+              "expected": "earth_04",
+              "actual": "earth_04"
+            },
+            {
+              "name": "route-selection",
+              "ok": true,
+              "expected": "one or more executed routes",
+              "actual": [
+                "route-1",
+                "route-2",
+                "route-3",
+                "route-4"
+              ]
+            },
+            {
+              "name": "background",
+              "ok": true,
+              "expected": "bg_end_a",
+              "actual": "bg_end_a"
+            },
+            {
+              "name": "character",
+              "ok": true,
+              "expected": "char_rx78_neutral",
+              "actual": "char_rx78_neutral"
+            },
+            {
+              "name": "animation",
+              "ok": true,
+              "expected": "blink",
+              "actual": "blink"
+            },
+            {
+              "name": "transition",
+              "ok": true,
+              "expected": "fade",
+              "actual": "fade"
+            },
+            {
+              "name": "reachable-next",
+              "ok": true,
+              "expected": [
+                "earth_05"
+              ],
+              "actual": [
+                "earth_05"
+              ]
+            },
+            {
+              "name": "route-1:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-1:runtime-node",
+              "ok": true,
+              "expected": "earth_04",
+              "actual": "earth_04"
+            },
+            {
+              "name": "route-1:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-1:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-1:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.169995
+              }
+            },
+            {
+              "name": "route-2:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-2:runtime-node",
+              "ok": true,
+              "expected": "earth_04",
+              "actual": "earth_04"
+            },
+            {
+              "name": "route-2:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-2:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-2:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.170128
+              }
+            },
+            {
+              "name": "route-3:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-3:runtime-node",
+              "ok": true,
+              "expected": "earth_04",
+              "actual": "earth_04"
+            },
+            {
+              "name": "route-3:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-3:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-3:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.169995
+              }
+            },
+            {
+              "name": "route-4:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-4:runtime-node",
+              "ok": true,
+              "expected": "earth_04",
+              "actual": "earth_04"
+            },
+            {
+              "name": "route-4:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-4:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-4:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.169995
+              }
+            }
+          ]
+        }
+      ],
+      "interaction_proof": null
+    },
+    {
+      "id": "proof-final-lens",
+      "label": "The player chooses the ending's interpretive lens",
+      "story": {
+        "turn": "People and power lenses diverge in presentation, not facts.",
+        "consequence": "All routes still cover Solomon through Escape.",
+        "interaction": {
+          "kind": "theme-bearing lens choice",
+          "failure_progresses": true
+        },
+        "setup_ids": [],
+        "payoff_ids": []
+      },
+      "ok": true,
+      "errors": [],
+      "variants": [
+        {
+          "id": "all-routes",
+          "node_id": "meaning_choice",
+          "routes": [
+            "route-1",
+            "route-2",
+            "route-3",
+            "route-4"
+          ],
+          "ok": true,
+          "errors": [],
+          "checks": [
+            {
+              "name": "project-node",
+              "ok": true,
+              "expected": "meaning_choice",
+              "actual": "meaning_choice"
+            },
+            {
+              "name": "route-selection",
+              "ok": true,
+              "expected": "one or more executed routes",
+              "actual": [
+                "route-1",
+                "route-2",
+                "route-3",
+                "route-4"
+              ]
+            },
+            {
+              "name": "background",
+              "ok": true,
+              "expected": "bg_main",
+              "actual": "bg_main"
+            },
+            {
+              "name": "character",
+              "ok": true,
+              "expected": "char_rx78_neutral",
+              "actual": "char_rx78_neutral"
+            },
+            {
+              "name": "animation",
+              "ok": true,
+              "expected": "blink",
+              "actual": "blink"
+            },
+            {
+              "name": "transition",
+              "ok": true,
+              "expected": "fade",
+              "actual": "fade"
+            },
+            {
+              "name": "reachable-next",
+              "ok": true,
+              "expected": [
+                "people_01",
+                "power_01"
+              ],
+              "actual": [
+                "people_01",
+                "power_01"
+              ]
+            },
+            {
+              "name": "route-1:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-1:runtime-node",
+              "ok": true,
+              "expected": "meaning_choice",
+              "actual": "meaning_choice"
+            },
+            {
+              "name": "route-1:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-2:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-2:runtime-node",
+              "ok": true,
+              "expected": "meaning_choice",
+              "actual": "meaning_choice"
+            },
+            {
+              "name": "route-2:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-3:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-3:runtime-node",
+              "ok": true,
+              "expected": "meaning_choice",
+              "actual": "meaning_choice"
+            },
+            {
+              "name": "route-3:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-4:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-4:runtime-node",
+              "ok": true,
+              "expected": "meaning_choice",
+              "actual": "meaning_choice"
+            },
+            {
+              "name": "route-4:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            }
+          ]
+        }
+      ],
+      "interaction_proof": {
+        "kind": "theme-bearing lens choice",
+        "failure_progresses_declared": true,
+        "choice_targets": [
+          "people_01",
+          "power_01"
+        ],
+        "targets_reaching_completed_routes": [
+          "people_01",
+          "power_01"
+        ],
+        "ok": true
+      }
+    },
+    {
+      "id": "proof-newtype-tragedy",
+      "label": "Understanding is converted into warfare",
+      "story": {
+        "turn": "Amuro and Lalah understand one another, but Lalah dies protecting Char.",
+        "consequence": "Connection becomes renewed rivalry.",
+        "setup_ids": [
+          "newtype-connection"
+        ],
+        "payoff_ids": [
+          "names-on-glass"
+        ]
+      },
+      "ok": true,
+      "errors": [],
+      "variants": [
+        {
+          "id": "people-lens",
+          "node_id": "people_03",
+          "routes": [
+            "route-1",
+            "route-3"
+          ],
+          "ok": true,
+          "errors": [],
+          "checks": [
+            {
+              "name": "project-node",
+              "ok": true,
+              "expected": "people_03",
+              "actual": "people_03"
+            },
+            {
+              "name": "route-selection",
+              "ok": true,
+              "expected": "one or more executed routes",
+              "actual": [
+                "route-1",
+                "route-3"
+              ]
+            },
+            {
+              "name": "background",
+              "ok": true,
+              "expected": "bg_main",
+              "actual": "bg_main"
+            },
+            {
+              "name": "character",
+              "ok": true,
+              "expected": "char_rx78_neutral",
+              "actual": "char_rx78_neutral"
+            },
+            {
+              "name": "animation",
+              "ok": true,
+              "expected": "blink",
+              "actual": "blink"
+            },
+            {
+              "name": "transition",
+              "ok": true,
+              "expected": "fade",
+              "actual": "fade"
+            },
+            {
+              "name": "reachable-next",
+              "ok": true,
+              "expected": [
+                "people_04"
+              ],
+              "actual": [
+                "people_04"
+              ]
+            },
+            {
+              "name": "route-1:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-1:runtime-node",
+              "ok": true,
+              "expected": "people_03",
+              "actual": "people_03"
+            },
+            {
+              "name": "route-1:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-1:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-1:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.169995
+              }
+            },
+            {
+              "name": "route-3:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-3:runtime-node",
+              "ok": true,
+              "expected": "people_03",
+              "actual": "people_03"
+            },
+            {
+              "name": "route-3:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-3:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-3:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.169995
+              }
+            }
+          ]
+        },
+        {
+          "id": "power-lens",
+          "node_id": "power_03",
+          "routes": [
+            "route-2",
+            "route-4"
+          ],
+          "ok": true,
+          "errors": [],
+          "checks": [
+            {
+              "name": "project-node",
+              "ok": true,
+              "expected": "power_03",
+              "actual": "power_03"
+            },
+            {
+              "name": "route-selection",
+              "ok": true,
+              "expected": "one or more executed routes",
+              "actual": [
+                "route-2",
+                "route-4"
+              ]
+            },
+            {
+              "name": "background",
+              "ok": true,
+              "expected": "bg_main",
+              "actual": "bg_main"
+            },
+            {
+              "name": "character",
+              "ok": true,
+              "expected": "char_zaku_neutral",
+              "actual": "char_zaku_neutral"
+            },
+            {
+              "name": "animation",
+              "ok": true,
+              "expected": "blink",
+              "actual": "blink"
+            },
+            {
+              "name": "transition",
+              "ok": true,
+              "expected": "fade",
+              "actual": "fade"
+            },
+            {
+              "name": "reachable-next",
+              "ok": true,
+              "expected": [
+                "power_04"
+              ],
+              "actual": [
+                "power_04"
+              ]
+            },
+            {
+              "name": "route-2:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-2:runtime-node",
+              "ok": true,
+              "expected": "power_03",
+              "actual": "power_03"
+            },
+            {
+              "name": "route-2:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-2:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-2:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.170128
+              }
+            },
+            {
+              "name": "route-4:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-4:runtime-node",
+              "ok": true,
+              "expected": "power_03",
+              "actual": "power_03"
+            },
+            {
+              "name": "route-4:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-4:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-4:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.169995
+              }
+            }
+          ]
+        }
+      ],
+      "interaction_proof": null
+    },
+    {
+      "id": "proof-zabi-collapse",
+      "label": "Zeon's leadership destroys itself",
+      "story": {
+        "turn": "Solar Ray and the Zabi assassinations consume Zeon's command.",
+        "consequence": "A Baoa Qu begins with the regime already collapsing.",
+        "setup_ids": [
+          "zabi-board"
+        ],
+        "payoff_ids": [
+          "zabi-board"
+        ]
+      },
+      "ok": true,
+      "errors": [],
+      "variants": [
+        {
+          "id": "people-lens",
+          "node_id": "people_04",
+          "routes": [
+            "route-1",
+            "route-3"
+          ],
+          "ok": true,
+          "errors": [],
+          "checks": [
+            {
+              "name": "project-node",
+              "ok": true,
+              "expected": "people_04",
+              "actual": "people_04"
+            },
+            {
+              "name": "route-selection",
+              "ok": true,
+              "expected": "one or more executed routes",
+              "actual": [
+                "route-1",
+                "route-3"
+              ]
+            },
+            {
+              "name": "background",
+              "ok": true,
+              "expected": "bg_end_a",
+              "actual": "bg_end_a"
+            },
+            {
+              "name": "character",
+              "ok": true,
+              "expected": "char_zaku_neutral",
+              "actual": "char_zaku_neutral"
+            },
+            {
+              "name": "animation",
+              "ok": true,
+              "expected": "blink",
+              "actual": "blink"
+            },
+            {
+              "name": "transition",
+              "ok": true,
+              "expected": "fade",
+              "actual": "fade"
+            },
+            {
+              "name": "reachable-next",
+              "ok": true,
+              "expected": [
+                "people_05"
+              ],
+              "actual": [
+                "people_05"
+              ]
+            },
+            {
+              "name": "route-1:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-1:runtime-node",
+              "ok": true,
+              "expected": "people_04",
+              "actual": "people_04"
+            },
+            {
+              "name": "route-1:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-1:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-1:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.169995
+              }
+            },
+            {
+              "name": "route-3:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-3:runtime-node",
+              "ok": true,
+              "expected": "people_04",
+              "actual": "people_04"
+            },
+            {
+              "name": "route-3:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-3:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-3:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.169995
+              }
+            }
+          ]
+        },
+        {
+          "id": "power-lens",
+          "node_id": "power_04",
+          "routes": [
+            "route-2",
+            "route-4"
+          ],
+          "ok": true,
+          "errors": [],
+          "checks": [
+            {
+              "name": "project-node",
+              "ok": true,
+              "expected": "power_04",
+              "actual": "power_04"
+            },
+            {
+              "name": "route-selection",
+              "ok": true,
+              "expected": "one or more executed routes",
+              "actual": [
+                "route-2",
+                "route-4"
+              ]
+            },
+            {
+              "name": "background",
+              "ok": true,
+              "expected": "bg_end_a",
+              "actual": "bg_end_a"
+            },
+            {
+              "name": "character",
+              "ok": true,
+              "expected": "char_rx78_neutral",
+              "actual": "char_rx78_neutral"
+            },
+            {
+              "name": "animation",
+              "ok": true,
+              "expected": "blink",
+              "actual": "blink"
+            },
+            {
+              "name": "transition",
+              "ok": true,
+              "expected": "fade",
+              "actual": "fade"
+            },
+            {
+              "name": "reachable-next",
+              "ok": true,
+              "expected": [
+                "power_05"
+              ],
+              "actual": [
+                "power_05"
+              ]
+            },
+            {
+              "name": "route-2:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-2:runtime-node",
+              "ok": true,
+              "expected": "power_04",
+              "actual": "power_04"
+            },
+            {
+              "name": "route-2:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-2:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-2:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.170128
+              }
+            },
+            {
+              "name": "route-4:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-4:runtime-node",
+              "ok": true,
+              "expected": "power_04",
+              "actual": "power_04"
+            },
+            {
+              "name": "route-4:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-4:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-4:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.169995
+              }
+            }
+          ]
+        }
+      ],
+      "interaction_proof": null
+    },
+    {
+      "id": "proof-home",
+      "label": "The machines end and the relationships survive",
+      "story": {
+        "turn": "Amuro and the White Base crew guide one another out.",
+        "consequence": "HERO and VILLAIN are replaced by WITNESS; the ticket ends at HOME.",
+        "setup_ids": [
+          "closing-clock",
+          "tour-ticket",
+          "exit-path"
+        ],
+        "payoff_ids": [
+          "closing-clock",
+          "tour-ticket",
+          "exit-path"
+        ]
+      },
+      "ok": true,
+      "errors": [],
+      "variants": [
+        {
+          "id": "people-ending",
+          "node_id": "people_07",
+          "routes": [
+            "route-1",
+            "route-3"
+          ],
+          "ok": true,
+          "errors": [],
+          "checks": [
+            {
+              "name": "project-node",
+              "ok": true,
+              "expected": "people_07",
+              "actual": "people_07"
+            },
+            {
+              "name": "route-selection",
+              "ok": true,
+              "expected": "one or more executed routes",
+              "actual": [
+                "route-1",
+                "route-3"
+              ]
+            },
+            {
+              "name": "background",
+              "ok": true,
+              "expected": "bg_end_b",
+              "actual": "bg_end_b"
+            },
+            {
+              "name": "character",
+              "ok": true,
+              "expected": null,
+              "actual": null
+            },
+            {
+              "name": "animation",
+              "ok": true,
+              "expected": "none",
+              "actual": "none"
+            },
+            {
+              "name": "transition",
+              "ok": true,
+              "expected": "fade",
+              "actual": "fade"
+            },
+            {
+              "name": "reachable-next",
+              "ok": true,
+              "expected": [
+                "end"
+              ],
+              "actual": [
+                "end"
+              ]
+            },
+            {
+              "name": "route-1:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-1:runtime-node",
+              "ok": true,
+              "expected": "people_07",
+              "actual": "people_07"
+            },
+            {
+              "name": "route-1:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-1:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-1:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.169995
+              }
+            },
+            {
+              "name": "route-1:ending-capture",
+              "ok": true,
+              "expected": "people_07",
+              "actual": "people_07"
+            },
+            {
+              "name": "route-3:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-3:runtime-node",
+              "ok": true,
+              "expected": "people_07",
+              "actual": "people_07"
+            },
+            {
+              "name": "route-3:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-3:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-3:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.169995
+              }
+            },
+            {
+              "name": "route-3:ending-capture",
+              "ok": true,
+              "expected": "people_07",
+              "actual": "people_07"
+            }
+          ]
+        },
+        {
+          "id": "power-ending",
+          "node_id": "power_07",
+          "routes": [
+            "route-2",
+            "route-4"
+          ],
+          "ok": true,
+          "errors": [],
+          "checks": [
+            {
+              "name": "project-node",
+              "ok": true,
+              "expected": "power_07",
+              "actual": "power_07"
+            },
+            {
+              "name": "route-selection",
+              "ok": true,
+              "expected": "one or more executed routes",
+              "actual": [
+                "route-2",
+                "route-4"
+              ]
+            },
+            {
+              "name": "background",
+              "ok": true,
+              "expected": "bg_end_b",
+              "actual": "bg_end_b"
+            },
+            {
+              "name": "character",
+              "ok": true,
+              "expected": null,
+              "actual": null
+            },
+            {
+              "name": "animation",
+              "ok": true,
+              "expected": "none",
+              "actual": "none"
+            },
+            {
+              "name": "transition",
+              "ok": true,
+              "expected": "fade",
+              "actual": "fade"
+            },
+            {
+              "name": "reachable-next",
+              "ok": true,
+              "expected": [
+                "end"
+              ],
+              "actual": [
+                "end"
+              ]
+            },
+            {
+              "name": "route-2:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-2:runtime-node",
+              "ok": true,
+              "expected": "power_07",
+              "actual": "power_07"
+            },
+            {
+              "name": "route-2:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-2:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-2:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.170128
+              }
+            },
+            {
+              "name": "route-2:ending-capture",
+              "ok": true,
+              "expected": "power_07",
+              "actual": "power_07"
+            },
+            {
+              "name": "route-4:executed",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-4:runtime-node",
+              "ok": true,
+              "expected": "power_07",
+              "actual": "power_07"
+            },
+            {
+              "name": "route-4:accepted-input",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-4:fade-continuity",
+              "ok": true,
+              "expected": true,
+              "actual": true
+            },
+            {
+              "name": "route-4:native-audio",
+              "ok": true,
+              "expected": "audible native stream",
+              "actual": {
+                "node_active": true,
+                "peak": 0.169995
+              }
+            },
+            {
+              "name": "route-4:ending-capture",
+              "ok": true,
+              "expected": "power_07",
+              "actual": "power_07"
+            }
+          ]
+        }
+      ],
+      "interaction_proof": null
+    }
+  ]
+}

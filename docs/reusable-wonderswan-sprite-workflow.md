@@ -58,6 +58,13 @@ on the locked neutral frame, recoloring only those components with an existing
 sampled palette color. Broad horizontal face/visor bars are always a failed
 frame even if the pixel-delta guard happens to pass.
 
+Mechanical blinks need a different visual verb from power-off. Fold the
+connected open-sensor component into its sampled socket color, then retain an
+authored 3-8 pixel, one-pixel-high shutter slit in a distinct existing palette
+color. Store the sensor, socket, shutter-color, and shutter-segment coordinates
+per character. If the sensor simply vanishes, reject the frame even when its
+pixel count and mask bounds pass.
+
 Good source sheets have:
 
 - One readable silhouette from hair, shoulders, and collar.
@@ -357,7 +364,8 @@ points, and warm points that can be auditioned against its source sheet.
 
 Blink profiles are stricter. Human eyes use compact one-pixel eyelid arcs
 inside actual eye apertures. Mechanical eyes use tight, per-design mono-eye,
-dual-eye, or visor masks. Never reuse fixed face rectangles. Current gates
+dual-eye, or visor masks plus explicit shutter segments. Never reuse fixed face
+rectangles or accept a fully dark power-off frame as a blink. Current gates
 allow no alpha change, no changed pixel outside the approved eye/sensor band,
 no more than 240 changed pixels, and no more than 18 pixels of vertical change.
 Inspect at native 1x: the metrics prevent morphing but cannot decide whether an

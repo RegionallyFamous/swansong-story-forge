@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-22T17:05:28.714009+00:00",
+  "generated_at_utc": "2026-07-23T14:35:54.611443+00:00",
   "readiness_scope": "Technical readiness only: this gate verifies build-facing project, asset, animation, text, and evidence constraints; passing does not assess aesthetic quality.",
   "errors": [],
   "warnings": [],
@@ -54,8 +54,8 @@
     },
     "project_file": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json",
-      "bytes": 169587,
-      "sha256": "46d4e7a13de85cd90a8b0af609f83d8009909eef72863343fdd5cfebe12e04bf"
+      "bytes": 169599,
+      "sha256": "d8f1dc4fe0853e08a1fc1439ee2324fed5e537055adb6e67f4885d054aea9bb1"
     },
     "project_counts": {
       "name": "The GM Name-Tag Crisis",
@@ -281,7 +281,7 @@
       {
         "id": "char_gm_blink",
         "orig_name": "gm_blink.png",
-        "embedded_sha256": "a8f14a7e83464bbd7b6acffb905001c02c1211ad7e8b339e15d58e85737b9826",
+        "embedded_sha256": "3c0f4da1154a60025c6f6941ad7027b116c4699f7bf2fc402510fc74b93c333e",
         "size": [
           96,
           128
@@ -292,7 +292,7 @@
         "rgb444_snapped": true,
         "alpha_coverage": 0.4246,
         "local_path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/assets/characters/gm_blink.png",
-        "local_sha256": "a8f14a7e83464bbd7b6acffb905001c02c1211ad7e8b339e15d58e85737b9826"
+        "local_sha256": "3c0f4da1154a60025c6f6941ad7027b116c4699f7bf2fc402510fc74b93c333e"
       }
     ],
     "sfx": [],
@@ -359,7 +359,7 @@
           "talk": "char_gm_talk",
           "blink": "char_gm_blink",
           "talk_face_delta": 2.08,
-          "blink_face_delta": 3.039,
+          "blink_face_delta": 2.854,
           "talk_alpha_delta": 0.0,
           "blink_alpha_delta": 0.0,
           "talk_animation_change": {
@@ -388,7 +388,7 @@
               96,
               128
             ],
-            "changed_pixels": 150,
+            "changed_pixels": 142,
             "changed_bbox": [
               33,
               31,
@@ -397,9 +397,9 @@
             ],
             "changed_bbox_area": 180,
             "changed_region_share": 0.014648,
-            "global_changed_share": 0.012207,
-            "face_changed_pixels": 131,
-            "face_changed_share": 0.062027,
+            "global_changed_share": 0.011556,
+            "face_changed_pixels": 123,
+            "face_changed_share": 0.058239,
             "outside_face_pixels": 10176,
             "outside_face_changed_pixels": 19,
             "outside_face_changed_share": 0.001867
@@ -495,8 +495,8 @@
         },
         {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/assets/sources/game_spec.json",
-          "bytes": 21091,
-          "sha256": "5f973187a29e60f51386a1fa114b9995d79e76ef38855368c400051af15ba684",
+          "bytes": 21173,
+          "sha256": "368320c83a64b6ba44ecb6b8ab950745252d9ae35023a8acce4f8af889954a43",
           "categories": []
         },
         {
@@ -510,8 +510,8 @@
     "contact_sheet": {
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/assets/contact_sheet.png",
       "exists": true,
-      "bytes": 64047,
-      "sha256": "8feb22c3632aa4d707448ef6b557ec96c7337930d95895f630960e0fed77cb5f",
+      "bytes": 64060,
+      "sha256": "efcac4f12e89169955e137717569659ef5b720784861196ec2a2316d575113ea",
       "size": [
         478,
         510
@@ -549,7 +549,7 @@
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/reports/review-sheets-report.json",
         "exists": true,
         "bytes": 19941,
-        "sha256": "00ebadc78633ef5df5cf303744c803bf50918a08f4098c4d444df9371d2b3199",
+        "sha256": "9c4054de432bb9dbb95f2820d3d3864de077b9abc809fd512fa1861f1e94e9a0",
         "ok": true,
         "review_sheet_schema_version": 2,
         "font": {
@@ -561,8 +561,8 @@
         "project_file": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/gm-name-tag-crisis/projects/gm-name-tag-crisis.wscvn.json",
           "exists": true,
-          "bytes": 169587,
-          "sha256": "46d4e7a13de85cd90a8b0af609f83d8009909eef72863343fdd5cfebe12e04bf"
+          "bytes": 169599,
+          "sha256": "d8f1dc4fe0853e08a1fc1439ee2324fed5e537055adb6e67f4885d054aea9bb1"
         },
         "nodes_rendered": 36,
         "preview_node_ids": [

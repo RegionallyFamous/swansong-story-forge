@@ -11,7 +11,7 @@
   "ending_a_entry": "sock_a1",
   "ending_b_entry": "sock_b1",
   "sprite_lane": "light",
-  "character": {"id": "zaku", "name": "Commander", "talk_regions": [[50, 40, 57, 46], [57, 45, 62, 47]], "talk_sensor_points": [[53, 42], [57, 45]], "talk_pulse_points": [[52, 4], [52, 4]], "blink_regions": [[50, 40, 57, 46]], "blink_sensor_points": [[53, 42]], "blink_socket_points": [[47, 42]]},
+  "character": {"id": "zaku", "name": "Commander", "talk_regions": [[50, 40, 57, 46], [57, 45, 62, 47]], "talk_sensor_points": [[53, 42], [57, 45]], "talk_pulse_points": [[52, 4], [52, 4]], "blink_regions": [[50, 40, 57, 46]], "blink_sensor_points": [[53, 42]], "blink_socket_points": [[47, 42]], "blink_shutter_points": [[53, 42]], "blink_shutter_segments": [[51, 43, 55, 43]]},
   "nodes": [
     {"id": "sock_title", "type": "title", "next": "sock_01", "music": "sock_title"},
     {"id": "sock_01", "type": "scene", "speaker": "Narrator", "text": "Three Zakus enter the laundromat in formation, each carrying a basket above his eye.{pause}Commander counts six socks, pauses, and counts the same six socks with greater authority.{pause}The seventh sock is absent, striped, and apparently willing to embarrass the whole unit.{pause}A dryer turns in the corner like it knows something and has requested legal counsel.", "bg": "bg_main", "next": "sock_02", "music": "sock_main"},

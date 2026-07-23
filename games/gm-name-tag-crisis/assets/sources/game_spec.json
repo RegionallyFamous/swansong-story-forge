@@ -11,7 +11,7 @@
   "ending_a_entry": "gm_a1",
   "ending_b_entry": "gm_b1",
   "sprite_lane": "dark",
-  "character": {"id": "gm", "name": "GM A", "talk_regions": [[30, 31, 35, 40], [52, 31, 56, 39], [52, 42, 55, 45]], "talk_sensor_points": [[31, 32], [52, 31], [53, 42]], "talk_pulse_points": [[70, 4], [70, 4], [70, 4]], "blink_regions": [[33, 31, 53, 40]], "blink_sensor_points": [[33, 31]], "blink_socket_points": [[31, 32]]},
+  "character": {"id": "gm", "name": "GM A", "talk_regions": [[30, 31, 35, 40], [52, 31, 56, 39], [52, 42, 55, 45]], "talk_sensor_points": [[31, 32], [52, 31], [53, 42]], "talk_pulse_points": [[70, 4], [70, 4], [70, 4]], "blink_regions": [[33, 31, 53, 40]], "blink_sensor_points": [[33, 31]], "blink_socket_points": [[31, 32]], "blink_shutter_points": [[33, 31]], "blink_shutter_segments": [[39, 35, 46, 35]]},
   "nodes": [
     {"id":"gm_title","type":"title","next":"gm_01","music":"gm_title"},
     {"id":"gm_01","type":"scene","speaker":"Coordinator","text":"Welcome, volunteers. Please collect the tag with your name.{pause}Four identical GMs approach one folding table at the same speed.{pause}Four identical hands reach for four identical white badges.{pause}Each badge says GM in the same friendly block letters.{pause}The coordinator checks the box marked NAME TAGS COMPLETE.{pause}Then all four GMs ask which one is assigned to the welcome desk.{pause}The check mark suddenly looks much more confident than the coordinator feels.","bg":"bg_main","next":"gm_02","music":"gm_main"},

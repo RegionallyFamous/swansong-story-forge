@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "approval_type": "wscvn_sprite_audition_approval",
+  "approved_at": "2026-07-23T12:54:29+00:00",
+  "reviewer": "codex",
+  "notes": "Inspected exact runtime-ready neutral/blink frames at native scale and enlarged. RX dual sensors close behind cool-gray shutter slits; Zaku mono-eye compresses to an olive shutter line. Bodies, sockets, alpha, palette, and silhouettes remain locked; no sensor vanishes as a power-off frame.",
+  "character": "generic",
+  "sheet_kind": "animation",
+  "runtime_ready": true,
+  "labels": [
+    "neutral",
+    "talk",
+    "blink"
+  ],
+  "tool_provenance": [
+    {
+      "path": "scripts/audition_wscvn_sprite_sheet.py",
+      "sha256": "06f204ed6bb586a2a642c26271481240ac5bd26645c0335dd0a3e2e7f6068cba"
+    },
+    {
+      "path": "scripts/make_signal_before_dawn_slice.py",
+      "sha256": "c48f872b41a2bbe0310229ffd35ed4786096e7d886595f950605efcf622afc90"
+    },
+    {
+      "path": "scripts/wscvn_sprite_family.py",
+      "sha256": "3ebf274e1f493bd10bc06be29936eda8c43d6e85e0d7cd5d4ddcd980d1bbc1aa"
+    }
+  ],
+  "quality": {
+    "status": "pass",
+    "error_count": 0,
+    "warning_count": 0,
+    "info_count": 0,
+    "thresholds": {
+      "max_visible_colors": 15,
+      "min_talk_face_delta": 0,
+      "min_blink_face_delta": 0,
+      "min_alpha_coverage": 0.2,
+      "max_alpha_coverage": 0.75,
+      "max_animation_alpha_changed": 0,
+      "min_visible_above_textbox": 0.52,
+      "max_visible_above_textbox": 0.92,
+      "max_animation_bbox_area": 1200,
+      "max_source_center_drift": 0.09,
+      "max_source_scale_drift": 0.18,
+      "max_sprite_center_drift": 0.04,
+      "max_sprite_scale_drift": 0.08,
+      "max_tiny_color_pixels": 10,
+      "max_green_fringe_pixels": 0,
+      "max_alpha_components": 8,
+      "min_largest_alpha_component_share": 0.96
+    }
+  },
+  "audition_report": {
+    "path": "games/mobile-suit-gundam-summary/assets/auditions/mobile-suit-gundam-summary-runtime-audition.json",
+    "sha256": "6fffead73e4a801012abb72ac65565c76199cf86bfc40da8655ce58fd2d7053c"
+  },
+  "audition_png": {
+    "path": "games/mobile-suit-gundam-summary/assets/auditions/mobile-suit-gundam-summary-runtime-audition.png",
+    "sha256": "a3ad12f51491052dc49de0a5e032ea9e9ab60f632c17acbf73f1d1b1673f60f1"
+  },
+  "sources": [
+    {
+      "label": "rx78",
+      "path": "games/mobile-suit-gundam-summary/assets/auditions/rx78-runtime-animation.png",
+      "sha256": "07d7ee4ae739b00377548aed4586b7f7fc22bdf4f6e13176925b7283d287914b"
+    },
+    {
+      "label": "zaku",
+      "path": "games/mobile-suit-gundam-summary/assets/auditions/zaku-runtime-animation.png",
+      "sha256": "8b834183f8802561be6eeae9d24a4d073572b50643494ecd1486aec646ccded8"
+    }
+  ],
+  "covered_outputs": [
+    {
+      "path": "games/mobile-suit-gundam-summary/assets/characters/rx78_neutral.png",
+      "sha256": "e221a4d2d36a741614c2aec556c2c4c2d29a8bb0e93fa05eea590cfed529fc87"
+    },
+    {
+      "path": "games/mobile-suit-gundam-summary/assets/characters/rx78_blink.png",
+      "sha256": "76ffd55741b5cb20e9a9b82ed652ac695c41a05b31301021abf1440763ccde44"
+    },
+    {
+      "path": "games/mobile-suit-gundam-summary/assets/characters/zaku_neutral.png",
+      "sha256": "83d4bfd9425fa2c81b930c314b23154489bfb0295d4a61472e1407324d92daf3"
+    },
+    {
+      "path": "games/mobile-suit-gundam-summary/assets/characters/zaku_blink.png",
+      "sha256": "2a368739769b48135e953aaad1cb31925572d59e91bc1c29c36727c4725f5e2b"
+    }
+  ]
+}

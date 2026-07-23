@@ -464,6 +464,7 @@ def run_single_real_asset_builder_determinism(source_game: Path, tmpdir: Path) -
     copy_optional_sources(source_game, game)
     env = os.environ.copy()
     env["PYTHONDONTWRITEBYTECODE"] = "1"
+    env["SWANSONG_STORY_FORGE_ROOT"] = str(ROOT)
     env["PYTHONPATH"] = os.pathsep.join(
         part for part in (str(ROOT / "scripts"), env.get("PYTHONPATH", "")) if part
     )

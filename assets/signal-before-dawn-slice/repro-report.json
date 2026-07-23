@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-22T19:23:56.866024+00:00",
+  "generated_at_utc": "2026-07-23T14:12:04.938988+00:00",
   "runtime": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local",
   "errors": [],
   "source_reproducible": true,
@@ -87,13 +87,13 @@
         "sfx/wind_soft.wav": "dfe4ccf9ec92137d51f47be8696d18e0035bd5f486b84e8236697234ab1d5598"
       },
       "generated_runtime_hashes": {
-        "src/game_data.c": "12047680fc88722106b7c047593fcf816ea4b4ab9f5449a3b00ac0034b7eacda",
+        "src/game_data.c": "ea5996e9dd1b27d015f095c6a27e4d1dc70d3e579783f18874a3ec49713021d2",
         "src/game_data.h": "f426295fd51d73d5fc4f294fc2730dff7faf9330a50b9a9280b5b97dc7e78f89"
       },
       "stage1_elf": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/build/signal-before-dawn-slice/signal-before-dawn-slice_stage1.elf",
-        "bytes": 809364,
-        "sha256": "cbb312e5ef299152a8ebbf7a648280abc1cf056c8c818ff98e9f2cb0915e4add"
+        "bytes": 824716,
+        "sha256": "8fc7062c2e90bb4aac9979d1be265fddce59d8e2bb7b9cfd8eb6fa4a2b2a2826"
       },
       "generated_header_counts": {
         "NUM_NODES": 46,
@@ -110,14 +110,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/signal-before-dawn-slice.wsc",
         "size_bytes": 8388608,
-        "sha256": "d705f723e9c7ef86c3ca3c9528071c472cc3bb7d20a1decf7ad31b3a404422a3",
-        "disk_sha256": "d705f723e9c7ef86c3ca3c9528071c472cc3bb7d20a1decf7ad31b3a404422a3"
+        "sha256": "0c80b704df31a0d02ee4ffac3a7e3aa191ecfbb9c117344794a827307867086a",
+        "disk_sha256": "0c80b704df31a0d02ee4ffac3a7e3aa191ecfbb9c117344794a827307867086a"
       },
       "emulator": {
         "module": "wswan(WonderSwan)",
-        "rom_md5": "0x5e7288ec40e7ed1b19649fedf8c6a8f9",
-        "recorded_checksum": "0x8ca4",
-        "real_checksum": "0x8ca4"
+        "rom_md5": "0xe5a081c9f9a15fe7fc7bf01d00c26827",
+        "recorded_checksum": "0x1963",
+        "real_checksum": "0x1963"
       },
       "report_ok": {
         "build": true,
@@ -205,13 +205,13 @@
         "sfx/wind_soft.wav": "dfe4ccf9ec92137d51f47be8696d18e0035bd5f486b84e8236697234ab1d5598"
       },
       "generated_runtime_hashes": {
-        "src/game_data.c": "12047680fc88722106b7c047593fcf816ea4b4ab9f5449a3b00ac0034b7eacda",
+        "src/game_data.c": "ea5996e9dd1b27d015f095c6a27e4d1dc70d3e579783f18874a3ec49713021d2",
         "src/game_data.h": "f426295fd51d73d5fc4f294fc2730dff7faf9330a50b9a9280b5b97dc7e78f89"
       },
       "stage1_elf": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/build/signal-before-dawn-slice/signal-before-dawn-slice_stage1.elf",
-        "bytes": 809364,
-        "sha256": "cbb312e5ef299152a8ebbf7a648280abc1cf056c8c818ff98e9f2cb0915e4add"
+        "bytes": 824716,
+        "sha256": "8fc7062c2e90bb4aac9979d1be265fddce59d8e2bb7b9cfd8eb6fa4a2b2a2826"
       },
       "generated_header_counts": {
         "NUM_NODES": 46,
@@ -228,14 +228,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/runtime-local/signal-before-dawn-slice.wsc",
         "size_bytes": 8388608,
-        "sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79",
-        "disk_sha256": "b86580365cb500f24c223e53ad0d7f2b1b073d7ae89099041281dc589e5e9d79"
+        "sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c",
+        "disk_sha256": "7f35e21bc7cee875ef2332cd836472cebbda25fe74560b3dc0a10f7c25c72f5c"
       },
       "emulator": {
         "module": "wswan(WonderSwan)",
-        "rom_md5": "0x8323a5218405025028d37e42abdcebf0",
-        "recorded_checksum": "0x63bf",
-        "real_checksum": "0x63bf"
+        "rom_md5": "0xf5e9fbafa45aa8e4d0b421256f9da6fb",
+        "recorded_checksum": "0x052b",
+        "real_checksum": "0x052b"
       },
       "report_ok": {
         "build": true,

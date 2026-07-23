@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "approval_type": "wscvn_sprite_audition_approval",
-  "approved_at": "2026-07-17T02:40:36+00:00",
+  "approved_at": "2026-07-23T13:09:19+00:00",
   "reviewer": "codex",
-  "notes": "Runtime-ready neutral/talk/blink families visually inspected.",
+  "notes": "Inspected exact runtime neutral/talk/blink family at native and enlarged scale after shutter migration. Mechanical sensors compress to localized one-pixel shutter slits; bodies, sockets, palettes, alpha, and silhouettes stay locked.",
   "character": "generic",
   "sheet_kind": "animation",
   "runtime_ready": true,
@@ -23,7 +23,7 @@
     },
     {
       "path": "scripts/wscvn_sprite_family.py",
-      "sha256": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
+      "sha256": "3ebf274e1f493bd10bc06be29936eda8c43d6e85e0d7cd5d4ddcd980d1bbc1aa"
     }
   ],
   "quality": {
@@ -53,17 +53,17 @@
   },
   "audition_report": {
     "path": "games/operation-potluck/assets/auditions/operation-potluck-runtime-audition.json",
-    "sha256": "9e17c139d993fa572a5f02ced0f3c112c37e5589eaea83b31b40caa2ef8be453"
+    "sha256": "d9efb63af468e399f359bd8d0a5639f3565cc4505c517dd60bb8db28a5d74099"
   },
   "audition_png": {
     "path": "games/operation-potluck/assets/auditions/operation-potluck-runtime-audition.png",
-    "sha256": "d1af15685d461863aeff9626a5a427d2efe0f1f3628c7c011218c217a1701e96"
+    "sha256": "8c74db7a9cece8ca30c3e552bb26d6a390b9031c5fba6866d6a7e21fd27f4a82"
   },
   "sources": [
     {
       "label": "rx78",
       "path": "games/operation-potluck/assets/auditions/rx78-runtime-animation.png",
-      "sha256": "3ee29a1942e875b1a52c22e08ee36f2fd7f169c66d4ba0557b2cd1345f902f7d"
+      "sha256": "50da5b74d096de6700d6e7576e2f9f911526ea9c3f7d3c95e5bbf1d25f465b1b"
     }
   ],
   "covered_outputs": [
@@ -77,7 +77,7 @@
     },
     {
       "path": "games/operation-potluck/assets/characters/rx78_blink.png",
-      "sha256": "609162e88a8f268582191c911b1d89ce7faf8396950f0234d068ff3c4922da50"
+      "sha256": "90c88b61ebb8c9bb886aa4b989903cbac7738631945deda13093b1b127d426f7"
     }
   ]
 }

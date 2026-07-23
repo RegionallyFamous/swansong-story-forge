@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-22T17:45:58.701344+00:00",
+  "generated_at_utc": "2026-07-23T15:21:59.580989+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
@@ -135,7 +135,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.6793,
         "darkest_visible_luma": 0.0,
-        "visible_luma_stddev": 87.0,
+        "visible_luma_stddev": 86.84,
         "face_detail": {
           "box": [
             28,
@@ -144,7 +144,7 @@
             72
           ],
           "visible_colors": 14,
-          "luma_stddev": 93.78
+          "luma_stddev": 93.14
         },
         "green_fringe_pixels": 0,
         "alpha_components": {
@@ -153,7 +153,7 @@
           "largest_component_share": 1.0,
           "tiny_component_count": 0
         },
-        "sha256": "d2e501748d144833e3b14991c9c2bdba4bf11dccbc9e111babddf7b8ecfea857"
+        "sha256": "fec781460e847af89e27266f8f871b1bc793a02ae3a79ec01ed93e9a10d5ea62"
       },
       "characters/mkii_neutral.png": {
         "kind": "character",
@@ -331,7 +331,7 @@
             "alpha_center_drift": 0.0,
             "alpha_scale_drift": 0.0,
             "delta_from_neutral": {
-              "changed_pixels": 42,
+              "changed_pixels": 34,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
                 41,
@@ -342,7 +342,7 @@
               "changed_bbox_area": 120
             },
             "face_delta_from_neutral": {
-              "changed_pixels": 42,
+              "changed_pixels": 34,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
                 17,
@@ -364,7 +364,7 @@
       "covered_outputs": {
         "characters/mkii_blink.png": {
           "approval": "games/three-coats-of-white/assets/auditions/three-coats-of-white-runtime_approval.json",
-          "sha256": "d2e501748d144833e3b14991c9c2bdba4bf11dccbc9e111babddf7b8ecfea857"
+          "sha256": "fec781460e847af89e27266f8f871b1bc793a02ae3a79ec01ed93e9a10d5ea62"
         },
         "characters/mkii_neutral.png": {
           "approval": "games/three-coats-of-white/assets/auditions/three-coats-of-white-runtime_approval.json",

@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-22T17:23:20.367277+00:00",
+  "generated_at_utc": "2026-07-23T14:57:58.389471+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
@@ -147,7 +147,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.7595,
         "darkest_visible_luma": 0.0,
-        "visible_luma_stddev": 83.66,
+        "visible_luma_stddev": 83.52,
         "face_detail": {
           "box": [
             28,
@@ -156,7 +156,7 @@
             72
           ],
           "visible_colors": 14,
-          "luma_stddev": 83.12
+          "luma_stddev": 82.89
         },
         "green_fringe_pixels": 0,
         "alpha_components": {
@@ -165,7 +165,7 @@
           "largest_component_share": 1.0,
           "tiny_component_count": 0
         },
-        "sha256": "609162e88a8f268582191c911b1d89ce7faf8396950f0234d068ff3c4922da50"
+        "sha256": "90c88b61ebb8c9bb886aa4b989903cbac7738631945deda13093b1b127d426f7"
       },
       "characters/rx78_neutral.png": {
         "kind": "character",
@@ -343,7 +343,7 @@
             "alpha_center_drift": 0.0,
             "alpha_scale_drift": 0.0,
             "delta_from_neutral": {
-              "changed_pixels": 49,
+              "changed_pixels": 43,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
                 38,
@@ -354,7 +354,7 @@
               "changed_bbox_area": 120
             },
             "face_delta_from_neutral": {
-              "changed_pixels": 49,
+              "changed_pixels": 43,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
                 14,
@@ -376,7 +376,7 @@
       "covered_outputs": {
         "characters/rx78_blink.png": {
           "approval": "games/operation-potluck/assets/auditions/operation-potluck-runtime_approval.json",
-          "sha256": "609162e88a8f268582191c911b1d89ce7faf8396950f0234d068ff3c4922da50"
+          "sha256": "90c88b61ebb8c9bb886aa4b989903cbac7738631945deda13093b1b127d426f7"
         },
         "characters/rx78_neutral.png": {
           "approval": "games/operation-potluck/assets/auditions/operation-potluck-runtime_approval.json",

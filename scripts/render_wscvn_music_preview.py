@@ -29,6 +29,7 @@ WAVE_TABLES = {
     # The current legacy runtime maps editor "noise" channels to square.
     "noise": [0] * 16 + [15] * 16,
 }
+MAX_MUSIC_STEPS = 192
 
 
 def sha256_path(path: Path) -> str:
@@ -53,15 +54,38 @@ def note_frequency(note: str) -> float:
     return 440.0 * (2.0 ** ((midi - 69) / 12.0))
 
 
-def expand_channel(channel: dict[str, Any]) -> tuple[list[float], list[float]]:
-    frequencies = [0.0] * 32
-    volumes = [0.0] * 32
+def track_length_steps(track: dict[str, Any]) -> int:
+    channels = track.get("channels") or []
+    configured = int(track.get("lengthSteps") or 0)
+    if configured <= 0:
+        configured = max(
+            (
+                len(channel.get("pattern") or [])
+                for channel in channels
+                if isinstance(channel, dict) and isinstance(channel.get("pattern"), list)
+            ),
+            default=32,
+        )
+    if not 1 <= configured <= MAX_MUSIC_STEPS:
+        raise ValueError(
+            f"Track {track.get('id')!r} lengthSteps must be 1..{MAX_MUSIC_STEPS}, "
+            f"got {configured}"
+        )
+    return configured
+
+
+def expand_channel(
+    channel: dict[str, Any],
+    length_steps: int,
+) -> tuple[list[float], list[float]]:
+    frequencies = [0.0] * length_steps
+    volumes = [0.0] * length_steps
     volume = max(0, min(15, int(channel.get("vol", 0)))) / 15.0
     pattern = channel.get("pattern") or []
-    for step, event in enumerate(pattern[:32]):
+    for step, event in enumerate(pattern[:length_steps]):
         if not isinstance(event, dict) or not event.get("note"):
             continue
-        length = max(1, min(32 - step, int(event.get("len", 1))))
+        length = max(1, min(length_steps - step, int(event.get("len", 1))))
         frequency = note_frequency(str(event["note"]))
         for active_step in range(step, step + length):
             frequencies[active_step] = frequency
@@ -77,10 +101,11 @@ def table_sample(wave_name: str, phase: float) -> float:
 
 def render_track(track: dict[str, Any], sample_rate: int, loops: int) -> list[int]:
     bpm = max(30, min(300, int(track.get("bpm", 120))))
+    length_steps = track_length_steps(track)
     step_seconds = 60.0 / float(bpm) / 4.0
-    total_samples = round(32 * loops * step_seconds * sample_rate)
+    total_samples = round(length_steps * loops * step_seconds * sample_rate)
     channels = track.get("channels") or []
-    expanded = [expand_channel(channel) for channel in channels[:4]]
+    expanded = [expand_channel(channel, length_steps) for channel in channels[:4]]
     phases = [0.0] * len(expanded)
     amplitudes = [0.0] * len(expanded)
     smoothing = 1.0 - math.exp(-1.0 / (sample_rate * 0.0025))
@@ -88,7 +113,7 @@ def render_track(track: dict[str, Any], sample_rate: int, loops: int) -> list[in
 
     for sample_index in range(total_samples):
         elapsed = sample_index / float(sample_rate)
-        step = int(elapsed / step_seconds) % 32
+        step = int(elapsed / step_seconds) % length_steps
         mixed = 0.0
         for channel_index, channel in enumerate(channels[:4]):
             frequencies, volumes = expanded[channel_index]
@@ -180,6 +205,14 @@ def render_project(project_path: Path, out_dir: Path, report_path: Path, sample_
                 "id": track_id,
                 "name": str(track.get("name") or track_id),
                 "bpm": int(track.get("bpm", 120)),
+                "length_steps": track_length_steps(track),
+                "loop_seconds": round(
+                    track_length_steps(track)
+                    * 60.0
+                    / max(30, min(300, int(track.get("bpm", 120))))
+                    / 4.0,
+                    3,
+                ),
                 "channels": len(track.get("channels") or []),
                 "path": str(path.resolve()),
                 "bytes": path.stat().st_size,
@@ -213,7 +246,7 @@ def render_project(project_path: Path, out_dir: Path, report_path: Path, sample_
             "loops": loops,
             "channels": 1,
             "sample_width_bits": 16,
-            "note": "Offline audition mirrors the runtime's 32-sample wave shapes; hardware output and emulator mixing may differ.",
+            "note": "Offline audition mirrors the runtime's 32-sample wave shapes and variable-length 16th-note grid; hardware output and emulator mixing may differ.",
         },
         "tracks": files,
         "cues": cues,

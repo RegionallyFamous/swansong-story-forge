@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "approval_type": "wscvn_sprite_audition_approval",
-  "approved_at": "2026-07-17T02:40:35+00:00",
+  "approved_at": "2026-07-23T13:09:18+00:00",
   "reviewer": "codex",
-  "notes": "Runtime-ready neutral/talk/blink families visually inspected.",
+  "notes": "Inspected exact runtime neutral/talk/blink family at native and enlarged scale after shutter migration. Mechanical sensors compress to localized one-pixel shutter slits; bodies, sockets, palettes, alpha, and silhouettes stay locked.",
   "character": "generic",
   "sheet_kind": "animation",
   "runtime_ready": true,
@@ -23,7 +23,7 @@
     },
     {
       "path": "scripts/wscvn_sprite_family.py",
-      "sha256": "e8cfc051616d03a20b9e797bdc82c1274ce50c3ea4f852de997626dda1832eca"
+      "sha256": "3ebf274e1f493bd10bc06be29936eda8c43d6e85e0d7cd5d4ddcd980d1bbc1aa"
     }
   ],
   "quality": {
@@ -53,17 +53,17 @@
   },
   "audition_report": {
     "path": "games/gouf-strings-attached/assets/auditions/gouf-strings-attached-runtime-audition.json",
-    "sha256": "c4c0abaf7677416de454881b5abdcbd7e4ce1bf756b42138bd8b239fded08112"
+    "sha256": "b6dedc7d5ecd9147372999def920ae9467524ed03d2edd6281ff62d2ccadad4c"
   },
   "audition_png": {
     "path": "games/gouf-strings-attached/assets/auditions/gouf-strings-attached-runtime-audition.png",
-    "sha256": "596dac62a318179cebff03a78ddab0a6ab90e29fb7a645c4000664f74901459b"
+    "sha256": "d95f50a21b45eac1eed9046f91b1196c1d1ad29a8994afae5ea0afe2c81b1aa7"
   },
   "sources": [
     {
       "label": "gouf",
       "path": "games/gouf-strings-attached/assets/auditions/gouf-runtime-animation.png",
-      "sha256": "1594484b9077f8620e12f6be647477d19b409b709a303bcba15ed5c50543806e"
+      "sha256": "a4a901ce5dc0e06b18376c1d24086de8f9cebc48a207a47cec96f2a9fa149182"
     }
   ],
   "covered_outputs": [
@@ -77,7 +77,7 @@
     },
     {
       "path": "games/gouf-strings-attached/assets/characters/gouf_blink.png",
-      "sha256": "18231fc4d65a79dd9a1cc44a4b4ff3c0f3f66a994e19be1b5393c47eea9e4854"
+      "sha256": "2c8d4a0bb0e4662e2ae14acb13e00ab9e071c5858df438a8873e964407b8f370"
     }
   ]
 }

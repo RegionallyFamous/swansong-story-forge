@@ -376,6 +376,8 @@ def sprite_family_metrics(paths: dict[str, Path]) -> dict[str, Any]:
         }
     }
     for frame in ("talk", "blink"):
+        if frame not in paths:
+            continue
         img = Image.open(paths[frame]).convert("RGBA")
         bbox = alpha_bbox_report(img)
         frames[frame] = {
@@ -398,7 +400,11 @@ def sprite_family_metrics(paths: dict[str, Path]) -> dict[str, Any]:
     return {"frames": frames}
 
 
-def check_sprite_families(character_paths: list[Path], errors: list[str]) -> dict[str, Any]:
+def check_sprite_families(
+    character_paths: list[Path],
+    errors: list[str],
+    required_frames_by_body: dict[str, set[str]] | None = None,
+) -> dict[str, Any]:
     grouped: dict[str, dict[str, Path]] = {}
     for path in character_paths:
         parsed = parse_animation_family(path)
@@ -408,8 +414,12 @@ def check_sprite_families(character_paths: list[Path], errors: list[str]) -> dic
         grouped.setdefault(body, {})[frame] = path
 
     facts: dict[str, Any] = {}
-    required = set(ANIMATION_FRAMES)
     for body, paths in sorted(grouped.items()):
+        required = (
+            set(required_frames_by_body.get(body, set(ANIMATION_FRAMES)))
+            if required_frames_by_body is not None
+            else set(ANIMATION_FRAMES)
+        )
         rel_body = f"characters/{body}"
         missing = sorted(required - set(paths))
         extra = sorted(set(paths) - required)
@@ -427,6 +437,8 @@ def check_sprite_families(character_paths: list[Path], errors: list[str]) -> dic
         metrics = sprite_family_metrics(paths)
         family_fact.update(metrics)
         for frame, min_delta in (("talk", MIN_TALK_FRAME_PIXEL_DELTA), ("blink", MIN_BLINK_FRAME_PIXEL_DELTA)):
+            if frame not in metrics["frames"]:
+                continue
             frame_metrics = metrics["frames"][frame]
             delta = frame_metrics["delta_from_neutral"]
             changed = int(delta["changed_pixels"])
@@ -1059,7 +1071,16 @@ def run_contract(asset_root: Path, allow_missing_provenance: bool, project_path:
         provenance_outputs = {}
 
     background_paths = sorted((asset_root / "backgrounds").glob("*.png"))
+    project_for_assets: dict[str, Any] = {}
+    if project_path is not None:
+        project_for_assets = load_project(project_path.expanduser().resolve(), errors)
+    project_character_names = {
+        safe_asset_filename(asset, "png")
+        for asset in (project_for_assets.get("assets") or {}).get("characters") or []
+    }
     character_paths = sorted((asset_root / "characters").glob("*.png"))
+    if project_character_names:
+        character_paths = [path for path in character_paths if path.name in project_character_names]
     if not background_paths:
         errors.append(f"No background PNGs found under {asset_root / 'backgrounds'}")
     if not character_paths:
@@ -1077,7 +1098,25 @@ def run_contract(asset_root: Path, allow_missing_provenance: bool, project_path:
         compare_provenance(rel_path, metrics, provenance_outputs, errors, allow_missing_provenance)
         facts["characters"][rel_path] = metrics
 
-    facts["sprite_families"] = check_sprite_families(character_paths, errors)
+    required_frames_by_body: dict[str, set[str]] | None = None
+    if project_for_assets:
+        required_frames_by_body = {}
+        for node in project_for_assets.get("nodes") or []:
+            parsed = parse_character_asset_id(str(node.get("charId") or ""))
+            if parsed is None:
+                continue
+            body, _frame = parsed
+            required = required_frames_by_body.setdefault(body, {"neutral"})
+            char_anim = str(node.get("charAnim") or "none")
+            if char_anim == "talk-blink":
+                required.update({"talk", "blink"})
+            elif char_anim == "blink":
+                required.add("blink")
+    facts["sprite_families"] = check_sprite_families(
+        character_paths,
+        errors,
+        required_frames_by_body,
+    )
     facts["sprite_approvals"] = check_sprite_approval_coverage(
         asset_root,
         character_paths,

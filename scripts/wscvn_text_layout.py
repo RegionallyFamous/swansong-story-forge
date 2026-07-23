@@ -98,26 +98,26 @@ def paginate_block(
     return pages
 
 
-def paginate_dialogue(text: str) -> str:
+def paginate_dialogue(text: str, *, lines: int = TEXT_LINES) -> str:
     pages: list[str] = []
     for authored_block in str(text or "").split(PAUSE):
-        pages.extend(paginate_block(authored_block))
+        pages.extend(paginate_block(authored_block, lines=lines))
     # ``{pause}`` is itself a runtime page/word boundary. Do not add a visible
     # trailing or leading space: that would either break the 100-character
     # page contract or indent the next handheld page.
     return PAUSE.join(page for page in pages if page)
 
 
-def normalize_project_text(project: dict[str, Any]) -> dict[str, Any]:
+def normalize_project_text(project: dict[str, Any], *, lines: int = TEXT_LINES) -> dict[str, Any]:
     """Mutate and return a project with lossless runtime-safe dialogue pages."""
 
     for node in project.get("nodes") or []:
         node_type = str(node.get("type") or "")
         if node_type in {"scene", "investigation"} and node.get("dialogue"):
-            node["dialogue"] = paginate_dialogue(str(node["dialogue"]))
+            node["dialogue"] = paginate_dialogue(str(node["dialogue"]), lines=lines)
         for hotspot in node.get("hotspots") or []:
             if hotspot.get("text"):
-                hotspot["text"] = paginate_dialogue(str(hotspot["text"]))
+                hotspot["text"] = paginate_dialogue(str(hotspot["text"]), lines=lines)
         node_id = str(node.get("id") or "")
         if node_type == "choice" and node_id in CHOICE_COPY:
             prompt, labels = CHOICE_COPY[node_id]

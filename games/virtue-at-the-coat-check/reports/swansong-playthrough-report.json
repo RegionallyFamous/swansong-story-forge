@@ -4,8 +4,8 @@
   "slug": "virtue-at-the-coat-check",
   "project": {
     "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/projects/virtue-at-the-coat-check.wscvn.json",
-    "bytes": 172517,
-    "sha256": "33a3c613441c696c5793039edd0ba10f0c64abbb35eb33f523bb0386091245dd"
+    "bytes": 172513,
+    "sha256": "f340b0307c3c34057a4db790a5a0e5a8dbd671d00f402a6d6c87ded19564e938"
   },
   "route_coverage": {
     "discovered": 4,
@@ -460,17 +460,17 @@
     "route-4-audio.wav",
     "route-4-ending.png"
   ],
-  "stale_evidence_quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/reports/runtime-stale/20260722T174734038810Z/swansong-playthrough",
+  "stale_evidence_quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/reports/runtime-stale/20260723T152334194284Z/swansong-playthrough",
   "swansong_app": {
     "path": "/Applications/SwanSong.app",
-    "version": "0.7.2",
-    "build": "15",
+    "version": "0.8.1",
+    "build": "17",
     "bundle_identifier": "com.regionallyfamous.swansong"
   },
   "swansong_engine": {
     "dylib": "/Applications/SwanSong.app/Contents/Frameworks/libSwanAresEngine.dylib",
     "dylib_bytes": 2685168,
-    "dylib_sha256": "398550794a39b6ef570569c4786ffed2da761aa2be1a0fda93fc9c403dd6295e",
+    "dylib_sha256": "134b86092d9ac9327cd821c9cf950e7371b112e18989efdd41c8687b6714d1aa",
     "backend": "ares",
     "build_id": "ares-752f747f816f725232ba462468d3d7f4ca6142e5-swan-abi10",
     "abi_version": 10,
@@ -681,7 +681,7 @@
       ],
       "mailbox_seen_at_host_frame": 1,
       "mailbox_offset": 576,
-      "frames_run": 5742,
+      "frames_run": 5741,
       "input_actions": [
         {
           "id": 1,
@@ -2216,7 +2216,7 @@
           "id": 140,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5576,
+          "queued_at_host_frame": 5575,
           "accepted_actions_before": 139,
           "accepted_actions_after": 140,
           "observed_keys": [
@@ -2228,7 +2228,7 @@
           "id": 141,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5592,
+          "queued_at_host_frame": 5591,
           "accepted_actions_before": 140,
           "accepted_actions_after": 141,
           "observed_keys": [
@@ -2240,7 +2240,7 @@
           "id": 142,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5608,
+          "queued_at_host_frame": 5607,
           "accepted_actions_before": 141,
           "accepted_actions_after": 142,
           "observed_keys": [
@@ -2252,7 +2252,7 @@
           "id": 143,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5624,
+          "queued_at_host_frame": 5623,
           "accepted_actions_before": 142,
           "accepted_actions_after": 143,
           "observed_keys": [
@@ -2263,7 +2263,7 @@
           "id": 144,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5675,
+          "queued_at_host_frame": 5674,
           "accepted_actions_before": 143,
           "accepted_actions_after": 144,
           "observed_keys": [
@@ -2275,7 +2275,7 @@
           "id": 145,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5691,
+          "queued_at_host_frame": 5690,
           "accepted_actions_before": 144,
           "accepted_actions_after": 145,
           "observed_keys": [
@@ -2287,7 +2287,7 @@
           "id": 146,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5707,
+          "queued_at_host_frame": 5706,
           "accepted_actions_before": 145,
           "accepted_actions_after": 146,
           "observed_keys": [
@@ -2299,7 +2299,7 @@
           "id": 147,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5723,
+          "queued_at_host_frame": 5722,
           "accepted_actions_before": 146,
           "accepted_actions_after": 147,
           "observed_keys": [
@@ -8149,7 +8149,7 @@
         },
         {
           "action_id": 140,
-          "host_frame": 5577,
+          "host_frame": 5576,
           "runtime_frame": 1957,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -8159,6 +8159,20 @@
           "node_index": 37,
           "node_id": "virtue_a3",
           "accepted_actions_before": 139,
+          "accepted_actions_after": 140
+        },
+        {
+          "action_id": 140,
+          "host_frame": 5577,
+          "runtime_frame": 1957,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 37,
+          "node_id": "virtue_a3",
+          "accepted_actions_before": 140,
           "accepted_actions_after": 140
         },
         {
@@ -8176,22 +8190,8 @@
           "accepted_actions_after": 140
         },
         {
-          "action_id": 140,
-          "host_frame": 5579,
-          "runtime_frame": 1957,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 37,
-          "node_id": "virtue_a3",
-          "accepted_actions_before": 140,
-          "accepted_actions_after": 140
-        },
-        {
           "action_id": 141,
-          "host_frame": 5593,
+          "host_frame": 5592,
           "runtime_frame": 1971,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -8201,6 +8201,20 @@
           "node_index": 37,
           "node_id": "virtue_a3",
           "accepted_actions_before": 140,
+          "accepted_actions_after": 141
+        },
+        {
+          "action_id": 141,
+          "host_frame": 5593,
+          "runtime_frame": 1971,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 37,
+          "node_id": "virtue_a3",
+          "accepted_actions_before": 141,
           "accepted_actions_after": 141
         },
         {
@@ -8218,22 +8232,8 @@
           "accepted_actions_after": 141
         },
         {
-          "action_id": 141,
-          "host_frame": 5595,
-          "runtime_frame": 1971,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 37,
-          "node_id": "virtue_a3",
-          "accepted_actions_before": 141,
-          "accepted_actions_after": 141
-        },
-        {
           "action_id": 142,
-          "host_frame": 5609,
+          "host_frame": 5608,
           "runtime_frame": 1985,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -8243,6 +8243,20 @@
           "node_index": 37,
           "node_id": "virtue_a3",
           "accepted_actions_before": 141,
+          "accepted_actions_after": 142
+        },
+        {
+          "action_id": 142,
+          "host_frame": 5609,
+          "runtime_frame": 1985,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 37,
+          "node_id": "virtue_a3",
+          "accepted_actions_before": 142,
           "accepted_actions_after": 142
         },
         {
@@ -8260,18 +8274,18 @@
           "accepted_actions_after": 142
         },
         {
-          "action_id": 142,
-          "host_frame": 5611,
-          "runtime_frame": 1985,
+          "action_id": 143,
+          "host_frame": 5624,
+          "runtime_frame": 1999,
           "requested": "A",
           "requested_mask": "0x00000200",
           "observed_keys": "0x0400",
           "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 37,
-          "node_id": "virtue_a3",
+          "phase": "boot",
+          "node_index": 38,
+          "node_id": "virtue_a4",
           "accepted_actions_before": 142,
-          "accepted_actions_after": 142
+          "accepted_actions_after": 143
         },
         {
           "action_id": 143,
@@ -8284,7 +8298,7 @@
           "phase": "boot",
           "node_index": 38,
           "node_id": "virtue_a4",
-          "accepted_actions_before": 142,
+          "accepted_actions_before": 143,
           "accepted_actions_after": 143
         },
         {
@@ -8302,22 +8316,8 @@
           "accepted_actions_after": 143
         },
         {
-          "action_id": 143,
-          "host_frame": 5627,
-          "runtime_frame": 1999,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "boot",
-          "node_index": 38,
-          "node_id": "virtue_a4",
-          "accepted_actions_before": 143,
-          "accepted_actions_after": 143
-        },
-        {
           "action_id": 144,
-          "host_frame": 5676,
+          "host_frame": 5675,
           "runtime_frame": 2013,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -8327,6 +8327,20 @@
           "node_index": 38,
           "node_id": "virtue_a4",
           "accepted_actions_before": 143,
+          "accepted_actions_after": 144
+        },
+        {
+          "action_id": 144,
+          "host_frame": 5676,
+          "runtime_frame": 2013,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 38,
+          "node_id": "virtue_a4",
+          "accepted_actions_before": 144,
           "accepted_actions_after": 144
         },
         {
@@ -8344,22 +8358,8 @@
           "accepted_actions_after": 144
         },
         {
-          "action_id": 144,
-          "host_frame": 5678,
-          "runtime_frame": 2013,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 38,
-          "node_id": "virtue_a4",
-          "accepted_actions_before": 144,
-          "accepted_actions_after": 144
-        },
-        {
           "action_id": 145,
-          "host_frame": 5692,
+          "host_frame": 5691,
           "runtime_frame": 2027,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -8369,6 +8369,20 @@
           "node_index": 38,
           "node_id": "virtue_a4",
           "accepted_actions_before": 144,
+          "accepted_actions_after": 145
+        },
+        {
+          "action_id": 145,
+          "host_frame": 5692,
+          "runtime_frame": 2027,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 38,
+          "node_id": "virtue_a4",
+          "accepted_actions_before": 145,
           "accepted_actions_after": 145
         },
         {
@@ -8386,22 +8400,8 @@
           "accepted_actions_after": 145
         },
         {
-          "action_id": 145,
-          "host_frame": 5694,
-          "runtime_frame": 2027,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 38,
-          "node_id": "virtue_a4",
-          "accepted_actions_before": 145,
-          "accepted_actions_after": 145
-        },
-        {
           "action_id": 146,
-          "host_frame": 5708,
+          "host_frame": 5707,
           "runtime_frame": 2041,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -8411,6 +8411,20 @@
           "node_index": 38,
           "node_id": "virtue_a4",
           "accepted_actions_before": 145,
+          "accepted_actions_after": 146
+        },
+        {
+          "action_id": 146,
+          "host_frame": 5708,
+          "runtime_frame": 2041,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 38,
+          "node_id": "virtue_a4",
+          "accepted_actions_before": 146,
           "accepted_actions_after": 146
         },
         {
@@ -8428,22 +8442,8 @@
           "accepted_actions_after": 146
         },
         {
-          "action_id": 146,
-          "host_frame": 5710,
-          "runtime_frame": 2041,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 38,
-          "node_id": "virtue_a4",
-          "accepted_actions_before": 146,
-          "accepted_actions_after": 146
-        },
-        {
           "action_id": 147,
-          "host_frame": 5724,
+          "host_frame": 5723,
           "runtime_frame": 2055,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -8457,7 +8457,7 @@
         },
         {
           "action_id": 147,
-          "host_frame": 5725,
+          "host_frame": 5724,
           "runtime_frame": 2055,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -8471,7 +8471,7 @@
         },
         {
           "action_id": 147,
-          "host_frame": 5726,
+          "host_frame": 5725,
           "runtime_frame": 2055,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -17473,7 +17473,7 @@
             255,
             255
           ],
-          "host_frame": 5563
+          "host_frame": 5562
         },
         {
           "offset": 576,
@@ -17502,7 +17502,7 @@
             255,
             255
           ],
-          "host_frame": 5564
+          "host_frame": 5563
         },
         {
           "offset": 576,
@@ -17531,7 +17531,7 @@
             255,
             255
           ],
-          "host_frame": 5578
+          "host_frame": 5577
         },
         {
           "offset": 576,
@@ -17560,7 +17560,7 @@
             255,
             255
           ],
-          "host_frame": 5580
+          "host_frame": 5579
         },
         {
           "offset": 576,
@@ -17589,7 +17589,7 @@
             255,
             255
           ],
-          "host_frame": 5594
+          "host_frame": 5593
         },
         {
           "offset": 576,
@@ -17618,7 +17618,7 @@
             255,
             255
           ],
-          "host_frame": 5596
+          "host_frame": 5595
         },
         {
           "offset": 576,
@@ -17647,7 +17647,7 @@
             255,
             255
           ],
-          "host_frame": 5610
+          "host_frame": 5609
         },
         {
           "offset": 576,
@@ -17676,7 +17676,7 @@
             255,
             255
           ],
-          "host_frame": 5612
+          "host_frame": 5611
         },
         {
           "offset": 576,
@@ -17705,7 +17705,7 @@
             255,
             255
           ],
-          "host_frame": 5625
+          "host_frame": 5624
         },
         {
           "offset": 576,
@@ -17734,7 +17734,7 @@
             255,
             255
           ],
-          "host_frame": 5662
+          "host_frame": 5661
         },
         {
           "offset": 576,
@@ -17763,7 +17763,7 @@
             255,
             255
           ],
-          "host_frame": 5663
+          "host_frame": 5662
         },
         {
           "offset": 576,
@@ -17792,7 +17792,7 @@
             255,
             255
           ],
-          "host_frame": 5677
+          "host_frame": 5676
         },
         {
           "offset": 576,
@@ -17821,7 +17821,7 @@
             255,
             255
           ],
-          "host_frame": 5679
+          "host_frame": 5678
         },
         {
           "offset": 576,
@@ -17850,7 +17850,7 @@
             255,
             255
           ],
-          "host_frame": 5693
+          "host_frame": 5692
         },
         {
           "offset": 576,
@@ -17879,7 +17879,7 @@
             255,
             255
           ],
-          "host_frame": 5695
+          "host_frame": 5694
         },
         {
           "offset": 576,
@@ -17908,7 +17908,7 @@
             255,
             255
           ],
-          "host_frame": 5709
+          "host_frame": 5708
         },
         {
           "offset": 576,
@@ -17937,7 +17937,7 @@
             255,
             255
           ],
-          "host_frame": 5711
+          "host_frame": 5710
         },
         {
           "offset": 576,
@@ -17966,7 +17966,7 @@
             255,
             255
           ],
-          "host_frame": 5724
+          "host_frame": 5723
         }
       ],
       "stall": null,
@@ -17976,7 +17976,7 @@
         "bytes": 12230,
         "sha256": "9416e42a9e45cade0be749e52e885837f6973f51c910b342b7697957e309a774",
         "frame": {
-          "number": 5727,
+          "number": 5726,
           "size": [
             237,
             144
@@ -17987,7 +17987,7 @@
         "node_id": "virtue_a4"
       },
       "end_frame": {
-        "number": 5742,
+        "number": 5741,
         "size": [
           237,
           144
@@ -17997,13 +17997,13 @@
       },
       "audio_evidence": {
         "backend": "SwanSong normalized native audio ABI",
-        "batches": 5738,
-        "samples": 7298738,
+        "batches": 5737,
+        "samples": 7297466,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -24.608,
-        "peak": 0.151575,
-        "silent_batch_share": 0.0061,
+        "rms_dbfs": -24.616,
+        "peak": 0.160255,
+        "silent_batch_share": 0.005926,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
         "active_nodes": [
@@ -18049,14 +18049,14 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/assets/swansong-playthrough/route-1-audio.wav",
           "bytes": 768044,
-          "sha256": "9e86a7cb2076e0d4fd0bf1b56714aac822f0471f498fd3ded70b69e409e646ea",
+          "sha256": "bdf0b9a82bc322a835e1a04befe759f18a851586a3baa79a107e555c626e378d",
           "seconds": 4.0
         }
       },
       "save_state_replay": {
         "ok": true,
         "state_bytes": 332683,
-        "state_sha256": "5f089f9c5073662cb3863792e90d667a5bf5fef63b9af2c7c6bdf5b40637f814",
+        "state_sha256": "4a4b7c1bf4b3deea1337169b03d53b623e34e618540759d6b43dd7d6cdf407f9",
         "expected_frame_sha256": "9450a1495f7335fe71d82ca72764f7e575b12951bcdef634f2b881f781c414f5",
         "restored_frame_sha256": "9450a1495f7335fe71d82ca72764f7e575b12951bcdef634f2b881f781c414f5"
       },
@@ -18109,18 +18109,18 @@
             "luma_samples": [
               90.751,
               90.751,
-              81.429,
+              81.435,
               73.729,
               68.812,
-              62.472,
+              62.478,
               57.783,
               51.251,
               44.987,
               38.103,
-              32.603,
+              32.606,
               27.16,
               20.694,
-              14.732,
+              14.736,
               9.287,
               3.316,
               1.389,
@@ -18198,7 +18198,7 @@
               33.143,
               30.846,
               29.07,
-              25.456,
+              25.457,
               22.188,
               17.241,
               14.357,
@@ -18338,7 +18338,7 @@
               29.264,
               25.574,
               22.294,
-              17.4,
+              17.403,
               14.504,
               12.688,
               8.949,
@@ -18407,7 +18407,7 @@
               28.839,
               25.233,
               21.996,
-              17.076,
+              17.079,
               14.223,
               12.457,
               8.802,
@@ -18479,7 +18479,7 @@
               17.478,
               14.556,
               12.724,
-              9.023,
+              9.024,
               5.869,
               3.609,
               1.489,
@@ -18538,7 +18538,7 @@
             "luma_samples": [
               51.962,
               51.962,
-              42.737,
+              42.742,
               37.03,
               34.981,
               32.515,
@@ -18614,10 +18614,10 @@
               29.206,
               25.537,
               22.26,
-              17.352,
+              17.355,
               14.459,
               12.651,
-              8.934,
+              8.935,
               5.808,
               3.573,
               1.482,
@@ -18745,12 +18745,12 @@
             "luma_samples": [
               49.734,
               49.734,
-              40.513,
+              40.508,
               34.973,
               33.099,
               30.806,
               29.034,
-              25.424,
+              25.426,
               22.161,
               17.214,
               14.335,
@@ -18821,7 +18821,7 @@
               27.597,
               24.003,
               20.939,
-              16.237,
+              16.24,
               13.558,
               11.931,
               8.288,
@@ -18888,12 +18888,12 @@
               33.079,
               30.788,
               29.019,
-              25.412,
+              25.41,
               22.148,
-              17.205,
+              17.203,
               14.325,
               12.537,
-              8.881,
+              8.879,
               5.77,
               3.553,
               1.478,
@@ -19021,14 +19021,14 @@
             "luma_samples": [
               50.358,
               50.358,
-              41.125,
+              41.138,
               35.55,
               33.626,
               31.286,
               29.464,
               25.785,
               22.474,
-              17.539,
+              17.536,
               14.61,
               12.77,
               9.041,
@@ -19090,7 +19090,7 @@
             "luma_samples": [
               50.29,
               50.29,
-              41.064,
+              41.07,
               35.49,
               33.573,
               31.24,
@@ -19228,14 +19228,14 @@
             "luma_samples": [
               51.237,
               51.237,
-              42.004,
+              42.011,
               36.359,
               34.365,
               31.954,
               30.062,
               26.312,
               22.931,
-              17.976,
+              17.978,
               14.979,
               13.068,
               9.27,
@@ -19302,7 +19302,7 @@
               33.632,
               31.294,
               29.473,
-              25.773,
+              25.774,
               22.464,
               17.549,
               14.624,
@@ -19371,7 +19371,7 @@
               34.154,
               31.767,
               29.899,
-              26.132,
+              26.133,
               22.775,
               17.867,
               14.894,
@@ -19504,17 +19504,17 @@
             "luma_samples": [
               50.879,
               50.879,
-              41.646,
+              41.654,
               36.03,
               34.064,
               31.683,
               29.819,
               26.098,
               22.745,
-              17.797,
+              17.8,
               14.829,
               12.947,
-              9.177,
+              9.178,
               5.977,
               3.667,
               1.501,
@@ -19573,7 +19573,7 @@
             "luma_samples": [
               50.595,
               50.595,
-              41.374,
+              41.369,
               35.77,
               33.829,
               31.472,
@@ -19649,10 +19649,10 @@
               29.804,
               26.103,
               22.749,
-              17.78,
+              17.782,
               14.81,
               12.929,
-              9.18,
+              9.181,
               5.977,
               3.669,
               1.501,
@@ -19711,7 +19711,7 @@
             "luma_samples": [
               50.574,
               50.574,
-              41.348,
+              41.34,
               35.753,
               33.814,
               31.46,
@@ -19787,7 +19787,7 @@
               27.955,
               24.433,
               21.303,
-              16.432,
+              16.435,
               13.686,
               12.026,
               8.455,
@@ -19849,12 +19849,12 @@
             "luma_samples": [
               50.704,
               50.704,
-              41.478,
+              41.47,
               35.868,
               33.917,
               31.549,
               29.7,
-              25.992,
+              25.994,
               22.654,
               17.709,
               14.755,
@@ -19994,7 +19994,7 @@
               28.855,
               25.228,
               21.992,
-              17.094,
+              17.097,
               14.242,
               12.476,
               8.8,
@@ -20063,7 +20063,7 @@
               29.417,
               25.762,
               22.453,
-              17.496,
+              17.498,
               14.571,
               12.736,
               9.032,
@@ -20328,7 +20328,7 @@
             "declared_transition": "fade",
             "expected_fade": true,
             "started_at_host_frame": 5514,
-            "sample_count": 49,
+            "sample_count": 48,
             "luma_samples": [
               50.683,
               50.683,
@@ -20342,11 +20342,10 @@
               17.689,
               14.733,
               12.867,
-              9.132,
+              9.134,
               5.945,
               3.651,
               1.497,
-              1.143,
               1.143,
               1.143,
               1.143,
@@ -20384,7 +20383,7 @@
             "maximum_luma": 50.683,
             "dynamic_range": 49.54,
             "distinct_luma_levels": 29,
-            "dark_frame_count": 24,
+            "dark_frame_count": 23,
             "black_basin_spike": 2.508,
             "final_luma": 28.188,
             "recovery_floor": 10.06,
@@ -20403,12 +20402,12 @@
             "node_type": "scene",
             "declared_transition": "fade",
             "expected_fade": true,
-            "started_at_host_frame": 5625,
+            "started_at_host_frame": 5624,
             "sample_count": 37,
             "luma_samples": [
               55.409,
               55.409,
-              45.457,
+              45.469,
               39.133,
               37.237,
               34.292,
@@ -20482,14 +20481,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/runtime-local/virtue-at-the-coat-check.wsc",
         "bytes": 8388608,
-        "sha256": "dca321470d4c1d0039fb6dc1b4173ac2da5180222c6bb65137c0f5eb93c94a9b",
-        "stored_checksum": "0xfeb2",
-        "computed_checksum": "0xfeb2",
+        "sha256": "615b480d51edf0e9a041a8bf5f32a0526593005a1761dd8f95838d7d177044d5",
+        "stored_checksum": "0x2c34",
+        "computed_checksum": "0x2c34",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 19.144
+      "wall_time_seconds": 18.974
     },
     {
       "ok": true,
@@ -20687,7 +20686,7 @@
       ],
       "mailbox_seen_at_host_frame": 1,
       "mailbox_offset": 576,
-      "frames_run": 5752,
+      "frames_run": 5751,
       "input_actions": [
         {
           "id": 1,
@@ -22234,7 +22233,7 @@
           "id": 141,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5590,
+          "queued_at_host_frame": 5589,
           "accepted_actions_before": 139,
           "accepted_actions_after": 140,
           "observed_keys": [
@@ -22246,7 +22245,7 @@
           "id": 142,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5606,
+          "queued_at_host_frame": 5605,
           "accepted_actions_before": 140,
           "accepted_actions_after": 141,
           "observed_keys": [
@@ -22258,7 +22257,7 @@
           "id": 143,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5622,
+          "queued_at_host_frame": 5621,
           "accepted_actions_before": 141,
           "accepted_actions_after": 142,
           "observed_keys": [
@@ -22270,7 +22269,7 @@
           "id": 144,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5638,
+          "queued_at_host_frame": 5637,
           "accepted_actions_before": 142,
           "accepted_actions_after": 143,
           "observed_keys": [
@@ -22281,7 +22280,7 @@
           "id": 145,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5689,
+          "queued_at_host_frame": 5688,
           "accepted_actions_before": 143,
           "accepted_actions_after": 144,
           "observed_keys": [
@@ -22293,7 +22292,7 @@
           "id": 146,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5705,
+          "queued_at_host_frame": 5704,
           "accepted_actions_before": 144,
           "accepted_actions_after": 145,
           "observed_keys": [
@@ -22305,7 +22304,7 @@
           "id": 147,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5721,
+          "queued_at_host_frame": 5720,
           "accepted_actions_before": 145,
           "accepted_actions_after": 146,
           "observed_keys": [
@@ -22317,7 +22316,7 @@
           "id": 148,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5737,
+          "queued_at_host_frame": 5736,
           "accepted_actions_before": 146,
           "accepted_actions_after": 147,
           "observed_keys": [
@@ -28209,7 +28208,7 @@
         },
         {
           "action_id": 141,
-          "host_frame": 5591,
+          "host_frame": 5590,
           "runtime_frame": 1970,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -28219,6 +28218,20 @@
           "node_index": 41,
           "node_id": "virtue_b3",
           "accepted_actions_before": 139,
+          "accepted_actions_after": 140
+        },
+        {
+          "action_id": 141,
+          "host_frame": 5591,
+          "runtime_frame": 1970,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 41,
+          "node_id": "virtue_b3",
+          "accepted_actions_before": 140,
           "accepted_actions_after": 140
         },
         {
@@ -28236,22 +28249,8 @@
           "accepted_actions_after": 140
         },
         {
-          "action_id": 141,
-          "host_frame": 5593,
-          "runtime_frame": 1970,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 41,
-          "node_id": "virtue_b3",
-          "accepted_actions_before": 140,
-          "accepted_actions_after": 140
-        },
-        {
           "action_id": 142,
-          "host_frame": 5607,
+          "host_frame": 5606,
           "runtime_frame": 1984,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -28261,6 +28260,20 @@
           "node_index": 41,
           "node_id": "virtue_b3",
           "accepted_actions_before": 140,
+          "accepted_actions_after": 141
+        },
+        {
+          "action_id": 142,
+          "host_frame": 5607,
+          "runtime_frame": 1984,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 41,
+          "node_id": "virtue_b3",
+          "accepted_actions_before": 141,
           "accepted_actions_after": 141
         },
         {
@@ -28278,22 +28291,8 @@
           "accepted_actions_after": 141
         },
         {
-          "action_id": 142,
-          "host_frame": 5609,
-          "runtime_frame": 1984,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 41,
-          "node_id": "virtue_b3",
-          "accepted_actions_before": 141,
-          "accepted_actions_after": 141
-        },
-        {
           "action_id": 143,
-          "host_frame": 5623,
+          "host_frame": 5622,
           "runtime_frame": 1998,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -28303,6 +28302,20 @@
           "node_index": 41,
           "node_id": "virtue_b3",
           "accepted_actions_before": 141,
+          "accepted_actions_after": 142
+        },
+        {
+          "action_id": 143,
+          "host_frame": 5623,
+          "runtime_frame": 1998,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 41,
+          "node_id": "virtue_b3",
+          "accepted_actions_before": 142,
           "accepted_actions_after": 142
         },
         {
@@ -28320,18 +28333,18 @@
           "accepted_actions_after": 142
         },
         {
-          "action_id": 143,
-          "host_frame": 5625,
-          "runtime_frame": 1998,
+          "action_id": 144,
+          "host_frame": 5638,
+          "runtime_frame": 2012,
           "requested": "A",
           "requested_mask": "0x00000200",
           "observed_keys": "0x0400",
           "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 41,
-          "node_id": "virtue_b3",
+          "phase": "boot",
+          "node_index": 42,
+          "node_id": "virtue_b4",
           "accepted_actions_before": 142,
-          "accepted_actions_after": 142
+          "accepted_actions_after": 143
         },
         {
           "action_id": 144,
@@ -28344,7 +28357,7 @@
           "phase": "boot",
           "node_index": 42,
           "node_id": "virtue_b4",
-          "accepted_actions_before": 142,
+          "accepted_actions_before": 143,
           "accepted_actions_after": 143
         },
         {
@@ -28362,22 +28375,8 @@
           "accepted_actions_after": 143
         },
         {
-          "action_id": 144,
-          "host_frame": 5641,
-          "runtime_frame": 2012,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "boot",
-          "node_index": 42,
-          "node_id": "virtue_b4",
-          "accepted_actions_before": 143,
-          "accepted_actions_after": 143
-        },
-        {
           "action_id": 145,
-          "host_frame": 5690,
+          "host_frame": 5689,
           "runtime_frame": 2026,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -28387,6 +28386,20 @@
           "node_index": 42,
           "node_id": "virtue_b4",
           "accepted_actions_before": 143,
+          "accepted_actions_after": 144
+        },
+        {
+          "action_id": 145,
+          "host_frame": 5690,
+          "runtime_frame": 2026,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 42,
+          "node_id": "virtue_b4",
+          "accepted_actions_before": 144,
           "accepted_actions_after": 144
         },
         {
@@ -28404,22 +28417,8 @@
           "accepted_actions_after": 144
         },
         {
-          "action_id": 145,
-          "host_frame": 5692,
-          "runtime_frame": 2026,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 42,
-          "node_id": "virtue_b4",
-          "accepted_actions_before": 144,
-          "accepted_actions_after": 144
-        },
-        {
           "action_id": 146,
-          "host_frame": 5706,
+          "host_frame": 5705,
           "runtime_frame": 2040,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -28429,6 +28428,20 @@
           "node_index": 42,
           "node_id": "virtue_b4",
           "accepted_actions_before": 144,
+          "accepted_actions_after": 145
+        },
+        {
+          "action_id": 146,
+          "host_frame": 5706,
+          "runtime_frame": 2040,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 42,
+          "node_id": "virtue_b4",
+          "accepted_actions_before": 145,
           "accepted_actions_after": 145
         },
         {
@@ -28446,22 +28459,8 @@
           "accepted_actions_after": 145
         },
         {
-          "action_id": 146,
-          "host_frame": 5708,
-          "runtime_frame": 2040,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 42,
-          "node_id": "virtue_b4",
-          "accepted_actions_before": 145,
-          "accepted_actions_after": 145
-        },
-        {
           "action_id": 147,
-          "host_frame": 5722,
+          "host_frame": 5721,
           "runtime_frame": 2054,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -28471,6 +28470,20 @@
           "node_index": 42,
           "node_id": "virtue_b4",
           "accepted_actions_before": 145,
+          "accepted_actions_after": 146
+        },
+        {
+          "action_id": 147,
+          "host_frame": 5722,
+          "runtime_frame": 2054,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 42,
+          "node_id": "virtue_b4",
+          "accepted_actions_before": 146,
           "accepted_actions_after": 146
         },
         {
@@ -28488,22 +28501,8 @@
           "accepted_actions_after": 146
         },
         {
-          "action_id": 147,
-          "host_frame": 5724,
-          "runtime_frame": 2054,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 42,
-          "node_id": "virtue_b4",
-          "accepted_actions_before": 146,
-          "accepted_actions_after": 146
-        },
-        {
           "action_id": 148,
-          "host_frame": 5738,
+          "host_frame": 5737,
           "runtime_frame": 2068,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -28517,7 +28516,7 @@
         },
         {
           "action_id": 148,
-          "host_frame": 5739,
+          "host_frame": 5738,
           "runtime_frame": 2068,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -28531,7 +28530,7 @@
         },
         {
           "action_id": 148,
-          "host_frame": 5740,
+          "host_frame": 5739,
           "runtime_frame": 2068,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -37562,7 +37561,7 @@
             255,
             255
           ],
-          "host_frame": 5577
+          "host_frame": 5576
         },
         {
           "offset": 576,
@@ -37591,7 +37590,7 @@
             255,
             255
           ],
-          "host_frame": 5578
+          "host_frame": 5577
         },
         {
           "offset": 576,
@@ -37620,7 +37619,7 @@
             255,
             255
           ],
-          "host_frame": 5592
+          "host_frame": 5591
         },
         {
           "offset": 576,
@@ -37649,7 +37648,7 @@
             255,
             255
           ],
-          "host_frame": 5594
+          "host_frame": 5593
         },
         {
           "offset": 576,
@@ -37678,7 +37677,7 @@
             255,
             255
           ],
-          "host_frame": 5608
+          "host_frame": 5607
         },
         {
           "offset": 576,
@@ -37707,7 +37706,7 @@
             255,
             255
           ],
-          "host_frame": 5610
+          "host_frame": 5609
         },
         {
           "offset": 576,
@@ -37736,7 +37735,7 @@
             255,
             255
           ],
-          "host_frame": 5624
+          "host_frame": 5623
         },
         {
           "offset": 576,
@@ -37765,7 +37764,7 @@
             255,
             255
           ],
-          "host_frame": 5626
+          "host_frame": 5625
         },
         {
           "offset": 576,
@@ -37794,7 +37793,7 @@
             255,
             255
           ],
-          "host_frame": 5639
+          "host_frame": 5638
         },
         {
           "offset": 576,
@@ -37823,7 +37822,7 @@
             255,
             255
           ],
-          "host_frame": 5676
+          "host_frame": 5675
         },
         {
           "offset": 576,
@@ -37852,7 +37851,7 @@
             255,
             255
           ],
-          "host_frame": 5677
+          "host_frame": 5676
         },
         {
           "offset": 576,
@@ -37881,7 +37880,7 @@
             255,
             255
           ],
-          "host_frame": 5691
+          "host_frame": 5690
         },
         {
           "offset": 576,
@@ -37910,7 +37909,7 @@
             255,
             255
           ],
-          "host_frame": 5693
+          "host_frame": 5692
         },
         {
           "offset": 576,
@@ -37939,7 +37938,7 @@
             255,
             255
           ],
-          "host_frame": 5707
+          "host_frame": 5706
         },
         {
           "offset": 576,
@@ -37968,7 +37967,7 @@
             255,
             255
           ],
-          "host_frame": 5709
+          "host_frame": 5708
         },
         {
           "offset": 576,
@@ -37997,7 +37996,7 @@
             255,
             255
           ],
-          "host_frame": 5723
+          "host_frame": 5722
         },
         {
           "offset": 576,
@@ -38026,7 +38025,7 @@
             255,
             255
           ],
-          "host_frame": 5725
+          "host_frame": 5724
         },
         {
           "offset": 576,
@@ -38055,7 +38054,7 @@
             255,
             255
           ],
-          "host_frame": 5738
+          "host_frame": 5737
         }
       ],
       "stall": null,
@@ -38065,7 +38064,7 @@
         "bytes": 21098,
         "sha256": "65620dca989e9e5db0a36072068da7a0c020ce42328b8b839de73870e0a242ea",
         "frame": {
-          "number": 5737,
+          "number": 5736,
           "size": [
             237,
             144
@@ -38076,7 +38075,7 @@
         "node_id": "virtue_b4"
       },
       "end_frame": {
-        "number": 5752,
+        "number": 5751,
         "size": [
           237,
           144
@@ -38086,13 +38085,13 @@
       },
       "audio_evidence": {
         "backend": "SwanSong normalized native audio ABI",
-        "batches": 5752,
-        "samples": 7316546,
+        "batches": 5751,
+        "samples": 7315274,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -24.602,
-        "peak": 0.151575,
-        "silent_batch_share": 0.006433,
+        "rms_dbfs": -24.609,
+        "peak": 0.157452,
+        "silent_batch_share": 0.00626,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
         "active_nodes": [
@@ -38138,7 +38137,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/assets/swansong-playthrough/route-2-audio.wav",
           "bytes": 768044,
-          "sha256": "9e86a7cb2076e0d4fd0bf1b56714aac822f0471f498fd3ded70b69e409e646ea",
+          "sha256": "bdf0b9a82bc322a835e1a04befe759f18a851586a3baa79a107e555c626e378d",
           "seconds": 4.0
         }
       },
@@ -38192,18 +38191,18 @@
             "luma_samples": [
               90.751,
               90.751,
-              81.429,
+              81.435,
               73.729,
               68.812,
-              62.472,
+              62.478,
               57.783,
               51.251,
               44.987,
               38.103,
-              32.603,
+              32.606,
               27.16,
               20.694,
-              14.732,
+              14.736,
               9.287,
               3.316,
               1.389,
@@ -38281,7 +38280,7 @@
               33.143,
               30.846,
               29.07,
-              25.456,
+              25.457,
               22.188,
               17.241,
               14.357,
@@ -38421,7 +38420,7 @@
               29.264,
               25.574,
               22.294,
-              17.4,
+              17.403,
               14.504,
               12.688,
               8.949,
@@ -38490,7 +38489,7 @@
               28.839,
               25.233,
               21.996,
-              17.076,
+              17.079,
               14.223,
               12.457,
               8.802,
@@ -38562,7 +38561,7 @@
               17.478,
               14.556,
               12.724,
-              9.023,
+              9.024,
               5.869,
               3.609,
               1.489,
@@ -38621,7 +38620,7 @@
             "luma_samples": [
               51.962,
               51.962,
-              42.737,
+              42.742,
               37.03,
               34.981,
               32.515,
@@ -38697,10 +38696,10 @@
               29.206,
               25.537,
               22.26,
-              17.352,
+              17.355,
               14.459,
               12.651,
-              8.934,
+              8.935,
               5.808,
               3.573,
               1.482,
@@ -38828,12 +38827,12 @@
             "luma_samples": [
               49.734,
               49.734,
-              40.513,
+              40.508,
               34.973,
               33.099,
               30.806,
               29.034,
-              25.424,
+              25.426,
               22.161,
               17.214,
               14.335,
@@ -38904,7 +38903,7 @@
               27.597,
               24.003,
               20.939,
-              16.237,
+              16.24,
               13.558,
               11.931,
               8.288,
@@ -38971,12 +38970,12 @@
               33.079,
               30.788,
               29.019,
-              25.412,
+              25.41,
               22.148,
-              17.205,
+              17.203,
               14.325,
               12.537,
-              8.881,
+              8.879,
               5.77,
               3.553,
               1.478,
@@ -39104,14 +39103,14 @@
             "luma_samples": [
               50.358,
               50.358,
-              41.125,
+              41.138,
               35.55,
               33.626,
               31.286,
               29.464,
               25.785,
               22.474,
-              17.539,
+              17.536,
               14.61,
               12.77,
               9.041,
@@ -39173,7 +39172,7 @@
             "luma_samples": [
               50.29,
               50.29,
-              41.064,
+              41.07,
               35.49,
               33.573,
               31.24,
@@ -39311,14 +39310,14 @@
             "luma_samples": [
               51.237,
               51.237,
-              42.004,
+              42.011,
               36.359,
               34.365,
               31.954,
               30.062,
               26.312,
               22.931,
-              17.976,
+              17.978,
               14.979,
               13.068,
               9.27,
@@ -39385,7 +39384,7 @@
               33.632,
               31.294,
               29.473,
-              25.773,
+              25.774,
               22.464,
               17.549,
               14.624,
@@ -39454,7 +39453,7 @@
               34.154,
               31.767,
               29.899,
-              26.132,
+              26.133,
               22.775,
               17.867,
               14.894,
@@ -39587,17 +39586,17 @@
             "luma_samples": [
               50.879,
               50.879,
-              41.646,
+              41.654,
               36.03,
               34.064,
               31.683,
               29.819,
               26.098,
               22.745,
-              17.797,
+              17.8,
               14.829,
               12.947,
-              9.177,
+              9.178,
               5.977,
               3.667,
               1.501,
@@ -39656,7 +39655,7 @@
             "luma_samples": [
               50.595,
               50.595,
-              41.374,
+              41.369,
               35.77,
               33.829,
               31.472,
@@ -39732,10 +39731,10 @@
               29.804,
               26.103,
               22.749,
-              17.78,
+              17.782,
               14.81,
               12.929,
-              9.18,
+              9.181,
               5.977,
               3.669,
               1.501,
@@ -39794,7 +39793,7 @@
             "luma_samples": [
               50.574,
               50.574,
-              41.348,
+              41.34,
               35.753,
               33.814,
               31.46,
@@ -39870,7 +39869,7 @@
               27.955,
               24.433,
               21.303,
-              16.432,
+              16.435,
               13.686,
               12.026,
               8.455,
@@ -39932,12 +39931,12 @@
             "luma_samples": [
               50.704,
               50.704,
-              41.478,
+              41.47,
               35.868,
               33.917,
               31.549,
               29.7,
-              25.992,
+              25.994,
               22.654,
               17.709,
               14.755,
@@ -40077,7 +40076,7 @@
               28.855,
               25.228,
               21.992,
-              17.094,
+              17.097,
               14.242,
               12.476,
               8.8,
@@ -40146,7 +40145,7 @@
               29.417,
               25.762,
               22.453,
-              17.496,
+              17.498,
               14.571,
               12.736,
               9.032,
@@ -40282,12 +40281,12 @@
               30.859,
               28.805,
               27.239,
-              23.686,
+              23.688,
               20.665,
-              15.974,
+              15.976,
               13.336,
               11.752,
-              8.151,
+              8.152,
               5.278,
               3.253,
               1.418,
@@ -40411,16 +40410,16 @@
             "declared_transition": "fade",
             "expected_fade": true,
             "started_at_host_frame": 5528,
-            "sample_count": 49,
+            "sample_count": 48,
             "luma_samples": [
               50.126,
               50.126,
-              40.901,
+              40.906,
               35.334,
               33.429,
               31.105,
               29.301,
-              25.661,
+              25.66,
               22.365,
               17.411,
               14.5,
@@ -40448,29 +40447,28 @@
               1.143,
               1.143,
               1.143,
-              1.143,
               4.458,
-              8.474,
+              8.486,
               12.424,
               19.091,
-              23.159,
+              23.155,
               27.337,
               31.208,
-              38.394,
+              38.411,
               44.817,
-              48.368,
-              52.712,
-              56.871,
-              60.605
+              48.375,
+              52.703,
+              56.863,
+              60.6
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 60.605,
-            "dynamic_range": 59.462,
+            "maximum_luma": 60.6,
+            "dynamic_range": 59.457,
             "distinct_luma_levels": 29,
-            "dark_frame_count": 23,
+            "dark_frame_count": 22,
             "black_basin_spike": 3.315,
-            "final_luma": 60.605,
-            "recovery_floor": 11.846,
+            "final_luma": 60.6,
+            "recovery_floor": 11.845,
             "checks": {
               "presented_frames_at_least_24": true,
               "distinct_luma_levels_at_least_6": true,
@@ -40486,7 +40484,7 @@
             "node_type": "scene",
             "declared_transition": "fade",
             "expected_fade": true,
-            "started_at_host_frame": 5639,
+            "started_at_host_frame": 5638,
             "sample_count": 37,
             "luma_samples": [
               58.038,
@@ -40495,10 +40493,10 @@
               41.975,
               40.057,
               37.047,
-              34.468,
+              34.461,
               31.203,
               27.338,
-              20.976,
+              20.98,
               16.518,
               14.28,
               10.525,
@@ -40514,16 +40512,16 @@
               1.143,
               1.143,
               4.458,
-              8.486,
+              8.474,
               12.428,
               19.091,
-              23.155,
+              23.159,
               27.325,
               31.208,
-              38.394,
+              38.411,
               44.817,
-              48.368,
-              52.712,
+              48.375,
+              52.703,
               56.871,
               60.6
             ],
@@ -40565,14 +40563,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/runtime-local/virtue-at-the-coat-check.wsc",
         "bytes": 8388608,
-        "sha256": "dca321470d4c1d0039fb6dc1b4173ac2da5180222c6bb65137c0f5eb93c94a9b",
-        "stored_checksum": "0xfeb2",
-        "computed_checksum": "0xfeb2",
+        "sha256": "615b480d51edf0e9a041a8bf5f32a0526593005a1761dd8f95838d7d177044d5",
+        "stored_checksum": "0x2c34",
+        "computed_checksum": "0x2c34",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 18.482
+      "wall_time_seconds": 18.319
     },
     {
       "ok": true,
@@ -40770,7 +40768,7 @@
       ],
       "mailbox_seen_at_host_frame": 1,
       "mailbox_offset": 576,
-      "frames_run": 5749,
+      "frames_run": 5748,
       "input_actions": [
         {
           "id": 1,
@@ -42317,7 +42315,7 @@
           "id": 141,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5587,
+          "queued_at_host_frame": 5586,
           "accepted_actions_before": 139,
           "accepted_actions_after": 140,
           "observed_keys": [
@@ -42329,7 +42327,7 @@
           "id": 142,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5603,
+          "queued_at_host_frame": 5602,
           "accepted_actions_before": 140,
           "accepted_actions_after": 141,
           "observed_keys": [
@@ -42341,7 +42339,7 @@
           "id": 143,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5619,
+          "queued_at_host_frame": 5618,
           "accepted_actions_before": 141,
           "accepted_actions_after": 142,
           "observed_keys": [
@@ -42353,7 +42351,7 @@
           "id": 144,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5635,
+          "queued_at_host_frame": 5634,
           "accepted_actions_before": 142,
           "accepted_actions_after": 143,
           "observed_keys": [
@@ -42364,7 +42362,7 @@
           "id": 145,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5686,
+          "queued_at_host_frame": 5685,
           "accepted_actions_before": 143,
           "accepted_actions_after": 144,
           "observed_keys": [
@@ -42376,7 +42374,7 @@
           "id": 146,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5702,
+          "queued_at_host_frame": 5701,
           "accepted_actions_before": 144,
           "accepted_actions_after": 145,
           "observed_keys": [
@@ -42388,7 +42386,7 @@
           "id": 147,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5718,
+          "queued_at_host_frame": 5717,
           "accepted_actions_before": 145,
           "accepted_actions_after": 146,
           "observed_keys": [
@@ -42400,7 +42398,7 @@
           "id": 148,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5734,
+          "queued_at_host_frame": 5733,
           "accepted_actions_before": 146,
           "accepted_actions_after": 147,
           "observed_keys": [
@@ -48292,7 +48290,7 @@
         },
         {
           "action_id": 141,
-          "host_frame": 5588,
+          "host_frame": 5587,
           "runtime_frame": 1970,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -48302,6 +48300,20 @@
           "node_index": 37,
           "node_id": "virtue_a3",
           "accepted_actions_before": 139,
+          "accepted_actions_after": 140
+        },
+        {
+          "action_id": 141,
+          "host_frame": 5588,
+          "runtime_frame": 1970,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 37,
+          "node_id": "virtue_a3",
+          "accepted_actions_before": 140,
           "accepted_actions_after": 140
         },
         {
@@ -48319,22 +48331,8 @@
           "accepted_actions_after": 140
         },
         {
-          "action_id": 141,
-          "host_frame": 5590,
-          "runtime_frame": 1970,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 37,
-          "node_id": "virtue_a3",
-          "accepted_actions_before": 140,
-          "accepted_actions_after": 140
-        },
-        {
           "action_id": 142,
-          "host_frame": 5604,
+          "host_frame": 5603,
           "runtime_frame": 1984,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -48344,6 +48342,20 @@
           "node_index": 37,
           "node_id": "virtue_a3",
           "accepted_actions_before": 140,
+          "accepted_actions_after": 141
+        },
+        {
+          "action_id": 142,
+          "host_frame": 5604,
+          "runtime_frame": 1984,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 37,
+          "node_id": "virtue_a3",
+          "accepted_actions_before": 141,
           "accepted_actions_after": 141
         },
         {
@@ -48361,22 +48373,8 @@
           "accepted_actions_after": 141
         },
         {
-          "action_id": 142,
-          "host_frame": 5606,
-          "runtime_frame": 1984,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 37,
-          "node_id": "virtue_a3",
-          "accepted_actions_before": 141,
-          "accepted_actions_after": 141
-        },
-        {
           "action_id": 143,
-          "host_frame": 5620,
+          "host_frame": 5619,
           "runtime_frame": 1998,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -48386,6 +48384,20 @@
           "node_index": 37,
           "node_id": "virtue_a3",
           "accepted_actions_before": 141,
+          "accepted_actions_after": 142
+        },
+        {
+          "action_id": 143,
+          "host_frame": 5620,
+          "runtime_frame": 1998,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 37,
+          "node_id": "virtue_a3",
+          "accepted_actions_before": 142,
           "accepted_actions_after": 142
         },
         {
@@ -48403,18 +48415,18 @@
           "accepted_actions_after": 142
         },
         {
-          "action_id": 143,
-          "host_frame": 5622,
-          "runtime_frame": 1998,
+          "action_id": 144,
+          "host_frame": 5635,
+          "runtime_frame": 2012,
           "requested": "A",
           "requested_mask": "0x00000200",
           "observed_keys": "0x0400",
           "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 37,
-          "node_id": "virtue_a3",
+          "phase": "boot",
+          "node_index": 38,
+          "node_id": "virtue_a4",
           "accepted_actions_before": 142,
-          "accepted_actions_after": 142
+          "accepted_actions_after": 143
         },
         {
           "action_id": 144,
@@ -48427,7 +48439,7 @@
           "phase": "boot",
           "node_index": 38,
           "node_id": "virtue_a4",
-          "accepted_actions_before": 142,
+          "accepted_actions_before": 143,
           "accepted_actions_after": 143
         },
         {
@@ -48445,22 +48457,8 @@
           "accepted_actions_after": 143
         },
         {
-          "action_id": 144,
-          "host_frame": 5638,
-          "runtime_frame": 2012,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "boot",
-          "node_index": 38,
-          "node_id": "virtue_a4",
-          "accepted_actions_before": 143,
-          "accepted_actions_after": 143
-        },
-        {
           "action_id": 145,
-          "host_frame": 5687,
+          "host_frame": 5686,
           "runtime_frame": 2026,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -48470,6 +48468,20 @@
           "node_index": 38,
           "node_id": "virtue_a4",
           "accepted_actions_before": 143,
+          "accepted_actions_after": 144
+        },
+        {
+          "action_id": 145,
+          "host_frame": 5687,
+          "runtime_frame": 2026,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 38,
+          "node_id": "virtue_a4",
+          "accepted_actions_before": 144,
           "accepted_actions_after": 144
         },
         {
@@ -48487,22 +48499,8 @@
           "accepted_actions_after": 144
         },
         {
-          "action_id": 145,
-          "host_frame": 5689,
-          "runtime_frame": 2026,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 38,
-          "node_id": "virtue_a4",
-          "accepted_actions_before": 144,
-          "accepted_actions_after": 144
-        },
-        {
           "action_id": 146,
-          "host_frame": 5703,
+          "host_frame": 5702,
           "runtime_frame": 2040,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -48512,6 +48510,20 @@
           "node_index": 38,
           "node_id": "virtue_a4",
           "accepted_actions_before": 144,
+          "accepted_actions_after": 145
+        },
+        {
+          "action_id": 146,
+          "host_frame": 5703,
+          "runtime_frame": 2040,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 38,
+          "node_id": "virtue_a4",
+          "accepted_actions_before": 145,
           "accepted_actions_after": 145
         },
         {
@@ -48529,22 +48541,8 @@
           "accepted_actions_after": 145
         },
         {
-          "action_id": 146,
-          "host_frame": 5705,
-          "runtime_frame": 2040,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 38,
-          "node_id": "virtue_a4",
-          "accepted_actions_before": 145,
-          "accepted_actions_after": 145
-        },
-        {
           "action_id": 147,
-          "host_frame": 5719,
+          "host_frame": 5718,
           "runtime_frame": 2054,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -48554,6 +48552,20 @@
           "node_index": 38,
           "node_id": "virtue_a4",
           "accepted_actions_before": 145,
+          "accepted_actions_after": 146
+        },
+        {
+          "action_id": 147,
+          "host_frame": 5719,
+          "runtime_frame": 2054,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 38,
+          "node_id": "virtue_a4",
+          "accepted_actions_before": 146,
           "accepted_actions_after": 146
         },
         {
@@ -48571,22 +48583,8 @@
           "accepted_actions_after": 146
         },
         {
-          "action_id": 147,
-          "host_frame": 5721,
-          "runtime_frame": 2054,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 38,
-          "node_id": "virtue_a4",
-          "accepted_actions_before": 146,
-          "accepted_actions_after": 146
-        },
-        {
           "action_id": 148,
-          "host_frame": 5735,
+          "host_frame": 5734,
           "runtime_frame": 2068,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -48600,7 +48598,7 @@
         },
         {
           "action_id": 148,
-          "host_frame": 5736,
+          "host_frame": 5735,
           "runtime_frame": 2068,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -48614,7 +48612,7 @@
         },
         {
           "action_id": 148,
-          "host_frame": 5737,
+          "host_frame": 5736,
           "runtime_frame": 2068,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -57645,7 +57643,7 @@
             255,
             255
           ],
-          "host_frame": 5574
+          "host_frame": 5573
         },
         {
           "offset": 576,
@@ -57674,7 +57672,7 @@
             255,
             255
           ],
-          "host_frame": 5575
+          "host_frame": 5574
         },
         {
           "offset": 576,
@@ -57703,7 +57701,7 @@
             255,
             255
           ],
-          "host_frame": 5589
+          "host_frame": 5588
         },
         {
           "offset": 576,
@@ -57732,7 +57730,7 @@
             255,
             255
           ],
-          "host_frame": 5591
+          "host_frame": 5590
         },
         {
           "offset": 576,
@@ -57761,7 +57759,7 @@
             255,
             255
           ],
-          "host_frame": 5605
+          "host_frame": 5604
         },
         {
           "offset": 576,
@@ -57790,7 +57788,7 @@
             255,
             255
           ],
-          "host_frame": 5607
+          "host_frame": 5606
         },
         {
           "offset": 576,
@@ -57819,7 +57817,7 @@
             255,
             255
           ],
-          "host_frame": 5621
+          "host_frame": 5620
         },
         {
           "offset": 576,
@@ -57848,7 +57846,7 @@
             255,
             255
           ],
-          "host_frame": 5623
+          "host_frame": 5622
         },
         {
           "offset": 576,
@@ -57877,7 +57875,7 @@
             255,
             255
           ],
-          "host_frame": 5636
+          "host_frame": 5635
         },
         {
           "offset": 576,
@@ -57906,7 +57904,7 @@
             255,
             255
           ],
-          "host_frame": 5673
+          "host_frame": 5672
         },
         {
           "offset": 576,
@@ -57935,7 +57933,7 @@
             255,
             255
           ],
-          "host_frame": 5674
+          "host_frame": 5673
         },
         {
           "offset": 576,
@@ -57964,7 +57962,7 @@
             255,
             255
           ],
-          "host_frame": 5688
+          "host_frame": 5687
         },
         {
           "offset": 576,
@@ -57993,7 +57991,7 @@
             255,
             255
           ],
-          "host_frame": 5690
+          "host_frame": 5689
         },
         {
           "offset": 576,
@@ -58022,7 +58020,7 @@
             255,
             255
           ],
-          "host_frame": 5704
+          "host_frame": 5703
         },
         {
           "offset": 576,
@@ -58051,7 +58049,7 @@
             255,
             255
           ],
-          "host_frame": 5706
+          "host_frame": 5705
         },
         {
           "offset": 576,
@@ -58080,7 +58078,7 @@
             255,
             255
           ],
-          "host_frame": 5720
+          "host_frame": 5719
         },
         {
           "offset": 576,
@@ -58109,7 +58107,7 @@
             255,
             255
           ],
-          "host_frame": 5722
+          "host_frame": 5721
         },
         {
           "offset": 576,
@@ -58138,7 +58136,7 @@
             255,
             255
           ],
-          "host_frame": 5735
+          "host_frame": 5734
         }
       ],
       "stall": null,
@@ -58148,7 +58146,7 @@
         "bytes": 12230,
         "sha256": "9416e42a9e45cade0be749e52e885837f6973f51c910b342b7697957e309a774",
         "frame": {
-          "number": 5734,
+          "number": 5733,
           "size": [
             237,
             144
@@ -58159,7 +58157,7 @@
         "node_id": "virtue_a4"
       },
       "end_frame": {
-        "number": 5749,
+        "number": 5748,
         "size": [
           237,
           144
@@ -58169,13 +58167,13 @@
       },
       "audio_evidence": {
         "backend": "SwanSong normalized native audio ABI",
-        "batches": 5749,
-        "samples": 7312730,
+        "batches": 5748,
+        "samples": 7311458,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -24.613,
-        "peak": 0.1626,
-        "silent_batch_share": 0.006436,
+        "rms_dbfs": -24.617,
+        "peak": 0.160827,
+        "silent_batch_share": 0.006263,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
         "active_nodes": [
@@ -58221,7 +58219,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/assets/swansong-playthrough/route-3-audio.wav",
           "bytes": 768044,
-          "sha256": "9e86a7cb2076e0d4fd0bf1b56714aac822f0471f498fd3ded70b69e409e646ea",
+          "sha256": "bdf0b9a82bc322a835e1a04befe759f18a851586a3baa79a107e555c626e378d",
           "seconds": 4.0
         }
       },
@@ -58275,18 +58273,18 @@
             "luma_samples": [
               90.751,
               90.751,
-              81.429,
+              81.435,
               73.729,
               68.812,
-              62.472,
+              62.478,
               57.783,
               51.251,
               44.987,
               38.103,
-              32.603,
+              32.606,
               27.16,
               20.694,
-              14.732,
+              14.736,
               9.287,
               3.316,
               1.389,
@@ -58364,7 +58362,7 @@
               33.143,
               30.846,
               29.07,
-              25.456,
+              25.457,
               22.188,
               17.241,
               14.357,
@@ -58504,7 +58502,7 @@
               29.264,
               25.574,
               22.294,
-              17.4,
+              17.403,
               14.504,
               12.688,
               8.949,
@@ -58573,7 +58571,7 @@
               28.839,
               25.233,
               21.996,
-              17.076,
+              17.079,
               14.223,
               12.457,
               8.802,
@@ -58645,7 +58643,7 @@
               17.478,
               14.556,
               12.724,
-              9.023,
+              9.024,
               5.869,
               3.609,
               1.489,
@@ -58704,7 +58702,7 @@
             "luma_samples": [
               51.962,
               51.962,
-              42.737,
+              42.742,
               37.03,
               34.981,
               32.515,
@@ -58780,10 +58778,10 @@
               29.206,
               25.537,
               22.26,
-              17.352,
+              17.355,
               14.459,
               12.651,
-              8.934,
+              8.935,
               5.808,
               3.573,
               1.482,
@@ -58911,12 +58909,12 @@
             "luma_samples": [
               49.734,
               49.734,
-              40.513,
+              40.508,
               34.973,
               33.099,
               30.806,
               29.034,
-              25.424,
+              25.426,
               22.161,
               17.214,
               14.335,
@@ -58990,7 +58988,7 @@
               16.237,
               13.558,
               11.931,
-              8.288,
+              8.289,
               5.372,
               3.306,
               1.428,
@@ -59049,7 +59047,7 @@
             "luma_samples": [
               49.2,
               49.2,
-              39.98,
+              39.974,
               34.487,
               32.657,
               30.412,
@@ -59118,7 +59116,7 @@
             "luma_samples": [
               50.73,
               50.73,
-              41.505,
+              41.51,
               35.89,
               33.936,
               31.563,
@@ -59128,7 +59126,7 @@
               17.712,
               14.753,
               12.883,
-              9.146,
+              9.145,
               5.953,
               3.655,
               1.498,
@@ -59187,7 +59185,7 @@
             "luma_samples": [
               50.358,
               50.358,
-              41.138,
+              41.132,
               35.55,
               33.626,
               31.286,
@@ -59394,14 +59392,14 @@
             "luma_samples": [
               51.237,
               51.237,
-              42.004,
+              42.011,
               36.359,
               34.365,
               31.954,
               30.062,
               26.312,
               22.931,
-              17.976,
+              17.978,
               14.979,
               13.068,
               9.27,
@@ -59468,7 +59466,7 @@
               33.632,
               31.294,
               29.473,
-              25.773,
+              25.774,
               22.464,
               17.549,
               14.624,
@@ -59537,7 +59535,7 @@
               34.154,
               31.767,
               29.899,
-              26.132,
+              26.133,
               22.775,
               17.867,
               14.894,
@@ -59670,17 +59668,17 @@
             "luma_samples": [
               50.879,
               50.879,
-              41.646,
+              41.654,
               36.03,
               34.064,
               31.683,
               29.819,
               26.098,
               22.745,
-              17.797,
+              17.8,
               14.829,
               12.947,
-              9.177,
+              9.178,
               5.977,
               3.667,
               1.501,
@@ -59739,7 +59737,7 @@
             "luma_samples": [
               50.595,
               50.595,
-              41.374,
+              41.369,
               35.77,
               33.829,
               31.472,
@@ -59815,10 +59813,10 @@
               29.804,
               26.103,
               22.749,
-              17.78,
+              17.782,
               14.81,
               12.929,
-              9.18,
+              9.181,
               5.977,
               3.669,
               1.501,
@@ -59877,7 +59875,7 @@
             "luma_samples": [
               50.574,
               50.574,
-              41.348,
+              41.34,
               35.753,
               33.814,
               31.46,
@@ -59953,7 +59951,7 @@
               27.955,
               24.433,
               21.303,
-              16.432,
+              16.435,
               13.686,
               12.026,
               8.455,
@@ -60015,12 +60013,12 @@
             "luma_samples": [
               50.704,
               50.704,
-              41.478,
+              41.47,
               35.868,
               33.917,
               31.549,
               29.7,
-              25.992,
+              25.994,
               22.654,
               17.709,
               14.755,
@@ -60160,7 +60158,7 @@
               28.855,
               25.228,
               21.992,
-              17.094,
+              17.097,
               14.242,
               12.476,
               8.8,
@@ -60229,7 +60227,7 @@
               29.417,
               25.762,
               22.453,
-              17.496,
+              17.498,
               14.571,
               12.736,
               9.032,
@@ -60494,7 +60492,7 @@
             "declared_transition": "fade",
             "expected_fade": true,
             "started_at_host_frame": 5525,
-            "sample_count": 49,
+            "sample_count": 48,
             "luma_samples": [
               50.683,
               50.683,
@@ -60508,11 +60506,10 @@
               17.689,
               14.733,
               12.867,
-              9.132,
+              9.134,
               5.945,
               3.651,
               1.497,
-              1.143,
               1.143,
               1.143,
               1.143,
@@ -60550,7 +60547,7 @@
             "maximum_luma": 50.683,
             "dynamic_range": 49.54,
             "distinct_luma_levels": 29,
-            "dark_frame_count": 24,
+            "dark_frame_count": 23,
             "black_basin_spike": 2.508,
             "final_luma": 28.188,
             "recovery_floor": 10.06,
@@ -60569,12 +60566,12 @@
             "node_type": "scene",
             "declared_transition": "fade",
             "expected_fade": true,
-            "started_at_host_frame": 5636,
+            "started_at_host_frame": 5635,
             "sample_count": 37,
             "luma_samples": [
               55.409,
               55.409,
-              45.457,
+              45.469,
               39.133,
               37.237,
               34.292,
@@ -60648,14 +60645,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/runtime-local/virtue-at-the-coat-check.wsc",
         "bytes": 8388608,
-        "sha256": "dca321470d4c1d0039fb6dc1b4173ac2da5180222c6bb65137c0f5eb93c94a9b",
-        "stored_checksum": "0xfeb2",
-        "computed_checksum": "0xfeb2",
+        "sha256": "615b480d51edf0e9a041a8bf5f32a0526593005a1761dd8f95838d7d177044d5",
+        "stored_checksum": "0x2c34",
+        "computed_checksum": "0x2c34",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 18.476
+      "wall_time_seconds": 17.938
     },
     {
       "ok": true,
@@ -60853,7 +60850,7 @@
       ],
       "mailbox_seen_at_host_frame": 1,
       "mailbox_offset": 576,
-      "frames_run": 5761,
+      "frames_run": 5760,
       "input_actions": [
         {
           "id": 1,
@@ -62412,7 +62409,7 @@
           "id": 142,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5599,
+          "queued_at_host_frame": 5598,
           "accepted_actions_before": 139,
           "accepted_actions_after": 140,
           "observed_keys": [
@@ -62424,7 +62421,7 @@
           "id": 143,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5615,
+          "queued_at_host_frame": 5614,
           "accepted_actions_before": 140,
           "accepted_actions_after": 141,
           "observed_keys": [
@@ -62436,7 +62433,7 @@
           "id": 144,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5631,
+          "queued_at_host_frame": 5630,
           "accepted_actions_before": 141,
           "accepted_actions_after": 142,
           "observed_keys": [
@@ -62448,7 +62445,7 @@
           "id": 145,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5647,
+          "queued_at_host_frame": 5646,
           "accepted_actions_before": 142,
           "accepted_actions_after": 143,
           "observed_keys": [
@@ -62459,7 +62456,7 @@
           "id": 146,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5698,
+          "queued_at_host_frame": 5697,
           "accepted_actions_before": 143,
           "accepted_actions_after": 144,
           "observed_keys": [
@@ -62471,7 +62468,7 @@
           "id": 147,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5714,
+          "queued_at_host_frame": 5713,
           "accepted_actions_before": 144,
           "accepted_actions_after": 145,
           "observed_keys": [
@@ -62483,7 +62480,7 @@
           "id": 148,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5730,
+          "queued_at_host_frame": 5729,
           "accepted_actions_before": 145,
           "accepted_actions_after": 146,
           "observed_keys": [
@@ -62495,7 +62492,7 @@
           "id": 149,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5746,
+          "queued_at_host_frame": 5745,
           "accepted_actions_before": 146,
           "accepted_actions_after": 147,
           "observed_keys": [
@@ -68429,7 +68426,7 @@
         },
         {
           "action_id": 142,
-          "host_frame": 5600,
+          "host_frame": 5599,
           "runtime_frame": 1983,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -68439,6 +68436,20 @@
           "node_index": 41,
           "node_id": "virtue_b3",
           "accepted_actions_before": 139,
+          "accepted_actions_after": 140
+        },
+        {
+          "action_id": 142,
+          "host_frame": 5600,
+          "runtime_frame": 1983,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 41,
+          "node_id": "virtue_b3",
+          "accepted_actions_before": 140,
           "accepted_actions_after": 140
         },
         {
@@ -68456,22 +68467,8 @@
           "accepted_actions_after": 140
         },
         {
-          "action_id": 142,
-          "host_frame": 5602,
-          "runtime_frame": 1983,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 41,
-          "node_id": "virtue_b3",
-          "accepted_actions_before": 140,
-          "accepted_actions_after": 140
-        },
-        {
           "action_id": 143,
-          "host_frame": 5616,
+          "host_frame": 5615,
           "runtime_frame": 1997,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -68481,6 +68478,20 @@
           "node_index": 41,
           "node_id": "virtue_b3",
           "accepted_actions_before": 140,
+          "accepted_actions_after": 141
+        },
+        {
+          "action_id": 143,
+          "host_frame": 5616,
+          "runtime_frame": 1997,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 41,
+          "node_id": "virtue_b3",
+          "accepted_actions_before": 141,
           "accepted_actions_after": 141
         },
         {
@@ -68498,22 +68509,8 @@
           "accepted_actions_after": 141
         },
         {
-          "action_id": 143,
-          "host_frame": 5618,
-          "runtime_frame": 1997,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 41,
-          "node_id": "virtue_b3",
-          "accepted_actions_before": 141,
-          "accepted_actions_after": 141
-        },
-        {
           "action_id": 144,
-          "host_frame": 5632,
+          "host_frame": 5631,
           "runtime_frame": 2011,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -68523,6 +68520,20 @@
           "node_index": 41,
           "node_id": "virtue_b3",
           "accepted_actions_before": 141,
+          "accepted_actions_after": 142
+        },
+        {
+          "action_id": 144,
+          "host_frame": 5632,
+          "runtime_frame": 2011,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 41,
+          "node_id": "virtue_b3",
+          "accepted_actions_before": 142,
           "accepted_actions_after": 142
         },
         {
@@ -68540,18 +68551,18 @@
           "accepted_actions_after": 142
         },
         {
-          "action_id": 144,
-          "host_frame": 5634,
-          "runtime_frame": 2011,
+          "action_id": 145,
+          "host_frame": 5647,
+          "runtime_frame": 2025,
           "requested": "A",
           "requested_mask": "0x00000200",
           "observed_keys": "0x0400",
           "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 41,
-          "node_id": "virtue_b3",
+          "phase": "boot",
+          "node_index": 42,
+          "node_id": "virtue_b4",
           "accepted_actions_before": 142,
-          "accepted_actions_after": 142
+          "accepted_actions_after": 143
         },
         {
           "action_id": 145,
@@ -68564,7 +68575,7 @@
           "phase": "boot",
           "node_index": 42,
           "node_id": "virtue_b4",
-          "accepted_actions_before": 142,
+          "accepted_actions_before": 143,
           "accepted_actions_after": 143
         },
         {
@@ -68582,22 +68593,8 @@
           "accepted_actions_after": 143
         },
         {
-          "action_id": 145,
-          "host_frame": 5650,
-          "runtime_frame": 2025,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "boot",
-          "node_index": 42,
-          "node_id": "virtue_b4",
-          "accepted_actions_before": 143,
-          "accepted_actions_after": 143
-        },
-        {
           "action_id": 146,
-          "host_frame": 5699,
+          "host_frame": 5698,
           "runtime_frame": 2039,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -68607,6 +68604,20 @@
           "node_index": 42,
           "node_id": "virtue_b4",
           "accepted_actions_before": 143,
+          "accepted_actions_after": 144
+        },
+        {
+          "action_id": 146,
+          "host_frame": 5699,
+          "runtime_frame": 2039,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 42,
+          "node_id": "virtue_b4",
+          "accepted_actions_before": 144,
           "accepted_actions_after": 144
         },
         {
@@ -68624,22 +68635,8 @@
           "accepted_actions_after": 144
         },
         {
-          "action_id": 146,
-          "host_frame": 5701,
-          "runtime_frame": 2039,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 42,
-          "node_id": "virtue_b4",
-          "accepted_actions_before": 144,
-          "accepted_actions_after": 144
-        },
-        {
           "action_id": 147,
-          "host_frame": 5715,
+          "host_frame": 5714,
           "runtime_frame": 2053,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -68649,6 +68646,20 @@
           "node_index": 42,
           "node_id": "virtue_b4",
           "accepted_actions_before": 144,
+          "accepted_actions_after": 145
+        },
+        {
+          "action_id": 147,
+          "host_frame": 5715,
+          "runtime_frame": 2053,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 42,
+          "node_id": "virtue_b4",
+          "accepted_actions_before": 145,
           "accepted_actions_after": 145
         },
         {
@@ -68666,22 +68677,8 @@
           "accepted_actions_after": 145
         },
         {
-          "action_id": 147,
-          "host_frame": 5717,
-          "runtime_frame": 2053,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 42,
-          "node_id": "virtue_b4",
-          "accepted_actions_before": 145,
-          "accepted_actions_after": 145
-        },
-        {
           "action_id": 148,
-          "host_frame": 5731,
+          "host_frame": 5730,
           "runtime_frame": 2067,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -68691,6 +68688,20 @@
           "node_index": 42,
           "node_id": "virtue_b4",
           "accepted_actions_before": 145,
+          "accepted_actions_after": 146
+        },
+        {
+          "action_id": 148,
+          "host_frame": 5731,
+          "runtime_frame": 2067,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 42,
+          "node_id": "virtue_b4",
+          "accepted_actions_before": 146,
           "accepted_actions_after": 146
         },
         {
@@ -68708,22 +68719,8 @@
           "accepted_actions_after": 146
         },
         {
-          "action_id": 148,
-          "host_frame": 5733,
-          "runtime_frame": 2067,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 42,
-          "node_id": "virtue_b4",
-          "accepted_actions_before": 146,
-          "accepted_actions_after": 146
-        },
-        {
           "action_id": 149,
-          "host_frame": 5747,
+          "host_frame": 5746,
           "runtime_frame": 2081,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -68737,7 +68734,7 @@
         },
         {
           "action_id": 149,
-          "host_frame": 5748,
+          "host_frame": 5747,
           "runtime_frame": 2081,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -68751,7 +68748,7 @@
         },
         {
           "action_id": 149,
-          "host_frame": 5749,
+          "host_frame": 5748,
           "runtime_frame": 2081,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -77811,7 +77808,7 @@
             255,
             255
           ],
-          "host_frame": 5586
+          "host_frame": 5585
         },
         {
           "offset": 576,
@@ -77840,7 +77837,7 @@
             255,
             255
           ],
-          "host_frame": 5587
+          "host_frame": 5586
         },
         {
           "offset": 576,
@@ -77869,7 +77866,7 @@
             255,
             255
           ],
-          "host_frame": 5601
+          "host_frame": 5600
         },
         {
           "offset": 576,
@@ -77898,7 +77895,7 @@
             255,
             255
           ],
-          "host_frame": 5603
+          "host_frame": 5602
         },
         {
           "offset": 576,
@@ -77927,7 +77924,7 @@
             255,
             255
           ],
-          "host_frame": 5617
+          "host_frame": 5616
         },
         {
           "offset": 576,
@@ -77956,7 +77953,7 @@
             255,
             255
           ],
-          "host_frame": 5619
+          "host_frame": 5618
         },
         {
           "offset": 576,
@@ -77985,7 +77982,7 @@
             255,
             255
           ],
-          "host_frame": 5633
+          "host_frame": 5632
         },
         {
           "offset": 576,
@@ -78014,7 +78011,7 @@
             255,
             255
           ],
-          "host_frame": 5635
+          "host_frame": 5634
         },
         {
           "offset": 576,
@@ -78043,7 +78040,7 @@
             255,
             255
           ],
-          "host_frame": 5648
+          "host_frame": 5647
         },
         {
           "offset": 576,
@@ -78072,7 +78069,7 @@
             255,
             255
           ],
-          "host_frame": 5685
+          "host_frame": 5684
         },
         {
           "offset": 576,
@@ -78101,7 +78098,7 @@
             255,
             255
           ],
-          "host_frame": 5686
+          "host_frame": 5685
         },
         {
           "offset": 576,
@@ -78130,7 +78127,7 @@
             255,
             255
           ],
-          "host_frame": 5700
+          "host_frame": 5699
         },
         {
           "offset": 576,
@@ -78159,7 +78156,7 @@
             255,
             255
           ],
-          "host_frame": 5702
+          "host_frame": 5701
         },
         {
           "offset": 576,
@@ -78188,7 +78185,7 @@
             255,
             255
           ],
-          "host_frame": 5716
+          "host_frame": 5715
         },
         {
           "offset": 576,
@@ -78217,7 +78214,7 @@
             255,
             255
           ],
-          "host_frame": 5718
+          "host_frame": 5717
         },
         {
           "offset": 576,
@@ -78246,7 +78243,7 @@
             255,
             255
           ],
-          "host_frame": 5732
+          "host_frame": 5731
         },
         {
           "offset": 576,
@@ -78275,7 +78272,7 @@
             255,
             255
           ],
-          "host_frame": 5734
+          "host_frame": 5733
         },
         {
           "offset": 576,
@@ -78304,7 +78301,7 @@
             255,
             255
           ],
-          "host_frame": 5747
+          "host_frame": 5746
         }
       ],
       "stall": null,
@@ -78314,7 +78311,7 @@
         "bytes": 21098,
         "sha256": "65620dca989e9e5db0a36072068da7a0c020ce42328b8b839de73870e0a242ea",
         "frame": {
-          "number": 5746,
+          "number": 5745,
           "size": [
             237,
             144
@@ -78325,7 +78322,7 @@
         "node_id": "virtue_b4"
       },
       "end_frame": {
-        "number": 5761,
+        "number": 5760,
         "size": [
           237,
           144
@@ -78335,13 +78332,13 @@
       },
       "audio_evidence": {
         "backend": "SwanSong normalized native audio ABI",
-        "batches": 5761,
-        "samples": 7327994,
+        "batches": 5760,
+        "samples": 7326722,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -24.606,
-        "peak": 0.1626,
-        "silent_batch_share": 0.006422,
+        "rms_dbfs": -24.613,
+        "peak": 0.157994,
+        "silent_batch_share": 0.00625,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
         "active_nodes": [
@@ -78387,7 +78384,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/assets/swansong-playthrough/route-4-audio.wav",
           "bytes": 768044,
-          "sha256": "9e86a7cb2076e0d4fd0bf1b56714aac822f0471f498fd3ded70b69e409e646ea",
+          "sha256": "bdf0b9a82bc322a835e1a04befe759f18a851586a3baa79a107e555c626e378d",
           "seconds": 4.0
         }
       },
@@ -78441,18 +78438,18 @@
             "luma_samples": [
               90.751,
               90.751,
-              81.429,
+              81.435,
               73.729,
               68.812,
-              62.472,
+              62.478,
               57.783,
               51.251,
               44.987,
               38.103,
-              32.603,
+              32.606,
               27.16,
               20.694,
-              14.732,
+              14.736,
               9.287,
               3.316,
               1.389,
@@ -78530,7 +78527,7 @@
               33.143,
               30.846,
               29.07,
-              25.456,
+              25.457,
               22.188,
               17.241,
               14.357,
@@ -78670,7 +78667,7 @@
               29.264,
               25.574,
               22.294,
-              17.4,
+              17.403,
               14.504,
               12.688,
               8.949,
@@ -78739,7 +78736,7 @@
               28.839,
               25.233,
               21.996,
-              17.076,
+              17.079,
               14.223,
               12.457,
               8.802,
@@ -78811,7 +78808,7 @@
               17.478,
               14.556,
               12.724,
-              9.023,
+              9.024,
               5.869,
               3.609,
               1.489,
@@ -78870,7 +78867,7 @@
             "luma_samples": [
               51.962,
               51.962,
-              42.737,
+              42.742,
               37.03,
               34.981,
               32.515,
@@ -78946,10 +78943,10 @@
               29.206,
               25.537,
               22.26,
-              17.352,
+              17.355,
               14.459,
               12.651,
-              8.934,
+              8.935,
               5.808,
               3.573,
               1.482,
@@ -79077,12 +79074,12 @@
             "luma_samples": [
               49.734,
               49.734,
-              40.513,
+              40.508,
               34.973,
               33.099,
               30.806,
               29.034,
-              25.424,
+              25.426,
               22.161,
               17.214,
               14.335,
@@ -79156,7 +79153,7 @@
               16.237,
               13.558,
               11.931,
-              8.288,
+              8.289,
               5.372,
               3.306,
               1.428,
@@ -79215,7 +79212,7 @@
             "luma_samples": [
               49.2,
               49.2,
-              39.98,
+              39.974,
               34.487,
               32.657,
               30.412,
@@ -79284,7 +79281,7 @@
             "luma_samples": [
               50.73,
               50.73,
-              41.505,
+              41.51,
               35.89,
               33.936,
               31.563,
@@ -79294,7 +79291,7 @@
               17.712,
               14.753,
               12.883,
-              9.146,
+              9.145,
               5.953,
               3.655,
               1.498,
@@ -79353,7 +79350,7 @@
             "luma_samples": [
               50.358,
               50.358,
-              41.138,
+              41.132,
               35.55,
               33.626,
               31.286,
@@ -79560,14 +79557,14 @@
             "luma_samples": [
               51.237,
               51.237,
-              42.004,
+              42.011,
               36.359,
               34.365,
               31.954,
               30.062,
               26.312,
               22.931,
-              17.976,
+              17.978,
               14.979,
               13.068,
               9.27,
@@ -79634,7 +79631,7 @@
               33.632,
               31.294,
               29.473,
-              25.773,
+              25.774,
               22.464,
               17.549,
               14.624,
@@ -79703,7 +79700,7 @@
               34.154,
               31.767,
               29.899,
-              26.132,
+              26.133,
               22.775,
               17.867,
               14.894,
@@ -79836,17 +79833,17 @@
             "luma_samples": [
               50.879,
               50.879,
-              41.646,
+              41.654,
               36.03,
               34.064,
               31.683,
               29.819,
               26.098,
               22.745,
-              17.797,
+              17.8,
               14.829,
               12.947,
-              9.177,
+              9.178,
               5.977,
               3.667,
               1.501,
@@ -79905,7 +79902,7 @@
             "luma_samples": [
               50.595,
               50.595,
-              41.374,
+              41.369,
               35.77,
               33.829,
               31.472,
@@ -79981,10 +79978,10 @@
               29.804,
               26.103,
               22.749,
-              17.78,
+              17.782,
               14.81,
               12.929,
-              9.18,
+              9.181,
               5.977,
               3.669,
               1.501,
@@ -80043,7 +80040,7 @@
             "luma_samples": [
               50.574,
               50.574,
-              41.348,
+              41.34,
               35.753,
               33.814,
               31.46,
@@ -80119,7 +80116,7 @@
               27.955,
               24.433,
               21.303,
-              16.432,
+              16.435,
               13.686,
               12.026,
               8.455,
@@ -80181,12 +80178,12 @@
             "luma_samples": [
               50.704,
               50.704,
-              41.478,
+              41.47,
               35.868,
               33.917,
               31.549,
               29.7,
-              25.992,
+              25.994,
               22.654,
               17.709,
               14.755,
@@ -80326,7 +80323,7 @@
               28.855,
               25.228,
               21.992,
-              17.094,
+              17.097,
               14.242,
               12.476,
               8.8,
@@ -80395,7 +80392,7 @@
               29.417,
               25.762,
               22.453,
-              17.496,
+              17.498,
               14.571,
               12.736,
               9.032,
@@ -80531,12 +80528,12 @@
               30.859,
               28.805,
               27.239,
-              23.686,
+              23.688,
               20.665,
-              15.974,
+              15.976,
               13.336,
               11.752,
-              8.151,
+              8.152,
               5.278,
               3.253,
               1.418,
@@ -80660,16 +80657,16 @@
             "declared_transition": "fade",
             "expected_fade": true,
             "started_at_host_frame": 5537,
-            "sample_count": 49,
+            "sample_count": 48,
             "luma_samples": [
               50.126,
               50.126,
-              40.901,
+              40.906,
               35.334,
               33.429,
               31.105,
               29.301,
-              25.661,
+              25.66,
               22.365,
               17.411,
               14.5,
@@ -80697,29 +80694,28 @@
               1.143,
               1.143,
               1.143,
-              1.143,
               4.458,
-              8.474,
+              8.486,
               12.424,
               19.091,
-              23.159,
+              23.155,
               27.337,
               31.208,
-              38.394,
+              38.411,
               44.817,
-              48.368,
-              52.712,
-              56.871,
-              60.605
+              48.375,
+              52.703,
+              56.863,
+              60.6
             ],
             "minimum_luma": 1.143,
-            "maximum_luma": 60.605,
-            "dynamic_range": 59.462,
+            "maximum_luma": 60.6,
+            "dynamic_range": 59.457,
             "distinct_luma_levels": 29,
-            "dark_frame_count": 23,
+            "dark_frame_count": 22,
             "black_basin_spike": 3.315,
-            "final_luma": 60.605,
-            "recovery_floor": 11.846,
+            "final_luma": 60.6,
+            "recovery_floor": 11.845,
             "checks": {
               "presented_frames_at_least_24": true,
               "distinct_luma_levels_at_least_6": true,
@@ -80735,7 +80731,7 @@
             "node_type": "scene",
             "declared_transition": "fade",
             "expected_fade": true,
-            "started_at_host_frame": 5648,
+            "started_at_host_frame": 5647,
             "sample_count": 37,
             "luma_samples": [
               58.038,
@@ -80744,10 +80740,10 @@
               41.975,
               40.057,
               37.047,
-              34.468,
+              34.461,
               31.203,
               27.338,
-              20.976,
+              20.98,
               16.518,
               14.28,
               10.525,
@@ -80763,16 +80759,16 @@
               1.143,
               1.143,
               4.458,
-              8.486,
+              8.474,
               12.428,
               19.091,
-              23.155,
+              23.159,
               27.325,
               31.208,
-              38.394,
+              38.411,
               44.817,
-              48.368,
-              52.712,
+              48.375,
+              52.703,
               56.871,
               60.6
             ],
@@ -80814,14 +80810,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/virtue-at-the-coat-check/runtime-local/virtue-at-the-coat-check.wsc",
         "bytes": 8388608,
-        "sha256": "dca321470d4c1d0039fb6dc1b4173ac2da5180222c6bb65137c0f5eb93c94a9b",
-        "stored_checksum": "0xfeb2",
-        "computed_checksum": "0xfeb2",
+        "sha256": "615b480d51edf0e9a041a8bf5f32a0526593005a1761dd8f95838d7d177044d5",
+        "stored_checksum": "0x2c34",
+        "computed_checksum": "0x2c34",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 18.961
+      "wall_time_seconds": 17.675
     }
   ],
   "route_acceleration": {
@@ -80872,6 +80868,13 @@
         "sha256": "6f13aa741b1990a0e643daa396874f7600dea0051a1184f4ee9e4b196c083e65"
       }
     },
+    "errors": []
+  },
+  "audio_soak": {
+    "configured": false,
+    "ok": true,
+    "seconds": 0,
+    "mode": null,
     "errors": []
   },
   "errors": [],

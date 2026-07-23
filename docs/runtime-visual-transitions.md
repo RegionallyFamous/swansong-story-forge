@@ -31,3 +31,16 @@ The canonical runtime source change lives in
 `runtime-patches/visual-novel-creator-story-forge-runtime.patch`. The
 `runtime-local/` tree is a generated working copy and must not become the only
 home of a fix.
+
+## Blink presentation
+
+Blink timing is also a presented-raster contract. The current 75 Hz runtime
+leaves about 210 frames between blinks and holds the closed frame for eight
+presented frames (about 106 ms). The former four-frame dwell looked like a
+sprite glitch at native size.
+
+Mechanical closed frames must retain a short, visible shutter slit in a
+distinct existing palette color. A sensor that disappears into the darkest
+socket color is a power-off frame, not a blink. The sprite-family helper,
+native-size audition, runtime source selftests, and exact hash-bound approval
+all enforce this distinction before the compiled SwanSong route pass.

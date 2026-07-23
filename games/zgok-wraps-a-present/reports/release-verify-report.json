@@ -4,9 +4,9 @@
   "facts": {
     "mode": "normal",
     "zip": {
-      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/releases/20260722T175026Z-7ea67ed23e3c.zip",
-      "bytes": 12303540,
-      "sha256": "7d612f2c1f04cd8c6f1d9fe51e15d4671cfbfb806d416021e90429a73bcdecb3"
+      "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/releases/20260723T152622Z-3dd2e0213937.zip",
+      "bytes": 12303615,
+      "sha256": "5e42d312f48971a06620a60b9eb5412d7df515d90ac728ac031f3b5a90993f87"
     },
     "entries": 45,
     "members": 45,
@@ -30,8 +30,8 @@
       "asset_builder": {
         "member": "source/build_zgok_wraps_a_present.py",
         "exists": true,
-        "bytes": 22783,
-        "sha256": "413680629946312a7eddd6d30405a515a2dca5558a4de6d4ec3d2ad022922a57"
+        "bytes": 23181,
+        "sha256": "8ac9a961f7a8bf3090f9d184bf59e7de6b203b654e0dc2962b1fb8e84c328d67"
       },
       "qa_report": {
         "member": "reports/zgok-wraps-a-present-qa-report.json",
@@ -47,18 +47,18 @@
         {
           "member": "runtime/src/main.c",
           "exists": true,
-          "bytes": 105459,
-          "sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b",
-          "manifest_bytes": 105459,
-          "manifest_sha256": "af4be383315c24d9fa4927fdb81ca32aae37b5ae210cba179c77aea7f41aa40b"
+          "bytes": 105606,
+          "sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a",
+          "manifest_bytes": 105606,
+          "manifest_sha256": "263d439c2dbbaa25860d2b0206f5359b301fde8c435ce0f035090c3b30f1d20a"
         },
         {
           "member": "runtime/src/game_types.h",
           "exists": true,
-          "bytes": 6635,
-          "sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b",
-          "manifest_bytes": 6635,
-          "manifest_sha256": "629283c7cdcc9bf3bd7a24467ebe84ee43fdfcbbb0365b48ae157e926973392b"
+          "bytes": 6650,
+          "sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec",
+          "manifest_bytes": 6650,
+          "manifest_sha256": "7d25b82870150b777fd8de22d2cdd4bea917c64950ffa6d23234619745260cec"
         },
         {
           "member": "runtime/src/font.h",
@@ -71,10 +71,10 @@
         {
           "member": "runtime/tools/convert_json.py",
           "exists": true,
-          "bytes": 88024,
-          "sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb",
-          "manifest_bytes": 88024,
-          "manifest_sha256": "03e9312d1c6cc7284538ad3204138335f907b927a6dd483f06a20400d4b595fb"
+          "bytes": 88977,
+          "sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387",
+          "manifest_bytes": 88977,
+          "manifest_sha256": "43f8e44dc8d85ad9057b4d0f8cdd1a63ae7303cb48d6a50b3794b27a61bfc387"
         },
         {
           "member": "runtime/Makefile",
@@ -142,8 +142,8 @@
       "schema": "wscvn-swansong-playthrough-v2",
       "app": {
         "path": "/Applications/SwanSong.app",
-        "version": "0.7.2",
-        "build": "15",
+        "version": "0.8.1",
+        "build": "17",
         "bundle_identifier": "com.regionallyfamous.swansong"
       },
       "route_count": 4,
@@ -509,9 +509,9 @@
     "readiness_assets": {
       "contact_sheet": {
         "member": "preview/contact_sheet.png",
-        "expected_sha256": "09bae807c441d1513c5f03d1d3bf7c844b0549894a5b0dcd2b24662c3d021788",
+        "expected_sha256": "c9351513d6edf3dcbc776e7adf048da0dcd15b426786ad49fadd1f8cac42c48d",
         "exists": true,
-        "sha256": "09bae807c441d1513c5f03d1d3bf7c844b0549894a5b0dcd2b24662c3d021788"
+        "sha256": "c9351513d6edf3dcbc776e7adf048da0dcd15b426786ad49fadd1f8cac42c48d"
       },
       "review_sheets": {
         "scene_preview_sheet": {
@@ -566,9 +566,9 @@
         },
         {
           "member": "assets/sources/game_spec.json",
-          "expected_sha256": "246a6ef6a3ed4e80883abf311b4cac6e86e78e9b911f1014ef1b0dfb36bc64ae",
+          "expected_sha256": "f8a7b62e43defeab77bb8d29be69b786799918302cd84f9264663a7f97fba210",
           "exists": true,
-          "sha256": "246a6ef6a3ed4e80883abf311b4cac6e86e78e9b911f1014ef1b0dfb36bc64ae"
+          "sha256": "f8a7b62e43defeab77bb8d29be69b786799918302cd84f9264663a7f97fba210"
         },
         {
           "member": "assets/sources/imagegen-prompts-v1.md",
@@ -580,9 +580,9 @@
       "extra_sources": [],
       "review_sheets_report": {
         "member": "reports/review-sheets-report.json",
-        "expected_sha256": "389b0ea8aec9c3c9f2c15a081b0ee690a50c490408f1c68f9c1f180fcb40ffda",
+        "expected_sha256": "d5a0bf1b613a837d67f78c2a1de6aa311521e83ba094b96bacf49e98c54c8e70",
         "exists": true,
-        "sha256": "389b0ea8aec9c3c9f2c15a081b0ee690a50c490408f1c68f9c1f180fcb40ffda"
+        "sha256": "d5a0bf1b613a837d67f78c2a1de6aa311521e83ba094b96bacf49e98c54c8e70"
       },
       "packaged_source_count": 8,
       "backgrounds": {
@@ -633,9 +633,9 @@
           },
           {
             "member": "assets/characters/zgok_blink.png",
-            "expected_sha256": "5e6a9bcd1927901d724d61d804b8d96611adce308b7c77dcb427cb9ca48cf5de",
+            "expected_sha256": "2cb7cea23c621236cc31ac7855909b079429d591f0533e739a6aef5874b4d626",
             "exists": true,
-            "sha256": "5e6a9bcd1927901d724d61d804b8d96611adce308b7c77dcb427cb9ca48cf5de"
+            "sha256": "2cb7cea23c621236cc31ac7855909b079429d591f0533e739a6aef5874b4d626"
           }
         ],
         "packaged_count": 3,
@@ -650,22 +650,22 @@
     },
     "project": {
       "member": "project/zgok-wraps-a-present.wscvn.json",
-      "bytes": 171140,
-      "sha256": "1f3a14bce4c6ca4bf264e3cf3042c513394f8cd628637fb0afadcda7a3cce156"
+      "bytes": 171156,
+      "sha256": "f1a6999c32e90ec6b8e7a26383afea025c04ec52dde9a3525c126059f37f8f86"
     },
     "rom": {
       "member": "rom/zgok-wraps-a-present.wsc",
       "bytes": 8388608,
-      "sha256": "7ea67ed23e3c697b4a65f29d9a055aff8a4182c648e5511ee13a3a9ab72f516a",
-      "md5": "0xf75867b73659b9fd9ed35193cebb3fa1"
+      "sha256": "3dd2e0213937390cd6c00bb3775bf8345c9f3f4e62166ef92115d4b57f1dc8a1",
+      "md5": "0x141ae80d4c4dc052d0ce12ee567096f5"
     },
     "review_sheets_report": {
       "present": true,
       "member": "reports/review-sheets-report.json",
       "project_file": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/projects/zgok-wraps-a-present.wscvn.json",
-        "bytes": 171140,
-        "sha256": "1f3a14bce4c6ca4bf264e3cf3042c513394f8cd628637fb0afadcda7a3cce156"
+        "bytes": 171156,
+        "sha256": "f1a6999c32e90ec6b8e7a26383afea025c04ec52dde9a3525c126059f37f8f86"
       },
       "nodes_rendered": 43,
       "preview_node_ids": [
@@ -743,15 +743,15 @@
         "present": true,
         "member": "project/zgok-wraps-a-present.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/projects/zgok-wraps-a-present.wscvn.json",
-        "bytes": 171140,
-        "sha256": "1f3a14bce4c6ca4bf264e3cf3042c513394f8cd628637fb0afadcda7a3cce156"
+        "bytes": 171156,
+        "sha256": "f1a6999c32e90ec6b8e7a26383afea025c04ec52dde9a3525c126059f37f8f86"
       },
       "audit": {
         "present": true,
         "member": "project/zgok-wraps-a-present.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/projects/zgok-wraps-a-present.wscvn.json",
-        "bytes": 171140,
-        "sha256": "1f3a14bce4c6ca4bf264e3cf3042c513394f8cd628637fb0afadcda7a3cce156"
+        "bytes": 171156,
+        "sha256": "f1a6999c32e90ec6b8e7a26383afea025c04ec52dde9a3525c126059f37f8f86"
       }
     },
     "audit_rom_binding": {
@@ -759,23 +759,23 @@
       "member": "rom/zgok-wraps-a-present.wsc",
       "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/runtime-local/zgok-wraps-a-present.wsc",
       "bytes": 8388608,
-      "sha256": "7ea67ed23e3c697b4a65f29d9a055aff8a4182c648e5511ee13a3a9ab72f516a"
+      "sha256": "3dd2e0213937390cd6c00bb3775bf8345c9f3f4e62166ef92115d4b57f1dc8a1"
     },
     "manifest_artifacts": {
       "project": {
         "present": true,
         "member": "project/zgok-wraps-a-present.wscvn.json",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/projects/zgok-wraps-a-present.wscvn.json",
-        "bytes": 171140,
-        "sha256": "1f3a14bce4c6ca4bf264e3cf3042c513394f8cd628637fb0afadcda7a3cce156"
+        "bytes": 171156,
+        "sha256": "f1a6999c32e90ec6b8e7a26383afea025c04ec52dde9a3525c126059f37f8f86"
       },
       "rom": {
         "present": true,
         "member": "rom/zgok-wraps-a-present.wsc",
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/zgok-wraps-a-present/runtime-local/zgok-wraps-a-present.wsc",
-        "sha256": "7ea67ed23e3c697b4a65f29d9a055aff8a4182c648e5511ee13a3a9ab72f516a",
-        "md5": "0xf75867b73659b9fd9ed35193cebb3fa1",
-        "checksum": "0x059e"
+        "sha256": "3dd2e0213937390cd6c00bb3775bf8345c9f3f4e62166ef92115d4b57f1dc8a1",
+        "md5": "0x141ae80d4c4dc052d0ce12ee567096f5",
+        "checksum": "0xdedc"
       }
     },
     "release_summary": {

@@ -11,7 +11,7 @@
   "ending_a_entry": "errand_a1",
   "ending_b_entry": "errand_b1",
   "sprite_lane": "dark",
-  "character": {"id": "impulse", "name": "Impulse", "talk_regions": [[33, 27, 41, 31], [41, 27, 48, 31], [42, 53, 53, 58]], "talk_sensor_points": [[35, 28], [45, 28], [46, 55]], "talk_pulse_points": [[45, 20], [45, 20], [41, 8]], "blink_regions": [[33, 27, 41, 31], [41, 27, 48, 31]], "blink_sensor_points": [[35, 28], [45, 28]], "blink_socket_points": [[40, 29], [47, 28]]},
+  "character": {"id": "impulse", "name": "Impulse", "talk_regions": [[33, 27, 41, 31], [41, 27, 48, 31], [42, 53, 53, 58]], "talk_sensor_points": [[35, 28], [45, 28], [46, 55]], "talk_pulse_points": [[45, 20], [45, 20], [41, 8]], "blink_regions": [[33, 27, 41, 31], [41, 27, 48, 31]], "blink_sensor_points": [[35, 28], [45, 28]], "blink_socket_points": [[40, 29], [47, 28]], "blink_shutter_points": [[35, 28], [45, 28]], "blink_shutter_segments": [[34, 29, 39, 29], [42, 29, 46, 29]]},
   "nodes": [
     {"id":"errand_title","type":"title","next":"errand_01","music":"errand_title"},
     {"id":"errand_01","type":"scene","speaker":"Coordinator","text":"We need muffins, library books, posters, and one announcement.{pause}The neighborhood festival opens at noon, which is forty minutes away.{pause}The bakery closes early, the library cart leaves at eleven thirty.{pause}Posters must cover three blocks, and the microphone battery is missing.{pause}Impulse raises one hand, then remembers four jobs need more hands.{pause}The coordinator asks whether anybody knows four reliable volunteers.{pause}A festival banner flaps overhead as if volunteering only moral support.","bg":"bg_main","next":"errand_02","music":"errand_main"},

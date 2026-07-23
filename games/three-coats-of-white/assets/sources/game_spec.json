@@ -11,7 +11,7 @@
   "ending_a_entry": "coat_a1",
   "ending_b_entry": "coat_b1",
   "sprite_lane": "light",
-  "character": {"id": "mkii", "name": "Mk-II", "talk_regions": [[40, 45, 48, 52], [55, 44, 62, 52]], "talk_sensor_points": [[42, 46], [59, 45]], "talk_pulse_points": [[48, 46], [48, 46]], "blink_regions": [[40, 45, 48, 52], [55, 44, 62, 52]], "blink_sensor_points": [[42, 46], [59, 45]], "blink_socket_points": [[39, 47], [62, 47]]},
+  "character": {"id": "mkii", "name": "Mk-II", "talk_regions": [[40, 45, 48, 52], [55, 44, 62, 52]], "talk_sensor_points": [[42, 46], [59, 45]], "talk_pulse_points": [[48, 46], [48, 46]], "blink_regions": [[40, 45, 48, 52], [55, 44, 62, 52]], "blink_sensor_points": [[42, 46], [59, 45]], "blink_socket_points": [[39, 47], [62, 47]], "blink_shutter_points": [[42, 46], [59, 45]], "blink_shutter_segments": [[41, 48, 46, 48], [56, 47, 60, 47]]},
   "nodes": [
     {"id": "coat_title", "type": "title", "next": "coat_01", "music": "coat_title"},
     {"id": "coat_01", "type": "scene", "speaker": "Mk-II", "text": "The community hall wall is dark blue, scuffed, and exactly the shade of an old regret.{pause}Mk-II arrives carrying three cans of white paint stacked higher than his helmet crest.{pause}He says he understands repainting better than anyone and refuses to explain the emphasis.{pause}GM has brought two brushes, one drop cloth, and the optimism of a volunteer coordinator.", "bg": "bg_main", "next": "coat_02", "music": "coat_main"},

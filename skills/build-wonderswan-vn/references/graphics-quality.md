@@ -88,9 +88,13 @@ final handheld use. This is a hard art-direction rule, not a preference:
    one-pixel eyelid arc inside the actual eye apertures and preserve glasses
    frames. Pass one explicit opaque skin sample point per eye region; do not
    infer a face-wide fill. For robots, author tight per-character mono-eye,
-   dual-eye, or visor masks plus sensor and socket sample points, and darken
-   only the connected sensor component; never flip a generic pair of face
-   rectangles. Never re-quantize each variant independently.
+   dual-eye, or visor masks plus sensor, socket, and shutter-color sample
+   points. Fold only the connected sensor component into the socket, then draw
+   an explicit 3-8 pixel, one-pixel-high shutter slit inside that same mask.
+   The slit must use a distinct existing palette color and remain readable at
+   1x; a sensor that simply vanishes is a power-off frame, not a blink. Never
+   flip a generic pair of face rectangles or re-quantize each variant
+   independently.
    Use the smallest mouth that reads at 1x. Do not enlarge it into a black
    shouting oval merely to satisfy a whole-face average-delta threshold; tune
    the technical minimum around visibly useful native-size animation.

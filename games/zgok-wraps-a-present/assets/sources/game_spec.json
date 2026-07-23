@@ -11,7 +11,7 @@
   "ending_a_entry": "zgok_a1",
   "ending_b_entry": "zgok_b1",
   "sprite_lane": "light",
-  "character": {"id": "zgok", "name": "Red Z'Gok", "talk_regions": [[43, 34, 50, 41]], "talk_sensor_points": [[47, 37]], "talk_pulse_points": [[35, 30]], "blink_regions": [[43, 34, 50, 41]], "blink_sensor_points": [[47, 37]], "blink_socket_points": [[51, 37]]},
+  "character": {"id": "zgok", "name": "Red Z'Gok", "talk_regions": [[43, 34, 50, 41]], "talk_sensor_points": [[47, 37]], "talk_pulse_points": [[35, 30]], "blink_regions": [[43, 34, 50, 41]], "blink_sensor_points": [[47, 37]], "blink_socket_points": [[51, 37]], "blink_shutter_points": [[47, 37]], "blink_shutter_segments": [[45, 37, 49, 37]]},
   "nodes": [
     {"id": "zgok_title", "type": "title", "next": "zgok_01", "music": "zgok_title"},
     {"id": "zgok_01", "type": "scene", "speaker": "Narrator", "text": "Two Z'Goks face one porcelain teapot, one paper roll, and six meters of eager ribbon.{pause}The gift must reach their neighbor's birthday party in exactly one hour.{pause}Red Z'Gok has promised a professional parcel with square corners and tasteful restraint.{pause}Blue Z'Gok has brought a first-aid kit specifically for the paper.", "bg": "bg_main", "next": "zgok_02", "music": "zgok_main"},

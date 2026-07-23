@@ -2,12 +2,12 @@
 
 - Slug: `eleven-bento-emergency`
 - ROM: `eleven-bento-emergency.wsc`
-- ROM SHA-256: `590cb8833d7e41fd91c811d1d7a305db3cac1a60be1dc107c3fabbceaa151a59`
+- ROM SHA-256: `675e60f95217123d7c59a9d98cbf870690d52f7b300b0adca1751531cbad6668`
 - Mednafen module: `wswan(WonderSwan)`
-- Recorded/real checksum: `0x5aab` / `0x5aab`
+- Recorded/real checksum: `0x192c` / `0x192c`
 - Visual verification by smoke helper: not performed (no pixels observed)
 - Emulator screenshot proof: not bound
-- SwanSong compiled-route playthrough: pass (4 routes; app 0.7.2 build 15)
+- SwanSong compiled-route playthrough: pass (4 routes; app 0.8.1 build 17)
 
 ## Content
 
@@ -29,7 +29,7 @@
 ## Visual Evidence
 
 - Contact sheet: `contact_sheet.png` (478x510)
-- Contact sheet SHA-256: `77daec17f9bd9e229ea7e1ddfbb50768badeddad005a5d66943f9898c298fea0`
+- Contact sheet SHA-256: `133858633ea875cbc5cff60cbc5cfdd81248ccd8efedc738047d9bc065ad758a`
 - Scene preview sheet: `scene_preview_sheet.png` (712x2050)
 - Scene preview sheet SHA-256: `f3fb4ad6447d126f28979910b49c7b1853f30bbe0dd799da50f04336f917100e`
 - Storyboard sheet: `storyboard_sheet.png` (488x872)

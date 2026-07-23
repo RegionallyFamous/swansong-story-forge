@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-07-22T17:05:28.930621+00:00",
+  "generated_at_utc": "2026-07-23T14:35:54.823896+00:00",
   "errors": [],
   "warnings": [],
   "facts": {
@@ -135,7 +135,7 @@
         "binary_alpha": true,
         "visible_above_runtime_textbox": 0.6742,
         "darkest_visible_luma": 0.0,
-        "visible_luma_stddev": 79.49,
+        "visible_luma_stddev": 79.4,
         "face_detail": {
           "box": [
             28,
@@ -153,7 +153,7 @@
           "largest_component_share": 1.0,
           "tiny_component_count": 0
         },
-        "sha256": "a8f14a7e83464bbd7b6acffb905001c02c1211ad7e8b339e15d58e85737b9826"
+        "sha256": "3c0f4da1154a60025c6f6941ad7027b116c4699f7bf2fc402510fc74b93c333e"
       },
       "characters/gm_neutral.png": {
         "kind": "character",
@@ -331,7 +331,7 @@
             "alpha_center_drift": 0.0,
             "alpha_scale_drift": 0.0,
             "delta_from_neutral": {
-              "changed_pixels": 150,
+              "changed_pixels": 142,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
                 33,
@@ -342,7 +342,7 @@
               "changed_bbox_area": 180
             },
             "face_delta_from_neutral": {
-              "changed_pixels": 150,
+              "changed_pixels": 142,
               "alpha_changed_pixels": 0,
               "changed_bbox": [
                 9,
@@ -364,7 +364,7 @@
       "covered_outputs": {
         "characters/gm_blink.png": {
           "approval": "games/gm-name-tag-crisis/assets/auditions/gm-name-tag-crisis-runtime_approval.json",
-          "sha256": "a8f14a7e83464bbd7b6acffb905001c02c1211ad7e8b339e15d58e85737b9826"
+          "sha256": "3c0f4da1154a60025c6f6941ad7027b116c4699f7bf2fc402510fc74b93c333e"
         },
         "characters/gm_neutral.png": {
           "approval": "games/gm-name-tag-crisis/assets/auditions/gm-name-tag-crisis-runtime_approval.json",

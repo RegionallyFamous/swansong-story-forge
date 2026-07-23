@@ -4,8 +4,8 @@
   "slug": "guntank-takes-the-stairs",
   "project": {
     "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/projects/guntank-takes-the-stairs.wscvn.json",
-    "bytes": 158700,
-    "sha256": "66db75f8d3d13bd7f8e09a58b19d45692532cf1f31b8ad4823393bb68dc91e14"
+    "bytes": 158712,
+    "sha256": "cf98d9b50fc27ea4ec33e8827acf9df26a0a95acd29c4439d86311a3893178f2"
   },
   "route_coverage": {
     "discovered": 4,
@@ -388,17 +388,17 @@
     "route-4-audio.wav",
     "route-4-ending.png"
   ],
-  "stale_evidence_quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/reports/runtime-stale/20260722T170842686807Z/swansong-playthrough",
+  "stale_evidence_quarantine_root": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/reports/runtime-stale/20260723T143912352745Z/swansong-playthrough",
   "swansong_app": {
     "path": "/Applications/SwanSong.app",
-    "version": "0.7.2",
-    "build": "15",
+    "version": "0.8.1",
+    "build": "17",
     "bundle_identifier": "com.regionallyfamous.swansong"
   },
   "swansong_engine": {
     "dylib": "/Applications/SwanSong.app/Contents/Frameworks/libSwanAresEngine.dylib",
     "dylib_bytes": 2685168,
-    "dylib_sha256": "398550794a39b6ef570569c4786ffed2da761aa2be1a0fda93fc9c403dd6295e",
+    "dylib_sha256": "134b86092d9ac9327cd821c9cf950e7371b112e18989efdd41c8687b6714d1aa",
     "backend": "ares",
     "build_id": "ares-752f747f816f725232ba462468d3d7f4ca6142e5-swan-abi10",
     "abi_version": 10,
@@ -573,7 +573,7 @@
       ],
       "mailbox_seen_at_host_frame": 1,
       "mailbox_offset": 576,
-      "frames_run": 6157,
+      "frames_run": 6156,
       "input_actions": [
         {
           "id": 1,
@@ -2438,7 +2438,7 @@
           "id": 170,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5927,
+          "queued_at_host_frame": 5926,
           "accepted_actions_before": 169,
           "accepted_actions_after": 170,
           "observed_keys": [
@@ -2450,7 +2450,7 @@
           "id": 171,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5943,
+          "queued_at_host_frame": 5942,
           "accepted_actions_before": 170,
           "accepted_actions_after": 171,
           "observed_keys": [
@@ -2462,7 +2462,7 @@
           "id": 172,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5959,
+          "queued_at_host_frame": 5958,
           "accepted_actions_before": 171,
           "accepted_actions_after": 172,
           "observed_keys": [
@@ -2474,7 +2474,7 @@
           "id": 173,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5975,
+          "queued_at_host_frame": 5974,
           "accepted_actions_before": 172,
           "accepted_actions_after": 173,
           "observed_keys": [
@@ -2486,7 +2486,7 @@
           "id": 174,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5991,
+          "queued_at_host_frame": 5990,
           "accepted_actions_before": 173,
           "accepted_actions_after": 174,
           "observed_keys": [
@@ -2498,7 +2498,7 @@
           "id": 175,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6007,
+          "queued_at_host_frame": 6006,
           "accepted_actions_before": 174,
           "accepted_actions_after": 175,
           "observed_keys": [
@@ -2509,7 +2509,7 @@
           "id": 176,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6058,
+          "queued_at_host_frame": 6057,
           "accepted_actions_before": 175,
           "accepted_actions_after": 176,
           "observed_keys": [
@@ -2521,7 +2521,7 @@
           "id": 177,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6074,
+          "queued_at_host_frame": 6073,
           "accepted_actions_before": 176,
           "accepted_actions_after": 177,
           "observed_keys": [
@@ -2533,7 +2533,7 @@
           "id": 178,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6090,
+          "queued_at_host_frame": 6089,
           "accepted_actions_before": 177,
           "accepted_actions_after": 178,
           "observed_keys": [
@@ -2545,7 +2545,7 @@
           "id": 179,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6106,
+          "queued_at_host_frame": 6105,
           "accepted_actions_before": 178,
           "accepted_actions_after": 179,
           "observed_keys": [
@@ -2557,7 +2557,7 @@
           "id": 180,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6122,
+          "queued_at_host_frame": 6121,
           "accepted_actions_before": 179,
           "accepted_actions_after": 180,
           "observed_keys": [
@@ -2569,7 +2569,7 @@
           "id": 181,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6138,
+          "queued_at_host_frame": 6137,
           "accepted_actions_before": 180,
           "accepted_actions_after": 181,
           "observed_keys": [
@@ -9679,7 +9679,7 @@
         },
         {
           "action_id": 170,
-          "host_frame": 5928,
+          "host_frame": 5927,
           "runtime_frame": 2377,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -9689,6 +9689,20 @@
           "node_index": 30,
           "node_id": "tank_c3",
           "accepted_actions_before": 169,
+          "accepted_actions_after": 170
+        },
+        {
+          "action_id": 170,
+          "host_frame": 5928,
+          "runtime_frame": 2377,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 30,
+          "node_id": "tank_c3",
+          "accepted_actions_before": 170,
           "accepted_actions_after": 170
         },
         {
@@ -9706,22 +9720,8 @@
           "accepted_actions_after": 170
         },
         {
-          "action_id": 170,
-          "host_frame": 5930,
-          "runtime_frame": 2377,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 30,
-          "node_id": "tank_c3",
-          "accepted_actions_before": 170,
-          "accepted_actions_after": 170
-        },
-        {
           "action_id": 171,
-          "host_frame": 5944,
+          "host_frame": 5943,
           "runtime_frame": 2391,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -9731,6 +9731,20 @@
           "node_index": 30,
           "node_id": "tank_c3",
           "accepted_actions_before": 170,
+          "accepted_actions_after": 171
+        },
+        {
+          "action_id": 171,
+          "host_frame": 5944,
+          "runtime_frame": 2391,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 30,
+          "node_id": "tank_c3",
+          "accepted_actions_before": 171,
           "accepted_actions_after": 171
         },
         {
@@ -9748,22 +9762,8 @@
           "accepted_actions_after": 171
         },
         {
-          "action_id": 171,
-          "host_frame": 5946,
-          "runtime_frame": 2391,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 30,
-          "node_id": "tank_c3",
-          "accepted_actions_before": 171,
-          "accepted_actions_after": 171
-        },
-        {
           "action_id": 172,
-          "host_frame": 5960,
+          "host_frame": 5959,
           "runtime_frame": 2405,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -9773,6 +9773,20 @@
           "node_index": 30,
           "node_id": "tank_c3",
           "accepted_actions_before": 171,
+          "accepted_actions_after": 172
+        },
+        {
+          "action_id": 172,
+          "host_frame": 5960,
+          "runtime_frame": 2405,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 30,
+          "node_id": "tank_c3",
+          "accepted_actions_before": 172,
           "accepted_actions_after": 172
         },
         {
@@ -9790,22 +9804,8 @@
           "accepted_actions_after": 172
         },
         {
-          "action_id": 172,
-          "host_frame": 5962,
-          "runtime_frame": 2405,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 30,
-          "node_id": "tank_c3",
-          "accepted_actions_before": 172,
-          "accepted_actions_after": 172
-        },
-        {
           "action_id": 173,
-          "host_frame": 5976,
+          "host_frame": 5975,
           "runtime_frame": 2419,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -9815,6 +9815,20 @@
           "node_index": 30,
           "node_id": "tank_c3",
           "accepted_actions_before": 172,
+          "accepted_actions_after": 173
+        },
+        {
+          "action_id": 173,
+          "host_frame": 5976,
+          "runtime_frame": 2419,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 30,
+          "node_id": "tank_c3",
+          "accepted_actions_before": 173,
           "accepted_actions_after": 173
         },
         {
@@ -9832,22 +9846,8 @@
           "accepted_actions_after": 173
         },
         {
-          "action_id": 173,
-          "host_frame": 5978,
-          "runtime_frame": 2419,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 30,
-          "node_id": "tank_c3",
-          "accepted_actions_before": 173,
-          "accepted_actions_after": 173
-        },
-        {
           "action_id": 174,
-          "host_frame": 5992,
+          "host_frame": 5991,
           "runtime_frame": 2433,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -9857,6 +9857,20 @@
           "node_index": 30,
           "node_id": "tank_c3",
           "accepted_actions_before": 173,
+          "accepted_actions_after": 174
+        },
+        {
+          "action_id": 174,
+          "host_frame": 5992,
+          "runtime_frame": 2433,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 30,
+          "node_id": "tank_c3",
+          "accepted_actions_before": 174,
           "accepted_actions_after": 174
         },
         {
@@ -9874,18 +9888,18 @@
           "accepted_actions_after": 174
         },
         {
-          "action_id": 174,
-          "host_frame": 5994,
-          "runtime_frame": 2433,
+          "action_id": 175,
+          "host_frame": 6007,
+          "runtime_frame": 2447,
           "requested": "A",
           "requested_mask": "0x00000200",
           "observed_keys": "0x0400",
           "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 30,
-          "node_id": "tank_c3",
+          "phase": "boot",
+          "node_index": 31,
+          "node_id": "tank_c4",
           "accepted_actions_before": 174,
-          "accepted_actions_after": 174
+          "accepted_actions_after": 175
         },
         {
           "action_id": 175,
@@ -9898,7 +9912,7 @@
           "phase": "boot",
           "node_index": 31,
           "node_id": "tank_c4",
-          "accepted_actions_before": 174,
+          "accepted_actions_before": 175,
           "accepted_actions_after": 175
         },
         {
@@ -9916,22 +9930,8 @@
           "accepted_actions_after": 175
         },
         {
-          "action_id": 175,
-          "host_frame": 6010,
-          "runtime_frame": 2447,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "boot",
-          "node_index": 31,
-          "node_id": "tank_c4",
-          "accepted_actions_before": 175,
-          "accepted_actions_after": 175
-        },
-        {
           "action_id": 176,
-          "host_frame": 6059,
+          "host_frame": 6058,
           "runtime_frame": 2461,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -9941,6 +9941,20 @@
           "node_index": 31,
           "node_id": "tank_c4",
           "accepted_actions_before": 175,
+          "accepted_actions_after": 176
+        },
+        {
+          "action_id": 176,
+          "host_frame": 6059,
+          "runtime_frame": 2461,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 31,
+          "node_id": "tank_c4",
+          "accepted_actions_before": 176,
           "accepted_actions_after": 176
         },
         {
@@ -9958,22 +9972,8 @@
           "accepted_actions_after": 176
         },
         {
-          "action_id": 176,
-          "host_frame": 6061,
-          "runtime_frame": 2461,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 31,
-          "node_id": "tank_c4",
-          "accepted_actions_before": 176,
-          "accepted_actions_after": 176
-        },
-        {
           "action_id": 177,
-          "host_frame": 6075,
+          "host_frame": 6074,
           "runtime_frame": 2475,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -9983,6 +9983,20 @@
           "node_index": 31,
           "node_id": "tank_c4",
           "accepted_actions_before": 176,
+          "accepted_actions_after": 177
+        },
+        {
+          "action_id": 177,
+          "host_frame": 6075,
+          "runtime_frame": 2475,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 31,
+          "node_id": "tank_c4",
+          "accepted_actions_before": 177,
           "accepted_actions_after": 177
         },
         {
@@ -10000,22 +10014,8 @@
           "accepted_actions_after": 177
         },
         {
-          "action_id": 177,
-          "host_frame": 6077,
-          "runtime_frame": 2475,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 31,
-          "node_id": "tank_c4",
-          "accepted_actions_before": 177,
-          "accepted_actions_after": 177
-        },
-        {
           "action_id": 178,
-          "host_frame": 6091,
+          "host_frame": 6090,
           "runtime_frame": 2489,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -10025,6 +10025,20 @@
           "node_index": 31,
           "node_id": "tank_c4",
           "accepted_actions_before": 177,
+          "accepted_actions_after": 178
+        },
+        {
+          "action_id": 178,
+          "host_frame": 6091,
+          "runtime_frame": 2489,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 31,
+          "node_id": "tank_c4",
+          "accepted_actions_before": 178,
           "accepted_actions_after": 178
         },
         {
@@ -10042,22 +10056,8 @@
           "accepted_actions_after": 178
         },
         {
-          "action_id": 178,
-          "host_frame": 6093,
-          "runtime_frame": 2489,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 31,
-          "node_id": "tank_c4",
-          "accepted_actions_before": 178,
-          "accepted_actions_after": 178
-        },
-        {
           "action_id": 179,
-          "host_frame": 6107,
+          "host_frame": 6106,
           "runtime_frame": 2503,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -10067,6 +10067,20 @@
           "node_index": 31,
           "node_id": "tank_c4",
           "accepted_actions_before": 178,
+          "accepted_actions_after": 179
+        },
+        {
+          "action_id": 179,
+          "host_frame": 6107,
+          "runtime_frame": 2503,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 31,
+          "node_id": "tank_c4",
+          "accepted_actions_before": 179,
           "accepted_actions_after": 179
         },
         {
@@ -10084,22 +10098,8 @@
           "accepted_actions_after": 179
         },
         {
-          "action_id": 179,
-          "host_frame": 6109,
-          "runtime_frame": 2503,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 31,
-          "node_id": "tank_c4",
-          "accepted_actions_before": 179,
-          "accepted_actions_after": 179
-        },
-        {
           "action_id": 180,
-          "host_frame": 6123,
+          "host_frame": 6122,
           "runtime_frame": 2517,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -10109,6 +10109,20 @@
           "node_index": 31,
           "node_id": "tank_c4",
           "accepted_actions_before": 179,
+          "accepted_actions_after": 180
+        },
+        {
+          "action_id": 180,
+          "host_frame": 6123,
+          "runtime_frame": 2517,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 31,
+          "node_id": "tank_c4",
+          "accepted_actions_before": 180,
           "accepted_actions_after": 180
         },
         {
@@ -10126,22 +10140,8 @@
           "accepted_actions_after": 180
         },
         {
-          "action_id": 180,
-          "host_frame": 6125,
-          "runtime_frame": 2517,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 31,
-          "node_id": "tank_c4",
-          "accepted_actions_before": 180,
-          "accepted_actions_after": 180
-        },
-        {
           "action_id": 181,
-          "host_frame": 6139,
+          "host_frame": 6138,
           "runtime_frame": 2531,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -10155,7 +10155,7 @@
         },
         {
           "action_id": 181,
-          "host_frame": 6140,
+          "host_frame": 6139,
           "runtime_frame": 2531,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -10169,7 +10169,7 @@
         },
         {
           "action_id": 181,
-          "host_frame": 6141,
+          "host_frame": 6140,
           "runtime_frame": 2531,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -20650,7 +20650,7 @@
             255,
             255
           ],
-          "host_frame": 5914
+          "host_frame": 5913
         },
         {
           "offset": 576,
@@ -20679,7 +20679,7 @@
             255,
             255
           ],
-          "host_frame": 5915
+          "host_frame": 5914
         },
         {
           "offset": 576,
@@ -20708,7 +20708,7 @@
             255,
             255
           ],
-          "host_frame": 5929
+          "host_frame": 5928
         },
         {
           "offset": 576,
@@ -20737,7 +20737,7 @@
             255,
             255
           ],
-          "host_frame": 5931
+          "host_frame": 5930
         },
         {
           "offset": 576,
@@ -20766,7 +20766,7 @@
             255,
             255
           ],
-          "host_frame": 5945
+          "host_frame": 5944
         },
         {
           "offset": 576,
@@ -20795,7 +20795,7 @@
             255,
             255
           ],
-          "host_frame": 5947
+          "host_frame": 5946
         },
         {
           "offset": 576,
@@ -20824,7 +20824,7 @@
             255,
             255
           ],
-          "host_frame": 5961
+          "host_frame": 5960
         },
         {
           "offset": 576,
@@ -20853,7 +20853,7 @@
             255,
             255
           ],
-          "host_frame": 5963
+          "host_frame": 5962
         },
         {
           "offset": 576,
@@ -20882,7 +20882,7 @@
             255,
             255
           ],
-          "host_frame": 5977
+          "host_frame": 5976
         },
         {
           "offset": 576,
@@ -20911,7 +20911,7 @@
             255,
             255
           ],
-          "host_frame": 5979
+          "host_frame": 5978
         },
         {
           "offset": 576,
@@ -20940,7 +20940,7 @@
             255,
             255
           ],
-          "host_frame": 5993
+          "host_frame": 5992
         },
         {
           "offset": 576,
@@ -20969,7 +20969,7 @@
             255,
             255
           ],
-          "host_frame": 5995
+          "host_frame": 5994
         },
         {
           "offset": 576,
@@ -20998,7 +20998,7 @@
             255,
             255
           ],
-          "host_frame": 6008
+          "host_frame": 6007
         },
         {
           "offset": 576,
@@ -21027,7 +21027,7 @@
             255,
             255
           ],
-          "host_frame": 6045
+          "host_frame": 6044
         },
         {
           "offset": 576,
@@ -21056,7 +21056,7 @@
             255,
             255
           ],
-          "host_frame": 6046
+          "host_frame": 6045
         },
         {
           "offset": 576,
@@ -21085,7 +21085,7 @@
             255,
             255
           ],
-          "host_frame": 6060
+          "host_frame": 6059
         },
         {
           "offset": 576,
@@ -21114,7 +21114,7 @@
             255,
             255
           ],
-          "host_frame": 6062
+          "host_frame": 6061
         },
         {
           "offset": 576,
@@ -21143,7 +21143,7 @@
             255,
             255
           ],
-          "host_frame": 6076
+          "host_frame": 6075
         },
         {
           "offset": 576,
@@ -21172,7 +21172,7 @@
             255,
             255
           ],
-          "host_frame": 6078
+          "host_frame": 6077
         },
         {
           "offset": 576,
@@ -21201,7 +21201,7 @@
             255,
             255
           ],
-          "host_frame": 6092
+          "host_frame": 6091
         },
         {
           "offset": 576,
@@ -21230,7 +21230,7 @@
             255,
             255
           ],
-          "host_frame": 6094
+          "host_frame": 6093
         },
         {
           "offset": 576,
@@ -21259,7 +21259,7 @@
             255,
             255
           ],
-          "host_frame": 6108
+          "host_frame": 6107
         },
         {
           "offset": 576,
@@ -21288,7 +21288,7 @@
             255,
             255
           ],
-          "host_frame": 6110
+          "host_frame": 6109
         },
         {
           "offset": 576,
@@ -21317,7 +21317,7 @@
             255,
             255
           ],
-          "host_frame": 6124
+          "host_frame": 6123
         },
         {
           "offset": 576,
@@ -21346,7 +21346,7 @@
             255,
             255
           ],
-          "host_frame": 6126
+          "host_frame": 6125
         },
         {
           "offset": 576,
@@ -21375,7 +21375,7 @@
             255,
             255
           ],
-          "host_frame": 6139
+          "host_frame": 6138
         }
       ],
       "stall": null,
@@ -21385,7 +21385,7 @@
         "bytes": 12123,
         "sha256": "a16eb1b32dcc478b6086aacc84dd70c84d539be65abf1f62a949397cda7019ec",
         "frame": {
-          "number": 6142,
+          "number": 6141,
           "size": [
             237,
             144
@@ -21396,7 +21396,7 @@
         "node_id": "tank_c4"
       },
       "end_frame": {
-        "number": 6157,
+        "number": 6156,
         "size": [
           237,
           144
@@ -21406,13 +21406,13 @@
       },
       "audio_evidence": {
         "backend": "SwanSong normalized native audio ABI",
-        "batches": 6153,
-        "samples": 7826618,
+        "batches": 6152,
+        "samples": 7825346,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -24.707,
-        "peak": 0.15882,
-        "silent_batch_share": 0.005688,
+        "rms_dbfs": -24.706,
+        "peak": 0.163799,
+        "silent_batch_share": 0.005527,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
         "active_nodes": [
@@ -21449,14 +21449,14 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/assets/swansong-playthrough/route-1-audio.wav",
           "bytes": 768044,
-          "sha256": "3bacd416a893ac2547f5600980fae97014845bbfef58a241ec09987629be2e7d",
+          "sha256": "31b55974bb4e36f7e5142b1518dd846233b4fd8d044d4925c9c9f44a575ed8c5",
           "seconds": 4.0
         }
       },
       "save_state_replay": {
         "ok": true,
         "state_bytes": 332683,
-        "state_sha256": "1e50db2ec08ff8a54ae5bc6c003fa2d2f7801e7f83062f8e17e1212827a2fcb3",
+        "state_sha256": "141ff16992240f0bacf8e7a7a076a798cb4cec12b9d97194e8575cee2f0a343e",
         "expected_frame_sha256": "9450a1495f7335fe71d82ca72764f7e575b12951bcdef634f2b881f781c414f5",
         "restored_frame_sha256": "9450a1495f7335fe71d82ca72764f7e575b12951bcdef634f2b881f781c414f5"
       },
@@ -21509,18 +21509,18 @@
             "luma_samples": [
               60.698,
               60.698,
-              52.22,
+              52.224,
               46.392,
               44.754,
               40.789,
               38.169,
               33.361,
               28.182,
-              23.513,
+              23.512,
               20.595,
               18.223,
               12.718,
-              7.426,
+              7.429,
               4.104,
               1.774,
               1.143,
@@ -21559,7 +21559,7 @@
               17.849,
               22.276,
               25.582,
-              30.528,
+              30.527,
               32.952,
               36.537,
               39.186,
@@ -21596,16 +21596,16 @@
               48.716,
               43.233,
               40.902,
-              37.791,
+              37.795,
               34.864,
-              31.214,
+              31.213,
               27.524,
               21.011,
-              17.904,
+              17.907,
               15.806,
-              11.434,
+              11.439,
               7.786,
-              4.612,
+              4.605,
               2.033,
               1.143,
               1.143,
@@ -21662,7 +21662,7 @@
             "luma_samples": [
               55.335,
               55.335,
-              46.112,
+              46.102,
               40.837,
               38.712,
               35.804,
@@ -21671,7 +21671,7 @@
               26.155,
               19.711,
               16.816,
-              14.927,
+              14.922,
               10.757,
               7.317,
               4.334,
@@ -21692,7 +21692,7 @@
               1.846,
               4.519,
               7.696,
-              13.209,
+              13.21,
               16.107,
               17.849,
               22.276,
@@ -21731,17 +21731,17 @@
             "luma_samples": [
               55.807,
               55.807,
-              46.574,
+              46.573,
               41.256,
-              39.103,
-              36.171,
+              39.1,
+              36.167,
               33.409,
               29.936,
               26.415,
               19.939,
               16.998,
               15.074,
-              10.876,
+              10.877,
               7.404,
               4.4,
               1.992,
@@ -21800,17 +21800,17 @@
             "luma_samples": [
               55.074,
               55.074,
-              45.841,
+              45.84,
               40.623,
-              38.513,
+              38.51,
               35.61,
               32.905,
-              29.487,
+              29.486,
               25.979,
               19.608,
               16.738,
               14.84,
-              10.678,
+              10.673,
               7.285,
               4.274,
               1.966,
@@ -21873,9 +21873,9 @@
               41.292,
               39.128,
               36.175,
-              33.421,
-              29.935,
-              26.394,
+              33.418,
+              29.936,
+              26.401,
               19.965,
               17.031,
               15.093,
@@ -21904,7 +21904,7 @@
               17.849,
               22.276,
               25.582,
-              30.527,
+              30.528,
               32.952,
               36.537,
               39.186,
@@ -21943,14 +21943,14 @@
               39.179,
               36.232,
               33.47,
-              29.986,
-              26.465,
+              29.983,
+              26.458,
               19.986,
               17.043,
               15.109,
-              10.901,
+              10.906,
               7.416,
-              4.407,
+              4.4,
               1.992,
               1.143,
               1.143,
@@ -21984,7 +21984,7 @@
             "dynamic_range": 54.755,
             "distinct_luma_levels": 28,
             "dark_frame_count": 16,
-            "black_basin_spike": 3.264,
+            "black_basin_spike": 3.257,
             "final_luma": 40.516,
             "recovery_floor": 10.999,
             "checks": {
@@ -22007,13 +22007,13 @@
             "luma_samples": [
               49.709,
               49.709,
-              40.486,
+              40.477,
               35.661,
               33.986,
-              31.529,
+              31.533,
               29.26,
               26.268,
-              23.23,
+              23.237,
               16.898,
               14.453,
               13.009,
@@ -22042,7 +22042,7 @@
               17.849,
               22.276,
               25.582,
-              30.527,
+              30.528,
               32.952,
               36.537,
               39.186,
@@ -22076,15 +22076,15 @@
             "luma_samples": [
               54.62,
               54.62,
-              45.386,
+              45.387,
               40.171,
               38.106,
-              35.261,
+              35.265,
               32.601,
-              29.217,
-              25.801,
+              29.216,
+              25.793,
               19.347,
-              16.506,
+              16.509,
               14.675,
               10.569,
               7.186,
@@ -22106,7 +22106,7 @@
               1.846,
               4.519,
               7.696,
-              13.209,
+              13.21,
               16.107,
               17.849,
               22.276,
@@ -22145,10 +22145,10 @@
             "luma_samples": [
               55.027,
               55.027,
-              45.794,
+              45.804,
               40.58,
-              38.474,
-              35.579,
+              38.471,
+              35.575,
               32.873,
               29.459,
               25.955,
@@ -22175,12 +22175,12 @@
               1.846,
               4.519,
               7.696,
-              13.21,
+              13.209,
               16.107,
               17.849,
               22.276,
               25.582,
-              30.527,
+              30.528,
               32.952,
               36.537,
               39.186,
@@ -22214,19 +22214,19 @@
             "luma_samples": [
               54.692,
               54.692,
-              45.441,
+              45.44,
               40.301,
-              38.212,
-              35.315,
+              38.215,
+              35.311,
               32.639,
               29.224,
               25.732,
               19.429,
               16.62,
-              14.731,
+              14.736,
               10.551,
               7.202,
-              4.184,
+              4.176,
               1.947,
               1.143,
               1.143,
@@ -22260,7 +22260,7 @@
             "dynamic_range": 53.549,
             "distinct_luma_levels": 29,
             "dark_frame_count": 16,
-            "black_basin_spike": 3.04,
+            "black_basin_spike": 3.033,
             "final_luma": 40.516,
             "recovery_floor": 10.782,
             "checks": {
@@ -22283,9 +22283,9 @@
             "luma_samples": [
               56.159,
               56.159,
-              46.926,
+              46.925,
               41.579,
-              39.398,
+              39.395,
               36.434,
               33.648,
               30.147,
@@ -22293,7 +22293,7 @@
               20.115,
               17.146,
               15.189,
-              10.973,
+              10.968,
               7.467,
               4.436,
               1.999,
@@ -22352,16 +22352,16 @@
             "luma_samples": [
               54.931,
               54.931,
-              45.697,
+              45.707,
               40.457,
               38.367,
-              35.497,
+              35.501,
               32.812,
               29.403,
               25.955,
               19.502,
               16.637,
-              14.78,
+              14.785,
               10.65,
               7.242,
               4.304,
@@ -22382,7 +22382,7 @@
               1.846,
               4.519,
               7.696,
-              13.209,
+              13.21,
               16.107,
               17.849,
               22.276,
@@ -22424,14 +22424,14 @@
               46.471,
               41.194,
               39.033,
-              36.092,
-              33.337,
+              36.088,
+              33.334,
               29.865,
               26.32,
               19.913,
               16.992,
-              15.056,
-              10.845,
+              15.052,
+              10.841,
               7.393,
               4.348,
               1.981,
@@ -22456,7 +22456,7 @@
               17.849,
               22.276,
               25.582,
-              30.527,
+              30.528,
               32.952,
               36.537,
               39.186,
@@ -22494,9 +22494,9 @@
               42.077,
               39.844,
               36.829,
-              34.006,
+              34.003,
               30.452,
-              26.856,
+              26.863,
               20.385,
               17.382,
               15.38,
@@ -22520,7 +22520,7 @@
               1.846,
               4.519,
               7.696,
-              13.21,
+              13.209,
               16.107,
               17.849,
               22.276,
@@ -22561,15 +22561,15 @@
               54.626,
               45.393,
               40.176,
-              38.114,
+              38.111,
               35.266,
               32.605,
               29.22,
               25.797,
               19.35,
               16.509,
-              14.681,
-              10.569,
+              14.677,
+              10.57,
               7.188,
               4.273,
               1.966,
@@ -22631,9 +22631,9 @@
               45.917,
               40.693,
               38.574,
-              35.668,
-              32.959,
-              29.532,
+              35.672,
+              32.957,
+              29.533,
               26.019,
               19.646,
               16.77,
@@ -22663,7 +22663,7 @@
               17.849,
               22.276,
               25.582,
-              30.527,
+              30.528,
               32.952,
               36.537,
               39.186,
@@ -22697,7 +22697,7 @@
             "luma_samples": [
               51.315,
               51.315,
-              42.092,
+              42.082,
               37.139,
               35.335,
               32.749,
@@ -22706,7 +22706,7 @@
               24.065,
               17.701,
               15.127,
-              13.56,
+              13.555,
               9.707,
               6.594,
               3.932,
@@ -22769,8 +22769,8 @@
               45.832,
               40.607,
               38.497,
-              35.602,
-              32.903,
+              35.606,
+              32.9,
               29.481,
               25.988,
               19.594,
@@ -22801,7 +22801,7 @@
               17.849,
               22.276,
               25.582,
-              30.528,
+              30.527,
               32.952,
               36.537,
               39.186,
@@ -22835,13 +22835,13 @@
             "luma_samples": [
               55.933,
               55.933,
-              46.7,
+              46.701,
               41.395,
               39.221,
               36.26,
-              33.494,
+              33.497,
               30.003,
-              26.452,
+              26.459,
               20.02,
               17.078,
               15.131,
@@ -22909,7 +22909,7 @@
               35.025,
               32.468,
               30.104,
-              27.009,
+              27.01,
               23.873,
               17.516,
               14.972,
@@ -22973,15 +22973,15 @@
             "luma_samples": [
               55.765,
               55.765,
-              46.512,
+              46.513,
               41.288,
               39.113,
               36.126,
               33.368,
               29.868,
-              26.297,
+              26.29,
               19.965,
-              17.071,
+              17.073,
               15.096,
               10.83,
               7.395,
@@ -23003,12 +23003,12 @@
               1.846,
               4.519,
               7.696,
-              13.209,
+              13.21,
               16.107,
               17.849,
               22.276,
               25.582,
-              30.528,
+              30.527,
               32.952,
               36.537,
               39.186,
@@ -23077,7 +23077,7 @@
               17.849,
               22.276,
               25.582,
-              30.527,
+              30.528,
               32.952,
               36.537,
               39.186,
@@ -23107,11 +23107,11 @@
             "declared_transition": "fade",
             "expected_fade": true,
             "started_at_host_frame": 5865,
-            "sample_count": 49,
+            "sample_count": 48,
             "luma_samples": [
               56.103,
               56.103,
-              46.869,
+              46.87,
               41.535,
               39.352,
               36.388,
@@ -23144,14 +23144,13 @@
               1.143,
               1.143,
               1.143,
-              1.143,
               1.76,
               2.777,
-              4.309,
-              7.048,
+              4.305,
+              7.049,
               9.396,
               10.292,
-              12.945,
+              12.941,
               16.323,
               18.586,
               20.333,
@@ -23163,7 +23162,7 @@
             "maximum_luma": 56.103,
             "dynamic_range": 54.96,
             "distinct_luma_levels": 29,
-            "dark_frame_count": 25,
+            "dark_frame_count": 24,
             "black_basin_spike": 3.278,
             "final_luma": 24.747,
             "recovery_floor": 11.036,
@@ -23182,19 +23181,19 @@
             "node_type": "scene",
             "declared_transition": "fade",
             "expected_fade": true,
-            "started_at_host_frame": 6008,
+            "started_at_host_frame": 6007,
             "sample_count": 37,
             "luma_samples": [
               51.929,
               51.929,
-              43.515,
+              43.524,
               37.305,
-              35.856,
+              35.858,
               33.55,
               30.708,
               27.944,
               25.124,
-              18.544,
+              18.549,
               14.689,
               12.782,
               9.851,
@@ -23215,7 +23214,7 @@
               7.048,
               9.396,
               10.292,
-              12.945,
+              12.941,
               16.323,
               18.586,
               20.333,
@@ -23261,14 +23260,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/runtime-local/guntank-takes-the-stairs.wsc",
         "bytes": 8388608,
-        "sha256": "117bb52a8174732b47db5db7be159649bd93673d100001688656e6b86b5cfde7",
-        "stored_checksum": "0xa094",
-        "computed_checksum": "0xa094",
+        "sha256": "1246ef8c260eba9c319c094c3fa94f15488a49c8d1a3e896f33f61e42849d5b6",
+        "stored_checksum": "0x8eaa",
+        "computed_checksum": "0x8eaa",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 19.574
+      "wall_time_seconds": 19.33
     },
     {
       "ok": true,
@@ -23430,7 +23429,7 @@
       ],
       "mailbox_seen_at_host_frame": 1,
       "mailbox_offset": 576,
-      "frames_run": 6170,
+      "frames_run": 6169,
       "input_actions": [
         {
           "id": 1,
@@ -25307,7 +25306,7 @@
           "id": 171,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5944,
+          "queued_at_host_frame": 5943,
           "accepted_actions_before": 169,
           "accepted_actions_after": 170,
           "observed_keys": [
@@ -25319,7 +25318,7 @@
           "id": 172,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5960,
+          "queued_at_host_frame": 5959,
           "accepted_actions_before": 170,
           "accepted_actions_after": 171,
           "observed_keys": [
@@ -25331,7 +25330,7 @@
           "id": 173,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5976,
+          "queued_at_host_frame": 5975,
           "accepted_actions_before": 171,
           "accepted_actions_after": 172,
           "observed_keys": [
@@ -25343,7 +25342,7 @@
           "id": 174,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5992,
+          "queued_at_host_frame": 5991,
           "accepted_actions_before": 172,
           "accepted_actions_after": 173,
           "observed_keys": [
@@ -25355,7 +25354,7 @@
           "id": 175,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6008,
+          "queued_at_host_frame": 6007,
           "accepted_actions_before": 173,
           "accepted_actions_after": 174,
           "observed_keys": [
@@ -25367,7 +25366,7 @@
           "id": 176,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6024,
+          "queued_at_host_frame": 6023,
           "accepted_actions_before": 174,
           "accepted_actions_after": 175,
           "observed_keys": [
@@ -25378,7 +25377,7 @@
           "id": 177,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6075,
+          "queued_at_host_frame": 6074,
           "accepted_actions_before": 175,
           "accepted_actions_after": 176,
           "observed_keys": [
@@ -25390,7 +25389,7 @@
           "id": 178,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6091,
+          "queued_at_host_frame": 6090,
           "accepted_actions_before": 176,
           "accepted_actions_after": 177,
           "observed_keys": [
@@ -25402,7 +25401,7 @@
           "id": 179,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6107,
+          "queued_at_host_frame": 6106,
           "accepted_actions_before": 177,
           "accepted_actions_after": 178,
           "observed_keys": [
@@ -25414,7 +25413,7 @@
           "id": 180,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6123,
+          "queued_at_host_frame": 6122,
           "accepted_actions_before": 178,
           "accepted_actions_after": 179,
           "observed_keys": [
@@ -25426,7 +25425,7 @@
           "id": 181,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6139,
+          "queued_at_host_frame": 6138,
           "accepted_actions_before": 179,
           "accepted_actions_after": 180,
           "observed_keys": [
@@ -25438,7 +25437,7 @@
           "id": 182,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6155,
+          "queued_at_host_frame": 6154,
           "accepted_actions_before": 180,
           "accepted_actions_after": 181,
           "observed_keys": [
@@ -32590,7 +32589,7 @@
         },
         {
           "action_id": 171,
-          "host_frame": 5945,
+          "host_frame": 5944,
           "runtime_frame": 2390,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -32600,6 +32599,20 @@
           "node_index": 34,
           "node_id": "tank_d3",
           "accepted_actions_before": 169,
+          "accepted_actions_after": 170
+        },
+        {
+          "action_id": 171,
+          "host_frame": 5945,
+          "runtime_frame": 2390,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 34,
+          "node_id": "tank_d3",
+          "accepted_actions_before": 170,
           "accepted_actions_after": 170
         },
         {
@@ -32617,22 +32630,8 @@
           "accepted_actions_after": 170
         },
         {
-          "action_id": 171,
-          "host_frame": 5947,
-          "runtime_frame": 2390,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 34,
-          "node_id": "tank_d3",
-          "accepted_actions_before": 170,
-          "accepted_actions_after": 170
-        },
-        {
           "action_id": 172,
-          "host_frame": 5961,
+          "host_frame": 5960,
           "runtime_frame": 2404,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -32642,6 +32641,20 @@
           "node_index": 34,
           "node_id": "tank_d3",
           "accepted_actions_before": 170,
+          "accepted_actions_after": 171
+        },
+        {
+          "action_id": 172,
+          "host_frame": 5961,
+          "runtime_frame": 2404,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 34,
+          "node_id": "tank_d3",
+          "accepted_actions_before": 171,
           "accepted_actions_after": 171
         },
         {
@@ -32659,22 +32672,8 @@
           "accepted_actions_after": 171
         },
         {
-          "action_id": 172,
-          "host_frame": 5963,
-          "runtime_frame": 2404,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 34,
-          "node_id": "tank_d3",
-          "accepted_actions_before": 171,
-          "accepted_actions_after": 171
-        },
-        {
           "action_id": 173,
-          "host_frame": 5977,
+          "host_frame": 5976,
           "runtime_frame": 2418,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -32684,6 +32683,20 @@
           "node_index": 34,
           "node_id": "tank_d3",
           "accepted_actions_before": 171,
+          "accepted_actions_after": 172
+        },
+        {
+          "action_id": 173,
+          "host_frame": 5977,
+          "runtime_frame": 2418,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 34,
+          "node_id": "tank_d3",
+          "accepted_actions_before": 172,
           "accepted_actions_after": 172
         },
         {
@@ -32701,22 +32714,8 @@
           "accepted_actions_after": 172
         },
         {
-          "action_id": 173,
-          "host_frame": 5979,
-          "runtime_frame": 2418,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 34,
-          "node_id": "tank_d3",
-          "accepted_actions_before": 172,
-          "accepted_actions_after": 172
-        },
-        {
           "action_id": 174,
-          "host_frame": 5993,
+          "host_frame": 5992,
           "runtime_frame": 2432,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -32726,6 +32725,20 @@
           "node_index": 34,
           "node_id": "tank_d3",
           "accepted_actions_before": 172,
+          "accepted_actions_after": 173
+        },
+        {
+          "action_id": 174,
+          "host_frame": 5993,
+          "runtime_frame": 2432,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 34,
+          "node_id": "tank_d3",
+          "accepted_actions_before": 173,
           "accepted_actions_after": 173
         },
         {
@@ -32743,22 +32756,8 @@
           "accepted_actions_after": 173
         },
         {
-          "action_id": 174,
-          "host_frame": 5995,
-          "runtime_frame": 2432,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 34,
-          "node_id": "tank_d3",
-          "accepted_actions_before": 173,
-          "accepted_actions_after": 173
-        },
-        {
           "action_id": 175,
-          "host_frame": 6009,
+          "host_frame": 6008,
           "runtime_frame": 2446,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -32768,6 +32767,20 @@
           "node_index": 34,
           "node_id": "tank_d3",
           "accepted_actions_before": 173,
+          "accepted_actions_after": 174
+        },
+        {
+          "action_id": 175,
+          "host_frame": 6009,
+          "runtime_frame": 2446,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 34,
+          "node_id": "tank_d3",
+          "accepted_actions_before": 174,
           "accepted_actions_after": 174
         },
         {
@@ -32785,18 +32798,18 @@
           "accepted_actions_after": 174
         },
         {
-          "action_id": 175,
-          "host_frame": 6011,
-          "runtime_frame": 2446,
+          "action_id": 176,
+          "host_frame": 6024,
+          "runtime_frame": 2460,
           "requested": "A",
           "requested_mask": "0x00000200",
           "observed_keys": "0x0400",
           "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 34,
-          "node_id": "tank_d3",
+          "phase": "boot",
+          "node_index": 35,
+          "node_id": "tank_d4",
           "accepted_actions_before": 174,
-          "accepted_actions_after": 174
+          "accepted_actions_after": 175
         },
         {
           "action_id": 176,
@@ -32809,7 +32822,7 @@
           "phase": "boot",
           "node_index": 35,
           "node_id": "tank_d4",
-          "accepted_actions_before": 174,
+          "accepted_actions_before": 175,
           "accepted_actions_after": 175
         },
         {
@@ -32827,22 +32840,8 @@
           "accepted_actions_after": 175
         },
         {
-          "action_id": 176,
-          "host_frame": 6027,
-          "runtime_frame": 2460,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "boot",
-          "node_index": 35,
-          "node_id": "tank_d4",
-          "accepted_actions_before": 175,
-          "accepted_actions_after": 175
-        },
-        {
           "action_id": 177,
-          "host_frame": 6076,
+          "host_frame": 6075,
           "runtime_frame": 2474,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -32852,6 +32851,20 @@
           "node_index": 35,
           "node_id": "tank_d4",
           "accepted_actions_before": 175,
+          "accepted_actions_after": 176
+        },
+        {
+          "action_id": 177,
+          "host_frame": 6076,
+          "runtime_frame": 2474,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 35,
+          "node_id": "tank_d4",
+          "accepted_actions_before": 176,
           "accepted_actions_after": 176
         },
         {
@@ -32869,22 +32882,8 @@
           "accepted_actions_after": 176
         },
         {
-          "action_id": 177,
-          "host_frame": 6078,
-          "runtime_frame": 2474,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 35,
-          "node_id": "tank_d4",
-          "accepted_actions_before": 176,
-          "accepted_actions_after": 176
-        },
-        {
           "action_id": 178,
-          "host_frame": 6092,
+          "host_frame": 6091,
           "runtime_frame": 2488,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -32894,6 +32893,20 @@
           "node_index": 35,
           "node_id": "tank_d4",
           "accepted_actions_before": 176,
+          "accepted_actions_after": 177
+        },
+        {
+          "action_id": 178,
+          "host_frame": 6092,
+          "runtime_frame": 2488,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 35,
+          "node_id": "tank_d4",
+          "accepted_actions_before": 177,
           "accepted_actions_after": 177
         },
         {
@@ -32911,22 +32924,8 @@
           "accepted_actions_after": 177
         },
         {
-          "action_id": 178,
-          "host_frame": 6094,
-          "runtime_frame": 2488,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 35,
-          "node_id": "tank_d4",
-          "accepted_actions_before": 177,
-          "accepted_actions_after": 177
-        },
-        {
           "action_id": 179,
-          "host_frame": 6108,
+          "host_frame": 6107,
           "runtime_frame": 2502,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -32936,6 +32935,20 @@
           "node_index": 35,
           "node_id": "tank_d4",
           "accepted_actions_before": 177,
+          "accepted_actions_after": 178
+        },
+        {
+          "action_id": 179,
+          "host_frame": 6108,
+          "runtime_frame": 2502,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 35,
+          "node_id": "tank_d4",
+          "accepted_actions_before": 178,
           "accepted_actions_after": 178
         },
         {
@@ -32953,22 +32966,8 @@
           "accepted_actions_after": 178
         },
         {
-          "action_id": 179,
-          "host_frame": 6110,
-          "runtime_frame": 2502,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 35,
-          "node_id": "tank_d4",
-          "accepted_actions_before": 178,
-          "accepted_actions_after": 178
-        },
-        {
           "action_id": 180,
-          "host_frame": 6124,
+          "host_frame": 6123,
           "runtime_frame": 2516,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -32978,6 +32977,20 @@
           "node_index": 35,
           "node_id": "tank_d4",
           "accepted_actions_before": 178,
+          "accepted_actions_after": 179
+        },
+        {
+          "action_id": 180,
+          "host_frame": 6124,
+          "runtime_frame": 2516,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 35,
+          "node_id": "tank_d4",
+          "accepted_actions_before": 179,
           "accepted_actions_after": 179
         },
         {
@@ -32995,22 +33008,8 @@
           "accepted_actions_after": 179
         },
         {
-          "action_id": 180,
-          "host_frame": 6126,
-          "runtime_frame": 2516,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 35,
-          "node_id": "tank_d4",
-          "accepted_actions_before": 179,
-          "accepted_actions_after": 179
-        },
-        {
           "action_id": 181,
-          "host_frame": 6140,
+          "host_frame": 6139,
           "runtime_frame": 2530,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -33020,6 +33019,20 @@
           "node_index": 35,
           "node_id": "tank_d4",
           "accepted_actions_before": 179,
+          "accepted_actions_after": 180
+        },
+        {
+          "action_id": 181,
+          "host_frame": 6140,
+          "runtime_frame": 2530,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 35,
+          "node_id": "tank_d4",
+          "accepted_actions_before": 180,
           "accepted_actions_after": 180
         },
         {
@@ -33037,22 +33050,8 @@
           "accepted_actions_after": 180
         },
         {
-          "action_id": 181,
-          "host_frame": 6142,
-          "runtime_frame": 2530,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 35,
-          "node_id": "tank_d4",
-          "accepted_actions_before": 180,
-          "accepted_actions_after": 180
-        },
-        {
           "action_id": 182,
-          "host_frame": 6156,
+          "host_frame": 6155,
           "runtime_frame": 2544,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -33066,7 +33065,7 @@
         },
         {
           "action_id": 182,
-          "host_frame": 6157,
+          "host_frame": 6156,
           "runtime_frame": 2544,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -33080,7 +33079,7 @@
         },
         {
           "action_id": 182,
-          "host_frame": 6158,
+          "host_frame": 6157,
           "runtime_frame": 2544,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -43590,7 +43589,7 @@
             255,
             255
           ],
-          "host_frame": 5931
+          "host_frame": 5930
         },
         {
           "offset": 576,
@@ -43619,7 +43618,7 @@
             255,
             255
           ],
-          "host_frame": 5932
+          "host_frame": 5931
         },
         {
           "offset": 576,
@@ -43648,7 +43647,7 @@
             255,
             255
           ],
-          "host_frame": 5946
+          "host_frame": 5945
         },
         {
           "offset": 576,
@@ -43677,7 +43676,7 @@
             255,
             255
           ],
-          "host_frame": 5948
+          "host_frame": 5947
         },
         {
           "offset": 576,
@@ -43706,7 +43705,7 @@
             255,
             255
           ],
-          "host_frame": 5962
+          "host_frame": 5961
         },
         {
           "offset": 576,
@@ -43735,7 +43734,7 @@
             255,
             255
           ],
-          "host_frame": 5964
+          "host_frame": 5963
         },
         {
           "offset": 576,
@@ -43764,7 +43763,7 @@
             255,
             255
           ],
-          "host_frame": 5978
+          "host_frame": 5977
         },
         {
           "offset": 576,
@@ -43793,7 +43792,7 @@
             255,
             255
           ],
-          "host_frame": 5980
+          "host_frame": 5979
         },
         {
           "offset": 576,
@@ -43822,7 +43821,7 @@
             255,
             255
           ],
-          "host_frame": 5994
+          "host_frame": 5993
         },
         {
           "offset": 576,
@@ -43851,7 +43850,7 @@
             255,
             255
           ],
-          "host_frame": 5996
+          "host_frame": 5995
         },
         {
           "offset": 576,
@@ -43880,7 +43879,7 @@
             255,
             255
           ],
-          "host_frame": 6010
+          "host_frame": 6009
         },
         {
           "offset": 576,
@@ -43909,7 +43908,7 @@
             255,
             255
           ],
-          "host_frame": 6012
+          "host_frame": 6011
         },
         {
           "offset": 576,
@@ -43938,7 +43937,7 @@
             255,
             255
           ],
-          "host_frame": 6025
+          "host_frame": 6024
         },
         {
           "offset": 576,
@@ -43967,7 +43966,7 @@
             255,
             255
           ],
-          "host_frame": 6062
+          "host_frame": 6061
         },
         {
           "offset": 576,
@@ -43996,7 +43995,7 @@
             255,
             255
           ],
-          "host_frame": 6063
+          "host_frame": 6062
         },
         {
           "offset": 576,
@@ -44025,7 +44024,7 @@
             255,
             255
           ],
-          "host_frame": 6077
+          "host_frame": 6076
         },
         {
           "offset": 576,
@@ -44054,7 +44053,7 @@
             255,
             255
           ],
-          "host_frame": 6079
+          "host_frame": 6078
         },
         {
           "offset": 576,
@@ -44083,7 +44082,7 @@
             255,
             255
           ],
-          "host_frame": 6093
+          "host_frame": 6092
         },
         {
           "offset": 576,
@@ -44112,7 +44111,7 @@
             255,
             255
           ],
-          "host_frame": 6095
+          "host_frame": 6094
         },
         {
           "offset": 576,
@@ -44141,7 +44140,7 @@
             255,
             255
           ],
-          "host_frame": 6109
+          "host_frame": 6108
         },
         {
           "offset": 576,
@@ -44170,7 +44169,7 @@
             255,
             255
           ],
-          "host_frame": 6111
+          "host_frame": 6110
         },
         {
           "offset": 576,
@@ -44199,7 +44198,7 @@
             255,
             255
           ],
-          "host_frame": 6125
+          "host_frame": 6124
         },
         {
           "offset": 576,
@@ -44228,7 +44227,7 @@
             255,
             255
           ],
-          "host_frame": 6127
+          "host_frame": 6126
         },
         {
           "offset": 576,
@@ -44257,7 +44256,7 @@
             255,
             255
           ],
-          "host_frame": 6141
+          "host_frame": 6140
         },
         {
           "offset": 576,
@@ -44286,7 +44285,7 @@
             255,
             255
           ],
-          "host_frame": 6143
+          "host_frame": 6142
         },
         {
           "offset": 576,
@@ -44315,7 +44314,7 @@
             255,
             255
           ],
-          "host_frame": 6156
+          "host_frame": 6155
         }
       ],
       "stall": null,
@@ -44325,7 +44324,7 @@
         "bytes": 18854,
         "sha256": "d5f9951bc32195b3b6361a918b39da9bc195c250cc041e1b9e856f25982be963",
         "frame": {
-          "number": 6155,
+          "number": 6154,
           "size": [
             237,
             144
@@ -44336,7 +44335,7 @@
         "node_id": "tank_d4"
       },
       "end_frame": {
-        "number": 6170,
+        "number": 6169,
         "size": [
           237,
           144
@@ -44346,13 +44345,13 @@
       },
       "audio_evidence": {
         "backend": "SwanSong normalized native audio ABI",
-        "batches": 6170,
-        "samples": 7848242,
+        "batches": 6169,
+        "samples": 7846970,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -24.698,
-        "peak": 0.161524,
-        "silent_batch_share": 0.005997,
+        "rms_dbfs": -24.696,
+        "peak": 0.163799,
+        "silent_batch_share": 0.005836,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
         "active_nodes": [
@@ -44389,7 +44388,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/assets/swansong-playthrough/route-2-audio.wav",
           "bytes": 768044,
-          "sha256": "3bacd416a893ac2547f5600980fae97014845bbfef58a241ec09987629be2e7d",
+          "sha256": "31b55974bb4e36f7e5142b1518dd846233b4fd8d044d4925c9c9f44a575ed8c5",
           "seconds": 4.0
         }
       },
@@ -44443,18 +44442,18 @@
             "luma_samples": [
               60.698,
               60.698,
-              52.22,
+              52.224,
               46.392,
               44.754,
               40.789,
               38.169,
               33.361,
               28.182,
-              23.513,
+              23.512,
               20.595,
               18.223,
               12.718,
-              7.426,
+              7.429,
               4.104,
               1.774,
               1.143,
@@ -44493,7 +44492,7 @@
               17.849,
               22.276,
               25.582,
-              30.528,
+              30.527,
               32.952,
               36.537,
               39.186,
@@ -44530,16 +44529,16 @@
               48.716,
               43.233,
               40.902,
-              37.791,
+              37.795,
               34.864,
-              31.214,
+              31.213,
               27.524,
               21.011,
-              17.904,
+              17.907,
               15.806,
-              11.434,
+              11.439,
               7.786,
-              4.612,
+              4.605,
               2.033,
               1.143,
               1.143,
@@ -44596,7 +44595,7 @@
             "luma_samples": [
               55.335,
               55.335,
-              46.112,
+              46.102,
               40.837,
               38.712,
               35.804,
@@ -44605,7 +44604,7 @@
               26.155,
               19.711,
               16.816,
-              14.927,
+              14.922,
               10.757,
               7.317,
               4.334,
@@ -44626,7 +44625,7 @@
               1.846,
               4.519,
               7.696,
-              13.209,
+              13.21,
               16.107,
               17.849,
               22.276,
@@ -44665,17 +44664,17 @@
             "luma_samples": [
               55.807,
               55.807,
-              46.574,
+              46.573,
               41.256,
-              39.103,
-              36.171,
+              39.1,
+              36.167,
               33.409,
               29.936,
               26.415,
               19.939,
               16.998,
               15.074,
-              10.876,
+              10.877,
               7.404,
               4.4,
               1.992,
@@ -44734,17 +44733,17 @@
             "luma_samples": [
               55.074,
               55.074,
-              45.841,
+              45.84,
               40.623,
-              38.513,
+              38.51,
               35.61,
               32.905,
-              29.487,
+              29.486,
               25.979,
               19.608,
               16.738,
               14.84,
-              10.678,
+              10.673,
               7.285,
               4.274,
               1.966,
@@ -44807,9 +44806,9 @@
               41.292,
               39.128,
               36.175,
-              33.421,
-              29.935,
-              26.394,
+              33.418,
+              29.936,
+              26.401,
               19.965,
               17.031,
               15.093,
@@ -44838,7 +44837,7 @@
               17.849,
               22.276,
               25.582,
-              30.527,
+              30.528,
               32.952,
               36.537,
               39.186,
@@ -44877,14 +44876,14 @@
               39.179,
               36.232,
               33.47,
-              29.986,
-              26.465,
+              29.983,
+              26.458,
               19.986,
               17.043,
               15.109,
-              10.901,
+              10.906,
               7.416,
-              4.407,
+              4.4,
               1.992,
               1.143,
               1.143,
@@ -44918,7 +44917,7 @@
             "dynamic_range": 54.755,
             "distinct_luma_levels": 28,
             "dark_frame_count": 16,
-            "black_basin_spike": 3.264,
+            "black_basin_spike": 3.257,
             "final_luma": 40.516,
             "recovery_floor": 10.999,
             "checks": {
@@ -44941,13 +44940,13 @@
             "luma_samples": [
               49.709,
               49.709,
-              40.486,
+              40.477,
               35.661,
               33.986,
-              31.529,
+              31.533,
               29.26,
               26.268,
-              23.23,
+              23.237,
               16.898,
               14.453,
               13.009,
@@ -44976,7 +44975,7 @@
               17.849,
               22.276,
               25.582,
-              30.527,
+              30.528,
               32.952,
               36.537,
               39.186,
@@ -45010,15 +45009,15 @@
             "luma_samples": [
               54.62,
               54.62,
-              45.386,
+              45.387,
               40.171,
               38.106,
-              35.261,
+              35.265,
               32.601,
-              29.217,
-              25.801,
+              29.216,
+              25.793,
               19.347,
-              16.506,
+              16.509,
               14.675,
               10.569,
               7.186,
@@ -45040,7 +45039,7 @@
               1.846,
               4.519,
               7.696,
-              13.209,
+              13.21,
               16.107,
               17.849,
               22.276,
@@ -45079,10 +45078,10 @@
             "luma_samples": [
               55.027,
               55.027,
-              45.794,
+              45.804,
               40.58,
-              38.474,
-              35.579,
+              38.471,
+              35.575,
               32.873,
               29.459,
               25.955,
@@ -45109,12 +45108,12 @@
               1.846,
               4.519,
               7.696,
-              13.21,
+              13.209,
               16.107,
               17.849,
               22.276,
               25.582,
-              30.527,
+              30.528,
               32.952,
               36.537,
               39.186,
@@ -45148,19 +45147,19 @@
             "luma_samples": [
               54.692,
               54.692,
-              45.441,
+              45.44,
               40.301,
-              38.212,
-              35.315,
+              38.215,
+              35.311,
               32.639,
               29.224,
               25.732,
               19.429,
               16.62,
-              14.731,
+              14.736,
               10.551,
               7.202,
-              4.184,
+              4.176,
               1.947,
               1.143,
               1.143,
@@ -45194,7 +45193,7 @@
             "dynamic_range": 53.549,
             "distinct_luma_levels": 29,
             "dark_frame_count": 16,
-            "black_basin_spike": 3.04,
+            "black_basin_spike": 3.033,
             "final_luma": 40.516,
             "recovery_floor": 10.782,
             "checks": {
@@ -45217,9 +45216,9 @@
             "luma_samples": [
               56.159,
               56.159,
-              46.926,
+              46.925,
               41.579,
-              39.398,
+              39.395,
               36.434,
               33.648,
               30.147,
@@ -45227,7 +45226,7 @@
               20.115,
               17.146,
               15.189,
-              10.973,
+              10.968,
               7.467,
               4.436,
               1.999,
@@ -45286,16 +45285,16 @@
             "luma_samples": [
               54.931,
               54.931,
-              45.697,
+              45.707,
               40.457,
               38.367,
-              35.497,
+              35.501,
               32.812,
               29.403,
               25.955,
               19.502,
               16.637,
-              14.78,
+              14.785,
               10.65,
               7.242,
               4.304,
@@ -45316,7 +45315,7 @@
               1.846,
               4.519,
               7.696,
-              13.209,
+              13.21,
               16.107,
               17.849,
               22.276,
@@ -45358,14 +45357,14 @@
               46.471,
               41.194,
               39.033,
-              36.092,
-              33.337,
+              36.088,
+              33.334,
               29.865,
               26.32,
               19.913,
               16.992,
-              15.056,
-              10.845,
+              15.052,
+              10.841,
               7.393,
               4.348,
               1.981,
@@ -45390,7 +45389,7 @@
               17.849,
               22.276,
               25.582,
-              30.527,
+              30.528,
               32.952,
               36.537,
               39.186,
@@ -45428,9 +45427,9 @@
               42.077,
               39.844,
               36.829,
-              34.006,
+              34.003,
               30.452,
-              26.856,
+              26.863,
               20.385,
               17.382,
               15.38,
@@ -45454,7 +45453,7 @@
               1.846,
               4.519,
               7.696,
-              13.21,
+              13.209,
               16.107,
               17.849,
               22.276,
@@ -45495,15 +45494,15 @@
               54.626,
               45.393,
               40.176,
-              38.114,
+              38.111,
               35.266,
               32.605,
               29.22,
               25.797,
               19.35,
               16.509,
-              14.681,
-              10.569,
+              14.677,
+              10.57,
               7.188,
               4.273,
               1.966,
@@ -45565,9 +45564,9 @@
               45.917,
               40.693,
               38.574,
-              35.668,
-              32.959,
-              29.532,
+              35.672,
+              32.957,
+              29.533,
               26.019,
               19.646,
               16.77,
@@ -45597,7 +45596,7 @@
               17.849,
               22.276,
               25.582,
-              30.527,
+              30.528,
               32.952,
               36.537,
               39.186,
@@ -45631,7 +45630,7 @@
             "luma_samples": [
               51.315,
               51.315,
-              42.092,
+              42.082,
               37.139,
               35.335,
               32.749,
@@ -45640,7 +45639,7 @@
               24.065,
               17.701,
               15.127,
-              13.56,
+              13.555,
               9.707,
               6.594,
               3.932,
@@ -45703,8 +45702,8 @@
               45.832,
               40.607,
               38.497,
-              35.602,
-              32.903,
+              35.606,
+              32.9,
               29.481,
               25.988,
               19.594,
@@ -45735,7 +45734,7 @@
               17.849,
               22.276,
               25.582,
-              30.528,
+              30.527,
               32.952,
               36.537,
               39.186,
@@ -45769,13 +45768,13 @@
             "luma_samples": [
               55.933,
               55.933,
-              46.7,
+              46.701,
               41.395,
               39.221,
               36.26,
-              33.494,
+              33.497,
               30.003,
-              26.452,
+              26.459,
               20.02,
               17.078,
               15.131,
@@ -45843,7 +45842,7 @@
               35.025,
               32.468,
               30.104,
-              27.009,
+              27.01,
               23.873,
               17.516,
               14.972,
@@ -45911,13 +45910,13 @@
               41.288,
               39.113,
               36.126,
-              33.368,
+              33.371,
               29.868,
               26.29,
               19.965,
               17.071,
               15.096,
-              10.834,
+              10.83,
               7.395,
               4.284,
               1.968,
@@ -45978,13 +45977,13 @@
               56.068,
               46.835,
               41.511,
-              39.33,
+              39.327,
               36.361,
               33.584,
               30.083,
               26.536,
               20.077,
-              17.126,
+              17.124,
               15.171,
               10.943,
               7.449,
@@ -46041,21 +46040,21 @@
             "declared_transition": "fade",
             "expected_fade": true,
             "started_at_host_frame": 5882,
-            "sample_count": 49,
+            "sample_count": 48,
             "luma_samples": [
               55.101,
               55.101,
-              45.868,
+              45.877,
               40.613,
-              38.513,
-              35.63,
-              32.928,
+              38.51,
+              35.626,
+              32.931,
               29.505,
               26.043,
               19.587,
               16.708,
               14.838,
-              10.694,
+              10.693,
               7.273,
               4.328,
               1.976,
@@ -46078,14 +46077,13 @@
               1.143,
               1.143,
               1.143,
-              1.143,
               2.702,
               7.449,
               11.397,
-              15.712,
+              15.719,
               20.783,
               23.06,
-              29.126,
+              29.132,
               35.075,
               39.351,
               42.22,
@@ -46097,7 +46095,7 @@
             "maximum_luma": 55.101,
             "dynamic_range": 53.958,
             "distinct_luma_levels": 29,
-            "dark_frame_count": 23,
+            "dark_frame_count": 22,
             "black_basin_spike": 3.184,
             "final_luma": 53.348,
             "recovery_floor": 10.856,
@@ -46116,20 +46114,20 @@
             "node_type": "scene",
             "declared_transition": "fade",
             "expected_fade": true,
-            "started_at_host_frame": 6025,
+            "started_at_host_frame": 6024,
             "sample_count": 37,
             "luma_samples": [
               66.977,
               66.977,
-              57.467,
+              57.463,
               50.47,
               48.058,
               44.228,
               40.359,
               37.242,
               33.113,
-              24.903,
-              21.095,
+              24.902,
+              21.096,
               18.038,
               13.394,
               9.889,
@@ -46145,15 +46143,15 @@
               1.143,
               2.702,
               7.449,
-              11.4,
-              15.719,
+              11.397,
+              15.712,
               20.783,
               23.06,
               29.132,
               35.075,
               39.344,
               42.22,
-              47.578,
+              47.574,
               51.107,
               53.348
             ],
@@ -46195,14 +46193,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/runtime-local/guntank-takes-the-stairs.wsc",
         "bytes": 8388608,
-        "sha256": "117bb52a8174732b47db5db7be159649bd93673d100001688656e6b86b5cfde7",
-        "stored_checksum": "0xa094",
-        "computed_checksum": "0xa094",
+        "sha256": "1246ef8c260eba9c319c094c3fa94f15488a49c8d1a3e896f33f61e42849d5b6",
+        "stored_checksum": "0x8eaa",
+        "computed_checksum": "0x8eaa",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 18.706
+      "wall_time_seconds": 18.65
     },
     {
       "ok": true,
@@ -46364,7 +46362,7 @@
       ],
       "mailbox_seen_at_host_frame": 1,
       "mailbox_offset": 576,
-      "frames_run": 6168,
+      "frames_run": 6167,
       "input_actions": [
         {
           "id": 1,
@@ -48241,7 +48239,7 @@
           "id": 171,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5942,
+          "queued_at_host_frame": 5941,
           "accepted_actions_before": 169,
           "accepted_actions_after": 170,
           "observed_keys": [
@@ -48253,7 +48251,7 @@
           "id": 172,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5958,
+          "queued_at_host_frame": 5957,
           "accepted_actions_before": 170,
           "accepted_actions_after": 171,
           "observed_keys": [
@@ -48265,7 +48263,7 @@
           "id": 173,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5974,
+          "queued_at_host_frame": 5973,
           "accepted_actions_before": 171,
           "accepted_actions_after": 172,
           "observed_keys": [
@@ -48277,7 +48275,7 @@
           "id": 174,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5990,
+          "queued_at_host_frame": 5989,
           "accepted_actions_before": 172,
           "accepted_actions_after": 173,
           "observed_keys": [
@@ -48289,7 +48287,7 @@
           "id": 175,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6006,
+          "queued_at_host_frame": 6005,
           "accepted_actions_before": 173,
           "accepted_actions_after": 174,
           "observed_keys": [
@@ -48301,7 +48299,7 @@
           "id": 176,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6022,
+          "queued_at_host_frame": 6021,
           "accepted_actions_before": 174,
           "accepted_actions_after": 175,
           "observed_keys": [
@@ -48312,7 +48310,7 @@
           "id": 177,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6073,
+          "queued_at_host_frame": 6072,
           "accepted_actions_before": 175,
           "accepted_actions_after": 176,
           "observed_keys": [
@@ -48324,7 +48322,7 @@
           "id": 178,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6089,
+          "queued_at_host_frame": 6088,
           "accepted_actions_before": 176,
           "accepted_actions_after": 177,
           "observed_keys": [
@@ -48336,7 +48334,7 @@
           "id": 179,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6105,
+          "queued_at_host_frame": 6104,
           "accepted_actions_before": 177,
           "accepted_actions_after": 178,
           "observed_keys": [
@@ -48348,7 +48346,7 @@
           "id": 180,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6121,
+          "queued_at_host_frame": 6120,
           "accepted_actions_before": 178,
           "accepted_actions_after": 179,
           "observed_keys": [
@@ -48360,7 +48358,7 @@
           "id": 181,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6137,
+          "queued_at_host_frame": 6136,
           "accepted_actions_before": 179,
           "accepted_actions_after": 180,
           "observed_keys": [
@@ -48372,7 +48370,7 @@
           "id": 182,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6153,
+          "queued_at_host_frame": 6152,
           "accepted_actions_before": 180,
           "accepted_actions_after": 181,
           "observed_keys": [
@@ -55524,7 +55522,7 @@
         },
         {
           "action_id": 171,
-          "host_frame": 5943,
+          "host_frame": 5942,
           "runtime_frame": 2390,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -55534,6 +55532,20 @@
           "node_index": 30,
           "node_id": "tank_c3",
           "accepted_actions_before": 169,
+          "accepted_actions_after": 170
+        },
+        {
+          "action_id": 171,
+          "host_frame": 5943,
+          "runtime_frame": 2390,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 30,
+          "node_id": "tank_c3",
+          "accepted_actions_before": 170,
           "accepted_actions_after": 170
         },
         {
@@ -55551,22 +55563,8 @@
           "accepted_actions_after": 170
         },
         {
-          "action_id": 171,
-          "host_frame": 5945,
-          "runtime_frame": 2390,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 30,
-          "node_id": "tank_c3",
-          "accepted_actions_before": 170,
-          "accepted_actions_after": 170
-        },
-        {
           "action_id": 172,
-          "host_frame": 5959,
+          "host_frame": 5958,
           "runtime_frame": 2404,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -55576,6 +55574,20 @@
           "node_index": 30,
           "node_id": "tank_c3",
           "accepted_actions_before": 170,
+          "accepted_actions_after": 171
+        },
+        {
+          "action_id": 172,
+          "host_frame": 5959,
+          "runtime_frame": 2404,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 30,
+          "node_id": "tank_c3",
+          "accepted_actions_before": 171,
           "accepted_actions_after": 171
         },
         {
@@ -55593,22 +55605,8 @@
           "accepted_actions_after": 171
         },
         {
-          "action_id": 172,
-          "host_frame": 5961,
-          "runtime_frame": 2404,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 30,
-          "node_id": "tank_c3",
-          "accepted_actions_before": 171,
-          "accepted_actions_after": 171
-        },
-        {
           "action_id": 173,
-          "host_frame": 5975,
+          "host_frame": 5974,
           "runtime_frame": 2418,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -55618,6 +55616,20 @@
           "node_index": 30,
           "node_id": "tank_c3",
           "accepted_actions_before": 171,
+          "accepted_actions_after": 172
+        },
+        {
+          "action_id": 173,
+          "host_frame": 5975,
+          "runtime_frame": 2418,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 30,
+          "node_id": "tank_c3",
+          "accepted_actions_before": 172,
           "accepted_actions_after": 172
         },
         {
@@ -55635,22 +55647,8 @@
           "accepted_actions_after": 172
         },
         {
-          "action_id": 173,
-          "host_frame": 5977,
-          "runtime_frame": 2418,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 30,
-          "node_id": "tank_c3",
-          "accepted_actions_before": 172,
-          "accepted_actions_after": 172
-        },
-        {
           "action_id": 174,
-          "host_frame": 5991,
+          "host_frame": 5990,
           "runtime_frame": 2432,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -55660,6 +55658,20 @@
           "node_index": 30,
           "node_id": "tank_c3",
           "accepted_actions_before": 172,
+          "accepted_actions_after": 173
+        },
+        {
+          "action_id": 174,
+          "host_frame": 5991,
+          "runtime_frame": 2432,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 30,
+          "node_id": "tank_c3",
+          "accepted_actions_before": 173,
           "accepted_actions_after": 173
         },
         {
@@ -55677,22 +55689,8 @@
           "accepted_actions_after": 173
         },
         {
-          "action_id": 174,
-          "host_frame": 5993,
-          "runtime_frame": 2432,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 30,
-          "node_id": "tank_c3",
-          "accepted_actions_before": 173,
-          "accepted_actions_after": 173
-        },
-        {
           "action_id": 175,
-          "host_frame": 6007,
+          "host_frame": 6006,
           "runtime_frame": 2446,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -55702,6 +55700,20 @@
           "node_index": 30,
           "node_id": "tank_c3",
           "accepted_actions_before": 173,
+          "accepted_actions_after": 174
+        },
+        {
+          "action_id": 175,
+          "host_frame": 6007,
+          "runtime_frame": 2446,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 30,
+          "node_id": "tank_c3",
+          "accepted_actions_before": 174,
           "accepted_actions_after": 174
         },
         {
@@ -55719,18 +55731,18 @@
           "accepted_actions_after": 174
         },
         {
-          "action_id": 175,
-          "host_frame": 6009,
-          "runtime_frame": 2446,
+          "action_id": 176,
+          "host_frame": 6022,
+          "runtime_frame": 2460,
           "requested": "A",
           "requested_mask": "0x00000200",
           "observed_keys": "0x0400",
           "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 30,
-          "node_id": "tank_c3",
+          "phase": "boot",
+          "node_index": 31,
+          "node_id": "tank_c4",
           "accepted_actions_before": 174,
-          "accepted_actions_after": 174
+          "accepted_actions_after": 175
         },
         {
           "action_id": 176,
@@ -55743,7 +55755,7 @@
           "phase": "boot",
           "node_index": 31,
           "node_id": "tank_c4",
-          "accepted_actions_before": 174,
+          "accepted_actions_before": 175,
           "accepted_actions_after": 175
         },
         {
@@ -55761,22 +55773,8 @@
           "accepted_actions_after": 175
         },
         {
-          "action_id": 176,
-          "host_frame": 6025,
-          "runtime_frame": 2460,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "boot",
-          "node_index": 31,
-          "node_id": "tank_c4",
-          "accepted_actions_before": 175,
-          "accepted_actions_after": 175
-        },
-        {
           "action_id": 177,
-          "host_frame": 6074,
+          "host_frame": 6073,
           "runtime_frame": 2474,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -55786,6 +55784,20 @@
           "node_index": 31,
           "node_id": "tank_c4",
           "accepted_actions_before": 175,
+          "accepted_actions_after": 176
+        },
+        {
+          "action_id": 177,
+          "host_frame": 6074,
+          "runtime_frame": 2474,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 31,
+          "node_id": "tank_c4",
+          "accepted_actions_before": 176,
           "accepted_actions_after": 176
         },
         {
@@ -55803,22 +55815,8 @@
           "accepted_actions_after": 176
         },
         {
-          "action_id": 177,
-          "host_frame": 6076,
-          "runtime_frame": 2474,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 31,
-          "node_id": "tank_c4",
-          "accepted_actions_before": 176,
-          "accepted_actions_after": 176
-        },
-        {
           "action_id": 178,
-          "host_frame": 6090,
+          "host_frame": 6089,
           "runtime_frame": 2488,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -55828,6 +55826,20 @@
           "node_index": 31,
           "node_id": "tank_c4",
           "accepted_actions_before": 176,
+          "accepted_actions_after": 177
+        },
+        {
+          "action_id": 178,
+          "host_frame": 6090,
+          "runtime_frame": 2488,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 31,
+          "node_id": "tank_c4",
+          "accepted_actions_before": 177,
           "accepted_actions_after": 177
         },
         {
@@ -55845,22 +55857,8 @@
           "accepted_actions_after": 177
         },
         {
-          "action_id": 178,
-          "host_frame": 6092,
-          "runtime_frame": 2488,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 31,
-          "node_id": "tank_c4",
-          "accepted_actions_before": 177,
-          "accepted_actions_after": 177
-        },
-        {
           "action_id": 179,
-          "host_frame": 6106,
+          "host_frame": 6105,
           "runtime_frame": 2502,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -55870,6 +55868,20 @@
           "node_index": 31,
           "node_id": "tank_c4",
           "accepted_actions_before": 177,
+          "accepted_actions_after": 178
+        },
+        {
+          "action_id": 179,
+          "host_frame": 6106,
+          "runtime_frame": 2502,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 31,
+          "node_id": "tank_c4",
+          "accepted_actions_before": 178,
           "accepted_actions_after": 178
         },
         {
@@ -55887,22 +55899,8 @@
           "accepted_actions_after": 178
         },
         {
-          "action_id": 179,
-          "host_frame": 6108,
-          "runtime_frame": 2502,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 31,
-          "node_id": "tank_c4",
-          "accepted_actions_before": 178,
-          "accepted_actions_after": 178
-        },
-        {
           "action_id": 180,
-          "host_frame": 6122,
+          "host_frame": 6121,
           "runtime_frame": 2516,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -55912,6 +55910,20 @@
           "node_index": 31,
           "node_id": "tank_c4",
           "accepted_actions_before": 178,
+          "accepted_actions_after": 179
+        },
+        {
+          "action_id": 180,
+          "host_frame": 6122,
+          "runtime_frame": 2516,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 31,
+          "node_id": "tank_c4",
+          "accepted_actions_before": 179,
           "accepted_actions_after": 179
         },
         {
@@ -55929,22 +55941,8 @@
           "accepted_actions_after": 179
         },
         {
-          "action_id": 180,
-          "host_frame": 6124,
-          "runtime_frame": 2516,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 31,
-          "node_id": "tank_c4",
-          "accepted_actions_before": 179,
-          "accepted_actions_after": 179
-        },
-        {
           "action_id": 181,
-          "host_frame": 6138,
+          "host_frame": 6137,
           "runtime_frame": 2530,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -55954,6 +55952,20 @@
           "node_index": 31,
           "node_id": "tank_c4",
           "accepted_actions_before": 179,
+          "accepted_actions_after": 180
+        },
+        {
+          "action_id": 181,
+          "host_frame": 6138,
+          "runtime_frame": 2530,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 31,
+          "node_id": "tank_c4",
+          "accepted_actions_before": 180,
           "accepted_actions_after": 180
         },
         {
@@ -55971,22 +55983,8 @@
           "accepted_actions_after": 180
         },
         {
-          "action_id": 181,
-          "host_frame": 6140,
-          "runtime_frame": 2530,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 31,
-          "node_id": "tank_c4",
-          "accepted_actions_before": 180,
-          "accepted_actions_after": 180
-        },
-        {
           "action_id": 182,
-          "host_frame": 6154,
+          "host_frame": 6153,
           "runtime_frame": 2544,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -56000,7 +55998,7 @@
         },
         {
           "action_id": 182,
-          "host_frame": 6155,
+          "host_frame": 6154,
           "runtime_frame": 2544,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -56014,7 +56012,7 @@
         },
         {
           "action_id": 182,
-          "host_frame": 6156,
+          "host_frame": 6155,
           "runtime_frame": 2544,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -66524,7 +66522,7 @@
             255,
             255
           ],
-          "host_frame": 5929
+          "host_frame": 5928
         },
         {
           "offset": 576,
@@ -66553,7 +66551,7 @@
             255,
             255
           ],
-          "host_frame": 5930
+          "host_frame": 5929
         },
         {
           "offset": 576,
@@ -66582,7 +66580,7 @@
             255,
             255
           ],
-          "host_frame": 5944
+          "host_frame": 5943
         },
         {
           "offset": 576,
@@ -66611,7 +66609,7 @@
             255,
             255
           ],
-          "host_frame": 5946
+          "host_frame": 5945
         },
         {
           "offset": 576,
@@ -66640,7 +66638,7 @@
             255,
             255
           ],
-          "host_frame": 5960
+          "host_frame": 5959
         },
         {
           "offset": 576,
@@ -66669,7 +66667,7 @@
             255,
             255
           ],
-          "host_frame": 5962
+          "host_frame": 5961
         },
         {
           "offset": 576,
@@ -66698,7 +66696,7 @@
             255,
             255
           ],
-          "host_frame": 5976
+          "host_frame": 5975
         },
         {
           "offset": 576,
@@ -66727,7 +66725,7 @@
             255,
             255
           ],
-          "host_frame": 5978
+          "host_frame": 5977
         },
         {
           "offset": 576,
@@ -66756,7 +66754,7 @@
             255,
             255
           ],
-          "host_frame": 5992
+          "host_frame": 5991
         },
         {
           "offset": 576,
@@ -66785,7 +66783,7 @@
             255,
             255
           ],
-          "host_frame": 5994
+          "host_frame": 5993
         },
         {
           "offset": 576,
@@ -66814,7 +66812,7 @@
             255,
             255
           ],
-          "host_frame": 6008
+          "host_frame": 6007
         },
         {
           "offset": 576,
@@ -66843,7 +66841,7 @@
             255,
             255
           ],
-          "host_frame": 6010
+          "host_frame": 6009
         },
         {
           "offset": 576,
@@ -66872,7 +66870,7 @@
             255,
             255
           ],
-          "host_frame": 6023
+          "host_frame": 6022
         },
         {
           "offset": 576,
@@ -66901,7 +66899,7 @@
             255,
             255
           ],
-          "host_frame": 6060
+          "host_frame": 6059
         },
         {
           "offset": 576,
@@ -66930,7 +66928,7 @@
             255,
             255
           ],
-          "host_frame": 6061
+          "host_frame": 6060
         },
         {
           "offset": 576,
@@ -66959,7 +66957,7 @@
             255,
             255
           ],
-          "host_frame": 6075
+          "host_frame": 6074
         },
         {
           "offset": 576,
@@ -66988,7 +66986,7 @@
             255,
             255
           ],
-          "host_frame": 6077
+          "host_frame": 6076
         },
         {
           "offset": 576,
@@ -67017,7 +67015,7 @@
             255,
             255
           ],
-          "host_frame": 6091
+          "host_frame": 6090
         },
         {
           "offset": 576,
@@ -67046,7 +67044,7 @@
             255,
             255
           ],
-          "host_frame": 6093
+          "host_frame": 6092
         },
         {
           "offset": 576,
@@ -67075,7 +67073,7 @@
             255,
             255
           ],
-          "host_frame": 6107
+          "host_frame": 6106
         },
         {
           "offset": 576,
@@ -67104,7 +67102,7 @@
             255,
             255
           ],
-          "host_frame": 6109
+          "host_frame": 6108
         },
         {
           "offset": 576,
@@ -67133,7 +67131,7 @@
             255,
             255
           ],
-          "host_frame": 6123
+          "host_frame": 6122
         },
         {
           "offset": 576,
@@ -67162,7 +67160,7 @@
             255,
             255
           ],
-          "host_frame": 6125
+          "host_frame": 6124
         },
         {
           "offset": 576,
@@ -67191,7 +67189,7 @@
             255,
             255
           ],
-          "host_frame": 6139
+          "host_frame": 6138
         },
         {
           "offset": 576,
@@ -67220,7 +67218,7 @@
             255,
             255
           ],
-          "host_frame": 6141
+          "host_frame": 6140
         },
         {
           "offset": 576,
@@ -67249,7 +67247,7 @@
             255,
             255
           ],
-          "host_frame": 6154
+          "host_frame": 6153
         }
       ],
       "stall": null,
@@ -67259,7 +67257,7 @@
         "bytes": 12123,
         "sha256": "a16eb1b32dcc478b6086aacc84dd70c84d539be65abf1f62a949397cda7019ec",
         "frame": {
-          "number": 6153,
+          "number": 6152,
           "size": [
             237,
             144
@@ -67270,7 +67268,7 @@
         "node_id": "tank_c4"
       },
       "end_frame": {
-        "number": 6168,
+        "number": 6167,
         "size": [
           237,
           144
@@ -67280,13 +67278,13 @@
       },
       "audio_evidence": {
         "backend": "SwanSong normalized native audio ABI",
-        "batches": 6168,
-        "samples": 7845698,
+        "batches": 6167,
+        "samples": 7844426,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -24.7,
-        "peak": 0.15882,
-        "silent_batch_share": 0.005999,
+        "rms_dbfs": -24.702,
+        "peak": 0.163799,
+        "silent_batch_share": 0.005838,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
         "active_nodes": [
@@ -67323,7 +67321,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/assets/swansong-playthrough/route-3-audio.wav",
           "bytes": 768044,
-          "sha256": "3bacd416a893ac2547f5600980fae97014845bbfef58a241ec09987629be2e7d",
+          "sha256": "31b55974bb4e36f7e5142b1518dd846233b4fd8d044d4925c9c9f44a575ed8c5",
           "seconds": 4.0
         }
       },
@@ -67377,18 +67375,18 @@
             "luma_samples": [
               60.698,
               60.698,
-              52.22,
+              52.224,
               46.392,
               44.754,
               40.789,
               38.169,
               33.361,
               28.182,
-              23.513,
+              23.512,
               20.595,
               18.223,
               12.718,
-              7.426,
+              7.429,
               4.104,
               1.774,
               1.143,
@@ -67427,7 +67425,7 @@
               17.849,
               22.276,
               25.582,
-              30.528,
+              30.527,
               32.952,
               36.537,
               39.186,
@@ -67464,16 +67462,16 @@
               48.716,
               43.233,
               40.902,
-              37.791,
+              37.795,
               34.864,
-              31.214,
+              31.213,
               27.524,
               21.011,
-              17.904,
+              17.907,
               15.806,
-              11.434,
+              11.439,
               7.786,
-              4.612,
+              4.605,
               2.033,
               1.143,
               1.143,
@@ -67530,7 +67528,7 @@
             "luma_samples": [
               55.335,
               55.335,
-              46.112,
+              46.102,
               40.837,
               38.712,
               35.804,
@@ -67539,7 +67537,7 @@
               26.155,
               19.711,
               16.816,
-              14.927,
+              14.922,
               10.757,
               7.317,
               4.334,
@@ -67560,7 +67558,7 @@
               1.846,
               4.519,
               7.696,
-              13.209,
+              13.21,
               16.107,
               17.849,
               22.276,
@@ -67599,17 +67597,17 @@
             "luma_samples": [
               55.807,
               55.807,
-              46.574,
+              46.573,
               41.256,
-              39.103,
-              36.171,
+              39.1,
+              36.167,
               33.409,
               29.936,
               26.415,
               19.939,
               16.998,
               15.074,
-              10.876,
+              10.877,
               7.404,
               4.4,
               1.992,
@@ -67668,17 +67666,17 @@
             "luma_samples": [
               55.074,
               55.074,
-              45.841,
+              45.84,
               40.623,
-              38.513,
+              38.51,
               35.61,
               32.905,
-              29.487,
+              29.486,
               25.979,
               19.608,
               16.738,
               14.84,
-              10.678,
+              10.673,
               7.285,
               4.274,
               1.966,
@@ -67741,9 +67739,9 @@
               41.292,
               39.128,
               36.175,
-              33.421,
-              29.935,
-              26.394,
+              33.418,
+              29.936,
+              26.401,
               19.965,
               17.031,
               15.093,
@@ -67772,7 +67770,7 @@
               17.849,
               22.276,
               25.582,
-              30.527,
+              30.528,
               32.952,
               36.537,
               39.186,
@@ -67811,14 +67809,14 @@
               39.179,
               36.232,
               33.47,
-              29.986,
-              26.465,
+              29.983,
+              26.458,
               19.986,
               17.043,
               15.109,
-              10.901,
+              10.906,
               7.416,
-              4.407,
+              4.4,
               1.992,
               1.143,
               1.143,
@@ -67852,7 +67850,7 @@
             "dynamic_range": 54.755,
             "distinct_luma_levels": 28,
             "dark_frame_count": 16,
-            "black_basin_spike": 3.264,
+            "black_basin_spike": 3.257,
             "final_luma": 40.516,
             "recovery_floor": 10.999,
             "checks": {
@@ -67875,13 +67873,13 @@
             "luma_samples": [
               49.709,
               49.709,
-              40.486,
+              40.477,
               35.661,
               33.986,
-              31.529,
+              31.533,
               29.26,
               26.268,
-              23.23,
+              23.237,
               16.898,
               14.453,
               13.009,
@@ -67910,7 +67908,7 @@
               17.849,
               22.276,
               25.582,
-              30.527,
+              30.528,
               32.952,
               36.537,
               39.186,
@@ -67944,15 +67942,15 @@
             "luma_samples": [
               54.62,
               54.62,
-              45.386,
+              45.387,
               40.171,
               38.106,
-              35.261,
+              35.265,
               32.601,
-              29.217,
-              25.801,
+              29.216,
+              25.793,
               19.347,
-              16.506,
+              16.509,
               14.675,
               10.569,
               7.186,
@@ -67974,7 +67972,7 @@
               1.846,
               4.519,
               7.696,
-              13.209,
+              13.21,
               16.107,
               17.849,
               22.276,
@@ -68013,10 +68011,10 @@
             "luma_samples": [
               55.027,
               55.027,
-              45.794,
+              45.804,
               40.58,
-              38.474,
-              35.579,
+              38.471,
+              35.575,
               32.873,
               29.459,
               25.955,
@@ -68043,12 +68041,12 @@
               1.846,
               4.519,
               7.696,
-              13.21,
+              13.209,
               16.107,
               17.849,
               22.276,
               25.582,
-              30.527,
+              30.528,
               32.952,
               36.537,
               39.186,
@@ -68082,19 +68080,19 @@
             "luma_samples": [
               54.692,
               54.692,
-              45.44,
+              45.441,
               40.301,
-              38.212,
+              38.215,
               35.311,
               32.639,
               29.224,
-              25.739,
+              25.732,
               19.429,
               16.62,
               14.731,
               10.551,
               7.202,
-              4.176,
+              4.184,
               1.947,
               1.143,
               1.143,
@@ -68117,7 +68115,7 @@
               17.849,
               22.276,
               25.582,
-              30.528,
+              30.527,
               32.952,
               36.537,
               39.186,
@@ -68128,7 +68126,7 @@
             "dynamic_range": 53.549,
             "distinct_luma_levels": 29,
             "dark_frame_count": 16,
-            "black_basin_spike": 3.033,
+            "black_basin_spike": 3.04,
             "final_luma": 40.516,
             "recovery_floor": 10.782,
             "checks": {
@@ -68156,14 +68154,14 @@
               38.869,
               35.947,
               33.214,
-              29.756,
+              29.755,
               26.253,
               19.804,
-              16.895,
+              16.897,
               14.986,
               10.801,
               7.351,
-              4.359,
+              4.352,
               1.982,
               1.143,
               1.143,
@@ -68186,7 +68184,7 @@
               17.849,
               22.276,
               25.582,
-              30.527,
+              30.528,
               32.952,
               36.537,
               39.186,
@@ -68197,7 +68195,7 @@
             "dynamic_range": 54.38,
             "distinct_luma_levels": 29,
             "dark_frame_count": 16,
-            "black_basin_spike": 3.216,
+            "black_basin_spike": 3.209,
             "final_luma": 40.516,
             "recovery_floor": 10.932,
             "checks": {
@@ -68223,10 +68221,10 @@
               46.249,
               40.963,
               38.83,
-              35.916,
+              35.92,
               33.187,
               29.734,
-              26.248,
+              26.241,
               19.778,
               16.868,
               14.967,
@@ -68250,7 +68248,7 @@
               1.846,
               4.519,
               7.696,
-              13.209,
+              13.21,
               16.107,
               17.849,
               22.276,
@@ -68289,13 +68287,13 @@
             "luma_samples": [
               55.151,
               55.151,
-              45.917,
+              45.918,
               40.652,
               38.549,
               35.668,
               32.963,
               29.542,
-              26.081,
+              26.074,
               19.611,
               16.723,
               14.846,
@@ -68319,12 +68317,12 @@
               1.846,
               4.519,
               7.696,
-              13.209,
+              13.21,
               16.107,
               17.849,
               22.276,
               25.582,
-              30.528,
+              30.527,
               32.952,
               36.537,
               39.186,
@@ -68360,15 +68358,15 @@
               56.009,
               46.776,
               41.457,
-              39.278,
-              36.321,
+              39.281,
+              36.317,
               33.544,
-              30.048,
+              30.05,
               26.505,
               20.048,
               17.099,
               15.151,
-              10.928,
+              10.927,
               7.439,
               4.401,
               1.992,
@@ -68393,7 +68391,7 @@
               17.849,
               22.276,
               25.582,
-              30.528,
+              30.527,
               32.952,
               36.537,
               39.186,
@@ -68429,15 +68427,15 @@
               54.626,
               45.393,
               40.176,
-              38.114,
+              38.111,
               35.266,
               32.605,
               29.22,
               25.797,
               19.35,
               16.509,
-              14.681,
-              10.569,
+              14.677,
+              10.57,
               7.188,
               4.273,
               1.966,
@@ -68499,9 +68497,9 @@
               45.917,
               40.693,
               38.574,
-              35.668,
-              32.959,
-              29.532,
+              35.672,
+              32.957,
+              29.533,
               26.019,
               19.646,
               16.77,
@@ -68531,7 +68529,7 @@
               17.849,
               22.276,
               25.582,
-              30.527,
+              30.528,
               32.952,
               36.537,
               39.186,
@@ -68565,7 +68563,7 @@
             "luma_samples": [
               51.315,
               51.315,
-              42.092,
+              42.082,
               37.139,
               35.335,
               32.749,
@@ -68574,7 +68572,7 @@
               24.065,
               17.701,
               15.127,
-              13.56,
+              13.555,
               9.707,
               6.594,
               3.932,
@@ -68637,8 +68635,8 @@
               45.832,
               40.607,
               38.497,
-              35.602,
-              32.903,
+              35.606,
+              32.9,
               29.481,
               25.988,
               19.594,
@@ -68669,7 +68667,7 @@
               17.849,
               22.276,
               25.582,
-              30.528,
+              30.527,
               32.952,
               36.537,
               39.186,
@@ -68703,13 +68701,13 @@
             "luma_samples": [
               55.933,
               55.933,
-              46.7,
+              46.701,
               41.395,
               39.221,
               36.26,
-              33.494,
+              33.497,
               30.003,
-              26.452,
+              26.459,
               20.02,
               17.078,
               15.131,
@@ -68777,7 +68775,7 @@
               35.025,
               32.468,
               30.104,
-              27.009,
+              27.01,
               23.873,
               17.516,
               14.972,
@@ -68841,15 +68839,15 @@
             "luma_samples": [
               55.765,
               55.765,
-              46.512,
+              46.513,
               41.288,
               39.113,
               36.126,
               33.368,
               29.868,
-              26.297,
+              26.29,
               19.965,
-              17.071,
+              17.073,
               15.096,
               10.83,
               7.395,
@@ -68871,12 +68869,12 @@
               1.846,
               4.519,
               7.696,
-              13.209,
+              13.21,
               16.107,
               17.849,
               22.276,
               25.582,
-              30.528,
+              30.527,
               32.952,
               36.537,
               39.186,
@@ -68945,7 +68943,7 @@
               17.849,
               22.276,
               25.582,
-              30.527,
+              30.528,
               32.952,
               36.537,
               39.186,
@@ -68975,11 +68973,11 @@
             "declared_transition": "fade",
             "expected_fade": true,
             "started_at_host_frame": 5880,
-            "sample_count": 49,
+            "sample_count": 48,
             "luma_samples": [
               56.103,
               56.103,
-              46.869,
+              46.87,
               41.535,
               39.352,
               36.388,
@@ -69012,14 +69010,13 @@
               1.143,
               1.143,
               1.143,
-              1.143,
               1.76,
               2.777,
-              4.309,
-              7.048,
+              4.305,
+              7.049,
               9.396,
               10.292,
-              12.945,
+              12.941,
               16.323,
               18.586,
               20.333,
@@ -69031,7 +69028,7 @@
             "maximum_luma": 56.103,
             "dynamic_range": 54.96,
             "distinct_luma_levels": 29,
-            "dark_frame_count": 25,
+            "dark_frame_count": 24,
             "black_basin_spike": 3.278,
             "final_luma": 24.747,
             "recovery_floor": 11.036,
@@ -69050,19 +69047,19 @@
             "node_type": "scene",
             "declared_transition": "fade",
             "expected_fade": true,
-            "started_at_host_frame": 6023,
+            "started_at_host_frame": 6022,
             "sample_count": 37,
             "luma_samples": [
               51.929,
               51.929,
-              43.515,
+              43.524,
               37.305,
-              35.856,
+              35.858,
               33.55,
               30.708,
               27.944,
               25.124,
-              18.544,
+              18.549,
               14.689,
               12.782,
               9.851,
@@ -69083,7 +69080,7 @@
               7.048,
               9.396,
               10.292,
-              12.945,
+              12.941,
               16.323,
               18.586,
               20.333,
@@ -69129,14 +69126,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/runtime-local/guntank-takes-the-stairs.wsc",
         "bytes": 8388608,
-        "sha256": "117bb52a8174732b47db5db7be159649bd93673d100001688656e6b86b5cfde7",
-        "stored_checksum": "0xa094",
-        "computed_checksum": "0xa094",
+        "sha256": "1246ef8c260eba9c319c094c3fa94f15488a49c8d1a3e896f33f61e42849d5b6",
+        "stored_checksum": "0x8eaa",
+        "computed_checksum": "0x8eaa",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 18.739
+      "wall_time_seconds": 18.646
     },
     {
       "ok": true,
@@ -69298,7 +69295,7 @@
       ],
       "mailbox_seen_at_host_frame": 1,
       "mailbox_offset": 576,
-      "frames_run": 6183,
+      "frames_run": 6182,
       "input_actions": [
         {
           "id": 1,
@@ -71187,7 +71184,7 @@
           "id": 172,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5957,
+          "queued_at_host_frame": 5956,
           "accepted_actions_before": 169,
           "accepted_actions_after": 170,
           "observed_keys": [
@@ -71199,7 +71196,7 @@
           "id": 173,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5973,
+          "queued_at_host_frame": 5972,
           "accepted_actions_before": 170,
           "accepted_actions_after": 171,
           "observed_keys": [
@@ -71211,7 +71208,7 @@
           "id": 174,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 5989,
+          "queued_at_host_frame": 5988,
           "accepted_actions_before": 171,
           "accepted_actions_after": 172,
           "observed_keys": [
@@ -71223,7 +71220,7 @@
           "id": 175,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6005,
+          "queued_at_host_frame": 6004,
           "accepted_actions_before": 172,
           "accepted_actions_after": 173,
           "observed_keys": [
@@ -71235,7 +71232,7 @@
           "id": 176,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6021,
+          "queued_at_host_frame": 6020,
           "accepted_actions_before": 173,
           "accepted_actions_after": 174,
           "observed_keys": [
@@ -71247,7 +71244,7 @@
           "id": 177,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6037,
+          "queued_at_host_frame": 6036,
           "accepted_actions_before": 174,
           "accepted_actions_after": 175,
           "observed_keys": [
@@ -71258,7 +71255,7 @@
           "id": 178,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6088,
+          "queued_at_host_frame": 6087,
           "accepted_actions_before": 175,
           "accepted_actions_after": 176,
           "observed_keys": [
@@ -71270,7 +71267,7 @@
           "id": 179,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6104,
+          "queued_at_host_frame": 6103,
           "accepted_actions_before": 176,
           "accepted_actions_after": 177,
           "observed_keys": [
@@ -71282,7 +71279,7 @@
           "id": 180,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6120,
+          "queued_at_host_frame": 6119,
           "accepted_actions_before": 177,
           "accepted_actions_after": 178,
           "observed_keys": [
@@ -71294,7 +71291,7 @@
           "id": 181,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6136,
+          "queued_at_host_frame": 6135,
           "accepted_actions_before": 178,
           "accepted_actions_after": 179,
           "observed_keys": [
@@ -71306,7 +71303,7 @@
           "id": 182,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6152,
+          "queued_at_host_frame": 6151,
           "accepted_actions_before": 179,
           "accepted_actions_after": 180,
           "observed_keys": [
@@ -71318,7 +71315,7 @@
           "id": 183,
           "requested": "A",
           "requested_mask": "0x00000200",
-          "queued_at_host_frame": 6168,
+          "queued_at_host_frame": 6167,
           "accepted_actions_before": 180,
           "accepted_actions_after": 181,
           "observed_keys": [
@@ -78512,7 +78509,7 @@
         },
         {
           "action_id": 172,
-          "host_frame": 5958,
+          "host_frame": 5957,
           "runtime_frame": 2403,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -78522,6 +78519,20 @@
           "node_index": 34,
           "node_id": "tank_d3",
           "accepted_actions_before": 169,
+          "accepted_actions_after": 170
+        },
+        {
+          "action_id": 172,
+          "host_frame": 5958,
+          "runtime_frame": 2403,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 34,
+          "node_id": "tank_d3",
+          "accepted_actions_before": 170,
           "accepted_actions_after": 170
         },
         {
@@ -78539,22 +78550,8 @@
           "accepted_actions_after": 170
         },
         {
-          "action_id": 172,
-          "host_frame": 5960,
-          "runtime_frame": 2403,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 34,
-          "node_id": "tank_d3",
-          "accepted_actions_before": 170,
-          "accepted_actions_after": 170
-        },
-        {
           "action_id": 173,
-          "host_frame": 5974,
+          "host_frame": 5973,
           "runtime_frame": 2417,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -78564,6 +78561,20 @@
           "node_index": 34,
           "node_id": "tank_d3",
           "accepted_actions_before": 170,
+          "accepted_actions_after": 171
+        },
+        {
+          "action_id": 173,
+          "host_frame": 5974,
+          "runtime_frame": 2417,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 34,
+          "node_id": "tank_d3",
+          "accepted_actions_before": 171,
           "accepted_actions_after": 171
         },
         {
@@ -78581,22 +78592,8 @@
           "accepted_actions_after": 171
         },
         {
-          "action_id": 173,
-          "host_frame": 5976,
-          "runtime_frame": 2417,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 34,
-          "node_id": "tank_d3",
-          "accepted_actions_before": 171,
-          "accepted_actions_after": 171
-        },
-        {
           "action_id": 174,
-          "host_frame": 5990,
+          "host_frame": 5989,
           "runtime_frame": 2431,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -78606,6 +78603,20 @@
           "node_index": 34,
           "node_id": "tank_d3",
           "accepted_actions_before": 171,
+          "accepted_actions_after": 172
+        },
+        {
+          "action_id": 174,
+          "host_frame": 5990,
+          "runtime_frame": 2431,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 34,
+          "node_id": "tank_d3",
+          "accepted_actions_before": 172,
           "accepted_actions_after": 172
         },
         {
@@ -78623,22 +78634,8 @@
           "accepted_actions_after": 172
         },
         {
-          "action_id": 174,
-          "host_frame": 5992,
-          "runtime_frame": 2431,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 34,
-          "node_id": "tank_d3",
-          "accepted_actions_before": 172,
-          "accepted_actions_after": 172
-        },
-        {
           "action_id": 175,
-          "host_frame": 6006,
+          "host_frame": 6005,
           "runtime_frame": 2445,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -78648,6 +78645,20 @@
           "node_index": 34,
           "node_id": "tank_d3",
           "accepted_actions_before": 172,
+          "accepted_actions_after": 173
+        },
+        {
+          "action_id": 175,
+          "host_frame": 6006,
+          "runtime_frame": 2445,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 34,
+          "node_id": "tank_d3",
+          "accepted_actions_before": 173,
           "accepted_actions_after": 173
         },
         {
@@ -78665,22 +78676,8 @@
           "accepted_actions_after": 173
         },
         {
-          "action_id": 175,
-          "host_frame": 6008,
-          "runtime_frame": 2445,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 34,
-          "node_id": "tank_d3",
-          "accepted_actions_before": 173,
-          "accepted_actions_after": 173
-        },
-        {
           "action_id": 176,
-          "host_frame": 6022,
+          "host_frame": 6021,
           "runtime_frame": 2459,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -78690,6 +78687,20 @@
           "node_index": 34,
           "node_id": "tank_d3",
           "accepted_actions_before": 173,
+          "accepted_actions_after": 174
+        },
+        {
+          "action_id": 176,
+          "host_frame": 6022,
+          "runtime_frame": 2459,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 34,
+          "node_id": "tank_d3",
+          "accepted_actions_before": 174,
           "accepted_actions_after": 174
         },
         {
@@ -78707,18 +78718,18 @@
           "accepted_actions_after": 174
         },
         {
-          "action_id": 176,
-          "host_frame": 6024,
-          "runtime_frame": 2459,
+          "action_id": 177,
+          "host_frame": 6037,
+          "runtime_frame": 2473,
           "requested": "A",
           "requested_mask": "0x00000200",
           "observed_keys": "0x0400",
           "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 34,
-          "node_id": "tank_d3",
+          "phase": "boot",
+          "node_index": 35,
+          "node_id": "tank_d4",
           "accepted_actions_before": 174,
-          "accepted_actions_after": 174
+          "accepted_actions_after": 175
         },
         {
           "action_id": 177,
@@ -78731,7 +78742,7 @@
           "phase": "boot",
           "node_index": 35,
           "node_id": "tank_d4",
-          "accepted_actions_before": 174,
+          "accepted_actions_before": 175,
           "accepted_actions_after": 175
         },
         {
@@ -78749,22 +78760,8 @@
           "accepted_actions_after": 175
         },
         {
-          "action_id": 177,
-          "host_frame": 6040,
-          "runtime_frame": 2473,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "boot",
-          "node_index": 35,
-          "node_id": "tank_d4",
-          "accepted_actions_before": 175,
-          "accepted_actions_after": 175
-        },
-        {
           "action_id": 178,
-          "host_frame": 6089,
+          "host_frame": 6088,
           "runtime_frame": 2487,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -78774,6 +78771,20 @@
           "node_index": 35,
           "node_id": "tank_d4",
           "accepted_actions_before": 175,
+          "accepted_actions_after": 176
+        },
+        {
+          "action_id": 178,
+          "host_frame": 6089,
+          "runtime_frame": 2487,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 35,
+          "node_id": "tank_d4",
+          "accepted_actions_before": 176,
           "accepted_actions_after": 176
         },
         {
@@ -78791,22 +78802,8 @@
           "accepted_actions_after": 176
         },
         {
-          "action_id": 178,
-          "host_frame": 6091,
-          "runtime_frame": 2487,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 35,
-          "node_id": "tank_d4",
-          "accepted_actions_before": 176,
-          "accepted_actions_after": 176
-        },
-        {
           "action_id": 179,
-          "host_frame": 6105,
+          "host_frame": 6104,
           "runtime_frame": 2501,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -78816,6 +78813,20 @@
           "node_index": 35,
           "node_id": "tank_d4",
           "accepted_actions_before": 176,
+          "accepted_actions_after": 177
+        },
+        {
+          "action_id": 179,
+          "host_frame": 6105,
+          "runtime_frame": 2501,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 35,
+          "node_id": "tank_d4",
+          "accepted_actions_before": 177,
           "accepted_actions_after": 177
         },
         {
@@ -78833,22 +78844,8 @@
           "accepted_actions_after": 177
         },
         {
-          "action_id": 179,
-          "host_frame": 6107,
-          "runtime_frame": 2501,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 35,
-          "node_id": "tank_d4",
-          "accepted_actions_before": 177,
-          "accepted_actions_after": 177
-        },
-        {
           "action_id": 180,
-          "host_frame": 6121,
+          "host_frame": 6120,
           "runtime_frame": 2515,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -78858,6 +78855,20 @@
           "node_index": 35,
           "node_id": "tank_d4",
           "accepted_actions_before": 177,
+          "accepted_actions_after": 178
+        },
+        {
+          "action_id": 180,
+          "host_frame": 6121,
+          "runtime_frame": 2515,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 35,
+          "node_id": "tank_d4",
+          "accepted_actions_before": 178,
           "accepted_actions_after": 178
         },
         {
@@ -78875,22 +78886,8 @@
           "accepted_actions_after": 178
         },
         {
-          "action_id": 180,
-          "host_frame": 6123,
-          "runtime_frame": 2515,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 35,
-          "node_id": "tank_d4",
-          "accepted_actions_before": 178,
-          "accepted_actions_after": 178
-        },
-        {
           "action_id": 181,
-          "host_frame": 6137,
+          "host_frame": 6136,
           "runtime_frame": 2529,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -78900,6 +78897,20 @@
           "node_index": 35,
           "node_id": "tank_d4",
           "accepted_actions_before": 178,
+          "accepted_actions_after": 179
+        },
+        {
+          "action_id": 181,
+          "host_frame": 6137,
+          "runtime_frame": 2529,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 35,
+          "node_id": "tank_d4",
+          "accepted_actions_before": 179,
           "accepted_actions_after": 179
         },
         {
@@ -78917,22 +78928,8 @@
           "accepted_actions_after": 179
         },
         {
-          "action_id": 181,
-          "host_frame": 6139,
-          "runtime_frame": 2529,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 35,
-          "node_id": "tank_d4",
-          "accepted_actions_before": 179,
-          "accepted_actions_after": 179
-        },
-        {
           "action_id": 182,
-          "host_frame": 6153,
+          "host_frame": 6152,
           "runtime_frame": 2543,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -78942,6 +78939,20 @@
           "node_index": 35,
           "node_id": "tank_d4",
           "accepted_actions_before": 179,
+          "accepted_actions_after": 180
+        },
+        {
+          "action_id": 182,
+          "host_frame": 6153,
+          "runtime_frame": 2543,
+          "requested": "A",
+          "requested_mask": "0x00000200",
+          "observed_keys": "0x0400",
+          "observed_new_keys": "0x0400",
+          "phase": "scene-render",
+          "node_index": 35,
+          "node_id": "tank_d4",
+          "accepted_actions_before": 180,
           "accepted_actions_after": 180
         },
         {
@@ -78959,22 +78970,8 @@
           "accepted_actions_after": 180
         },
         {
-          "action_id": 182,
-          "host_frame": 6155,
-          "runtime_frame": 2543,
-          "requested": "A",
-          "requested_mask": "0x00000200",
-          "observed_keys": "0x0400",
-          "observed_new_keys": "0x0400",
-          "phase": "scene-render",
-          "node_index": 35,
-          "node_id": "tank_d4",
-          "accepted_actions_before": 180,
-          "accepted_actions_after": 180
-        },
-        {
           "action_id": 183,
-          "host_frame": 6169,
+          "host_frame": 6168,
           "runtime_frame": 2557,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -78988,7 +78985,7 @@
         },
         {
           "action_id": 183,
-          "host_frame": 6170,
+          "host_frame": 6169,
           "runtime_frame": 2557,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -79002,7 +78999,7 @@
         },
         {
           "action_id": 183,
-          "host_frame": 6171,
+          "host_frame": 6170,
           "runtime_frame": 2557,
           "requested": "A",
           "requested_mask": "0x00000200",
@@ -89541,7 +89538,7 @@
             255,
             255
           ],
-          "host_frame": 5944
+          "host_frame": 5943
         },
         {
           "offset": 576,
@@ -89570,7 +89567,7 @@
             255,
             255
           ],
-          "host_frame": 5945
+          "host_frame": 5944
         },
         {
           "offset": 576,
@@ -89599,7 +89596,7 @@
             255,
             255
           ],
-          "host_frame": 5959
+          "host_frame": 5958
         },
         {
           "offset": 576,
@@ -89628,7 +89625,7 @@
             255,
             255
           ],
-          "host_frame": 5961
+          "host_frame": 5960
         },
         {
           "offset": 576,
@@ -89657,7 +89654,7 @@
             255,
             255
           ],
-          "host_frame": 5975
+          "host_frame": 5974
         },
         {
           "offset": 576,
@@ -89686,7 +89683,7 @@
             255,
             255
           ],
-          "host_frame": 5977
+          "host_frame": 5976
         },
         {
           "offset": 576,
@@ -89715,7 +89712,7 @@
             255,
             255
           ],
-          "host_frame": 5991
+          "host_frame": 5990
         },
         {
           "offset": 576,
@@ -89744,7 +89741,7 @@
             255,
             255
           ],
-          "host_frame": 5993
+          "host_frame": 5992
         },
         {
           "offset": 576,
@@ -89773,7 +89770,7 @@
             255,
             255
           ],
-          "host_frame": 6007
+          "host_frame": 6006
         },
         {
           "offset": 576,
@@ -89802,7 +89799,7 @@
             255,
             255
           ],
-          "host_frame": 6009
+          "host_frame": 6008
         },
         {
           "offset": 576,
@@ -89831,7 +89828,7 @@
             255,
             255
           ],
-          "host_frame": 6023
+          "host_frame": 6022
         },
         {
           "offset": 576,
@@ -89860,7 +89857,7 @@
             255,
             255
           ],
-          "host_frame": 6025
+          "host_frame": 6024
         },
         {
           "offset": 576,
@@ -89889,7 +89886,7 @@
             255,
             255
           ],
-          "host_frame": 6038
+          "host_frame": 6037
         },
         {
           "offset": 576,
@@ -89918,7 +89915,7 @@
             255,
             255
           ],
-          "host_frame": 6075
+          "host_frame": 6074
         },
         {
           "offset": 576,
@@ -89947,7 +89944,7 @@
             255,
             255
           ],
-          "host_frame": 6076
+          "host_frame": 6075
         },
         {
           "offset": 576,
@@ -89976,7 +89973,7 @@
             255,
             255
           ],
-          "host_frame": 6090
+          "host_frame": 6089
         },
         {
           "offset": 576,
@@ -90005,7 +90002,7 @@
             255,
             255
           ],
-          "host_frame": 6092
+          "host_frame": 6091
         },
         {
           "offset": 576,
@@ -90034,7 +90031,7 @@
             255,
             255
           ],
-          "host_frame": 6106
+          "host_frame": 6105
         },
         {
           "offset": 576,
@@ -90063,7 +90060,7 @@
             255,
             255
           ],
-          "host_frame": 6108
+          "host_frame": 6107
         },
         {
           "offset": 576,
@@ -90092,7 +90089,7 @@
             255,
             255
           ],
-          "host_frame": 6122
+          "host_frame": 6121
         },
         {
           "offset": 576,
@@ -90121,7 +90118,7 @@
             255,
             255
           ],
-          "host_frame": 6124
+          "host_frame": 6123
         },
         {
           "offset": 576,
@@ -90150,7 +90147,7 @@
             255,
             255
           ],
-          "host_frame": 6138
+          "host_frame": 6137
         },
         {
           "offset": 576,
@@ -90179,7 +90176,7 @@
             255,
             255
           ],
-          "host_frame": 6140
+          "host_frame": 6139
         },
         {
           "offset": 576,
@@ -90208,7 +90205,7 @@
             255,
             255
           ],
-          "host_frame": 6154
+          "host_frame": 6153
         },
         {
           "offset": 576,
@@ -90237,7 +90234,7 @@
             255,
             255
           ],
-          "host_frame": 6156
+          "host_frame": 6155
         },
         {
           "offset": 576,
@@ -90266,7 +90263,7 @@
             255,
             255
           ],
-          "host_frame": 6169
+          "host_frame": 6168
         }
       ],
       "stall": null,
@@ -90276,7 +90273,7 @@
         "bytes": 18854,
         "sha256": "d5f9951bc32195b3b6361a918b39da9bc195c250cc041e1b9e856f25982be963",
         "frame": {
-          "number": 6168,
+          "number": 6167,
           "size": [
             237,
             144
@@ -90287,7 +90284,7 @@
         "node_id": "tank_d4"
       },
       "end_frame": {
-        "number": 6183,
+        "number": 6182,
         "size": [
           237,
           144
@@ -90297,13 +90294,13 @@
       },
       "audio_evidence": {
         "backend": "SwanSong normalized native audio ABI",
-        "batches": 6183,
-        "samples": 7864778,
+        "batches": 6182,
+        "samples": 7863506,
         "channels": 2,
         "sample_rate": 48000,
-        "rms_dbfs": -24.689,
-        "peak": 0.15882,
-        "silent_batch_share": 0.005984,
+        "rms_dbfs": -24.694,
+        "peak": 0.163799,
+        "silent_batch_share": 0.005823,
         "clipped_sample_share": 0.0,
         "nonfinite_samples": 0,
         "active_nodes": [
@@ -90340,7 +90337,7 @@
         "clip": {
           "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/assets/swansong-playthrough/route-4-audio.wav",
           "bytes": 768044,
-          "sha256": "3bacd416a893ac2547f5600980fae97014845bbfef58a241ec09987629be2e7d",
+          "sha256": "31b55974bb4e36f7e5142b1518dd846233b4fd8d044d4925c9c9f44a575ed8c5",
           "seconds": 4.0
         }
       },
@@ -90394,18 +90391,18 @@
             "luma_samples": [
               60.698,
               60.698,
-              52.22,
+              52.224,
               46.392,
               44.754,
               40.789,
               38.169,
               33.361,
               28.182,
-              23.513,
+              23.512,
               20.595,
               18.223,
               12.718,
-              7.426,
+              7.429,
               4.104,
               1.774,
               1.143,
@@ -90444,7 +90441,7 @@
               17.849,
               22.276,
               25.582,
-              30.528,
+              30.527,
               32.952,
               36.537,
               39.186,
@@ -90481,16 +90478,16 @@
               48.716,
               43.233,
               40.902,
-              37.791,
+              37.795,
               34.864,
-              31.214,
+              31.213,
               27.524,
               21.011,
-              17.904,
+              17.907,
               15.806,
-              11.434,
+              11.439,
               7.786,
-              4.612,
+              4.605,
               2.033,
               1.143,
               1.143,
@@ -90547,7 +90544,7 @@
             "luma_samples": [
               55.335,
               55.335,
-              46.112,
+              46.102,
               40.837,
               38.712,
               35.804,
@@ -90556,7 +90553,7 @@
               26.155,
               19.711,
               16.816,
-              14.927,
+              14.922,
               10.757,
               7.317,
               4.334,
@@ -90577,7 +90574,7 @@
               1.846,
               4.519,
               7.696,
-              13.209,
+              13.21,
               16.107,
               17.849,
               22.276,
@@ -90616,17 +90613,17 @@
             "luma_samples": [
               55.807,
               55.807,
-              46.574,
+              46.573,
               41.256,
-              39.103,
-              36.171,
+              39.1,
+              36.167,
               33.409,
               29.936,
               26.415,
               19.939,
               16.998,
               15.074,
-              10.876,
+              10.877,
               7.404,
               4.4,
               1.992,
@@ -90685,17 +90682,17 @@
             "luma_samples": [
               55.074,
               55.074,
-              45.841,
+              45.84,
               40.623,
-              38.513,
+              38.51,
               35.61,
               32.905,
-              29.487,
+              29.486,
               25.979,
               19.608,
               16.738,
               14.84,
-              10.678,
+              10.673,
               7.285,
               4.274,
               1.966,
@@ -90758,9 +90755,9 @@
               41.292,
               39.128,
               36.175,
-              33.421,
-              29.935,
-              26.394,
+              33.418,
+              29.936,
+              26.401,
               19.965,
               17.031,
               15.093,
@@ -90789,7 +90786,7 @@
               17.849,
               22.276,
               25.582,
-              30.527,
+              30.528,
               32.952,
               36.537,
               39.186,
@@ -90828,14 +90825,14 @@
               39.179,
               36.232,
               33.47,
-              29.986,
-              26.465,
+              29.983,
+              26.458,
               19.986,
               17.043,
               15.109,
-              10.901,
+              10.906,
               7.416,
-              4.407,
+              4.4,
               1.992,
               1.143,
               1.143,
@@ -90869,7 +90866,7 @@
             "dynamic_range": 54.755,
             "distinct_luma_levels": 28,
             "dark_frame_count": 16,
-            "black_basin_spike": 3.264,
+            "black_basin_spike": 3.257,
             "final_luma": 40.516,
             "recovery_floor": 10.999,
             "checks": {
@@ -90892,13 +90889,13 @@
             "luma_samples": [
               49.709,
               49.709,
-              40.486,
+              40.477,
               35.661,
               33.986,
-              31.529,
+              31.533,
               29.26,
               26.268,
-              23.23,
+              23.237,
               16.898,
               14.453,
               13.009,
@@ -90927,7 +90924,7 @@
               17.849,
               22.276,
               25.582,
-              30.527,
+              30.528,
               32.952,
               36.537,
               39.186,
@@ -90961,15 +90958,15 @@
             "luma_samples": [
               54.62,
               54.62,
-              45.386,
+              45.387,
               40.171,
               38.106,
-              35.261,
+              35.265,
               32.601,
-              29.217,
-              25.801,
+              29.216,
+              25.793,
               19.347,
-              16.506,
+              16.509,
               14.675,
               10.569,
               7.186,
@@ -90991,7 +90988,7 @@
               1.846,
               4.519,
               7.696,
-              13.209,
+              13.21,
               16.107,
               17.849,
               22.276,
@@ -91030,10 +91027,10 @@
             "luma_samples": [
               55.027,
               55.027,
-              45.794,
+              45.804,
               40.58,
-              38.474,
-              35.579,
+              38.471,
+              35.575,
               32.873,
               29.459,
               25.955,
@@ -91060,12 +91057,12 @@
               1.846,
               4.519,
               7.696,
-              13.21,
+              13.209,
               16.107,
               17.849,
               22.276,
               25.582,
-              30.527,
+              30.528,
               32.952,
               36.537,
               39.186,
@@ -91099,19 +91096,19 @@
             "luma_samples": [
               54.692,
               54.692,
-              45.44,
+              45.441,
               40.301,
-              38.212,
+              38.215,
               35.311,
               32.639,
               29.224,
-              25.739,
+              25.732,
               19.429,
               16.62,
               14.731,
               10.551,
               7.202,
-              4.176,
+              4.184,
               1.947,
               1.143,
               1.143,
@@ -91134,7 +91131,7 @@
               17.849,
               22.276,
               25.582,
-              30.528,
+              30.527,
               32.952,
               36.537,
               39.186,
@@ -91145,7 +91142,7 @@
             "dynamic_range": 53.549,
             "distinct_luma_levels": 29,
             "dark_frame_count": 16,
-            "black_basin_spike": 3.033,
+            "black_basin_spike": 3.04,
             "final_luma": 40.516,
             "recovery_floor": 10.782,
             "checks": {
@@ -91173,14 +91170,14 @@
               38.869,
               35.947,
               33.214,
-              29.756,
+              29.755,
               26.253,
               19.804,
-              16.895,
+              16.897,
               14.986,
               10.801,
               7.351,
-              4.359,
+              4.352,
               1.982,
               1.143,
               1.143,
@@ -91203,7 +91200,7 @@
               17.849,
               22.276,
               25.582,
-              30.527,
+              30.528,
               32.952,
               36.537,
               39.186,
@@ -91214,7 +91211,7 @@
             "dynamic_range": 54.38,
             "distinct_luma_levels": 29,
             "dark_frame_count": 16,
-            "black_basin_spike": 3.216,
+            "black_basin_spike": 3.209,
             "final_luma": 40.516,
             "recovery_floor": 10.932,
             "checks": {
@@ -91240,10 +91237,10 @@
               46.249,
               40.963,
               38.83,
-              35.916,
+              35.92,
               33.187,
               29.734,
-              26.248,
+              26.241,
               19.778,
               16.868,
               14.967,
@@ -91267,7 +91264,7 @@
               1.846,
               4.519,
               7.696,
-              13.209,
+              13.21,
               16.107,
               17.849,
               22.276,
@@ -91306,13 +91303,13 @@
             "luma_samples": [
               55.151,
               55.151,
-              45.917,
+              45.918,
               40.652,
               38.549,
               35.668,
               32.963,
               29.542,
-              26.081,
+              26.074,
               19.611,
               16.723,
               14.846,
@@ -91336,12 +91333,12 @@
               1.846,
               4.519,
               7.696,
-              13.209,
+              13.21,
               16.107,
               17.849,
               22.276,
               25.582,
-              30.528,
+              30.527,
               32.952,
               36.537,
               39.186,
@@ -91377,15 +91374,15 @@
               56.009,
               46.776,
               41.457,
-              39.278,
-              36.321,
+              39.281,
+              36.317,
               33.544,
-              30.048,
+              30.05,
               26.505,
               20.048,
               17.099,
               15.151,
-              10.928,
+              10.927,
               7.439,
               4.401,
               1.992,
@@ -91410,7 +91407,7 @@
               17.849,
               22.276,
               25.582,
-              30.528,
+              30.527,
               32.952,
               36.537,
               39.186,
@@ -91446,15 +91443,15 @@
               54.626,
               45.393,
               40.176,
-              38.114,
+              38.111,
               35.266,
               32.605,
               29.22,
               25.797,
               19.35,
               16.509,
-              14.681,
-              10.569,
+              14.677,
+              10.57,
               7.188,
               4.273,
               1.966,
@@ -91516,9 +91513,9 @@
               45.917,
               40.693,
               38.574,
-              35.668,
-              32.959,
-              29.532,
+              35.672,
+              32.957,
+              29.533,
               26.019,
               19.646,
               16.77,
@@ -91548,7 +91545,7 @@
               17.849,
               22.276,
               25.582,
-              30.527,
+              30.528,
               32.952,
               36.537,
               39.186,
@@ -91582,7 +91579,7 @@
             "luma_samples": [
               51.315,
               51.315,
-              42.092,
+              42.082,
               37.139,
               35.335,
               32.749,
@@ -91591,7 +91588,7 @@
               24.065,
               17.701,
               15.127,
-              13.56,
+              13.555,
               9.707,
               6.594,
               3.932,
@@ -91654,8 +91651,8 @@
               45.832,
               40.607,
               38.497,
-              35.602,
-              32.903,
+              35.606,
+              32.9,
               29.481,
               25.988,
               19.594,
@@ -91686,7 +91683,7 @@
               17.849,
               22.276,
               25.582,
-              30.528,
+              30.527,
               32.952,
               36.537,
               39.186,
@@ -91720,13 +91717,13 @@
             "luma_samples": [
               55.933,
               55.933,
-              46.7,
+              46.701,
               41.395,
               39.221,
               36.26,
-              33.494,
+              33.497,
               30.003,
-              26.452,
+              26.459,
               20.02,
               17.078,
               15.131,
@@ -91794,7 +91791,7 @@
               35.025,
               32.468,
               30.104,
-              27.009,
+              27.01,
               23.873,
               17.516,
               14.972,
@@ -91862,13 +91859,13 @@
               41.288,
               39.113,
               36.126,
-              33.368,
+              33.371,
               29.868,
               26.29,
               19.965,
               17.071,
               15.096,
-              10.834,
+              10.83,
               7.395,
               4.284,
               1.968,
@@ -91929,13 +91926,13 @@
               56.068,
               46.835,
               41.511,
-              39.33,
+              39.327,
               36.361,
               33.584,
               30.083,
               26.536,
               20.077,
-              17.126,
+              17.124,
               15.171,
               10.943,
               7.449,
@@ -91992,21 +91989,21 @@
             "declared_transition": "fade",
             "expected_fade": true,
             "started_at_host_frame": 5895,
-            "sample_count": 49,
+            "sample_count": 48,
             "luma_samples": [
               55.101,
               55.101,
-              45.868,
+              45.877,
               40.613,
-              38.513,
-              35.63,
-              32.928,
+              38.51,
+              35.626,
+              32.931,
               29.505,
               26.043,
               19.587,
               16.708,
               14.838,
-              10.694,
+              10.693,
               7.273,
               4.328,
               1.976,
@@ -92029,14 +92026,13 @@
               1.143,
               1.143,
               1.143,
-              1.143,
               2.702,
               7.449,
               11.397,
-              15.712,
+              15.719,
               20.783,
               23.06,
-              29.126,
+              29.132,
               35.075,
               39.351,
               42.22,
@@ -92048,7 +92044,7 @@
             "maximum_luma": 55.101,
             "dynamic_range": 53.958,
             "distinct_luma_levels": 29,
-            "dark_frame_count": 23,
+            "dark_frame_count": 22,
             "black_basin_spike": 3.184,
             "final_luma": 53.348,
             "recovery_floor": 10.856,
@@ -92067,20 +92063,20 @@
             "node_type": "scene",
             "declared_transition": "fade",
             "expected_fade": true,
-            "started_at_host_frame": 6038,
+            "started_at_host_frame": 6037,
             "sample_count": 37,
             "luma_samples": [
               66.977,
               66.977,
-              57.467,
+              57.463,
               50.47,
               48.058,
               44.228,
               40.359,
               37.242,
               33.113,
-              24.903,
-              21.095,
+              24.902,
+              21.096,
               18.038,
               13.394,
               9.889,
@@ -92096,15 +92092,15 @@
               1.143,
               2.702,
               7.449,
-              11.4,
-              15.719,
+              11.397,
+              15.712,
               20.783,
               23.06,
               29.132,
               35.075,
               39.344,
               42.22,
-              47.578,
+              47.574,
               51.107,
               53.348
             ],
@@ -92146,14 +92142,14 @@
       "rom": {
         "path": "/Users/nick/Documents/GitHub/swansong-story-forge/games/guntank-takes-the-stairs/runtime-local/guntank-takes-the-stairs.wsc",
         "bytes": 8388608,
-        "sha256": "117bb52a8174732b47db5db7be159649bd93673d100001688656e6b86b5cfde7",
-        "stored_checksum": "0xa094",
-        "computed_checksum": "0xa094",
+        "sha256": "1246ef8c260eba9c319c094c3fa94f15488a49c8d1a3e896f33f61e42849d5b6",
+        "stored_checksum": "0x8eaa",
+        "computed_checksum": "0x8eaa",
         "checksum_valid": true,
         "footer_valid": true
       },
       "errors": [],
-      "wall_time_seconds": 18.783
+      "wall_time_seconds": 18.875
     }
   ],
   "route_acceleration": {
@@ -92204,6 +92200,13 @@
         "sha256": "4f559a11cc07d8b051ccda4180b27c5fd5de21a1b0b5dcdefc43cf4a433e818e"
       }
     },
+    "errors": []
+  },
+  "audio_soak": {
+    "configured": false,
+    "ok": true,
+    "seconds": 0,
+    "mode": null,
     "errors": []
   },
   "errors": [],

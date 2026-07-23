@@ -90,7 +90,7 @@ def parse_character_id(asset_id: str | None) -> dict[str, str] | None:
 
 
 def clean_dialogue(text: str) -> str:
-    return re.sub(r"\{[^}]*\}", "", text)
+    return re.sub(r"\{[^}]*\}", " ", text)
 
 
 def wrap_runtime_lines(text: str, width: int) -> list[str]:
@@ -108,6 +108,18 @@ def wrap_runtime_lines(text: str, width: int) -> list[str]:
     if current:
         lines.append(current)
     return lines
+
+
+def wrap_runtime_pages(text: str, width: int) -> list[list[str]]:
+    """Measure each authored/runtime page independently.
+
+    A long visual-novel node may contain many losslessly paginated screens.
+    Treating every ``{pause}`` page as one continuous textbox made healthy
+    multi-page scenes look like 15-line overflows.
+    """
+
+    pages = re.split(r"\{pause\}", str(text or ""))
+    return [wrap_runtime_lines(page, width) for page in pages if clean_dialogue(page).strip()] or [[]]
 
 
 def longest_word(text: str) -> int:
@@ -219,13 +231,15 @@ def position_streaks(staged_positions: list[dict[str, str]]) -> list[dict[str, A
 def storyboard_expected_size(scene_count: int, storyboard_contract: dict[str, Any]) -> list[int]:
     cols = int(storyboard_contract.get("cols") or 2)
     scale = int(storyboard_contract.get("scale") or 2)
+    thumb_w = int(storyboard_contract.get("thumb_width") or SCREEN_W * scale)
+    thumb_h = int(storyboard_contract.get("thumb_height") or SCREEN_H * scale)
     label_h = int(storyboard_contract.get("label_height") or 18)
     gap = int(storyboard_contract.get("gap") or 14)
     margin = int(storyboard_contract.get("margin") or 12)
     rows = (scene_count + cols - 1) // cols
     return [
-        margin * 2 + cols * SCREEN_W * scale + (cols - 1) * gap,
-        margin * 2 + rows * (label_h + SCREEN_H * scale) + max(0, rows - 1) * gap,
+        margin * 2 + cols * thumb_w + (cols - 1) * gap,
+        margin * 2 + rows * (label_h + thumb_h) + max(0, rows - 1) * gap,
     ]
 
 
@@ -308,6 +322,8 @@ def speaker_index(contract: dict[str, Any]) -> dict[str, str]:
 def base_character_ids(contract: dict[str, Any]) -> set[str]:
     ids: set[str] = set()
     for character, config in configured_characters(contract).items():
+        if bool(config.get("allow_base_neutral")):
+            continue
         explicit = config.get("base_ids")
         if isinstance(explicit, list) and explicit:
             ids.update(str(item) for item in explicit)
@@ -433,8 +449,16 @@ def check_review_assets(
     errors: list[str],
 ) -> None:
     review_assets = contract.get("review_assets") or {}
-    scene_count = sum(1 for node in project.get("nodes") or [] if isinstance(node, dict) and node.get("type") == "scene")
     storyboard_contract = review_assets.get("storyboard") or {}
+    include_types = {
+        str(node_type)
+        for node_type in (storyboard_contract.get("include_types") or ["scene"])
+    }
+    scene_count = sum(
+        1
+        for node in project.get("nodes") or []
+        if isinstance(node, dict) and str(node.get("type") or "") in include_types
+    )
     storyboard_name = storyboard_contract.get("path") or "storyboard_sheet.png"
     storyboard = asset_root / str(storyboard_name)
     if not storyboard.exists():
@@ -529,7 +553,8 @@ def main() -> int:
         char_info = parse_character_id(char_id)
         pos = str(node.get("charPos") or "none")
         position_usage[pos] += 1
-        lines = wrap_runtime_lines(str(node.get("dialogue") or ""), text_cols)
+        pages = wrap_runtime_pages(str(node.get("dialogue") or ""), text_cols)
+        lines = max(pages, key=len, default=[])
         max_word = longest_word(str(node.get("dialogue") or ""))
         scene_fact: dict[str, Any] = {
             "id": node_id,
@@ -538,6 +563,7 @@ def main() -> int:
             "char_id": char_id or None,
             "char_pos": pos,
             "wrapped_lines": len(lines),
+            "page_count": len(pages),
             "longest_word": max_word,
         }
         if len(lines) > text_lines:
